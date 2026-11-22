@@ -79,6 +79,7 @@ END FIELD
 
 FIELD chain TYPE CHAIN
     SCOPE ITEM
+    ARITY >= 2
     DESCRIPTION Cadeia causal identificada na resposta do participante
     RELATIONS
         INIBE: Um conceito reduz ou bloqueia outro

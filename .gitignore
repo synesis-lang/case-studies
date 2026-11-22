@@ -5,7 +5,19 @@
 /Raquel_Face85/
 /Quinto_Andar/
 /UFG/
+/Erica_Fred_Goiania/
 
 # Embedding sidecars — derived, regenerable, large (32.5 MB measured on
 # Social_Acceptance's 1388 concepts at 768 dimensions).
 *.embeddings.json
+# synesis_nt: Almeida Original não é redistribuível; artigo de terceiros
+/Theology/Synesis/recortes/
+/Theology/Synesis/.cache_textos/
+/Theology/Synesis/_piloto/
+/Theology/Synesis/*.json
+/Theology/Synesis/*.html
+
+# Credenciais por projeto (synesis-coder lê o .env da pasta do projeto)
+.env
+.env.*
+!.env.example
