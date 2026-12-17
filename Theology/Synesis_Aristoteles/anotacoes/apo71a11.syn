@@ -1,0 +1,50 @@
+SOURCE @apo71a11
+END SOURCE
+
+ITEM @apo71a11
+    bekker: 71a13
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: comprehension
+    polaridade: afirmada
+    trecho_en: comprehension of the meaning of the term used
+    trecho_gr: τί τὸ λεγόμενόν ἐστι, ξυνιέναι δεῖ
+    evidencia: entender (ξυνιέναι) tem como objeto o que é dito (τὸ λεγόμενόν), expresso pelo particípio substantivado no acusativo
+    chain: syniemi -> APREENDE -> lego
+END ITEM
+
+ITEM @apo71a11
+    bekker: 71a13
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: comprehension
+    polaridade: afirmada
+    trecho_en: admission of the fact must be assumed, in others comprehension of the meaning of the term used
+    trecho_gr: τὰ μὲν γάρ, ὅτι ἔστι, προϋπολαμβάνειν ἀναγκαῖον, τὰ δέ, τί τὸ λεγόμενόν ἐστι, ξυνιέναι δεῖ
+    evidencia: entender (ξυνιέναι) e assumir previamente (προϋπολαμβάνειν) são os dois modos de conhecimento prévio, coordenados por μέν/δέ
+    chain: syniemi -> ASSOCIA_SE_A -> proypolambano
+END ITEM
+
+ITEM @apo71a11
+    bekker: 71a13
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: comprehension
+    polaridade: afirmada
+    trecho_en: The pre-existent knowledge required is of two kinds. In some cases admission of the fact must be assumed, in others comprehension of the meaning of the term used
+    trecho_gr: διχῶς δ' ἀναγκαῖον προγινώσκειν· τὰ μὲν γάρ, ὅτι ἔστι, προϋπολαμβάνειν ἀναγκαῖον, τὰ δέ, τί τὸ λεγόμενόν ἐστι, ξυνιέναι δεῖ
+    evidencia: entender (ξυνιέναι) é um dos modos do conhecer previamente (προγινώσκειν), que abre a frase e é retomado pelos dois tipos
+    chain: syniemi -> ASSOCIA_SE_A -> progignosko
+END ITEM
+
+ITEM @apo71a11
+    bekker: 71a13
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: comprehension
+    polaridade: afirmada
+    trecho_en: comprehension of the meaning of the term used [...] that 'triangle' means so and so
+    trecho_gr: τί τὸ λεγόμενόν ἐστι, ξυνιέναι δεῖ [...] τὸ δὲ τρίγωνον, ὅτι τοδὶ σημαίνει
+    evidencia: o que se entende (ξυνιέναι) é o que o termo significa (σημαίνει), exemplificado pelo triângulo e pela unidade
+    chain: syniemi -> APREENDE -> semaino
+END ITEM

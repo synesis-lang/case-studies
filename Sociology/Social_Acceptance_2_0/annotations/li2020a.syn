@@ -1,0 +1,32 @@
+SOURCE @li2020a
+    description: Systematic review of the state of renewable energy, related policy and the way ahead in the Australian context, covering energy potential, utilisation and policy incentives.
+    epistemic_model: Interpretivism; Energy policy
+    method: Systematic review; Regression analysis
+    technology: Renewable energy technologies; Waste-to-energy; Geothermal energy
+    location_type: Not_specified
+    geographic_context: Australia
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @li2020a
+    text: (1) the most recent time-varying feed-in tariffs (TV FiTs) which offer the innate potential to alter consumer attitudes toward power usage at peak times, thereby improving grid security;
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: time-varying feed-in tariffs; peak-time power usage
+    note: evidence: "offer the innate potential to alter consumer attitudes toward power usage at peak times"; reading: tariffs are said to change attitudes, direction unspecified; insight: price-based incentives are framed as levers for shifting consumer attitudes and behaviour.
+    observation: Consumer attitudes are claimed by the review, not directly measured.
+END ITEM
+
+ITEM @li2020a
+    text: and (4) the use of Public Private Partnerships (PPP) for developing renewable energy generation infrastructure and how this investment may facilitate the national transition to renewable energy adoption.
+    zone: Result
+    chain: public_private_cooperation -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "this investment may facilitate the national transition"; reading: hedged ('may facilitate') interpretation of the review's findings, so Affirmed; insight: partnership-based investment is presented as supporting the national transition.
+END ITEM

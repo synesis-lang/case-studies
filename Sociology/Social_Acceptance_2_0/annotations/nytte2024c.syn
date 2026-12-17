@@ -1,0 +1,54 @@
+SOURCE @nytte2024c
+    description: The study investigates support and opposition among the general population in Norway toward floating offshore wind power development, focusing on policy-relevant project attributes.
+    epistemic_model: Environmental economics; Energy policy
+    method: Survey; Discrete choice experiment
+    technology: Floating offshore wind
+    location_type: Offshore
+    geographic_context: Norway
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @nytte2024c
+    text: We find the highest support for developing projects that utilize technology from domestic offshore industries and projects connected to the domestic electricity grid.
+    zone: Result
+    chain: public_support -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: projects using domestic offshore industry technology or connected to the domestic grid
+    note: evidence: "highest support for developing projects that utilize technology from domestic offshore industries"; reading: project attributes raise support; insight: domestic benefits and industry involvement drive support for floating wind projects.
+    observation: Chain direction is approximated: project attributes are the factor, support is the outcome.
+END ITEM
+
+ITEM @nytte2024c
+    text: A significant impact on future technology costs does not lead to increased support for the project.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> public_support
+    status: Negated
+    sign: Positive
+    condition: study scope
+    note: evidence: "does not lead to increased support"; reading: explicit absence of effect; insight: global cost-reduction benefits do not persuade the public to support projects.
+END ITEM
+
+ITEM @nytte2024c
+    text: Projects presented after a framing text focusing on meeting future electricity demand result in a higher willingness to pay for floating offshore wind projects than those presented after a framing text focusing on meeting climate objectives.
+    zone: Result
+    chain: energy_demand -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: setting: framing text on future electricity demand versus climate objectives
+    note: evidence: "higher willingness to pay"; reading: framing effect; insight: demand-focused framing yields greater willingness to pay than climate framing.
+    observation: Preference stands for willingness to pay.
+END ITEM
+
+ITEM @nytte2024c
+    text: However, the Norwegians demand clear national benefits to be willing to shoulder the cost of spearheading the floating offshore wind power development.
+    zone: Conclusion
+    chain: benefit_distribution -> ENABLES -> preference
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "demand clear national benefits to be willing to shoulder the cost"; reading: national benefits are a prerequisite; insight: willingness to bear costs is conditional on visible national benefits.
+    observation: Preference stands for willingness to bear costs.
+END ITEM

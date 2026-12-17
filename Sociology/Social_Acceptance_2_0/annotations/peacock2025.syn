@@ -1,0 +1,32 @@
+SOURCE @peacock2025
+    description: The study investigates how stakeholders draw on spatial imaginaries and imagined publics to legitimate acceptable pathways of low carbon energy technology deployment in Sweden, addressing gaps in social acceptance research.
+    epistemic_model: Social acceptance of energy technologies; Critical human geography
+    method: Interviews; Participatory GIS; Thematic analysis; Case study
+    technology: Hydrogen; Offshore wind
+    location_type: Mixed
+    geographic_context: Sweden
+    stakeholders: Policymakers; Developers; Civil society organisations
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @peacock2025
+    text: Second, we investigated how socio-spatial resources- spatial imaginaries and imagined publics- are drawn upon by stakeholders to legitimate `acceptable' current and future pathways of low carbon energy technology deployment, using Sweden as a case study.
+    zone: Aim
+    chain: socio-technical_narrative -> ENABLES -> deployment
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "how socio-spatial resources... are drawn upon by stakeholders to legitimate"; reading: socio-spatial resources (imaginaries, imagined publics) are mapped to the narrative concept and treated as legitimating deployment; insight: spatial beliefs may serve as resources that make deployment pathways appear acceptable.
+    observation: Socio-spatial resources are mapped to the existing concept socio-technical_narrative as the closest available.
+END ITEM
+
+ITEM @peacock2025
+    text: These socio-spatial resources were invoked to legitimate where future hydrogen deployment and offshore wind should be placed.
+    zone: Result
+    chain: socio-technical_narrative -> ENABLES -> site_location
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: future hydrogen and offshore wind placement
+    note: evidence: "invoked to legitimate where future hydrogen deployment and offshore wind should be placed"; reading: stakeholders use socio-spatial resources to justify siting; insight: siting legitimacy is built through spatial imaginaries, not only technical criteria.
+END ITEM

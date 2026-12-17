@@ -1,0 +1,27 @@
+SOURCE @buerger2019
+    description: The study investigates how the German building stock can be transformed into a nearly climate-neutral state by 2050 through different target states combining efficiency and renewable energy supply.
+    epistemic_model: Energy systems analysis; Socio-technical transitions
+    method: Modelling
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: 2050
+END SOURCE
+
+ITEM @buerger2019
+    text: We learn that from a private cost perspective no clear recommendation can be derived as to which target state should be given priority. This means that other criteria become more relevant, such as social acceptance regarding the different measures, or the challenges that arise from rolling out additional renewable energy capacity on top of what is necessary to achieve the climate goals in other sectors.
+    zone: Conclusion
+    chain: cost -> INFLUENCES -> policy
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: private cost perspective
+    note: evidence: "from a private cost perspective no clear recommendation can be derived"; reading: cost does not discriminate between target states, so no clear priority; insight: cost alone cannot settle the choice of decarbonisation pathway, shifting weight to other criteria.
+    chain: social_acceptance -> INFLUENCES -> policy
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "other criteria become more relevant, such as social acceptance"; reading: social acceptance is proposed as a decisive criterion for choosing among target states; insight: acceptance becomes decisive when cost is indifferent between pathways.
+    observation: Policy stands for the prioritisation of a target state.
+END ITEM

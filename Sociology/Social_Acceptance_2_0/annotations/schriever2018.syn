@@ -1,0 +1,32 @@
+SOURCE @schriever2018
+    description: The study examines the acceptance of electric Energy Storage Solutions among the German manufacturing industry, addressing the neglected organizational perspective.
+    epistemic_model: Technology acceptance research; Energy transition studies
+    method: Survey
+    technology: Electric energy storage solutions
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Manufacturing companies
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schriever2018
+    text: The distributed character of the Energy Transition in Germany demands for further flexibility being introduced to the grid.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> energy_storage
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "demands for further flexibility being introduced to the grid"; reading: the transition's distributed character creates a need for grid flexibility, which motivates storage; insight: the energy transition creates demand for flexibility, which frames storage acceptance as relevant.
+    observation: The excerpt names grid flexibility rather than storage; energy_storage is used as the closest existing concept for the flexibility option, which the next sentence of the abstract introduces.
+END ITEM
+
+ITEM @schriever2018
+    text: The results show that organizations in the sample display general knowledge about Energy Storage solutions but do not have in-depth knowledge about modes of deployment.
+    zone: Result
+    chain: technology_knowledge -> RELATES-TO -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "do not have in-depth knowledge about modes of deployment"; reading: knowledge is linked to deployment modes, but no direction of effect is stated; insight: general awareness of storage coexists with limited deployment knowledge among organizations.
+END ITEM

@@ -1,0 +1,61 @@
+SOURCE @ashworth2019
+    description: Compares public attitudes to CCS and other low carbon energy technologies in Australia and China, identifying factors associated with support for CCS.
+    epistemic_model: Environmental psychology; Science and technology studies
+    method: Survey; Factor analysis
+    technology: Carbon capture and storage; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Australia; China
+    stakeholders: General public; Urban residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @ashworth2019
+    text: However, male respondents, those who perceived themselves to have higher knowledge of CCS, and those who valued economic outcomes over environmental protection were more likely to support CCS - as long as the risks were not perceived to outweigh the benefits.
+    zone: Result
+    chain: gender -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: male respondents; moderator: risks not perceived to outweigh benefits
+    note: evidence: "male respondents ... were more likely to support CCS"; reading: association stated for males, direction by gender group; insight: support is conditional on risk-benefit perception.
+    chain: perceived_knowledge -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: moderator: risks not perceived to outweigh benefits
+    note: evidence: "perceived themselves to have higher knowledge of CCS ... more likely to support CCS"; reading: positive association; insight: self-perceived knowledge goes with support only when benefits are seen to exceed risks.
+    chain: economic_outcomes -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those valuing economic outcomes over environmental protection; moderator: risks not perceived to outweigh benefits
+    note: evidence: "valued economic outcomes over environmental protection were more likely to support CCS"; reading: positive association; insight: economic priorities favour CCS support.
+END ITEM
+
+ITEM @ashworth2019
+    text: The results found that for Australians who believed in human-induced climate change they were likely to be unsupportive of CCS.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Negative
+    condition: population: Australians
+    note: evidence: "believed in human-induced climate change they were likely to be unsupportive of CCS"; reading: negative association; insight: climate concern can reduce rather than raise CCS support.
+END ITEM
+
+ITEM @ashworth2019
+    text: This opposition appears to be linked to no tolerance for extending fossil fuels as in our factor analysis CCS was aligned to fossil fuels in Australia.
+    zone: Result
+    chain: fossil_fuel_association -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Negative
+    condition: population: Australia
+    note: evidence: "opposition appears to be linked to no tolerance for extending fossil fuels"; reading: hedged interpretation of findings; insight: CCS is judged by its association with fossil fuels.
+END ITEM
+
+ITEM @ashworth2019
+    text: Although, the Chinese government's success in educating on climate science, as evidenced in these results, suggests that they may be more effective at informing the public of the benefits of CCS and take the lead on its deployment for climate change mitigation.
+    zone: Conclusion
+    chain: climate_science_education -> ENABLES -> ccs_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: population: China
+    note: evidence: "may be more effective at informing the public of the benefits of CCS and take the lead on its deployment"; reading: speculative projection; insight: public education capacity may underpin CCS deployment.
+END ITEM

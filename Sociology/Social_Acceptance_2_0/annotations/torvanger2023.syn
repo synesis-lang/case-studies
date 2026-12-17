@@ -1,0 +1,32 @@
+SOURCE @torvanger2023
+    description: The study estimates the potential for greenhouse gas emission cuts in Norwegian short-sea maritime segments (express boats, offshore support vessels, aquaculture support vessels) compared with ferries.
+    epistemic_model: Multi-attribute utility theory; Transport and energy policy analysis
+    method: Multi-attribute utility method; Modelling
+    technology: Battery-electric vessels; Hydrogen-fuelled vessels
+    location_type: Offshore
+    geographic_context: Norway
+    stakeholders: Not specified
+    scale: Meso
+    period: 2017-2030
+END SOURCE
+
+ITEM @torvanger2023
+    text: Public procurement conditional on climate-friendly operation is catalyzing a transition to battery-electric operation, where most ferries will be battery-electric or fueled by hydrogen by 2030.
+    zone: Background
+    chain: policy -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: public procurement conditional on climate-friendly operation, ferries
+    note: evidence: "Public procurement conditional on climate-friendly operation is catalyzing a transition"; reading: catalyzing wording presented as established context, treated as making the transition possible; insight: procurement requirements act as a policy lever that drives uptake of battery-electric maritime operation.
+    observation: Policy here refers to public procurement conditions.
+END ITEM
+
+ITEM @torvanger2023
+    text: Norway's experience indicates that there is a sizable potential for reducing CO2 emissions for public procurement conditional on climate-friendly solutions for short-sea shipping in other shipping nations.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> emissions
+    status: Hypothetical
+    sign: Negative
+    condition: setting: short-sea shipping in other shipping nations
+    note: evidence: "sizable potential for reducing CO2 emissions for public procurement conditional on climate-friendly solutions"; reading: transfer of the Norwegian experience to other nations is a projection, not tested; insight: climate-conditional procurement is presented as a transferable lever for cutting shipping emissions.
+END ITEM

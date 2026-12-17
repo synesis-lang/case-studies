@@ -1,0 +1,62 @@
+SOURCE @pa650b24
+END SOURCE
+
+ITEM @pa650b24
+    bekker: 650b24
+    forma_gr: συνετωτέραν
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: some bloodless animals, notwithstanding their want of blood, are yet more intelligent than some among the sanguineous kinds
+    trecho_gr: τῶν ἀναίμων ἔνια συνετωτέραν ἔχει τὴν ψυχὴν ἐνίων ἐναίμων
+    evidencia: sujeito de ἔχει: alguns animais sem sangue (τῶν ἀναίμων ἔνια) possuem a alma mais inteligente (συνετωτέραν ἔχει τὴν ψυχήν)
+    chain: anaimon -> EXERCE -> synetos
+END ITEM
+
+ITEM @pa650b24
+    bekker: 650b24
+    forma_gr: συνετωτέραν
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: some bloodless animals, notwithstanding their want of blood, are yet more intelligent than some among the sanguineous kinds
+    trecho_gr: τῶν ἀναίμων ἔνια συνετωτέραν ἔχει τὴν ψυχὴν ἐνίων ἐναίμων
+    evidencia: adjetivo comparativo συνετωτέραν no acusativo concorda com ψυχήν, qualificando a alma como mais inteligente
+    chain: synetos -> QUALIFICA -> psyche
+END ITEM
+
+ITEM @pa650b24
+    bekker: 650b24
+    forma_gr: συνετωτέραν
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: some bloodless animals, notwithstanding their want of blood, are yet more intelligent than some among the sanguineous kinds
+    trecho_gr: τῶν ἀναίμων ἔνια συνετωτέραν ἔχει τὴν ψυχὴν ἐνίων ἐναίμων
+    evidencia: comparativo de superioridade: os sem sangue (τῶν ἀναίμων) são mais inteligentes do que alguns com sangue (ἐνίων ἐναίμων), marcado pelo genitivo comparativo
+    chain: synetos -> OPOE_SE_A -> enaimos
+END ITEM
+
+ITEM @pa650b24
+    bekker: 650b24
+    forma_gr: συνετωτέραν
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: are yet more intelligent than some among the sanguineous kinds [...] Such for instance, as already said, is the case with the bee and the tribe of ants
+    trecho_gr: Διὰ γὰρ τοῦτο καὶ τῶν ἀναίμων ἔνια συνετωτέραν ἔχει τὴν ψυχὴν ἐνίων ἐναίμων [...] οἷον ἡ μέλιττα καὶ τὸ γένος τὸ τῶν μυρμήκων
+    evidencia: οἷον introduz exemplos da alma mais inteligente: a abelha (ἡ μέλιττα) e a tribo das formigas, em série coordenada por καί
+    chain: synetos -> ASSOCIA_SE_A -> melitta
+END ITEM
+
+ITEM @pa650b24
+    bekker: 650b24
+    forma_gr: συνετωτέραν
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: are yet more intelligent than some among the sanguineous kinds [...] Such for instance, as already said, is the case with the bee and the tribe of ants
+    trecho_gr: Διὰ γὰρ τοῦτο καὶ τῶν ἀναίμων ἔνια συνετωτέραν ἔχει τὴν ψυχὴν ἐνίων ἐναίμων [...] οἷον ἡ μέλιττα καὶ τὸ γένος τὸ τῶν μυρμήκων
+    evidencia: οἷον introduz exemplos da alma mais inteligente: a abelha (ἡ μέλιττα) e a tribo das formigas (τὸ γένος τὸ τῶν μυρμήκων), em série coordenada por καί
+    chain: synetos -> ASSOCIA_SE_A -> myrmex
+END ITEM

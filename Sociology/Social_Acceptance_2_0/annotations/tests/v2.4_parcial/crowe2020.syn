@@ -1,0 +1,67 @@
+SOURCE @crowe2020
+    description: The study examines public perceptions of coal and solar energy and support for energy transition policies from coal to solar, and how place shapes these attitudes.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Coal; Solar energy
+    location_type: Onshore
+    geographic_context: Saline County; Houston; Burlington
+    studied_population: Residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @crowe2020
+    text: For regions with highly diverse energy sources, such as the United States, its important to not only analyze public perceptions of various energy sources, but also examine relative levels of support for energy transition policies.
+    zone: Background
+END ITEM
+
+ITEM @crowe2020
+    text: We examine public perceptions of two energy sources, coal and solar energy, as well as the public's support for energy transition policies that assist the transition from coal to renewable energy, specifically solar.
+    zone: Aim
+END ITEM
+
+ITEM @crowe2020
+    text: To better understand how place influences attitudes and policies of coal and solar, we sampled respondents from three areas with varying ties to coal and solar: Saline County, IL, Houston, TX, and Burlington, VT.
+    zone: Method
+    chain: location -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how place influences attitudes and policies of coal and solar"; reading: the study asks whether place shapes attitudes, with no answer proposed in this sentence.
+END ITEM
+
+ITEM @crowe2020
+    text: Our results suggest that one's place has an important effect in differentiating the public perceptions of renewable and nonrenewable energy and for support in an energy transition from fossil fuels to renewable energy.
+    zone: Result
+    chain: location -> INFLUENCES -> public_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "one's place has an important effect in differentiating the public perceptions"; reading: place affects perceptions of renewable versus nonrenewable energy; hedged with suggest, direction not stated.
+    chain: location -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "for support in an energy transition from fossil fuels to renewable energy"; reading: place also differentiates support for the energy transition; direction not stated.
+END ITEM
+
+ITEM @crowe2020
+    text: While residents of places with historical attachment to coal mining have positive attitudes toward coal, our data show that they have even more positive attitudes toward sustainable energy sources.
+    zone: Result
+    observation: Descriptive comparison of attitudes toward coal and sustainable energy among residents of coal-mining places; no relation between concepts is asserted.
+END ITEM
+
+ITEM @crowe2020
+    text: These attitudes hold for future development and government assistance.
+    zone: Result
+END ITEM
+
+ITEM @crowe2020
+    text: If federal or state governments seek to reduce greenhouse gas emissions (and consequently energy from coal, a major source of greenhouse gases), solar and other sustainable energy policies need to be targeted at places with historical ties to coal and other fossil fuels to ensure a procedurally just energy transition.
+    zone: Conclusion
+    chain: energy_policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: places with historical ties to coal and other fossil fuels
+    note: evidence: "need to be targeted at places with historical ties to coal ... to ensure a procedurally just energy transition"; reading: targeted policy is presented as a requirement for a procedurally just transition, a prescription rather than a tested finding.
+END ITEM

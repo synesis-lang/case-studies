@@ -1,0 +1,42 @@
+SOURCE @seymour2025
+    description: The study examines UK residential heating stakeholders' perceptions of policies, factors shaping public acceptance of hydrogen boilers and heat pumps, and repurposing the gas pipeline network for heat decarbonisation.
+    epistemic_model: Social acceptance of energy technologies; Socio-technical transitions
+    method: Interviews
+    technology: Hydrogen boilers; Heat pumps
+    location_type: Onshore
+    geographic_context: United Kingdom
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @seymour2025
+    text: The acceptance of these technologies among different societal actors (including publics) will play a significant role in which are backed, available, and used.
+    zone: Background
+    chain: acceptance -> INFLUENCES -> adoption
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "will play a significant role in which are backed, available, and used"; reading: predictive wording about acceptance shaping which technologies are used, so INFLUENCES with unspecified sign; insight: acceptance by societal actors is framed as a gatekeeper of technology uptake.
+END ITEM
+
+ITEM @seymour2025
+    text: The findings confirm that the factors and actors feeding into the relative `acceptability' of each option are manifold, and that the `acceptance' of each option is tied to factors, such as: (a) the consistency of policy signals from government; (b) the relative affordability of the technology; and (c) both the physical infrastructure and social aspects of the local development context.
+    zone: Result
+    chain: policy -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: consistency of government policy signals
+    note: evidence: "acceptance of each option is tied to factors, such as: (a) the consistency of policy signals from government"; reading: association stated without direction; insight: stable government policy signals matter for acceptance of heating technologies.
+    chain: cost -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: relative affordability of the technology
+    note: evidence: "the relative affordability of the technology"; reading: affordability is tied to acceptance without stated direction; insight: affordability is one of several factors shaping acceptance.
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: physical infrastructure and social aspects of the local development context
+    note: evidence: "both the physical infrastructure and social aspects of the local development context"; reading: local context tied to acceptance; insight: acceptance depends on local physical and social context, not only technology.
+    observation: Concept infrastructure_distance is used as the closest existing concept for local physical infrastructure.
+END ITEM

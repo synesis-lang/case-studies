@@ -1,0 +1,37 @@
+SOURCE @paquet2021
+    description: The article explores the potential of renewable energy technologies in Nunavik through the lens of procedural and substantive equity in the context of Inuit interests and integrated sustainability, asking whether these sources appeal to local residents.
+    epistemic_model: Energy justice; Sustainability studies
+    method: Informal discussions; Interviews; Literature analysis
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Nunavik
+    stakeholders: Inuit residents; Energy transition stakeholders
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @paquet2021
+    text: However, are these alternative sources of energy appealing to local residents?
+    zone: Aim
+    chain: technology_choice -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "are these alternative sources of energy appealing to local residents?"; reading: an open question about whether renewable technologies appeal to residents, coded as an investigated effect; insight: acceptance of renewables by local residents is treated as unresolved rather than assumed.
+    observation: Technology refers to renewable energy technologies in Nunavik.
+END ITEM
+
+ITEM @paquet2021
+    text: (1) The level of substantive equity depends mainly on the type of RET and on idiosyncrasies between communities, and (2) local governance and procedural equity need to be asserted so that RETs can become true catalysts for equity.
+    zone: Result
+    chain: technology_choice -> INFLUENCES -> equity_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: varies between communities
+    note: evidence: "depends mainly on the type of RET"; reading: the finding states dependence of substantive equity on RET type without a direction; insight: equity outcomes of renewables are technology-specific and community-specific rather than uniform.
+    chain: procedural_justice -> ENABLES -> equity_perception
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "need to be asserted so that RETs can become true catalysts for equity"; reading: a requirement stated as prerequisite, hence hypothetical; insight: procedural equity and local governance are presented as preconditions for renewables to deliver equity.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @hall2015a
+    description: The study reports conversations with coastal stakeholders at community meetings about the development and testing of floating offshore wind turbines off Maine, examining their questions, concerns and siting preferences.
+    epistemic_model: Environmental communication; Social acceptance of renewable energy
+    method: Ethnography
+    technology: Floating offshore wind
+    location_type: Offshore
+    geographic_context: Maine
+    stakeholders: Coastal residents; Fishers; Local authorities
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @hall2015a
+    text: Because siting bottom-mounted turbines in most nearshore coastal zones is either impractical or politically difficult, turbine developers are testing floating-platform turbine technologies for deeper waters.
+    zone: Background
+    chain: site_feasibility -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: bottom-mounted turbines in nearshore coastal zones
+    note: evidence: "impractical or politically difficult"; reading: siting difficulty is stated as limiting nearshore bottom-mounted deployment; insight: political and practical siting limits push developers toward floating technology.
+END ITEM
+
+ITEM @hall2015a
+    text: Early-stage conversations suggest that once coastal community members understand the benefits and impacts of wind farm development on their quality of life, many share specific preferences for where offshore developments could be located.
+    zone: Result
+    chain: knowledge -> ENABLES -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: phase: early-stage conversations
+    note: evidence: "once coastal community members understand the benefits and impacts"; reading: understanding precedes expression of siting preferences; hedged with suggest; insight: informed communities articulate concrete siting preferences rather than simply opposing.
+    observation: Engagement is represented by the sharing of siting preferences.
+END ITEM
+
+ITEM @hall2015a
+    text: Findings imply that when looking to site offshore turbines in public, multiple-use ocean spaces, developers, planners, and coastal communities should engage early and often in two-way conversation rather than one-way outreach.
+    zone: Conclusion
+    chain: communication -> ENABLES -> site_location
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: public, multiple-use ocean spaces
+    note: evidence: "engage early and often in two-way conversation rather than one-way outreach"; reading: a recommendation, so hypothetical; insight: two-way dialogue is framed as needed for siting in shared ocean spaces.
+END ITEM

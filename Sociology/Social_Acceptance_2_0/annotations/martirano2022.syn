@@ -1,0 +1,33 @@
+SOURCE @martirano2022
+    description: The paper explores the potential of a power-sharing model for building-scale energy communities and blockchain-based management to foster democratic perceptions and social acceptance among non-trusting end-users.
+    epistemic_model: Socio-technical transitions; Energy systems engineering
+    method: Not specified
+    technology: Blockchain; Building-scale energy communities
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Consumers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @martirano2022
+    text: The increasing digitalization empowers several key opportunities for consumers' involvement and engagement in modern peer-to-peer interactive energy communities.
+    zone: Background
+    chain: technological_advancement -> ENABLES -> community_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "digitalization empowers several key opportunities for consumers' involvement and engagement"; reading: digitalization is stated to make engagement possible; insight: digital tools open routes for consumer engagement in energy communities.
+    observation: Digitalization is mapped to technological_advancement.
+END ITEM
+
+ITEM @martirano2022
+    text: This paper explores the potential of a recently proposed power-sharing model suitable for building-scale energy communities and blockchain-based management to foster democratic perceptions and social acceptance in non-trusting end-users.
+    zone: Aim
+    chain: technological_advancement -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Positive
+    condition: population: non-trusting end-users
+    note: evidence: "to foster democratic perceptions and social acceptance in non-trusting end-users"; reading: the study examines whether the power-sharing model and blockchain management foster acceptance; insight: acceptance is pursued through technical design addressing lack of trust.
+    observation: Blockchain-based management and the power-sharing model are mapped to technological_advancement.
+END ITEM

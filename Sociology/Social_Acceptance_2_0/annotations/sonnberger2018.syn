@@ -1,0 +1,27 @@
+SOURCE @sonnberger2018
+    description: The article explores citizens' perceptual patterns underlying the public's view of the German energy transition by reducing the complexity of those views to their main dimensions.
+    epistemic_model: Social acceptance research; Risk perception research
+    method: Survey; Categorical principal component analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @sonnberger2018
+    text: On the basis of our results, we hypothesize that risk-benefit/acceptance and trust/fairness are two main latent dimensions underlying citizens' perception of the energy transition.
+    zone: Conclusion
+    chain: risk -> RELATES-TO -> perception
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "risk-benefit/acceptance and trust/fairness are two main latent dimensions underlying citizens' perception"; reading: risk-benefit/acceptance dimension is hypothesised as underlying perception of the energy transition, an association without stated direction; insight: perception of the transition is structured by a risk-benefit/acceptance dimension.
+    chain: trust -> RELATES-TO -> perception
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "trust/fairness are two main latent dimensions underlying citizens' perception"; reading: trust/fairness dimension hypothesised as underlying perception, an association without direction; insight: trust and fairness form a distinct latent dimension shaping how citizens view the energy transition.
+    observation: Fairness is not an existing concept and is subsumed in the trust/fairness dimension; only trust and risk are coded.
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @escribano2023
+    description: The study examines public acceptance of cross-border energy interconnections in the European Energy Union through a procedural justice framework, using public opinion poll data.
+    epistemic_model: Energy justice; Public opinion research
+    method: Survey
+    technology: Cross-border energy interconnections
+    location_type: Onshore
+    geographic_context: France; Germany; Italy; Spain
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @escribano2023
+    text: Approaching public acceptance from a procedural justice framework, the article considers procedural justice as a pre-condition? For a fair policy-making process.
+    zone: Aim
+    chain: procedural_justice -> ENABLES -> policy
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "considers procedural justice as a pre-condition? For a fair policy-making process"; reading: framed as a question of prerequisite, so ENABLES with Investigated status; insight: procedural justice is examined as a necessary basis for fair policy-making around interconnections.
+    observation: Policy stands in for the fair policy-making process; Procedural_Justice is a new concept not in the existing list.
+END ITEM

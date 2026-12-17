@@ -1,0 +1,62 @@
+SOURCE @braunreiter2017
+    description: The study explores the perceptions and positions of fossil fuel companies on carbon capture and storage (CCS) and how these inform their CCS investment and advocacy decisions.
+    epistemic_model: Not specified
+    method: Interviews
+    technology: Carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Experts; Developers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @braunreiter2017
+    text: Many companies that produce fossil fuels or fossil fuel-derived products show a strong belief in a large and continuing role for fossil fuels in the global economy up to 2050 and beyond.
+    zone: Background
+END ITEM
+
+ITEM @braunreiter2017
+    text: These companies are generally expected to be amongst the primary consumers of carbon capture and storage (CCS) technology. So far, however, fossil fuel companies have shown only moderate interest in CCS.
+    zone: Background
+END ITEM
+
+ITEM @braunreiter2017
+    text: Whilst a lot of potential operational barriers to CCS adoption have been identified in the literature, the value of CCS from a corporate strategy perspective has sometimes been assumed, but rarely explored.
+    zone: Gap
+END ITEM
+
+ITEM @braunreiter2017
+    text: This paper asks the following question: What are the perceptions and positions of fossil fuel companies on CCS and how does this inform their decision making on CCS investment and advocacy?
+    zone: Aim
+    chain: perception -> INFLUENCES -> ccs_investment
+    status: Investigated
+    sign: Unspecified
+    condition: population: fossil fuel companies
+    note: evidence: "how does this inform their decision making on CCS investment and advocacy"; reading: research question asking whether and how company perceptions shape CCS investment decisions, so Investigated.
+END ITEM
+
+ITEM @braunreiter2017
+    text: This paper addresses this issue by presenting the results of in-depth interviews with high-level CCS experts from major multinational oil and gas companies and major coal mining firms.
+    zone: Method
+END ITEM
+
+ITEM @braunreiter2017
+    text: The results indicate that CCS would require a significant change within the business strategy of fossil fuel companies. This is contrary to the common argument that CCS is attractive because the technology is regarded as not being very disruptive to the incumbent energy system as it leaves most of the existing infrastructure, actor constellations and institutions intact.
+    zone: Result
+    observation: The finding contradicts a common argument about low disruptiveness; no clear relation between two concepts is stated, so no chain is coded.
+END ITEM
+
+ITEM @braunreiter2017
+    text: While fossil fuel companies engage in CCS development, it is often to familiarise themselves with technologies that might have future value if markets for these technologies take off.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2017
+    text: In several cases, CCS engagement has served the strategic need to weaken the link between fossil fuel extraction and climate change, build up shareholder trust, and improve public perception.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2017
+    text: However, there is little evidence that these companies engage in CCS to develop a strategic insurance against climate policy risks to their core businesses.
+    zone: Result
+END ITEM

@@ -1,0 +1,21 @@
+SOURCE @rizzo2017
+    description: The paper assesses Malta's government capacity to manage environmental and social conflicts arising from implementing its photovoltaic-based renewable energy agenda to meet EU 2020 targets.
+    epistemic_model: Energy policy; Environmental governance
+    method: Interviews; Document analysis
+    technology: Solar PV
+    location_type: Onshore
+    geographic_context: Malta
+    stakeholders: Institutional stakeholders
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @rizzo2017
+    text: The aim of this paper is to assess Malta's government capacity to manage the possible environmental and social conflicts arising from the implementation of its renewable energy agenda to comply with EU's 2020 energy package.
+    zone: Aim
+    chain: government_role -> INFLUENCES -> conflict
+    status: Investigated
+    sign: Negative
+    condition: study scope
+    note: evidence: "assess Malta's government capacity to manage the possible environmental and social conflicts"; reading: the study examines whether government capacity manages conflicts, so Investigated; insight: acceptance of PV deployment depends on whether governments can manage emerging conflicts.
+END ITEM

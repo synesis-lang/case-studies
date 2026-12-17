@@ -1,0 +1,73 @@
+SOURCE @wong2024
+    description: The study compares TAM, TPB and an extended model in predicting individuals' behavioural intention to adopt renewable energy technology in Malaysia and identifies the key factors shaping that intention.
+    epistemic_model: Technology Acceptance Model; Theory of Planned Behaviour
+    method: Survey; Structural equation modeling; Finite mixture partial least squares; Importance-performance map analysis
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Malaysia
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @wong2024
+    text: The public acceptance towards RE is one of the many obstacles that hinders the proliferation of RE in Malaysia.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public acceptance towards RE is one of the many obstacles that hinders the proliferation of RE"; reading: acceptance deficit hinders deployment, coded under the acceptance concept's own relation with the lack noted; insight: insufficient public acceptance is framed as a barrier to renewable energy deployment.
+END ITEM
+
+ITEM @wong2024
+    text: Analyses revealed that attitude and perceived behavioural control are important factors of intention to adopt renewable energy technology, with perceived ease of use and perceived usefulness in turn being significant antecedents of attitude, whereas subjective norm did not influence intention.
+    zone: Result
+    chain: attitude -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "attitude and perceived behavioural control are important factors of intention to adopt"; reading: important factor, direction assumed positive; insight: attitude shapes adoption intention.
+    chain: perceived_behavioural_control -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceived behavioural control are important factors of intention"; reading: parallel factor for intention; insight: perceived control matters for adoption intention.
+    chain: perceived_ease_of_use -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceived ease of use and perceived usefulness in turn being significant antecedents of attitude"; reading: antecedent of attitude; insight: usability perceptions feed attitudes.
+    chain: perceived_usefulness -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceived usefulness in turn being significant antecedents of attitude"; reading: antecedent of attitude; insight: perceived usefulness builds favourable attitudes.
+    chain: social_norm -> INFLUENCES -> adoption
+    status: Negated
+    sign: Positive
+    condition: study scope
+    note: evidence: "subjective norm did not influence intention"; reading: explicit absence of effect; insight: social pressure did not drive adoption intention.
+    observation: Intention to adopt is coded as adoption; subjective norm mapped to social_norm.
+END ITEM
+
+ITEM @wong2024
+    text: Results show that costs, ease of use and accessibility of RE remain limiting factors towards RE adoption in Malaysia, hence the need of appropriate policies/programmes, such as targeted incentive campaigns, to alleviate this issue.
+    zone: Conclusion
+    chain: cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "costs, ease of use and accessibility of RE remain limiting factors"; reading: limiting factor; insight: cost remains a barrier to adoption.
+    chain: equitable_access -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "accessibility of RE remain limiting factors"; reading: limited accessibility restricts adoption, lack noted; insight: access limitations hinder adoption.
+    chain: policy -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "need of appropriate policies/programmes, such as targeted incentive campaigns"; reading: prescriptive need, hypothetical; insight: targeted policy is proposed to overcome adoption barriers.
+    observation: Ease of use as a limiting factor is not separately coded.
+END ITEM

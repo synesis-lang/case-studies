@@ -1,0 +1,37 @@
+SOURCE @rocha-meneses2023
+    description: Overview of the challenges and opportunities of biogas production in Colombia, with recommendations to promote its sustainable implementation and widespread adoption.
+    epistemic_model: Energy transition studies; Sustainability science
+    method: Not specified
+    technology: Biogas
+    location_type: Not_specified
+    geographic_context: Colombia
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @rocha-meneses2023
+    text: This study presents an overview of biogas production in Colombia, emphasizing the need for financial resources to overcome barriers.
+    zone: Aim
+    chain: funding -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the need for financial resources to overcome barriers"; reading: financial resources are stated as a prerequisite for overcoming barriers to biogas, so ENABLES; insight: biogas deployment is framed as dependent on financing to overcome barriers.
+    observation: Funding is read as enabling biogas deployment; the excerpt names barriers generally.
+END ITEM
+
+ITEM @rocha-meneses2023
+    text: Policy incentives, awareness campaigns, and research and development play a vital role in fostering social acceptance, technology adoption, and optimizing biogas production processes.
+    zone: Conclusion
+    chain: economic_incentive -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "play a vital role in fostering social acceptance"; reading: fostering wording gives positive influence; insight: policy incentives are presented as drivers of acceptance.
+    chain: public_awareness -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "awareness campaigns ... fostering social acceptance"; reading: positive influence; insight: awareness-raising is treated as a route to acceptance.
+END ITEM

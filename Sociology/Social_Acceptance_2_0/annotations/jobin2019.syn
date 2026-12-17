@@ -1,0 +1,67 @@
+SOURCE @jobin2019
+    description: The study examines how people engage with information in a web-based decision support system modelling the Swiss electricity system and whether that information shapes their electricity portfolio choices.
+    epistemic_model: Motivated political reasoning; Decision psychology
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jobin2019
+    text: Studies show that, when no additional information is provided, preferences concerning the future electricity mix are mainly driven by the affective reactions that energy technologies evoke.
+    zone: Background
+    chain: attitude -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: no additional information provided
+    note: evidence: "preferences concerning the future electricity mix are mainly driven by the affective reactions"; reading: causal wording from prior studies; insight: without information, affect rather than knowledge shapes electricity mix preferences.
+    observation: Concept 'preference' is new; 'attitude' stands for affective reactions.
+END ITEM
+
+ITEM @jobin2019
+    text: The participants' political orientation and their affective reactions to different energy technologies guided their information search, as well as the choice of energy technologies within their portfolio.
+    zone: Result
+    chain: political_partisanship -> INFLUENCES -> information_search
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "political orientation ... guided their information search"; reading: finding; insight: political orientation steers which information people seek.
+    chain: attitude -> INFLUENCES -> information_search
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "affective reactions ... guided their information search"; reading: finding; insight: affect directs information search.
+    chain: political_partisanship -> INFLUENCES -> technology_choice
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "guided ... the choice of energy technologies"; reading: finding; insight: political orientation shapes portfolio choices.
+    chain: attitude -> INFLUENCES -> technology_choice
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "affective reactions ... guided ... the choice of energy technologies"; reading: finding; insight: affect shapes portfolio choices.
+END ITEM
+
+ITEM @jobin2019
+    text: The attention paid to the information provided was not directly related to the participants' portfolio choices.
+    zone: Result
+    chain: information_attention -> INFLUENCES -> technology_choice
+    status: Negated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "not directly related"; reading: absence of direct relation asserted; insight: attending to information did not translate into different choices.
+END ITEM
+
+ITEM @jobin2019
+    text: As the information provided through the DSS we tested was unable to change the participants' affective-cognitive evaluation of energy technologies, its use should be carefully considered in light of the possible effects of consolidating existing beliefs.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> attitude
+    status: Negated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "unable to change the participants' affective-cognitive evaluation"; reading: explicit failure of information to change evaluations; insight: DSS information may merely consolidate existing beliefs.
+END ITEM

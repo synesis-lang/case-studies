@@ -1,0 +1,52 @@
+SOURCE @atkinson2024
+    description: The study examines whether optimizing environmental monitoring at geologic CO2 storage sites degrades stakeholder assurance, and how message complexity and social norms affect stakeholder responses to CCS.
+    epistemic_model: Risk communication; Social psychology
+    method: Survey; Factorial experiment
+    technology: Carbon capture and storage; Geologic CO2 storage
+    location_type: Mixed
+    geographic_context: Texas; Louisiana; Florida
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @atkinson2024
+    text: However, another very important goal of environmental monitoring is to assure stakeholders that the project is monitored for safety and effectiveness.
+    zone: Background
+    chain: environmental_monitoring -> ENABLES -> stakeholder_assurance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "assure stakeholders that the project is monitored for safety and effectiveness"; reading: monitoring is presented as a means to give assurance; insight: monitoring serves a communicative role in building stakeholder confidence beyond regulatory compliance.
+END ITEM
+
+ITEM @atkinson2024
+    text: With current efforts to optimize monitoring for cost-effectiveness, the question remains: will optimization of monitoring approaches degrade stakeholder assurance, or do heavily-instrumented sites communicate higher risk to a stakeholder?
+    zone: Gap
+    chain: monitoring_optimization -> INFLUENCES -> stakeholder_assurance
+    status: Investigated
+    sign: Negative
+    condition: study scope
+    note: evidence: "will optimization of monitoring approaches degrade stakeholder assurance"; reading: open question, posed as unresolved; insight: cost-driven monitoring optimization may trade off against stakeholder confidence.
+    chain: monitoring_intensity -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Positive
+    condition: setting: heavily-instrumented sites
+    note: evidence: "do heavily-instrumented sites communicate higher risk"; reading: posed as a question; insight: visible monitoring could signal danger rather than safety.
+END ITEM
+
+ITEM @atkinson2024
+    text: We rely on a 2 by 2 factorial experiment in which we manipulate message complexity (complex v. simple) and social norm (support from scientists v. support from community members).
+    zone: Method
+    chain: message_complexity -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "manipulate message complexity"; reading: manipulated experimentally, with support for CCS among measured outcomes; insight: message design may shape CCS support.
+    chain: social_norm -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social norm (support from scientists v. support from community members)"; reading: manipulated experimentally; insight: the source of social endorsement may matter for CCS support.
+    observation: Support for CCS is an outcome measured in the survey, stated elsewhere in the abstract.
+END ITEM

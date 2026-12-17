@@ -1,0 +1,62 @@
+SOURCE @mah2018
+    description: Exploratory study of how deliberative polling shapes undergraduate students' perceptions of and choices among dynamic pricing options for smart grids in Guangzhou and Kyoto.
+    epistemic_model: Deliberative democracy; Public participation in energy governance
+    method: Deliberative polling
+    technology: Smart grids; Smart meters; Dynamic pricing
+    location_type: Onshore
+    geographic_context: Guangzhou; Kyoto
+    stakeholders: Students
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @mah2018
+    text: However, negative consumer responses to both smart meters and new pricing systems indicate that building public acceptance of these transitions is critically important.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "building public acceptance of these transitions is critically important"; reading: acceptance framed as needed for transitions, so ENABLES; insight: consumer resistance to meters and pricing makes acceptance a precondition for smart grid transitions.
+END ITEM
+
+ITEM @mah2018
+    text: Dialogic processes enhanced the participants' ability to understand complex issues and weigh up trade-offs when comparing options.
+    zone: Result
+    chain: participation -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Dialogic processes enhanced the participants' ability to understand complex issues"; reading: reported finding of improved understanding; insight: deliberation builds the capacity to handle complexity in energy choices.
+    observation: Dialogic processes are treated as deliberative participation.
+END ITEM
+
+ITEM @mah2018
+    text: DP appears to enhance participants' acceptance of complex and sophisticated pricing options.
+    zone: Result
+    chain: participation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "DP appears to enhance participants' acceptance"; reading: hedged 'appears' but a finding, so Affirmed; insight: deliberation can raise acceptance of complex pricing options.
+END ITEM
+
+ITEM @mah2018
+    text: Third, national level contextual differences associated with public distrust and familiarity with market logic may explain the differences in responses between Chinese and Japanese participants.
+    zone: Result
+    chain: trust -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: Chinese versus Japanese participants
+    note: evidence: "may explain the differences in responses"; reading: speculative explanation beyond what was measured, so Hypothetical; insight: national differences in distrust may shape responses to pricing options.
+END ITEM
+
+ITEM @mah2018
+    text: We argue that complex and controversial energy decision-making needs to be supported by deliberative participatory processes to enable citizens to make informed and considered choices.
+    zone: Conclusion
+    chain: participation -> ENABLES -> preference
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: complex and controversial energy decision-making
+    note: evidence: "needs to be supported by deliberative participatory processes"; reading: prescriptive requirement, so Hypothetical; insight: informed choices on controversial energy decisions are tied to deliberative participation.
+END ITEM

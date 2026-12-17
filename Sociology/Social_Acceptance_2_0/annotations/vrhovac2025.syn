@@ -1,0 +1,59 @@
+SOURCE @vrhovac2025
+    description: The study explores residents' perspectives on regional energy transition and regional future developments to establish a basis for finding shared solutions in spatial and energy planning.
+    epistemic_model: Spatial planning; Participatory planning
+    method: Survey; Spatial analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Knonauer Amt
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @vrhovac2025
+    text: As a result, current participatory planning emphasizes acceptance rather than efforts to seek shared solutions for energy transition, which leads to considerable resistance to local energy transition projects.
+    zone: Background
+    chain: public_engagement -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "which leads to considerable resistance to local energy transition projects"; reading: acceptance-focused participatory planning is said to cause resistance, stated as established context; insight: participation designed to secure acceptance can backfire by generating resistance.
+    observation: Resistance is coded with the existing concept conflict; participatory planning is coded as public_engagement.
+END ITEM
+
+ITEM @vrhovac2025
+    text: skepticism toward energy transition often comes from a perceived lack of benefits rather than from concerns about impacts on the landscape
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "skepticism toward energy transition often comes from a perceived lack of benefits"; reading: the perceived lack of benefits is the main source of skepticism; insight: skepticism is driven more by missing benefits than by landscape concerns.
+    chain: visual_impact -> INFLUENCES -> attitude
+    status: Negated
+    sign: Negative
+    condition: study scope
+    note: evidence: "rather than from concerns about impacts on the landscape"; reading: landscape impact concerns are contrasted as a lesser source of skepticism; insight: landscape concerns are not the main driver of skepticism.
+    observation: The excerpt is a clause of the findings sentence.
+END ITEM
+
+ITEM @vrhovac2025
+    text: perspectives on energy transition and on regional development are closely linked, meaning that they should be discussed together in regional strategic planning
+    zone: Result
+    chain: energy_transition -> RELATES-TO -> land_use_planning
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "closely linked"; reading: association stated without direction; insight: residents' views on energy transition and regional development are intertwined, so planning should treat them jointly.
+END ITEM
+
+ITEM @vrhovac2025
+    text: incorporating residents' perspectives early in future-oriented energy planning offers strong potential for developing shared solutions
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: phase: early in energy planning
+    note: evidence: "offers strong potential for developing shared solutions"; reading: potential, not demonstrated; insight: early inclusion of residents is presented as a route to shared solutions rather than mere acceptance.
+    observation: Shared solutions are mapped to the existing concept social_acceptance only approximately.
+END ITEM

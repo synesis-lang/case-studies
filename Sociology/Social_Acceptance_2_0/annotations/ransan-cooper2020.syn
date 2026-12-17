@@ -1,0 +1,33 @@
+SOURCE @ransan-cooper2020
+    description: The study explores householders' emotional responses to a smart renewable battery storage system trialed on Bruny Island, using affordances theory to understand trade-offs in smart energy technology adoption.
+    epistemic_model: Relational-materialist affordances theory; Sociology of emotions and affect
+    method: Case study
+    technology: Smart renewable battery storage
+    location_type: Onshore
+    geographic_context: Bruny Island
+    stakeholders: Households
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @ransan-cooper2020
+    text: The institutional design of the technology delivery which involved minimal decision making power from householders had a significantly negative impact on the lived experiences of householders with the technology.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "minimal decision making power from householders had a significantly negative impact"; reading: asserted finding of negative effect; insight: limited householder agency in delivery design worsens how the technology is experienced.
+    observation: Lived experiences is mapped to the existing concept perception; top-down institutional design is mapped to top_down_decision_making.
+END ITEM
+
+ITEM @ransan-cooper2020
+    text: Our focus on affect also revealed the stress and frustration experienced by householders who could not understand and control the technology in the way desired and in line with islander attitudes of self-reliance and autonomy.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: householders unable to understand and control the technology
+    note: evidence: "could not understand and control the technology"; reading: inability to understand and control the technology is linked to stress and frustration; insight: lack of control clashes with local self-reliance values, producing negative emotional responses.
+    observation: Stress and frustration are mapped to perception, as no emotion concept exists.
+END ITEM

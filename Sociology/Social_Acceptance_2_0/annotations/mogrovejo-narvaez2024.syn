@@ -1,0 +1,45 @@
+SOURCE @mogrovejo-narvaez2024
+    description: The study identifies barriers to widespread adoption of photovoltaic microgeneration in buildings in Ecuador and proposes solutions to overcome them.
+    epistemic_model: Energy policy; Technology adoption
+    method: Systematic literature review; Survey; Multi-criteria analysis; Statistical analysis
+    technology: Photovoltaic microgeneration in buildings
+    location_type: Onshore
+    geographic_context: Ecuador
+    stakeholders: Experts
+    scale: Meso
+END SOURCE
+
+ITEM @mogrovejo-narvaez2024
+    text: The results highlight barriers such as the high initial cost, government-subsidized tariffs, bureaucratic processes and permits, ineffective regulations, limited awareness, lack of financing, distribution and operational network challenges, and insufficient government incentives.
+    zone: Result
+    chain: installation_cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "high initial cost"; reading: named as a barrier to adoption; insight: upfront cost is a leading barrier to PV microgeneration uptake.
+    chain: regulation -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "ineffective regulations"; reading: regulatory weakness is listed as a barrier; insight: regulatory ineffectiveness hinders adoption.
+    chain: public_awareness -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "limited awareness"; reading: lack of awareness listed as a barrier, coded via awareness's own relation; insight: awareness is a prerequisite for adoption.
+    chain: financing -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of financing"; reading: the deficit is noted, coded as financing's relation; insight: financing availability is needed for adoption.
+END ITEM
+
+ITEM @mogrovejo-narvaez2024
+    text: Additionally, the recommendations include the implementation of demonstration and outreach projects to showcase the feasibility and benefits of PV microgeneration, thus improving the social and technical acceptance of these systems.
+    zone: Conclusion
+    chain: public_education -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: demonstration and outreach projects
+    note: evidence: "thus improving the social and technical acceptance"; reading: a recommendation proposing an effect, not tested; insight: demonstrating feasibility is expected to raise acceptance.
+END ITEM

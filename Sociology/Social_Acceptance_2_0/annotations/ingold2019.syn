@@ -1,0 +1,48 @@
+SOURCE @ingold2019
+    description: The study examines what drives Swiss citizens to accept new policy instruments added to an existing instrument mix in the energy turnaround, combining sustainability transitions and social acceptance research.
+    epistemic_model: Sustainability transitions; Social acceptance research; Policy analysis
+    method: Survey; Regression analysis
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ingold2019
+    text: But what drives citizens to accept new instruments that will be added to a preexisting instrument mix?
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: new instruments added to a preexisting instrument mix
+    note: evidence: "what drives citizens to accept new instruments"; reading: question about drivers of acceptance, no answer proposed; insight: acceptance of policy instruments is framed as dependent on drivers within an existing instrument mix.
+    observation: The excerpt names no specific drivers; the generic concept personal_and_social_factors is used as a placeholder for the drivers examined.
+END ITEM
+
+ITEM @ingold2019
+    text: We conclude that it is mainly individual factors (values in favor of nuclear phasing out and climate mitigation) that positively impact the acceptance of instruments that promote the larger energy transitions through renewables.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: values in favor of nuclear phasing out and climate mitigation; setting: instruments promoting energy transitions through renewables
+    note: evidence: "individual factors (values in favor of nuclear phasing out and climate mitigation) that positively impact the acceptance"; reading: stated as a finding; insight: individual values matter more than context for accepting transition instruments.
+END ITEM
+
+ITEM @ingold2019
+    text: Additionally, the self-contribution of citizens (energy pro-sumers) seems to shape preferences more than current policies of their own jurisdiction.
+    zone: Result
+    chain: participation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: energy pro-sumers
+    note: evidence: "self-contribution of citizens (energy pro-sumers) seems to shape preferences more than current policies"; reading: hedged with 'seems', kept Affirmed as a finding; insight: citizens' own contribution shapes preferences more than local policy context.
+    chain: policy -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: current policies of own jurisdiction; weaker than self-contribution
+    note: evidence: "more than current policies of their own jurisdiction"; reading: jurisdictional policy has a comparatively weaker effect; insight: local policy context is less decisive for acceptance.
+    observation: Preferences for instruments are treated as acceptance.
+END ITEM

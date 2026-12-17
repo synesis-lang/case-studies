@@ -1,119 +1,353 @@
 ITEM @thompson1934
     passage: Jud 1:1
     topic: SANCTIFIED_ONES
+    position: 7
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:3
     topic: FAITH_DEFENDED
+    position: 5
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:4
     topic: RIGHTEOUS-WICKED
+    part: C THE UNGODLY
+    section: 1 The Punishment of
+    position: 59
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:5
     topic: FAITH-UNBELIEF
+    part: D UNBELIEF
+    section: 3 Warnings Concerning
+    position: 200
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:6
-    topic: ANGELS, DAY_OF_THE_LORD, DESTINY_OF_EVIL-SPIRITS, LIGHT-DARKNESS
+    topic: ANGELS
+    section: 5 Fallen Angels
+    position: 53
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:6
+    topic: DAY_OF_THE_LORD
+    section: 2 Called the Last, or Great Day
+    position: 14
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:6
+    topic: DESTINY_OF_EVIL-SPIRITS
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:6
+    topic: LIGHT-DARKNESS
+    part: J DARKNESS
+    section: 3 Figurative of Punishment
+    position: 103
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:7
     topic: CHASTITY-IMPURITY
+    part: B IMPURITY, sexual
+    section: 3 Lasciviousness
+    position: 32
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:8
     topic: NATION_THE
+    part: A CIVIC DUTIES
+    section: 2 To Honour Rulers
+    position: 18
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:8
+    topic: NATION_THE
+    part: K CRIMES AGAINST THE NATION
+    section: 2 Rebellion
+    position: 211
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:9
-    topic: ARCHANGEL, MICHAEL
+    topic: ARCHANGEL
+    position: 2
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:9
+    topic: MICHAEL
+    position: 4
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:10
     topic: MIND_CARNAL-SPIRITUAL
+    part: D GROSSNESS
+    position: 33
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:11
-    topic: CAIN, KORAH
+    topic: CAIN
+    section: 1 General References to
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:11
+    topic: KORAH
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:11
+    topic: WOES
+    position: 17
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:12
     topic: ROOTS_OF_EVIL
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:12
+    topic: TREES
+    section: 2 Evil, Sinners Compared to
+    position: 8
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:13
-    topic: FELLOWSHIP-ESTRANGEMENT, FUTURE_STATE_OF_THE_WICKED, RIGHTEOUS-WICKED, TITLES_AND_NAMES
+    topic: FELLOWSHIP-ESTRANGEMENT
+    part: D ESTRANGEMENT from God
+    section: 2 Wanderers, Examples of
+    position: 70
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:13
+    topic: FUTURE_STATE_OF_THE_WICKED
+    part: B WORDS OF THE APOSTLES concerning
+    position: 29
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:13
+    topic: RIGHTEOUS-WICKED
+    part: D THE WICKED
+    section: 1 Characteristics of
+    position: 87
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:13
+    topic: RIGHTEOUS-WICKED
+    part: D THE WICKED
+    section: 6 Fate of
+    position: 130
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:13
+    topic: TITLES_AND_NAMES
+    section: 9 OF THE WICKED
+    heading: Wandering Stars
+    position: 272
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:14
-    topic: ENOCH, FUTURE_THE, PROPHECY
+    topic: ENOCH
+    section: 1 General References to
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:14
+    topic: ENOCH
+    section: 2 "The man who walked with God"
+    heading: Witnessing for God
+    position: 8
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:14
+    topic: FUTURE_THE
+    part: A THE SECOND COMING of Christ
+    section: 4 Purpose of
+    position: 24
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:14
+    topic: FUTURE_THE
+    part: B THE LAST JUDGMENT
+    section: 1 General References to
+    position: 56
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:14
+    topic: PROPHECY
+    part: D PROPHESYING, examples of
+    position: 83
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:15
     topic: FUTURE_THE
+    part: A THE SECOND COMING of Christ
+    section: 4 Purpose of
+    position: 25
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:15
+    topic: FUTURE_THE
+    part: B THE LAST JUDGMENT
+    section: 1 General References to
+    position: 57
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:15
+    topic: WORKS_EVIL_CONDEMNED
+    position: 6
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:16
-    topic: CONTENT-DISCONTENT, JUSTICE-INJUSTICE
+    topic: CONTENT-DISCONTENT
+    part: C MURMURING
+    section: 2 Examples of
+    position: 27
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:16
+    topic: JUSTICE-INJUSTICE
+    part: E PARTIALITY
+    section: 1 Forbidden
+    position: 75
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:18
-    topic: MOCKING, PATHWAY_OF_SIN, RIGHTEOUSNESS-UNRIGHTEOUSNESS
+    topic: MOCKING
+    section: 1 General References to
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:18
+    topic: PATHWAY_OF_SIN
+    section: 2 Walking in
+    position: 15
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:18
+    topic: RIGHTEOUSNESS-UNRIGHTEOUSNESS
+    part: E UNGODLINESS, general references to
+    position: 55
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:21
-    topic: CONDUCT_CHRISTIAN, LIFE-DEATH, LOVE-HATRED
+    topic: CONDUCT_CHRISTIAN
+    section: 5 Keep Thyself, special exhortations to
+    position: 31
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:21
+    topic: LIFE-DEATH
+    part: I LIFE, ETERNAL
+    section: 1 General References to
+    position: 91
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:21
+    topic: LOVE-HATRED
+    part: C LOVE, SPIRITUAL
+    section: 5 To God Enjoined
+    position: 68
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:23
-    topic: BRANDS, BRANDS_FROM_THE_BURNING, GARMENT_OF_SIN
+    topic: BRANDS
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:23
+    topic: BRANDS_FROM_THE_BURNING
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:23
+    topic: GARMENT_OF_SIN
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Jud 1:23
+    topic: WORK_AND_WORKERS_RELIGIOUS
+    part: J SOUL-WINNERS, special references to the work done by
+    heading: Snatch Men as Brands from the Burning
+    position: 157
 END ITEM
 
 ITEM @thompson1934
     passage: Jud 1:24
-    topic: BENEDICTIONS, FAULTLESSNESS, PROVIDENCE_DIVINE, SHEPHERD_CHRIST_AS
+    topic: BENEDICTIONS
+    section: 1 Apostolic
+    position: 4
 END ITEM
 
 ITEM @thompson1934
-    passage: Jud 11
-    topic: WOES
+    passage: Jud 1:24
+    topic: FAULTLESSNESS
+    position: 4
 END ITEM
 
 ITEM @thompson1934
-    passage: Jud 12
-    topic: TREES
+    passage: Jud 1:24
+    topic: PROVIDENCE_DIVINE
+    part: B OVERSHADOWING PROVIDENCE
+    section: 2 Keeps the Saints
+    heading: The Almighty Guardian
+    position: 51
 END ITEM
 
 ITEM @thompson1934
-    passage: Jud 15
-    topic: WORKS_EVIL_CONDEMNED
+    passage: Jud 1:24
+    topic: SHEPHERD_CHRIST_AS
+    section: 2 As Guardian of the flock
+    position: 12
 END ITEM
 
 ITEM @thompson1934
-    passage: Jud 23
-    topic: WORK_AND_WORKERS_RELIGIOUS
-END ITEM
-
-ITEM @thompson1934
-    passage: Jud 24
+    passage: Jud 1:24
     topic: WEAKNESS-POWER
+    part: K POWER OF GOD
+    section: 3 Special References to Divine Ability
+    heading: to keep from falling
+    position: 114
 END ITEM

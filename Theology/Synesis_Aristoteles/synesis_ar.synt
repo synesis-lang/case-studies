@@ -1,0 +1,315 @@
+TEMPLATE synesis_ar
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    REQUIRED recorte ON DATASET "recorte.id"
+    REQUIRED referencia ON DATASET "texto.referencia"
+    REQUIRED texto_en ON DATASET "texto.en"
+    REQUIRED texto_gr ON DATASET "texto.gr"
+END SOURCE FIELDS
+
+FIELD recorte TYPE TEXT
+    SCOPE SOURCE
+    IDENTIFIES recorte
+    DESCRIPTION Identificador do recorte, igual ao nome do arquivo TOML e ao bibref
+END FIELD
+
+FIELD referencia TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Referência do recorte: obra, livro e capítulo, linhas de Bekker (ex.: EN VI.10, 1142b34-1143a18)
+END FIELD
+
+FIELD texto_en TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto do recorte na tradução inglesa padrão do leitor de Boyer, versão de referência de leitura
+END FIELD
+
+FIELD texto_gr TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto grego do recorte, com acentos, na edição crítica indicada no recorte
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED bekker
+    REQUIRED forma_gr
+    REQUIRED lema
+    REQUIRED termo_en
+    REQUIRED polaridade
+    REQUIRED trecho_en
+    REQUIRED trecho_gr
+    REQUIRED evidencia
+    REQUIRED chain
+    OPTIONAL nota
+END ITEM FIELDS
+
+# Ocorrência
+
+FIELD bekker TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Linha de Bekker da ocorrência (ex.: 1143a7)
+    GUIDELINES
+        Cada ITEM registra UMA relação de uma ocorrência: uma evidência e uma cadeia.
+        Uma ocorrência quase nunca tem uma relação só. Gere um ITEM para cada relação que o texto sustenta; o normal são de três a oito ITEMs por ocorrência.
+        Toda entrada de `ocorrencias` precisa ter ao menos um ITEM.
+        Os ITEMs da mesma ocorrência repetem `bekker`, `forma_gr`, `lema`, `termo_en` e `polaridade`.
+        Copie `bekker` da entrada correspondente de `ocorrencias`.
+        Exemplo completo, DA 432a7 ("no one can learn or understand anything in the absence of sense"), uma ocorrência e três ITEMs:
+        - syniemi -> ASSOCIA_SE_A -> manthano (μάθοι e ξυνείη coordenados por οὐδέ)
+        - syniemi -> IMPEDIDO_POR -> aisthanomai (sem perceber, μὴ αἰσθανόμενος, ninguém entende)
+        - syniemi -> PROCEDE_DE -> aisthanomai (διὰ τοῦτο: o entender tem condição prévia na percepção)
+        Errado: um único ITEM para a ocorrência de DA 432a7.
+    END GUIDELINES
+END FIELD
+
+FIELD forma_gr TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Forma grega exata da ocorrência no texto do recorte
+    GUIDELINES
+        Copie `forma_gr` da entrada de `ocorrencias`, letra por letra, com os acentos do texto.
+        Algumas obras usam a grafia ática antiga com ξυν- (ξυνιέναι, ἀξύνετοι); mantenha-a.
+        Correto: ξυνείη
+        Errado: συνείη
+        Errado: ξυνειη
+    END GUIDELINES
+END FIELD
+
+FIELD lema TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Lema da família synesis a que a ocorrência pertence
+    VALUES
+        synesis:  σύνεσις, substantivo
+        syniemi:  συνίημι, verbo
+        synetos:  συνετός, adjetivo
+        asynetos: ἀσύνετος, adjetivo privativo
+    END VALUES
+    GUIDELINES
+        Copie `lema` da entrada de `ocorrencias`. Ele foi determinado pela análise morfológica e, nas formas ambíguas, pela leitura do pesquisador.
+    END GUIDELINES
+END FIELD
+
+FIELD termo_en TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Palavra ou expressão da tradução inglesa que traduz a ocorrência
+    GUIDELINES
+        Copie de `texto.en` a menor expressão que traduz a forma grega, com a flexão do texto.
+        Quando a tradução usa mais de uma palavra para a forma grega, copie todas.
+        Quando o mesmo recorte traz a família synesis mais de uma vez, cada ITEM recebe a palavra da sua ocorrência.
+        Se a tradução não traduz a forma, escreva [sem correspondente] e explique em `nota`.
+        Correto: understand
+        Errado: understanding anything in the absence of sense
+        Correto: persons of understanding
+        Errado: Understanding (quando o texto traz "persons of understanding" para συνετούς)
+    END GUIDELINES
+END FIELD
+
+FIELD polaridade TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Modalidade gramatical da oração em que a ocorrência aparece
+    VALUES
+        afirmada:    a oração afirma que o entendimento ocorre, ocorrerá ou existe
+        negada:      a oração nega o entendimento ou o declara ausente
+        interrogada: pergunta aberta sobre o entendimento, sem resposta pressuposta
+        ordenada:    imperativo ou exortação a entender
+    END VALUES
+    GUIDELINES
+        Decida pela gramática da oração, não pela avaliação filosófica da passagem.
+        Negação explícita (οὐ, μή, οὐδέ, οὔτε) que recai sobre o entender: negada.
+        Uma definição negativa ("a σύνεσις não é ciência") nega o predicado, não o entendimento: a oração é afirmada, e a distinção fica na relação (OPOE_SE_A) e na evidência.
+        Pergunta retórica: classifique pela resposta que ela pressupõe; interrogada fica para a pergunta aberta.
+        Para asynetos o lema já carrega a falta de entendimento; a polaridade descreve a oração.
+        Correto: "no one can learn or understand anything in the absence of sense" (DA 432a8) -> negada
+        Correto: "Understanding is not the same thing as Prudence" (EN 1143a7) -> afirmada
+        Correto: "Let him understand" (MM 1208a26, συνιέτω) -> ordenada
+    END GUIDELINES
+END FIELD
+
+# Trecho
+
+FIELD trecho_en TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho da tradução inglesa que fundamenta a relação do ITEM
+    GUIDELINES
+        Copie de `texto.en`, letra por letra, o menor trecho que contém a tradução da ocorrência e a palavra ligada pela cadeia.
+        O trecho sempre contém a tradução da ocorrência do ITEM (`termo_en`), mesmo quando a palavra ligada está em outra oração.
+        Mantenha grafia e pontuação do texto; não corrija nem modernize.
+        Quando as duas palavras estão distantes, copie os dois segmentos separados por [...].
+        Quando o outro nó é [implícito], copie o segmento com a ocorrência e com a palavra que o exige.
+        Correto: no one can learn or understand anything in the absence of sense
+        Errado: "no one can learn or understand anything in the absence of sense"
+        Correto: Understanding is not however the same thing as Prudence [...] whereas Understanding merely makes judgements
+    END GUIDELINES
+END FIELD
+
+FIELD trecho_gr TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho grego correspondente ao trecho_en
+    GUIDELINES
+        Copie de `texto.gr`, letra por letra, o trecho grego que corresponde a `trecho_en`.
+        O trecho precisa conter `forma_gr` da ocorrência.
+        Mantenha acentos, espíritos e pontuação do texto; não os altere.
+        Use [...] nos mesmos pontos em que `trecho_en` usa.
+        Correto: οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη
+        Errado: ουτε μη αισθανομενος μηθεν ουθεν αν μαθοι ουδε ξυνειη
+        Correto: οὐκ ἔστι δὲ τὸ αὐτὸ σύνεσις καὶ φρόνησις [...] ἡ δὲ σύνεσις κριτικὴ μόνον
+        Correto (ITEM synesis -> APREENDE -> bouleuo, EN 1143a5): οὔτε γὰρ περὶ τῶν ἀεὶ ὄντων καὶ ἀκινήτων ἡ σύνεσίς ἐστιν [...] ἀλλὰ περὶ ὧν ἀπορήσειεν ἄν τις καὶ βουλεύσαιτο
+        Errado (mesmo ITEM; falta a forma σύνεσίς): ἀλλὰ περὶ ὧν ἀπορήσειεν ἄν τις καὶ βουλεύσαιτο
+    END GUIDELINES
+END FIELD
+
+# Relações
+
+FIELD evidencia TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Base textual da cadeia do ITEM: palavras, marcador gramatical e direção
+    GUIDELINES
+        A evidência justifica a única cadeia do ITEM.
+        Escreva a evidência em português. Cite cada palavra em português seguida da forma grega entre parênteses.
+        Nomeie o marcador gramatical que sustenta a relação: conjunção, caso, preposição, oração final, paralelismo, μέν/δέ, cópula.
+        Quando a ocorrência é negada, diga se a relação vale para a falta de entendimento.
+        Quando um nó não está escrito no recorte, comece com [implícito] e diga de onde ele vem: sujeito oculto ou referente de pronome.
+        O referente de um nó [implícito] precisa estar em `texto.gr`, em `texto.contexto_gr` ou ser exigido pela gramática.
+        Descreva o que o texto diz. Não use vocabulário bíblico ou teológico (graça, revelação, fé, Espírito, pecado, salvação, iluminação) nem de comentadores posteriores (faculdade, intelecto agente, cognição, epistemologia).
+        Correto: entender (ξυνείη) e aprender (μάθοι) coordenados por οὐδέ, sob a mesma negação
+        Correto: σύνεσις e φρόνησις em antítese por μέν/δέ: esta ordena (ἐπιτακτική), aquela só julga (κριτικὴ μόνον)
+        Errado: O sujeito de ξυνείη é [implícito] o homem (a marca precisa abrir a evidência)
+        Errado: a synesis é a faculdade cognitiva iluminada que julga
+    END GUIDELINES
+END FIELD
+
+FIELD chain TYPE CHAIN
+    SCOPE ITEM
+    ARITY >= 2
+    DESCRIPTION Relação construída pelo texto entre o termo da família synesis e uma palavra do recorte
+    RELATIONS
+        CONCEDE:      A dá, abre ou revela B, ou concede algo a B (agente favorável)
+        REMOVE:       A destrói, anula, oculta ou nega B, ou oculta algo de B (agente contrário)
+        EXERCE:       A possui ou exerce o entendimento B: sujeito do verbo ou genitivo de posse
+        APREENDE:     A (termo da família) tem B como objeto do entender
+        RESIDE_EM:    A tem B como sede, só órgão interior (καρδια, νους, διανοια), com ou sem εν ou dativo
+        QUALIFICA:    A qualifica B (adjetivo ou genitivo de qualidade, nunca o possuidor)
+        ASSOCIA_SE_A: A e B aparecem coordenados, em série ou em paralelismo
+        OPOE_SE_A:    A e B estão em antítese explícita
+        PROCEDE_DE:   A tem origem ou condição prévia em B
+        RESULTA_EM:   A produz B como fim ou consequência (ινα, εις, ωστε, του + infinitivo, ou sequência de ações dependentes ligadas por και)
+        IMPEDIDO_POR: A é bloqueado por B
+        MEIO_DE:      A é o instrumento ou a esfera de B
+    END RELATIONS
+    CONTEXT FROM DATASET "recorte", "texto", "ocorrencias"
+    GUIDELINES
+        Cada ITEM tem uma só cadeia, que liga o termo da família synesis do ITEM a uma palavra do recorte. O termo do ITEM aparece na cadeia.
+        Exaustividade: cada palavra do recorte que a gramática liga ao termo, direta ou indiretamente por uma só palavra intermediária, gera um ITEM.
+        Não ligue palavras que apenas aparecem no mesmo recorte, sem vínculo sintático.
+
+        NÓS
+        Os nós são lemas gregos transliterados de palavras de `texto.gr`: substantivos, verbos, adjetivos e nomes próprios.
+        Artigos, preposições, conjunções, partículas, negações e quantificadores (πᾶς, ὅλος) não são nós; cite-os na evidência.
+        Verbos de dar, abrir, revelar, ocultar ou destruir viram a relação (CONCEDE, REMOVE), não nós.
+        Pronome: o nó é o referente nomeado, marcado [implícito] na evidência; o pronome nunca é nó.
+        Toda cadeia liga duas palavras diferentes.
+        Palavras que estão só em `texto.contexto_gr` servem para identificar referentes; não viram nós, exceto como [implícito].
+        Correto: synesis -> OPOE_SE_A -> phronesis
+        Errado: synesis -> ASSOCIA_SE_A -> kai
+        Errado: synesis -> QUALIFICA -> faculdade
+        Errado: Understanding -> OPOE_SE_A -> Prudence
+        Errado: autos -> EXERCE -> syniemi
+        Errado: syniemi -> EXERCE -> syniemi
+
+        DEFINIÇÕES
+        O texto aristotélico define e distingue. A cópula (ἐστί) não é nó; classifique o predicado:
+        Predicado adjetivo ("a σύνεσις é só judicativa", κριτικὴ μόνον): kritikos -> QUALIFICA -> synesis.
+        Identidade negada em contraste explícito (οὐκ ἔστι τὸ αὐτό, μέν/δέ, οὔτε... οὔτε): synesis -> OPOE_SE_A -> phronesis.
+        Mesmo domínio ou equiparação ("trata das mesmas coisas que a φρόνησις", "ταὐτὸ σύνεσις καὶ εὐσυνεσία"): synesis -> ASSOCIA_SE_A -> phronesis.
+        Domínio do entender (περί + genitivo ou acusativo: "sobre aquilo de que se pode duvidar"): synesis -> APREENDE -> aporeo.
+        Correto (EN 1143a6, "περὶ τὰ αὐτὰ μὲν τῇ φρονήσει ἐστίν"): synesis -> ASSOCIA_SE_A -> phronesis
+        Correto (EN 1143a7, "οὐκ ἔστι δὲ τὸ αὐτὸ σύνεσις καὶ φρόνησις"): synesis -> OPOE_SE_A -> phronesis
+        Correto (EN 1143a10, "ἡ δὲ σύνεσις κριτικὴ μόνον"): kritikos -> QUALIFICA -> synesis
+
+        Ações em sequência ligadas por καί, em que cada uma depende da anterior, formam cadeia RESULTA_EM.
+        Termos paralelos ou em série, sem dependência entre si, são ASSOCIA_SE_A.
+        Correto (DA 432a8, "οὐθὲν ἂν μάθοι οὐδὲ ξυνείη"): syniemi -> ASSOCIA_SE_A -> manthano
+
+        FORMA DO NÓ
+        Lema em forma de dicionário, transliterado em minúsculas, sem acentos, sem espaços.
+        η -> e, ω -> o, υ -> y (mas αυ -> au, ευ -> eu, ου -> ou), θ -> th, φ -> ph, χ -> ch, ψ -> ps, ξ -> x, γγ -> ng, espírito áspero -> h.
+        A grafia ática antiga ξυν- volta a συν- no lema: ξυνίημι -> syniemi.
+        Correto: phronesis, episteme, doxa, nous, psyche, aisthesis, manthano, krino, bouleuo, euboulia, eusynetos, hypolepsis
+        Errado: φρόνησις
+        Errado: phroneseos
+        Errado: prudencia
+        Errado: Phronesis
+
+        DIREÇÃO
+        Leia `A -> RELAÇÃO -> B` segundo a definição da relação. Em ASSOCIA_SE_A e OPOE_SE_A, o termo da família vem primeiro.
+        Prefira cadeias de dois nós. Use três nós só quando o próprio texto encadeia.
+        Correto: syniemi -> PROCEDE_DE -> aisthanomai
+        Correto: anthropos -> EXERCE -> synesis
+        Errado: aisthanomai -> PROCEDE_DE -> syniemi
+
+        NEGAÇÃO
+        A negação não muda a relação; ela fica em `polaridade` e é explicada na evidência.
+        Correto (DA 432a8, negada): syniemi -> IMPEDIDO_POR -> aisthanomai
+    END GUIDELINES
+END FIELD
+
+FIELD nota TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Observação textual: tradução sem correspondente, ambiguidade de referente, divergência entre inglês e grego
+    GUIDELINES
+        Use apenas para fatos do texto que as cadeias não registram.
+        Correto: a tradução verte συνετοὺς por uma perífrase ("persons of understanding")
+        Errado: resumo filosófico da passagem
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    REQUIRED lema_gr
+    REQUIRED glosa_en
+    REQUIRED definicao
+END ONTOLOGY FIELDS
+
+FIELD lema_gr TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Lema em grego, forma de dicionário com acentos
+    GUIDELINES
+        Correto: φρόνησις
+        Errado: φρονήσει
+    END GUIDELINES
+END FIELD
+
+FIELD glosa_en TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Palavras da tradução inglesa que traduzem o lema nos recortes, separadas por vírgula
+    GUIDELINES
+        Liste só traduções que aparecem nos recortes anotados, na forma de dicionário.
+        Correto: prudence
+        Correto: understanding, intelligence
+    END GUIDELINES
+END FIELD
+
+FIELD definicao TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Definição construída apenas a partir das ocorrências do corpus, em português
+    GUIDELINES
+        Escreva em português.
+        Defina o lema pelo que os recortes dizem dele: quem o exerce, o que apreende, onde reside, a que se associa, a que se opõe, de que procede, o que produz, o que o impede.
+        Baseie-se nas relações observadas e nos exemplos; cada afirmação precisa corresponder a uma relação observada.
+        Não escreva referências: o projeto acrescenta a lista exata das passagens depois da definição.
+        Não use léxicos (LSJ, Bonitz), a Bíblia, a teologia, os comentadores (Alexandre, Tomás de Aquino) nem a filosofia posterior.
+        Não use vocabulário de fora do corpus (faculdade, cognição, intelecto agente, epistemologia, graça, revelação).
+        Se uma única relação foi observada, a definição é uma frase curta que a descreve.
+        Correto: Prudência; trata das mesmas coisas que o entendimento, mas ordena, enquanto o entendimento só julga.
+        Errado: Prudência; virtude intelectual da razão prática, segundo a tradição tomista.
+        Errado: Prudência; ordena (EN 1143a8).
+    END GUIDELINES
+END FIELD

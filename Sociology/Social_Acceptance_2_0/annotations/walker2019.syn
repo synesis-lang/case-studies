@@ -1,0 +1,32 @@
+SOURCE @walker2019
+    description: Analyses how Canadian mainstream and Indigenous media outlets write about Indigenous Peoples and renewable energy, and how this shapes public perception.
+    epistemic_model: Energy justice; Indigenous knowledge frameworks (Etuaptmumk/Two-Eyed Seeing); Media studies
+    method: Content analysis; Critical discourse analysis
+    technology: Renewable energy; Large-scale hydro; Solar; Wind
+    location_type: Not_specified
+    geographic_context: Canada
+    stakeholders: Indigenous Peoples; Media outlets
+    scale: Meso
+    period: 2008-2017
+END SOURCE
+
+ITEM @walker2019
+    text: Findings indicate that stories of Indigenous opposition to large scale hydro development dominate our sample - articles of protest, lawsuits, and threats to nation-to-nation-building that are more commonly seen in extractive industries.
+    zone: Result
+    chain: deployment -> CONTESTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: large scale hydro development; Indigenous communities
+    note: evidence: "stories of Indigenous opposition to large scale hydro development dominate our sample"; reading: opposition by an actor, so CONTESTED-BY; insight: media coverage of large hydro is dominated by Indigenous opposition, resembling extractive-industry conflicts.
+    observation: Residents here refers to Indigenous Peoples as the opposing actor.
+END ITEM
+
+ITEM @walker2019
+    text: Stories covering other technologies (e.g. solar, wind) showcase excitement, positive socio-economic benefit, and opportunities for reconciliation.
+    zone: Result
+    chain: deployment -> INFLUENCES -> economic_advantage
+    status: Affirmed
+    sign: Positive
+    condition: setting: solar and wind coverage in media
+    note: evidence: "showcase excitement, positive socio-economic benefit"; reading: media portray these technologies as bringing benefit; insight: coverage of solar and wind frames renewables as beneficial, contrasting with hydro conflict.
+END ITEM

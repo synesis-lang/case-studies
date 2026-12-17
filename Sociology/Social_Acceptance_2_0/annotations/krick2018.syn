@@ -1,0 +1,42 @@
+SOURCE @krick2018
+    description: The study examines the German Federal Government's consensus management strategy for securing public support for the Energiewende and why a strong social mandate is needed.
+    epistemic_model: Political science; Energy policy studies
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @krick2018
+    text: This study deals with the German Federal Government's approach of ensuring public support for its `Energiewende', the swift and complete transition to an energy system based on renewable sources.
+    zone: Object
+    chain: government_role -> ENABLES -> public_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "approach of ensuring public support"; reading: the government's approach is framed as a means of securing public support, so it is coded as ENABLES; insight: public support for the energy transition is treated as something the state must actively produce.
+END ITEM
+
+ITEM @krick2018
+    text: The study then traces the need for a strong social mandate of the energy transition back to the scope of the regulatory challenge and the recently growing conflicts around implementation, to institutional constraints of a consensus democracy and to the narrative of `Energiewende' as the `grand national task'.
+    zone: Result
+    chain: conflict -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "growing conflicts around implementation"; reading: conflicts are traced as a reason why a strong social mandate is needed; insight: growing implementation conflict raises the need for public support.
+    chain: institutional_barrier -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "institutional constraints of a consensus democracy"; reading: institutional constraints are traced as a reason why a social mandate is needed; insight: consensus-democratic institutions make public backing necessary.
+    chain: socio-technical_narrative -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "narrative of `Energiewende' as the `grand national task'"; reading: the narrative is traced as a reason for the need for a social mandate; insight: the grand national task framing makes public mandate a necessity.
+    observation: The excerpt traces the need for a social mandate to several factors; each is coded as a driver of that need, with public_support as proxy for social mandate.
+END ITEM

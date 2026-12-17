@@ -1,0 +1,53 @@
+SOURCE @bidwell2023
+    description: Tracks tourists' acceptance of a nearshore offshore wind project on Block Island over time, before, during and after construction, and examines what explains it.
+    epistemic_model: Values-Beliefs-Norms theory; Environmental psychology
+    method: Survey; Regression analysis; Path analysis
+    technology: Nearshore offshore wind
+    location_type: Offshore
+    geographic_context: Block Island
+    stakeholders: Tourists; Seasonal residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2023
+    text: Decision makers frequently voice concerns regarding potential impacts of offshore wind development to coastal tourism; yet, little research has tracked tourists' attitudes towards an offshore wind project over time.
+    zone: Gap
+    chain: deployment -> INFLUENCES -> tourism
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "concerns regarding potential impacts of offshore wind development to coastal tourism"; reading: concern voiced about a potential effect, so hypothetical and unsigned; insight: tourism impact fears persist although tourists' attitudes over time are little studied.
+    observation: Concerns are attributed to decision makers.
+END ITEM
+
+ITEM @bidwell2023
+    text: A novel two-item measure reveals increased levels of acceptance over time and positive correlations between acceptance and having seen construction activities or the completed project.
+    zone: Result
+    chain: plant_construction -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: tourists who saw construction activities or the completed project
+    note: evidence: "positive correlations between acceptance and having seen construction activities or the completed project"; reading: correlation, not causal wording; insight: direct exposure to the project goes with higher acceptance rather than lower.
+END ITEM
+
+ITEM @bidwell2023
+    text: Regression and path analyses are consistent with values-beliefsnorms (VBN) theory, with underlying values (particularly altruism) and beliefs about the ocean and effects of the wind energy development explaining a substantial share of tourists' acceptance of the project.
+    zone: Result
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: values, particularly altruism; beliefs about the ocean and effects of the development
+    note: evidence: "explaining a substantial share of tourists' acceptance of the project"; reading: values and beliefs explain acceptance, consistent with VBN; insight: acceptance rests on deeper values and beliefs rather than narrow preferences.
+    observation: Values and beliefs are summarized here as the concept attitude.
+END ITEM
+
+ITEM @bidwell2023
+    text: These findings suggest that rather than following narrow desires for an uninterrupted seascape, tourists' responses to offshore wind energy developments are influenced by deeper beliefs and guiding principles.
+    zone: Conclusion
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influenced by deeper beliefs and guiding principles"; reading: hedged interpretation of findings, so affirmed; insight: acceptance is driven by deeper beliefs, not only by seascape preservation.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @alghool2024
+    description: The study investigates the potential of two previously unexplored solar cooling systems for district cooling using economic and environmental criteria, with the aim of supporting sustainable energy transition and social acceptance.
+    epistemic_model: Operations research; Multi-criteria decision analysis
+    method: Modelling; TOPSIS; Case study
+    technology: Solar thermal and electrical cooling system; Hybrid solar cooling system; District cooling
+    location_type: Onshore
+    geographic_context: Qatar
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @alghool2024
+    text: The proposed framework allows decision makers to assess the potential of these systems using three criteria; namely, cost, carbon dioxide emissions, and noise levels, which are crucial for ensuring the social acceptance of district cooling technologies worldwide.
+    zone: Conclusion
+    chain: cost -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for ensuring the social acceptance of district cooling technologies"; reading: criteria described as crucial, so prerequisite wording (ENABLES); asserted by authors, not tested; insight: acceptance of cooling technologies is framed as dependent on economic and environmental performance including noise.
+    chain: carbon_emissions -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for ensuring the social acceptance of district cooling technologies"; reading: criteria described as crucial, so prerequisite wording (ENABLES); asserted by authors, not tested; insight: acceptance of cooling technologies is framed as dependent on economic and environmental performance including noise.
+    chain: noise -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for ensuring the social acceptance of district cooling technologies"; reading: criteria described as crucial, so prerequisite wording (ENABLES); asserted by authors, not tested; insight: acceptance of cooling technologies is framed as dependent on economic and environmental performance including noise.
+    observation: Three criteria are listed in parallel and assumed jointly crucial; chain compresses them into one bundle.
+END ITEM

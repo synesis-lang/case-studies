@@ -1,0 +1,32 @@
+SOURCE @schupp2021
+    description: The study dissects the discourse on multi-use of offshore wind farms and mariculture using a stakeholder-knowledge-based SWOT analysis to derive recommendations.
+    epistemic_model: Socio-technical transitions; Marine spatial planning
+    method: SWOT analysis
+    technology: Offshore wind farms; Mariculture
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @schupp2021
+    text: Multi-use (MU) of ocean space, meaning the use of the same space by multiple resource users, has emerged as one strategy to address spatial conflicts resulting from an increasing use density.
+    zone: Background
+    chain: deployment -> CONSTRAINS -> conflict
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "strategy to address spatial conflicts"; reading: multi-use is presented as a way to reduce conflicts; insight: spatial conflicts from use density motivate multi-use; no acceptance finding. Concept 'deployment' stands in for multi-use.
+    observation: Multi-use is mapped to the existing concept deployment.
+END ITEM
+
+ITEM @schupp2021
+    text: The past and current public discourse has created a situation where technological readiness has outpaced societal readiness and the discussion is often complicated by the diversity of backgrounds and perceptions of the participants of this discourse.
+    zone: Background
+    chain: perception -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "complicated by the diversity of backgrounds and perceptions"; reading: diverse perceptions complicate discourse, an indirect link to societal readiness; insight: societal readiness lags technology because stakeholder perceptions diverge.
+END ITEM

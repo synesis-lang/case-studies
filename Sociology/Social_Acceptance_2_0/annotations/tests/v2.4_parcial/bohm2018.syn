@@ -1,0 +1,52 @@
+SOURCE @bohm2018
+    description: The paper explores public perception of energy transition pathways (behaviors, political strategies and technologies for a low-carbon society) through free associations and their affective meanings.
+    epistemic_model: Not specified
+    method: Affective image analysis; Free association task; Content analysis
+    technology: Energy transition pathways; Nuclear power; Carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Norway; Germany
+    studied_population: Students
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bohm2018
+    text: This paper explores the public perception of energy transition pathways, that is, individual behaviors, political strategies, and technologies that aim to foster a shift toward a low-carbon and sustainable society.
+    zone: Aim
+END ITEM
+
+ITEM @bohm2018
+    text: We employed affective image analysis, a structured method based on free associations to explore positive and negative connotations and affective meanings.
+    zone: Method
+END ITEM
+
+ITEM @bohm2018
+    text: Data were collected among university students in Norway (n = 106) and Germany (n = 125).
+    zone: Method
+END ITEM
+
+ITEM @bohm2018
+    text: Results for the two samples are remarkably similar.
+    zone: Result
+END ITEM
+
+ITEM @bohm2018
+    text: Individual behaviors (e.g., walking) elicited thoughts about consequences and requirements, but also about the prevalence of such behaviors.
+    zone: Result
+END ITEM
+
+ITEM @bohm2018
+    text: Associations in response to technologies (e.g., carbon capture and storage) mainly referred to some descriptive aspect of the technology.
+    zone: Result
+END ITEM
+
+ITEM @bohm2018
+    text: Evaluations of the free responses were predominantly positive, but some components also elicited negative associations, especially nuclear power.
+    zone: Result
+    observation: Valence of associations is the outcome; the finding is descriptive, so no relation between concepts is coded.
+END ITEM
+
+ITEM @bohm2018
+    text: The free associations that people generate suggest that they have vague and unspecific knowledge about energy transition pathways, that they process them in an automatic and intuitive rather than deliberative manner, and that they have clear affective evaluations of the presented components.
+    zone: Conclusion
+END ITEM

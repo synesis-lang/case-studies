@@ -1,0 +1,41 @@
+SOURCE @westerlund2020
+    description: Examines types of social acceptance of wind energy among residents of Helsinki, whether acceptance correlates with demographics, and what drives acceptance of wind farms in the urban landscape.
+    epistemic_model: Social acceptance of renewable energy; Environmental sociology
+    method: Survey
+    technology: Wind energy; Offshore wind
+    location_type: Offshore
+    geographic_context: Helsinki
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @westerlund2020
+    text: Although wind energy has high potential as a sustainable energy source to fight climate change, and the post COVID-19 world may require accelerated transition to renewable energy systems, many wind energy projects nevertheless face community resistance.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "many wind energy projects nevertheless face community resistance"; reading: resistance is an actor opposing projects; insight: high sustainability potential does not prevent local opposition to wind projects.
+END ITEM
+
+ITEM @westerlund2020
+    text: Further, three factors matter for social acceptance in urban landscapes: 1) distance, as residents prefer offshore wind farms to be farther away from the city's inhabitants, 2) gender, as women are more accepting of wind energy compared with men, and outright opponents of wind energy are more likely men, and 3) participation, as residents wish to participate in decision-making processes regarding wind farms, but lack interest in having ownership of and responsibility for wind energy projects.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: offshore wind farms
+    note: evidence: "residents prefer offshore wind farms to be farther away"; reading: distance matters for acceptance; insight: acceptance of offshore wind depends on keeping it away from inhabitants.
+    chain: gender -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: women more accepting than men
+    note: evidence: "women are more accepting of wind energy compared with men"; reading: gender differentiates acceptance; insight: acceptance is gendered, with outright opposition more common among men.
+    chain: participation -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "residents wish to participate in decision-making"; reading: participation named as a factor; insight: residents want a say in decisions but not ownership or responsibility.
+END ITEM

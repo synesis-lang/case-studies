@@ -1,0 +1,38 @@
+SOURCE @apr46a37
+END SOURCE
+
+ITEM @apr46a37
+    bekker: 46a38
+    forma_gr: ξυνίεσαν
+    lema: syniemi
+    termo_en: did not understand
+    polaridade: negada
+    trecho_en: they did not understand what it is possible to prove syllogistically by division
+    trecho_gr: οὔτε ὅ τι ἐνδέχεται συλλογίσασθαι διαιρουμένοις ξυνίεσαν
+    evidencia: entender (ξυνίεσαν) tem como objeto o que é possível provar silogisticamente (ὅ τι ἐνδέχεται συλλογίσασθαι), introduzido por ὅ τι
+    chain: syniemi -> APREENDE -> syllogizomai
+END ITEM
+
+ITEM @apr46a37
+    bekker: 46a38
+    forma_gr: ξυνίεσαν
+    lema: syniemi
+    termo_en: did not understand
+    polaridade: negada
+    trecho_en: Consequently they did not understand what it is possible to prove syllogistically by division [...] nor did they understand that it was possible to prove syllogistically in the manner we have described
+    trecho_gr: ὥστ' οὔτε ὅ τι ἐνδέχεται συλλογίσασθαι διαιρουμένοις ξυνίεσαν [...] οὔτε ὅτι οὕτως ἐνεδέχετο ὥσπερ εἰρήκαμεν
+    evidencia: entender (ξυνίεσαν) tem como objeto que era possível provar silogisticamente (ὅτι οὕτως ἐνεδέχετο), introduzido por ὅτι
+    chain: syniemi -> APREENDE -> syllogizomai
+END ITEM
+
+ITEM @apr46a37
+    bekker: 46a38
+    forma_gr: ξυνίεσαν
+    lema: syniemi
+    termo_en: did not understand
+    polaridade: negada
+    trecho_en: they did not understand what it is possible to prove syllogistically by division
+    trecho_gr: οὔτε ὅ τι ἐνδέχεται συλλογίσασθαι διαιρουμένοις ξυνίεσαν
+    evidencia: entender (ξυνίεσαν) e dividir (διαιρουμένοις) ligados pelo particípio dativo διαιρουμένοις, que indica o método pelo qual se tenta provar
+    chain: syniemi -> ASSOCIA_SE_A -> diaireo
+END ITEM

@@ -1,0 +1,77 @@
+SOURCE @alghool2024
+    description: The study investigates the potential of two previously unexplored solar cooling systems for district cooling, evaluated on cost, carbon dioxide emissions and noise criteria.
+    epistemic_model: Not specified
+    method: Mixed-Integer Linear Programming; TOPSIS; Case study
+    technology: Solar thermal and electrical cooling system; Hybrid solar cooling system; District cooling
+    location_type: Not_specified
+    geographic_context: Qatar
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @alghool2024
+    text: In the current context of global warming, where district cooling systems are increasingly burdening power grids worldwide, it is important to design and operate alternative systems that are not only environmentally friendly, but also cost effective for sustainable energy transition.
+    zone: Background
+END ITEM
+
+ITEM @alghool2024
+    text: This paper investigates the potential of two, previously unexplored, solar cooling systems while considering economic and environmental criteria: a Solar Thermal and Electrical Cooling System (STECS) that relies solely on solar energy, offering a significant environmental advantage, and a Hybrid Solar Cooling System (HSCS) that combines a compression chiller and an absorption chiller for improved efficiency.
+    zone: Aim
+END ITEM
+
+ITEM @alghool2024
+    text: First, novel Mixed -Integer Linear Programming models are proposed to aid in generating cost-effective designs and operations for each of STECS and HSCS. Second, the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) is adapted to evaluate both systems and benchmark them against conventional cooling systems previously studied in the literature.
+    zone: Method
+END ITEM
+
+ITEM @alghool2024
+    text: The proposed framework allows decision makers to assess the potential of these systems using three criteria; namely, cost, carbon dioxide emissions, and noise levels, which are crucial for ensuring the social acceptance of district cooling technologies worldwide.
+    zone: Conclusion
+    chain: cost -> ENABLES -> social_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "which are crucial for ensuring the social acceptance of district cooling technologies"; reading: cost, emissions and noise are claimed as crucial criteria for acceptance, read as prerequisites; not empirically tested.
+    chain: carbon_dioxide_emissions -> ENABLES -> social_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "which are crucial for ensuring the social acceptance of district cooling technologies"; reading: cost, emissions and noise are claimed as crucial criteria for acceptance, read as prerequisites; not empirically tested.
+    chain: noise -> ENABLES -> social_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "which are crucial for ensuring the social acceptance of district cooling technologies"; reading: cost, emissions and noise are claimed as crucial criteria for acceptance, read as prerequisites; not empirically tested.
+    observation: Three independent criteria are listed; coded as a single path for brevity, they should be read as three parallel factors for acceptance.
+END ITEM
+
+ITEM @alghool2024
+    text: A computational study is presented to show the practical relevance of the proposed framework using realdemand data obtained from an educational district in the State of Qatar.
+    zone: Method
+END ITEM
+
+ITEM @alghool2024
+    text: Results show that the integration of solar energy into conventional cooling systems has the potential to significantly reduce the annual total net cost by 61%, CO2 emissions by 60%, and noise levels by 53%, on average.
+    zone: Result
+    chain: solar_energy_integration -> CONSTRAINS -> cost
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: carbon_dioxide_emissions, noise
+    note: evidence: "reduce the annual total net cost by 61%"; reading: solar integration reduces cost, so CONSTRAINS.
+    chain: solar_energy_integration -> CONSTRAINS -> carbon_dioxide_emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: cost, noise
+    note: evidence: "CO2 emissions by 60%"; reading: solar integration reduces emissions.
+    chain: solar_energy_integration -> CONSTRAINS -> noise
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: cost, carbon_dioxide_emissions
+    note: evidence: "noise levels by 53%"; reading: solar integration reduces noise.
+END ITEM
+
+ITEM @alghool2024
+    text: Additionally, the benchmark results demonstrate that the zero -carbon dioxide emissions solar cooling system achieves the highest overall performance score when all criteria are considered together.
+    zone: Result
+END ITEM

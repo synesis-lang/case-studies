@@ -1,0 +1,87 @@
+SOURCE @cheng2024
+    description: The study assesses whether Norway can become an important hydrogen exporter to the EU by 2030, examining the techno-economic viability, spatial and socio-economic considerations of blue and green hydrogen export as ammonia under three scenarios.
+    epistemic_model: Not specified
+    method: Modelling; Scenario analysis
+    technology: Blue hydrogen; Green hydrogen; Ammonia; Carbon capture and storage; Offshore wind
+    location_type: Mixed
+    geographic_context: Norway; European Union
+    studied_population: Not specified
+    scale: Macro
+    period: 2030
+END SOURCE
+
+ITEM @cheng2024
+    text: Can Norway be an important hydrogen exporter to the European Union (EU) by 2030?
+    zone: Aim
+END ITEM
+
+ITEM @cheng2024
+    text: We explore three scenarios in which Norway's hydrogen export market may develop: A Business-as-usual, B Moderate Onshore, C Accelerated Offshore.
+    zone: Method
+END ITEM
+
+ITEM @cheng2024
+    text: Applying a sector-coupled energy system model, we examine the techno-economic viability, spatial and socio-economic considerations for blue and green hydrogen export in the form of ammonia by ship.
+    zone: Method
+END ITEM
+
+ITEM @cheng2024
+    text: While Norway may be cost-competitive in blue hydrogen exports to the EU, its sustainability is limited by the reliance on natural gas and the nascent infrastructure for carbon transport and storage.
+    zone: Result
+    chain: fossil_fuel_dependence -> CONSTRAINS -> sustainable_energy_systems
+    status: Affirmed
+    sign: Not_applicable
+    condition: blue hydrogen exports
+    note: evidence: "its sustainability is limited by the reliance on natural gas"; reading: reliance on natural gas restricts sustainability of blue hydrogen export, so CONSTRAINS.
+    chain: technological_immaturity -> CONSTRAINS -> sustainable_energy_systems
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: fossil_fuel_dependence; subgroup: carbon transport and storage infrastructure
+    note: evidence: "the nascent infrastructure for carbon transport and storage"; reading: nascent CTS infrastructure is a limiter of sustainability alongside natural gas reliance.
+END ITEM
+
+ITEM @cheng2024
+    text: For green hydrogen exports, Norway may leverage its strong relations with the EU, but is less cost-competitive than countries like Chile and Morocco, which benefit from cheaper solar power.
+    zone: Result
+END ITEM
+
+ITEM @cheng2024
+    text: For all scenarios, significant land use is needed to generate enough renewable energy.
+    zone: Result
+END ITEM
+
+ITEM @cheng2024
+    text: Developing a green hydrogen-based export market requires policy support and strategic investments in technology, infrastructure and stakeholder engagement, ensuring a more equitable distribution of renewable installations across Norway and national security in the north.
+    zone: Conclusion
+    chain: policy -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: green hydrogen export market
+    note: evidence: "requires policy support"; reading: policy support is stated as a prerequisite for developing the export market (requirement/prescription).
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: policy; scope: technology, infrastructure
+    note: evidence: "strategic investments in technology, infrastructure"; reading: investment is a stated requirement for deployment.
+    chain: engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: policy, investment; subgroup: stakeholders
+    note: evidence: "stakeholder engagement"; reading: stakeholder engagement listed as a requirement for developing the export market.
+END ITEM
+
+ITEM @cheng2024
+    text: Using carbon capture and storage technologies and offshore wind to decarbonise the offshore platforms is a win-win solution that would leave more electricity for developing new industries and demonstrate the economic viability of these technologies.
+    zone: Conclusion
+END ITEM
+
+ITEM @cheng2024
+    text: Finally, for Norway to become a key hydrogen exporter to the EU will require a balanced approach that emphasises public acceptance and careful land use management to avoid costly consequences.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: land use management
+    note: evidence: "will require a balanced approach that emphasises public acceptance"; reading: public acceptance stated as a requirement for Norway to become a key hydrogen exporter, a prescription.
+    observation: Careful land use management is also named as part of the balanced approach but is not an ontology concept.
+END ITEM

@@ -1,0 +1,27 @@
+SOURCE @francois2024
+    description: The study compares electric and hydrogen coaches as diesel alternatives for public transport on Reunion Island using technical, economic and environmental criteria.
+    epistemic_model: Techno-economic assessment; Life cycle assessment
+    method: Case study; Modelling
+    technology: Electric coaches; Hydrogen coaches
+    location_type: Onshore
+    geographic_context: Reunion Island
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @francois2024
+    text: If the technical feasibility concludes that it is impossible to use a fleet entirely composed of electric vehicles, a fleet composed only of hydrogen vehicles would involve high TCO and GWP.
+    zone: Result
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: fleet entirely composed of electric vehicles
+    note: evidence: "impossible to use a fleet entirely composed of electric vehicles"; reading: technical feasibility limits full electric fleet deployment; insight: technical limits prevent a fully electric fleet, so a single-technology solution is not viable.
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: fleet composed only of hydrogen vehicles
+    note: evidence: "would involve high TCO and GWP"; reading: high cost and environmental impact of hydrogen-only fleet restrict its viability, hedged by 'would'; insight: hydrogen-only fleets trade feasibility for high cost and emissions burden.
+    observation: TCO is total cost of ownership; GWP is global warming potential, here treated as cost and environmental impact.
+END ITEM

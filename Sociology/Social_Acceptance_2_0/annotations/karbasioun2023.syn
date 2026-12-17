@@ -1,0 +1,32 @@
+SOURCE @karbasioun2023
+    description: The study proposes a System Dynamics and Multi-Criteria Decision-Analysis framework to model power-sector energy transition in fossil-fuel-rich countries and compare renewable development against efficiency improvement of current technology, applied to Iran.
+    epistemic_model: Energy systems modelling; Energy policy analysis
+    method: System Dynamics; Multi-Criteria Decision-Analysis; Case study; Modelling
+    technology: Renewable energy systems; Combined cycle systems; Water-efficient renewable technologies
+    location_type: Not_specified
+    geographic_context: Iran
+    stakeholders: Not specified
+    scale: Meso
+    period: 2016-2040
+END SOURCE
+
+ITEM @karbasioun2023
+    text: As governments play a crucial role in determining energy and environmental policy, developing practical policymaking tools encourages them to stimulate the adoption of renewable energy technology.
+    zone: Background
+    chain: policy -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "developing practical policymaking tools encourages them to stimulate the adoption of renewable energy technology"; reading: policy tools are said to encourage governments to stimulate adoption, so a positive influence; insight: policy tooling is framed as a lever for renewable technology adoption.
+END ITEM
+
+ITEM @karbasioun2023
+    text: Taking into account the water shortage in Iran, the second crucial stage is the implementation of water-efficient renewable technologies.
+    zone: Conclusion
+    chain: technology_performance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: water-scarce context
+    note: evidence: "taking into account the water shortage in Iran, the second crucial stage is the implementation of water-efficient renewable technologies"; reading: prescriptive requirement, so Hypothetical; insight: water scarcity makes water efficiency a prerequisite for renewable deployment.
+    observation: Water efficiency is mapped to technology_performance, the closest existing concept.
+END ITEM

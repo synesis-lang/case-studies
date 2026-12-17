@@ -1,0 +1,37 @@
+SOURCE @karakosta2013a
+    description: The study provides a point-to-point comparison of five renewable energy technologies and two advanced nuclear technologies regarding characteristics, sustainability factors and deployment drivers and barriers.
+    epistemic_model: Sustainable development; Energy technology assessment
+    method: Literature review
+    technology: Biomass gasification; Molten carbonate fuel cells; Solar PV; Solar thermal; Offshore wind; European Pressurized Reactor; European Fast Reactor
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @karakosta2013a
+    text: The RES produce no significant waste and are generally favored by policy incentives, but some of them are plagued by high production costs and low efficiency.
+    zone: Result
+    chain: deployment -> SUPPORTED-BY -> policy
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: renewable energy sources
+    note: evidence: "generally favored by policy incentives"; reading: policy incentives back RES deployment; insight: renewables benefit from policy support while cost and efficiency issues persist.
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: some RES technologies
+    note: evidence: "plagued by high production costs"; reading: high cost hinders some RES; insight: cost remains a barrier for certain renewables.
+END ITEM
+
+ITEM @karakosta2013a
+    text: On the contrary, the examined nuclear technologies, despite their enhanced safety, reduced costs and minimized waste, still have to face the major issues of weapons proliferation, safety, waste handling and high costs as well as public acceptance, which have been affected by the recent Fukushima accident.
+    zone: Result
+    chain: risk -> CONSTRAINS -> public_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: nuclear technologies; Fukushima accident
+    note: evidence: "public acceptance, which have been affected by the recent Fukushima accident"; reading: issues such as proliferation, safety, waste and cost remain barriers; insight: nuclear acceptance remains fragile despite technological improvements.
+    observation: Fukushima accident named as affecting public acceptance.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @delooze2023
+    description: The study empirically investigates if and how social conflict leads to institutional change, and how such change can be assessed, in the Dutch transition to onshore wind energy.
+    epistemic_model: Ecologies of Participation framework; Institutional change theory; Socio-technical transitions
+    method: Document analysis; Interviews
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: Not specified
+    scale: Meso
+    period: 2013-2022
+END SOURCE
+
+ITEM @delooze2023
+    text: Recent literature argues for the potential value of social conflict when conflict is used to draw lessons and improve policy and projects to fit with the concerns of stakeholders.
+    zone: Background
+    chain: conflict -> INFLUENCES -> policy
+    status: Hypothetical
+    sign: Positive
+    condition: setting: when conflict is used to draw lessons and fit stakeholder concerns
+    note: evidence: "potential value of social conflict when conflict is used to draw lessons and improve policy and projects"; reading: literature argues a potential improvement, so hypothetical; insight: conflict can be productive for policy rather than only an obstacle, if lessons are drawn.
+    observation: Claim attributed to recent literature.
+END ITEM
+
+ITEM @delooze2023
+    text: In this paper we aim to empirically investigate if and how social conflict leads to institutional change.
+    zone: Aim
+    chain: conflict -> INFLUENCES -> institutional_reform
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "if and how social conflict leads to institutional change"; reading: open question about an effect, so investigated; insight: the study tests whether conflict yields systemic institutional change in energy transitions.
+END ITEM

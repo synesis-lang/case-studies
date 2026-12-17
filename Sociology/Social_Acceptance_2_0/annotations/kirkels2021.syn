@@ -1,0 +1,22 @@
+SOURCE @kirkels2021
+    description: A positioning paper discussing the value and limitations of a Systems Engineering approach in contributing to the energy transition, with attention to stakeholders' roles, agency and acceptance.
+    epistemic_model: Systems engineering; Socio-technical transitions
+    method: Case study
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @kirkels2021
+    text: However, to make the most of this requires that Systems Engineering addresses policy making, distributed agency, and complexity.
+    zone: Conclusion
+    chain: policy -> ENABLES -> sociotechnical_approach
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires that Systems Engineering addresses policy making"; reading: prerequisite wording gives ENABLES, and the requirement makes it Hypothetical; insight: Systems Engineering's value for the energy transition depends on addressing policy making, not only technical aspects.
+    observation: Systems Engineering is mapped to the existing concept sociotechnical_approach.
+END ITEM

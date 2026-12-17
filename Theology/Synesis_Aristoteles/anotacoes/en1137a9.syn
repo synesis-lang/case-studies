@@ -1,0 +1,50 @@
+SOURCE @en1137a9
+END SOURCE
+
+ITEM @en1137a9
+    bekker: 1137a11
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: negada
+    trecho_en: it is not difficult to understand the pronouncements of the law
+    trecho_gr: περὶ ὧν οἱ νόμοι λέγουσιν οὐ χαλεπὸν συνιέναι
+    evidencia: entender (συνιέναι) tem como objeto as coisas sobre as quais as leis falam (περὶ ὧν οἱ νόμοι λέγουσιν), marcado por περὶ + genitivo
+    chain: syniemi -> APREENDE -> nomos
+END ITEM
+
+ITEM @en1137a9
+    bekker: 1137a11
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: negada
+    trecho_en: men suppose it requires no special wisdom to know what is just and what is unjust, because it is not difficult to understand the pronouncements of the law
+    trecho_gr: τὸ γνῶναι τὰ δίκαια καὶ τὰ ἄδικα οὐδὲν οἴονται σοφὸν εἶναι, ὅτι περὶ ὧν οἱ νόμοι λέγουσιν οὐ χαλεπὸν συνιέναι
+    evidencia: entender (συνιέναι) é apresentado como não sendo próprio do sábio (σοφὸν), em paralelo com conhecer (γνῶναι) o justo e o injusto, sob a negação οὐδὲν
+    chain: syniemi -> ASSOCIA_SE_A -> sophos
+END ITEM
+
+ITEM @en1137a9
+    bekker: 1137a11
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: negada
+    trecho_en: to know what is just and what is unjust [...] it is not difficult to understand the pronouncements of the law
+    trecho_gr: τὸ γνῶναι τὰ δίκαια καὶ τὰ ἄδικα [...] περὶ ὧν οἱ νόμοι λέγουσιν οὐ χαλεπὸν συνιέναι
+    evidencia: entender (συνιέναι) e conhecer (γνῶναι) aparecem em paralelismo: conhecer o justo e o injusto é explicado pela facilidade de entender as coisas que as leis dizem, ligados por ὅτι
+    chain: syniemi -> ASSOCIA_SE_A -> gignosko
+END ITEM
+
+ITEM @en1137a9
+    bekker: 1137a11
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: negada
+    trecho_en: it is not difficult to understand the pronouncements of the law [...] How an action must be performed, how a distribution must be made to be a just action or a just distribution—to know this is a harder task
+    trecho_gr: περὶ ὧν οἱ νόμοι λέγουσιν οὐ χαλεπὸν συνιέναι [...] ἀλλὰ πῶς πραττόμενα καὶ πῶς νεμόμενα δίκαια, τοῦτο δὴ πλέον ἔργον
+    evidencia: entender (συνιέναι) o que as leis dizem é contraposto por ἀλλὰ a saber como as ações são praticadas (πῶς πραττόμενα) e distribuídas para serem justas, marcando antítese entre o entendimento fácil e a tarefa maior
+    chain: syniemi -> OPOE_SE_A -> prasso
+END ITEM

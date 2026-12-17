@@ -1,0 +1,32 @@
+SOURCE @fisch-romito2025
+    description: The study quantifies which societal factors, when included in a simulation model of the national power system transition, improve the relevance of modelled energy transition pathways.
+    epistemic_model: Energy system modelling; Socio-technical transitions
+    method: Modelling; Hindcasting
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: 1990-2019
+END SOURCE
+
+ITEM @fisch-romito2025
+    text: Public acceptance, investment risks and infrastructure lock-in contribute the most to model performance improvement.
+    zone: Result
+    chain: public_acceptance -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Public acceptance, investment risks and infrastructure lock-in contribute the most to model performance improvement"; reading: acceptance as a model factor improves modelled pathway performance; insight: public acceptance is among the most valuable societal factors for making transition models match observed capacity.
+    chain: risk -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "investment risks ... contribute the most to model performance improvement"; reading: parallel factor; insight: investment risk adds explanatory power to modelled pathways.
+    chain: infrastructure_lock_in -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "infrastructure lock-in contribute the most to model performance improvement"; reading: parallel factor; insight: path dependence in infrastructure improves model realism.
+    observation: technology_performance is used for the modelled hindcasting performance, not technology performance as such.
+END ITEM

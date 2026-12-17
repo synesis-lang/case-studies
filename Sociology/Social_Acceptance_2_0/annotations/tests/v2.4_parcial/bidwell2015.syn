@@ -1,0 +1,61 @@
+SOURCE @bidwell2015
+    description: The study examines how general attitudes toward renewable energy and project-specific beliefs shape public support for a proposed offshore wind farm off Block Island, Rhode Island.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Rhode Island
+    studied_population: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2015
+    text: As interest in implementing offshore wind energy has grown in the United States, so has the desire of social scientists to better understand public responses to the technology.
+    zone: Background
+END ITEM
+
+ITEM @bidwell2015
+    text: One theme in the literature has been the roles of general attitudes towards renewable energy and perceptions of specific projects in shaping public acceptance of offshore wind farms.
+    zone: Background
+    chain: attitude -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: general attitudes towards renewable energy
+    note: evidence: "roles of general attitudes towards renewable energy ... in shaping public acceptance of offshore wind farms"; reading: literature theme presented as established context, direction not stated.
+    chain: public_perception -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: perceptions of specific projects
+    note: evidence: "perceptions of specific projects in shaping public acceptance"; reading: literature theme, direction unspecified.
+END ITEM
+
+ITEM @bidwell2015
+    text: A survey of 196 residents of two Rhode Island communities that would be most affected by a proposed wind farm off the coast of Block Island reveals that support for the project is shaped by both general attitudes and project-specific beliefs.
+    zone: Result
+    chain: attitude -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: project-specific beliefs
+    note: evidence: "support for the project is shaped by both general attitudes and project-specific beliefs"; reading: survey finding, direction not stated.
+    chain: public_perception -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: attitude; subgroup: project-specific beliefs
+    note: evidence: "shaped by both general attitudes and project-specific beliefs"; reading: project-specific beliefs shape support, direction not stated.
+END ITEM
+
+ITEM @bidwell2015
+    text: General attitudes also have substantial influence on project-specific beliefs.
+    zone: Result
+    chain: attitude -> INFLUENCES -> public_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: project-specific beliefs
+    note: evidence: "General attitudes also have substantial influence on project-specific beliefs"; reading: direct influence claim, direction not stated.
+END ITEM
+
+ITEM @bidwell2015
+    text: Planning processes should engage the public in discussions of both specific project characteristics and larger issues regarding renewable energy.
+    zone: Conclusion
+END ITEM

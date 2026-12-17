@@ -1,0 +1,57 @@
+SOURCE @tahir2024
+    description: The study investigates how community engagement was applied by organisations undertaking microgrid feasibility studies for rural and remote communities in Australia, and the challenges they encountered.
+    epistemic_model: Community-based participatory research; Social acceptance of energy
+    method: Community-based Participatory research (CBPR)
+    technology: Microgrids
+    location_type: Onshore
+    geographic_context: Australia
+    stakeholders: Organisations conducting microgrid feasibility studies; Rural and remote communities
+    scale: Macro
+    period: 2020-2024
+END SOURCE
+
+ITEM @tahir2024
+    text: Beyond the technical and economic considerations, social acceptance will be immensely important if microgrids are to be widely adopted by the people who live in these communities.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social acceptance will be immensely important if microgrids are to be widely adopted"; reading: acceptance framed as prerequisite for wide adoption, a prediction; insight: acceptance is positioned as necessary beyond technical and economic considerations.
+END ITEM
+
+ITEM @tahir2024
+    text: This requires complex community engagement strategies delivered by knowledgeable practitioners, encouraging collaborative participation and active community involvement in decision-making.
+    zone: Background
+    chain: community_engagement -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "This requires complex community engagement strategies"; reading: 'requires' marks engagement as a prerequisite for acceptance; insight: acceptance depends on complex, skilled engagement that fosters participation.
+    observation: 'This' refers to achieving social acceptance of microgrids.
+END ITEM
+
+ITEM @tahir2024
+    text: The study revealed major community engagement challenges, including inadequate funding, low energy literacy levels, and engagement fatigue.
+    zone: Result
+    chain: funding -> CONSTRAINS -> community_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "inadequate funding"; reading: funding shortfall is reported as a challenge limiting engagement; insight: resource shortages directly limit engagement capacity.
+    chain: energy_literacy -> CONSTRAINS -> community_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "low energy literacy levels"; reading: lack of literacy is coded as the literacy factor's own limiting relation; insight: low community knowledge hampers engagement.
+END ITEM
+
+ITEM @tahir2024
+    text: The findings also suggest that due to the inherent complexity of microgrids, these projects need to take an iterative and flexible approach, planning for expansive and resource-intensive engagement with the community to be effective.
+    zone: Conclusion
+    chain: community_engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: iterative, flexible and resource-intensive engagement
+    note: evidence: "need to take an iterative and flexible approach"; reading: prescriptive requirement for effective projects; insight: microgrid complexity demands expansive, flexible engagement for project effectiveness.
+END ITEM

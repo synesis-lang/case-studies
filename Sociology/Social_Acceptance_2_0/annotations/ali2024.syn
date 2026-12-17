@@ -1,0 +1,57 @@
+SOURCE @ali2024
+    description: Systematic review of the key criteria for identifying suitable co-location sites for offshore wind farms and floating solar photovoltaic farms.
+    epistemic_model: Energy systems planning; Site suitability assessment
+    method: Systematic review
+    technology: Offshore wind; Floating solar PV
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @ali2024
+    text: The study highlights that environmental protection laws and legal limitations are the primary factors affecting site feasibility, in addition to factors such as distance from existing infrastructure and economic considerations.
+    zone: Result
+    chain: environmental_regulation -> INFLUENCES -> site_feasibility
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "environmental protection laws and legal limitations are the primary factors affecting site feasibility"; reading: asserted review finding, direction unspecified; insight: legal and environmental regulation weighs most on whether co-location sites are viable.
+    chain: infrastructure_distance -> INFLUENCES -> site_feasibility
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "distance from existing infrastructure"; reading: secondary factor affecting feasibility; insight: grid and infrastructure proximity also shapes site viability.
+    chain: economic_viability -> INFLUENCES -> site_feasibility
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "economic considerations"; reading: secondary factor affecting feasibility; insight: economics acts alongside regulation in site selection.
+END ITEM
+
+ITEM @ali2024
+    text: Despite potential benefits, the existing challenges are the early stage of FPV technology and its low resilience in offshore environments.
+    zone: Result
+    chain: technological_maturity -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: floating PV in offshore environments
+    note: evidence: "the early stage of FPV technology and its low resilience in offshore environments"; reading: lack of maturity is a barrier; insight: immature floating PV limits offshore co-location despite its benefits.
+    observation: Deployment is the implied outcome of the challenges; the excerpt does not name it.
+END ITEM
+
+ITEM @ali2024
+    text: Strategic resource allocation and policy support are essential for overcoming these obstacles and promoting the development of sustainable offshore energy solutions.
+    zone: Conclusion
+    chain: policy_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy support are essential for overcoming these obstacles"; reading: prescriptive requirement, so hypothetical; insight: policy backing is framed as a prerequisite for offshore co-location development.
+    chain: resource_allocation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Strategic resource allocation"; reading: prescriptive requirement; insight: allocation of resources is presented as necessary for development.
+END ITEM

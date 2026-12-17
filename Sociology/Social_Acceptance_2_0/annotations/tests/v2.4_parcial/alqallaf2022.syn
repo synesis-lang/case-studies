@@ -1,0 +1,63 @@
+SOURCE @alqallaf2022
+    description: The article reviews the literature on extended reality (XR) for training students about the implications of climate change and how these can be effectively addressed, including the social and psychological impacts of immersive XR environments.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Extended reality
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Students
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @alqallaf2022
+    text: Global energy demands have escalated due to the industrial endeavour and urbanization which further led to the surge in greenhouse gases worldwide.
+    zone: Background
+    chain: urbanization -> INFLUENCES -> energy_demand
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Global energy demands have escalated due to the industrial endeavour and urbanization"; reading: stated as established background; escalating demand attributed to industrialisation and urbanization.
+    observation: Industrialisation and urbanization are stated jointly; only urbanization is coded as a concept node.
+END ITEM
+
+ITEM @alqallaf2022
+    text: Therefore, tackling some of the world's toughest environmental challenges requires widening the scope of education and training to accelerate our energy transition to zero carbon emissions by 2050.
+    zone: Background
+    chain: education -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires widening the scope of education and training to accelerate our energy transition"; reading: education and training are presented as a prerequisite for accelerating the energy transition.
+END ITEM
+
+ITEM @alqallaf2022
+    text: The aim of this article is to review the literature on extended reality (XR) for training students about the implications of climate change and how these can be addressed in an effective manner.
+    zone: Aim
+END ITEM
+
+ITEM @alqallaf2022
+    text: Furthermore, our review explores the social as well as psychological impacts of using an immersive and engaging environment using XR technology for delivering meaningful climate change visualisation.
+    zone: Aim
+    chain: extended_reality -> INFLUENCES -> psychological_impact
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "explores the social as well as psychological impacts of using an immersive and engaging environment using XR technology"; reading: the review examines these impacts without stating a result or direction.
+END ITEM
+
+ITEM @alqallaf2022
+    text: In addition, we include a critical review and analysis of recently published manuscripts on climate change research in XR.
+    zone: Method
+END ITEM
+
+ITEM @alqallaf2022
+    text: A total of 10 articles satisfied our search criteria.
+    zone: Method
+END ITEM
+
+ITEM @alqallaf2022
+    text: Based on our search results, we discuss the types of headsets used, the game engine and overall student perceptions.
+    zone: Result
+    observation: The abstract reports topics discussed, not findings about relations.
+END ITEM

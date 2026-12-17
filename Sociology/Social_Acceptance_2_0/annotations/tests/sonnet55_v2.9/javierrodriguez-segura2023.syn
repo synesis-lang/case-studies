@@ -1,0 +1,45 @@
+SOURCE @javierrodriguez-segura2023
+    description: Identifies the factors that most influence local acceptance or rejection of photovoltaic, wind and biomass renewable electricity projects in the province of Jaén, southern Spain.
+    epistemic_model: Social acceptance of renewable energy; Environmental sociology
+    method: Survey
+    technology: Solar PV; Onshore wind; Biomass
+    location_type: Onshore
+    geographic_context: Jaén
+    stakeholders: Residents
+    scale: Meso
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: Although, in general, there is a high level of public acceptance of renewable energies (RE) in Spain, at a local scale, protests and campaigns against RE projects are becoming increasingly frequent.
+    zone: Background
+    chain: renewable_energy_projects -> CONTESTED-BY -> local_protest
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: local scale
+    note: evidence: "protests and campaigns against RE projects are becoming increasingly frequent"; reading: protest is active opposition by actors to projects; insight: high general acceptance coexists with growing local opposition, a general-local gap.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: plant_location -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance of RE plants is influenced by their location and size"; reading: direction not stated; insight: where a plant is sited shapes local acceptance.
+    chain: plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influenced by their location and size"; reading: parallel factor, direction unspecified; insight: plant scale matters to acceptance alongside siting.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: Although the results suggest that all RE technologies are widely accepted, they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value.
+    zone: Result
+    chain: medium_plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: sites with low natural value
+    note: evidence: "preference for ... medium-sized plants in sites with low natural value"; reading: preference read as positive effect on acceptance; insight: acceptance is highest for moderate scale on low-value sites.
+END ITEM

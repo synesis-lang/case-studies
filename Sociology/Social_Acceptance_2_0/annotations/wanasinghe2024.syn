@@ -1,0 +1,26 @@
+SOURCE @wanasinghe2024
+    description: The study presents an algorithm to identify reskilling requirements, job merging pathways and a timeline for offshore oil and gas drilling occupations as digital technologies are adopted.
+    epistemic_model: Labour economics; Industry 4.0 workforce transformation
+    method: Modelling; Case study; Sensitivity analysis
+    technology: Automation; Robotization; Digital twins; Data-driven decision-making systems; Smart devices; Cloud computing
+    location_type: Offshore
+    geographic_context: Canada
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @wanasinghe2024
+    text: It introduces a scaling factor named digital readiness level to incorporate modulation factors (e.g., cost of development and deployment of new technologies, labour market dynamics, economic benefits, regulatory readiness, and social acceptance) that act as catalysts or hindrances for technology adoption.
+    zone: Method
+    chain: cost -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "act as catalysts or hindrances for technology adoption"; reading: cost is a modulation factor with unspecified direction; insight: technology adoption depends on cost and other economic and social conditions, not only technical capability.
+    chain: social_acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance) that act as catalysts or hindrances for technology adoption"; reading: acceptance is a modulation factor with unspecified direction; insight: social acceptance is treated as one of several conditions that speed or slow technology adoption.
+END ITEM

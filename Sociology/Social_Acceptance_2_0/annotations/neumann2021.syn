@@ -1,0 +1,22 @@
+SOURCE @neumann2021
+    description: The study explores near-optimal alternatives of a fully renewable European electricity system to understand which features persist across cost-efficient solutions, given that other properties such as social acceptance may favour them.
+    epistemic_model: Energy systems modelling; Operations research
+    method: Modelling; Modeling-to-generate-alternatives
+    technology: Offshore wind; Onshore wind; Hydrogen storage; Transmission network
+    location_type: Mixed
+    geographic_context: Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @neumann2021
+    text: However, either offshore or onshore wind energy along with some hydrogen storage and transmission network reinforcement appear essential to keep costs within 10% of the optimum.
+    zone: Result
+    chain: technology_choice -> ENABLES -> cost
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: keeping costs within 10% of the optimum
+    note: evidence: "appear essential to keep costs within 10% of the optimum"; reading: essential wording implies prerequisite so ENABLES; hedged with 'appear', kept Affirmed as a model finding; insight: cost-efficiency is only compatible with a narrow set of technology choices despite many diverse near-optimal solutions.
+    observation: The technology mix (wind, hydrogen storage, transmission reinforcement) is coded under the existing concept technology_choice; the outcome is cost-efficiency of the system. Acceptance is not directly examined.
+END ITEM

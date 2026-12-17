@@ -1,0 +1,55 @@
+SOURCE @rm15_21
+END SOURCE
+
+ITEM @rm15_21
+    verso: Rm 15.21
+    forma_gr: συνησουσιν
+    lema: syniemi
+    termo_pt: entenderão
+    polaridade: afirmada
+    trecho_pt: aqueles que dele nada ouviram, o entenderão
+    trecho_gr: οι ουκ ακηκοασιν συνησουσιν
+    evidencia: [implícito] entenderão (συνησουσιν) tem por objeto aquele de quem se fala (περι αυτου), Cristo, nomeado em Rm 15.20 (οπου ωνομασθη χριστος)
+    chain: syniemi -> APREENDE -> christos
+    nota: A Almeida traduz o futuro συνησουσιν por 'entenderão'.
+END ITEM
+
+ITEM @rm15_21
+    verso: Rm 15.21
+    forma_gr: συνησουσιν
+    lema: syniemi
+    termo_pt: entenderão
+    polaridade: afirmada
+    trecho_pt: o verão; e aqueles que dele nada ouviram, o entenderão
+    trecho_gr: οψονται και οι ουκ ακηκοασιν συνησουσιν
+    evidencia: entenderão (συνησουσιν) e verão (οψονται) estão coordenados por και, em paralelismo sintático entre as duas orações relativas.
+    chain: syniemi -> ASSOCIA_SE_A -> horao
+    nota: A Almeida traduz οψονται por 'verão'.
+END ITEM
+
+ITEM @rm15_21
+    verso: Rm 15.21
+    forma_gr: συνησουσιν
+    lema: syniemi
+    termo_pt: entenderão
+    polaridade: afirmada
+    trecho_pt: aqueles que dele nada ouviram, o entenderão
+    trecho_gr: οι ουκ ακηκοασιν συνησουσιν
+    evidencia: entenderão (συνησουσιν) está em paralelo antitético com 'nada ouviram' (ουκ ακηκοασιν); a negação do ouvir prepara o entender, e as duas ações são postas em correspondência pela estrutura das orações relativas.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: A Almeida traduz ακηκοασιν por 'ouviram'.
+END ITEM
+
+ITEM @rm15_21
+    verso: Rm 15.21
+    forma_gr: συνησουσιν
+    lema: syniemi
+    termo_pt: entenderão
+    polaridade: afirmada
+    trecho_pt: aqueles que dele nada ouviram, o entenderão
+    trecho_gr: οι ουκ ακηκοασιν συνησουσιν
+    evidencia: [implícito] os que dele nada ouviram (οι ουκ ακηκοασιν), sujeito de entenderão (συνησουσιν), são as gentes (εθνων, Rm 15.18) a quem Paulo anuncia
+    chain: ethnos -> EXERCE -> syniemi
+    nota: A Almeida traduz οι por 'aqueles que'.
+END ITEM
+

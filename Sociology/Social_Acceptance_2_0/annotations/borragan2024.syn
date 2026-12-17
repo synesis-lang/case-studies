@@ -1,0 +1,41 @@
+SOURCE @borragan2024
+    description: Systematic review of intrinsic (user-dependent) and extrinsic (contextual) factors influencing residential and small SME adoption of distributed energy resources, to understand consumer decision-making.
+    epistemic_model: Unified Theory of Acceptance and Use of Technology; Theory of Planned Behaviour
+    method: Systematic review
+    technology: Electric vehicles; Solar PV; Heat pumps; Home batteries; Smart appliances
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households; Small and medium-sized enterprises
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @borragan2024
+    text: Intrinsic psycho-behavioural drivers like norms, hedonic motivation, social influence, and technology awareness emerge as pivotal for DER adoption.
+    zone: Result
+    chain: social_norm -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "emerge as pivotal for DER adoption"; reading: pivotal drivers read as positive influence; insight: user-dependent psychological factors are central to household DER uptake.
+    chain: public_awareness -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "technology awareness emerge as pivotal"; reading: awareness of technology treated as a driver; insight: awareness supports adoption alongside social factors.
+END ITEM
+
+ITEM @borragan2024
+    text: While extrinsic factors like financial incentives, ownership models, and comfort consistently motivate uptake, certain DERs face barriers from technology attributes and costs.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "financial incentives... consistently motivate uptake"; reading: motivating effect is positive; insight: contextual financial factors consistently promote adoption.
+    chain: cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: certain DERs
+    note: evidence: "certain DERs face barriers from technology attributes and costs"; reading: costs act as barriers; insight: barriers are technology-specific rather than universal.
+END ITEM

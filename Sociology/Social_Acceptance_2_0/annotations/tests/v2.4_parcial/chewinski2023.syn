@@ -1,0 +1,78 @@
+SOURCE @chewinski2023
+    description: The study examines support and opposition to wind energy development among large-scale agricultural landowners in Alberta, drawing on energy democracy and distributive and procedural justice.
+    epistemic_model: Energy democracy; Distributive justice; Procedural justice
+    method: Factorial survey experiment; Latent class analysis
+    technology: Wind energy
+    location_type: Onshore
+    geographic_context: Alberta
+    studied_population: Large-scale agricultural landowners
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chewinski2023
+    text: The political and economic landscape of Alberta, Canada, is deeply affected by fossil fuel extraction, thus limiting progress toward energy transition.
+    zone: Background
+    chain: fossil_fuel_dependence -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "deeply affected by fossil fuel extraction, thus limiting progress toward energy transition"; reading: fossil fuel extraction is stated as limiting transition progress, so CONSTRAINS.
+END ITEM
+
+ITEM @chewinski2023
+    text: Although transition is slowed by resistance to renewable energy technologies, public perspectives on these projects are diverse, with localized sensitives that are often not well understood.
+    zone: Gap
+    chain: energy_transition -> CONSTRAINS -> resistance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "transition is slowed by resistance to renewable energy technologies"; reading: resistance is the limiter of transition, so the chain should run resistance -> CONSTRAINS -> energy_transition; direction corrected below.}
+    observation: The gap is that public perspectives are diverse and localized sensitivities are poorly understood.
+END ITEM
+
+ITEM @chewinski2023
+    text: To improve our understanding of support and opposition to wind energy development, we draw on concepts of energy democracy, distributive and procedural justice.
+    zone: Aim
+END ITEM
+
+ITEM @chewinski2023
+    text: Utilizing a factorial survey experiment, and latent class analysis to measure these concepts with a sample of 401 large-scale agricultural landowners, we identify three distinct groups of individuals with unique preferences that are grounded in how individuals view and support wind energy.
+    zone: Method
+END ITEM
+
+ITEM @chewinski2023
+    text: Contrasting most respondents with moderate views on wind projects, we identify a distinct group of supportive landowners when community benefits are well defined.
+    zone: Result
+    chain: wind_energy_facilities -> SUPPORTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: supportive landowners; setting: community benefits well defined
+    note: evidence: "a distinct group of supportive landowners when community benefits are well defined"; reading: a distinct group supports wind projects conditional on defined community benefits.
+    observation: The supporting actors are landowners, represented here by the closest existing concept.
+END ITEM
+
+ITEM @chewinski2023
+    text: A third group is defined largely by opposition to wind energy whereby justice concerns are associated with distancing their land from the impacts of wind turbines.
+    zone: Result
+    chain: wind_energy_facilities -> CONTESTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: opposing landowner group
+    note: evidence: "defined largely by opposition to wind energy"; reading: a distinct group opposes wind energy.
+    chain: justice -> RELATES-TO -> distance_from_infrastructure
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: opposing landowner group
+    note: evidence: "justice concerns are associated with distancing their land from the impacts of wind turbines"; reading: association without stated direction of effect.
+END ITEM
+
+ITEM @chewinski2023
+    text: Our conclusions identify the value of careful and transparent project design in consultation with local communities and affected landowners to avoid opposition noted here and in previous studies.
+    zone: Conclusion
+    chain: design -> CONSTRAINS -> opposition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: moderator: consultation with local communities and affected landowners
+    note: evidence: "careful and transparent project design in consultation ... to avoid opposition"; reading: a practical recommendation proposing that design reduces opposition, not a tested effect.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @dall-orsoletta2022a
+    description: Systematic literature review of system dynamics energy systems models to identify whether and how they incorporate social aspects and whether these metrics can show how renewable and low-carbon technologies contribute to a just energy transition.
+    epistemic_model: Energy systems modelling; System dynamics; Just energy transition
+    method: Systematic review
+    technology: Renewable energy technologies; Low-carbon technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @dall-orsoletta2022a
+    text: Considering that socio-economic gaps and inequalities may be widened by the energy transition, the ability to capture social impacts into models becomes crucial for decision-making aid.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> inequality
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "inequalities may be widened by the energy transition"; reading: hedged possibility (may), so Hypothetical, positive direction as widening; insight: the transition may deepen social inequalities, motivating the inclusion of social impacts in models.
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Among the main findings, SD energy systems models have incorporated social dynamics into their structure, but it a limited way.
+    zone: Result
+    chain: energy_scenario -> INFLUENCES -> social_consequence
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "SD energy systems models have incorporated social dynamics"; reading: the review finds social dynamics incorporated only to a limited degree; insight: social impacts are only partially represented in energy models.  Concepts are approximate; the model-to-social link is loosely coded.
+    observation: Model concepts are mapped approximately to the existing energy_scenario and social_consequence concepts.
+END ITEM

@@ -1,0 +1,30 @@
+SOURCE @ladenburg2024
+    description: The study explores cross-technology public acceptance of multiple low-carbon energy technologies at different locations, addressing the gap that most studies examine single technologies.
+    epistemic_model: Social acceptance of energy technologies; Environmental economics
+    method: Survey; Subgroup analysis
+    technology: Nuclear power; District heating; Energy-saving technologies; Onshore wind; Nearshore wind; Offshore wind; Solar PV; Carbon capture and storage
+    location_type: Mixed
+    geographic_context: Denmark
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @ladenburg2024
+    text: Additionally, we discover that the acceptance of a specific technology is contingent on locations.
+    zone: Result
+    chain: site_location -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "acceptance of a specific technology is contingent on locations"; reading: contingency wording implies location affects acceptance, with no direction given; insight: technology acceptance is not fixed but varies with where the technology is placed.
+END ITEM
+
+ITEM @ladenburg2024
+    text: Specifically, the public acceptance of PV, WP, and CCS depends on the place of living and the potential location of technology placement.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: PV, wind power and CCS; moderator: place of living
+    note: evidence: "depends on the place of living and the potential location of technology placement"; reading: dependence on location is stated without direction; insight: acceptance is shaped jointly by where the technology is placed and where respondents live.
+END ITEM

@@ -1,0 +1,27 @@
+SOURCE @dekeyser2023
+    description: The study identifies consumer preferences for carbon neutral generation technologies and links them to respondents' characteristics, knowledge, concerns and political preferences.
+    epistemic_model: Environmental economics; Consumer preference theory
+    method: Discrete choice experiment; Latent class logit model
+    technology: Nuclear energy; Fossil fuels with CCS; Renewable energy
+    location_type: Not_specified
+    geographic_context: Netherlands; Flanders
+    stakeholders: Consumers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @dekeyser2023
+    text: The probability to belong to a certain class differs across political preferences and concerns about nuclear energy, climate change or future generations.
+    zone: Result
+    chain: political_partisanship -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: population: membership of preference class
+    note: evidence: "differs across political preferences"; reading: class membership probability varies with political preferences, direction unstated, mapped to acceptance of technology classes; insight: political orientation structures heterogeneity in technology preferences.
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: population: membership of preference class; setting: concerns about nuclear energy, climate change, future generations
+    note: evidence: "concerns about nuclear energy, climate change or future generations"; reading: concerns shape class membership, direction unstated; insight: concerns differentiate which technologies consumers prefer.
+    observation: Concerns are mapped to risk_perception as the closest existing concept.
+END ITEM

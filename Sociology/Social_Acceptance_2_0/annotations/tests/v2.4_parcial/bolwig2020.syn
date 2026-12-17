@@ -1,0 +1,93 @@
+SOURCE @bolwig2020
+    description: The study outlines a framework to account for social acceptance in modelling energy-transition pathways in the Nordic-Baltic region, focusing on onshore wind power and power transmission.
+    epistemic_model: Not specified
+    method: Qualitative analysis; Modelling
+    technology: Onshore wind power; Power transmission
+    location_type: Onshore
+    geographic_context: Nordic-Baltic energy region
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bolwig2020
+    text: A framework to account for social acceptance in the modelling of energy-transition pathways is outlined.
+    zone: Aim
+END ITEM
+
+ITEM @bolwig2020
+    text: The geographical focus is on the Nordic-Baltic energy region and the technological focus is on onshore wind power and power transmission, which are considered key technologies in achieving carbon-neutral energy systems in northern Europe.
+    zone: Object
+END ITEM
+
+ITEM @bolwig2020
+    text: We combine qualitative analysis of social acceptance with quantitative assessments of scenarios using techno-economic energy-system modelling.
+    zone: Method
+END ITEM
+
+ITEM @bolwig2020
+    text: Key factors in and consequences of social acceptance are identified, especially environmental, health, and distributional factors, as well as costs for developers and society.
+    zone: Result
+    chain: environmental_impact -> RELATES-TO -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: health, distributional factors, cost
+    note: evidence: "Key factors in and consequences of social acceptance are identified, especially environmental, health, and distributional factors"; reading: environmental factors identified as key factor in social acceptance, direction not stated.
+    chain: distributive_justice -> RELATES-TO -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: environmental factors, health, cost
+    note: evidence: "especially environmental, health, and distributional factors"; reading: distributional factors identified as key factor, direction not stated.
+    chain: cost -> RELATES-TO -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: environmental factors, health, distributional factors
+    note: evidence: "as well as costs for developers and society"; reading: costs identified as factor in or consequence of social acceptance, direction not stated.
+    observation: Health is listed as a key factor but has no matching concept in the ontology, so no chain is coded for it.
+END ITEM
+
+ITEM @bolwig2020
+    text: The energy system analysis includes four scenarios illustrating the system effects and costs of low social acceptance.
+    zone: Method
+END ITEM
+
+ITEM @bolwig2020
+    text: The results indicate that if low social acceptance were to restrict investments in onshore wind power, costlier solar photovoltaics and offshore wind power would step in.
+    zone: Result
+    chain: social_acceptance -> ENABLES -> onshore_renewable_energy_project
+    status: Affirmed
+    sign: Not_applicable
+    condition: scenario: low social acceptance restricting onshore wind investment
+    note: evidence: "if low social acceptance were to restrict investments in onshore wind power"; reading: scenario result where low acceptance restricts onshore wind deployment; modelled scenario outcome rather than observed fact.
+    observation: The substitution by costlier solar PV and offshore wind is a modelled scenario result and is not coded as a separate chain.
+END ITEM
+
+ITEM @bolwig2020
+    text: Greater social acceptance cost for onshore wind and transmission lines favours local solutions and a more balanced renewable energy mix.
+    zone: Result
+END ITEM
+
+ITEM @bolwig2020
+    text: There are important distributional effects: no restrictions on transmission line investments benefit power producers while raising consumer prices in the Nordic-Baltic energy region, while very low social acceptance of onshore wind power would lead to 12% higher consumer costs.
+    zone: Result
+END ITEM
+
+ITEM @bolwig2020
+    text: The results imply that socio-technical and political factors such as social acceptance may significantly affect transition pathway scenarios based on techno-economic variables alone.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance may significantly affect transition pathway scenarios"; reading: implication drawn from the modelling results; hedged with may; direction not specified.
+END ITEM
+
+ITEM @bolwig2020
+    text: Therefore, the techno-economic, socio-technical and political layers of co-evolution of energy systems should be considered when analysing long-term energy transitions.
+    zone: Conclusion
+END ITEM
+
+ITEM @bolwig2020
+    text: It is important to link energy-system models with a consideration of the dynamics of socio-technical factors.
+    zone: Conclusion
+END ITEM

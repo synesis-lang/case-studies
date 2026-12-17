@@ -1,0 +1,82 @@
+SOURCE @buchmayr2021
+    description: The study compares public attitudes toward four renewable energy technologies in Flanders, Belgium, and investigates how local experiences of energy facilities predict overall technology evaluation.
+    epistemic_model: Not specified
+    method: Survey; Case study; Regression analysis
+    technology: Onshore wind; Offshore wind; Waste-to-energy; Biomass power
+    location_type: Mixed
+    geographic_context: Flanders
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @buchmayr2021
+    text: For the planning of the energy transition, decision-makers need to be aware of the public attitudes towards renewable energy technologies (RETs) and the impacts of such energy facilities from a population's perspective.
+    zone: Background
+END ITEM
+
+ITEM @buchmayr2021
+    text: To facilitate the comparison of RET attitudes, a uniform survey design was used for four case studies (onshore wind, offshore wind, waste-to-energy, and biomass power) situated in the region of Flanders, Belgium.
+    zone: Method
+END ITEM
+
+ITEM @buchmayr2021
+    text: The survey analysis showed differences between the energy facilities with regard to the perceived impact on population health (combustion facilities were perceived more negatively) and landscape impact (wind energy facilities were perceived more negatively).
+    zone: Result
+    chain: combustion_facilities -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: combustion facilities (waste-to-energy, biomass); setting: perceived impact on population health
+    note: evidence: "combustion facilities were perceived more negatively"; reading: facility type is associated with more negative perception of health impact; direction stated as negative.
+    chain: wind_energy_facilities -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: wind energy facilities (onshore, offshore); setting: perceived landscape impact
+    note: evidence: "wind energy facilities were perceived more negatively"; reading: wind facilities are perceived more negatively for landscape impact.
+END ITEM
+
+ITEM @buchmayr2021
+    text: All groups recognized the contribution of the RET facility to the economic development of the region.
+    zone: Result
+    chain: renewable_energy_facility -> INFLUENCES -> economic_impact
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "recognized the contribution of the RET facility to the economic development"; reading: perceived positive contribution of facilities to regional economic development.
+END ITEM
+
+ITEM @buchmayr2021
+    text: The effect of such local experiences on the overall evaluation of energy technologies was investigated using ordinal regression models.
+    zone: Method
+    chain: local_experience -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "The effect of such local experiences on the overall evaluation of energy technologies was investigated"; reading: relation examined without a stated answer in this sentence.
+END ITEM
+
+ITEM @buchmayr2021
+    text: Personal experiences were found to be more meaningful predictors than socio-economic population characteristics or the proximity to the energy facility.
+    zone: Result
+    chain: local_experience -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Personal experiences were found to be more meaningful predictors"; reading: predictive association, direction not stated; stronger than socio-economic characteristics or proximity.
+    observation: Comparison with socio-economic characteristics and proximity as weaker predictors is not coded as separate relations.
+END ITEM
+
+ITEM @buchmayr2021
+    text: In all investigated energy neighborhoods, the personal relationship of the participants to the landscape was a significant predictor of technology attitude.
+    zone: Result
+    chain: place_attachment -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: all investigated energy neighborhoods
+    note: evidence: "personal relationship of the participants to the landscape was a significant predictor of technology attitude"; reading: predictive association, no direction stated; relationship to landscape read as place attachment per the abstract's conclusion.
+END ITEM
+
+ITEM @buchmayr2021
+    text: This points to the importance of investigating place attachment rather than pure visibility to understand the acceptability of land use for energy provision.
+    zone: Conclusion
+END ITEM

@@ -1,0 +1,71 @@
+SOURCE @akerboom2021
+    description: Review of the status and possibilities of Carbon Capture and Sequestration (CCS) in the Netherlands, covering technology, government support, investment risks and public acceptance.
+    epistemic_model: Socio-technical transitions; Energy policy analysis
+    method: Literature review
+    technology: Carbon capture and sequestration
+    location_type: Mixed
+    geographic_context: Netherlands
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @akerboom2021
+    text: Technical, legal and policy uncertainties translates into factors inhibiting CCS investment and so the paper then presents a CCS investment project to illustrate how such risks affect the business case for CCS.
+    zone: Method
+    chain: uncertainty -> CONSTRAINS -> investment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: technical, legal and policy uncertainties
+    note: evidence: "factors inhibiting CCS investment"; reading: uncertainties stated as inhibiting investment; insight: regulatory and technical uncertainty undermines investor confidence in CCS.
+    chain: risk -> INFLUENCES -> business_case
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how such risks affect the business case"; reading: illustrated through a project example; insight: risks shape the economic viability of CCS.
+END ITEM
+
+ITEM @akerboom2021
+    text: Finally, bearing in mind that societal acceptance has proved to be a major barrier for CCS, both in Netherlands and elsewhere, the conditions that enhance public acceptance of CCS are examined.
+    zone: Aim
+    chain: public_acceptance -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "societal acceptance has proved to be a major barrier"; reading: lack of acceptance presented as a barrier, coded as acceptance enabling deployment; insight: acceptance is a prerequisite for CCS.
+END ITEM
+
+ITEM @akerboom2021
+    text: Our work shows that while CCS is technically a straightforward proposition, its deployment has historically been hindered by the lack of a sound business case and a compelling and stable socio-technical narrative.
+    zone: Result
+    chain: business_case -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "hindered by the lack of a sound business case"; reading: the lack of a business case is noted as a deficit; insight: economic viability, not technology, limited deployment.
+    chain: socio-technical_narrative -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of ... a compelling and stable socio-technical narrative"; reading: the narrative deficit is noted; insight: a stable narrative is needed for deployment.
+END ITEM
+
+ITEM @akerboom2021
+    text: The introduction of new financial instruments, increased government support and an improvement in social engagement appear to have enhanced the prospects of CCS in Netherlands, but we feel it is premature to assume that this time everything is different.
+    zone: Conclusion
+    chain: financial_instrument -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "appear to have enhanced the prospects"; reading: hedged interpretation; insight: new support raises prospects, but authors remain cautious.
+    chain: government_support -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "increased government support"; reading: hedged with appear; insight: state backing improves prospects.
+    chain: social_engagement -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "an improvement in social engagement"; reading: hedged with appear; insight: engagement is seen as improving prospects.
+END ITEM

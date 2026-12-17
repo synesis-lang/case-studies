@@ -1,0 +1,62 @@
+SOURCE @cael292a14
+END SOURCE
+
+ITEM @cael292a14
+    bekker: 292a15
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: it is well that we should seek to increase our understanding
+    trecho_gr: ζητεῖν μὲν καλῶς ἔχει καὶ τὴν ἐπὶ πλεῖον σύνεσιν
+    evidencia: entendimento (σύνεσιν) é objeto do buscar (ζητεῖν), no acusativo, ligado pela conjunção καί
+    chain: synesis -> APREENDE -> zeteo
+END ITEM
+
+ITEM @cael292a14
+    bekker: 292a15
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: increase our understanding
+    trecho_gr: τὴν ἐπὶ πλεῖον σύνεσιν
+    evidencia: aumento (ἐπὶ πλεῖον) qualifica o entendimento (σύνεσιν), com preposição ἐπί e acusativo
+    chain: pleion -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @cael292a14
+    bekker: 292a15
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: it is well that we should seek to increase our understanding [...] though we have but little to go upon
+    trecho_gr: Περὶ δὴ τούτων ζητεῖν μὲν καλῶς ἔχει καὶ τὴν ἐπὶ πλεῖον σύνεσιν [...] καίπερ μικρὰς ἔχοντας ἀφορμὰς
+    evidencia: o entendimento (σύνεσιν) é limitado por terem poucos pontos de partida (μικρὰς ἀφορμὰς), com καίπερ concessivo
+    chain: synesis -> IMPEDIDO_POR -> aphorme
+END ITEM
+
+ITEM @cael292a14
+    bekker: 292a15
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: it is well that we should seek to increase our understanding [...] are placed at so great a distance from the facts in question
+    trecho_gr: Περὶ δὴ τούτων ζητεῖν μὲν καλῶς ἔχει καὶ τὴν ἐπὶ πλεῖον σύνεσιν [...] τοσαύτην ἀπόστασιν ἀπέχοντας τῶν περὶ αὐτὰ συμβαινόντων
+    evidencia: o entendimento (σύνεσιν) é limitado pela distância (ἀπόστασιν) em relação aos fatos, com καίπερ concessivo
+    chain: synesis -> IMPEDIDO_POR -> apostasis
+END ITEM
+
+ITEM @cael292a14
+    bekker: 292a15
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: we should seek to increase our understanding, though we have but little to go upon
+    trecho_gr: ζητεῖν μὲν καλῶς ἔχει καὶ τὴν ἐπὶ πλεῖον σύνεσιν, καίπερ μικρὰς ἔχοντας ἀφορμὰς
+    evidencia: [implícito] o sujeito de ἔχοντας e ἀπέχοντας é o nós que busca o entendimento, referente do particípio no acusativo
+    chain: anthropos -> EXERCE -> synesis
+END ITEM

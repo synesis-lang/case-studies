@@ -1,0 +1,22 @@
+SOURCE @dessi2022
+    description: Qualitative study identifying barriers and facilitators of biofuel technology acceptability among EU stakeholders.
+    epistemic_model: Social psychology of technology acceptance; Sustainability transitions
+    method: Interviews; Content analysis
+    technology: Biofuels
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @dessi2022
+    text: The acceptance of biofuels is of paramount importance for the EU sustainable energy transition.
+    zone: Background
+    chain: acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "acceptance of biofuels is of paramount importance for the EU sustainable energy transition"; reading: importance framed as a prerequisite, so ENABLES; insight: acceptance of a specific fuel technology is positioned as a precondition for the wider transition.
+    observation: Acceptance refers to biofuel acceptance; the transition is the EU sustainable energy transition.
+END ITEM

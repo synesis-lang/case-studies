@@ -1,0 +1,37 @@
+SOURCE @liu2017
+    description: The study analyzes the uncertainty of future plug-in electric vehicle market penetration and the factors driving market share variability.
+    epistemic_model: Consumer choice theory; Energy systems modelling
+    method: Modelling; Monte Carlo simulation; Nested multinomial logit
+    technology: Plug-in electric vehicles
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Consumers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @liu2017
+    text: Top factors contributing to market share variability are price sensitivities, energy cost, range limitation, and charging availability.
+    zone: Result
+    chain: energy_cost -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Top factors contributing to market share variability are price sensitivities, energy cost, range limitation, and charging availability"; reading: energy cost is named as a top contributor to market share variability, with no direction given; insight: economic factors drive uncertainty in PEV market acceptance; mechanism: not stated.
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "range limitation, and charging availability"; reading: charging availability is listed as a top contributor to variability in market share; insight: infrastructure availability shapes how widely PEVs are taken up.
+    observation: Market share is treated as a proxy for market acceptance of PEVs; range limitation is mapped here to infrastructure_distance only loosely, as an approximation.
+END ITEM
+
+ITEM @liu2017
+    text: Continued improvement of battery technologies and deployment of charging infrastructure alone do not necessarily reduce the spread of market share distributions, but may shift distributions toward right, i.e., increase the probability of having great market success.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: alone, without other measures
+    note: evidence: "may shift distributions toward right, i.e., increase the probability of having great market success"; reading: hedged finding from simulation, so affirmed with the hedge kept; insight: technology improvement raises the odds of success without reducing market uncertainty.
+END ITEM

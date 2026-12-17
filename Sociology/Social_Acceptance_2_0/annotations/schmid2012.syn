@@ -1,0 +1,22 @@
+SOURCE @schmid2012
+    description: The study addresses how to engage civil society stakeholders in developing ambitious, model-based mitigation scenarios for Germany, attaching normative considerations to technology-focused mitigation options.
+    epistemic_model: Socio-technical transitions; Energy systems analysis
+    method: Modelling; Workshop
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Civil society organisations
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schmid2012
+    text: Even though the limited scope of this research impedes inferential conclusions on the German energy transition as a whole, it demonstrates that the technological solutions to the mitigation problem proposed by the model give rise to significant societal and political implications that deem at least as challenging as the mere engineering aspects of innovative technologies.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> social_consequence
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "give rise to significant societal and political implications"; reading: the modelled technological solutions produce societal and political implications, with no direction given; insight: technological mitigation solutions bring societal and political challenges at least as demanding as the engineering aspects.
+    observation: Societal and political implications are coded as social_consequence.
+END ITEM

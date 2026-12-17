@@ -1,0 +1,43 @@
+SOURCE @melnyk2025
+    description: The report presents a framework for mapping ethical dilemmas, understood as conflicts between values, in the development of offshore wind parks in the North Sea.
+    epistemic_model: Ethics of technology; Value-sensitive design
+    method: Literature review; Workshop
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: North Sea
+    stakeholders: Stakeholders
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @melnyk2025
+    text: The development of new technologies, such as offshore wind parks, gives rise to ethical dilemmas.
+    zone: Background
+    chain: deployment -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "gives rise to ethical dilemmas"; reading: causal wording, so INFLUENCES; insight: offshore wind development generates value conflicts that can shape how acceptable it is.
+    observation: Ethical dilemmas are mapped to the concept conflict.
+END ITEM
+
+ITEM @melnyk2025
+    text: Stakeholders observed that the current EU regulations are not adequately addressing these cumulative pressures caused by wind farms, other activities in the North Sea, and the impact of climate change.
+    zone: Result
+    chain: regulation -> CONSTRAINS -> environmental_impact
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "not adequately addressing these cumulative pressures"; reading: stakeholders report that regulation fails to manage cumulative pressures; insight: regulatory gaps leave cumulative environmental pressures unmanaged, fuelling stakeholder concern.
+    observation: Attributed to workshop stakeholders.
+END ITEM
+
+ITEM @melnyk2025
+    text: Our reflections also highlight the need for adaptive policies and institutions that would better reflect the complexities of cumulative pressures on the North Sea in a more ethically informed manner, accounting for evolving knowledge and values; the moral responsibilities not only of the Netherlands but also of other countries impacting the North Sea; and the long-term sustainability of energy infrastructure development.
+    zone: Conclusion
+    chain: policy -> ENABLES -> sustainability_criteria
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the need for adaptive policies and institutions"; reading: a prescription, so Hypothetical; insight: adaptive and ethically informed policy is framed as a prerequisite for sustainable energy infrastructure development.
+END ITEM

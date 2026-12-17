@@ -1,0 +1,37 @@
+SOURCE @bouramdane2023
+    description: The study applies multi-criteria decision making to evaluate smart city water management strategies, including offshore floating photovoltaic systems and desalination, by weighting evaluation criteria such as community engagement and public acceptance.
+    epistemic_model: Not specified
+    method: Multi-criteria decision making; Analytic Hierarchy Process
+    technology: Offshore floating photovoltaic systems; Water desalination
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @bouramdane2023
+    text: Global urbanization and increasing water demand make efficient water resource management crucial.
+    zone: Background
+END ITEM
+
+ITEM @bouramdane2023
+    text: This study employs Multi-Criteria Decision Making (MCDM) to evaluate smart city water management strategies.
+    zone: Aim
+END ITEM
+
+ITEM @bouramdane2023
+    text: We use representative criteria, employ objective judgment, assign weights through the Analytic Hierarchy Process (AHP), and score strategies based on meeting these criteria.
+    zone: Method
+END ITEM
+
+ITEM @bouramdane2023
+    text: ``Community Engagement and Public Acceptance'' (9.79%) recognizes involvement, while ``Scalability and Adaptability'' (9.35%) addresses changing conditions.
+    zone: Result
+    observation: Public acceptance appears as one evaluation criterion among several with an AHP weight; no relation to another concept is stated.
+END ITEM
+
+ITEM @bouramdane2023
+    text: However, medium-weighted (e.g., ``Educational Campaigns and Public Awareness'', ``Policy and Regulation'', ``Rainwater Harvesting'', ``Offshore Floating Photovoltaic Systems'', ``Collaboration and Partnerships'', ``Graywater Recycling and Reuse'', and ``Distributed Water Infrastructure'') and low-weighted (e.g., ``Water Desalination'') strategies also contribute and can be combined with higher-ranked ones to create customized water management approaches for each smart city's unique context.
+    zone: Conclusion
+END ITEM

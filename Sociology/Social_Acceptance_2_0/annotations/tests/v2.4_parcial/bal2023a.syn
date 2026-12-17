@@ -1,0 +1,71 @@
+SOURCE @bal2023a
+    description: A review of how citizens, users and consumers' fairness perceptions are studied in energy social science, and how social and environmental justice research and interdependent decision-experiments could extend the conceptualization and measurement of fairness in the energy transition.
+    epistemic_model: Triumvirate model of energy justice
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @bal2023a
+    text: Current energy justice literature has developed a strong empirical approach to describe how justice plays a role in energy transitions.
+    zone: Background
+END ITEM
+
+ITEM @bal2023a
+    text: We argue that the individual-level perception measures are insufficiently developed within this field, while they are vital for a successful just energy transition.
+    zone: Gap
+    chain: perception -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "they are vital for a successful just energy transition"; reading: individual-level perception measures are claimed as a prerequisite for a successful just energy transition, so ENABLES with necessity wording.
+END ITEM
+
+ITEM @bal2023a
+    text: Reviewing studies on how people (citizens, users or consumers) perceive fairness in the context of the energy transition, we first investigate how fairness perceptions are currently studied within energy social science.
+    zone: Aim
+END ITEM
+
+ITEM @bal2023a
+    text: Subsequently, we look into social and environmental justice research and interdependent decision-experiments, to map potential extensions of fairness conceptualizations and measures.
+    zone: Aim
+END ITEM
+
+ITEM @bal2023a
+    text: Following the triumvirate model of energy justice - distinguishing distributive, procedural, and recognitive justice - we found that only recently studies also contained recognition justice aspects, while the majority of energy social science studies focuses on either distributive or procedural aspects.
+    zone: Result
+END ITEM
+
+ITEM @bal2023a
+    text: Extending these insights, we argue that environmental justice research provides a potential way of specifying groups to be recognized in the energy transition (i.e., future generations, non-human species, humans worldwide).
+    zone: Conclusion
+END ITEM
+
+ITEM @bal2023a
+    text: Moreover, we propose that interactional justice could be an additional tenet of citizen's fairness perceptions to consider.
+    zone: Conclusion
+END ITEM
+
+ITEM @bal2023a
+    text: Importantly, for a successful global energy transition, in-depth insight into the principles underlying people's justice judgments is necessary.
+    zone: Conclusion
+    chain: knowledge -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "in-depth insight into the principles underlying people's justice judgments is necessary"; reading: insight into justice-judgment principles is stated as a prerequisite for a successful global energy transition; a prescriptive requirement, hence Hypothetical.
+END ITEM
+
+ITEM @bal2023a
+    text: Social justice theorizing and interdependent decisionexperiments offer concrete ways of tapping into these principles.
+    zone: Conclusion
+END ITEM
+
+ITEM @bal2023a
+    text: Interdependent decision-experiments in particular pose a way of measuring fairness tendencies that could be applied to the specific context of the energy transition and be expanded beyond the current research focus measuring distributive justice perceptions.
+    zone: Conclusion
+END ITEM

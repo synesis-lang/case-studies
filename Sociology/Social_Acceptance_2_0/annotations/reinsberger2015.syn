@@ -1,0 +1,26 @@
+SOURCE @reinsberger2015
+    description: The study discusses prospects and challenges of photovoltaics in Austria in moving from a niche to a regime level change in energy transition.
+    epistemic_model: Socio-technical transitions; Strategic management
+    method: SWOT analysis; Analytic hierarchy process; Expert judgement
+    technology: Photovoltaics
+    location_type: Not_specified
+    geographic_context: Austria
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @reinsberger2015
+    text: Hence, characteristics such as rapid reduction in module costs, technological progress and low economies of scale imply that significant promise may be assigned to photovoltaics in terms of its expected contribution to the transformation of our energy system.
+    zone: Conclusion
+    chain: cost -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: setting: module cost reduction
+    note: evidence: "rapid reduction in module costs"; reading: the findings imply promise for photovoltaics' contribution, hedged with 'may'; insight: falling costs underpin expert expectations that photovoltaics can contribute to energy system transformation.
+    chain: technological_advancement -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "technological progress"; reading: listed with cost as a characteristic implying promise; insight: technological progress is seen as a driver of photovoltaics' role in transition.
+END ITEM

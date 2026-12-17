@@ -1,0 +1,42 @@
+SOURCE @mey2023
+    description: The study examines how enabling community participation can enhance the legitimacy of energy transition policy instruments in Germany and Australia, with a focus on institutional legitimation.
+    epistemic_model: Input and output legitimacy theory; Energy policy studies
+    method: Case study
+    technology: Renewable energy technology
+    location_type: Not_specified
+    geographic_context: Germany; Australia
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @mey2023
+    text: Public acceptance is central to the success of a transition agenda but with the increasing uptake of renewable energy technology, achieving and sustaining the public legitimacy for accelerating the energy transition is at risk.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Public acceptance is central to the success of a transition agenda"; reading: central wording treated as a prerequisite, so ENABLES; insight: acceptance is framed as a precondition for transition success, yet sustaining legitimacy is described as at risk.
+END ITEM
+
+ITEM @mey2023
+    text: Drawing on the distinction between input and output legitimacy, we query how enabling community participation can enhance the legitimacy of policy instruments.
+    zone: Aim
+    chain: community_engagement -> INFLUENCES -> policy_support
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "how enabling community participation can enhance the legitimacy of policy instruments"; reading: posed as a question, so Investigated; insight: participation is examined as a route to legitimacy of policy instruments.
+    observation: Legitimacy of policy instruments is mapped to the existing concept policy_support.
+END ITEM
+
+ITEM @mey2023
+    text: While input legitimacy remains high in both Germany and Australia, both examples illustrate how policy instruments can lack legitimacy if decision-makers lose sight of or never properly consider the output dimension of legitimacy.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: when decision-makers neglect the output dimension of legitimacy
+    note: evidence: "policy instruments can lack legitimacy if decision-makers lose sight of"; reading: the cases illustrate that neglecting output legitimacy undermines legitimacy; insight: high input legitimacy does not guarantee legitimacy when output considerations are neglected.
+END ITEM

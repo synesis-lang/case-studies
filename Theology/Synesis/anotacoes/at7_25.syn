@@ -1,0 +1,80 @@
+SOURCE @at7_25
+END SOURCE
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνιεναι
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: afirmada
+    trecho_pt: Mas ele julgava que seus irmãos entendiam
+    trecho_gr: ενομιζεν δε συνιεναι τους αδελφους αυτου
+    evidencia: irmãos (αδελφους) é o sujeito acusativo da oração infinitiva συνιεναι (entendiam)
+    chain: adelphos -> EXERCE -> syniemi
+    nota: a Almeida traduz o infinitivo συνιεναι por 'entendiam'
+END ITEM
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνιεναι
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: afirmada
+    trecho_pt: entendiam que Deus lhes havia de dar liberdade
+    trecho_gr: συνιεναι τους αδελφους αυτου οτι ο θεος δια χειρος αυτου διδωσιν αυτοις σωτηριαν
+    evidencia: entendiam (συνιεναι) que Deus lhes havia de dar liberdade (σωτηριαν): o conteúdo do entendimento é introduzido por οτι
+    chain: syniemi -> APREENDE -> soteria
+    nota: a Almeida traduz σωτηριαν por 'liberdade'
+END ITEM
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: haviam entendido
+    polaridade: negada
+    trecho_pt: seus irmãos [...] eles não o haviam entendido
+    trecho_gr: τους αδελφους αυτου [...] οι δε ου συνηκαν
+    evidencia: eles (οι) é o sujeito de συνηκαν (entendido), retomando τους αδελφους (irmãos)
+    chain: adelphos -> EXERCE -> syniemi
+    nota: a Almeida traduz o aoristo συνηκαν por 'haviam entendido'
+END ITEM
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: haviam entendido
+    polaridade: negada
+    trecho_pt: Mas ele julgava que seus irmãos entendiam que Deus lhes havia de dar liberdade, por sua mão; mas eles não o haviam entendido.
+    trecho_gr: ενομιζεν δε συνιεναι τους αδελφους αυτου οτι ο θεος δια χειρος αυτου διδωσιν αυτοις σωτηριαν οι δε ου συνηκαν
+    evidencia: não o haviam entendido (ου συνηκαν): a negação ου recai sobre o verbo; o objeto não expresso 'o' retoma o conteúdo de οτι, a liberdade (σωτηριαν) que Deus daria
+    chain: syniemi -> APREENDE -> soteria
+    nota: a Almeida traduz σωτηριαν por 'liberdade'
+END ITEM
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνιεναι
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: afirmada
+    trecho_pt: entendiam que Deus lhes havia de dar liberdade
+    trecho_gr: συνιεναι τους αδελφους αυτου οτι ο θεος δια χειρος αυτου διδωσιν αυτοις σωτηριαν
+    evidencia: a oração com οτι é o conteúdo de entendiam (συνιεναι): que Deus (ο θεος) lhes daria (διδωσιν) a liberdade (σωτηριαν)
+    chain: syniemi -> APREENDE -> theos -> CONCEDE -> soteria
+    nota: a Almeida traduz σωτηριαν por 'liberdade'
+END ITEM
+
+ITEM @at7_25
+    verso: At 7.25
+    forma_gr: συνιεναι
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: afirmada
+    trecho_pt: Mas ele julgava que seus irmãos entendiam que Deus lhes havia de dar liberdade, por sua mão
+    trecho_gr: ενομιζεν δε συνιεναι τους αδελφους αυτου οτι ο θεος δια χειρος αυτου διδωσιν αυτοις σωτηριαν
+    evidencia: a oração com οτι, conteúdo de entendiam (συνιεναι), diz que a liberdade (σωτηριαν) viria por sua mão (δια χειρος αυτου): δια com genitivo indica o instrumento
+    chain: syniemi -> APREENDE -> cheir -> MEIO_DE -> soteria
+    nota: a Almeida traduz σωτηριαν por 'liberdade'
+END ITEM

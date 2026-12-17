@@ -1,0 +1,67 @@
+SOURCE @constantinou2024
+    description: A review of building-integrated photovoltaic (BIPV) technologies, with emphasis on semitransparent PV, examining applications, challenges, performance optimization and future prospects for the urban energy transition.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Building-integrated photovoltaics; Semitransparent photovoltaics; Crystalline silicon PV
+    location_type: Onshore
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @constantinou2024
+    text: With the escalating urgency for sustainable energy alternatives, solar power in urban landscapes has gained prominence.
+    zone: Background
+END ITEM
+
+ITEM @constantinou2024
+    text: This review casts a spotlight on BIPV technologies, with a special emphasis on the less-explored semitransparent photovoltaics (PVs).
+    zone: Object
+END ITEM
+
+ITEM @constantinou2024
+    text: An exhaustive examination of current literature and developments sketches BIPV's trajectory, highlighting applications, challenges, and technological strides.
+    zone: Method
+END ITEM
+
+ITEM @constantinou2024
+    text: This meticulous discussion seeks to clarify the status quo, emerging research avenues, and future prospects of BIPV in fostering a greener energy transition.
+    zone: Aim
+    chain: solar_pv_deployment -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "future prospects of BIPV in fostering a greener energy transition"; reading: BIPV is framed as facilitating the transition, a stated aim not a tested finding.
+END ITEM
+
+ITEM @constantinou2024
+    text: By exploring the interplay between architectural design, energy efficiency, and urban planning, this paper aims to solidify the groundwork for future research, reinforcing the sustainability narrative in urban energy infrastructure.
+    zone: Aim
+END ITEM
+
+ITEM @constantinou2024
+    text: This illustration presents a holistic view of the key challenges and barriers confronting the adoption of Building-Integrated Photovoltaic (BIPV) systems. It highlights technical limitations, economic considerations, policy and regulatory hurdles, and social acceptance issues, offering a comprehensive understanding of the multifaceted obstacles in the path of BIPV integration.
+    zone: Result
+    chain: technological_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technical limitations ... obstacles in the path of BIPV integration"; reading: technical limitations are presented as obstacles to BIPV adoption.
+    chain: financial_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "economic considerations ... obstacles"; reading: economic considerations are listed among barriers to BIPV adoption.
+    chain: institutional_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy and regulatory hurdles"; reading: policy and regulatory hurdles are presented as obstacles to BIPV adoption.
+    chain: social_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social acceptance issues"; reading: social acceptance issues are listed among obstacles to BIPV integration.
+    observation: The abstract's illustration lists the barrier categories without separating their evidence.
+END ITEM

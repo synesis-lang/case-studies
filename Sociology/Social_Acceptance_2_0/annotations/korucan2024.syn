@@ -1,0 +1,47 @@
+SOURCE @korucan2024
+    description: The study analyses opportunities and challenges in the development and diffusion of geothermal energy in Turkiye through a qualitative analysis based on the Technological Innovation Systems framework.
+    epistemic_model: Technological Innovation Systems; Socio-technical transitions
+    method: Interviews
+    technology: Geothermal energy
+    location_type: Onshore
+    geographic_context: Turkiye
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @korucan2024
+    text: According to the interviewees, financial and political barriers such as high investor costs, insufficient incentives for power generation, and the lack of incentives for direct utilization, along with lengthy and exhausting permitting processes, still hinder the prevalence of geothermal energy utilization in the country.
+    zone: Result
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: high investor costs
+    note: evidence: "high investor costs" ... "hinder the prevalence"; reading: cost is named as a barrier limiting geothermal utilization; insight: financial burdens on investors restrict geothermal diffusion.
+    chain: economic_incentive -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: incentives for power generation and direct utilization
+    note: evidence: "insufficient incentives for power generation, and the lack of incentives for direct utilization"; reading: lack of incentives noted under incentive's own relation; insight: incentive gaps limit geothermal deployment.
+    chain: regulation -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: lengthy permitting processes
+    note: evidence: "lengthy and exhausting permitting processes"; reading: permitting is a barrier; insight: administrative procedures hinder geothermal expansion.
+    observation: Barriers are attributed to interviewees.
+END ITEM
+
+ITEM @korucan2024
+    text: Respondents find that Geothermal suggests a huge opportunity for the Green Energy transition in Turkiye and aids economic development through increases in employment opportunities and household welfare using combined uses in district heating, electricity, and greenhouse usage.
+    zone: Result
+    chain: deployment -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "huge opportunity for the Green Energy transition"; reading: respondents see geothermal as an opportunity for the transition; insight: geothermal is perceived as a driver of the energy transition.
+    chain: deployment -> INFLUENCES -> economic_value
+    status: Affirmed
+    sign: Positive
+    condition: setting: combined uses in district heating, electricity and greenhouse
+    note: evidence: "aids economic development through increases in employment opportunities and household welfare"; reading: respondents report economic benefits; insight: combined uses are seen to yield economic and welfare gains.
+END ITEM

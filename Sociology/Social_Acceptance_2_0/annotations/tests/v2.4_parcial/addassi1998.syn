@@ -1,0 +1,62 @@
+SOURCE @addassi1998
+    description: The paper outlines California's OSPR efforts to develop an in-situ burning policy for open-water marine oil spills, emphasizing stakeholder coordination, consensus-based policy development and the implications of negative public perception.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: In-situ burning for oil spill response
+    location_type: Offshore
+    geographic_context: California
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @addassi1998
+    text: The use of burning as an available oil spill response method can play an important role in reducing the possible widespread impact of oil spills to marine resources.
+    zone: Background
+    chain: in_situ_burning -> CONSTRAINS -> oil_spill_impact
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "can play an important role in reducing the possible widespread impact of oil spills"; reading: burning is presented as limiting spill impact on marine resources; hedged with 'can'.
+END ITEM
+
+ITEM @addassi1998
+    text: The use of this technology, however, often requires the approval of many different oversight agencies and its use has often been very controversial.
+    zone: Gap
+    chain: in_situ_burning -> CONTESTED-BY -> stakeholders
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "its use has often been very controversial"; reading: use of burning is contested; the actors are not named, so a generic stakeholder node is used.
+    chain: agency_approval -> ENABLES -> in_situ_burning
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "often requires the approval of many different oversight agencies"; reading: approval is stated as a prerequisite for use.
+END ITEM
+
+ITEM @addassi1998
+    text: This paper outlines the current efforts being spearheaded by the Office of Oil Spill Prevention and Response (OSPR) in the California Department of Fish and Game, to develop an in-situ burning policy to address oil spills in the open-water marine environments of the State.
+    zone: Aim
+END ITEM
+
+ITEM @addassi1998
+    text: It describes the importance of early coordination and cooperation amongst the stakeholders in an in-situ burning decision, the formation of a working-group, and a discussion of the consensus approach integral to current policy development efforts.
+    zone: Object
+    chain: stakeholder_coordination -> ENABLES -> in_situ_burning_decision
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of early coordination and cooperation amongst the stakeholders in an in-situ burning decision"; reading: coordination is presented as important to the decision; whether prerequisite or facilitation is not specified.
+END ITEM
+
+ITEM @addassi1998
+    text: The implications of ``negative public perception'' regarding the use of in-situ burning will be discussed and future plans for a public outreach and education program will be outlined.
+    zone: Conclusion
+    chain: public_perception -> INFLUENCES -> in_situ_burning
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "implications of 'negative public perception' regarding the use of in-situ burning"; reading: negative perception is expected to affect use of burning; implications only announced for discussion, not tested.
+    observation: Outreach and education program is a planned response and is not coded as a relation.
+END ITEM

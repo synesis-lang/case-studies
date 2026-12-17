@@ -1,0 +1,21 @@
+SOURCE @ruddat2019
+    description: Empirical analysis of local acceptance of wind farms, solar farms and high-tension power lines in the German energy transition, using a multidimensional typology of acceptance.
+    epistemic_model: Social acceptance research; Typology of acceptance (Schweizer-Ries et al.)
+    method: Survey; Correspondence analysis
+    technology: Wind farms; Solar farms; High-tension power lines
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: 2015
+END SOURCE
+
+ITEM @ruddat2019
+    text: In addition, subset correspondence analyses showed that all four acceptance types are embedded in consistent energy-related perception patterns.
+    zone: Result
+    chain: acceptance -> RELATES-TO -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "all four acceptance types are embedded in consistent energy-related perception patterns"; reading: explicit association without stated direction; insight: acceptance types (protesters, opponents, advocates, supporters) correspond to coherent perception patterns, indicating complex underlying attitudes.
+END ITEM

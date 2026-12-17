@@ -1,0 +1,52 @@
+SOURCE @cranmer2022
+    description: The study examines whether immersive media (VR, 360-degree video) versus 2D photos and videos change public perceptions of and support for wind projects, in the context of U.S. offshore wind growth.
+    epistemic_model: Environmental psychology; Science communication
+    method: Survey; Experiment
+    technology: Wind energy
+    location_type: Not_specified
+    geographic_context: Massachusetts
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cranmer2022
+    text: The industry's modus operandi of presenting the public with 2D photos or 2D videos is inadequate as it does not resolve concerns about projects' visibility and noisiness, but rather per-petuates pre-existing erroneous beliefs.
+    zone: Background
+    chain: communication -> CONSTRAINS -> risk_perception
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: 2D photos or 2D videos
+    note: evidence: "does not resolve concerns about projects' visibility and noisiness"; reading: 2D media fail to resolve concerns, so they limit correction of perceptions; insight: conventional visualisation can entrench misperceptions rather than ease concerns.
+    observation: Stated as established background by the authors; wording 'inadequate' is evaluative.
+END ITEM
+
+ITEM @cranmer2022
+    text: Exposure to more immersive media resulted in more positive perceptions, as well as larger and more positive changes in support for wind projects.
+    zone: Result
+    chain: communication -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: setting: more immersive media (VR, 360 degrees)
+    note: evidence: "more positive changes in support for wind projects"; reading: finding of the study's experiment, positive direction; insight: richer media format raises support relative to conventional 2D media.
+END ITEM
+
+ITEM @cranmer2022
+    text: These findings suggest that traditional media (2D photos, videos) may be counterproductive for informing the public about proposed wind projects.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Negative
+    condition: setting: traditional media (2D photos, videos)
+    note: evidence: "may be counterproductive for informing the public"; reading: hedged interpretation of own findings, so Affirmed; insight: conventional visualisation may undermine rather than build public understanding of proposed projects.
+END ITEM
+
+ITEM @cranmer2022
+    text: Immersive, multimodal media (VR, 360 degrees video) provide more accurate audiovisual information in a format that is easily understood by audiences less familiar with wind technology, leading to more positive attitudes toward wind projects.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: setting: immersive multimodal media; subgroup: audiences less familiar with wind technology
+    note: evidence: "leading to more positive attitudes toward wind projects"; reading: causal wording of interpretation of findings; insight: accurate, easily understood information improves attitudes, especially among unfamiliar audiences.; mechanism: more accurate audiovisual information in an easily understood format.
+END ITEM

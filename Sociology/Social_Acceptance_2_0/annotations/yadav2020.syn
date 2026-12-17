@@ -1,0 +1,42 @@
+SOURCE @yadav2020
+    description: The study explores household awareness of decentralised solar PV systems in rural Uttar Pradesh, India, and how awareness campaigns and subsidies affect deployment.
+    epistemic_model: Energy transitions; Energy poverty and development studies
+    method: Survey
+    technology: Decentralised solar PV
+    location_type: Onshore
+    geographic_context: Uttar Pradesh
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @yadav2020
+    text: Lack of awareness of PV technologies is seen as one of the major barriers limiting the deployment of decentralised systems in rural areas.
+    zone: Background
+    chain: public_awareness -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Lack of awareness of PV technologies is seen as one of the major barriers limiting the deployment"; reading: lack of awareness is coded via awareness's own relation to deployment, framed as a barrier; insight: awareness acts as a prerequisite for decentralised PV deployment in rural areas.
+END ITEM
+
+ITEM @yadav2020
+    text: We found existing awareness-raising campaigns, and subsidies for promoting PV technologies in rural areas are not effective with households preferring word of mouth, experiential learning and village-level awareness programmes than conventional electronic and print media advertising, as preferred by the government and private sectors.
+    zone: Result
+    chain: public_education -> INFLUENCES -> public_awareness
+    status: Negated
+    sign: Positive
+    condition: subgroup: conventional electronic and print media campaigns
+    note: evidence: "existing awareness-raising campaigns, and subsidies ... are not effective"; reading: findings show existing campaigns fail to raise awareness; insight: campaign channel fit with households matters more than campaign existence.
+    observation: Campaigns are coded as public_education, an approximation of awareness-raising campaigns.
+END ITEM
+
+ITEM @yadav2020
+    text: As public awareness precedes solar PV adoption, these findings can be insightful for policymakers, investors and the private enterprises to improve existing informational programmes and devise effective campaigns supporting the demand and therefore development of rural solar PV market.
+    zone: Conclusion
+    chain: public_awareness -> ENABLES -> pv_adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public awareness precedes solar PV adoption"; reading: awareness presented as a precondition for adoption; insight: awareness-building is a prerequisite step for rural solar PV market development.
+END ITEM

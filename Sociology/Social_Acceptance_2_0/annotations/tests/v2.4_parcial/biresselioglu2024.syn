@@ -1,0 +1,53 @@
+SOURCE @biresselioglu2024
+    description: Systematically analyses literature on resistance and opposition to low-carbon energy transitions, investigating the factors driving resistance at micro, meso and macro levels across consumer technologies, renewable energy and smart energy systems.
+    epistemic_model: Not specified
+    method: Systematic review
+    technology: Consumer technologies; Renewable energy; Smart energy systems
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @biresselioglu2024
+    text: The growing energy demand has increased the necessity for low-carbon energy transition to tackle climate change.
+    zone: Background
+    chain: energy_demand -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "growing energy demand has increased the necessity for low-carbon energy transition"; reading: demand growth raises the need for transition, stated as established context.
+END ITEM
+
+ITEM @biresselioglu2024
+    text: Although existing literature primarily centres on the acceptance of these changes and their technologies, the growing number of low-carbon initiatives and renewable energy projects has prompted a substantial increase in literature exploring the social, political, and cultural resistance and opposition to these shifts.
+    zone: Background
+    observation: Describes the state of the literature; no substantive relation between concepts is expressed.
+END ITEM
+
+ITEM @biresselioglu2024
+    text: This study systematically analyses current literature to scrutinise the encountered resistance in transitioning toward a lowcarbon economy. It extensively investigates the factors driving resistance across micro, meso, and macro levels, specifically focusing on three technology categories: consumer technologies, renewable energy, and smart energy systems.
+    zone: Aim
+END ITEM
+
+ITEM @biresselioglu2024
+    text: By synthesising insights from diverse studies that explore the political, social, economic, and cultural contexts of resistance, the primary aim is to contribute to the existing knowledge on energy transition and to provide insights that support more socially sustainable and democratic pathways toward low-carbon societies.
+    zone: Aim
+END ITEM
+
+ITEM @biresselioglu2024
+    text: Moreover, this study presents policy recommendations to address existing and potential resistance and opposition in this transition.
+    zone: Conclusion
+    chain: policy -> CONSTRAINS -> resistance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy recommendations to address existing and potential resistance and opposition"; reading: recommendations are proposed to reduce resistance but efficacy is not reported, hence hypothetical.
+END ITEM
+
+ITEM @biresselioglu2024
+    text: Highlighting the distinctive aspects of each resistance case stresses the significance of acknowledging local intricacies and nuances in comprehending and addressing this resistance.
+    zone: Conclusion
+    observation: Practical implication about acknowledging local nuances; no defensible concept-to-concept relation.
+END ITEM

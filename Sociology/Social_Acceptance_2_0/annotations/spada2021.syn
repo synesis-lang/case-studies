@@ -1,0 +1,22 @@
+SOURCE @spada2021
+    description: Comparative accident risk assessment of deep geothermal energy systems in OECD countries, characterizing and quantifying their technological risks beyond induced seismicity and social acceptance.
+    epistemic_model: Risk assessment; Energy systems analysis
+    method: Modelling; Comparative risk assessment
+    technology: Deep geothermal energy systems; Offshore wind; Solar PV; Hydropower; Hydrogen; Biogas
+    location_type: Not_specified
+    geographic_context: OECD countries
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @spada2021
+    text: A comparison between identified risks is carried out, showing that the stimulation and the operational phases exhibit the highest expected and extreme risks, respectively.
+    zone: Result
+    chain: plant_construction -> INFLUENCES -> risk
+    status: Affirmed
+    sign: Positive
+    condition: phase: stimulation (highest expected risk) and operational (highest extreme risk)
+    note: evidence: "stimulation and the operational phases exhibit the highest expected and extreme risks"; reading: project phase is linked to the level of accident risk; insight: accident risk is concentrated in particular project phases rather than evenly distributed.
+    observation: Plant_construction is used as the closest existing concept for project phases (stimulation, operation).
+END ITEM

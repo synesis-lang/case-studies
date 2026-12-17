@@ -1,0 +1,37 @@
+SOURCE @hoppe2019
+    description: Editorial comment of a special issue asking what social innovation means in the face of energy transition and what its implications are.
+    epistemic_model: Social innovation theory; Socio-technical transitions
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @hoppe2019
+    text: The transition to low carbon energy systems cannot solely rely on technological innovation. It also requires social innovation.
+    zone: Background
+    chain: social_innovation -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "It also requires social innovation"; reading: requirement wording gives ENABLES; insight: technological change alone is insufficient, social innovation is framed as a prerequisite for transition.
+END ITEM
+
+ITEM @hoppe2019
+    text: From these contributions, key topics relevant to social innovation emerge, pertaining to: (i) technological innovation leading to new market models, actor configurations, and institutional settings creating room for social innovation; (ii) new governance arrangements; (iii) community energy, its impact, implications, and social incentives and policy to empower it; (iv) new participative research approaches to test and learn from livings labs and best practices; (v) `green nudges' to stimulate behavioral change; and (vi), serious energy games.
+    zone: Result
+    chain: technological_advancement -> ENABLES -> social_innovation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technological innovation leading to new market models, actor configurations, and institutional settings creating room for social innovation"; reading: technological innovation creates room for social innovation; insight: technology opens space for social innovation through new market and institutional configurations.
+    chain: economic_incentive -> ENABLES -> community_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: community energy
+    note: evidence: "social incentives and policy to empower it"; reading: incentives and policy empower community energy; insight: community energy depends on supportive incentives and policy.
+    observation: Community energy is the referent of 'it'; community_engagement is used as the nearest existing concept.
+END ITEM

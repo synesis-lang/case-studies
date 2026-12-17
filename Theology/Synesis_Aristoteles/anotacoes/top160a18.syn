@@ -1,0 +1,54 @@
+SOURCE @top160a18
+END SOURCE
+
+ITEM @top160a18
+    bekker: 160a22
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: he does not understand
+    polaridade: negada
+    trecho_en: if he does not understand, is always permitted to say 'I do not understand' [...] he ought not to hesitate to say that he does not understand it
+    trecho_gr: μὴ μανθάνοντι εἰπεῖν ὅτι "οὐ μανθάνω" [...] οὐκ ἀποκνητέον τὸ φάναι μὴ συνιέναι
+    evidencia: não entender (μὴ συνιέναι) e não aprender (μὴ μανθάνοντι) são ações paralelas do respondente, ambas sob a permissão (δέδοται) de declarar a não compreensão; o paralelismo é reforçado pela retomada de μανθάνω na fala direta 'οὐ μανθάνω'
+    chain: syniemi -> ASSOCIA_SE_A -> manthano
+    nota: a tradução verte μὴ συνιέναι por 'he does not understand it', acrescentando o objeto 'it' ausente no grego
+END ITEM
+
+ITEM @top160a18
+    bekker: 160a22
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: he does not understand
+    polaridade: negada
+    trecho_en: he ought not to hesitate to say that he does not understand it
+    trecho_gr: οὐκ ἀποκνητέον τὸ φάναι μὴ συνιέναι
+    evidencia: o respondente (ἀποκρινομένῳ) é o sujeito implícito da ação de declarar que não entende (φάναι μὴ συνιέναι); a construção impessoal οὐκ ἀποκνητέον atribui a ele o dever de não hesitar em fazê-lo
+    chain: apokrino -> EXERCE -> syniemi
+    nota: a tradução verte μὴ συνιέναι por 'he does not understand it', acrescentando o objeto 'it' ausente no grego
+END ITEM
+
+ITEM @top160a18
+    bekker: 160a22
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: he does not understand
+    polaridade: negada
+    trecho_en: if what is said be not clear, he ought not to hesitate to say that he does not understand it
+    trecho_gr: ἂν μὴ σαφὲς ᾖ τὸ ῥηθέν, οὐκ ἀποκνητέον τὸ φάναι μὴ συνιέναι
+    evidencia: a condição para declarar que não entende (μὴ συνιέναι) é que o que foi dito não seja claro (ἂν μὴ σαφὲς ᾖ τὸ ῥηθέν); a falta de clareza bloqueia o entendimento
+    chain: syniemi -> IMPEDIDO_POR -> saphes
+    nota: a tradução verte μὴ συνιέναι por 'he does not understand it', acrescentando o objeto 'it' ausente no grego
+END ITEM
+
+ITEM @top160a18
+    bekker: 160a22
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: he does not understand
+    polaridade: negada
+    trecho_en: he ought not to hesitate to say that he does not understand it; for often people encounter some difficulty from assenting to questions that are not clearly put
+    trecho_gr: οὐκ ἀποκνητέον τὸ φάναι μὴ συνιέναι· πολλάκις γὰρ ἐκ τοῦ μὴ σαφῶς ἐρωτηθέντας διδόναι ἀπαντᾷ τι δυσχερές
+    evidencia: a consequência (γάρ) de não entender (μὴ συνιέναι) e ainda assim conceder (διδόναι) a perguntas obscuras é que sobrevém (ἀπαντᾷ) alguma dificuldade (τι δυσχερές); a cadeia liga a falta de entendimento ao resultado adverso
+    chain: syniemi -> RESULTA_EM -> dyscheres
+    nota: a tradução verte μὴ συνιέναι por 'he does not understand it', acrescentando o objeto 'it' ausente no grego
+END ITEM

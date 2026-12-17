@@ -1,0 +1,51 @@
+SOURCE @pike2020
+    description: The paper examines the Precautionary Principle and ALARP as policy and decision-making approaches to the relationship between risk, public perception and industrial development, and proposes a process for choosing between them.
+    epistemic_model: Risk governance; Process safety engineering
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @pike2020
+    text: Public perception plays a critical role in defining the risk versus development relationship.
+    zone: Background
+    chain: perception -> INFLUENCES -> risk
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Public perception plays a critical role in defining the risk versus development relationship"; reading: asserted as established context, with no direction given; insight: public perception shapes how risk is framed in relation to industrial development.
+END ITEM
+
+ITEM @pike2020
+    text: The public perception of risk is dependent on awareness and understanding of potential hazards and their likelihood of occurrence, and most importantly, effective communication of these along with the associated uncertainty.
+    zone: Background
+    chain: public_awareness -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "dependent on awareness and understanding of potential hazards"; reading: dependency wording gives an effect without a stated direction; insight: risk perception is shaped by what the public knows about hazards.
+    chain: communication -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "most importantly, effective communication of these"; reading: communication is called the most important factor; insight: how hazards and uncertainty are communicated is central to how risk is perceived.
+END ITEM
+
+ITEM @pike2020
+    text: Public awareness can have a profound effect on the development of public policy, which in many cases is driven more by perception rather than by sound science.
+    zone: Background
+    chain: public_awareness -> INFLUENCES -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Public awareness can have a profound effect on the development of public policy"; reading: effect stated without a direction; insight: policy can follow public perception more closely than scientific evidence.
+    chain: perception -> INFLUENCES -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "driven more by perception rather than by sound science"; reading: policy is said to be driven by perception in many cases; insight: perception can outweigh scientific evidence in shaping policy.
+END ITEM

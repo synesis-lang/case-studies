@@ -1,0 +1,57 @@
+SOURCE @andolfi2025
+    description: The study develops five sociotechnical design principles and a conceptual architecture for building energy management systems that integrate occupant behavioural strategies with technical solutions in non-residential public sector buildings.
+    epistemic_model: Not specified
+    method: Literature review; Modelling; Case study
+    technology: Building energy management systems
+    location_type: Onshore
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @andolfi2025
+    text: Advocacy for energy efficiency solutions in non-residential buildings, particularly within the public sector, is part of the response to the climate crisis by the European Union (EU).
+    zone: Background
+END ITEM
+
+ITEM @andolfi2025
+    text: Traditional building energy management systems (BEMS) focus primarily on technological advancements but often overlook the influence of occupant behaviour on energy consumption.
+    zone: Gap
+    chain: occupant_behaviour -> INFLUENCES -> energy_consumption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "overlook the influence of occupant behaviour on energy consumption"; reading: the relation is presented as an established influence that traditional BEMS neglect; direction of effect is not stated.
+END ITEM
+
+ITEM @andolfi2025
+    text: This study develops a set of five design principles aimed at bridging this sociotechnical gap by integrating behavioural strategies with technical solutions.
+    zone: Aim
+END ITEM
+
+ITEM @andolfi2025
+    text: Following a design principle (DP) development framework, informed by an integrative literature review and the abstraction hierarchy (AH) method, the study proposes actionable guidelines for designing BEMS architectures.
+    zone: Method
+END ITEM
+
+ITEM @andolfi2025
+    text: A BEMS proof-of- concept (PoC) demonstrates how to apply the design principles and the architecture to potentially optimise the use of renewable energy sources in a public sector building.
+    zone: Result
+    observation: The optimisation of renewable energy use is only a potential outcome; no empirical relation is established.
+END ITEM
+
+ITEM @andolfi2025
+    text: These findings suggest that a sociotechnical approach to BEMS design can significantly enhance energy efficiency, offering valuable insights for stakeholders, such as system designers and energy managers.
+    zone: Conclusion
+    chain: sociotechnical_approach -> INFLUENCES -> energy_efficiency
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "a sociotechnical approach to BEMS design can significantly enhance energy efficiency"; reading: positive effect claimed as an interpretation of the findings, hedged with 'suggest'.
+END ITEM
+
+ITEM @andolfi2025
+    text: Future research should focus on real-world implementation and empirical validation of the proposed principles.
+    zone: Gap
+END ITEM

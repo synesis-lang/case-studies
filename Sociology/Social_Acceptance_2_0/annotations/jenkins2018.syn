@@ -1,0 +1,22 @@
+SOURCE @jenkins2018
+    description: Review of theories and frameworks for understanding and managing the human dimensions of tidal energy, with application to tidal energy development in the United States.
+    epistemic_model: Human dimensions of marine renewable energy; Social acceptance research
+    method: Literature review; Annotated bibliography; Peer review
+    technology: Tidal energy
+    location_type: Offshore
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jenkins2018
+    text: In comparing the functionality of these concepts, most have a realized capacity for understanding costs and benefits, risk and uncertainty. However less than half have a realized capacity for managing costs and benefits and risk, while less than a third have a realized capacity for managing uncertainty.
+    zone: Result
+    chain: policy_framework -> ENABLES -> risk
+    status: Inconclusive
+    sign: Not_applicable
+    condition: setting: capacity for managing risk, costs and benefits (fewer than half of the concepts)
+    note: evidence: "less than half have a realized capacity for managing costs and benefits and risk"; reading: the capacity to manage risk is limited across frameworks, so the relation is coded as partial and unresolved; insight: frameworks mostly help understand risk and uncertainty but rarely help manage them.
+    observation: The concept 'policy_framework' stands in for theories and frameworks, and 'risk' covers risk and uncertainty management; the existing vocabulary has no closer concepts.
+END ITEM

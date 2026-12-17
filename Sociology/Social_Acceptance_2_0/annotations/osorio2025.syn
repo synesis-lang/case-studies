@@ -1,0 +1,37 @@
+SOURCE @osorio2025
+    description: The study explores possible futures for wind capacity deployment in Colombia between 2020 and 2050 through four scenarios, considering political, economic, social acceptance, supply chain and transmission uncertainties.
+    epistemic_model: Energy systems analysis; Scenario planning
+    method: Modelling
+    technology: Offshore wind; Coastal wind
+    location_type: Offshore
+    geographic_context: Colombia
+    stakeholders: Not specified
+    scale: Meso
+    period: 2020-2050
+END SOURCE
+
+ITEM @osorio2025
+    text: Exploiting this technology enables the development of the national electrical system, reducing dependence on hydroelectric generation, strengthening the system against climate seasonality by ensuring supply security, environmental sustainability, and equitable energy access.
+    zone: Background
+    chain: deployment -> INFLUENCES -> energy_security
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "ensuring supply security"; reading: wind exploitation is presented as strengthening the system through supply security; insight: wind deployment is framed as delivering security benefits, which supports its case.
+    chain: deployment -> INFLUENCES -> equitable_access
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "equitable energy access"; reading: presented as an established benefit of exploiting wind; insight: equity benefits are part of the argument for wind deployment.
+END ITEM
+
+ITEM @osorio2025
+    text: Favorable alignment of these factors towards wind diffusion could lead to nearly 29 GW of installed capacity by 2050, representing 40% of the projected total capacity of the electricity sector.
+    zone: Result
+    chain: social_acceptance -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: joint with: political and economic conditions, supply chain development, transmission infrastructure; setting: favorable scenario
+    note: evidence: "Favorable alignment of these factors towards wind diffusion could lead to nearly 29 GW"; reading: factors acting jointly in the favorable scenario; hedged by 'could' as a modelled outcome; insight: wind deployment depends on joint alignment of social acceptance with other factors.
+    observation: These factors refer to those named in the previous sentence, including social acceptance.
+END ITEM

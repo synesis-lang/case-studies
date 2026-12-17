@@ -1,0 +1,32 @@
+SOURCE @deazevedodantas2019
+    description: The study assesses how the arrival of wind power relates to the demands of communities living near wind projects in Brazil's northeast, and its institutional, socio-economic and environmental repercussions, through the Galinhos community case.
+    epistemic_model: Socio-technical transitions; Environmental sociology
+    method: Case study; Content analysis
+    technology: Wind power
+    location_type: Onshore
+    geographic_context: Galinhos
+    stakeholders: Local communities; Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @deazevedodantas2019
+    text: Social and environmental fragilities of local communities, overlooked an exclusionary planning, have led to opposition movements against wind farm implementation.
+    zone: Background
+    chain: top_down_decision_making -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "overlooked an exclusionary planning, have led to opposition movements"; reading: exclusionary planning that overlooks community fragilities is stated as leading to opposition; insight: exclusionary planning that ignores local vulnerabilities generates conflict over wind farms.
+    observation: Exclusionary planning is mapped to top_down_decision_making; opposition movements are mapped to conflict.
+END ITEM
+
+ITEM @deazevedodantas2019
+    text: The perception was that the wind farm did not change the population's socioeconomic conditions and environmental issues require appraisals by the accountable bodies.
+    zone: Result
+    chain: deployment -> INFLUENCES -> economic_advantage
+    status: Negated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "did not change the population's socioeconomic conditions"; reading: the community perceives no change in socioeconomic conditions after the wind farm; insight: wind farm arrival did not deliver perceived local socioeconomic benefits, weakening the justifying narrative.
+END ITEM

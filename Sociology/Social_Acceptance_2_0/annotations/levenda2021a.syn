@@ -1,0 +1,32 @@
+SOURCE @levenda2021a
+    description: Systematic review summarizing documented environmental justice impacts associated with renewable energy technologies in order to ensure renewable energy policies incorporate justice concerns.
+    epistemic_model: Environmental justice; Energy justice
+    method: Systematic review
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @levenda2021a
+    text: Yet many energy technologies classified as renewable have human health and livelihood implications that jeopardize the lives and wellbeing of those already most vulnerable to the impacts of climate change.
+    zone: Gap
+    chain: deployment -> INFLUENCES -> vulnerable_households
+    status: Affirmed
+    sign: Negative
+    condition: setting: renewable energy technologies with human health and livelihood implications
+    note: evidence: "jeopardize the lives and wellbeing of those already most vulnerable"; reading: stated as established background, negative effect on vulnerable groups; insight: renewable technologies can worsen vulnerability, creating a justice tension within decarbonization.
+    observation: Concept deployment stands for renewable energy technologies in general; vulnerable_households is used for the most vulnerable populations.
+END ITEM
+
+ITEM @levenda2021a
+    text: Our review finds that there are ten common renewable energy technologies that have EJ implications documented in the current literature, and that future energy transition policy development needs to ensure these justice concerns are addressed.
+    zone: Conclusion
+    chain: energy_justice -> ENABLES -> policy
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy development needs to ensure these justice concerns are addressed"; reading: prescriptive requirement, so Hypothetical; insight: addressing justice concerns is framed as a prerequisite for sound energy transition policy.
+END ITEM

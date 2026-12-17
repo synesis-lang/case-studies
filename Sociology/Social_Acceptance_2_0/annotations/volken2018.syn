@@ -1,0 +1,47 @@
+SOURCE @volken2018
+    description: The study elicits informed public preferences for low- and zero-carbon electricity portfolios in Switzerland using an informed citizen panel and tracks how knowledge and preferences evolve over time.
+    epistemic_model: Decision science; Energy transition studies
+    method: Informed citizen panel; Group discussions; Longitudinal preference elicitation
+    technology: Low-carbon electricity portfolios; Hydropower; Solar power
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @volken2018
+    text: Decision science literature argues that conventional opinion surveys are limited for making strategic decisions because the elicited opinions may be distorted by misconceptions and awareness gaps that prevail in the public.
+    zone: Background
+    chain: public_awareness -> INFLUENCES -> preference
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "opinions may be distorted by misconceptions and awareness gaps"; reading: literature claim of distortion, hedged with may; insight: uninformed public opinion may misrepresent true preferences, limiting survey value for strategic decisions.
+    observation: Claim is attributed to decision science literature.
+END ITEM
+
+ITEM @volken2018
+    text: In terms of methodologies in decision science, our factsheets, Riskmeter, and group discussions all proved effective in forming the preferences and improving knowledge.
+    zone: Result
+    chain: public_education -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: setting: factsheets, Riskmeter and group discussions
+    note: evidence: "proved effective in forming the preferences"; reading: informational tools shaped preferences; insight: informational tools actively shape, not just reveal, public preferences.
+    chain: public_education -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Positive
+    condition: setting: factsheets, Riskmeter and group discussions
+    note: evidence: "improving knowledge"; reading: tools raised knowledge; insight: structured information effectively increases public knowledge.
+END ITEM
+
+ITEM @volken2018
+    text: But we also intriguingly found that in a longer run the participants tended to revert back to their initial opinions.
+    zone: Result
+    chain: public_education -> INFLUENCES -> preference
+    status: Inconclusive
+    sign: Unspecified
+    condition: phase: four weeks after the intervention
+    note: evidence: "revert back to their initial opinions"; reading: informed preference effect not durable; insight: information-induced preference change may be unstable over time.
+END ITEM

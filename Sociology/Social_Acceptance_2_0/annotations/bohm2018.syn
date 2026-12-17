@@ -1,0 +1,21 @@
+SOURCE @bohm2018
+    description: The study explores the public perception of energy transition pathways, including behaviors, political strategies and technologies, through free associations.
+    epistemic_model: Environmental psychology; Affective image analysis
+    method: Affective image analysis; Free association task
+    technology: Energy transition pathways; Carbon capture and storage; Nuclear power
+    location_type: Not_specified
+    geographic_context: Norway; Germany
+    stakeholders: Students
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bohm2018
+    text: The free associations that people generate suggest that they have vague and unspecific knowledge about energy transition pathways, that they process them in an automatic and intuitive rather than deliberative manner, and that they have clear affective evaluations of the presented components.
+    zone: Conclusion
+    chain: knowledge -> RELATES-TO -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "vague and unspecific knowledge about energy transition pathways"; reading: findings suggest, hedged but Affirmed; insight: public perception of transition pathways rests on thin knowledge combined with clear affective evaluations.
+END ITEM

@@ -1,0 +1,31 @@
+SOURCE @andolfi2025
+    description: The study develops five design principles for building energy management systems (BEMS) in public non-residential buildings that integrate behavioural strategies with technical solutions to bridge the sociotechnical gap.
+    epistemic_model: Sociotechnical systems theory; Design science research
+    method: Literature review; Abstraction hierarchy method; Case study
+    technology: Building energy management systems
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @andolfi2025
+    text: Traditional building energy management systems (BEMS) focus primarily on technological advancements but often overlook the influence of occupant behaviour on energy consumption.
+    zone: Gap
+    chain: occupant_behaviour -> INFLUENCES -> energy_consumption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influence of occupant behaviour on energy consumption"; reading: stated as established background, direction unspecified; insight: BEMS design neglects behavioural drivers of consumption, leaving a sociotechnical gap.
+END ITEM
+
+ITEM @andolfi2025
+    text: These findings suggest that a sociotechnical approach to BEMS design can significantly enhance energy efficiency, offering valuable insights for stakeholders, such as system designers and energy managers.
+    zone: Conclusion
+    chain: sociotechnical_approach -> INFLUENCES -> energy_efficiency
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "can significantly enhance energy efficiency"; reading: hedged interpretation of the study's findings (suggest), kept Affirmed; insight: combining human and technical factors in system design is presented as improving efficiency.
+END ITEM

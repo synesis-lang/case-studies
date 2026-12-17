@@ -1,0 +1,27 @@
+SOURCE @chapman2022
+    description: The study investigates the potential role of flying vehicles in progressing the energy transition, considering their ethical, legal and social issues alongside energy and environmental impacts.
+    epistemic_model: Socio-technical transitions; Ethical, legal and social issues (ELSI) research
+    method: Literature review
+    technology: Flying vehicles
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @chapman2022
+    text: We find that flying vehicles could drive the energy transition and the hydrogen economy and that their widespread adoption could engender shared socio-environmental benefits.
+    zone: Result
+    chain: adoption -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "flying vehicles could drive the energy transition"; reading: modal 'could' hedges a finding from the literature review, so it is Affirmed with a hedge; insight: new transport technologies are framed as potential accelerators of the energy transition, not only as objects of acceptance.
+    chain: adoption -> INFLUENCES -> social_consequence
+    status: Affirmed
+    sign: Positive
+    condition: condition: widespread adoption
+    note: evidence: "widespread adoption could engender shared socio-environmental benefits"; reading: hedged finding of positive outcomes; insight: wider adoption is linked to shared societal and environmental benefits.
+    observation: Concept social_consequence is used for the shared socio-environmental benefits.
+END ITEM

@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Research in progress: kept out of search engines. nginx repeats it in X-Robots-Tag. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Social Acceptance Evidence Map — DGT.7 Hu-Tech Lab</title>
+<meta name="description" content="Evidence map of the social acceptance literature on energy technologies: factors, relations, conditions and the excerpts that support each claim.">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preload" href="fonts/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="preload" href="data.json" as="fetch" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<a class="pular" href="#principal">Skip to content</a>
+
+<header>
+  <div class="topo">
+    <div class="logos">
+      <a href="https://www5.usp.br/" title="Universidade de São Paulo"><img src="img/usp-logo.png" alt="USP — Universidade de São Paulo" class="logo-usp"></a>
+      <span class="divisor" aria-hidden="true"></span>
+      <a href="https://sites.usp.br/otic/" title="Offshore Technology Innovation Centre"><img src="img/otic-logo.png" alt="OTIC — Offshore Technology Innovation Centre" class="logo-otic"></a>
+    </div>
+    <a class="marca" href="#/overview">
+      <span class="marca-sup">DGT.7 · Hu-Tech Lab</span>
+      <span class="marca-tit">Social Acceptance Evidence Map</span>
+    </a>
+    <div class="cobertura" id="cobertura" role="note"></div>
+  </div>
+</header>
+<nav class="abas-barra" aria-label="Sections">
+  <div class="abas">
+    <a href="#/overview" data-tela="overview">Overview</a>
+    <a href="#/network" data-tela="network">Network</a>
+    <a href="#/concepts" data-tela="concepts">Concepts</a>
+    <a href="#/studies" data-tela="studies">Studies</a>
+    <a href="#/map" data-tela="map">Map</a>
+    <a href="#/themes" data-tela="themes">Themes</a>
+    <a href="#/evidence" data-tela="evidence">Evidence</a>
+    <a href="#/aspects" data-tela="aspects">Aspects</a>
+    <a href="#/about" data-tela="about">About</a>
+  </div>
+</nav>
+
+<main id="principal" tabindex="-1">
+
+  <p class="carga" id="carga" role="status">Loading the evidence map…</p>
+
+  <!-- ===================================================== OVERVIEW -->
+  <section class="tela" id="tela-overview" hidden>
+    <div class="hero">
+      <h1>What shapes the social acceptance of energy technologies?</h1>
+      <p class="sub">Every claim in the abstracts of the corpus about the factors of acceptance:
+        what enables, influences, constrains, contests or supports what, with its epistemic status,
+        its direction, the conditions under which it holds and the excerpt that supports it.</p>
+      <p class="achado" id="achado"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="colunas colunas-lead">
+      <div class="painel">
+        <h2 class="rotulo">Most central factors</h2>
+        <div id="graf-centrais"></div>
+        <p class="dica">Number of studies in which the factor takes part in a relation. Click to open it.</p>
+      </div>
+      <div class="coluna-pilha">
+        <div class="painel">
+          <h2 class="rotulo">Relation types</h2>
+          <div id="graf-relacoes"></div>
+          <p class="dica">Click a type to read its excerpts in Evidence. Hover to see its definition.</p>
+        </div>
+        <div class="painel">
+          <h2 class="rotulo">Epistemic status of the claims</h2>
+          <div id="graf-status"></div>
+          <p class="dica">Whether the abstract asserts the relation, proposes it, investigates it, denies it
+            or reports inconclusive evidence. Click a status to read its excerpts.</p>
+        </div>
+      </div>
+    </div>
+
+    <details class="mais-vistas">
+      <summary>More descriptive views: publication years, study context, rhetorical zones, dimensions</summary>
+      <div class="painel">
+        <h2 class="rotulo">Studies by publication year</h2>
+        <div id="graf-anos"></div>
+      </div>
+
+      <div class="painel">
+        <h2 class="rotulo">Study context</h2>
+        <div class="contexto-grid" id="graf-contexto"></div>
+        <p class="dica">Only studies whose abstract states the field are counted; a study can have more
+          than one value (two technologies, two countries). Click a value to list the studies.</p>
+      </div>
+
+      <div class="colunas">
+        <div class="painel">
+          <h2 class="rotulo">Where the claims sit in the abstract (rhetorical zone)</h2>
+          <div id="graf-zonas"></div>
+          <p class="dica">Click a zone to read its excerpts.</p>
+        </div>
+        <div class="painel">
+          <h2 class="rotulo">Acceptance dimension of the factors</h2>
+          <div id="graf-dimensoes"></div>
+          <p class="dica">Wüstenhagen, Wolsink and Bürer’s triangle (community, market, socio-political),
+            plus a technical-scientific context kept for this project. Count of factors.</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ===================================================== NETWORK -->
+  <section class="tela" id="tela-network" hidden>
+    <h1>Network of factors</h1>
+    <p class="sub">Each node is a factor; each arrow, a relation stated in at least one abstract. Line
+      thickness grows with the number of studies; dashed lines are hypotheses, dotted lines are open
+      questions. Select a node for a summary, then open the factor from the side panel. Prefer a list?
+      Use the factor list under the graph or the <a href="#/concepts">Concepts</a> tab.</p>
+    <div data-nota-ia></div>
+    <details class="filtros-det" id="det-filtros-rede" open>
+      <summary>Filters</summary>
+      <div class="filtros" id="filtros-rede"></div>
+    </details>
+    <p class="meta resumo-rede" id="rede-resumo" role="status" aria-live="polite"></p>
+    <div class="legenda legenda-topo" id="legenda-rede"></div>
+    <div class="mapa-area">
+      <div class="mapa-principal"><div class="grafo grafo-grande" id="grafo-rede" role="img" aria-label="Network of relations between factors. A keyboard-friendly list of the same factors follows the graph."></div></div>
+      <aside class="mapa-lado" id="rede-lado" aria-live="polite"><p class="vazio">Select a node.</p></aside>
+    </div>
+    <details class="lista-fatores" id="rede-lista-det">
+      <summary>Factors in this view, as a list</summary>
+      <div id="rede-lista"></div>
+    </details>
+    <div data-glossario></div>
+  </section>
+
+  <!-- ===================================================== CONCEPTS -->
+  <section class="tela" id="tela-concepts" hidden>
+    <div class="lista-detalhe">
+      <div class="lista" id="lista-conceitos-caixa">
+        <label class="busca"><span class="sr">Search factor</span>
+          <input type="search" id="busca-conceito" placeholder="Search a factor, e.g. trust, cost, distance" autocomplete="off"></label>
+        <div class="busca-filtros">
+          <select id="filtro-topico-conceito" aria-label="Filter by theme"><option value="">All themes</option></select>
+          <select id="filtro-dim-conceito" aria-label="Filter by acceptance dimension"><option value="">All dimensions</option></select>
+          <button type="button" class="limpar" id="limpar-conceitos" hidden>Clear filters</button>
+        </div>
+        <ul id="lista-conceitos"></ul>
+      </div>
+      <div class="detalhe" id="detalhe-conceito"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================== STUDIES -->
+  <section class="tela" id="tela-studies" hidden>
+    <div class="lista-detalhe">
+      <div class="lista" id="lista-estudos-caixa">
+        <label class="busca"><span class="sr">Search study</span>
+          <input type="search" id="busca-estudo" placeholder="Search title, author, country…" autocomplete="off"></label>
+        <div class="busca-filtros">
+          <select id="filtro-tec" aria-label="Filter by technology"><option value="">Any technology</option></select>
+          <select id="filtro-geo" aria-label="Filter by country or region"><option value="">Any territory</option></select>
+          <select id="filtro-loc" aria-label="Filter by siting"><option value="">Any siting</option></select>
+          <select id="filtro-escala" aria-label="Filter by scale"><option value="">Any scale</option></select>
+          <select id="filtro-metodo" aria-label="Filter by method"><option value="">Any method</option></select>
+          <select id="ordem-estudos" aria-label="Sort studies">
+            <option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option></select>
+          <button type="button" class="limpar" id="limpar-estudos" hidden>Clear filters</button>
+        </div>
+        <p class="contagem" id="contagem-estudos" role="status"></p>
+        <ul id="lista-estudos"></ul>
+      </div>
+      <div class="detalhe" id="detalhe-estudo"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================== MAP -->
+  <section class="tela" id="tela-map" hidden>
+    <h1>Where the studies were carried out</h1>
+    <p class="sub">Countries shaded by the number of studies whose abstract names a territory in them.
+      Select a country to see the studies; the ranked list beside the map does the same without a pointer.</p>
+    <div class="mapa-geo-area">
+      <div class="painel mapa-geo-painel">
+        <div id="mapa-geo" class="mapa-geo" aria-label="Choropleth map of the number of studies per country"></div>
+        <div class="legenda-calor" id="legenda-mapa"></div>
+      </div>
+      <div class="painel">
+        <h2 class="rotulo">Countries by number of studies</h2>
+        <ol class="rank-paises" id="rank-paises"></ol>
+      </div>
+    </div>
+    <div id="detalhe-pais" aria-live="polite"></div>
+    <div class="painel" id="sem-mapa"></div>
+    <p class="meta nota-mapa" id="nota-mapa"></p>
+  </section>
+
+  <!-- ===================================================== THEMES -->
+  <section class="tela" id="tela-themes" hidden>
+    <h1>Themes</h1>
+    <p class="sub">Broad themes that group the factors, the studies that touch each one and how the
+      themes relate to each other.</p>
+    <div class="colunas">
+      <div class="painel">
+        <h2 class="rotulo">Themes by reach: number of studies</h2>
+        <div id="lista-temas"></div>
+      </div>
+      <div class="painel">
+        <h2 class="rotulo">Relations between themes</h2>
+        <div id="matriz-temas"></div>
+        <p class="dica">Rows: theme of the factor that acts; columns: theme of the factor that is
+          affected. Darker cells hold more relations. Click a cell to see them.</p>
+      </div>
+    </div>
+    <div id="detalhe-tema"></div>
+  </section>
+
+  <!-- ===================================================== EVIDENCE -->
+  <section class="tela" id="tela-evidence" hidden>
+    <h1>Evidence</h1>
+    <p class="sub">Every annotated excerpt, filterable by what it claims and where it sits in the abstract.</p>
+    <div data-nota-ia></div>
+    <div data-glossario></div>
+    <div class="filtros">
+      <input type="search" id="busca-evidencia" class="busca-curta" placeholder="Search excerpts…" autocomplete="off" aria-label="Search excerpts">
+      <select id="ev-zona" aria-label="Rhetorical zone"><option value="">Any rhetorical zone</option></select>
+      <select id="ev-rel" aria-label="Relation type"><option value="">Any relation</option></select>
+      <select id="ev-status" aria-label="Epistemic status"><option value="">Any status</option></select>
+      <select id="ev-sinal" aria-label="Sign"><option value="">Any sign</option></select>
+      <select id="ev-tec" aria-label="Technology"><option value="">Any technology</option></select>
+      <select id="ev-ordem" aria-label="Sort excerpts">
+        <option value="">As coded</option><option value="new">Newest study first</option><option value="az">Study A–Z</option><option value="zone">Rhetorical zone</option></select>
+      <label class="check"><input type="checkbox" id="ev-cond"> Only with conditions</label>
+      <button type="button" class="limpar" id="limpar-evidencia" hidden>Clear filters</button>
+      <button type="button" class="limpar" id="exportar-evidencia">Export filtered (CSV)</button>
+      <span class="contagem" id="contagem-evidencias" role="status"></span>
+    </div>
+    <div id="lista-evidencias"></div>
+  </section>
+
+  <!-- ===================================================== ASPECTS -->
+  <section class="tela" id="tela-aspects" hidden>
+    <h1>Aspects</h1>
+    <p class="sub">The modal nature of the factors (Dooyeweerd’s aspects, from the most material to
+      the most normative) crossed with themes or acceptance dimensions. Click a cell to list its factors.</p>
+    <div class="painel">
+      <div class="calor-topo">
+        <div class="grupo-filtro"><span>Rows</span>
+          <button class="chip" data-linhas="topic" aria-pressed="true">Themes</button>
+          <button class="chip" data-linhas="dimension" aria-pressed="false">Acceptance dimension</button>
+        </div>
+        <div class="legenda-calor" id="legenda-calor"></div>
+      </div>
+      <div class="calor-rolagem"><table class="calor" id="tabela-calor"></table></div>
+    </div>
+    <div id="detalhe-aspecto"></div>
+  </section>
+
+  <!-- ===================================================== ABOUT -->
+  <section class="tela texto-corrido" id="tela-about" hidden>
+    <h1>About this map</h1>
+    <div id="sobre"></div>
+  </section>
+
+</main>
+
+<div class="dica-flutuante" id="dica" role="tooltip" hidden></div>
+
+<footer>
+  <div class="rodape-marca"><span class="barra-amarela" aria-hidden="true"></span>
+    <p><b>DGT.7 — Hu-Tech Lab:</b> Use of virtual reality tools for the assessment of public perception
+      and human-technology interaction on the development of offshore exploration.<br>
+      Project lead: Gustavo R. S. Assi ·
+      <a href="https://sites.usp.br/otic/">Offshore Technology Innovation Centre (OTIC)</a> ·
+      <a href="https://www5.usp.br/">Universidade de São Paulo</a></p>
+  </div>
+  <p>Annotated with the <a href="https://github.com/synesis-lang">Synesis</a> language. Every claim is
+    traceable to the literal excerpt of its source abstract. <span id="rodape-versao"></span></p>
+</footer>
+
+<noscript><p class="aviso">This dashboard requires JavaScript.</p></noscript>
+</body>
+</html>

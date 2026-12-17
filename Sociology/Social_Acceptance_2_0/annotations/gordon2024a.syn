@@ -1,0 +1,41 @@
+SOURCE @gordon2024a
+    description: The study explores the heterogeneity of consumer responses towards domestic hydrogen homes through a 'domestic hydrogen acceptance matrix'.
+    epistemic_model: Consumer behaviour; Diffusion of innovations
+    method: Survey
+    technology: Hydrogen-fuelled home heating and cooking
+    location_type: Onshore
+    geographic_context: United Kingdom
+    stakeholders: Consumers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @gordon2024a
+    text: For the transition to transpire, the attitudes and perceptions of consumers must be factored into policy making efforts.
+    zone: Background
+    chain: attitude -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the attitudes and perceptions of consumers must be factored into policy making"; reading: prerequisite wording (must) for the transition, a requirement and so Hypothetical; insight: consumer attitudes are framed as a precondition for a successful transition.
+END ITEM
+
+ITEM @gordon2024a
+    text: The results draw attention to the importance of interest and engagement in environmental issues, knowledge and awareness of renewable energy technologies, and early adoption potential, as key drivers of domestic hydrogen acceptance.
+    zone: Result
+    chain: interest -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "key drivers of domestic hydrogen acceptance"; reading: drivers implies a positive influence; insight: environmental interest and engagement drive acceptance of domestic hydrogen.
+    chain: knowledge -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "knowledge and awareness of renewable energy technologies"; reading: listed as a key driver; insight: familiarity with renewables supports hydrogen acceptance.
+    chain: adoption -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "early adoption potential"; reading: key driver of acceptance; insight: early-adopter disposition is linked to higher acceptance.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @platje2022
+    description: Examines the relationship between social paradigms, perceptions of environmental resources and sinks, and systemic risk perception in large-scale energy production (nuclear power plants) to support transition towards decentralized, resilient energy supply.
+    epistemic_model: Environmental sociology; New ecological paradigm
+    method: Survey; Regression analysis
+    technology: Nuclear power plants
+    location_type: Onshore
+    geographic_context: Poland
+    stakeholders: Students
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @platje2022
+    text: This transition is hampered because important players in energy markets (governments and oligopolies), while supporting large-scale solutions, avoid or block systemic changes.
+    zone: Background
+    chain: energy_transition -> CONTESTED-BY -> local_authorities
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "avoid or block systemic changes"; reading: governments and oligopolies resist systemic change; insight: incumbent market actors favour large-scale solutions and obstruct systemic transition.
+    observation: Actors are governments and oligopolies; mapped to the closest existing concept local_authorities.
+END ITEM
+
+ITEM @platje2022
+    text: Technological optimism and belief in markets are predictors of optimism about resource shortages and neglect of system risk.
+    zone: Result
+    chain: optimism -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "predictors of optimism about resource shortages and neglect of system risk"; reading: predictive wording, neglect of risk implies lower risk perception; insight: technological optimism and market belief reduce attention to systemic risk.
+END ITEM
+
+ITEM @platje2022
+    text: The results indicate that a lack of political liberalism and a negative attitude towards sustainable business practices amplify system risks in, e.g., large-scale nuclear energy projects.
+    zone: Conclusion
+    chain: attitude -> INFLUENCES -> risk
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: negative attitude towards sustainable business practices
+    note: evidence: "amplify system risks"; reading: results indicate; insight: weaker sustainability attitudes and lack of liberalism go with greater system risk in nuclear projects.
+END ITEM

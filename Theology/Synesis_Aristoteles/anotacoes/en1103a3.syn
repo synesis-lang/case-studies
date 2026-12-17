@@ -1,0 +1,98 @@
+SOURCE @en1103a3
+END SOURCE
+
+ITEM @en1103a3
+    bekker: 1103a5
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: Wisdom or intelligence and Prudence are intellectual
+    trecho_gr: σοφίαν μὲν καὶ σύνεσιν καὶ φρόνησιν διανοητικάς
+    evidencia: sabedoria (σοφίαν), entendimento (σύνεσιν) e prudência (φρόνησιν) em série coordenada por μέν... καί... καί, sob o predicado virtudes intelectuais (διανοητικάς)
+    chain: synesis -> ASSOCIA_SE_A -> sophia
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a5
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: Wisdom or intelligence and Prudence are intellectual
+    trecho_gr: σοφίαν μὲν καὶ σύνεσιν καὶ φρόνησιν διανοητικάς
+    evidencia: entendimento (σύνεσιν) e prudência (φρόνησιν) coordenados por καί na série das virtudes intelectuais (διανοητικάς)
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a5
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: Wisdom or intelligence and Prudence are intellectual
+    trecho_gr: σοφίαν μὲν καὶ σύνεσιν καὶ φρόνησιν διανοητικάς
+    evidencia: entendimento (σύνεσιν) classificado como virtude intelectual pelo adjetivo predicativo διανοητικάς
+    chain: dianoetikos -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a5
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: Some forms of virtue are called intellectual virtues, others moral virtues: Wisdom or intelligence and Prudence are intellectual
+    trecho_gr: λέγομεν γὰρ αὐτῶν τὰς μὲν διανοητικὰς τὰς δὲ ἠθικάς, σοφίαν μὲν καὶ σύνεσιν καὶ φρόνησιν διανοητικάς
+    evidencia: entendimento (σύνεσιν) apresentado como uma das formas de virtude (ἡ ἀρετὴ) diferenciadas pela divisão da alma
+    chain: synesis -> ASSOCIA_SE_A -> arete
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a8
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: intelligent
+    polaridade: negada
+    trecho_en: we do not say that he is wise or intelligent, but gentle or temperate
+    trecho_gr: οὐ λέγομεν ὅτι σοφὸς ἢ συνετὸς ἀλλ' ὅτι πρᾶος ἢ σώφρων
+    evidencia: inteligente (συνετὸς) e gentil (πρᾶος) em antítese por ἀλλ' ὅτι: ao descrever o caráter moral não se diz inteligente, mas gentil
+    chain: synetos -> OPOE_SE_A -> praos
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a8
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: intelligent
+    polaridade: negada
+    trecho_en: we do not say that he is wise or intelligent, but gentle or temperate
+    trecho_gr: οὐ λέγομεν ὅτι σοφὸς ἢ συνετὸς ἀλλ' ὅτι πρᾶος ἢ σώφρων
+    evidencia: inteligente (συνετὸς) e temperante (σώφρων) em antítese por ἀλλ' ὅτι: ao descrever o caráter moral não se diz inteligente, mas temperante
+    chain: synetos -> OPOE_SE_A -> sophron
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a8
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: intelligent
+    polaridade: negada
+    trecho_en: we do not say that he is wise or intelligent
+    trecho_gr: οὐ λέγομεν ὅτι σοφὸς ἢ συνετὸς
+    evidencia: sábio (σοφὸς) e inteligente (συνετὸς) coordenados por ἤ sob a mesma negação (οὐ λέγομεν)
+    chain: synetos -> ASSOCIA_SE_A -> sophos
+END ITEM
+
+ITEM @en1103a3
+    bekker: 1103a8
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: intelligent
+    polaridade: negada
+    trecho_en: When describing a man’s moral character we do not say that he is wise or intelligent
+    trecho_gr: λέγοντες γὰρ περὶ τοῦ ἤθους οὐ λέγομεν ὅτι σοφὸς ἢ συνετὸς
+    evidencia: inteligente (συνετὸς) negado como descrição do caráter moral (περὶ τοῦ ἤθους): a negação recai sobre o dizer, e o contraste é com o domínio do caráter
+    chain: synetos -> OPOE_SE_A -> ethos
+END ITEM

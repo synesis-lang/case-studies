@@ -1,0 +1,74 @@
+SOURCE @en1181a14
+END SOURCE
+
+ITEM @en1181a14
+    bekker: 1181a18
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: understanding
+    polaridade: negada
+    trecho_en: as if even this selection did not call for understanding
+    trecho_gr: ὥσπερ οὐδὲ τὴν ἐκλογὴν οὖσαν συνέσεως
+    evidencia: seleção (ἐκλογήν) e entendimento (συνέσεως) ligados por genitivo: a seleção é do entendimento, ou seja, pertence ao entendimento
+    chain: synesis -> ASSOCIA_SE_A -> ekloge
+END ITEM
+
+ITEM @en1181a14
+    bekker: 1181a18
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: understanding
+    polaridade: negada
+    trecho_en: as if even this selection did not call for understanding, and as if to judge correctly were not a very difficult task
+    trecho_gr: ὥσπερ οὐδὲ τὴν ἐκλογὴν οὖσαν συνέσεως καὶ τὸ κρῖναι ὀρθῶς μέγιστον
+    evidencia: entendimento (συνέσεως) e julgar corretamente (κρῖναι ὀρθῶς) coordenados por καί, sob a mesma negação (οὐδὲ)
+    chain: synesis -> ASSOCIA_SE_A -> krino
+END ITEM
+
+ITEM @en1181a14
+    bekker: 1181a20
+    forma_gr: συνιᾶσιν
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: It is only the experts in an art who can judge correctly the productions of that art, and who understand the means and the method by which perfection is attained
+    trecho_gr: οἱ γὰρ ἔμπειροι περὶ ἕκαστα κρίνουσιν ὀρθῶς τὰ ἔργα, καὶ δι' ὧν ἢ πῶς ἐπιτελεῖται συνιᾶσιν
+    evidencia: os experientes (ἔμπειροι) são o sujeito do verbo entendem (συνιᾶσιν)
+    chain: empeiros -> EXERCE -> syniemi
+END ITEM
+
+ITEM @en1181a14
+    bekker: 1181a20
+    forma_gr: συνιᾶσιν
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: who understand the means and the method by which perfection is attained
+    trecho_gr: καὶ δι' ὧν ἢ πῶς ἐπιτελεῖται συνιᾶσιν
+    evidencia: entendem (συνιᾶσιν) tem como objeto a oração indireta introduzida por δι' ὧν ἢ πῶς: os meios e o modo pelos quais a obra é realizada (ἐπιτελεῖται)
+    chain: syniemi -> APREENDE -> epiteleo
+END ITEM
+
+ITEM @en1181a14
+    bekker: 1181a20
+    forma_gr: συνιᾶσιν
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: It is only the experts in an art who can judge correctly the productions of that art, and who understand the means and the method by which perfection is attained
+    trecho_gr: οἱ γὰρ ἔμπειροι περὶ ἕκαστα κρίνουσιν ὀρθῶς τὰ ἔργα, καὶ δι' ὧν ἢ πῶς ἐπιτελεῖται συνιᾶσιν
+    evidencia: julgam (κρίνουσιν) e entendem (συνιᾶσιν) coordenados por καί, ambos predicados dos experientes (ἔμπειροι)
+    chain: syniemi -> ASSOCIA_SE_A -> krino
+END ITEM
+
+ITEM @en1181a14
+    bekker: 1181a20
+    forma_gr: συνιᾶσιν
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: who understand the means and the method by which perfection is attained, and know which elements harmonize with which
+    trecho_gr: καὶ δι' ὧν ἢ πῶς ἐπιτελεῖται συνιᾶσιν, καὶ ποῖα ποίοις συνᾴδει
+    evidencia: entendem (συνιᾶσιν) e sabem o que combina com o quê (συνᾴδει) coordenados por καί, ambos predicados dos experientes (ἔμπειροι)
+    chain: syniemi -> ASSOCIA_SE_A -> synado
+END ITEM

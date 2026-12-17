@@ -1,0 +1,32 @@
+SOURCE @dumbrell2022
+    description: The study analyses how important six hydrogen industry characteristics are to residents' decisions to support a hydrogen industry in South Australia and Victoria.
+    epistemic_model: Social licence to operate; Energy social science
+    method: Survey; Fractional multinomial logit model
+    technology: Hydrogen
+    location_type: Not_specified
+    geographic_context: South Australia; Victoria
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @dumbrell2022
+    text: However, it is expected that any transition to hydrogen at a meaningful scale or rate, will be dependent on the industry obtaining a social licence, underpinned by public acceptance.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: transition to hydrogen at meaningful scale or rate
+    note: evidence: "dependent on the industry obtaining a social licence, underpinned by public acceptance"; reading: dependency wording gives prerequisite first, and the expectation is hypothetical; insight: hydrogen scale-up is framed as contingent on public acceptance.
+END ITEM
+
+ITEM @dumbrell2022
+    text: Fractional multinomial logit model estimates found socio-demographic (e.g. age, location) and attitudinal characteristics (e.g. concern about climate change, hydrogen knowledge) statistically significantly influenced individuals' importance ratings of hydrogen industry characteristics.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> expectation
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: socio-demographic and attitudinal characteristics such as age, location, climate concern, hydrogen knowledge
+    note: evidence: "statistically significantly influenced individuals' importance ratings"; reading: significant effect with no direction stated; insight: public priorities for hydrogen vary with demographic and attitudinal profile rather than being uniform.
+    observation: Importance ratings of industry characteristics are treated as public expectations, a mapping to the existing concept expectation.
+END ITEM

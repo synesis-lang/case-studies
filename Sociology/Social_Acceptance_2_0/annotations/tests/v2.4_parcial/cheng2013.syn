@@ -1,0 +1,79 @@
+SOURCE @cheng2013
+    description: The study presents the 'Green Town' community-scale air-capture CCS concept and evaluates public acceptance of it, compared with conventional CCS, through questionnaire surveys in two cities.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Carbon capture and storage; Direct air capture
+    location_type: Not_specified
+    geographic_context: Southampton; Hamburg
+    studied_population: General public
+    scale: Macro
+    period: 2011
+END SOURCE
+
+ITEM @cheng2013
+    text: This paper describes a novel CO2 mitigation concept named ``Green Town''.
+    zone: Object
+END ITEM
+
+ITEM @cheng2013
+    text: The entire system is meant to be built within a community and in this way to inspire and interest the public and the younger generation regarding CCS technology.
+    zone: Background
+    observation: Design intent of the concept, stated as a purpose rather than a tested relation, so no chain is coded.
+END ITEM
+
+ITEM @cheng2013
+    text: With enhanced public understanding of CO2 mitigation via CCS techniques it is therefore possible to engage the public in the early stage of CCS implementation.
+    zone: Background
+    chain: understanding -> ENABLES -> public_engagement
+    status: Hypothetical
+    sign: Not_applicable
+    condition: phase: early stage of CCS implementation
+    note: evidence: "it is therefore possible to engage the public in the early stage of CCS implementation"; reading: understanding is presented as making engagement possible (facilitation, not strict prerequisite), asserted as possibility rather than tested.
+END ITEM
+
+ITEM @cheng2013
+    text: To evaluate public acceptance of the ``Green Town'' concept, questionnaire surveys were designed and carried in Southampton, UK and Hamburg, Germany in August 2011.
+    zone: Method
+END ITEM
+
+ITEM @cheng2013
+    text: It is shown that generally there was a direct correlation between positive perception of CCS and positive perception of the ``Green Town'' idea.
+    zone: Result
+    chain: public_perception -> RELATES-TO -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: perception of CCS and of the Green Town idea
+    note: evidence: "a direct correlation between positive perception of CCS and positive perception of the ``Green Town'' idea"; reading: correlational wording, so RELATES-TO with positive sign; no causal direction stated.
+    observation: Concepts are generalised: perception of CCS is the predictor and perception of the Green Town idea is the outcome.
+END ITEM
+
+ITEM @cheng2013
+    text: There was a stronger preference for the ``Green Town'' concept than for conventional CCS.
+    zone: Result
+    observation: Comparative preference between two options; no relation between distinct concepts is stated, so no chain is coded.
+END ITEM
+
+ITEM @cheng2013
+    text: This provides evidence that the idea of engaging the public through the ``Green Town'' concept could play an important role in laying a strong foundation for public interest in CCS projects.
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "could play an important role in laying a strong foundation for public interest in CCS projects"; reading: hedged ('could') facilitation claim, so Hypothetical; foundation for interest mapped to acceptance-related support.
+END ITEM
+
+ITEM @cheng2013
+    text: To explore the diversity of opinions on the ``Green Town'' idea and CCS between the two surveyed cities, a comparison of results from Southampton and Hamburg is also presented.
+    zone: Aim
+END ITEM
+
+ITEM @cheng2013
+    text: The proposed ``Green Town'' concept of air capture in the community was shown to be a viably possible route for public engagement in this or other CCS projects.
+    zone: Conclusion
+    chain: green_town_concept -> ENABLES -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: this or other CCS projects
+    note: evidence: "shown to be a viably possible route for public engagement"; reading: the concept is claimed as a feasible route (facilitation, not necessity) to engagement.
+END ITEM

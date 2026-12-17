@@ -1,0 +1,66 @@
+SOURCE @czarnecka2022
+    description: The study examines how the Polish public perceives decarbonization directions, identifying socio-economic features that affect assessment of decarbonization funded by central or local funds, to inform a sustainable energy strategy for Poland.
+    epistemic_model: Not specified
+    method: Survey; Chi-square test; Mann-Whitney U test; Kruskal-Wallis test
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Poland
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @czarnecka2022
+    text: The study aimed to determine how the public perceives the directions of decarbonization to develop a sustainable energy strategy for Poland.
+    zone: Aim
+END ITEM
+
+ITEM @czarnecka2022
+    text: For sustainable development, governments must implement an environmentally friendly, cost-effective, and socially acceptable policy.
+    zone: Background
+END ITEM
+
+ITEM @czarnecka2022
+    text: The risk of social acceptance plays a vital role in Poland, especially in Silesia, influencing the decarbonization process.
+    zone: Background
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: Silesia
+    note: evidence: "The risk of social acceptance plays a vital role in Poland, especially in Silesia, influencing the decarbonization process"; reading: asserted as established context, direction of influence unspecified; decarbonization mapped to the energy_transition concept.
+END ITEM
+
+ITEM @czarnecka2022
+    text: The study's main objective was to identify socio-economic features that affect the assessment of the decarbonization process in Poland, assuming that respondents used central or local funds to carry out this process.
+    zone: Aim
+END ITEM
+
+ITEM @czarnecka2022
+    text: The study was conducted using the ``snowball'' method on a group of 444 socially diverse people.
+    zone: Method
+END ITEM
+
+ITEM @czarnecka2022
+    text: They were based on non-parametric statistical methods: Chi-square, Mann-Whitney U, and the Kruskal-Wallis test, which showed that the most effective factors in the decarbonization process are subsidies used by local governments.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: subsidies used by local governments
+    note: evidence: "the most effective factors in the decarbonization process are subsidies used by local governments"; reading: subsidies framed as the most effective factor for decarbonization, so a positive influence; decarbonization mapped to energy_transition.
+END ITEM
+
+ITEM @czarnecka2022
+    text: Moreover, it was found that people with higher education give less support to the centralization of funds for decarbonization, though they perceive that local funds provide a greater chance of success for decarbonization processes.
+    zone: Result
+    chain: education -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: higher education; setting: centralized funds for decarbonization
+    note: evidence: "people with higher education give less support to the centralization of funds for decarbonization"; reading: higher education associated with lower support for centralized funding, stated as a finding.
+END ITEM
+
+ITEM @czarnecka2022
+    text: This study fills the gap in social sciences.
+    zone: Conclusion
+END ITEM

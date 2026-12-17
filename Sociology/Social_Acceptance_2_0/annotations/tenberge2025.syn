@@ -1,0 +1,41 @@
+SOURCE @tenberge2025
+    description: The study explores how the multiple roles of women's guide authors in the Dutch energy transition to gas and electricity influenced the historical narratives on technological development they constructed, accounting for multiple levels of mnemonic agency.
+    epistemic_model: Socio-technical transitions; Memory studies
+    method: Not specified
+    technology: Gas; Electricity
+    location_type: Not_specified
+    geographic_context: Netherlands
+    stakeholders: Women's guide authors; Women's organization members
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @tenberge2025
+    text: It does so by exploring how the multiple roles that authors of women's guides identified with in the Dutch energy transition to gas and electricity influenced the historical narratives on technological development they constructed.
+    zone: Aim
+    chain: social_identity_role -> INFLUENCES -> socio-technical_narrative
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how the multiple roles ... influenced the historical narratives"; reading: aim asking how roles shape narratives, so Investigated; insight: the roles people hold in everyday life shape how they narrate technological development.
+END ITEM
+
+ITEM @tenberge2025
+    text: Identification with a political current guided the perception of the future history progressed towards.
+    zone: Result
+    chain: political_identification -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Identification with a political current guided the perception of the future"; reading: stated as a finding, direction unspecified; insight: political affiliation frames how authors envision the future of the transition.
+END ITEM
+
+ITEM @tenberge2025
+    text: The article concludes that in the studied transition, author agency, women's organization agency and political current agency simultaneously influenced the construction of historical narratives in a layered fashion.
+    zone: Conclusion
+    chain: agency -> INFLUENCES -> socio-technical_narrative
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: author agency, women's organization agency, political current agency
+    note: evidence: "simultaneously influenced the construction of historical narratives in a layered fashion"; reading: the three agency levels act together; insight: narrative construction results from layered, simultaneous agency rather than a single actor level.
+END ITEM

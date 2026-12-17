@@ -1,0 +1,67 @@
+SOURCE @brunet2022
+    description: The study analyzes the extent to which on-grid photovoltaic solar power plants in six African countries act as a vector for sustainable development and poverty alleviation.
+    epistemic_model: Not specified
+    method: Case study; Content analysis
+    technology: On-grid solar PV power plants
+    location_type: Onshore
+    geographic_context: Burkina Faso; Madagascar; Morocco; Rwanda; Senegal; South Africa
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @brunet2022
+    text: here, we explore the role of photovoltaic energy technology in combating climate change and its potential advantages in alleviating poverty in six African countries.
+    zone: Aim
+    chain: solar_pv_deployment -> INFLUENCES -> environmental_impact
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "explore the role of photovoltaic energy technology in combating climate change"; reading: the study asks whether PV affects climate change mitigation without stating an answer, so the relation is investigated with unspecified sign.
+END ITEM
+
+ITEM @brunet2022
+    text: photovoltaic solar power plants which produce ``green'' electrical power from solar radiation may contribute to the achievement of several of these goals.
+    zone: Background
+    chain: solar_pv_deployment -> INFLUENCES -> sustainable_energy_systems
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "may contribute to the achievement of several of these goals"; reading: hedged with "may", presented as an untested possibility, positive contribution to goals.
+    observation: The goals referred to are the Sustainable Development Goals; mapped to the closest existing concept.
+END ITEM
+
+ITEM @brunet2022
+    text: This article analyzes the extent to which the operation of on-grid solar power plants found in Burkina Faso, Madagascar, Morocco, Rwanda, Senegal, and South Africa is a vector for sustainable development.
+    zone: Aim
+    chain: solar_pv_deployment -> INFLUENCES -> sustainable_energy_systems
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "analyzes the extent to which the operation of on-grid solar power plants ... is a vector for sustainable development"; reading: the article examines whether and how far the plants influence sustainable development, with no answer proposed in this sentence.
+END ITEM
+
+ITEM @brunet2022
+    text: Our results give us the opportunity to identify the role of governments in enhancing solar PV sustainability for poverty alleviation.
+    zone: Conclusion
+    chain: government_role -> ENABLES -> sustainable_energy_systems
+    status: Affirmed
+    sign: Not_applicable
+    condition: context: poverty alleviation
+    note: evidence: "identify the role of governments in enhancing solar PV sustainability for poverty alleviation"; reading: governments are presented as enhancing PV sustainability, read as facilitation rather than strict prerequisite.
+END ITEM
+
+ITEM @brunet2022
+    text: Our methodology is both qualitative and quantitative. We pursued six case studies, performed a thorough grid analysis (seven categories of impacts analyzed at local, regional, national, and international levels), and defined a sustainability index specific to solar power plants.
+    zone: Method
+END ITEM
+
+ITEM @brunet2022
+    text: According to the sustainability model derived from our results based on contextual and structural variables, we found that, unless appropriate adjustments are made, grid-connected photovoltaic solar power plants have a limited impact on sustainable development and poverty abatement, especially at the local level.
+    zone: Result
+    chain: solar_pv_deployment -> INFLUENCES -> sustainable_energy_systems
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: especially at the local level; moderator: appropriate adjustments
+    note: evidence: "have a limited impact on sustainable development and poverty abatement, especially at the local level"; reading: impact is asserted as present but limited, conditional on adjustments, so a weak positive influence.
+END ITEM

@@ -1,0 +1,21 @@
+SOURCE @schneider2023
+    description: Interdisciplinary study of the opportunities and limits of synergies between food production, energy production, biodiversity protection and social acceptance, through biodiversity agriphotovoltaics in Lower Saxony.
+    epistemic_model: Sustainability science; Interdisciplinary energy systems research
+    method: Spatial analysis; Modelling; Survey
+    technology: Agriphotovoltaics; Biodiversity agriphotovoltaics; Battery storage
+    location_type: Onshore
+    geographic_context: Lower Saxony
+    stakeholders: Farmers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schneider2023
+    text: Biodi-versity agriphotovoltaics, i.e. agriphotovoltaics in combination with biodiversity protection measures, such as flower strips, can make a valuable contribution to promoting biotope connectivity in addition to significant energy production.
+    zone: Result
+    chain: biodiversity_agriphotovoltaics -> INFLUENCES -> biotope_connectivity
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "can make a valuable contribution to promoting biotope connectivity"; reading: positive influence stated with a modal hedge, based on a GIS-based assessment; insight: combining PV with biodiversity measures delivers ecological co-benefits alongside energy production.
+END ITEM

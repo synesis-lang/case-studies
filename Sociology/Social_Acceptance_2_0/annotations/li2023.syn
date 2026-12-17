@@ -1,0 +1,43 @@
+SOURCE @li2023
+    description: The study proposes a six-step participatory planning cycle to improve community-level planning for net-zero carbon transitions by involving end-users and households early.
+    epistemic_model: Participatory planning; Sustainability transitions
+    method: Participatory action research
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households; Policymakers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @li2023
+    text: However, numerous case studies from different countries have found that accelerating the transition to net-zero carbon emissions is easily hampered by the lack of a coherent systems framework, and that implementation gaps remain at the community level.
+    zone: Gap
+    chain: policy_framework -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "hampered by the lack of a coherent systems framework"; reading: lack of framework coded as the framework's own enabling relation, deficit noted; insight: absence of coherent systems frameworks slows net-zero transition efforts.
+    observation: Findings attributed to prior case studies from different countries.
+END ITEM
+
+ITEM @li2023
+    text: These barriers are often due to a lack of an adequate end-user (i.e., household) input and early planning participation.
+    zone: Gap
+    chain: participation -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: phase: early planning
+    note: evidence: "lack of an adequate end-user (i.e., household) input and early planning participation"; reading: lack of participation is the cause of barriers, coded via participation's own relation; insight: missing early household participation underlies implementation barriers.
+    observation: The referent 'barriers' is the transition hampering and community-level implementation gaps from the previous sentence.
+END ITEM
+
+ITEM @li2023
+    text: Ultimately, the outcomes provide application support for policymakers and planners and stimulate community engagement to contribute to the achievement of zero net carbon emissions.
+    zone: Conclusion
+    chain: community_engagement -> INFLUENCES -> emissions
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "stimulate community engagement to contribute to the achievement of zero net carbon emissions"; reading: expected contribution, not tested; insight: community engagement is positioned as a route to emission reduction.
+END ITEM

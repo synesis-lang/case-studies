@@ -1,0 +1,21 @@
+SOURCE @schlachtberger2018
+    description: The study examines how input weather data, cost assumptions and system constraints influence cost-optimal scenarios of a highly renewable European electricity system.
+    epistemic_model: Energy systems modelling; Techno-economic optimisation
+    method: Modelling
+    technology: Wind; Solar; Hydroelectricity; Natural gas power generation; Transmission; Energy storage
+    location_type: Mixed
+    geographic_context: Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @schlachtberger2018
+    text: Flat directions in the optimisation landscape around cost-optimal configurations often allow system planners to choose between different technology options without a significant increase in total costs, for instance by replacing onshore with offshore wind power capacity in case of public acceptance issues.
+    zone: Result
+    chain: public_acceptance -> INFLUENCES -> technology_choice
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: replacing onshore with offshore wind in case of public acceptance issues
+    note: evidence: "replacing onshore with offshore wind power capacity in case of public acceptance issues"; reading: acceptance issues prompt a different technology choice, enabled by flat cost landscape; insight: cost flexibility allows accommodating public acceptance concerns without significant cost increases.
+END ITEM

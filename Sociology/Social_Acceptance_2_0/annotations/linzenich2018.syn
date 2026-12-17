@@ -1,0 +1,57 @@
+SOURCE @linzenich2018
+    description: The study investigates how perceived fairness of project planning, trust in stakeholders and trust in technology shape public acceptance of wind power plants and power lines in the German energy transition.
+    epistemic_model: Social psychology; Technology acceptance research
+    method: Survey; Regression analysis
+    technology: Wind power plants; Power lines
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @linzenich2018
+    text: Success of the German energy transition towards renewables relies not only on technical and economic factors, but also on the public acceptance of the required energy infrastructure, e.g., wind power plants and power lines.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "relies not only on technical and economic factors, but also on the public acceptance"; reading: reliance wording signals a prerequisite, so ENABLES; insight: acceptance of infrastructure is a necessary social condition for transition success alongside technical and economic factors.
+END ITEM
+
+ITEM @linzenich2018
+    text: General acceptance of wind power plants and electricity pylons was affected by trust, with trust in technology playing a more important role than trust in stakeholders.
+    zone: Result
+    chain: trust -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: general acceptance; moderator: trust in technology stronger than trust in stakeholders
+    note: evidence: "General acceptance ... was affected by trust"; reading: finding stated as an effect; sign Positive assumed from context; insight: trust in the technology matters more than trust in stakeholders for general acceptance.
+END ITEM
+
+ITEM @linzenich2018
+    text: Local acceptance was directly influenced by general acceptance and perceived fairness.
+    zone: Result
+    chain: acceptance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: general acceptance influencing local acceptance
+    note: evidence: "Local acceptance was directly influenced by general acceptance"; reading: direct effect; insight: general attitudes carry over into local acceptance of specific projects.
+    chain: procedural_justice -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: local acceptance; perceived fairness of project planning
+    note: evidence: "directly influenced by ... perceived fairness"; reading: direct effect on local acceptance; insight: fair planning processes matter directly at the local level.
+    observation: Perceived fairness of project planning is mapped to procedural_justice.
+END ITEM
+
+ITEM @linzenich2018
+    text: Trust indirectly affected local acceptance through general acceptance.
+    zone: Result
+    chain: trust -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: local acceptance; mediator: general acceptance
+    note: evidence: "Trust indirectly affected local acceptance through general acceptance"; reading: mediated effect; insight: trust shapes local acceptance only via general acceptance, not directly.; mechanism: mediated through general acceptance.
+END ITEM

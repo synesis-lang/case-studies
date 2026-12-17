@@ -1,0 +1,32 @@
+SOURCE @besco2021
+    description: Examines public support for energy transition and its predictors in two fracking-boom jurisdictions, Saskatchewan and North Dakota, comparing opinions on fracking, clean energy and energy transition.
+    epistemic_model: Political science; Public opinion research
+    method: Survey
+    technology: Hydraulic fracturing; Clean energy
+    location_type: Onshore
+    geographic_context: Saskatchewan; North Dakota
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @besco2021
+    text: Partisanship is clearly correlated to attitudes towards energy policy in North Dakota, but the relationship is asymmetric by party and issue.
+    zone: Result
+    chain: political_partisanship -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: North Dakota; subgroup: asymmetric by party and issue
+    note: evidence: "clearly correlated to attitudes towards energy policy"; reading: correlation without stated direction, so RELATES-TO Unspecified; insight: partisan alignment shapes energy attitudes unevenly across parties and issues.
+END ITEM
+
+ITEM @besco2021
+    text: The same asymmetry is not true in Saskatchewan.
+    zone: Result
+    chain: political_partisanship -> RELATES-TO -> attitude
+    status: Negated
+    sign: Unspecified
+    condition: setting: Saskatchewan; asymmetry by party and issue
+    note: evidence: "The same asymmetry is not true in Saskatchewan"; reading: explicit absence of the asymmetric partisan relation; insight: partisan effects on energy attitudes depend on jurisdiction and politicization."
+    observation: Refers to the asymmetric partisanship-attitude relationship in the preceding sentence.
+END ITEM

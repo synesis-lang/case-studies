@@ -1,0 +1,52 @@
+SOURCE @shahid2022
+    description: The study explores the linkage between consumers' willingness to install rooftop solar systems and their awareness of solar PV technology, cost and government policies in Pakistan.
+    epistemic_model: Energy policy; Technology adoption
+    method: Survey; Regression analysis
+    technology: Rooftop solar PV
+    location_type: Onshore
+    geographic_context: Pakistan
+    stakeholders: Consumers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @shahid2022
+    text: Besides cultural and socioeconomic dynamics, human interaction with technology, and their level of awareness about related policy parameters play critical role in the technology adoption.
+    zone: Background
+    chain: public_awareness -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "their level of awareness about related policy parameters play critical role in the technology adoption"; reading: stated as established context; insight: awareness is framed as a key driver of adoption alongside cultural and socioeconomic dynamics.
+END ITEM
+
+ITEM @shahid2022
+    text: Utilizing data from the IPS survey, this study explored the linkage between consumers' inclination to install solar energy systems and their awareness about solar photovoltaics (PV) technology, the cost factor and relevant government policies.
+    zone: Aim
+    chain: public_awareness -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "linkage between consumers' inclination to install solar energy systems and their awareness"; reading: examined link, no answer proposed; insight: awareness is tested as a correlate of adoption inclination.
+    chain: cost -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the cost factor"; reading: cost examined as a correlate of inclination; insight: cost is assessed alongside awareness.
+    chain: policy -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "relevant government policies"; reading: policy examined as a correlate of inclination; insight: policy is assessed alongside awareness.
+END ITEM
+
+ITEM @shahid2022
+    text: The study revealed significant correlation between target populace's awareness level and their willingness to become prosumers, highlighting the need for taking policy measures to enhance public awareness on relevant aspects of roof-top solar (RTS) for their due contribution towards sustainable energy solutions in Pakistan.
+    zone: Result
+    chain: public_awareness -> RELATES-TO -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "significant correlation between target populace's awareness level and their willingness to become prosumers"; reading: correlation; direction of the correlation is not explicit in the text; insight: awareness is associated with willingness to become prosumers.
+    observation: Willingness to become prosumers is coded as adoption.
+END ITEM

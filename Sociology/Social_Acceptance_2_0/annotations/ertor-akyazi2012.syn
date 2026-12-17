@@ -1,0 +1,52 @@
+SOURCE @ertor-akyazi2012
+    description: Analysis of urban Turkish citizens' preferences and the factors explaining endorsement of nuclear and renewable energy sources.
+    epistemic_model: Environmental psychology; Energy economics
+    method: Survey; Regression analysis
+    technology: Nuclear power; Renewable energy sources (wind and solar)
+    location_type: Not_specified
+    geographic_context: Turkey
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ertor-akyazi2012
+    text: Econometric analyses revealed that knowledge of the climate change problem was a common factor that explained endorsement of both nuclear and renewables.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "knowledge of the climate change problem was a common factor that explained endorsement"; reading: explanatory factor, signed positive as it is associated with endorsement; insight: climate knowledge underpins support for both nuclear and renewables, so it does not discriminate between them.
+    observation: Concept knowledge refers to knowledge of the climate change problem.
+END ITEM
+
+ITEM @ertor-akyazi2012
+    text: Yet, high levels of concern for the environment and a negative perception regarding its future differentiated the endorsers of renewables from those of nuclear energy.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: endorsers of renewables versus nuclear endorsers
+    note: evidence: "high levels of concern for the environment and a negative perception regarding its future differentiated the endorsers of renewables"; reading: concern and pessimism distinguish renewables endorsers; insight: environmental worry channels support toward renewables rather than nuclear.
+END ITEM
+
+ITEM @ertor-akyazi2012
+    text: Endorsers of nuclear energy were found to be males who were knowledgeable about climate change and engaged in environmental issues, but less concerned about the environment, and optimistic about its future.
+    zone: Result
+    chain: optimism -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: population: nuclear energy endorsers
+    note: evidence: "optimistic about its future"; reading: optimism characterizes nuclear endorsers; insight: nuclear support is linked to lower environmental concern and optimism about the environment's future.
+END ITEM
+
+ITEM @ertor-akyazi2012
+    text: Nuclear opponents, on the other hand, were found to be concerned about the environment, pessimistic about its future, and not fully relying on technology.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: setting: nuclear energy
+    note: evidence: "Nuclear opponents ... were concerned about the environment, pessimistic about its future"; reading: environmental concern associated with nuclear opposition; insight: environmental concern pushes people away from nuclear while favouring renewables.
+END ITEM

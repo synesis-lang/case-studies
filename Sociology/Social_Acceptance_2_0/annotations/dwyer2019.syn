@@ -1,0 +1,57 @@
+SOURCE @dwyer2019
+    description: Analyzes two public engagement processes leading to the Block Island Wind Farm to identify procedural techniques that build stakeholder trust and acceptance of renewable energy technologies.
+    epistemic_model: Procedural justice; Environmental social science
+    method: Case study; Interviews
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Block Island
+    stakeholders: Process leaders; Stakeholders
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @dwyer2019
+    text: Public acceptance of renewable energy technologies (RETs) is critical to the broader adoption of these technologies and reducing the role of fossil fuels in electricity generation.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "critical to the broader adoption"; reading: acceptance framed as prerequisite for adoption; insight: acceptance is treated as a precondition for deployment of renewables.
+END ITEM
+
+ITEM @dwyer2019
+    text: Recent investigations into the public engagement processes surrounding RET projects reveal certain procedural deficits, especially concerning procedural fairness and stakeholder trust.
+    zone: Gap
+    chain: public_engagement -> RELATES-TO -> trust
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "procedural deficits, especially concerning procedural fairness and stakeholder trust"; reading: engagement processes show deficits regarding trust; insight: engagement processes often fall short on trust.
+END ITEM
+
+ITEM @dwyer2019
+    text: Through semi-structured interviews we identify certain procedural techniques that allowed process leaders to first build public trust in themselves, then in the process, and ultimately in the outcome.
+    zone: Result
+    chain: public_engagement -> INFLUENCES -> trust
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "procedural techniques that allowed process leaders to first build public trust"; reading: techniques enabled trust building in sequence; insight: trust accumulates sequentially from leaders to process to outcome.
+    observation: Procedural techniques are mapped to public_engagement.
+END ITEM
+
+ITEM @dwyer2019
+    text: This case study highlights the potential of such informal actions to meet stakeholder expectations and build trust, while also empirically demonstrating specific techniques that future process leaders could employ to increase stakeholder acceptance of RETs.
+    zone: Conclusion
+    chain: public_engagement -> INFLUENCES -> trust
+    status: Affirmed
+    sign: Positive
+    condition: setting: informal actions
+    note: evidence: "informal actions to meet stakeholder expectations and build trust"; reading: informal actions build trust; insight: informal efforts can meet expectations and build trust.
+    chain: trust -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "techniques that future process leaders could employ to increase stakeholder acceptance"; reading: prospective use of techniques; insight: trust-building techniques are proposed as routes to acceptance.
+END ITEM

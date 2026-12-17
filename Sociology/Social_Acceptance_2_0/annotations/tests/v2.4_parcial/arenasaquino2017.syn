@@ -1,0 +1,66 @@
+SOURCE @arenasaquino2017
+    description: The study analyzes how social perception and marginalization level intervene in the feasibility of an energy transition based on photovoltaic technology in the municipality of Nezahualcoyotl.
+    epistemic_model: Not specified
+    method: Survey; Statistical analysis
+    technology: Solar PV
+    location_type: Not_specified
+    geographic_context: Nezahualcoyotl
+    studied_population: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @arenasaquino2017
+    text: Marginalization is a social issue of great influence on urban development.
+    zone: Background
+END ITEM
+
+ITEM @arenasaquino2017
+    text: A study through social-statistical techniques was conducted in order to analyze social perception intervention in energy transition feasibility for the municipality, based on photovoltaic technology.
+    zone: Aim
+    chain: social_perception -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "analyze social perception intervention in energy transition feasibility"; reading: the study examines whether perception intervenes in transition feasibility, without stating an answer or direction.
+END ITEM
+
+ITEM @arenasaquino2017
+    text: The hypothesis scenario assumes different tendencies for people to accept new energy technologies to promote community's welfare, depending on the marginalization level.
+    zone: Aim
+    chain: marginalization_level -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: acceptance of new energy technologies to promote community welfare
+    note: evidence: "different tendencies for people to accept new energy technologies ... depending on the marginalization level"; reading: hypothesized dependence of acceptance on marginalization, direction not given.
+END ITEM
+
+ITEM @arenasaquino2017
+    text: It was found that marginalization level, electric energy costs and new technologies knowledge are factors that influence the municipality energy transition.
+    zone: Result
+    chain: marginalization_level -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: electric_energy_cost, knowledge
+    note: evidence: "marginalization level, electric energy costs and new technologies knowledge are factors that influence the municipality energy transition"; reading: affirmed finding, direction not specified.
+    chain: electric_energy_cost -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: marginalization_level, knowledge
+    note: evidence: "electric energy costs ... are factors that influence the municipality energy transition"; reading: affirmed finding, direction not specified.
+    chain: knowledge -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: marginalization_level, electric_energy_cost
+    note: evidence: "new technologies knowledge are factors that influence the municipality energy transition"; reading: affirmed finding, direction not specified.
+END ITEM
+
+ITEM @arenasaquino2017
+    text: There is misinformation about the consequences of energy transition.
+    zone: Result
+END ITEM
+
+ITEM @arenasaquino2017
+    text: The local representation of new technologies is fragile and social priorities are closely linked to household comforts.
+    zone: Conclusion
+END ITEM

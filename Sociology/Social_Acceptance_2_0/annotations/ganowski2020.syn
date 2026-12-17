@@ -1,0 +1,43 @@
+SOURCE @ganowski2020
+    description: Compares national news discourse on energy storage in Canada and the United Kingdom to understand how media coverage relates to domestic contexts and the adoption of energy storage in an energy transition context.
+    epistemic_model: Socio-Political Evaluation of Energy Deployment (SPEED) framework; Media studies; Socio-technical transitions
+    method: Content analysis
+    technology: Grid-scale energy storage; Behind-the-meter energy storage
+    location_type: Not_specified
+    geographic_context: Canada; United Kingdom
+    stakeholders: Not specified
+    scale: Macro
+    period: 2008-2017
+END SOURCE
+
+ITEM @ganowski2020
+    text: Energy storage (ES), both grid-scale and behind-the-meter, will depend largely upon domestic acceptance of the technology in the public sphere.
+    zone: Background
+    chain: acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will depend largely upon domestic acceptance"; reading: dependency wording makes acceptance a prerequisite, and the future tense marks a prediction; insight: the future of energy storage is framed as contingent on public acceptance.
+    observation: Deployment is the closest existing concept for the ES rollout the sentence refers to.
+END ITEM
+
+ITEM @ganowski2020
+    text: We then examine how these discursive trends may drive or hinder ES adoption in the two countries and assess the broader role of news media in energy system change.
+    zone: Aim
+    chain: media_narrative -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how these discursive trends may drive or hinder ES adoption"; reading: the direction is open, so the sign is Unspecified and the status is Investigated; insight: media discourse is treated as a possible driver or barrier of adoption.
+END ITEM
+
+ITEM @ganowski2020
+    text: (2) that techno-optimism is important for energy system change;
+    zone: Result
+    chain: optimism -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "techno-optimism is important for energy system change"; reading: importance is read as a prerequisite, so ENABLES; insight: optimism about technology appears necessary for energy system change as reflected in media discourse.
+    observation: The sentence is a fragment of a list of findings.
+END ITEM

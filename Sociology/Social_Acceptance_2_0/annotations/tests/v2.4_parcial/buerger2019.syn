@@ -1,0 +1,42 @@
+SOURCE @buerger2019
+    description: The study investigates how the German building stock can be transformed into a nearly climate-neutral state by 2050 through alternative target states differing in efficiency and renewable energy supply mix.
+    epistemic_model: Not specified
+    method: Modelling; Stock modelling; Energy system modelling
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    studied_population: Not specified
+    scale: Not_specified
+    period: 2050
+END SOURCE
+
+ITEM @buerger2019
+    text: In order to contribute to the German Energiewende (energy transition) adequately, the building sector has to be almost completely decarbonised in the long term.
+    zone: Background
+END ITEM
+
+ITEM @buerger2019
+    text: Our analysis investigates how the German building stock can be transformed into a nearly climate-neutral state by 2050.
+    zone: Aim
+END ITEM
+
+ITEM @buerger2019
+    text: Using a stock modelling approach based on a typology of the German residential and non-residential building sector, we develop different visions (target states) of what a nearly climate-neutral building stock could look like.
+    zone: Method
+END ITEM
+
+ITEM @buerger2019
+    text: All developed target states achieve the overall goal of reducing the non-renewable primary energy demand in 2050 by at least 80%.
+    zone: Result
+END ITEM
+
+ITEM @buerger2019
+    text: We learn that from a private cost perspective no clear recommendation can be derived as to which target state should be given priority.
+    zone: Result
+END ITEM
+
+ITEM @buerger2019
+    text: This means that other criteria become more relevant, such as social acceptance regarding the different measures, or the challenges that arise from rolling out additional renewable energy capacity on top of what is necessary to achieve the climate goals in other sectors.
+    zone: Conclusion
+    observation: Social acceptance is named as a relevant decision criterion for choosing between target states, but the abstract states no specific relation that can be faithfully charted.
+END ITEM

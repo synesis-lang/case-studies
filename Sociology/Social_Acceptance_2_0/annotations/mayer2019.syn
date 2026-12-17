@@ -1,0 +1,47 @@
+SOURCE @mayer2019
+    description: Examines how natural resource dependence, local economic conditions and perceived economic benefits relate to support for restrictive oil and gas regulations in Colorado.
+    epistemic_model: Political economy; Environmental sociology
+    method: Survey
+    technology: Unconventional oil and gas drilling
+    location_type: Onshore
+    geographic_context: Colorado
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @mayer2019
+    text: In this paper, we examine how natural resource dependence, local economic conditions, and perceived economic benefits relate to support for restrictive oil and gas regulations in Colorado, US.
+    zone: Aim
+    chain: economic_dependence -> RELATES-TO -> policy_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how natural resource dependence ... relate to support for restrictive oil and gas regulations"; reading: investigated association, no answer proposed; insight: dependence on resource extraction is a candidate driver of regulatory support.
+    chain: local_economic_conditions -> RELATES-TO -> policy_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "local economic conditions ... relate to support"; reading: investigated association; insight: local economic context is tested as a driver of regulatory support.
+    chain: economic_advantage -> RELATES-TO -> policy_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perceived economic benefits ... relate to support"; reading: investigated association; insight: perceived benefits are tested as a driver of regulatory support.
+    observation: Concept economic_dependence and local_economic_conditions are new concepts for natural resource dependence and local economic conditions.
+END ITEM
+
+ITEM @mayer2019
+    text: Using representative survey data, our results suggest that perceived benefits, especially in the form of tax revenue, predict oil and gas policy preferences, while local and personal economic circumstances have little impact.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: benefits in the form of tax revenue especially
+    note: evidence: "perceived benefits, especially in the form of tax revenue, predict oil and gas policy preferences"; reading: predictive wording, direction not stated, hedged with suggest; insight: perceived benefits, notably tax revenue, matter more than actual circumstances.
+    chain: local_economic_conditions -> INFLUENCES -> preference
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: local and personal economic circumstances
+    note: evidence: "local and personal economic circumstances have little impact"; reading: little impact, weak or absent effect rather than explicit absence; insight: objective economic circumstances weakly shape regulatory preferences compared with perceived benefits.
+END ITEM

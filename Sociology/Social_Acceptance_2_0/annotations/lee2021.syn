@@ -1,0 +1,42 @@
+SOURCE @lee2021
+    description: The study analyzes public heterogeneous preferences for Korean renewable portfolio standard (RPS) policies, identifies determinants of divided reactions, and forecasts public acceptance of renewable energy expansion until 2030.
+    epistemic_model: Environmental economics; Energy policy analysis
+    method: Simulation analysis
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Korea
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lee2021
+    text: The low electricity tariff in Korea compared with other developed countries renders renewable energy expansion more challenging as its costs are higher than those of traditional power generation such as thermal and nuclear power.
+    zone: Background
+    chain: energy_cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "renders renewable energy expansion more challenging as its costs are higher"; reading: higher renewable costs relative to a low tariff hinder expansion; insight: cost gap against a low tariff is a structural barrier to renewable expansion.
+END ITEM
+
+ITEM @lee2021
+    text: An increase in the electricity tariff is required to help the expansion of renewable energy and accelerate the energy transition.
+    zone: Background
+    chain: pricing -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "An increase in the electricity tariff is required"; reading: stated as a prerequisite (requirement), so Hypothetical; insight: tariff increases are framed as necessary for expansion, yet they may erode public acceptance.
+    observation: Tariff is coded as pricing; deployment stands for renewable expansion.
+END ITEM
+
+ITEM @lee2021
+    text: The drastic change in acceptance is attributed to the electricity tariff spike.
+    zone: Result
+    chain: pricing -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: when the renewable expansion target becomes more challenging in 2025
+    note: evidence: "attributed to the electricity tariff spike"; reading: simulation attributes the acceptance drop to the tariff spike; insight: tariff increases needed for expansion can sharply undermine public acceptance.
+END ITEM

@@ -1,0 +1,21 @@
+SOURCE @dasilva2024
+    description: Literature review of hydrogen energy potential and roadmaps, examining renewable energy and hydrogen policies in Brazil, Austria and Germany.
+    epistemic_model: Energy policy; Socio-technical transitions
+    method: Literature review
+    technology: Hydrogen energy
+    location_type: Not_specified
+    geographic_context: Brazil; Austria; Germany
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @dasilva2024
+    text: Germany showcases a regulatory framework that promotes innovation and technological expansion, reflecting its highly developed social system and commitment to transitioning away from fossil fuels.
+    zone: Result
+    chain: regulatory_framework -> INFLUENCES -> technological_advancement
+    status: Affirmed
+    sign: Positive
+    condition: setting: Germany
+    note: evidence: "a regulatory framework that promotes innovation and technological expansion"; reading: the framework is said to promote technological expansion, so INFLUENCES with a positive sign; insight: regulatory design is presented as a driver of technological development in the German hydrogen and renewable context.
+END ITEM

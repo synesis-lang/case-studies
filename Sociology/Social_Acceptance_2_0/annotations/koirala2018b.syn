@@ -1,0 +1,53 @@
+SOURCE @koirala2018b
+    description: The study analyses the impact of demographic, socio-economic, socio-institutional and environmental factors on citizens' willingness to participate in community energy systems.
+    epistemic_model: Environmental psychology; Energy social science
+    method: Survey; Factor analysis; Regression analysis
+    technology: Community energy systems
+    location_type: Not_specified
+    geographic_context: Netherlands
+    stakeholders: Citizens
+    scale: Meso
+END SOURCE
+
+ITEM @koirala2018b
+    text: Through system integration and community engagement CESs assist in transition to a low-carbon energy system.
+    zone: Background
+    chain: community_engagement -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Through system integration and community engagement CESs assist in transition"; reading: engagement is presented as a means through which CESs support the transition; insight: community engagement is framed as a pathway linking local energy systems to the low-carbon transition.
+    observation: Community energy systems are the actors assisting the transition; engagement is the stated mechanism.
+END ITEM
+
+ITEM @koirala2018b
+    text: Despite the high importance, there is limited knowledge on willingness of local citizens to participate in the local energy systems such as CESs as well as associated factors determining such willingness.
+    zone: Gap
+    chain: personal_and_social_factors -> INFLUENCES -> participation
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "associated factors determining such willingness"; reading: the determinants of willingness to participate are described as insufficiently known; insight: the factors shaping citizens' willingness to join community energy remain poorly understood.
+    observation: Willingness to participate is coded as participation.
+END ITEM
+
+ITEM @koirala2018b
+    text: Through a survey among 599 citizens in the Netherlands, this research analyses the impact of demographic, socio-economic, socio-institutional as well as environmental factors on willingness to participate in CESs.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> participation
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "analyses the impact of demographic, socio-economic, socio-institutional as well as environmental factors on willingness to participate"; reading: the study tests the effect of several factor groups with no direction stated; insight: willingness to participate is examined as a function of multiple factor groups.
+END ITEM
+
+ITEM @koirala2018b
+    text: Factor and multi-variate regression analysis reveals that the environmental concern, renewables acceptance, energy independence, community trust, community resistance, education, energy related education and awareness about local energy initiatives are the most important factors in determining the citizens' willingness to participate in CESs.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: environmental concern, renewables acceptance, energy independence, community trust, community resistance, education, energy related education, awareness
+    note: evidence: "most important factors in determining the citizens' willingness to participate"; reading: the listed factors are reported as the main determinants, with no direction given; insight: willingness to participate depends on a mix of attitudinal, trust and educational factors.
+    observation: The abstract lists the factors without a direction; they are grouped under the existing concept personal_and_social_factors.
+END ITEM

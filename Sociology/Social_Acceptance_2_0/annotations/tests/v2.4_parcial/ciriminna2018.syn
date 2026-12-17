@@ -1,0 +1,32 @@
+SOURCE @ciriminna2018
+    description: The essay identifies technology solutions and policy and educational initiatives needed to achieve widespread uptake of decentralized solar energy systems in the built environment, using Rome as an exemplar.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: Decentralized solar energy systems
+    location_type: Onshore
+    geographic_context: Rome
+    studied_population: Not specified
+    scale: Not_specified
+    period: 2018-2027
+END SOURCE
+
+ITEM @ciriminna2018
+    text: Large-scale integration of solar energy technologies in Rome's built environment epitomizes the needed general adoption of distributed generation via functionalization of buildings of all size and end use across the world, to become active energy generators and no longer energy users only.
+    zone: Object
+    observation: Defines the focal object (solar integration in Rome's built environment as an exemplar of distributed generation); no testable relation is stated.
+END ITEM
+
+ITEM @ciriminna2018
+    text: This essay identifies selected technology solutions and critical policy and educational initiatives to effectively achieve within the next decade (2018-2027) the widespread uptake of decentralized solar energy systems in the built environment on a global scale.
+    zone: Aim
+    chain: policy -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: built environment; phase: 2018-2027
+    note: evidence: "critical policy and educational initiatives to effectively achieve ... widespread uptake of decentralized solar energy systems"; reading: policy initiatives are proposed as means to achieve uptake, claimed as critical but untested here, hence Hypothetical; facilitation vs strict prerequisite is not specified.
+    chain: education -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: built environment; phase: 2018-2027
+    note: evidence: "critical policy and educational initiatives to effectively achieve ... widespread uptake"; reading: educational initiatives are proposed as means to achieve uptake, not empirically tested, hence Hypothetical.
+END ITEM

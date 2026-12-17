@@ -1,0 +1,2320 @@
+ONTOLOGY acceptance
+    ontology_description: A favourable or tolerant stance toward an energy technology or project, expressed as acceptability, willingness to host or support it, and treated as an outcome that varies with perceptions, design, siting and benefits.
+    topic: Social
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: treated as an attitudinal response, e.g. "willingness (70%)" to host installations, so Sensitive rather than Social. dimension: contexts span community siting, market uptake and policy, with no clear predominance. uncertainty: acceptance, acceptability and willingness are used interchangeably.
+    rgt_element_a: High_Acceptance
+    rgt_element_b: Low_Acceptance
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY action
+    ontology_description: Purposive behaviour or steps taken by individuals, communities or organisations in relation to energy systems, such as adopting, organising or intervening. It is distinct from attitude or acceptance as a stance, and is described as shaped by policy and awareness and as shaping energy system change.
+    topic: Behavior
+    aspect: 10
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: collective and organisational conduct, e.g. "Local population actions", "actions on the governmental organisation level", so Social. dimension: contexts differ (governmental organisations, local populations, community Action Situations) with no predominance. uncertainty: the concept is generic and the aspect could be read as Ethical or Formative.
+    rgt_element_a: Proactive_Action
+    rgt_element_b: Passive_Inaction
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY adoption
+    ontology_description: The uptake of a technology, product or practice by households, users or organisations, understood as the realised decision to take it up and use it. It is distinct from attitudinal acceptance and is described as enabled or limited by costs, policies, practices and social factors.
+    topic: Behavior
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: adoption is framed through barriers such as financing, "installation cost" and incentives, so Economic; Social or Sensitive are possible alternatives. dimension: consumers and users taking up technologies such as electric vehicles and heaters. Evidence is contextual, not a developed mechanism.
+    rgt_element_a: High_Adoption
+    rgt_element_b: Low_Adoption
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY agency
+    ontology_description: The capacity of actors, such as individuals, organizations, authorities or political currents, to shape outcomes. In the excerpts it appears as actor-level influence on how narratives and policies are constructed.
+    topic: Actors
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: actors' collective influence, e.g. "women's organization agency", fits Social. dimension: policy and narrative construction by "energy authorities, developers and interest organizations" points to socio-political context. uncertainty: only two sources, with differing actor types. synthesis: relations are stated without an articulated mechanism.
+    rgt_element_a: Broad_Actor_Agency
+    rgt_element_b: Limited_Actor_Agency
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY agency_approval
+    ontology_description: Formal authorization by oversight or regulatory agencies required before a technology or action may proceed. Usage in the corpus is mixed: it also appears loosely as actors' capacity to act or withstand backlash.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: approval by "many different oversight agencies" is institutional authorization (juridical). dimension: institutions and legitimacy. uncertainty: other excerpts use it for activist capacity or "restricted agency", which conflates approval with agency in the sense of capacity to act.
+    rgt_element_a: Timely_Agency_Approval
+    rgt_element_b: Delayed_Agency_Approval
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY attitude
+    ontology_description: An evaluative orientation, favourable or unfavourable, held toward a technology, project or policy, including energy preferences. It is shaped by knowledge, beliefs and political alignment, and is distinct from acceptance or support as expressed behaviour or stance.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: evaluative orientations such as "negative attitudes toward it" fit perception and affect (Sensitive), though belief-based readings could suggest Fiducial. dimension: uses span residents, consumers and policy publics, with no clear predominance. uncertainty: overlap with preferences and acceptance.
+    rgt_element_a: Positive_Attitude
+    rgt_element_b: Negative_Attitude
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY balance_uncertainty_optimism
+    ontology_description: A state of public judgement about a technology in which recognition of uncertainty and expectation of benefits are held in proportion, avoiding both unwarranted hype and dismissal.
+    topic: Worldview
+    aspect: 6
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns attitudinal stance combining uncertainty and optimism, so Sensitive rather than Fiducial. dimension: "balance between uncertainty and optimism over CCS" refers to broader public opinion. uncertainty: single source, concept is loosely defined; significance limited to a narrow claim that narratives enable it.
+    rgt_element_a: Balanced_Public_Judgement
+    rgt_element_b: Polarised_Hype_Or_Fear
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY behavioural_change
+    ontology_description: Alteration in the habits, practices or actions of individuals or households, such as adopting new energy-related routines, treated as something that requires effort and is shaped by knowledge, motivation, cost and perception.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: concerns actions and habits shaped by perception and motivation; nearest alternative is Social (10). dimension: contexts mix households ("cooks, financial decision makers") and citizens in energy communities, no clear predominance. uncertainty: only a few sources.
+    rgt_element_a: Sustained_Behaviour_Change
+    rgt_element_b: Persistent_Habitual_Behaviour
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY behavioural_feedback
+    ontology_description: Self-reinforcing loops in which behaviours or actions generate further supportive behaviours or outcomes, spreading and sustaining change in the energy transition. Evidence treats these loops as not self-sustaining and as dependent on enabling conditions.
+    topic: Behavior
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective dynamics of reinforcing behaviour, e.g. "positive feedback" via "horizontal networks". dimension: policy and activism context. uncertainty: one example maps general 'behaviours' to this code as the closest concept, so boundaries are loose.
+    rgt_element_a: Self_Sustaining_Feedback
+    rgt_element_b: Fading_Feedback
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY benefit_distribution
+    ontology_description: The allocation of the benefits and burdens of an energy technology or project across stakeholders, groups or places, including how those benefits are shared and perceived as balanced or unbalanced.
+    topic: Economics
+    aspect: 14
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: excerpts frame distribution as fairness, e.g. 'balance in the distribution of benefits and burdens', suggesting Ethical over Economic. dimension: focus on 'local communities' and rural versus urban households. uncertainty: Economic reading is plausible since subsidies and jobs are allocated.
+    rgt_element_a: Equitable_Benefit_Distribution
+    rgt_element_b: Inequitable_Benefit_Distribution
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY biodiversity_agriphotovoltaics
+    ontology_description: Agriphotovoltaics combined with biodiversity protection measures such as flower strips, so that solar energy production on agricultural land also delivers ecological benefits.
+    topic: Environment
+    aspect: 5
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: ecological focus, since the measures aim at "biodiversity protection" and "biotope connectivity". dimension: GIS-based assessment suggests a technical-scientific context, with no stakeholder role stated. uncertainty: single source; the design could also be read as Formative.
+    rgt_element_a: High_Biodiversity_Benefit
+    rgt_element_b: Low_Biodiversity_Benefit
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY biotope_connectivity
+    ontology_description: The degree to which habitat patches are linked within a landscape, enabling ecological continuity and species movement; in the corpus it is treated as an ecological co-benefit that land-use measures can promote.
+    topic: Environment
+    aspect: 5
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: ecological concept of habitat linkage, so Biotic. dimension: a "GIS-based assessment" of ecological contribution supports Technical-Scientific. uncertainty: single source, hedged claim ("can make a valuable contribution"), so definition draws on limited evidence.
+    rgt_element_a: High_Habitat_Connectivity
+    rgt_element_b: Fragmented_Habitat
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY blue_energy_plant
+    ontology_description: A facility that generates energy from marine or water-based resources, treated in the corpus as a local installation whose economic, environmental and landscape consequences are contested by citizens and local authorities. Usage also stretches to other plant types, such as seawater air conditioning and biogas.
+    topic: Technology
+    aspect: 4
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: an energy-generating installation, so physical. dimension: contested by "citizens and local public authorities" over local consequences. uncertainty: the code also absorbs SWAC and a biogas plant, so usage is heterogeneous. Theoretical role is contextual only.
+    rgt_element_a: Low_Local_Contestation
+    rgt_element_b: High_Local_Contestation
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY building_retrofitting
+    ontology_description: Upgrading existing buildings, especially their energy efficiency, as a measure within heating electrification. It is described as shaping the electricity storage capacity that heat pump deployment induces.
+    topic: Technology
+    aspect: 8
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: retrofitting is construction or modification of existing artifacts, so Formative; physical energy effects are secondary. dimension: excerpt addresses system-level modelling, "highly dependent on the retrofitting rate", with no stakeholder role. uncertainty: single source; direction of influence is inferred from a following sentence.
+    rgt_element_a: High_Retrofitting_Rate
+    rgt_element_b: Low_Retrofitting_Rate
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY business_case
+    ontology_description: The economic justification for pursuing a technology investment, showing that a project is financially viable and attractive. Its presence or absence is described as shaping whether investment and deployment proceed, and it is affected by perceived risks and uncertainties.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: HIGH
+    reasoning: aspect: economic viability, as in "lack of a sound business case". dimension: investors and investment decisions, as in "factors inhibiting CCS investment". synthesis: limited to a narrow claim that risk affects the business case and that the business case enables deployment, with no developed mechanism.
+    rgt_element_a: Sound_Business_Case
+    rgt_element_b: Weak_Business_Case
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY capital
+    ontology_description: Financial resources, and in some uses broader forms of resource endowment, required to develop, build or take part in energy systems. Capital availability or requirement is described as enabling or constraining viability, deployment and participation, and as linked to forms of engagement.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic, given "capital costs" and "high capital requirements". dimension: investment and viability context. uncertainty: one excerpt uses "various forms of capital" in a broader sense linked to energy citizenship, so the meaning is not uniform.
+    rgt_element_a: Accessible_Capital
+    rgt_element_b: Scarce_Capital
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY carbon_emissions
+    ontology_description: Release of carbon dioxide and related greenhouse gases from energy production and use, treated as an environmental performance criterion that rises with energy demand and fossil reliance and is reduced by renewable shifts.
+    topic: Environment
+    aspect: 5
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: emissions are an environmental impact, anchored to ecology (5). dimension: framed as climate mitigation, "mitigating climate change", and a criterion for "social acceptance", pointing to broad policy-level context. uncertainty: also used as a technical assessment criterion, so the dimension is not firmly settled.
+    rgt_element_a: Low_Carbon_Emissions
+    rgt_element_b: High_Carbon_Emissions
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY carbon_footprint
+    ontology_description: The amount of greenhouse gas emissions associated with an activity, technology or economy, treated as a quantity to be reduced in pursuit of climate targets and a neutral economy.
+    topic: Environment
+    aspect: 5
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: environmental impact anchors to Biotic, though it is also a measured quantity (Quantitative). dimension: framed via government role and the Paris Agreement, so policy context. uncertainty: single source, 'reduction of the carbon footprint' is only a downstream outcome.
+    rgt_element_a: Low_Carbon_Footprint
+    rgt_element_b: High_Carbon_Footprint
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY ccs
+    ontology_description: Carbon capture and storage: a technology that captures carbon dioxide emissions and stores them, discussed as a means to reduce emissions and sustain fossil-based activity during the energy transition, while facing contested public support and perception.
+    topic: Technology
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: physical energy/material system technology. dimension: excerpts concern "public support" and "public perception" at broad level. uncertainty: one excerpt uses ccs as proxy for certification, a boundary blur; relations are mixed (enabling transition, fossil economy, constraining support).
+    rgt_element_a: Publicly_Supported_Emission_Reduction
+    rgt_element_b: Publicly_Contested_Emission_Reduction
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY ccs_deployment
+    ontology_description: The implementation and rollout of carbon capture and storage as a climate mitigation option, treated as an outcome that depends on enabling conditions such as policy, economic incentives and public acceptance, and that can be slowed by costs, perceived risks and societal opposition.
+    topic: Technology
+    aspect: 8
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: rollout of a technology system is a construction/implementation process (Formative), though cost and policy framing could suggest Economic or Juridical. dimension: excerpts stress "societal acceptance" and "societal opposition" as barriers, plus policy and business strategy, indicating broad socio-political legitimacy. synthesis: mostly an outcome concept in relations.
+    rgt_element_a: Rapid_Deployment
+    rgt_element_b: Slow_Deployment
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY ccs_prospects
+    ontology_description: The perceived outlook or likelihood of success and future viability of carbon capture and storage as a technology option, treated as an evaluative judgement that can improve or remain uncertain.
+    topic: Technology
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: LOW
+    reasoning: aspect: outlook tied to "financial instruments" suggests an economic viability reading, though it could be Formative or Fiducial. dimension: "government support" and policy context suggest socio-political framing. uncertainty: single hedged source ("appear to have enhanced"), little elaboration.
+    rgt_element_a: Favourable_Prospects
+    rgt_element_b: Unfavourable_Prospects
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY ccs_support
+    ontology_description: A favourable stance toward carbon capture and storage, expressed as positive perception of or backing for the technology. It is treated as conditional on how its risks and benefits are weighed and is distinct from broader public acceptance of related projects.
+    topic: Behavior
+    aspect: 6
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: stance expressed as "positive perception of CCS", so Sensitive rather than Fiducial. dimension: public opinion surveys of general respondents, not local residents or consumers. uncertainty: support is conditional on risks not outweighing benefits, and climate belief can lower it.
+    rgt_element_a: High_CCS_Support
+    rgt_element_b: Low_CCS_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY citizens
+    ontology_description: Members of the general public or society, treated as an actor group whose views, skepticism or opposition toward energy technologies, projects and the transition can shape their acceptance and slow their deployment.
+    topic: Actors
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective social actor group, e.g. "Societal opposition". dimension: broad public stance toward the transition and deployment rather than a local or market role. uncertainty: some excerpts concern local effects ("local economies, environment, and cityscape"), suggesting community readings; mapped from "societal opposition".
+    rgt_element_a: Supportive_Citizens
+    rgt_element_b: Opposing_Citizens
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY climate_change_belief
+    ontology_description: An individual's conviction or perception that climate change is real, human-caused or serious. It is distinct from general attitudes toward specific technologies and is treated as a possible driver of support, acceptance and preferences, with effects that may be positive or negative.
+    topic: Worldview
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: conviction about climate reality fits Fiducial ("believed in human-induced climate change"). dimension: broad public opinion on technologies like CCS. uncertainty: some excerpts treat it as perception, and one inbound relation (deployment) is a weak fit.
+    rgt_element_a: Strong_Climate_Change_Belief
+    rgt_element_b: Climate_Change_Skepticism
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY communication
+    ontology_description: The exchange and presentation of information about energy technologies, projects and policies between developers, institutions and the public, including transparency and visual media. Its quality and form are treated as shaping awareness, perceptions, attitudes and acceptance.
+    topic: Communication
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: information exchange, "transparency", "2D photos or 2D videos" fit Lingual. dimension: audiences are the general public and institutions, but contexts vary across community and policy settings, so predominance is moderate. uncertainty: relations are mixed hypothetical and asserted; transparency is mapped to communication.
+    rgt_element_a: Effective_Communication
+    rgt_element_b: Ineffective_Communication
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY community_acceptance
+    ontology_description: Favourable acceptance of an energy technology or project by local or regional communities, treated as a place-based social condition tied to perceived fairness, consultation and impacts, and framed as a prerequisite for deployment and the transition.
+    topic: Social
+    aspect: 10
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective, community-level stance ('regional acceptance', 'local community'). dimension: place-based local actors. uncertainty: mapped to social_acceptance, so boundary with broader social acceptance is blurred; relations show it both enables and constrains deployment.
+    rgt_element_a: High_Community_Acceptance
+    rgt_element_b: Low_Community_Acceptance
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY community_engagement
+    ontology_description: Organised involvement of community members and local actors in energy projects through engagement methods and targeted communication. It goes beyond technical delivery and is distinct from participation as an outcome; it is described as shaping who is included, how willing people are to invest, and how deployment proceeds.
+    topic: Participation
+    aspect: 10
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective involvement and relations, e.g. "method of engagement", fits Social. dimension: local communities and energy communities support Community_Acceptance. uncertainty: targeted communication to investors blurs boundaries with Lingual and Market uses; overlaps with participation.
+    rgt_element_a: Inclusive_Community_Engagement
+    rgt_element_b: Exclusionary_Community_Engagement
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY conflict
+    ontology_description: Open disagreement, opposition or contention among stakeholders over energy projects, decisions or the meanings attached to places and technologies. It is distinct from general acceptance or attitudes because it denotes active disputes, and it is portrayed as arising from siting, imposed decisions and expectations of change.
+    topic: Social
+    aspect: 10
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective dynamics among actors, e.g. "societal conflicts" and "objections". dimension: place-based disputes over plants and offshore wind farms predominate, though policy and institutional effects also appear. uncertainty: some examples are hedged expectations ("may rise conflicts"). synthesis: not rated.
+    rgt_element_a: Low_Conflict
+    rgt_element_b: High_Conflict
+END ONTOLOGY
+
+ONTOLOGY coordination
+    ontology_description: The alignment of actions, strategies, rules or operations among multiple actors, levels or system parts so they work together coherently. Distinct from regulation, it is a process of linking efforts; its absence is linked to fragmentation, and its presence to integration.
+    topic: Governance
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective alignment among actors suggests Social, though Juridical and technical-operational readings ("coordinated operation and control of the entire power grid") compete. dimension: institutional context, e.g. "multilateral coordination within the federal system". Limited sources.
+    rgt_element_a: Effective_Coordination
+    rgt_element_b: Fragmented_Coordination
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY cost
+    ontology_description: The monetary expense of developing, producing, installing or adopting an energy technology or system, including upfront capital and running costs. It is treated as a barrier or criterion shaping technology feasibility, uptake and acceptance.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: HIGH
+    reasoning: aspect: economic, as in "high initial capital costs" and "high costs of the hydrogen production". dimension: investors, adopters and market uptake are the usual context, though district cooling excerpt frames cost as a criterion for social acceptance. uncertainty: mostly asserted barrier, rarely tested mechanism.
+    rgt_element_a: Low_Cost
+    rgt_element_b: High_Cost
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY deformed_strata
+    ontology_description: Geological layers that have been folded, faulted or otherwise structurally altered, whose complexity makes subsurface characterization and modeling harder than for undisturbed layers.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: geological material structure, so Physical. dimension: technical modeling context, "deformed strata present far greater challenges". uncertainty: single source, peripheral to acceptance; the Physical vs Analytical boundary is a judgement call.
+    rgt_element_a: Undeformed_Strata
+    rgt_element_b: Deformed_Strata
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY demand_reduction
+    ontology_description: A decrease in energy consumption or demand, pursued through measures such as efficiency standards for buildings and appliances, treated as a demand-side element of the energy transition.
+    topic: Behavior
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns energy consumption levels, so Physical/energy systems rather than Economic. dimension: tied to policy, as in "strong regulations incentivising reductions in demand". uncertainty: single source; could be read as behavioral or economic.
+    rgt_element_a: High_Demand_Reduction
+    rgt_element_b: Low_Demand_Reduction
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY deployment
+    ontology_description: The practical roll-out, uptake or implementation of energy technologies and projects, treated as an outcome that economic, regulatory, technological, institutional and social conditions either enable or constrain.
+    topic: Infrastructure
+    aspect: 8
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: implementation of technologies as built systems, a formative process, rather than the physical properties themselves. dimension: constraints and enablers are mostly policy, funding and institutional ('policy_support', 'institutional_barrier'), though market and community actors also appear. uncertainty: sometimes implied rather than named, as in 'less utilized'.
+    rgt_element_a: Rapid_Deployment
+    rgt_element_b: Slow_Deployment
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY design_adaptation
+    ontology_description: Adjustment of a technology's or project's design, layout or features to fit its surroundings, context or sustainability needs. Distinct from the technology itself, it is a modifiable attribute that may shape perceptions, acceptance and benefits, with effects that vary by context.
+    topic: Planning
+    aspect: 8
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: design adjustment as in "Adapting the design of BS to its surroundings" is Formative. dimension: effects mostly concern residents near homes and visual impact, though one source ties design to socio-political rather than market acceptance ("cannot explain concrete investment intentions"). uncertainty: mixed contexts.
+    rgt_element_a: Context_Adapted_Design
+    rgt_element_b: Unadapted_Design
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY economic_advantage
+    ontology_description: The perceived or realised economic benefit or gain from a technology, project or investment, such as income, savings or profitability. It is treated as a motivator of participation, support and favourable attitudes, and as accompanying acceptance.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic gain, cited as "economic benefit" and "economically beneficial". dimension: motivation to participate and invest points to market actors, though support and policy contexts also appear. uncertainty: dimension is mixed across market and public support. synthesis: motivator of participation and attitudes in a narrow claim.
+    rgt_element_a: High_Economic_Advantage
+    rgt_element_b: Low_Economic_Advantage
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY economic_dependence
+    ontology_description: Reliance of a community, region or country on a particular resource, sector or external supply for its economic well-being, such as natural resource extraction or imported fossil fuels. It is distinct from perceived economic benefits and describes structural exposure rather than gain.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic reliance on resources or imports ("natural resource dependence", "fossil fuel import dependency"). dimension: linked to support for regulation, a policy-level acceptance context. uncertainty: two sources use it at different scales (local extraction economy vs national import reliance); the code is a normalisation of both.
+    rgt_element_a: Low_Economic_Dependence
+    rgt_element_b: High_Economic_Dependence
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY economic_incentive
+    ontology_description: Financial or material inducements, such as subsidies or other monetary support, that shape the costs and benefits facing actors. Distinct from cost itself, it is a policy-linked lever framed as helping to drive technology uptake and transition progress.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financial inducements, "financial incentives", fit the economic aspect. dimension: uptake and adoption suggest market actors, but the uses are mixed with policy framing ("strong policy frameworks"). uncertainty: income level was mapped to this concept, which broadens its meaning.
+    rgt_element_a: Strong_Economic_Incentive
+    rgt_element_b: Weak_Economic_Incentive
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY economic_value
+    ontology_description: The economic benefits or worth that an energy technology or project is perceived to generate, such as regional added value, development gains or economic outcomes, distinct from project-level financial viability.
+    topic: Economics
+    aspect: 11
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: economic benefits, "regional added values", "economic outcomes". dimension: contexts vary (public CCS support, local acceptance, development impact) without clear predominance. uncertainty: loosely used, also for "development and poverty abatement" benefits. Relations are assumed or investigated, not established.
+    rgt_element_a: High_Economic_Value
+    rgt_element_b: Low_Economic_Value
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY economic_viability
+    ontology_description: The capacity of a technology, project or site to be financially sustainable, with costs, investment and returns judged workable. It is distinct from acceptance and is treated as a precondition for siting, design and deployment, shaped by costs, capital, risk and policy support.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financial sustainability, linked to "cost", "capital", "investment", fits Economic. dimension: investor and project-developer concerns suggest market context, though policy incentives ("government incentives") and technical feasibility also appear. uncertainty: mixed contexts; theoretical role is not articulated by a mechanism.
+    rgt_element_a: High_Economic_Viability
+    rgt_element_b: Low_Economic_Viability
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY education_training
+    ontology_description: Formal schooling, attained education level or training that builds people's knowledge and skills, used both as a socio-demographic characteristic and as a capacity-building measure for the energy transition. It is distinct from knowledge itself, being the means or background through which knowledge is acquired.
+    topic: Knowledge
+    aspect: 7
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: education is treated as knowledge-building, though education level is also a demographic variable; Analytical chosen over Lingual. dimension: contexts span households, adoption and policy, e.g. 'education level ... smart energy adoption', with no predominant role. theoretical_significance: mostly contextual factor.
+    rgt_element_a: High_Education_Access
+    rgt_element_b: Low_Education_Access
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY efficiency_perception
+    ontology_description: Stakeholders' perceived performance or usefulness of an energy technology or energy use, which may be framed in cost or environmental terms rather than as measured technical output.
+    topic: Behavior
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: perceived performance is a subjective appraisal, so Sensitive rather than Analytical. dimension: excerpts concern residents' payment framing and "Behavioral Intention" to adopt rooftop PV, i.e. consumer adoption. uncertainty: Example 3 maps "perceived ease of use" loosely, and efficiency is framed by cost.
+    rgt_element_a: High_Perceived_Efficiency
+    rgt_element_b: Low_Perceived_Efficiency
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY electoral_behaviour
+    ontology_description: Citizens' voting conduct, expressed as turnout and vote choice, treated as an observable political outcome distinct from stated attitudes toward a technology or project.
+    topic: Behavior
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: voting is an act within institutional politics, so Juridical rather than Sensitive; dimension: excerpts refer to "electoral turnout or vote choice" and "electoral outcomes", i.e. political legitimacy. uncertainty: Social or Behavioural readings are possible; evidence is from a single source.
+    rgt_element_a: High_Electoral_Participation
+    rgt_element_b: Low_Electoral_Participation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY electric_boilers
+    ontology_description: Electrically powered heating devices treated as a flexible demand-side energy technology that can shift load and, in modelled results, reduce the need for storage capacity.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: an energy-system technology, hence physical. dimension: a modelling context, "reduce storage investments by more than 26% by 2050", not stakeholder acceptance. uncertainty: only one source, so the definition is narrow.
+    rgt_element_a: High_Flexibility_Potential
+    rgt_element_b: Low_Flexibility_Potential
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY electricity_access
+    ontology_description: The availability of electricity or modern energy supply to households, communities or organisations. It is framed as a basic provision and technical need that is presented as a precondition for adopting energy technologies and for transition or policy goals.
+    topic: Infrastructure
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: energy supply availability, framed as a "key technical driver", fits the physical/energy-systems aspect. dimension: excerpts address policymakers and "energy policies", so socio-political, though governmental organisations and households also appear. uncertainty: the equity framing ("affected communities") could point to an ethical reading. Relations are mostly prescriptive.
+    rgt_element_a: Universal_Electricity_Access
+    rgt_element_b: Limited_Electricity_Access
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY emissions
+    ontology_description: Greenhouse gas and pollutant releases from energy systems, treated as an environmental outcome to be reduced. Emissions reduction is framed as a benefit or goal of technologies and policies, and as a possible driver of deployment or climate beliefs.
+    topic: Environment
+    aspect: 5
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: environmental outcome, cited as "emissions reduction" and "methane emissions footprints". dimension: policy and technology-choice contexts rather than a specific local or market role. uncertainty: relations are mixed, with some inconclusive ("did not find" direct impact).
+    rgt_element_a: Low_Emissions
+    rgt_element_b: High_Emissions
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY emotionality
+    ontology_description: The affective quality of responses to or expressions about an energy technology, such as the emotional tone of social media posts or affective evaluations. It differs by technology and context, and is examined as a correlate of acceptance.
+    topic: Behavior
+    aspect: 6
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: emotional or "affective responses" are immediate psychological reactions (Sensitive). dimension: evidence concerns general public emotional evaluation and social media posts, not a specific local, market or technical role, so broad public acceptance is the nearest fit. uncertainty: the direction of the link with acceptance is unstated.
+    rgt_element_a: Positive_Emotionality
+    rgt_element_b: Negative_Emotionality
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_citizenship
+    ontology_description: Citizens' active engagement in the energy transition, expressed in varied manifestations such as empowerment, pro-environmental behaviour and involvement in energy initiatives, rather than passive consumption of energy.
+    topic: Participation
+    aspect: 10
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: citizens' collective, active roles ('different manifestations of energy citizenship') fit the social aspect. dimension: link to 'local energy communities' suggests place-based acceptance. uncertainty: Example 2 maps empowerment to the code, so usage is loosely bounded; theoretical role is only prospective.
+    rgt_element_a: Active_Energy_Citizenship
+    rgt_element_b: Passive_Energy_Consumption
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_consumption
+    ontology_description: The amount of energy used or required by buildings, processes or systems, treated as a quantity that is shaped by user behaviour and that in turn bears on costs and wider social outcomes.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: energy use is a physical energy-system quantity ("require less energy"). dimension: contexts are technical assessments of buildings, life cycle and CCS/CCU. uncertainty: Example 2 only approximates the concept via material demand.
+    rgt_element_a: Low_Energy_Consumption
+    rgt_element_b: High_Energy_Consumption
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_cost
+    ontology_description: The monetary cost of producing or consuming energy, including consumer prices and cost of energy from a technology. It is treated both as an outcome of efficiency, technology and policy factors and as a factor bearing on acceptance, support and deployment.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: costs and prices, e.g. "higher consumer costs" and "higher cost of energy", are economic. dimension: consumer prices and cost competitiveness suggest market role, though policy and transition contexts also appear. uncertainty: mixed contexts. significance: relations show both causes and effects but few articulated mechanisms.
+    rgt_element_a: Low_Energy_Cost
+    rgt_element_b: High_Energy_Cost
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY energy_demand
+    ontology_description: The level of energy or electricity needed by households, sectors or markets, including demand for energy products. It is treated as something that can shift with supply-side change, social conditions or trust, and in turn can shape preferences and emissions.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: demand for energy and energy products reads as an economic notion ("increasing demand for solar and energy-efficient products"). dimension: consumer and household uptake is the main context. uncertainty: some uses treat demand as a physical need ("electricity needs are greater"), others as market demand.
+    rgt_element_a: Sustainable_Energy_Demand
+    rgt_element_b: Unsustainable_Energy_Demand
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_efficiency
+    ontology_description: The performance of an energy technology or system in delivering useful output relative to energy input, treated as a technical attribute shaped by design and technological refinement and linked to energy costs.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: efficiency of turbines, electrolyzers and BEMS reflects energy-system performance (Physical). dimension: excerpts concern technical performance, e.g. "lower efficiency, lower capacity factors". uncertainty: one excerpt links efficiency to inequality, a social reading not shown in the supplied examples.
+    rgt_element_a: High_Energy_Efficiency
+    rgt_element_b: Low_Energy_Efficiency
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_justice
+    ontology_description: A normative principle that the benefits and burdens of energy systems and transitions are fairly distributed, with fair decision-making and recognition of affected groups. It is distinct from acceptance and is treated as a basis of equitable access and legitimacy.
+    topic: Governance
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: fairness in distribution, procedure and recognition is a moral/equity concern ("distributive, procedural, and recognitional justice"). dimension: framed at the level of public acceptance and transition legitimacy. uncertainty: some uses overlap with community-level siting fairness. synthesis: explicit role in mechanisms linking fairness to acceptance.
+    rgt_element_a: High_Energy_Justice
+    rgt_element_b: Low_Energy_Justice
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY energy_literacy
+    ontology_description: Public knowledge and understanding of energy and energy systems, treated as a capacity enabling informed decision-making. Distinct from attitudes or trust, it is framed as a prerequisite for participation, while low levels are reported as limiting engagement.
+    topic: Knowledge
+    aspect: 7
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: knowledge and understanding fit Analytical, though communication/education (Lingual) is a competing reading. dimension: "crucial for public acceptance and participation" points to broad public legitimacy. uncertainty: it is both enabling and, when low, constraining; the link to justice is under-researched.
+    rgt_element_a: High_Energy_Literacy
+    rgt_element_b: Low_Energy_Literacy
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_scenario
+    ontology_description: A structured depiction of possible future energy systems, used to explore alternatives, assess policy effects and support decisions. It is also seen as shaping expectations and policy, and as only partly representing social dynamics.
+    topic: Planning
+    aspect: 8
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: scenarios are constructed future visions for exploring options, so Formative. dimension: used as "decision support instrument for policy-makers" and to influence "energy policy". uncertainty: usage ranges from policy tool to model output, and model-social mapping is approximate.
+    rgt_element_a: Socially_Informed_Scenario
+    rgt_element_b: Socially_Blind_Scenario
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_security
+    ontology_description: The reliability and resilience of energy supply, including reduced dependence on vulnerable sources, presented as a benefit of energy systems and a rationale for supporting or adopting technologies.
+    topic: Infrastructure
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns supply reliability of energy systems, "ensuring supply security". dimension: framed at national or regional system level, though one excerpt links island security to community acceptance. uncertainty: could be read as political or economic; relations are asserted, not established.
+    rgt_element_a: High_Energy_Security
+    rgt_element_b: Low_Energy_Security
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_storage
+    ontology_description: Technology that holds energy for later use, framed as a means of balancing supply and demand, including residential and community-scale forms. It is portrayed as a prerequisite or enabler of the energy transition, though its large-scale development is shaped by socio-political context.
+    topic: Technology
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: energy systems technology, so Physical. dimension: excerpts stress "socio-political context of ES" and institutional barriers, though household and community uses also appear. uncertainty: residential and community framings suggest Community or Market contexts. synthesis: stated as "essential for a sustainable energy transition" but without a developed mechanism.
+    rgt_element_a: Widely_Deployed_Storage
+    rgt_element_b: Limited_Storage_Capacity
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY energy_transition
+    ontology_description: The broad socio-technical shift of energy systems toward low-carbon or sustainable sources, treated as a goal or process shaped by policy, investment, knowledge, technology and public acceptance, and framed as requiring such enabling conditions to succeed.
+    topic: Environment
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns restructuring of energy systems ("zero carbon emissions by 2050"), though it spans economic, juridical and social facets. dimension: framed at policy and societal level, e.g. "essential for a successful energy transition". uncertainty: multi-aspect outcome concept.
+    rgt_element_a: Accelerated_Energy_Transition
+    rgt_element_b: Stalled_Energy_Transition
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY environmental_impact
+    ontology_description: The effects of an energy technology, project or response method on ecosystems and natural resources, which can be mitigated or worsened. Stakeholders perceive these effects as concerns that shape approval, deployment and trust in regulators.
+    topic: Environment
+    aspect: 5
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: ecological harm to "marine resources" fits Biotic. dimension: concern about impacts affects "planning applications" and regulator trust, so institutional and public legitimacy predominates. uncertainty: visual impacts were mapped here, blurring Aesthetic boundaries.
+    rgt_element_a: Low_Environmental_Impact
+    rgt_element_b: High_Environmental_Impact
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY environmental_monitoring
+    ontology_description: Systematic observation of a project's environmental effects and safety performance, used to meet regulatory permitting requirements, give stakeholders assurance, and manage negative consequences. Its reassuring effect on community concerns is described as conditional on design attributes.
+    topic: Environment
+    aspect: 7
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: monitoring is an assessment procedure of observing and checking, so Analytical. dimension: framed as a "regulatory requirement as part of permitting procedures" and stakeholder assurance, so institutional legitimacy. uncertainty: it also serves a communicative role and community concern, and impact management is prescriptive.
+    rgt_element_a: Active_Transparent_Monitoring
+    rgt_element_b: Absent_Or_Opaque_Monitoring
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY environmental_regulation
+    ontology_description: Legal and policy rules aimed at protecting the environment, which set limits on energy projects and decarbonization efforts. Described as legal limitations affecting site viability, and as inconsistent environmental policies that complicate the energy transition.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: "environmental protection laws and legal limitations" are juridical rules. dimension: institutional and policy context, not a specific local or market actor. uncertainty: only two excerpts; the direction of influence is unspecified and one use stresses policy inconsistency.
+    rgt_element_a: Consistent_Environmental_Regulation
+    rgt_element_b: Inconsistent_Environmental_Regulation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY equitable_access
+    ontology_description: Fair availability of energy resources, technologies and the benefits of energy transitions across social groups, so that no group is excluded by cost or circumstance. Distinct from energy justice as the broader principle, it is the outcome that justice considerations, deployment and technology performance are said to promote.
+    topic: Social
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: fairness in distribution of resources and benefits, framed via "energy justice" and "fair and equitable access", fits Ethical. dimension: policy and transition-level framing supports Socio-Political. uncertainty: some uses treat access as a deployment outcome (Economic or Physical), and the evidence is thin.
+    rgt_element_a: Equitable_Access
+    rgt_element_b: Inequitable_Access
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY equity_perception
+    ontology_description: Stakeholders' subjective judgment of whether benefits, burdens and treatment are fairly distributed, constructed through comparison with others and shaped by norms, context and processes. It differs from formal justice principles by being a perceived, experienced judgment.
+    topic: Social
+    aspect: 14
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: fairness judgments fit the ethical aspect, though 'perceived justice' also has sensitive overtones. dimension: excerpts mix offshore outsourcing and wind or renewable projects, with no predominant acceptance context. synthesis: mechanisms such as 'social comparison processes that led to' equity perceptions support a narrow-to-explicit role.
+    rgt_element_a: High_Perceived_Equity
+    rgt_element_b: Low_Perceived_Equity
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY expectation
+    ontology_description: Anticipated outcomes, benefits or impacts of a technology or project, held before or independent of direct experience. Expectations are formed from beliefs, values and context, and are treated as shaping support, acceptance and adoption.
+    topic: Behavior
+    aspect: 15
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: expectations are belief-based anticipations ("project-specific beliefs", "great expectations"), so Fiducial rather than Sensitive. dimension: contexts mix residents, policy actors and general publics with no clear predominance. uncertainty: usage ranges from project impact beliefs to technology hopes.
+    rgt_element_a: Realistic_Positive_Expectation
+    rgt_element_b: Negative_Or_Unrealistic_Expectation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY exposure
+    ontology_description: Contact with or experience of a technology or its installations, such as living near or encountering them. It is treated as a condition that may shift stakeholders' stance, distinct from the stance itself.
+    topic: Behavior
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: exposure to turbines implies proximity and place-based contact, so Spatial; Sensitive or Social readings are possible. dimension: Community, because exposure is local, though the outcome is framed as public acceptance. uncertainty: only one excerpt, so the operationalisation is unclear.
+    rgt_element_a: High_Exposure
+    rgt_element_b: Low_Exposure
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY feasibility
+    ontology_description: The practical viability of a technology, project or transition option, understood as whether it can be realized given financial, technical and social conditions. It is treated as a condition that can be enabled or lacking, and as shaping adoption and planning.
+    topic: Planning
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: examples stress "financial feasibility" as a barrier, so economic, though technical and social uses also appear. dimension: government and public support enable it, suggesting a policy context. uncertainty: Example 3 fits weakly and mixes technical and financial senses. theoretical_significance: mediates between enablers and adoption in simple chains.
+    rgt_element_a: High_Feasibility
+    rgt_element_b: Low_Feasibility
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY financial_barrier
+    ontology_description: Economic or monetary obstacle, such as cost or market-related hurdles, that limits the uptake, implementation or fair availability of energy technologies. It is distinguished from technological, institutional and social barriers, and is sometimes triggered by institutional barriers.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic considerations and "market (economic)" obstacles fit the Economic aspect. dimension: adoption and implementation by investors, firms and consumers suggests market uptake, though the role is not always explicit. uncertainty: some sources are general barrier overviews, so the stakeholder context is loosely defined.
+    rgt_element_a: Low_Financial_Barrier
+    rgt_element_b: High_Financial_Barrier
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY financial_instrument
+    ontology_description: A financial mechanism or scheme, such as funding arrangements or benefit schemes, used to mobilise capital or support for energy technologies and projects. It is distinct from general government support and is examined for effects on technology prospects, transition financing and opposition.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financial schemes fit the economic aspect ("financial instruments", "financial schemes"). dimension: contexts span national CCS policy, transition financing and wind opposition, so policy-level acceptance is most defensible. uncertainty: the usages are loosely coded and the causal direction is hedged ("appear to have enhanced").
+    rgt_element_a: Effective_Financial_Instruments
+    rgt_element_b: Ineffective_Financial_Instruments
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY financing
+    ontology_description: The provision of or access to funds, credit and capital for acquiring, building or deploying energy technologies. It is seen as an enabling resource when available and a barrier when access is limited, and is shaped by lenders' risk views and cooperation between actors.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: HIGH
+    reasoning: aspect: credit and funding are economic; "access to credit facilities is a significant hurdle". dimension: lenders, investors and adopters indicate market context. uncertainty: financing both enables and constrains adoption and deployment depending on access.
+    rgt_element_a: Accessible_Financing
+    rgt_element_b: Limited_Financing_Access
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY foreign_investment
+    ontology_description: Capital and aid flowing from external, foreign sources into a country's energy sector, such as to expand electrification. It is viewed as a potential driver of the energy transition, though its effect is presented as conditional on how it is structured.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financing flows fit the economic aspect. dimension: framed at the level of national and regional policy, with no consumer or local resident role, so Socio-Political. uncertainty: single source, and the enabling role is conditional ("need to be reshaped"). theoretical_significance: contextual only.
+    rgt_element_a: Well_Aligned_Investment
+    rgt_element_b: Misaligned_Investment
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY fossil_based_economy
+    ontology_description: An economic and political structure organised around fossil fuel extraction, supply and use, whose dependence on natural gas, oil or coal is framed as a structural brake on alternative energy businesses, sustainability and transition progress.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic structure, as in "fossil-based economy and energy policies". dimension: institutional and political context, e.g. "political and economic landscape", rather than a consumer or local-resident role. uncertainty: it also has a juridical-political reading, and relations are partly hypothetical. synthesis: constraint wording recurs across sources but with few mechanisms.
+    rgt_element_a: Diversified_Low_Carbon_Economy
+    rgt_element_b: Fossil_Dependent_Economy
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY fossil_fuel_association
+    ontology_description: The linkage of a technology, option or attitude with fossil fuels or non-renewable energy sources, whether through perceived alignment or preference. It frames how stakeholders interpret that technology, including its environmental drawbacks.
+    topic: Technology
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: LOW
+    reasoning: aspect: association is a perceptual framing; 'CCS was aligned to fossil fuels' suggests conviction-based belief, but Sensitive or Physical readings compete. dimension: national public opinion and political views. uncertainty: usage mixes preference, alignment and the label for non-renewable sources.
+    rgt_element_a: Weak_Fossil_Fuel_Association
+    rgt_element_b: Strong_Fossil_Fuel_Association
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY fuel_provision
+    ontology_description: The infrastructures and practices through which fuel is supplied to households or users of an energy technology, treated as part of the surrounding arrangements that accompany a technology change, alongside maintenance and repair.
+    topic: Infrastructure
+    aspect: 4
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: fuel supply is an energy-system infrastructure and practice, so Physical, though practices also have a social side. dimension: the excerpt concerns households adopting "new heaters", so user adoption is the context. uncertainty: a single source, with the direction of influence not given.
+    rgt_element_a: Reliable_Fuel_Provision
+    rgt_element_b: Unreliable_Fuel_Provision
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY funding
+    ontology_description: Financial resources, such as grants, subsidies, donor support or agency budgets, made available to develop, implement or sustain energy projects and related activities. Its availability, continuity or absence is described as shaping whether and how projects proceed, distinct from the cost of the technology itself.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financial resources fit the economic aspect ("lack of funding", "discontinuation of funds"). dimension: funding comes from governments, donors and agencies, so institutional context predominates, though market actors may be involved. uncertainty: relations are mixed, enabling and constraining deployment depending on presence or absence.
+    rgt_element_a: Adequate_Sustained_Funding
+    rgt_element_b: Inadequate_Discontinued_Funding
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY funding_scheme
+    ontology_description: A structured arrangement for providing financial resources to support an activity, here framed as a prerequisite for scaling technology deployment and led mainly by public actors, sometimes with private participation.
+    topic: Economics
+    aspect: 11
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: financing arrangement, an economic concern ("appropriate funding schemes"). dimension: public-sector leadership ("mostly led by public sector") suggests institutional context, but the evidence is a single hypothetical statement, so the dimension is tentative.
+    rgt_element_a: Appropriate_Funding_Scheme
+    rgt_element_b: Inadequate_Funding_Scheme
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY gender
+    ontology_description: A demographic category distinguishing respondents as male or female, used as a background characteristic along which differences in knowledge, awareness, attitudes, support and behaviour are examined.
+    topic: Social
+    aspect: 10
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: a social-group demographic, e.g. "male respondents", "women have higher levels of awareness"; Social fits better than Sensitive. dimension: contexts vary across CCS support, smart energy and Just Transition knowledge, with no predominant one. uncertainty: Example 3 maps "demographics" to gender, a loose normalization.
+    rgt_element_a: Male
+    rgt_element_b: Female
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY government_role
+    ontology_description: The part played by government in steering, supporting or managing energy technologies and transitions, through financing, guidance and management. It is distinct from specific policy instruments, and is framed as a precondition or lever for viability, sustainability and public support.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: institutional governance, e.g. "role of governments in guiding and managing regional energy transitions". dimension: state actors and institutional legitimacy. uncertainty: one relation presents the role as constraining adoption, others as enabling.
+    rgt_element_a: Effective_Government_Role
+    rgt_element_b: Ineffective_Government_Role
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY government_support
+    ontology_description: State backing for a technology or transition, expressed through incentives, financial instruments or policy effort, and discussed as a factor that can improve prospects, economic viability and uptake.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: institutional backing via "government incentives" and "government efforts" fits juridical/governance, though incentives have economic features. dimension: policy and institutional context. uncertainty: effects are hedged ("appear to have enhanced"), and the evidence is limited.
+    rgt_element_a: Strong_Government_Support
+    rgt_element_b: Weak_Government_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY heat_pumps
+    ontology_description: Electric heating technology that supplies building heat and can replace fossil-based heating systems, treated as an electrified end-use whose deployment alters demand on the electricity system.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: energy system technology, physical. dimension: excerpt concerns system-level needs ("34% more electricity storage is needed"), a technical assessment. uncertainty: single source, no stakeholder perception evidence.
+    rgt_element_a: Widespread_Heat_Pump_Adoption
+    rgt_element_b: Fossil_Based_Heating
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY heating_ecology
+    ontology_description: The configuration of domestic heating practices, technologies, infrastructures and institutions within which heating is performed and may change. It is treated as shaping the outcomes of low-carbon heating transitions and policy, and as exhibiting lock-in.
+    topic: Behavior
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: LOW
+    reasoning: aspect: heating as social practice, with "lock-in mechanisms" at the level of "social practices". dimension: policy and transition outcomes. uncertainty: usage is loose, described as the "closest existing concept for heating practices", and one excerpt stands for decarbonisation of heating, so relations are hypothetical.
+    rgt_element_a: Adaptable_Heating_Practices
+    rgt_element_b: Locked_In_Heating_Practices
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY hydrogen_cofiring
+    ontology_description: The practice of burning hydrogen together with conventional fuel in existing power generation plants, discussed as a transitional option offering emissions reduction, efficiency gains and compatibility with existing infrastructure.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: energy system and fuel-use technology, with "compatibility with existing infrastructure". dimension: evaluated as a technical option and policy strategy ("regulatory support, and public engagement"). uncertainty: only two mentions from one source, so the dimension is tentative; significance omitted.
+    rgt_element_a: Effective_Low_Emission_Cofiring
+    rgt_element_b: Ineffective_High_Emission_Cofiring
+END ONTOLOGY
+
+ONTOLOGY hydrogen_production
+    ontology_description: The generation of hydrogen as an energy carrier, for example by electrolysis or fossil-based routes with carbon capture, viewed as a way to provide storage and balance renewable intermittency. It is seen as limited by high costs and as having uncertain effects on public support.
+    topic: Technology
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: energy system and material process ("hydrogen electrolysis"). dimension: framed in terms of public support and the energy transition, with no single stakeholder role. uncertainty: the excerpts also stress economic cost and the role of local purpose, so the dimension is not clear-cut.
+    rgt_element_a: Low_Cost_Hydrogen_Production
+    rgt_element_b: High_Cost_Hydrogen_Production
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY in_situ_burning
+    ontology_description: An oil spill response method that burns spilled oil at the spill site, framed as a technology for reducing harm to marine resources. Its use often depends on approval from multiple oversight agencies and has been controversial.
+    topic: Technology
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: a physical response technology ("burning as an available oil spill response method"). dimension: use "requires the approval of many different oversight agencies" and is "controversial", pointing to institutional legitimacy. uncertainty: Technical-Scientific is a competing reading; evidence comes from one source.
+    rgt_element_a: Approved_Mitigation_Option
+    rgt_element_b: Restricted_Controversial_Option
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY inequality
+    ontology_description: Unequal distribution of economic and social benefits, burdens and opportunities among groups, often affecting already vulnerable or low-income communities. In the corpus it is treated as a possible outcome that can be deepened or widened, rather than reduced, by energy measures and decision processes.
+    topic: Social
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns fairness and distribution, e.g. "disproportionately affecting already vulnerable communities", so Ethical; economic readings are possible. dimension: framed at the societal and policy level, not by one stakeholder role. uncertainty: the excerpts mix economic and socioeconomic framing. Theoretical significance is omitted.
+    rgt_element_a: Low_Inequality
+    rgt_element_b: High_Inequality
+END ONTOLOGY
+
+ONTOLOGY information_attention
+    ontology_description: The degree to which people attend to or engage with information, or with the level of detail provided, about technologies or projects. It is distinct from awareness and from the information content itself, and may or may not shape perceptions or choices.
+    topic: Communication
+    aspect: 9
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: information engagement fits Lingual. dimension: contexts are mixed, with participant portfolio choices (market) and cross-country public awareness (socio-political), so no predominance. uncertainty: Example 2 maps 'level of project detail' only loosely to attention. significance: only narrow, inconclusive claims.
+    rgt_element_a: High_Information_Attention
+    rgt_element_b: Low_Information_Attention
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY information_search
+    ontology_description: The process by which people actively seek out information about energy technologies, treated as a behavior that can be directed by orientations and affective reactions.
+    topic: Behavior
+    aspect: 9
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: information seeking is a communicative/informational activity ("guided their information search"), though it could be read as behavioral. dimension: single source with general participants, no clear stakeholder role. significance: one excerpt, contextual only.
+    rgt_element_a: Active_Information_Search
+    rgt_element_b: Passive_Information_Avoidance
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY infrastructure_distance
+    ontology_description: The spatial separation between a proposed energy installation and existing infrastructure or sensitive land uses. It is treated as a siting attribute that bears on site viability, deployment and stakeholder preferences.
+    topic: Infrastructure
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: spatial siting concept, "distance from existing infrastructure", "proximity to local infrastructure". dimension: place-based siting and resident preferences, though also feasibility context. uncertainty: usage mixes grid proximity feasibility with distancing from impacts.
+    rgt_element_a: Close_Infrastructure_Proximity
+    rgt_element_b: Distant_From_Infrastructure
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY infrastructure_lock_in
+    ontology_description: The persistence of existing or committed infrastructure and associated institutions that entrenches path dependence and limits the pace, direction or sustainability of change in energy systems. It differs from general technology cost or performance by emphasizing inertia from built systems and dependence on fossil-based arrangements.
+    topic: Infrastructure
+    aspect: 4
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: refers to built energy infrastructure and its material persistence, though institutions "contribute to infrastructure lock-in and path dependence" suggests a Juridical/Social reading. dimension: institutional and system-level context. uncertainty: one example approximates it as nascent carbon storage infrastructure, a looser use.
+    rgt_element_a: Flexible_Infrastructure
+    rgt_element_b: Infrastructure_Lock_In
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY installation_cost
+    ontology_description: The upfront capital outlay required to purchase and set up an energy technology or system, treated as a financial burden that affects uptake and downstream energy or production costs.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: HIGH
+    reasoning: aspect: economic, as the cost of purchase and setup ("installation cost was the most significant barrier"). dimension: adopters and investors face upfront costs, so market acceptance. Relations are barrier claims and a hedged sensitivity finding ("could play a key role"). Theoretical role is a narrow barrier claim.
+    rgt_element_a: Low_Installation_Cost
+    rgt_element_b: High_Installation_Cost
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY institutional_barrier
+    ontology_description: Obstacles arising from institutional arrangements, such as rules, governance structures, path-dependent institutions and lock-in mechanisms, that limit the diffusion, adoption or deployment of energy technologies and the wider transition, and that may reinforce financial and technological barriers.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: institutions, governance and rules point to the juridical aspect. dimension: excerpts concern policy and institutional context, e.g. "Institutional barriers for the diffusion of large-scale solar power" and "institutions that contribute to infrastructure lock-in". synthesis: it explains inertia and triggers other barriers, but the mechanisms are narrow.
+    rgt_element_a: Enabling_Institutions
+    rgt_element_b: Institutional_Barriers
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY institutional_reform
+    ontology_description: Change to the rules, structures or arrangements of governing institutions in the energy system, discussed as an outcome of conflict, participation or cooperation and as a prerequisite for wider system change and deployment.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: institutional governance change, e.g. "social conflict leads to institutional change", fits juridical. dimension: policy and institutional legitimacy context. Relations are prescriptive or investigated, not established.
+    rgt_element_a: Effective_Institutional_Reform
+    rgt_element_b: Institutional_Stagnation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY interest
+    ontology_description: A person's attentiveness to or engagement with a technology or issue, treated as the personal importance it holds for them. It is distinct from favourable evaluation, and is described as shaped by climate concern and knowledge.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: interest is a psychological orientation, e.g. "personally important" and "interest and engagement". dimension: contexts mix public, consumer and adopter stances with no clear predominance. uncertainty: the nearest existing concept is attitude; usage varies between concern-driven curiosity and personal importance.
+    rgt_element_a: High_Interest
+    rgt_element_b: Low_Interest
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY international_collaboration
+    ontology_description: Cooperation among countries or institutions across borders, such as joint work, shared knowledge and coordinated effort, framed as a factor that supports energy technology deployment and the wider energy transition. It is described as important yet little studied.
+    topic: Governance
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: cooperation among countries is a collective relationship, so Social rather than Juridical. dimension: institutional and policy context, e.g. "strong policy frameworks" and "promoting the peaceful use of nuclear energy". uncertainty: effects are recommended or listed as factors, not tested. synthesis: not filled.
+    rgt_element_a: Strong_International_Collaboration
+    rgt_element_b: Weak_International_Collaboration
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY intrinsic_driver
+    ontology_description: An internal motivation, such as personal conviction or commitment, that prompts actors to engage in energy-related action or behaviour, as distinct from external barriers or incentives. It is presented as sustaining engagement and as one of the factors shaping sustainable energy behaviour.
+    topic: Behavior
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: motivations are psychological states, so Sensitive rather than Fiducial. dimension: 'solar businesspeople' are supply-side market actors; the second excerpt is general. uncertainty: 'motivations' may also include value-based conviction. Theoretical role is only contextual, so significance is omitted.
+    rgt_element_a: Strong_Intrinsic_Motivation
+    rgt_element_b: Weak_Intrinsic_Motivation
+END ONTOLOGY
+
+ONTOLOGY investment
+    ontology_description: The commitment of capital, public or private, to develop or scale an energy technology or project. It is treated as a prerequisite for rollout and is shaped by uncertainty, acceptance, ownership and engagement.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: HIGH
+    reasoning: aspect: capital commitment, e.g. "will require massive investments", is economic. dimension: investors and financing decisions, e.g. "factors inhibiting CCS investment", support market acceptance. synthesis: recurring enabling role for deployment, but with no developed mechanism.
+    rgt_element_a: High_Investment_Confidence
+    rgt_element_b: Low_Investment_Confidence
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY knowledge
+    ontology_description: Stakeholders' understanding, information or awareness about a technology, its risks and benefits, or related issues, whether self-perceived or measured. It is distinct from attitudes or trust and is often treated as a possible precondition for support or informed decision-making.
+    topic: Knowledge
+    aspect: 7
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: understanding and information, e.g. "lack of quality information", fits Analytical rather than Lingual communication. dimension: mostly public opinion toward technologies like CCS and transition policy. uncertainty: self-perceived versus actual knowledge; deficit-model assumption is untested. synthesis: explicit deficit-model mechanism.
+    rgt_element_a: High_Knowledge
+    rgt_element_b: Low_Knowledge
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY land_use_planning
+    ontology_description: The planning and management of how land and sea areas are allocated and used, including for energy infrastructure, often integrated with energy planning and collaborative or inclusive practices; treated as a prerequisite for deploying energy projects.
+    topic: Planning
+    aspect: 8
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: planning and design of spatial use, e.g. "inclusive planning practices", so Formative rather than Spatial. dimension: institutional and policy framing of transition management. uncertainty: siting (Spatial) and governance (Juridical) readings compete. synthesis: prerequisite role for deployment.
+    rgt_element_a: Integrated_Collaborative_Planning
+    rgt_element_b: Fragmented_Exclusionary_Planning
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY land_use_system
+    ontology_description: The pattern of how land is occupied and used, including monofunctional or multifunctional uses, and the spatial arrangements tied to landscape values. It is treated as a structuring context that can entrench existing energy pathways or shape project design.
+    topic: Planning
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: land occupancy and 'monofunctional landuse' are spatial arrangements. dimension: place-based, linked to landscape values and local conflict, though Socio-Political readings are possible. uncertainty: sources span lock-in, design and occupancy trends, so usage varies.
+    rgt_element_a: Multifunctional_Land_Use
+    rgt_element_b: Monofunctional_Land_Use
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY landscape_value
+    ontology_description: The worth attached to a landscape, including its visual and rural character, which stakeholders see as affected by energy infrastructure and which may entrench existing land-use and energy pathways.
+    topic: Environment
+    aspect: 12
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: landscape and visual quality anchor the Aesthetic aspect; excerpts mention "negatively impact the existing rural landscape". dimension: place-based resident concerns. uncertainty: also treated as a structural "lock in" factor, a looser use; evidence is thin and mixed.
+    rgt_element_a: Preserved_Landscape_Value
+    rgt_element_b: Degraded_Landscape_Value
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY local_authorities
+    ontology_description: Public bodies and regulators operating at the local level, including project-initiating actors, who decide on permitting, control impacts and shape participation opportunities. They are portrayed as sceptical of technology consequences, and as gatekeepers whose decisions influence adoption.
+    topic: Actors
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: institutional governance and decision authority, e.g. "distrusted regulators". dimension: institutions and legitimacy. uncertainty: regulators and project-initiating actors are only loosely mapped to this code; usage mixes sceptic, enabler and regulator roles.
+    rgt_element_a: Effective_Local_Governance
+    rgt_element_b: Ineffective_Local_Governance
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY local_economic_conditions
+    ontology_description: The prevailing material and economic circumstances of a locality or its households, including local employment, income, welfare standing and local value chains. It is examined as a context that may condition attitudes, policy support, acceptance and vulnerability.
+    topic: Economics
+    aspect: 11
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic circumstances such as "material standing" and local sourcing through "local farmers and manufacturers". dimension: place-based local context, though policy support is also studied. uncertainty: usages range from local value chains to household welfare. synthesis: claims are narrow and lack articulated mechanisms.
+    rgt_element_a: Favourable_Local_Economy
+    rgt_element_b: Deprived_Local_Economy
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY locality
+    ontology_description: The local, place-based setting or scale of a technology or project, examined as a possible influence on how it is accepted or on how people vote. Its effect is treated as a contextual factor and is not established.
+    topic: Planning
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: spatial, since 'locality' denotes place or local proximity. dimension: place-based context, though outcomes include electoral behaviour. uncertainty: single source reporting 'does not seem to have an effect at all', so the relation is inconclusive. Theoretical role is contextual.
+    rgt_element_a: Strong_Local_Embeddedness
+    rgt_element_b: Weak_Local_Embeddedness
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY maintenance_practice
+    ontology_description: The ongoing upkeep, inspection and repair of an energy technology and its supporting infrastructure, including the practices and costs involved. It is distinct from initial installation or fuel supply, and is described as bearing on adoption, operating costs and willingness to support.
+    topic: Infrastructure
+    aspect: 8
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: upkeep and repair as practices of sustaining artifacts, so Formative, though cost uses ("costs for inspections and maintenance offshore are much higher") suggest Economic. dimension: contexts differ (household heater adopters, offshore operators, public support) with no predominance. uncertainty: relation directions are often unstated.
+    rgt_element_a: Accessible_Low_Cost_Maintenance
+    rgt_element_b: Burdensome_Costly_Maintenance
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY marginalization
+    ontology_description: The degree to which a population or area is socially and economically deprived or excluded, treated as a graded level that is linked to differences in energy needs, technology uptake and local energy transition outcomes.
+    topic: Social
+    aspect: 14
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: social deprivation and equity ("linking deployment to equity") suggest Ethical, though Social is a competing reading. dimension: measured at municipality or state level, "community's welfare", so place-based. uncertainty: relations are hypothesized or directionless ("depending on the marginalization level").
+    rgt_element_a: Low_Marginalization
+    rgt_element_b: High_Marginalization
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY media_narrative
+    ontology_description: The storylines and discursive framings about energy technologies that circulate in news media, which shape how technologies, their risks and their benefits are portrayed and may affect public understanding and uptake. Distinct from public awareness, it concerns the framing content itself.
+    topic: Communication
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: news storylines and discursive trends are communicative content ("three storylines", "discursive trends"). dimension: media shaping public opinion and legitimacy, not place-based or market roles. uncertainty: influence direction is open ("drive or hinder"), but the definition is clear.
+    rgt_element_a: Balanced_Media_Narrative
+    rgt_element_b: Polarized_Media_Narrative
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY message_complexity
+    ontology_description: The degree of difficulty of information as presented to an audience, ranging from simple to complex. It is treated as a design feature of communication that can be manipulated or reduced through format, and as a hindrance to conveying technical information.
+    topic: Communication
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns how information is conveyed ("complexity of conveying information"), so Lingual. dimension: public-facing message experiments and general population communication, not local or market roles. uncertainty: only three sources, mixed experimental and descriptive uses. synthesis: mediation via "reduced information complexity" gives an explicit mechanism.
+    rgt_element_a: Low_Message_Complexity
+    rgt_element_b: High_Message_Complexity
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY monitoring_intensity
+    ontology_description: The extent or density of instrumentation and surveillance applied at a technology site, treated as a feature that may signal risk to stakeholders or affect their assurance; distinct from the optimization of monitoring for cost.
+    topic: Risk
+    aspect: 7
+    dimension: Community_Acceptance
+    confidence: LOW
+    reasoning: aspect: monitoring is an assessment procedure, so Analytical. dimension: stakeholders at sites ('heavily-instrumented sites communicate higher risk to a stakeholder') suggests place-based acceptance. uncertainty: single source, open question; the stakeholder role is not explicit. Theoretical role is only a posed question.
+    rgt_element_a: Proportionate_Monitoring
+    rgt_element_b: Excessive_Monitoring
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY monitoring_optimization
+    ontology_description: The refinement or adaptive adjustment of monitoring approaches, for example to improve cost-effectiveness or through adaptive management, treated as a process that may alter how stakeholders view assurance and risk. Usage differs between cost-driven streamlining and iterative adaptive management.
+    topic: Planning
+    aspect: 8
+    dimension: Technical-Scientific
+    confidence: LOW
+    reasoning: aspect: refining monitoring approaches is design/management of procedures, so Formative rather than Analytical. dimension: monitoring is a technical context, though effects concern stakeholders. uncertainty: only two sources; one maps "adaptive management" to this code as the closest concept, and the effect on assurance is posed as an open question.
+    rgt_element_a: Adaptive_Monitoring
+    rgt_element_b: Static_Monitoring
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY multi-faceted_dynamics
+    ontology_description: The interplay of several interlinked factors or levels (individual, societal, technical, cross-sectoral) that jointly shape how the energy transition unfolds or is understood. It is distinguished from single-factor explanations by its breadth and interdependence.
+    topic: Worldview
+    aspect: 7
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: used as a distinguishing, explanatory framing ('multifaceted understanding', 'cross-sectoral dynamics'), so Analytical over Social. dimension: contexts differ (laypeople understanding, hydrogen deployment barriers, general transition success) with no predominance. uncertainty: relations vary between enabling, constraining and influencing.
+    rgt_element_a: Integrated_Multi-Level_Understanding
+    rgt_element_b: Fragmented_Single-Factor_Understanding
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY networking
+    ontology_description: The building and maintenance of interconnections among actors such as firms, partners, activists or community members. It is used both for inter-firm links and for horizontal, community-anchored networks, and is portrayed as a channel through which success, feedback and innovation arise.
+    topic: Social
+    aspect: 10
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: social relations among actors, e.g. "horizontal networks" and "inter-connection of the firm with its foreign partners". dimension: contexts differ (firm internationalization, local community activism, community energy networks) with no clear predominance. uncertainty: the corpus links it to adoption only via a proxy. significance: separate narrow claims, no integrated mechanism.
+    rgt_element_a: Strong_Networking
+    rgt_element_b: Weak_Networking
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY noise
+    ontology_description: Sound emitted by an energy technology, treated as a measurable performance criterion and an environmental nuisance factor. It is assessed alongside cost and emissions when judging a technology's suitability.
+    topic: Environment
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: noise levels are a physical, measurable output of systems, though it could be read as Sensitive (annoyance). dimension: used as a criterion in a decision-maker assessment framework, not a stakeholder role. uncertainty: single source; link to acceptance is asserted as 'crucial', not tested.
+    rgt_element_a: Low_Noise
+    rgt_element_b: High_Noise
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY occupant_behaviour
+    ontology_description: The ways in which people using or living in a building or place act, and through their actions or lived experience shape energy use. Usage varies: in one excerpt it denotes behaviour affecting consumption; in another it loosely stands for local personal experiences.
+    topic: Behavior
+    aspect: 10
+    dimension: Undefined
+    confidence: LOW
+    reasoning: aspect: behaviour of occupants as a social practice, though 'local experiences' leans toward Sensitive. dimension: contexts differ (building energy management vs. public evaluation of energy technologies), no predominance. uncertainty: the second use is flagged as 'closest existing concept', so the meaning is stretched.
+    rgt_element_a: Energy_Conscious_Behaviour
+    rgt_element_b: Energy_Wasteful_Behaviour
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY optimism
+    ontology_description: A positive, hopeful outlook about the prospects of a technology or the future of energy and environmental conditions. It may be uncritical when it overlooks risks and uncertainties, and is presented as shaping attitudes, support and risk judgments.
+    topic: Worldview
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: conviction about future prospects, e.g. "blind optimism in the technical prospects", "techno-optimism", fits Fiducial rather than momentary emotion. dimension: media discourse and public opinion suggest broad societal context. uncertainty: usage ranges from technology-specific to general environmental optimism.
+    rgt_element_a: Realistic_Optimism
+    rgt_element_b: Pessimism
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY participation
+    ontology_description: Involvement of citizens, communities and other actors in energy decisions, projects or ownership, understood as opportunities to take part in processes and shape outcomes. It is distinct from acceptance, which is a stance, and is described as open to or limited by institutional and local conditions.
+    topic: Participation
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: collective involvement of actors, e.g. "participatory process including all actors". dimension: policy, institutions and public legitimacy dominate, though local project actors also appear. synthesis: participation is described as a precondition for decarbonization and deployment, a narrow mechanism across sources.
+    rgt_element_a: Inclusive_Participation
+    rgt_element_b: Limited_Participation
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY payment_method
+    ontology_description: The arrangement by which energy users pay for energy consumption, such as prepayment meters or pay-as-you-use schemes. It is distinguished from price level by describing how payment occurs, and may affect how energy-related concepts like efficiency are understood.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: payment arrangements for energy are economic, e.g. "prepayment meters to pay-as-you-use". dimension: residents act as energy consumers. uncertainty: single source; community setting could support Community_Acceptance. theoretical_significance: one excerpt links it to cost-based framing without developed mechanism.
+    rgt_element_a: Flexible_Payment_Method
+    rgt_element_b: Restrictive_Payment_Method
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY perceived_behavioural_control
+    ontology_description: An individual's perceived ability or capacity to carry out a behaviour, such as adopting a technology, treated as a factor shaping intention to act. It reflects self-assessed control rather than attitude or social pressure.
+    topic: Behavior
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: a psychological self-perception, hence Sensitive rather than Fiducial. dimension: framed as a factor of "intention to adopt renewable energy technology", i.e. adopter uptake. uncertainty: single source; aspect could be read as Analytical (a theory construct).
+    rgt_element_a: High_Perceived_Control
+    rgt_element_b: Low_Perceived_Control
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY perceived_ease_of_use
+    ontology_description: A user's belief that adopting or using a technology requires little effort, treated as a TAM-type belief that mediates between other factors and attitude or adoption intention. It is distinct from perceived usefulness, which concerns expected benefit.
+    topic: Behavior
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: a subjective judgment of effort, so Sensitive rather than Fiducial. dimension: adopters' intention to adopt, e.g. "adoption intention", fits market uptake. uncertainty: evidence is sparse and the dimension is inferred from adopter role. synthesis: excerpts show a mediating role, "play multiple mediating roles", in a chain.
+    rgt_element_a: High_Perceived_Ease_Of_Use
+    rgt_element_b: Low_Perceived_Ease_Of_Use
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY perceived_usefulness
+    ontology_description: The degree to which a technology is believed to be beneficial or to serve a user's purposes, treated as a belief that shapes attitudes toward and uptake of the technology and that may transmit the effects of other factors.
+    topic: Behavior
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: a belief about benefit, read as a perception-based evaluation (Sensitive) rather than a conviction (Fiducial). dimension: users' adoption intention, as in "intention to adopt renewable energy technology". uncertainty: only two sources, and Fiducial is a competing reading. synthesis: it mediates network effects via "multiple mediating roles".
+    rgt_element_a: High_Perceived_Usefulness
+    rgt_element_b: Low_Perceived_Usefulness
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY perception
+    ontology_description: The way stakeholders or the public view, interpret and evaluate energy technologies, projects, risks or policies, shaped by values, knowledge and experience. It is a subjective appraisal that precedes and differs from formal acceptance or adoption behaviour.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: perception as subjective appraisal, e.g. 'perceptions of solar PV systems', fits Sensitive. dimension: uses span households (market), residents and 'public perception' (socio-political) without clear predominance. uncertainty: some excerpts stress values and emotions, which could read as Fiducial.
+    rgt_element_a: Favourable_Perception
+    rgt_element_b: Unfavourable_Perception
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY personal_and_social_factors
+    ontology_description: A broad category of individual and social characteristics of people, such as socio-economic, cultural and personal features, treated as shaping how stakeholders assess, accept or take part in energy transition measures, beyond technological and economic considerations.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: social factors "deeply embedded in the complex social and cultural factors" fit the Social aspect. dimension: usage concerns general public acceptance and policy-making, not one role. uncertainty: umbrella label mixing personal, socio-economic and cultural features; influence claims often hypothesised.
+    rgt_element_a: Supportive_Social_Context
+    rgt_element_b: Unsupportive_Social_Context
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY place_attachment
+    ontology_description: An emotional and personal bond between people and a particular place or landscape, including their sense of relationship to it. It is distinct from mere proximity or residence and is treated as shaping how people view energy technologies and transitions.
+    topic: Social
+    aspect: 6
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: affective bond with place, "personal relationship ... to the landscape", fits Sensitive rather than Spatial. dimension: place-based, local-community context. uncertainty: some uses blur attachment with place of residence ("one's place"); influence direction is unspecified.
+    rgt_element_a: Strong_Place_Attachment
+    rgt_element_b: Weak_Place_Attachment
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY place_scale
+    ontology_description: The spatial level at which a place is referenced or framed, such as local, regional or national. It is treated as a characteristic of how places are mentioned, and is reported as associated with differences in emotional expression.
+    topic: Social
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: spatial level of places mentioned in posts, hence Spatial. dimension: place-based framing in social media suggests community acceptance, though no stakeholder role is explicit. uncertainty: single source; the association is described as "related to some differences" and varies by hashtag.
+    rgt_element_a: Locally_Grounded_Place_Framing
+    rgt_element_b: Distant_Place_Framing
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY plant_construction
+    ontology_description: The physical building of an energy generation facility or project, treated as the stage at which general technology acceptance meets a specific site. It can be slowed by public resistance and may provoke conflict, while direct exposure to construction is associated with acceptance.
+    topic: Infrastructure
+    aspect: 8
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: construction of an artifact, so Formative rather than Physical. dimension: place-based, citing "community members in a certain region" and "resistance from the public", though public legitimacy is also present. uncertainty: relations are hedged ("may rise conflicts") or correlational.
+    rgt_element_a: Smooth_Plant_Construction
+    rgt_element_b: Contested_Plant_Construction
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY plant_size
+    ontology_description: The physical scale or capacity of an energy installation, distinguishing small, community or rooftop systems from large utility-scale facilities. It is treated as a project characteristic that is associated with differences in support, perceived impacts and sensitivity to siting.
+    topic: Technology
+    aspect: 1
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: size is a measurable scale of installations ("utility scale" vs "community or rooftop"). dimension: acceptance is framed around local siting and public support, though not always with explicit stakeholder roles. uncertainty: Quantitative versus Physical readings are plausible; Quantitative chosen.
+    rgt_element_a: Appropriate_Plant_Size
+    rgt_element_b: Excessive_Plant_Size
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY policy
+    ontology_description: Government or institutional courses of action, measures and regulatory frameworks directed at energy technologies and their uptake. Described as both a driver and an obstacle, depending on its design, and as interdependent with economic and social considerations.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: institutional governance, e.g. "government policies", "upstream policies as the key political drivers". dimension: institutional and policy actors. uncertainty: policy appears both as obstacle and as driver. synthesis: roles in several mechanisms, but not an integrative theory.
+    rgt_element_a: Supportive_Policy_Framework
+    rgt_element_b: Obstructive_Policy_Framework
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY policy_framework
+    ontology_description: A set of legislative, regulatory and policy arrangements that structures how energy transition actors and technologies are guided. It is treated as a factor expected to enable or shape transition outcomes, participation and deployment, with its sufficiency sometimes questioned.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: laws and policy governance, e.g. "legislative and policy frameworks". dimension: institutional and policymaker context. uncertainty: sufficiency is open ("Are ... sufficient"). synthesis: pivotal factor in transitions, but largely asserted rather than mechanistically developed.
+    rgt_element_a: Clear_Policy_Framework
+    rgt_element_b: Unclear_Policy_Framework
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY policy_success
+    ontology_description: The degree to which a policy, strategy or intervention achieves its intended outcomes, treated as the result that enabling or constraining conditions are claimed to affect; used loosely also for the favourable evaluation of a strategy.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: policy outcomes sit within governance and institutional action. dimension: excerpts concern policymakers and policy intervention, e.g. "policy intervention", "hydrogen energy policies". uncertainty: one use stands in for "strategy evaluation" and another is only approximated, so the boundary is loose.
+    rgt_element_a: Successful_Policy
+    rgt_element_b: Failed_Policy
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY policy_support
+    ontology_description: Backing or favourable preference for energy policies and policy measures, held by the public or stakeholders and framed as a precondition for enabling deployment and sustaining behavioural change. Distinct from acceptance of a specific technology or project.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns backing for policy and institutional measures, hence juridical/governance. dimension: "preferences toward energy policies" and policy backing as prerequisite indicate socio-political legitimacy. uncertainty: could be read as attitudinal (sensitive); relations are mostly hypothetical. synthesis: ENABLES deployment and behavioural feedback.
+    rgt_element_a: High_Policy_Support
+    rgt_element_b: Low_Policy_Support
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY political_capital
+    ontology_description: The political standing, leverage or institutional power that a technology, actor or position holds, allowing it to gain legitimacy, shape expectations and make some framings prevail over others. It is distinct from financial capital and appears as political fit or dominant power.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: concerns political power and legitimacy, so Juridical/institutional governance. dimension: excerpts refer to "dominant systems of energy power" and policy fit, so Socio-Political. uncertainty: examples 2 and 3 only loosely proxy the concept, so usage varies between a technology's political fit and actors' power.
+    rgt_element_a: High_Political_Support
+    rgt_element_b: Low_Political_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY political_identification
+    ontology_description: An individual's alignment with a political current, ideology or party, treated as a characteristic that is associated with how people view and evaluate energy transition issues, and that may itself reflect such views.
+    topic: Worldview
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: ideology and political current reflect conviction-based worldview, so Fiducial. dimension: excerpts address public opinion and ideological sympathies, supporting Socio-Political. uncertainty: direction of influence is unspecified and reversed in one excerpt ("translate into ideological and political sympathies"); significance not rated.
+    rgt_element_a: Cross_Partisan_Support
+    rgt_element_b: Polarized_Political_Divide
+END ONTOLOGY
+
+ONTOLOGY political_partisanship
+    ontology_description: A person's party affiliation or political ideology, treated as a stable orientation that patterns attitudes, support and acceptance toward energy policies and technologies, often unevenly across parties and issues.
+    topic: Worldview
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: partisanship and ideology reflect foundational convictions ("ideological predispositions"), so Fiducial rather than Juridical. dimension: outcomes are "socio-political acceptance" and public support for energy policy. uncertainty: party affiliation and ideology are merged; direction of relations is often unstated.
+    rgt_element_a: Low_Partisan_Polarization
+    rgt_element_b: High_Partisan_Polarization
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY politicisation
+    ontology_description: The degree to which an energy technology or project becomes a subject of party-political contestation and partisan debate. In the excerpt it is examined as a possible influence on acceptance and electoral outcomes, with no effect found.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: political contestation relates to institutional governance and power. dimension: tied to public acceptance and "electoral outcomes", so socio-political. uncertainty: single hedged source ("does not seem to have an effect"), limited definitional detail.
+    rgt_element_a: Low_Politicisation
+    rgt_element_b: High_Politicisation
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY population_density
+    ontology_description: The number of people living per unit of land area, used as an indicator of settlement intensity that is treated as a determinant of where energy infrastructure sites can be located.
+    topic: Planning
+    aspect: 2
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: spatial, as settlement density relates to location and siting. dimension: the single excerpt is a "sensitivity analysis" of site availability, so Technical-Scientific. uncertainty: only one source; the direction of the relation to site_feasibility is not clear, since density may constrain rather than enable.
+    rgt_element_a: Low_Population_Density
+    rgt_element_b: High_Population_Density
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY post_sales_intervention
+    ontology_description: Support activities provided after a technology or product is sold, such as repair service or follow-up assistance, intended to help users keep using and accepting it as they adapt from established habits.
+    topic: Behavior
+    aspect: 10
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: after-sales support described as "repair service" and help sustaining adoption, framed as service relations with users, so Social. dimension: users as purchasers of cooking and solar products. uncertainty: only two sources; one is a stated requirement (hypothetical), the other reports repair service building trust. Economic and Formative aspects are plausible alternatives.
+    rgt_element_a: Strong_Post_Sales_Support
+    rgt_element_b: Weak_Post_Sales_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY preference
+    ontology_description: A stakeholder's relative favouring of one energy option, technology mix or siting arrangement over alternatives, expressed as a choice or ranking. It differs from acceptance in being comparative and is described as varying with affect, spatial exposure, beliefs and information.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: preferences are described as driven by "affective reactions", so Sensitive, though choice could be read as Economic. dimension: contexts span residents ("distance to the coast"), public opinion on the "electricity mix" and markets, with no clear predominance.
+    rgt_element_a: Informed_Stable_Preference
+    rgt_element_b: Uninformed_Unstable_Preference
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY pricing
+    ontology_description: The setting of prices, tariffs or charges for energy goods and services, treated as a lever that shapes who bears costs and whether deployment is economically viable. It is distinct from cost, since it concerns price levels and structures rather than expenditure.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: economic, since pricing concerns "electricity tariff" and "electricity price" thresholds. dimension: consumer and investor roles (viability, household burden) suggest market context, though public acceptance links are also present. uncertainty: relations are largely prescriptive or hypothetical. synthesis: pricing appears in simple requirement claims, not a developed mechanism.
+    rgt_element_a: Affordable_Pricing
+    rgt_element_b: Unaffordable_Pricing
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY procedural_justice
+    ontology_description: The perceived or actual fairness of the processes by which decisions about energy projects and policies are made, including who is heard and involved. It is distinct from fairness of outcomes and is treated as a basis for fair policy-making and for acceptance.
+    topic: Governance
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: fairness of decision processes is a moral/equity matter ("fair policy-making process", "perceived fairness"), though it overlaps with juridical procedure. dimension: policy-making and public acceptance support socio-political, with some community acceptance links. uncertainty: sometimes operationalized as perceived fairness of planning.
+    rgt_element_a: High_Procedural_Justice
+    rgt_element_b: Low_Procedural_Justice
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY progress
+    ontology_description: Advancement toward a goal or task, such as decarbonizing a power system or building a model, that can be speeded or hindered by external conditions. Used generically for the pace or extent of forward movement rather than a specific outcome.
+    topic: Planning
+    aspect: 3
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: progress denotes movement or advancement over time, hence Kinematic. dimension: one excerpt concerns geological modeling and the other grid decarbonization, so no predominant acceptance context. uncertainty: usage is generic and the two senses differ markedly; both frame progress as something that can be impeded ("barrier to progress").
+    rgt_element_a: Rapid_Progress
+    rgt_element_b: Stalled_Progress
+    theoretical_significance: 1
+END ONTOLOGY
+
+ONTOLOGY property_ownership
+    ontology_description: The holding of legal title to land, buildings or energy assets, or a stakeholder's status as owner versus non-owner (e.g. tenant, second-home owner), which determines who may install, invest in or benefit from energy technologies and may be associated with differing attitudes.
+    topic: Economics
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: ownership is treated as an economic entitlement enabling "private investment and financing" and excluding tenants from PV. dimension: investor and adopter roles predominate, though one use concerns resident type in local acceptance. uncertainty: usage spans asset ownership and resident status, a normalization decision.
+    rgt_element_a: Broad_Ownership_Access
+    rgt_element_b: Restricted_Ownership_Access
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY public_acceptance
+    ontology_description: A favourable stance or tolerance among the general public toward an energy technology or project, treated as a precondition for its implementation; its absence is described as a barrier to adoption, construction and deployment.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective societal stance, cited as "societal acceptance" and a "major barrier" for CCS, so Social rather than Sensitive. dimension: broad public legitimacy rather than local or market actors. uncertainty: it partly overlaps with attitudes (Sensitive). synthesis: acceptance is a prerequisite in "without parallel improvements in public acceptance", which supports a mechanism-level role.
+    rgt_element_a: High_Public_Acceptance
+    rgt_element_b: Low_Public_Acceptance
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY public_awareness
+    ontology_description: The extent to which the general public knows about or is informed of an energy technology, its issues or the transition. It is distinct from acceptance or support, and is treated as shaped by education, communication and engagement and as a possible precursor to adoption or action.
+    topic: Knowledge
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: awareness is about information held and communicated ("educating people", "aware of these technologies"), though cognitive readings are possible. dimension: general public level rather than local or market roles. uncertainty: some excerpts find acceptance "despite limited awareness", so its causal role is contested.
+    rgt_element_a: High_Public_Awareness
+    rgt_element_b: Low_Public_Awareness
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY public_education
+    ontology_description: Efforts to inform and educate the general public about energy technologies or related concepts, proposed or used to build understanding, shape expectations and preferences, and prepare people for engagement with and uptake of technologies.
+    topic: Communication
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: education conveys information and knowledge, so Lingual. dimension: framed as policy recommendations, e.g. "increased public education", aimed at broad public acceptance. uncertainty: mostly hypothetical recommendations; one excerpt codes "understanding" here as the closest concept. synthesis: no articulated mechanism, so no significance rating.
+    rgt_element_a: Widespread_Public_Education
+    rgt_element_b: Limited_Public_Education
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY public_engagement
+    ontology_description: The involvement of members of the public in discussions, planning and decision processes about energy technologies or projects, often early on and covering both project specifics and broader issues. It is distinct from acceptance, which is an outcome, and from awareness or education, which supply knowledge.
+    topic: Participation
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective involvement, e.g. 'engage the public in discussions'. dimension: framed at the level of planning processes and policy strategy, not a specific local or market role. uncertainty: relations are mostly prescriptive or hypothetical, and knowledge and trust appear as both enablers and constraints.
+    rgt_element_a: Early_Inclusive_Engagement
+    rgt_element_b: Absent_Or_Late_Engagement
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY public_private_cooperation
+    ontology_description: Collaboration between government bodies and private-sector actors, such as firms and investors, in developing and implementing energy technologies. It is framed as a prerequisite pooling capital, expertise and regulatory support, distinct from public engagement with citizens.
+    topic: Governance
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: cooperation among institutional actors is a collective relation ('public and private collaboration'), though a juridical reading is plausible. dimension: institutional and policy actors predominate. uncertainty: one example uses it as a loose proxy for entrepreneurs; claims are mostly recommendations, so untested.
+    rgt_element_a: Strong_Public_Private_Cooperation
+    rgt_element_b: Weak_Public_Private_Cooperation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY public_sector
+    ontology_description: Government and publicly owned institutions as actors that lead, finance or provide energy technologies and projects, distinguished from private-sector and community actors.
+    topic: Actors
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: institutional actor, anchored to governance, "mostly led by public sector". dimension: policy and institutional legitimacy context, though one excerpt concerns tenants' choices. uncertainty: funding role (economic) versus provider role (acceptance); only two excerpts, so no theoretical role beyond contextual.
+    rgt_element_a: Active_Public_Sector_Leadership
+    rgt_element_b: Absent_Public_Sector_Leadership
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY public_support
+    ontology_description: A favourable stance or backing by the general public toward an energy technology, project or policy, treated as a social condition that can be gained or lacking and that is seen as enabling deployment and policy.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective backing, e.g. "general public support", fits Social over Sensitive attitudes. dimension: broad public legitimacy for technologies and policy, not local residents or consumers. uncertainty: overlaps with attitude and acceptance. synthesis: framed as obstacle ("inability to gain public support") and enabler of policy.
+    rgt_element_a: High_Public_Support
+    rgt_element_b: Low_Public_Support
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY pv_adoption
+    ontology_description: The uptake or installation of photovoltaic systems by users or organisations, treated as a decision or outcome distinct from general technology adoption. It is described as shaped by electricity needs, policy and ownership conditions, and as contributing to the wider energy transition.
+    topic: Behavior
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: uptake of PV as an installation or purchase decision, 'individual installations of PV systems', fits economic adoption, though the formative and juridical readings compete. dimension: consumers and property owners, with some governmental organisations, point to market uptake. uncertainty: the stakeholder role varies across excerpts.
+    rgt_element_a: High_PV_Adoption
+    rgt_element_b: Low_PV_Adoption
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY regulation
+    ontology_description: Formal rules, mandates and standards set by public authorities that govern technology development and use. In the corpus it is described both as an enabling guardrail or incentive and as a limiting condition on deployment, adoption and coordination.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: rules and mandates, e.g. "strong regulations" and "explicit regulatory measures", are juridical. dimension: institutional and policy context supports Socio-Political. uncertainty: usage is dual, both enabling ("necessary conditions") and constraining ("challenge the ability").
+    rgt_element_a: Effective_Regulation
+    rgt_element_b: Ineffective_Regulation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY regulatory_framework
+    ontology_description: The set of laws, rules, governance tools and institutional arrangements that govern energy technologies and projects. It can enable or limit deployment, participation, adoption and costs, depending on whether it is appropriate, coherent and suited to the technology.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: laws and governance tools, e.g. "legislative constraints", "legal and regulatory frameworks", are juridical. dimension: institutional and policy context supports Socio-Political_Acceptance. synthesis: mostly framed as a barrier to deployment, though some sources describe it as enabling; mechanisms are narrow.
+    rgt_element_a: Clear_Policy_Framework
+    rgt_element_b: Unclear_Policy_Framework
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY regulatory_support
+    ontology_description: Backing from public authorities and policy frameworks, such as rules, incentives and facilitating conditions, that creates conditions for a technology to be developed, deployed or adopted. It is treated as a prerequisite alongside investment, cooperation and public engagement.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: regulation and institutional backing, e.g. "regulatory support", fit Juridical. dimension: policy and institutional context. uncertainty: one source maps "Facilitating Conditions" to it as the closest concept, which broadens its meaning; relations are prescriptive or hypothetical. synthesis: narrow enabling claims.
+    rgt_element_a: Strong_Regulatory_Support
+    rgt_element_b: Weak_Regulatory_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY relative_advantage
+    ontology_description: The perceived superiority or benefit of a technology or innovation compared with alternatives, treated as an innovation attribute that is associated with acceptance, support and risk perception.
+    topic: Technology
+    aspect: 6
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: perceived advantage is a perception-based appraisal ("perceived relative advantage"), so Sensitive rather than Economic. dimension: examples involve consumer support for hydrogen homes, but other contexts (deck officers, RSPSs) differ. uncertainty: Example 3 uses "perceived benefit", a normalized synonym.
+    rgt_element_a: High_Relative_Advantage
+    rgt_element_b: Low_Relative_Advantage
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY residents
+    ontology_description: Local people living in or near a site of energy infrastructure, including Indigenous Peoples, who are positioned as actors able to resist or oppose deployment and transition plans, in contrast to broader national-level support.
+    topic: Actors
+    aspect: 10
+    dimension: Community_Acceptance
+    confidence: HIGH
+    reasoning: aspect: residents are a collective social group, framed through "local opposition" and "resistance". dimension: place-based local actors opposing siting. Indigenous opposition is included as a usage variant. Theoretical role is contextual, so no significance is assigned.
+    rgt_element_a: Supportive_Residents
+    rgt_element_b: Opposing_Residents
+END ONTOLOGY
+
+ONTOLOGY resource_allocation
+    ontology_description: The distribution or availability of limited resources, such as funds, capacities or territorial assets, across competing needs or activities. It is treated as a prerequisite for developing projects, shaping choices and addressing problems like value conflicts.
+    topic: Economics
+    aspect: 11
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: resources are distributed under scarcity, e.g. "Strategic resource allocation", an economic framing. dimension: contexts differ (policy support for offshore development, local energy choices, conflict resolution) with no predominance. uncertainty: example 2 refers to territorial availability rather than deliberate allocation.
+    rgt_element_a: Strategic_Resource_Allocation
+    rgt_element_b: Inadequate_Resource_Allocation
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY resource_diversification
+    ontology_description: Broadening the range of energy sources or electricity supply options within a system, rather than relying on a single source. It is described as a technical motivation for adopting a technology and as a desire for a diverse energy portfolio linked to favourable views.
+    topic: Technology
+    aspect: 4
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: concerns energy system composition, "diversifying electricity resources via PV", so Physical. dimension: contexts differ (governmental organisations adopting PV; public views of tidal energy), with no clear predominance. uncertainty: could be read as an Economic or strategic motive.
+    rgt_element_a: Diverse_Energy_Portfolio
+    rgt_element_b: Single_Source_Dependence
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY risk
+    ontology_description: The possibility of adverse outcomes, such as technical, legal, policy or investment uncertainty, that affect energy projects and decisions. It is treated as a factor that shapes financial viability, performance and acceptance, and is itself shaped by perception, attitudes and institutional frameworks.
+    topic: Risk
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: excerpts stress "investment risks" and effects on "the business case", so Economic. dimension: investor and financing context predominates. uncertainty: risk also appears as perceived risk and risk management in strategy evaluation, so the reading is mixed.
+    rgt_element_a: Low_Risk
+    rgt_element_b: High_Risk
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY risk_perception
+    ontology_description: Subjective judgement by stakeholders of the likelihood and seriousness of hazards, harms or uncertainties associated with an energy technology or project. It is shaped by information, narratives and trust, and distinct from the objective risk it concerns.
+    topic: Risk
+    aspect: 6
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: perception of hazards, e.g. "communicate higher risk to a stakeholder", is a psychological response. dimension: relations to public_acceptance and acceptance suggest broad public stance, though local and market contexts also appear. uncertainty: one excerpt uses it loosely for "individual-level perception measures".
+    rgt_element_a: Low_Risk_Perception
+    rgt_element_b: High_Risk_Perception
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY sector_challenge
+    ontology_description: Obstacles or difficulties specific to an energy sector or its providers, such as market, technological, organisational or administrative barriers, that limit the uptake, scaling or viability of a technology. Often stated generally, with details left unspecified.
+    topic: Actors
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: challenges to scaling by providers and sector uptake ("attempting to scale", "less utilized") fit economic/market framing, though organisational and administrative obstacles are mixed in. dimension: provider and market uptake context. uncertainty: challenges often unspecified, so the aspect is a normalization choice.
+    rgt_element_a: Few_Sector_Challenges
+    rgt_element_b: Many_Sector_Challenges
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY site_feasibility
+    ontology_description: The practical and legal viability of a location for hosting an energy installation, determined by regulatory, infrastructural, economic and land-use conditions, and shaping whether and where deployment can proceed.
+    topic: Planning
+    aspect: 2
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: concerns whether locations are viable, "availability of potential sites", so spatial rather than juridical or economic. dimension: siting assessments and feasibility analyses, not a stakeholder role. uncertainty: legal, economic and political factors blur the spatial reading. synthesis: mechanisms are stated but narrow.
+    rgt_element_a: High_Site_Feasibility
+    rgt_element_b: Low_Site_Feasibility
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY site_location
+    ontology_description: The geographic placement or choice of siting for an energy technology or facility, treated as a decision and attribute of a project. It is distinct from distance criteria and from acceptance, and is described as varying across alternative locations.
+    topic: Planning
+    aspect: 2
+    dimension: Community_Acceptance
+    confidence: HIGH
+    reasoning: aspect: spatial, as siting concerns where a project is placed ("alternative development locations"). dimension: place-based acceptance, with siting shaping acceptance at local level. theoretical_significance: a recurring claimed lever ("siting is a key lever") without a developed mechanism.
+    rgt_element_a: Well_Suited_Site
+    rgt_element_b: Poorly_Suited_Site
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_acceptance
+    ontology_description: The degree to which a technology, project or policy in the energy transition is received favourably by relevant publics and stakeholders. It is treated as a precondition for, or outcome of, deployment, and is linked to cost, environmental and local performance.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: framed as collective reception, "essential for a successful energy transition". dimension: used generically across stakeholders, leaning to broad public legitimacy rather than a single local or market role. uncertainty: relations are asserted by authors ("crucial for ensuring"), direction varies between enabling and influencing.
+    rgt_element_a: High_Social_Acceptance
+    rgt_element_b: Low_Social_Acceptance
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY social_barrier
+    ontology_description: Societal obstacles, such as social issues or challenges, that hinder the implementation or integration of energy technologies and slow the energy transition, distinct from technological or financial barriers.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: "societal challenges" and "social issues" point to collective dynamics. dimension: policy and broad deployment context, not a specific local or market role. uncertainty: usage is generic and sometimes hypothetical ("must be addressed before deploying").
+    rgt_element_a: Low_Social_Barrier
+    rgt_element_b: High_Social_Barrier
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_comparison
+    ontology_description: A process in which people evaluate their own situation, treatment or outcomes against those of others, producing judgments of relative standing. It is described as context-dependent and as a route through which differing perceptions of fairness are constructed.
+    topic: Social
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: a psychological evaluative process, 'social comparison processes', closer to Sensitive than Social or Ethical. dimension: the source concerns outsourcing, not energy acceptance, so no acceptance context is defensible. uncertainty: single source. synthesis: one narrow causal claim ('led to'), so significance 2.
+    rgt_element_a: Balanced_Social_Comparison
+    rgt_element_b: Biased_Social_Comparison
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_consequence
+    ontology_description: The effects, adverse or beneficial, intended or unintended, that energy transitions, technologies or decisions have on people's well-being and social conditions. It concerns outcomes for society rather than technical performance or the acceptance stance itself.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: effects on society and well-being, e.g. "negative impacts on the well-being of the population", fit the social aspect. dimension: policy and decision-making contexts such as "top-down decision-making" suggest socio-political framing. uncertainty: usage spans harms and "shared socio-environmental benefits", so the boundary with ethical or biotic aspects is loose.
+    rgt_element_a: Positive_Social_Consequence
+    rgt_element_b: Negative_Social_Consequence
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_criteria
+    ontology_description: Social considerations, such as resident preferences and the socio-political context, treated as explicit factors or requirements in evaluating, planning or modelling energy options. They are described as shaping which systems are preferred and as limiting or enabling deployment and transition pathways.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: social factors like "resident's preferences" and "socio-political context" are collective in nature. dimension: framed in policy and planning terms, though one excerpt is local. uncertainty: relations vary between ENABLES and CONSTRAINS, so the concept is used both as a decision criterion and as a constraint.
+    rgt_element_a: Integrated_Social_Criteria
+    rgt_element_b: Ignored_Social_Criteria
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_engagement
+    ontology_description: Active involvement of people, communities or social-science expertise in energy-related technologies and change processes, including engagement-promoting approaches such as gamification. It is portrayed as shaping attitudes, prospects of technologies and capacity for innovation and transition.
+    topic: Participation
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective involvement fits Social. dimension: broad societal and policy context ("government support", "citizens' attitudes"). uncertainty: usage spans improved engagement, gamification and SSH scholarship, mapped as nearest concept. synthesis: relations are hedged ("appear to have enhanced"), so only a narrow role.
+    rgt_element_a: High_Social_Engagement
+    rgt_element_b: Low_Social_Engagement
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_equity
+    ontology_description: The fair distribution of the benefits, burdens and opportunities of energy transition measures across social groups and communities, used as a criterion for evaluating transition plans and deployment outcomes. It is distinct from procedural fairness in decision-making.
+    topic: Social
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: equity concerns fairness and moral responsibility, e.g. "social equity as a key factor". dimension: framed at policy and planning level rather than a single local or market role. uncertainty: overlaps with benefit_distribution and procedural_justice; links to acceptance are hedged ("might increase acceptance"). Significance: proposed evaluation criterion.
+    rgt_element_a: High_Social_Equity
+    rgt_element_b: Low_Social_Equity
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY social_identity_role
+    ontology_description: The multiple roles or social positions with which an individual identifies, understood as a possible influence on the narratives they construct about technological development. It concerns self-identification in social roles rather than attitudes or demographic traits.
+    topic: Social
+    aspect: 10
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: roles people identify with are social positions, so Social. dimension: the excerpt concerns historical narratives by authors, not a clear acceptance context. uncertainty: single source; the relation is an investigated claim ("how the multiple roles ... influenced"), so significance is not rated.
+    rgt_element_a: Diverse_Role_Identification
+    rgt_element_b: Narrow_Role_Identification
+END ONTOLOGY
+
+ONTOLOGY social_innovation
+    ontology_description: New social arrangements, practices and relationships, distinct from technological innovation, that are framed as a complement to technical change in shifting energy systems and in supporting the growth of energy sectors.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective practices and networks, "existing systems of social innovation". dimension: framed at systemic level of transition, not local residents or consumers. uncertainty: sparse evidence, only 4 sources; dimension partly inferred. synthesis: "cannot solely rely on technological innovation" states a mechanism.
+    rgt_element_a: Strong_Social_Innovation
+    rgt_element_b: Weak_Social_Innovation
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY social_learning
+    ontology_description: A collective process through which people build shared understanding of a complex technology or problem, fostered through media narratives and structured deliberation. It centres on interactive knowledge development rather than one-way information transfer.
+    topic: Knowledge
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: learning is framed as collective, via "broader social learning" and "deliberations", so Social over Analytical. dimension: public-level engagement on CCS and climate change suggests broader societal context. uncertainty: only two excerpts; Lingual or Analytical readings possible.
+    rgt_element_a: Extensive_Social_Learning
+    rgt_element_b: Limited_Social_Learning
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY social_network
+    ontology_description: The web of social ties and relationships among people, through which information and influence circulate and which is linked to individuals' beliefs, risk views and willingness to adopt a technology.
+    topic: Social
+    aspect: 10
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: social ties among villagers, 'social network has a significant impact'. dimension: household adoption of rooftop PV, a consumer adoption context. uncertainty: single source; the network's structure and measurement are not specified. synthesis: mediation via 'perceived risk' and TAM beliefs gives an explicit mechanism.
+    rgt_element_a: Strong_Supportive_Network
+    rgt_element_b: Weak_Isolated_Network
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY social_norm
+    ontology_description: Shared expectations, group-held views or socially conveyed signals about what others approve of or do, which guide individual and collective responses to energy technologies and the transition. Distinct from personal attitudes in originating in the social environment, such as peers, communities or authorities.
+    topic: Social
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: collective expectations like "support from community members" are social relations. dimension: examples span public acceptance and broad decarbonization, not one local or market role. uncertainty: some mappings are loose, e.g. socio-psychological processes and regionalism were mapped to this code.
+    rgt_element_a: Supportive_Social_Norm
+    rgt_element_b: Unsupportive_Social_Norm
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY socio-technical_narrative
+    ontology_description: A shared story or framing that links technologies, actors and societal goals, through which groups construct and negotiate meaning about an energy option or the transition. Distinct from a business case, it supplies a compelling, stable account that legitimises and orients deployment.
+    topic: Communication
+    aspect: 9
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: narratives are meaning-making and framing, so Lingual rather than Fiducial. dimension: excerpts concern 'social mandate' and public legitimacy of the transition. uncertainty: narrative also links to community acceptance and siting, and some uses border on worldview. synthesis: only a few mechanisms are articulated.
+    rgt_element_a: Compelling_Stable_Narrative
+    rgt_element_b: Absent_Fragmented_Narrative
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY sociotechnical_approach
+    ontology_description: A way of designing, governing or implementing energy technologies that treats technical and social factors together, rather than separately, drawing on approaches such as responsible innovation or whole-value-chain thinking. It is distinct from purely technical design.
+    topic: Planning
+    aspect: 8
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: the approach concerns how systems and innovations are designed, e.g. "steer the design of innovations". dimension: contexts vary (building energy management design, responsible innovation indicators, value chains), with no predominant acceptance role. uncertainty: the code groups heterogeneous approximations such as RRI and circular economy.
+    rgt_element_a: Integrated_Sociotechnical_Design
+    rgt_element_b: Purely_Technical_Design
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY solar_business
+    ontology_description: Commercial firms and entrepreneurs that supply, install or market solar energy technology. They are treated as supply-side actors whose establishment and growth depend on motivation and conditions, and who in turn shape deployment, awareness and public backing.
+    topic: Actors
+    aspect: 11
+    dimension: Market_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: businesses operating in solar PV, 'support the growth of solar businesses', are economic actors. dimension: supply-side firms and market establishment suggest market context. uncertainty: sources also link businesses to public support and education, which are socio-political, so the dimension is not fully clear-cut.
+    rgt_element_a: Thriving_Solar_Business
+    rgt_element_b: Stifled_Solar_Business
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY stakeholder_assurance
+    ontology_description: Confidence given to stakeholders that a project is being managed safely and effectively, conveyed through visible practices such as monitoring and risk disclosure. It is a communicative reassurance role distinct from regulatory compliance, and its relation to monitoring intensity is treated as an open question.
+    topic: Communication
+    aspect: 15
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: assurance concerns confidence and trust, "assure stakeholders", though its delivery is communicative (9). dimension: stakeholders and neighbouring communities suggest place-based acceptance, but roles are not explicit. uncertainty: monitoring may either reassure or signal higher risk.
+    rgt_element_a: High_Stakeholder_Assurance
+    rgt_element_b: Low_Stakeholder_Assurance
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY stakeholder_perspective
+    ontology_description: The views, perceptions, values and concerns held by different actors affected by or involved in energy technologies and the transition. Such views are treated as differing across stakeholder groups and as shaping how technologies are judged and which options are pursued.
+    topic: Actors
+    aspect: 10
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: views of actor groups across "state, market, community and third sector spheres" are collective and social. dimension: multi-sphere stakeholders suggest broad institutional acceptance, though local support also appears. uncertainty: could be read as Sensitive (perceptions). synthesis: hypothesized links, e.g. views "influence technology performance and suitability".
+    rgt_element_a: Inclusive_Stakeholder_Perspectives
+    rgt_element_b: Excluded_Stakeholder_Perspectives
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY support
+    ontology_description: A favourable stance toward an energy technology, project or policy, expressed as backing it. Treated as an outcome shaped by attitudes, beliefs, expectations and social cues, and as a step toward broader acceptance.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: support is an evaluative stance, e.g. "support for the project is shaped by both general attitudes", so Sensitive rather than Fiducial. dimension: contexts span residents (wind farm), message experiments and policy measures, with no clear predominance. uncertainty: support overlaps with attitude and acceptance.
+    rgt_element_a: High_Support
+    rgt_element_b: Low_Support
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY sustainability_criteria
+    ontology_description: Standards or conditions used to judge whether an energy technology or system is environmentally and socially sustainable. They are treated as a precondition for adequate design and deployment, and are shaped by government action and limited by fossil dependence and infrastructure.
+    topic: Environment
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: criteria express normative standards for judging sustainability, near Ethical, though Juridical or Analytical readings are possible. dimension: government and policy roles ('role of governments in enhancing solar PV sustainability') suggest institutional legitimacy. uncertainty: sometimes used as a general sustainability outcome rather than criteria.
+    rgt_element_a: Strong_Sustainability_Criteria
+    rgt_element_b: Weak_Sustainability_Criteria
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technological_advancement
+    ontology_description: Improvement or innovation in energy-related technologies and tools, such as distributed energy technologies or immersive visualisation, regarded as a driver that can enhance performance, feasibility and adoption and support energy transitions.
+    topic: Technology
+    aspect: 8
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: innovation anchors to Formative, e.g. "technological advancements" as pivotal factors. dimension: uses span transition policy, assessment tools and adoption, with no predominant stakeholder context. uncertainty: the code covers heterogeneous technologies, from distributed energy to extended reality. synthesis: explicit enabling mechanisms appear, but narrowly.
+    rgt_element_a: Rapid_Technological_Advancement
+    rgt_element_b: Stagnant_Technology
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY technological_barrier
+    ontology_description: Technical limitations or shortcomings of a technology or its supporting systems that hinder its diffusion, adoption or implementation. It is distinguished from institutional, financial and social barriers, though it is reported alongside them and may be triggered by them.
+    topic: Technology
+    aspect: 4
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: technical limitations ('technical limitations', 'technological ... obstacles') concern material and energy-system properties, so Physical. dimension: contexts span solar diffusion, BIPV adoption and corporate implementation with no predominant stakeholder role. uncertainty: some uses blur technical, economic and institutional obstacles. synthesis: limited mechanism, e.g. institutional barriers 'trigger' technological ones.
+    rgt_element_a: Low_Technological_Barrier
+    rgt_element_b: High_Technological_Barrier
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technological_maturity
+    ontology_description: The degree of development, refinement and readiness of a technology, from early-stage to proven and commercially reliable, including its performance and robustness. It is treated as a technical condition that limits or enables deployment and shapes efficiency and cost.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: refers to technical readiness and performance, e.g. "early stage of FPV technology", "aerodynamic refinement", so Physical rather than Formative. dimension: evaluated in technical performance terms. uncertainty: relations list both constrains and enables deployment, and acceptance links are only influence claims.
+    rgt_element_a: High_Technological_Maturity
+    rgt_element_b: Low_Technological_Maturity
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technology_acceptance
+    ontology_description: The willingness of people to accept, tolerate or take up a specific energy technology, as distinct from general acceptance of the energy transition. It is described as varying with social position, siting, design, perception and risk, and as shaping whether the technology can be deployed.
+    topic: Behavior
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: treated as an attitudinal response, "accept new energy technologies", so Sensitive rather than Fiducial. dimension: contexts mix residents ("location and design"), citizens and market uptake with no clear predominance. uncertainty: overlaps with the generic code acceptance. synthesis: mostly hypothesised influences.
+    rgt_element_a: High_Technology_Acceptance
+    rgt_element_b: Low_Technology_Acceptance
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technology_assessment
+    ontology_description: The systematic evaluation of a technology's characteristics, implications and suitability, including participatory or literature-based appraisal, used to inform which options are pursued in energy transitions.
+    topic: Research
+    aspect: 7
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: evaluation of technologies is an analytical procedure, e.g. "plays a critical role in the choice of specific pathways". dimension: assessment context. uncertainty: usage ranges from participatory games to literature reviews, and one example is only a loose mapping.
+    rgt_element_a: Comprehensive_Technology_Assessment
+    rgt_element_b: Limited_Technology_Assessment
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technology_choice
+    ontology_description: The selection among available energy technologies or technology options, by individuals, households or planners, for example in a portfolio or hybrid configuration. It is treated both as an outcome shaped by attitudes, information and cost, and as a decision that may affect acceptance, awareness and cost.
+    topic: Technology
+    aspect: 8
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: choosing and configuring technology options ("choice of energy technologies within their portfolio", hybrid stations) is a design/formative decision. dimension: contexts mix individual portfolio choice, hybrid station planning and smart homes, with no predominant role. uncertainty: smart home use is a loose fit.
+    rgt_element_a: Informed_Technology_Choice
+    rgt_element_b: Uninformed_Technology_Choice
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technology_knowledge
+    ontology_description: The level of familiarity with and understanding of an energy technology, including new technologies, held by people. Distinct from general attitudes or education, it is reported as a factor that may shape support, interest and acceptance, and may limit uptake when low.
+    topic: Knowledge
+    aspect: 7
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: knowledge and understanding of technology, such as 'familiarity with the technology', fits analytical distinction. dimension: contexts are mixed (municipal transition, local support, public opinion) with no clear predominance. uncertainty: directions of influence are often unstated.
+    rgt_element_a: High_Technology_Knowledge
+    rgt_element_b: Low_Technology_Knowledge
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY technology_performance
+    ontology_description: The technical effectiveness of an energy technology, such as fuel quality, combustion efficiency or suitability, as achieved and evaluated. It is distinct from public acceptance and is portrayed as shaped by technical development and stakeholder views, and as bearing on viability and deployment.
+    topic: Technology
+    aspect: 4
+    dimension: Technical-Scientific
+    confidence: MEDIUM
+    reasoning: aspect: refers to fuel properties like "calorific value and combustion efficiency", i.e. physical/energy-system qualities. dimension: technical evaluation context. uncertainty: Example 1 treats performance as shaped by stakeholder views, and Example 3 uses it for technologies' viability, so usage is mixed.
+    rgt_element_a: High_Technology_Performance
+    rgt_element_b: Low_Technology_Performance
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY tipping_dynamics
+    ontology_description: Nonlinear shifts in the uptake of energy technologies, such as wind and solar power, where change accelerates once a threshold is crossed. These shifts may cascade into other parts of the energy system, including demand sectors.
+    topic: Technology
+    aspect: 3
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: temporal dynamics of accelerating change, 'tipping dynamics in wind and solar power'. dimension: framed at system and institutional level, tied to 'institutional reforms'. uncertainty: only one source, so the Kinematic reading and the dimension rest on thin evidence. synthesis: significance 2 for a narrow claim about spillover.
+    rgt_element_a: Rapid_Self_Reinforcing_Uptake
+    rgt_element_b: Slow_Incremental_Uptake
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY top_down_decision_making
+    ontology_description: A centralised mode of governing energy projects and policies in which authorities or planners set choices and impose them on affected people, with limited input from them. It contrasts with participatory approaches and is linked to conflict, unequal outcomes and unintended social effects.
+    topic: Governance
+    aspect: 13
+    dimension: Socio-Political_Acceptance
+    confidence: HIGH
+    reasoning: aspect: institutional governance and authority over decisions fit Juridical. dimension: cues like "top-down governance system" and "imposed" point to institutional legitimacy. Evidence is consistent across sources, with relations stating it constrains participation and fuels conflict.
+    rgt_element_a: Participatory_Decision_Making
+    rgt_element_b: Top_Down_Decision_Making
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY tourism
+    ontology_description: The coastal and regional visitor economy, treated as an economic sector and local pillar that energy technology deployment may affect and whose perceived importance or benefit may shape stakeholder support.
+    topic: Economics
+    aspect: 11
+    dimension: Community_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: tourism is framed as an economic pillar ("main pillars of the MED economy") and an industry that may benefit. dimension: place-based concern about coastal impacts and tourists' attitudes suggests community acceptance. uncertainty: tourism is also treated as a visitor group, and the effects described are hypothetical.
+    rgt_element_a: Tourism_Protected
+    rgt_element_b: Tourism_Harmed
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY transition_planning
+    ontology_description: The strategic design and organisation of plans and approaches that guide the shift to new energy systems, drawing on evidence about feasibility, acceptance and equity. It is framed as a prerequisite for energy transitions rather than the transition itself.
+    topic: Planning
+    aspect: 8
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: "strategic plans" and "integrated approaches" to "guide transformation processes" indicate formative planning. dimension: institutional and policy-level planning, though community acceptance is also mentioned. uncertainty: it both ENABLES and CONSTRAINS energy_transition, so its role is ambiguous.
+    rgt_element_a: Integrated_Strategic_Planning
+    rgt_element_b: Fragmented_Ad_Hoc_Planning
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY trust
+    ontology_description: A stakeholder's confident reliance on actors, institutions or processes involved in a technology or project, treated as an affective and relational orientation. It is distinct from acceptance and risk perception, and is examined as a factor linked to engagement quality and technology evaluation.
+    topic: Social
+    aspect: 15
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: trust anchors in conviction and reliance ("trust in industry, trust in municipalities"), though framed as an "affective influence" (Sensitive reading possible). dimension: trust targets institutions and engagement processes, but also local acceptance, so predominance is moderate. synthesis: appears as mechanism toward acceptance, adoption and risk perception.
+    rgt_element_a: High_Trust
+    rgt_element_b: Low_Trust
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY uncertainty
+    ontology_description: A state of incomplete knowledge about technical, legal, policy or future outcomes of a technology, often linked to lacking data or novelty. It is experienced as risk or doubt and appears as an affective factor that inhibits investment, adoption and acceptance.
+    topic: Risk
+    aspect: 6
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: treated as an affective influence ("affective influences - uncertainty, control, trust"), though also tied to investor risk and data gaps (Sensitive vs Analytical). dimension: contexts span investors ("CCS investment"), adopters and local acceptance, with no clear predominance. theoretical_significance: constrains several outcomes, but mechanisms are thinly articulated.
+    rgt_element_a: Low_Uncertainty
+    rgt_element_b: High_Uncertainty
+    theoretical_significance: 3
+END ONTOLOGY
+
+ONTOLOGY viability
+    ontology_description: The capacity of a technology, project or sector to be established and sustained in practice, treated as a condition shaped by enabling and constraining factors such as institutional support, coordination, social and environmental conditions.
+    topic: Economics
+    aspect: 11
+    dimension: Undefined
+    confidence: MEDIUM
+    reasoning: aspect: viability read as financial and operational feasibility, e.g. "financing structure", "fundamental for its viability". dimension: contexts mix government/policy, community and sector actors with no clear predominance. uncertainty: some uses are broader than economic feasibility (technical, social).
+    rgt_element_a: High_Viability
+    rgt_element_b: Low_Viability
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY visual_impact
+    ontology_description: The perceived visual intrusion or change that an energy installation introduces into a landscape or view, depending on its siting, design and density. It is treated as a factor shaping acceptance, attitudes and preferences, and sometimes compensable.
+    topic: Environment
+    aspect: 12
+    dimension: Community_Acceptance
+    confidence: HIGH
+    reasoning: aspect: concerns visual quality and landscape change ("risk of landscape change"). dimension: place-based concerns of residents, tourists and coastal communities. uncertainty: effects vary, e.g. "positive utility" in one choice experiment.
+    rgt_element_a: Low_Visual_Impact
+    rgt_element_b: High_Visual_Impact
+    theoretical_significance: 2
+END ONTOLOGY
+
+ONTOLOGY vulnerable_households
+    ontology_description: Households or population groups especially exposed to harm from energy transition measures, such as price changes, technology deployment or energy poverty, owing to limited material standing, welfare support or livelihood security.
+    topic: Social
+    aspect: 14
+    dimension: Socio-Political_Acceptance
+    confidence: MEDIUM
+    reasoning: aspect: excerpts stress justice tension, "jeopardize the lives and wellbeing of those already most vulnerable", so Ethical rather than Economic. dimension: concern with policy and pricing effects on groups suggests broad policy legitimacy. uncertainty: vulnerability is also framed economically via material standing.
+    rgt_element_a: Protected_Households
+    rgt_element_b: Exposed_Households
+    theoretical_significance: 2
+END ONTOLOGY

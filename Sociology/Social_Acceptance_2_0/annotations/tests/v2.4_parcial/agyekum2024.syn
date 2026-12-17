@@ -1,0 +1,141 @@
+SOURCE @agyekum2024
+    description: The study reviews the marine renewable energy industry using traditional and bibliometric approaches and assesses opportunities and challenges beyond technology via PESTEL analysis.
+    epistemic_model: Not specified
+    method: Literature review; Bibliometric analysis; PESTEL analysis
+    technology: Marine renewable energy; Tidal power
+    location_type: Offshore
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Macro
+    period: 2013-2023
+END SOURCE
+
+ITEM @agyekum2024
+    text: Marine renewable energy is regarded as a nascent renewable energy resource that is less utilized due to a number of challenges in the sector.
+    zone: Background
+    chain: sector_challenges -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "less utilized due to a number of challenges in the sector"; reading: challenges limit utilization of marine renewable energy, stated as established context.
+END ITEM
+
+ITEM @agyekum2024
+    text: This paper focused on using both traditional and bibliometric analysis approaches to review the marine energy industry. It also assessed the various opportunities and challenges in the sector beyond technological challenges using PESTEL analysis.
+    zone: Aim
+END ITEM
+
+ITEM @agyekum2024
+    text: The results from the study identified the availability of renewable energy targets, international and national greenhouse gas (GHG) emissions reduction targets, job creation, skill transfer from offshore industries, renewable support, and low GHG emissions as the major opportunities for the sector.
+    zone: Result
+    chain: renewable_energy_targets -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: emissions_reduction_targets, job_creation, skill_transfer, renewable_support, low_emissions
+    note: evidence: "major opportunities for the sector"; reading: listed factors are identified as opportunities, read as facilitation not necessity.
+    chain: emissions_reduction_targets -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: renewable_energy_targets, job_creation, skill_transfer, renewable_support, low_emissions
+    note: evidence: "international and national greenhouse gas (GHG) emissions reduction targets"; reading: identified as an opportunity, read as facilitation.
+    chain: job_creation -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: renewable_energy_targets, emissions_reduction_targets, skill_transfer, renewable_support, low_emissions
+    note: evidence: "job creation"; reading: identified as an opportunity, read as facilitation.
+    chain: skill_transfer -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: renewable_energy_targets, emissions_reduction_targets, job_creation, renewable_support, low_emissions
+    note: evidence: "skill transfer from offshore industries"; reading: identified as an opportunity, read as facilitation.
+    chain: renewable_support -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: renewable_energy_targets, emissions_reduction_targets, job_creation, skill_transfer, low_emissions
+    note: evidence: "renewable support"; reading: identified as an opportunity, read as facilitation.
+    chain: low_emissions -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: renewable_energy_targets, emissions_reduction_targets, job_creation, skill_transfer, renewable_support
+    note: evidence: "low GHG emissions"; reading: identified as an opportunity, read as facilitation.
+END ITEM
+
+ITEM @agyekum2024
+    text: The challenges in the sector include the lack of commonality in device designs, high initial capital costs, lack of appropriate legal and regulatory frameworks, lack of funding, fragmentations in regulatory institutions, bad macro -economic indicators in some countries, environmental challenges, the survivability of the various technologies in the harsh oceanic environment, and strong competition from other renewable energy sources.
+    zone: Result
+    chain: device_design_diversity -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: capital_cost, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, technology_survivability, competition
+    note: evidence: "lack of commonality in device designs"; reading: identified as a challenge limiting the sector.
+    chain: capital_cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, technology_survivability, competition
+    note: evidence: "high initial capital costs"; reading: identified as a challenge.
+    chain: regulatory_framework_gaps -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, technology_survivability, competition
+    note: evidence: "lack of appropriate legal and regulatory frameworks"; reading: identified as a challenge.
+    chain: funding_shortage -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, technology_survivability, competition
+    note: evidence: "lack of funding"; reading: identified as a challenge.
+    chain: regulatory_fragmentation -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, funding_shortage, macroeconomic_conditions, environmental_challenges, technology_survivability, competition
+    note: evidence: "fragmentations in regulatory institutions"; reading: identified as a challenge.
+    chain: macroeconomic_conditions -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: some countries; joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, environmental_challenges, technology_survivability, competition
+    note: evidence: "bad macro -economic indicators in some countries"; reading: identified as a challenge in some countries.
+    chain: environmental_challenges -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, technology_survivability, competition
+    note: evidence: "environmental challenges"; reading: identified as a challenge.
+    chain: technology_survivability -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, competition
+    note: evidence: "survivability of the various technologies in the harsh oceanic environment"; reading: identified as a challenge.
+    chain: competition -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: device_design_diversity, capital_cost, regulatory_framework_gaps, funding_shortage, regulatory_fragmentation, macroeconomic_conditions, environmental_challenges, technology_survivability
+    note: evidence: "strong competition from other renewable energy sources"; reading: identified as a challenge.
+END ITEM
+
+ITEM @agyekum2024
+    text: The outcome of the bibliometric analysis spanning from 2013 to 2023 shows that tidal power is the focus of research in the field, and most studies are either focused on ways to improve its efficiency in terms of technology or on the identification of resource potentials for the siting of the various marine renewable power systems.
+    zone: Result
+END ITEM
+
+ITEM @agyekum2024
+    text: Recommendations such as strong cooperation between the government and private sector, increased public education, collaboration with existing players in the marine sector, and increased research and development, among others, were proposed for the development of the sector.
+    zone: Conclusion
+    chain: government_private_cooperation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: public_education, collaboration_with_marine_players, research_and_development
+    note: evidence: "were proposed for the development of the sector"; reading: recommendations proposed, not tested; read as facilitation.
+    chain: public_education -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: government_private_cooperation, collaboration_with_marine_players, research_and_development
+    note: evidence: "increased public education"; reading: recommendation proposed, not tested; read as facilitation.
+    chain: collaboration_with_marine_players -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: government_private_cooperation, public_education, research_and_development
+    note: evidence: "collaboration with existing players in the marine sector"; reading: recommendation proposed, not tested; read as facilitation.
+    chain: research_and_development -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: government_private_cooperation, public_education, collaboration_with_marine_players
+    note: evidence: "increased research and development"; reading: recommendation proposed, not tested; read as facilitation.
+END ITEM

@@ -1,0 +1,43 @@
+SOURCE @kloppenburg2019
+    description: The study examines how residential energy storage technologies, specifically home batteries, can enable householders to contribute to the energy transition by affording new roles and energy practices.
+    epistemic_model: Socio-technical transitions; Material participation theory
+    method: Interviews
+    technology: Residential battery storage
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Households; Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kloppenburg2019
+    text: In this paper we focus on how residential energy storage technologies can enable householders to contribute to the energy transition.
+    zone: Aim
+    chain: energy_storage -> ENABLES -> energy_transition
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "how residential energy storage technologies can enable householders to contribute to the energy transition"; reading: framed as an enabling question and examined, not answered; insight: storage is framed as a means for household participation in the transition.
+END ITEM
+
+ITEM @kloppenburg2019
+    text: We argue that for householders, these storage modes facilitate new energy practices such as providing grid services, trading, self-consumption, and sharing of energy.
+    zone: Result
+    chain: energy_storage -> INFLUENCES -> action
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "these storage modes facilitate new energy practices"; reading: facilitation wording is coded as a positive influence and asserted by the authors; insight: storage modes open new household practices beyond passive consumption.
+    observation: Energy practices are coded with the existing concept action.
+END ITEM
+
+ITEM @kloppenburg2019
+    text: We conclude by discussing how householders also face new dependencies on information technologies and intermediary actors to organize the multi-directional energy flows which battery systems unleash.
+    zone: Conclusion
+    chain: energy_storage -> INFLUENCES -> institutional_barrier
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "householders also face new dependencies on information technologies and intermediary actors"; reading: battery systems produce new dependencies; the direction is unspecified; insight: household empowerment through storage is accompanied by new dependencies on intermediaries.
+    observation: Dependencies are coded loosely with the existing concept institutional_barrier.
+END ITEM

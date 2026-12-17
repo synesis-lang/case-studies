@@ -1,0 +1,32 @@
+SOURCE @hurlbert2023
+    description: Examines whether place attachment affects future power production preferences and whether social learning can be achieved through citizen juries in four Saskatchewan communities.
+    epistemic_model: Social learning theory; Environmental psychology
+    method: Citizen juries; Survey; Qualitative analysis
+    technology: Coal; Natural gas; CCS; Small modular reactors; Solar
+    location_type: Onshore
+    geographic_context: Estevan; Swift Current; Regina; Saskatoon
+    stakeholders: Residents
+    scale: Meso
+    period: 2021-2022
+END SOURCE
+
+ITEM @hurlbert2023
+    text: Not only place-based attachment, the existent industry and infrastructure surrounding the community impact preferences but also openness to learning and group dynamics contribute.
+    zone: Result
+    chain: place_attachment -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "place-based attachment ... impact preferences"; reading: unsigned impact; insight: community energy preferences depend on place attachment as well as local industry context.
+    observation: Concept policy_support stands in for power production preferences.
+END ITEM
+
+ITEM @hurlbert2023
+    text: Focused deliberations on the complex problem of climate change advance social learning.
+    zone: Result
+    chain: public_engagement -> INFLUENCES -> social_learning
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Focused deliberations ... advance social learning"; reading: deliberation promotes learning; insight: structured deliberation can foster learning on climate change.
+END ITEM

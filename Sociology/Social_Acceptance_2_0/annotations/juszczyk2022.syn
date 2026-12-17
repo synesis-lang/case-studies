@@ -1,0 +1,53 @@
+SOURCE @juszczyk2022
+    description: The study explores socioeconomic and regulatory barriers to widespread diffusion of renewable energy technologies in Finland and Poland, drawing on the literature and the views of renewable energy company executives.
+    epistemic_model: Innovation diffusion; Energy policy studies
+    method: Literature review; Interviews
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Finland; Poland
+    stakeholders: Renewable energy company executives
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @juszczyk2022
+    text: Renewable energy technologies (RETs) play a critical role in enhancing sustainable solutions that significantly limit greenhouse gas (GHG) emissions.
+    zone: Background
+    chain: deployment -> INFLUENCES -> emissions
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "significantly limit greenhouse gas (GHG) emissions"; reading: RETs reduce emissions; insight: RETs are framed as a climate mitigation instrument, which motivates their diffusion.
+    observation: RETs are represented by the existing concept deployment.
+END ITEM
+
+ITEM @juszczyk2022
+    text: There is ample evidence that energy policies play a central role in supporting adoption of renewables.
+    zone: Background
+    chain: policy -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "energy policies play a central role in supporting adoption"; reading: policy supports adoption; insight: policy is treated as a central driver of renewable uptake.
+END ITEM
+
+ITEM @juszczyk2022
+    text: The research shows that inflexible, ineffective, and excessive regulatory frameworks; limited financing options; as well as an insufficient level of societal awareness have been seen as the main bottlenecks for RET diffusion in both countries.
+    zone: Result
+    chain: regulatory_framework -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "regulatory frameworks ... main bottlenecks for RET diffusion"; reading: executives see regulation as a bottleneck; insight: poorly designed regulation hinders diffusion.
+    chain: financing -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "limited financing options"; reading: limited financing is a bottleneck; insight: financing scarcity obstructs diffusion.
+    chain: public_awareness -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "insufficient level of societal awareness"; reading: low awareness is a bottleneck; insight: awareness is a prerequisite for diffusion.
+    observation: Findings reflect the perceptions of renewable energy company executives.
+END ITEM

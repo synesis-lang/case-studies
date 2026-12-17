@@ -1,0 +1,37 @@
+SOURCE @lindsay1998
+    description: Reviews uninvestigated U.S. offshore hazardous waste sites and the technologies and systematic approaches available for investigating them, given cost and budget limits.
+    epistemic_model: Environmental risk management; Marine environmental assessment
+    method: Not specified
+    technology: Not specified
+    location_type: Offshore
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lindsay1998
+    text: The concerns at three sites, Massachusetts Bay, Empire Knight, and Gulf of Farallones are primarily being driven by concern over public perception regarding risk to human health and/or the marine ecosystem.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: setting: Massachusetts Bay, Empire Knight and Gulf of Farallones sites
+    note: evidence: "primarily being driven by concern over public perception regarding risk"; reading: public risk perception is stated as the driver of regulatory concern, coded as influence on conflict (concern at sites); insight: public risk perception, more than measured hazard, can drive regulatory attention to sites.
+    observation: The outcome 'concerns at sites' is mapped to the existing concept conflict as the closest fit.
+END ITEM
+
+ITEM @lindsay1998
+    text: However, the high cost of advanced technologies and logistics for offshore investigations, aggravated by reduced agency budgets for research and response is limiting technological access, data acquisition and site investigation closure.
+    zone: Gap
+    chain: cost -> CONSTRAINS -> technology_choice
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "high cost of advanced technologies and logistics ... is limiting technological access"; reading: cost is stated as limiting access to technologies; insight: high costs and budget cuts restrict use of advanced technologies for offshore site investigation.
+    chain: funding -> CONSTRAINS -> technology_choice
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "aggravated by reduced agency budgets"; reading: reduced budgets aggravate the cost limit on access; insight: shrinking agency funding compounds technological access barriers.
+END ITEM

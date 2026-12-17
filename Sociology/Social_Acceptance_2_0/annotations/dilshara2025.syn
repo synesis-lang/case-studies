@@ -1,0 +1,22 @@
+SOURCE @dilshara2025
+    description: Review of global nickel phytomining studies to assess influencing factors, extraction methods and economic, social and environmental benefits, and to explore the potential of implementing phytomining in Sri Lankan serpentinite deposits.
+    epistemic_model: Environmental science; Sustainability transitions
+    method: Literature review
+    technology: Nickel phytomining
+    location_type: Onshore
+    geographic_context: Sri Lanka
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @dilshara2025
+    text: Plant-based mechanisms to remove and remediate toxic metals from contaminated soils have gained wide social acceptance which ensures the well-being of human and healthy environment.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> social_consequence
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "gained wide social acceptance which ensures the well-being of human and healthy environment"; reading: weak fit; acceptance is stated to ensure well-being, coded as enabling; insight: acceptance of plant-based remediation is presented as linked to human and environmental well-being.
+    observation: Well-being is coded loosely as social_consequence; the abstract names no more specific existing concept.
+END ITEM

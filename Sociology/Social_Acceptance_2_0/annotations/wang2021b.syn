@@ -1,0 +1,22 @@
+SOURCE @wang2021b
+    description: This review clarifies the different perspectives on the concept of just transition away from fossil fuels, consolidates knowledge, and provides a research agenda.
+    epistemic_model: Energy justice; Socio-technical transitions
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @wang2021b
+    text: The growing attention paid to the idea of a just transition away from the incumbent fossil fuel energy paradigm has led scholars to devise diverse definitions, understandings, and viewpoints of the term.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "has led scholars to devise diverse definitions, understandings, and viewpoints"; reading: attention to just transition is said to lead to diverse viewpoints, so INFLUENCES with unspecified sign; insight: growing attention to just transition multiplies competing understandings rather than producing one shared concept.
+    observation: The concepts are approximated as energy_transition and perception; the excerpt concerns scholars' definitions, not public acceptance.
+END ITEM

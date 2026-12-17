@@ -1,0 +1,42 @@
+SOURCE @galjak2024
+    description: Explores the Serbian public's attitudes toward different energy types, considering NIMBY sentiments, nationalist orientation and pro-Russian attitudes.
+    epistemic_model: Political psychology; Energy policy studies
+    method: Survey; Correlational analysis
+    technology: Solar PV; Wind; Fossil fuels
+    location_type: Not_specified
+    geographic_context: Serbia
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @galjak2024
+    text: Surprisingly, nationalist views did not significantly align with fossil fuel preferences, differentiating Serbia from Western European trends.
+    zone: Result
+    chain: political_partisanship -> RELATES-TO -> fossil_fuel_association
+    status: Inconclusive
+    sign: Unspecified
+    condition: subgroup: nationalist views
+    note: evidence: "nationalist views did not significantly align with fossil fuel preferences"; reading: non-significant association, so Inconclusive; insight: nationalism does not translate into fossil fuel preference in Serbia, unlike Western European trends.
+    observation: Nationalist orientation is mapped to the closest existing concept, political_partisanship; fossil fuel preference is mapped to fossil_fuel_association.
+END ITEM
+
+ITEM @galjak2024
+    text: Geopolitical considerations, such as Serbia's relationship with Russia, did not strongly influence public opinion.
+    zone: Result
+    chain: political_partisanship -> INFLUENCES -> attitude
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: pro-Russian attitudes
+    note: evidence: "did not strongly influence public opinion"; reading: weak or absent influence, coded Inconclusive; insight: geopolitical ties to Russia appear to play little role in shaping energy attitudes.
+END ITEM
+
+ITEM @galjak2024
+    text: These findings underscore the importance of considering public preferences in shaping Serbia's energy policy, emphasizing the need for investment in renewables.
+    zone: Conclusion
+    chain: public_support -> ENABLES -> policy
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of considering public preferences in shaping Serbia's energy policy"; reading: prescriptive claim, so Hypothetical; insight: public preferences are presented as a prerequisite for effective energy policy.
+END ITEM

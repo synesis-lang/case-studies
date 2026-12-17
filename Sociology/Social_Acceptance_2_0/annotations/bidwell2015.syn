@@ -1,0 +1,64 @@
+SOURCE @bidwell2015
+    description: Examines how general attitudes towards renewable energy and project-specific beliefs shape public acceptance of a proposed offshore wind farm off Block Island, Rhode Island.
+    epistemic_model: Environmental psychology; Social science of energy acceptance
+    method: Survey
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Rhode Island
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2015
+    text: One theme in the literature has been the roles of general attitudes towards renewable energy and perceptions of specific projects in shaping public acceptance of offshore wind farms.
+    zone: Background
+    chain: attitude -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: general attitudes towards renewable energy
+    note: evidence: "roles of general attitudes towards renewable energy ... in shaping public acceptance"; reading: literature theme stated as established context; insight: acceptance is framed as shaped by broad orientations toward renewables, not only project features.
+    chain: risk_perception -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: perceptions of specific projects
+    note: evidence: "perceptions of specific projects in shaping public acceptance"; reading: project perceptions generalized to the Perception concept; insight: project-specific perceptions are a parallel route to acceptance.
+    observation: Project perceptions are mapped to the closest existing concept, risk_perception.
+END ITEM
+
+ITEM @bidwell2015
+    text: A survey of 196 residents of two Rhode Island communities that would be most affected by a proposed wind farm off the coast of Block Island reveals that support for the project is shaped by both general attitudes and project-specific beliefs.
+    zone: Result
+    chain: attitude -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: general attitudes towards renewable energy
+    note: evidence: "support for the project is shaped by both general attitudes and project-specific beliefs"; reading: direction not given; insight: support depends on general attitudes as well as project beliefs.
+    chain: expectation -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: project-specific beliefs
+    note: evidence: "project-specific beliefs"; reading: beliefs shape support, direction unstated; insight: project-specific beliefs add explanatory power beyond general attitudes.
+    observation: Project-specific beliefs mapped to expectation.
+END ITEM
+
+ITEM @bidwell2015
+    text: General attitudes also have substantial influence on project-specific beliefs.
+    zone: Result
+    chain: attitude -> INFLUENCES -> expectation
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: general attitudes on project-specific beliefs
+    note: evidence: "General attitudes also have substantial influence on project-specific beliefs"; reading: direct influence claim; insight: general attitudes act indirectly through project beliefs as well as directly on support.
+END ITEM
+
+ITEM @bidwell2015
+    text: Planning processes should engage the public in discussions of both specific project characteristics and larger issues regarding renewable energy.
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Planning processes should engage the public"; reading: recommendation, not tested; insight: engagement should address both project specifics and broader renewable issues.
+    observation: The link to acceptance is implied by the study's findings.
+END ITEM

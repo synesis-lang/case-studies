@@ -1,0 +1,37 @@
+SOURCE @chawla2025
+    description: The study assesses the financial feasibility of selective kitchen and garden waste processing in closed biogas plants through a cost-benefit analysis of wet and dry fermentation and of energy recovery options.
+    epistemic_model: Cost-benefit analysis; Circular economy
+    method: Cost-benefit analysis; Survey; Modelling
+    technology: Biogas plants; Combined heat and power; Compressed natural gas
+    location_type: Onshore
+    geographic_context: Poland
+    stakeholders: Experts
+    scale: Meso
+    period: 2035
+END SOURCE
+
+ITEM @chawla2025
+    text: The widespread adoption of selective kitchen and garden waste processing in closed biogas plants is often hindered by financial feasibility and social acceptance.
+    zone: Background
+    chain: feasibility -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "often hindered by financial feasibility and social acceptance"; reading: limitation wording gives CONSTRAINS; insight: financial feasibility is named as a barrier to adoption of waste processing in biogas plants; the lack of feasibility is the constraint.
+    chain: social_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "often hindered by financial feasibility and social acceptance"; reading: the lack of social acceptance is stated as a hindrance; insight: social acceptance is a co-barrier alongside financial feasibility.
+END ITEM
+
+ITEM @chawla2025
+    text: Our results emphasize the economic viability of biobased energy recovery technologies, while also highlighting the potential social and environmental benefits.
+    zone: Result
+    chain: technology_performance -> INFLUENCES -> economic_viability
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "emphasize the economic viability of biobased energy recovery technologies"; reading: the finding is that the technologies are economically viable; insight: the cost-benefit results support the financial case for biobased energy recovery.
+    observation: The concept technology_performance stands for biobased energy recovery technologies.
+END ITEM

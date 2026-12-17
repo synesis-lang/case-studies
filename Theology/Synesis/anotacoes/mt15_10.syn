@@ -1,0 +1,29 @@
+SOURCE @mt15_10
+END SOURCE
+
+ITEM @mt15_10
+    verso: Mt 15.10
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendei
+    polaridade: ordenada
+    trecho_pt: Ouvi vós, e entendei
+    trecho_gr: ακουετε και συνιετε
+    evidencia: Ouvi (ακουετε) e entendei (συνιετε) coordenados por και, em sequência de imperativos.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: A Almeida traduz o imperativo συνιετε por 'entendei'.
+END ITEM
+
+ITEM @mt15_10
+    verso: Mt 15.10
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendei
+    polaridade: ordenada
+    trecho_pt: as multidões [...] entendei
+    trecho_gr: τον οχλον [...] συνιετε
+    evidencia: As multidões (τον οχλον) são o sujeito implícito dos imperativos ακουετε e συνιετε, a quem Jesus se dirige.
+    chain: ochlos -> EXERCE -> syniemi
+    nota: O sujeito dos imperativos é o mesmo público chamado por Jesus.
+END ITEM
+

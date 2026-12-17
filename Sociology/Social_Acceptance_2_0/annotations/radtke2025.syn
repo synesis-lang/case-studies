@@ -1,0 +1,44 @@
+SOURCE @radtke2025
+    description: The study examines whether e-participation generates more democratic legitimacy in the German Energiewende through input and procedural justice, better outputs and publicly accepted outcomes, evaluating e-participation technologies in a planned wind farm project.
+    epistemic_model: Democratic legitimacy theory; Participatory governance
+    method: Interviews; Survey
+    technology: Wind farm
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: Institutional stakeholders; Citizens
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @radtke2025
+    text: Does e-participation generate more democratic legitimacy in the context of the German Energiewende through more input and procedural justice, better outputs and environmental outcomes that are accepted by the public?
+    zone: Aim
+    chain: participation -> INFLUENCES -> procedural_justice
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "Does e-participation generate more democratic legitimacy"; reading: posed as an open question; insight: e-participation is tested as a route to procedural justice and legitimacy.
+    observation: e-participation is mapped to the existing concept participation.
+END ITEM
+
+ITEM @radtke2025
+    text: Unexploited potential for creative input, deliberation, and collaborative planning could be leveraged to increase democratic legitimacy.
+    zone: Conclusion
+    chain: participation -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "could be leveraged to increase democratic legitimacy"; reading: hedged potential; insight: untapped participatory options may raise legitimacy.
+    observation: Democratic legitimacy is approximated by the existing concept acceptance.
+END ITEM
+
+ITEM @radtke2025
+    text: This potential remains largely untapped, however, and requires a willingness to participate, thus calling for mobilization strategies.
+    zone: Conclusion
+    chain: interest -> ENABLES -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires a willingness to participate"; reading: prerequisite wording; insight: participation potential depends on citizens' willingness to take part.
+    observation: Willingness to participate is mapped to the existing concept interest.
+END ITEM

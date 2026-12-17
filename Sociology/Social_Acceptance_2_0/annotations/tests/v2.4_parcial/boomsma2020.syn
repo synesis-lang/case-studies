@@ -1,0 +1,62 @@
+SOURCE @boomsma2020
+    description: Review of the community compensation literature across low carbon technologies, plus current European practice, to derive lessons for compensation in future Carbon Capture and Storage (CCS) projects.
+    epistemic_model: Not specified
+    method: Literature review; Case study
+    technology: Carbon capture and storage; Renewable energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @boomsma2020
+    text: Societal opposition has the potential to slow down the implementation of Carbon Capture and Storage (CCS).
+    zone: Background
+    chain: opposition -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Societal opposition has the potential to slow down the implementation"; reading: opposition restrains CCS rollout, stated as potential rather than certain.
+END ITEM
+
+ITEM @boomsma2020
+    text: One of the difficulties is that the perceived benefits associated with a CCS facility for local communities tend to be low compared to its perceived burdens.
+    zone: Background
+END ITEM
+
+ITEM @boomsma2020
+    text: As is the case for other low carbon technologies, community compensation (or community benefits) has been suggested as a way to restore this perceived imbalance.
+    zone: Background
+    chain: community_subsidies -> INFLUENCES -> perception
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "has been suggested as a way to restore this perceived imbalance"; reading: compensation is proposed to rebalance perceived benefits and burdens, not shown effective.
+    observation: Community compensation is mapped to the existing concept community_subsidies; the perceived imbalance is mapped to perception.
+END ITEM
+
+ITEM @boomsma2020
+    text: A diverse literature has looked into the role of community compensation across various land uses and research fields. Synthesis is limited, while at the same time, the provision of community compensation in practice is moving from an ad hoc to a more institutionalized approach.
+    zone: Gap
+END ITEM
+
+ITEM @boomsma2020
+    text: Therefore, it is important to take stock of the literature.
+    zone: Aim
+END ITEM
+
+ITEM @boomsma2020
+    text: This paper provides a review of the community compensation literature in the form of four debates, drawing together environmental social science research on different low carbon technologies (e.g. CCS, renewable energy).
+    zone: Method
+END ITEM
+
+ITEM @boomsma2020
+    text: In addition, current practices in community compensation for four European countries are discussed.
+    zone: Method
+END ITEM
+
+ITEM @boomsma2020
+    text: The two parts of this paper are brought together in a set of lessons for the provision of community compensation for future CCS projects; in turn, suggestions for further research are made to address remaining knowledge gaps.
+    zone: Conclusion
+END ITEM

@@ -1,0 +1,36 @@
+SOURCE @wade2022
+    description: The paper explores ownership and control of wind resources through the idea of 'wind rights', examining how landowners enclose the wind commons and what alternative property arrangements imply for a just energy transition.
+    epistemic_model: Marxist political economy; Institutional analysis (Ostrom); Energy justice
+    method: Literature review
+    technology: Wind energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Landowners
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @wade2022
+    text: Key among these are landowners who are silently enclosing the `windy commons' to extract `wind rents' from monopoly property rights.
+    zone: Result
+    chain: property_ownership -> ENABLES -> economic_advantage
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: landowners
+    note: evidence: "extract `wind rents' from monopoly property rights"; reading: monopoly property rights make rent extraction possible; insight: land ownership turns wind into private rent, raising distributive justice concerns.
+END ITEM
+
+ITEM @wade2022
+    text: These social wind rights arrangements could play a key role in securing a more just and widely supported transition.
+    zone: Conclusion
+    chain: property_ownership -> INFLUENCES -> public_support
+    status: Hypothetical
+    sign: Positive
+    condition: setting: community wind rights or nationalisation of the wind resource
+    note: evidence: "could play a key role in securing a more just and widely supported transition"; reading: hedged with could, so a prediction; insight: socially oriented property rights may be a route to broader support.
+    chain: property_ownership -> INFLUENCES -> energy_justice
+    status: Hypothetical
+    sign: Positive
+    condition: setting: community wind rights or nationalisation of the wind resource
+    note: evidence: "a more just ... transition"; reading: hedged prediction; insight: social ownership is proposed as a means to greater justice.
+END ITEM

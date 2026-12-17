@@ -1,0 +1,32 @@
+SOURCE @warren2009
+    description: Reviews the environmental, social and political questions around onshore wind farm development in Scotland to explain why public controversy and opposition persist.
+    epistemic_model: Environmental sociology; Energy policy studies
+    method: Literature review
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Scotland
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @warren2009
+    text: This review explores the main issues involved and shows that whilst some of the controversy centres on factual issues such as job creation, intermittency or bird mortality, a primary reason why consensus is so elusive is that conflicting values lie at the core of the debate.
+    zone: Result
+    chain: perception -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "conflicting values lie at the core of the debate"; reading: conflicting values are named as a primary reason consensus is elusive, so an influence on conflict; insight: disagreement persists because of value conflicts, not only disputed facts.
+    observation: Conflicting values are coded with the existing concept perception; conflict stands for the controversy and lack of consensus.
+END ITEM
+
+ITEM @warren2009
+    text: Issues such as landscape aesthetics, community (dis)empowerment and the relative importance of global and local factors are perceptual, unquantifiable and shaped by personal world views.
+    zone: Result
+    chain: landscape_value -> RELATES-TO -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "landscape aesthetics ... are perceptual, unquantifiable and shaped by personal world views"; reading: association stated without a direction; insight: landscape concerns are subjective and cannot be settled by factual evidence.
+END ITEM

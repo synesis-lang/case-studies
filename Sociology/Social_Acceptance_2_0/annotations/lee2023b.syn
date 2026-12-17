@@ -1,0 +1,61 @@
+SOURCE @lee2023b
+    description: The study derives the determinants of British public preferences for and support of solar, wind, biomass and nuclear energy as low-carbon energy sources.
+    epistemic_model: Energy social science; Public opinion research
+    method: Regression analysis; Machine learning variable selection (ridge, lasso, elastic net regression); Comparative analysis
+    technology: Solar; Wind; Biomass; Nuclear
+    location_type: Not_specified
+    geographic_context: United Kingdom
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @lee2023b
+    text: We seek to understand the drivers of support for solar, wind, biomass, and nuclear energy, which are the largest low-carbon energy sources and together account for the majority of UK power generation.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> public_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "understand the drivers of support"; reading: drivers are unnamed beyond a placeholder, mapped to a general factor concept; insight: support is examined separately per energy source.
+    observation: Drivers are only named generically in this sentence.
+END ITEM
+
+ITEM @lee2023b
+    text: We carry out a comparative study by synthesising the results of our independent analyses for each energy source and find that the preferred energy sources vary with respondents' views on anticipated climate change impacts.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "preferred energy sources vary with respondents' views on anticipated climate change impacts"; reading: variation without stated direction; insight: energy source preference depends on climate change beliefs.
+END ITEM
+
+ITEM @lee2023b
+    text: Those who believe that potential effects of climate change will be catastrophic tend to prefer renewable energy sources whereas those less concerned about climate change tend to prefer nuclear power.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those believing climate change effects will be catastrophic prefer renewables; less concerned prefer nuclear
+    note: evidence: "believe that potential effects of climate change will be catastrophic tend to prefer renewable energy sources"; reading: direction differs by technology; insight: climate concern splits preferences between renewables and nuclear.
+END ITEM
+
+ITEM @lee2023b
+    text: The public also prefers energy sources about which they are more familiar or knowledgeable.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "prefers energy sources about which they are more familiar or knowledgeable"; reading: familiarity and knowledge raise preference; insight: familiarity with a technology favours its preference.
+END ITEM
+
+ITEM @lee2023b
+    text: Energy transition policies should be adjusted to better consider the factors that drive public acceptance of low-carbon energy sources, including exploring ways to secure policy support that considers energy source-specific characteristics and expanding public awareness of climate change and individual technologies, particularly among certain demographics.
+    zone: Conclusion
+    chain: public_awareness -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: subgroup: certain demographics
+    note: evidence: "expanding public awareness of climate change and individual technologies"; reading: a recommendation, so a proposed effect; insight: awareness-raising is proposed as a lever for acceptance, especially for some demographics.
+END ITEM

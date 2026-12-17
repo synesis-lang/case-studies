@@ -1,0 +1,42 @@
+SOURCE @chiocci2011
+    description: Introduces a special issue on seafloor geohazard assessment, examining how seafloor mapping and different community approaches (strict, engineering, non-specific) contribute to offshore geohazard assessment.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: Not specified
+    location_type: Offshore
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @chiocci2011
+    text: During the last two decades, increasing use of full-coverage sonic mapping of the seafloor has made us more aware of the large and different number of seafloor processes and events bearing significant geohazard potential.
+    zone: Background
+END ITEM
+
+ITEM @chiocci2011
+    text: However, the characterization of geohazard features on a morphological basis alone is limited, and more detailed investigations are needed to define the character and state of activity of potentially hazardous features.
+    zone: Gap
+END ITEM
+
+ITEM @chiocci2011
+    text: This special issue represents an example of the diversity of approaches to seafloor geohazard assessment and summarizes the present state of this discipline.
+    zone: Aim
+END ITEM
+
+ITEM @chiocci2011
+    text: We identified three end members in offshore geohazard assessment: (1) geohazard assessment ``sensu stricto'', (2) ``engineering'' geohazard assessment, (3) ``non-specific'' geohazard assessment.
+    zone: Result
+END ITEM
+
+ITEM @chiocci2011
+    text: Understanding the needs and geohazard perception of the different groups is a necessary step for a profitable collaboration in such an interesting and rapidly developing field of marine geology.
+    zone: Conclusion
+    chain: understanding -> ENABLES -> collaboration
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Understanding the needs and geohazard perception of the different groups is a necessary step for a profitable collaboration"; reading: understanding is stated as a prerequisite for collaboration, so ENABLES with necessity claimed.
+    observation: Concern is geohazard assessment collaboration rather than energy-technology acceptance.
+END ITEM

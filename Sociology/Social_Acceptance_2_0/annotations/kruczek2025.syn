@@ -1,0 +1,42 @@
+SOURCE @kruczek2025
+    description: Examines socio-technical challenges, public awareness, perceived impacts and acceptance of hybrid pumped-hydropower storage as a repurposing option for decommissioned lignite mines in two European coal-mining regions.
+    epistemic_model: Socio-technical transitions; Social acceptance of energy technologies
+    method: Desk study; Survey
+    technology: Hybrid pumped-hydropower storage
+    location_type: Onshore
+    geographic_context: Western Macedonia; Łódzkie Region
+    stakeholders: Residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @kruczek2025
+    text: Support for implementing HPHS in former mining sites is stronger in Western Macedonia (73%) compared to & Lstrok;& oacute;dzkie Region (63%), with knowledge of HPHS correlating positively with acceptance (r = 0.83, p ¡ 0.01).
+    zone: Result
+    chain: knowledge -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "knowledge of HPHS correlating positively with acceptance"; reading: correlation, so RELATES-TO with positive sign; insight: familiarity with the technology goes together with higher acceptance.
+END ITEM
+
+ITEM @kruczek2025
+    text: However, success requires region-specific strategies, including transparent communication, stakeholder involvement, and targeted investment in workforce adaptation and infrastructure.
+    zone: Conclusion
+    chain: communication -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "success requires region-specific strategies, including transparent communication"; reading: requirement stated as a prescription; insight: success of repurposing depends on tailoring communication to the region.
+    chain: public_engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "success requires ... stakeholder involvement"; reading: prerequisite stated; insight: involvement of stakeholders is a precondition for success.
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "success requires ... targeted investment in workforce adaptation and infrastructure"; reading: prerequisite stated; insight: workforce and infrastructure investment is needed for the repurposing to succeed.
+    observation: Success refers to the repurposing of former lignite mines into HPHS facilities.
+END ITEM

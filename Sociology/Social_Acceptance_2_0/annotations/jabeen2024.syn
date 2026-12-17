@@ -1,0 +1,37 @@
+SOURCE @jabeen2024
+    description: The study examines the role of multidimensional factors in determining households' intention to embrace solar power technologies within an integrated ecological perception framework.
+    epistemic_model: Environmental psychology; Technology acceptance
+    method: Survey; Partial least squares structural equation modelling
+    technology: Solar power technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @jabeen2024
+    text: We used the Partial Least Square Structural Equation Modelling to analyze the Likert-scale data gathered from 311 respondents to reveal that the fixed cost of SPTs discourages households from embracing them.
+    zone: Result
+    chain: cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the fixed cost of SPTs discourages households from embracing them"; reading: cost limits adoption, reported as a finding; insight: upfront fixed cost remains a barrier to household uptake of solar technologies.
+END ITEM
+
+ITEM @jabeen2024
+    text: The advantages to the built environment, openness to innovation, and ecological advantages encourage households to accept SPTs, but only in urban districts and the entire dataset while portraying a neutral role in rural districts.
+    zone: Result
+    chain: relative_advantage -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: urban districts and entire dataset; no effect in rural districts
+    note: evidence: "encourage households to accept SPTs, but only in urban districts"; reading: advantages to the built environment and ecological advantages promote acceptance only in urban settings; insight: acceptance drivers differ by urban-rural context.
+    chain: interest -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: urban districts and entire dataset; neutral in rural districts
+    note: evidence: "openness to innovation ... encourage households to accept SPTs"; reading: openness to innovation promotes acceptance only in urban settings; insight: rural acceptance is not driven by these perceptions.
+    observation: Openness to innovation is mapped to the existing concept 'interest'.
+END ITEM

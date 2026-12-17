@@ -1,0 +1,57 @@
+SOURCE @lennon2019
+    description: The study investigates citizen perceptions of the energy transition and the roles citizens see for themselves, asking how local communities can become empowered to drive project development and engage in the low-carbon transition.
+    epistemic_model: Energy justice; Participatory action research
+    method: Mixed methods; Participatory action research; Co-design
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: France; Ireland; Italy; Spain; United Kingdom
+    stakeholders: Citizens; Local communities
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @lennon2019
+    text: In numerous instances, these oppositions have been in reaction to the disempowerment of local rights and entitlements associated with specific developments.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "oppositions have been in reaction to the disempowerment of local rights"; reading: local opposition is framed as a reaction to disempowerment; insight: opposition to deployment stems from loss of local rights rather than technology itself.
+    observation: The excerpt names local opposition to renewable deployment; citizens are used for local people.
+END ITEM
+
+ITEM @lennon2019
+    text: Participants expressed having restricted agency as citizens participating in the energy system.
+    zone: Result
+    chain: energy_transition -> CONSTRAINS -> agency_approval
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "restricted agency as citizens participating in the energy system"; reading: participants report limited agency within the energy system; insight: citizen participation exists nominally but agency remains restricted.
+END ITEM
+
+ITEM @lennon2019
+    text: Citizens remain locked out of the decision-making processes of the energy transition.
+    zone: Conclusion
+    chain: top_down_decision_making -> CONSTRAINS -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Citizens remain locked out of the decision-making processes"; reading: exclusion from decisions limits citizen participation; insight: top-down decision making keeps citizens outside the transition.
+END ITEM
+
+ITEM @lennon2019
+    text: This paper presents demonstrable examples of how extended stakeholder perspectives can improve procedural justice outcomes and ensure the rollout of more equitable energy configurations into the future.
+    zone: Conclusion
+    chain: stakeholder_perspective -> INFLUENCES -> procedural_justice
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "extended stakeholder perspectives can improve procedural justice outcomes"; reading: authors claim improvement; insight: broadening stakeholder perspectives is presented as a route to procedural justice.
+    chain: stakeholder_perspective -> INFLUENCES -> social_equity
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "ensure the rollout of more equitable energy configurations"; reading: equitable configurations treated as social equity; insight: inclusive perspectives are linked to more equitable energy rollout.
+END ITEM

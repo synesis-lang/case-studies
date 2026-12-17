@@ -1,5 +1,5 @@
 TEMPLATE nave
-# version: "1.0"
+# version: "2.0"
 # author: "Nave's Topical Bible"
 
 # ============================================
@@ -28,8 +28,10 @@ END FIELD
 ITEM FIELDS
     REQUIRED entry
     OPTIONAL passage
-    OPTIONAL note
-    OPTIONAL xref
+    OPTIONAL sense
+    OPTIONAL heading
+    OPTIONAL subheading
+    REQUIRED position
 END ITEM FIELDS
 
 FIELD entry TYPE CODE
@@ -57,27 +59,44 @@ FIELD passage TYPE TEXT
     END GUIDELINES
 END FIELD
 
-FIELD note TYPE MEMO
+FIELD sense TYPE TEXT
     SCOPE ITEM
-    DESCRIPTION Subtópico descritivo do verbete
+    DESCRIPTION Sentido numerado do verbete (homônimos ou acepções)
     GUIDELINES
-        Registre o subtópico que especifica qual aspecto do verbete a passagem ilustra.
-        Use uma expressão curta e nominal (ex: Lineage of, Children of, Death and burial of).
-        Reutilize o mesmo subtópico para passagens que tratam do mesmo aspecto, mantendo a grafia.
-        Mantenha o subtópico subordinado ao verbete: ele detalha o tema, não o substitui.
-        Não repita a referência da passagem nem transcreva o texto do versículo aqui.
+        Preencha quando o verbete distinguir pessoas, lugares ou acepções sob o mesmo nome.
+        Comece pelo número do sentido no verbete (ex: 1. Son of Adam).
+        Repita o mesmo texto em todos os itens do mesmo sentido.
     END GUIDELINES
 END FIELD
 
-FIELD xref TYPE TEXT
+FIELD heading TYPE TEXT
     SCOPE ITEM
-    DESCRIPTION Referência cruzada para outro verbete (See / Also called)
+    DESCRIPTION Tópico do verbete sob o qual a passagem está
     GUIDELINES
-        Aponte para outro verbete relacionado quando o leitor deva ser remetido a ele (See / Also called).
-        Use exatamente a grafia do verbete de destino tal como aparece no campo entry e na ontologia.
-        Empregue a referência cruzada para sinônimos, formas alternativas ou temas estreitamente ligados.
-        Confirme que o verbete de destino existe na ontologia antes de referenciá-lo.
-        Deixe o campo vazio quando não houver verbete relacionado a indicar.
+        Transcreva o tópico como Nave o escreveu (ex: Appearances of).
+        Mantenha a mesma grafia em todos os itens do mesmo tópico.
+        Não repita o nome do verbete nem a referência.
+    END GUIDELINES
+END FIELD
+
+FIELD subheading TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Subtópico abaixo do tópico
+    GUIDELINES
+        Preencha apenas quando Nave desdobrar o tópico (ex: To Abraham sob Appearances of).
+        Transcreva como Nave o escreveu.
+        O subtópico não substitui o tópico: os dois são registrados.
+    END GUIDELINES
+END FIELD
+
+FIELD position TYPE SCALE
+    SCOPE ITEM
+    FORMAT [1..9999]
+    DESCRIPTION Ordem do item dentro do verbete, como na obra
+    GUIDELINES
+        Numere os itens do verbete na ordem em que aparecem, a partir de 1.
+        A ordem é do autor e não deve ser reorganizada.
+        Não reutilize um número no mesmo verbete.
     END GUIDELINES
 END FIELD
 
@@ -86,8 +105,22 @@ END FIELD
 # ============================================
 
 ONTOLOGY FIELDS
+    OPTIONAL title
     OPTIONAL description
+    OPTIONAL see
+    OPTIONAL see_labels
+    OPTIONAL category
+    OPTIONAL locus
 END ONTOLOGY FIELDS
+
+FIELD title TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Nome do verbete para leitura
+    GUIDELINES
+        Escreva o nome como Nave o imprimiu, com maiúsculas iniciais (ex: Minister, Christian).
+        O identificador do bloco é a forma em maiúsculas; este campo é o que o leitor vê.
+    END GUIDELINES
+END FIELD
 
 FIELD description TYPE TEXT
     SCOPE ONTOLOGY
@@ -100,3 +133,71 @@ FIELD description TYPE TEXT
         Não inclua a lista de passagens nem os subtópicos: estes pertencem aos itens.
     END GUIDELINES
 END FIELD
+
+FIELD see TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Entries to which Nave sends the reader with "See" or "Also called", separated by commas
+    GUIDELINES
+        Record only cross-references printed by Nave, never associations of the annotator.
+        Use the exact spelling of the target topic in this ontology.
+    END GUIDELINES
+END FIELD
+
+FIELD see_labels TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Wording and place of each SEE, as outline path => TARGET, separated by " | "
+END FIELD
+
+FIELD category TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Reading category of the topic, used only to group and draw it in the dashboard
+    VALUES
+        god:       God, Christ and the Spirit: names, attributes, works
+        salvation: Sin and salvation
+        life:      Christian life and character
+        church:    Church, ministry and worship
+        scripture: Scripture, teaching and speech
+        future:    Death, judgment and things to come
+        evil:      Evil and its works
+        angels:    Angels
+        people:    Persons
+        peoples:   Peoples and groups
+        places:    Places
+        home:      Home, body and daily work
+        rule:      Government, law and war
+        temple:    Temple, offerings and feasts
+        creatures: Animals
+        plants:    Plants
+        nature:    Sky, earth, minerals and seasons
+        objects:   Things, tools, money and measures
+        other:     Other entries
+    END VALUES
+    GUIDELINES
+        Classify by what the topic names, not by doctrine.
+        The category is an aid to the eye; it supports no claim about the text.
+    END GUIDELINES
+END FIELD
+
+FIELD locus TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Heading of systematic theology under which the topic would stand; a comparison made by this project, not by Nave
+    VALUES
+        scripture:      Doctrine of Scripture
+        god:            Doctrine of God
+        creation:       Creation and providence
+        angels:         Angels and demons
+        humanity:       Doctrine of humanity
+        sin:            Doctrine of sin
+        christ:         Person and work of Christ
+        spirit:         The Holy Spirit
+        salvation:      Doctrine of salvation
+        christian_life: Christian life and ethics
+        church:         The Church and its mission
+        last_things:    Last things
+    END VALUES
+    GUIDELINES
+        Assign a locus only when the topic is itself theological; leave persons, places and things without one.
+        A topic receives a single locus, the one its title names first.
+    END GUIDELINES
+END FIELD
+

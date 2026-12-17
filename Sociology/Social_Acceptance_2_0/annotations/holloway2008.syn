@@ -1,0 +1,36 @@
+SOURCE @holloway2008
+    description: Reviews the status of underground CO2 storage projects and the remaining issues, including cost, safety demonstration and public acceptance, for CCS technology to reduce global emissions.
+    epistemic_model: Geological sciences; Energy technology assessment
+    method: Not specified
+    technology: Underground CO2 storage
+    location_type: Onshore
+    geographic_context: Sleipner West; In Salah; Snohvit; Weyburn; Nagaoka; Frio; K12-B
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @holloway2008
+    text: Although there is still very significant uncertainty in the actual figures, it appears that globally there is enough underground storage capacity for CO2 storage technology to make a significant impact on global emissions to the atmosphere.
+    zone: Result
+    chain: ccs_deployment -> INFLUENCES -> emissions
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "enough underground storage capacity for CO2 storage technology to make a significant impact on global emissions"; reading: hedged with 'appears' but presented as the study's finding; insight: storage capacity appears sufficient for emissions reduction, though capacity figures remain uncertain.
+END ITEM
+
+ITEM @holloway2008
+    text: Some other major issues that must be addressed if this technology is to spread to power stations, and thus make a significant impact on global CO2 emissions, are the Cost Of CO2 capture, further demonstrations of safe and secure storage and public acceptance that long-term storage will be successful.
+    zone: Conclusion
+    chain: cost -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: spread to power stations
+    note: evidence: "issues that must be addressed if this technology is to spread to power stations"; reading: prescriptive requirement, so hypothetical; insight: capture cost is a barrier to scaling CCS to power stations.
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: spread to power stations
+    note: evidence: "public acceptance that long-term storage will be successful"; reading: acceptance named as a must-address prerequisite; insight: public acceptance is framed as a precondition for CCS expansion alongside cost and demonstrated safety.
+END ITEM

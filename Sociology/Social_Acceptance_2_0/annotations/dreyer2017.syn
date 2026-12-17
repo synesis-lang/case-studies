@@ -1,0 +1,57 @@
+SOURCE @dreyer2017
+    description: Assesses Washington State residents' attitudes, behaviors, perceived benefits and risks, and climate change beliefs related to tidal energy acceptability and support.
+    epistemic_model: Innovation theory; Environmental psychology
+    method: Survey; Regression analysis
+    technology: Tidal energy
+    location_type: Offshore
+    geographic_context: Washington State
+    stakeholders: Residents; Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @dreyer2017
+    text: Higher levels of perceived benefits and climate change beliefs were associated with increased acceptability of and support for tidal energy whereas greater perceived risks were associated with decreased acceptability and support (acceptability being an attitudinal construct, support a behavioral construct).
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Higher levels of perceived benefits ... associated with increased acceptability"; reading: association wording, INFLUENCES positive; insight: perceived benefits go with higher acceptability of tidal energy.
+    chain: economic_advantage -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "increased acceptability of and support"; reading: benefits associated with support; insight: benefit perception relates to both attitudinal and behavioral support.
+    chain: climate_change_belief -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "climate change beliefs were associated with increased acceptability"; reading: positive association; insight: climate beliefs underpin acceptance of tidal energy.
+    chain: climate_change_belief -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "increased acceptability of and support"; reading: positive association; insight: climate beliefs also relate to behavioral support.
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "greater perceived risks were associated with decreased acceptability"; reading: negative association; insight: perceived risk erodes acceptability.
+    chain: risk_perception -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "decreased acceptability and support"; reading: negative association; insight: risk perception lowers behavioral support too.
+    observation: Perceived benefits mapped to economic_advantage as closest existing concept.
+END ITEM
+
+ITEM @dreyer2017
+    text: Support declined once the project moved into the water from the lab, however, grid-connected pilot projects were more likely to be supported than those without grid-connection.
+    zone: Result
+    chain: technological_maturity -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: phase: moving from lab to water
+    note: evidence: "Support declined once the project moved into the water from the lab"; reading: lifecycle stage shifts support; insight: support depends on development stage and drops at in-water deployment.
+END ITEM

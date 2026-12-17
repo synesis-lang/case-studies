@@ -1,0 +1,66 @@
+{
+  "descricao": "Plano FIXO e inspecionado à mão para o Social Acceptance v2.9 (Estudo_Pipeline_por_Tipo_de_Campo §8.3: isolar o executor antes de testar um planejador automático). Os tipos orientam a ferramenta; as dependências seguem as regras do template. Cada etapa recebe o texto ORIGINAL (DESCRIPTION + GUIDELINES + VALUES/RELATIONS) dos campos listados em 'regras', montado pela mesma função do coder (_field_instruction).",
+  "template": "social_acceptance_2_0.synt",
+  "versao_template": "2.9",
+  "etapas": [
+    {
+      "id": "S0", "objetivo": "source", "escopo": "SOURCE",
+      "campos": ["description", "epistemic_model", "method", "technology", "location_type", "geographic_context", "stakeholders", "scale", "period"],
+      "regras": [["description", "completo"], ["epistemic_model", "completo"], ["method", "completo"], ["technology", "completo"], ["location_type", "completo"], ["geographic_context", "completo"], ["stakeholders", "completo"], ["scale", "completo"], ["period", "completo"]],
+      "depende_de": [],
+      "executor": "llm",
+      "justificativa": "Campos do SOURCE não dependem dos ITEMs; o condition do ITEM depende do SOURCE (não repetir o escopo do estudo)."
+    },
+    {
+      "id": "S1", "objetivo": "selecao", "escopo": "ITEM",
+      "campos": ["text"],
+      "regras": [["text", "completo"], ["chain", "relacoes"]],
+      "depende_de": [],
+      "executor": "llm",
+      "justificativa": "O SELECTION TEST do text exige reconhecer uma relação (c): a etapa recebe as definições das RELATIONS do chain. Devolve identificadores de frase; o Python recorta a citação do texto original."
+    },
+    {
+      "id": "S2", "objetivo": "zona", "escopo": "ITEM",
+      "campos": ["zone"],
+      "regras": [["zone", "completo"]],
+      "depende_de": ["S1"],
+      "executor": "llm",
+      "executor_C": "decisor",
+      "justificativa": "ENUMERATED com VALUES autodescritivos: elegível ao decisor (Estudo_Decisoes_Tipadas: zone 81,5%)."
+    },
+    {
+      "id": "S3", "objetivo": "termos", "escopo": "ITEM",
+      "campos": [],
+      "subdecisao": "nos do chain",
+      "regras": [["chain", "completo"]],
+      "depende_de": ["S1"],
+      "executor": "llm",
+      "justificativa": "Nomear conceitos segue FACTOR NAMING / GRANULARITY do chain. Recusa explícita ('nenhum') permitida."
+    },
+    {
+      "id": "S4", "objetivo": "relacoes", "escopo": "ITEM",
+      "campos": ["chain"],
+      "regras": [["chain", "completo"], ["condition", "completo"]],
+      "depende_de": ["S1", "S3"],
+      "executor": "llm",
+      "justificativa": "RELATIONS + direção + paralelo/sequencial. O padrão MODERATION e os qualificadores compartilhados ('as long as') mudam a decisão da relação: a etapa recebe as regras do condition e devolve o qualificador bruto de cada bundle."
+    },
+    {
+      "id": "S5", "objetivo": "classificacao", "escopo": "ITEM",
+      "campos": ["status", "sign"],
+      "regras": [["status", "completo"], ["sign", "completo"], ["chain", "relacoes"]],
+      "depende_de": ["S4"],
+      "executor": "llm",
+      "executor_C": {"sign": "decisor", "status": "llm"},
+      "justificativa": "status tem ~3 mil caracteres de GUIDELINES em prosa: fica com o LLM (o decisor ignora GUIDELINES). sign tem a regra decisiva nos próprios VALUES: elegível ao decisor."
+    },
+    {
+      "id": "S6", "objetivo": "textos", "escopo": "ITEM",
+      "campos": ["condition", "note", "observation"],
+      "regras": [["condition", "completo"], ["note", "completo"], ["observation", "completo"]],
+      "depende_de": ["S0", "S2", "S4", "S5"],
+      "executor": "llm",
+      "justificativa": "note explica a relação JÁ decidida (ordem a comparar com text→note→chain); condition não repete o SOURCE; observation é do ITEM."
+    }
+  ]
+}

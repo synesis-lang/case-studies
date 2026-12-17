@@ -1,0 +1,32 @@
+SOURCE @rohe2021
+    description: The study compares dimensions of legitimacy of onshore wind energy within the Technological Innovation Systems framework across two heterogeneous German regions, focusing on decision makers' perceptions.
+    epistemic_model: Technological Innovation Systems; Organization studies; Economic geography
+    method: Survey; Interviews
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: Policymakers; Local authorities
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @rohe2021
+    text: Legitimacy is a key function within Technological Innovation Systems (TIS), influencing the development and diffusion of novel technologies such as onshore wind energy.
+    zone: Background
+    chain: public_acceptance -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "influencing the development and diffusion of novel technologies"; reading: legitimacy is stated as influencing diffusion, mapped to the acceptance concept; insight: legitimacy is treated as a systemic function that shapes technology diffusion rather than an outcome only.
+    observation: Legitimacy is mapped to the existing concept public_acceptance as the closest available term.
+END ITEM
+
+ITEM @rohe2021
+    text: Our analysis shows that pragmatic and moral dimensions of legitimacy are particularly susceptible to place-specific influences.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: pragmatic and moral dimensions of legitimacy
+    note: evidence: "particularly susceptible to place-specific influences"; reading: place-specific influences affect legitimacy dimensions, with no direction given; insight: legitimacy varies spatially, so regional context shapes acceptance of wind energy.
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @bouramdane2023
+    description: The study uses Multi-Criteria Decision Making to evaluate smart city water management strategies against weighted criteria, in the context of urbanization and rising water demand.
+    epistemic_model: Multi-criteria decision analysis; Water resource management
+    method: Multi-Criteria Decision Making; Analytic Hierarchy Process
+    technology: Offshore floating photovoltaic systems; Smart metering; Smart irrigation systems; Rainwater harvesting; Graywater recycling; Water desalination
+    location_type: Not_specified
+    geographic_context: Not_specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @bouramdane2023
+    text: We find that the ``Effectiveness and Risk Management'' criterion carries the highest weight (15.28%), underscoring its pivotal role in strategy evaluation and robustness.
+    zone: Result
+    chain: risk -> INFLUENCES -> policy_success
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "carries the highest weight (15.28%)"; reading: effectiveness and risk management criterion weighted highest in AHP, so it drives strategy evaluation; insight: risk management dominates how smart city water strategies are judged.
+    observation: Concept policy_success stands in for strategy evaluation; the sentence does not name a more precise existing concept.
+END ITEM

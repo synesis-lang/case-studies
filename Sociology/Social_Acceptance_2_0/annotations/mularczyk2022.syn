@@ -1,0 +1,55 @@
+SOURCE @mularczyk2022
+    description: The study examines which factors shape intentions to invest in prosumer photovoltaic technology and attitudes towards it among the Polish society.
+    epistemic_model: Technology acceptance theory; Consumer behaviour
+    method: Survey; Structural equation modeling
+    technology: Prosumer solar PV
+    location_type: Onshore
+    geographic_context: Poland
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @mularczyk2022
+    text: The results indicate that intentions are mainly shaped by attitudes towards PV technology and, to a small extent, by the media promotion of this technology.
+    zone: Result
+    chain: attitude -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "intentions are mainly shaped by attitudes towards PV technology"; reading: intention to invest is coded as adoption; attitude is the main driver; insight: attitude is the dominant route to investment intention.
+    chain: media_narrative -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "to a small extent, by the media promotion"; reading: media promotion is coded as media_narrative; its effect is weak; insight: media promotion adds only a small effect on investment intention.
+END ITEM
+
+ITEM @mularczyk2022
+    text: On the other hand, the factors shaping attitudes towards prosumer PV technology are environmental, economic, and those related to the perceived ease of use of PV technology.
+    zone: Result
+    chain: environmental_impact -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "factors shaping attitudes ... are environmental"; reading: direction is not stated; insight: environmental considerations shape attitudes towards prosumer PV.
+    chain: economic_advantage -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "economic"; reading: economic factors are coded as economic_advantage; direction is unstated; insight: economic considerations shape attitudes towards prosumer PV.
+    chain: efficiency_perception -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perceived ease of use"; reading: perceived ease of use is the closest existing concept; direction is unstated; insight: perceived usability shapes attitudes.
+END ITEM
+
+ITEM @mularczyk2022
+    text: Social factors, in the light of the research conducted, do not influence attitudes towards the technology under study.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> attitude
+    status: Negated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Social factors ... do not influence attitudes"; reading: explicit claim of no influence; insight: social influence does not shape attitudes towards prosumer PV in this sample.
+END ITEM

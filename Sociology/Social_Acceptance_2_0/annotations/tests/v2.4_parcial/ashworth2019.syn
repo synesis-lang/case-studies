@@ -1,0 +1,112 @@
+SOURCE @ashworth2019
+    description: Compares public attitudes to low carbon energy technologies across Australia and China, identifying factors associated with support for carbon capture and storage (CCS) relative to other energy technologies.
+    epistemic_model: Not specified
+    method: Survey; Factor analysis
+    technology: Carbon capture and storage; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Australia; China
+    studied_population: General public; Urban residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @ashworth2019
+    text: Whilst carbon capture and storage (CCS) has been promoted as a direct countermeasure against global warming, there remains much debate about what its final role as a climate change mitigation strategy will be.
+    zone: Background
+END ITEM
+
+ITEM @ashworth2019
+    text: One key criticism directed towards CCS has been its inability to gain public support.
+    zone: Gap
+END ITEM
+
+ITEM @ashworth2019
+    text: This study compares public attitudes to the range of low carbon energy sources and technologies across Australia and China, and is the first study to compare primary data across these two countries on this topic.
+    zone: Aim
+END ITEM
+
+ITEM @ashworth2019
+    text: An online survey encompassing a broad set of questions was used to identify the factors that are associated with support for CCS compared to other energy technologies.
+    zone: Method
+END ITEM
+
+ITEM @ashworth2019
+    text: Data were collected from a nationally representative Australian sample (n= 2383) and from Chinese urban residents across six regions (n= 1266).
+    zone: Method
+END ITEM
+
+ITEM @ashworth2019
+    text: The survey confirmed low levels of knowledge and support for CCS in both countries.
+    zone: Result
+END ITEM
+
+ITEM @ashworth2019
+    text: However, male respondents, those who perceived themselves to have higher knowledge of CCS, and those who valued economic outcomes over environmental protection were more likely to support CCS - as long as the risks were not perceived to outweigh the benefits.
+    zone: Result
+    chain: male_gender -> RELATES-TO -> support
+    status: Affirmed
+    sign: Positive
+    condition: joint with: perceived_knowledge, economic_priority; moderator: risks not outweighing benefits
+    note: evidence: "male respondents ... were more likely to support CCS"; reading: association with higher support, predictive wording.
+    chain: perceived_knowledge -> RELATES-TO -> support
+    status: Affirmed
+    sign: Positive
+    condition: joint with: male_gender, economic_priority; moderator: risks not outweighing benefits
+    note: evidence: "those who perceived themselves to have higher knowledge of CCS ... more likely to support CCS"; reading: association, not causal.
+    chain: economic_priority -> RELATES-TO -> support
+    status: Affirmed
+    sign: Positive
+    condition: joint with: male_gender, perceived_knowledge; moderator: risks not outweighing benefits
+    note: evidence: "valued economic outcomes over environmental protection were more likely to support CCS"; reading: association with higher support.
+END ITEM
+
+ITEM @ashworth2019
+    text: The results found that for Australians who believed in human-induced climate change they were likely to be unsupportive of CCS.
+    zone: Result
+    chain: climate_change_belief -> RELATES-TO -> support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: Australians
+    note: evidence: "Australians who believed in human-induced climate change ... likely to be unsupportive of CCS"; reading: negative association with CCS support.
+END ITEM
+
+ITEM @ashworth2019
+    text: This opposition appears to be linked to no tolerance for extending fossil fuels as in our factor analysis CCS was aligned to fossil fuels in Australia.
+    zone: Result
+    chain: fossil_fuel_intolerance -> RELATES-TO -> opposition
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: Australians
+    note: evidence: "opposition appears to be linked to no tolerance for extending fossil fuels"; reading: hedged (appears) association; mechanism: CCS aligned with fossil fuels in factor analysis.
+END ITEM
+
+ITEM @ashworth2019
+    text: In both countries, support for renewable energy technologies remains strong.
+    zone: Result
+END ITEM
+
+ITEM @ashworth2019
+    text: Given the International Energy Agency's future energy demand projections, combined with slow progress towards meeting the Paris Climate Agreement, the lack of knowledge and support for CCS is concerning.
+    zone: Conclusion
+END ITEM
+
+ITEM @ashworth2019
+    text: While there have been some technological advances, without parallel improvements in public acceptance of CCS, it will be difficult to see any commercial projects going forward in the near future.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: commercial CCS projects in the near future
+    note: evidence: "without parallel improvements in public acceptance of CCS, it will be difficult to see any commercial projects going forward"; reading: acceptance framed as prerequisite for deployment, prospective claim.
+END ITEM
+
+ITEM @ashworth2019
+    text: Although, the Chinese government's success in educating on climate science, as evidenced in these results, suggests that they may be more effective at informing the public of the benefits of CCS and take the lead on its deployment for climate change mitigation.
+    zone: Conclusion
+    observation: The inference that government education could improve public information and enable CCS deployment is speculative and not a supported relation.
+END ITEM
+
+ITEM @ashworth2019
+    text: Based on the latest climate models, it is almost crunch time for governments to decide if CCS has a role to play as part of an energy transition to a low carbon future or perhaps it may be time to turn their focus to climate adaptation.
+    zone: Conclusion
+END ITEM

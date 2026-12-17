@@ -1,0 +1,69 @@
+SOURCE @chapman2018
+    description: The study examines why Japanese energy users choose to switch power providers or install rooftop photovoltaic systems, and tests future hypothetical energy scenarios, following liberalization of the low voltage electricity market.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Rooftop photovoltaic systems
+    location_type: Onshore
+    geographic_context: Japan
+    studied_population: Energy users; Households
+    scale: Meso
+    period: 2017
+END SOURCE
+
+ITEM @chapman2018
+    text: A public survey of energy users across Japan was conducted in March of 2017.
+    zone: Method
+END ITEM
+
+ITEM @chapman2018
+    text: It is almost one year since liberalization of the low voltage electricity market for households and small retail premises, for whom we identified an opportunity to play a positive role through their choices and participation in the energy market, which may influence the ongoing energy system restructure in Japan.
+    zone: Background
+    chain: participation -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: households and small retail premises
+    note: evidence: "which may influence the ongoing energy system restructure"; reading: the hedge 'may' marks the effect of household choices and participation on restructuring as a possibility, not a finding.
+    observation: Energy system restructure is coded as energy_transition.
+END ITEM
+
+ITEM @chapman2018
+    text: The survey asked about changing to a new power provider, and about the installation of rooftop photovoltaic systems to identify the reasoning behind these choices.
+    zone: Method
+END ITEM
+
+ITEM @chapman2018
+    text: Additionally, future hypothetical energy scenarios were tested.
+    zone: Method
+END ITEM
+
+ITEM @chapman2018
+    text: The results show that a significant portion of the public make participatory decisions to gain an economic benefit, while another group appears curious about new technology, seeking information before reaching a decision in order to satisfy their curiosity.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: a significant portion of the public
+    note: evidence: "make participatory decisions to gain an economic benefit"; reading: economic benefit is stated as the motive for participatory decisions in one respondent group.
+    observation: A second group is driven by curiosity and information seeking; no ontology concept captures this motive, so it is not coded as a chain.
+END ITEM
+
+ITEM @chapman2018
+    text: Both groups are larger than the third significant group, whose decision making is guided by environmental reasoning.
+    zone: Result
+    chain: environment -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: third significant group, smaller than the economic and curiosity groups
+    note: evidence: "whose decision making is guided by environmental reasoning"; reading: environmental reasoning is the guiding motive for this smaller group's participatory decisions.
+END ITEM
+
+ITEM @chapman2018
+    text: The results also show that a large portion of the public are relatively conservative in their energy choices, leading to a very passive approach, while a small portion of respondents demonstrated a more active stance.
+    zone: Result
+    observation: Describes the distribution of passive and active stances; no relation between two substantive concepts is expressed.
+END ITEM
+
+ITEM @chapman2018
+    text: These findings have ramifications for the future energy system and implications for energy policy development.
+    zone: Conclusion
+END ITEM

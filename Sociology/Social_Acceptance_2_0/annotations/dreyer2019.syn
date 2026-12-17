@@ -1,0 +1,31 @@
+SOURCE @dreyer2019
+    description: Explores stakeholder views, concerns and needs regarding tidal energy in Washington state and how these are represented in news media.
+    epistemic_model: Social acceptance of renewable energy; Stakeholder analysis
+    method: Content analysis; Survey
+    technology: Tidal energy
+    location_type: Offshore
+    geographic_context: Washington
+    stakeholders: Residents; Civil society organisations
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @dreyer2019
+    text: Positive views were commonly associated with the need to address environmental issues, technological innovation and leadership, desire to have a diverse energy portfolio, and economic benefits.
+    zone: Result
+    chain: economic_advantage -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Positive views were commonly associated with ... economic benefits"; reading: explicit association without a direction of effect; insight: perceived economic benefits accompany favourable views of tidal energy.
+    chain: resource_diversification -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "desire to have a diverse energy portfolio"; reading: association with positive views; insight: energy diversification motives are linked to favourable views.
+    chain: technological_advancement -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "technological innovation and leadership"; reading: association with positive views; insight: innovation framing is tied to favourable views.
+END ITEM

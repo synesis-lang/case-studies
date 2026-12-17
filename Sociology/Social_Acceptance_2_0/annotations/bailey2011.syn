@@ -1,0 +1,37 @@
+SOURCE @bailey2011
+    description: Examines public attitudes to a wave energy test site under construction off the coast of Southwest UK, asking how far marine renewables are 'out of sight and out of mind' and using risk and reward perceptions to explore future attitudes.
+    epistemic_model: Environmental psychology; Risk perception research
+    method: Survey
+    technology: Wave energy; Tidal energy
+    location_type: Offshore
+    geographic_context: Southwest UK
+    stakeholders: General public
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bailey2011
+    text: Public concern about the visual and environmental impacts of renewable-energy projects has been a major factor behind the stalling or rejection of many planning applications for on-shore renewables developments.
+    zone: Background
+    chain: environmental_impact -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: on-shore renewables developments
+    note: evidence: "major factor behind the stalling or rejection of many planning applications"; reading: public concern about impacts is stated as hindering project approval; insight: public concern about impacts can block onshore deployment at the planning stage.
+    observation: Visual impacts are also named but mapped to the closest existing concept, environmental_impact.
+END ITEM
+
+ITEM @bailey2011
+    text: The findings suggest general public support for wave energy as an economically beneficial method of power generation with few adverse side-effects.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "general public support for wave energy as an economically beneficial method"; reading: support is linked to perceived economic benefit, hedged with 'suggest'; insight: perceived economic reward appears to accompany support for wave energy.
+    chain: environmental_impact -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "with few adverse side-effects"; reading: few perceived adverse effects accompany support, so low perceived impact goes with high support; insight: low perceived side-effects coincide with general support for wave energy.
+END ITEM

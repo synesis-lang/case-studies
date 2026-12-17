@@ -1,0 +1,203 @@
+TEMPLATE nave
+# version: "2.0"
+# author: "Nave's Topical Bible"
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    OPTIONAL reference
+END SOURCE FIELDS
+
+FIELD reference TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Descrição da fonte
+    GUIDELINES
+        Identifique a obra ou edição da qual as passagens foram extraídas.
+        Use um rótulo curto e estável que descreva a concordância (ex: Nave's Topical Concordance).
+        Mantenha a mesma grafia em todas as referências à mesma fonte.
+        Não inclua números de página, volume ou detalhes de localização aqui.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED entry
+    OPTIONAL passage
+    OPTIONAL sense
+    OPTIONAL heading
+    OPTIONAL subheading
+    REQUIRED position
+END ITEM FIELDS
+
+FIELD entry TYPE CODE
+    SCOPE ITEM
+    DESCRIPTION Verbete principal do Nave's Topical Bible
+    GUIDELINES
+        Atribua o verbete temático que melhor representa o assunto tratado na passagem.
+        Use a grafia em maiúsculas, com underscore no lugar de espaços (ex: HOLY_SPIRIT).
+        Prefira um verbete já existente na ontologia e reutilize exatamente a mesma grafia.
+        Aplique apenas um verbete por item; se a passagem cobre vários temas, crie um item para cada.
+        Crie um novo verbete somente quando o tema for distinto e não houver equivalente na ontologia.
+        Todo verbete aplicado deve possuir um bloco ONTOLOGY correspondente.
+    END GUIDELINES
+END FIELD
+
+FIELD passage TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Referência bíblica em formato USX (ex: Exo 6:16-20)
+    GUIDELINES
+        Registre a referência da passagem no formato USX: sigla do livro, capítulo e versículo.
+        Use a abreviação USX de três letras para o livro (ex: Exo, Jos, 1Ch, Mat, Rev).
+        Indique intervalos de versículos com hífen (ex: Exo 6:16-20) e versículos isolados sem hífen.
+        Mantenha um espaço entre a sigla do livro e o número do capítulo.
+        Não inclua o nome da tradução nem o texto do versículo neste campo.
+    END GUIDELINES
+END FIELD
+
+FIELD sense TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Sentido numerado do verbete (homônimos ou acepções)
+    GUIDELINES
+        Preencha quando o verbete distinguir pessoas, lugares ou acepções sob o mesmo nome.
+        Comece pelo número do sentido no verbete (ex: 1. Son of Adam).
+        Repita o mesmo texto em todos os itens do mesmo sentido.
+    END GUIDELINES
+END FIELD
+
+FIELD heading TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Tópico do verbete sob o qual a passagem está
+    GUIDELINES
+        Transcreva o tópico como Nave o escreveu (ex: Appearances of).
+        Mantenha a mesma grafia em todos os itens do mesmo tópico.
+        Não repita o nome do verbete nem a referência.
+    END GUIDELINES
+END FIELD
+
+FIELD subheading TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Subtópico abaixo do tópico
+    GUIDELINES
+        Preencha apenas quando Nave desdobrar o tópico (ex: To Abraham sob Appearances of).
+        Transcreva como Nave o escreveu.
+        O subtópico não substitui o tópico: os dois são registrados.
+    END GUIDELINES
+END FIELD
+
+FIELD position TYPE SCALE
+    SCOPE ITEM
+    FORMAT [1..9999]
+    DESCRIPTION Ordem do item dentro do verbete, como na obra
+    GUIDELINES
+        Numere os itens do verbete na ordem em que aparecem, a partir de 1.
+        A ordem é do autor e não deve ser reorganizada.
+        Não reutilize um número no mesmo verbete.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    OPTIONAL title
+    OPTIONAL description
+    OPTIONAL see
+    OPTIONAL see_labels
+    OPTIONAL category
+    OPTIONAL locus
+END ONTOLOGY FIELDS
+
+FIELD title TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Nome do verbete para leitura
+    GUIDELINES
+        Escreva o nome como Nave o imprimiu, com maiúsculas iniciais (ex: Minister, Christian).
+        O identificador do bloco é a forma em maiúsculas; este campo é o que o leitor vê.
+    END GUIDELINES
+END FIELD
+
+FIELD description TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Definição primária do verbete
+    GUIDELINES
+        Defina o verbete de forma concisa, identificando a pessoa, lugar, objeto ou tema bíblico.
+        Comece pela categoria essencial (ex: son of Amram; river of Damascus; the angel of the bottomless pit).
+        Mantenha a definição independente de qualquer passagem específica.
+        Quando houver homônimos, diferencie-os para evitar verbetes com descrições idênticas.
+        Não inclua a lista de passagens nem os subtópicos: estes pertencem aos itens.
+    END GUIDELINES
+END FIELD
+
+FIELD see TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Entries to which Nave sends the reader with "See" or "Also called", separated by commas
+    GUIDELINES
+        Record only cross-references printed by Nave, never associations of the annotator.
+        Use the exact spelling of the target topic in this ontology.
+    END GUIDELINES
+END FIELD
+
+FIELD see_labels TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Wording and place of each SEE, as outline path => TARGET, separated by " | "
+END FIELD
+
+FIELD category TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Reading category of the topic, used only to group and draw it in the dashboard
+    VALUES
+        god:       God, Christ and the Spirit: names, attributes, works
+        salvation: Sin and salvation
+        life:      Christian life and character
+        church:    Church, ministry and worship
+        scripture: Scripture, teaching and speech
+        future:    Death, judgment and things to come
+        evil:      Evil and its works
+        angels:    Angels
+        people:    Persons
+        peoples:   Peoples and groups
+        places:    Places
+        home:      Home, body and daily work
+        rule:      Government, law and war
+        temple:    Temple, offerings and feasts
+        creatures: Animals
+        plants:    Plants
+        nature:    Sky, earth, minerals and seasons
+        objects:   Things, tools, money and measures
+        other:     Other entries
+    END VALUES
+    GUIDELINES
+        Classify by what the topic names, not by doctrine.
+        The category is an aid to the eye; it supports no claim about the text.
+    END GUIDELINES
+END FIELD
+
+FIELD locus TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Heading of systematic theology under which the topic would stand; a comparison made by this project, not by Nave
+    VALUES
+        scripture:      Doctrine of Scripture
+        god:            Doctrine of God
+        creation:       Creation and providence
+        angels:         Angels and demons
+        humanity:       Doctrine of humanity
+        sin:            Doctrine of sin
+        christ:         Person and work of Christ
+        spirit:         The Holy Spirit
+        salvation:      Doctrine of salvation
+        christian_life: Christian life and ethics
+        church:         The Church and its mission
+        last_things:    Last things
+    END VALUES
+    GUIDELINES
+        Assign a locus only when the topic is itself theological; leave persons, places and things without one.
+        A topic receives a single locus, the one its title names first.
+    END GUIDELINES
+END FIELD
+

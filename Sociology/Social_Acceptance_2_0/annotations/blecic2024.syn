@@ -1,0 +1,31 @@
+SOURCE @blecic2024
+    description: The study proposes an engagement method and planning tools to support participation in Renewable Energy Communities, exemplified by the first Solar Energy Community in Cagliari, Italy.
+    epistemic_model: Participatory planning; Energy governance
+    method: Case study
+    technology: Renewable Energy Communities; Solar Energy Community
+    location_type: Not_specified
+    geographic_context: Cagliari
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @blecic2024
+    text: A major problem identified is that traditional governance tools for establishing Renewable Energy Communities (RECs) often prioritize the technical aspect rather than encouraging active stakeholder involvement.
+    zone: Gap
+    chain: regulatory_framework -> CONSTRAINS -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "traditional governance tools ... prioritize the technical aspect rather than encouraging active stakeholder involvement"; reading: governance tools are framed as limiting involvement; insight: technically oriented governance can crowd out the participation that energy communities need.
+END ITEM
+
+ITEM @blecic2024
+    text: We will argue that this method of engagement influences the extent to which parties can or cannot engage in the whole framework of collective management of Energy Communities.
+    zone: Aim
+    chain: community_engagement -> INFLUENCES -> participation
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "this method of engagement influences the extent to which parties can or cannot engage"; reading: the authors' proposed argument, direction unspecified; insight: the design of the engagement method shapes who is included in or excluded from collective energy management.
+END ITEM

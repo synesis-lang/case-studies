@@ -1,0 +1,22 @@
+SOURCE @steinberger2020
+    description: The study presents and tests a serious board game to form and elicit citizen preferences for the spatial siting of a full mix of electricity technologies in Switzerland in 2035.
+    epistemic_model: Energy transition studies; Participatory decision-making
+    method: Serious board game; Case study
+    technology: Not specified
+    location_type: Onshore
+    geographic_context: Zurich
+    stakeholders: Citizens
+    scale: Micro
+    period: 2035
+END SOURCE
+
+ITEM @steinberger2020
+    text: The game proves to help elicit valid preferences of the participants and lead to measurable learning effects about this complex, multi-dimensional topic.
+    zone: Result
+    chain: technology_assessment -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "lead to measurable learning effects"; reading: the game is stated to produce learning; insight: participatory game formats can build knowledge while eliciting preferences on complex siting topics.
+    observation: The game is the intervention; it is mapped here to technology_assessment as the closest existing concept.
+END ITEM

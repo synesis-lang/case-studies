@@ -1,0 +1,57 @@
+SOURCE @sajith2025
+    description: The study identifies the challenges facing offshore wind energy development globally and portrays them in the Indian context.
+    epistemic_model: Energy policy; Techno-economic analysis
+    method: Systematic review; Content analysis
+    technology: Offshore wind energy
+    location_type: Offshore
+    geographic_context: India
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @sajith2025
+    text: Results suggest high levelized cost of energy as the most discussed challenge for the growth of OWE.
+    zone: Result
+    chain: energy_cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "high levelized cost of energy as the most discussed challenge for the growth of OWE"; reading: cost is framed as a challenge limiting growth, so CONSTRAINS; insight: cost is the most frequently cited barrier to offshore wind growth in the reviewed literature.
+END ITEM
+
+ITEM @sajith2025
+    text: Insufficient financial support and policy, initial capital and inadequate technology formed the second, third and fourth most discussed challenges respectively.
+    zone: Result
+    chain: financing -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Insufficient financial support and policy"; reading: insufficiency is coded through the factor's own relation, with the lack in the note; insight: weak financial support is among the main barriers.
+    chain: policy -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Insufficient financial support and policy"; reading: insufficient policy is a challenge to growth; insight: policy gaps are a recurrent barrier.
+    chain: capital -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "initial capital"; reading: initial capital is listed as a challenge; insight: upfront capital needs hinder development.
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "inadequate technology"; reading: inadequate technology is a challenge; insight: technology limits remain a barrier.
+    observation: The sentence refers to challenges for OWE development, the outcome stated in the preceding sentence.
+END ITEM
+
+ITEM @sajith2025
+    text: To reduce the cost of OWE, the distribution companies in India could adopt feed-in tariffs (FiTs) in the early stages of development and make OWE procurement mandatory.
+    zone: Conclusion
+    chain: economic_incentive -> INFLUENCES -> cost
+    status: Hypothetical
+    sign: Negative
+    condition: phase: early stages of development
+    note: evidence: "To reduce the cost of OWE"; reading: feed-in tariffs are proposed as a way to reduce cost, a recommendation and not a tested effect; insight: incentive design is proposed as a way to lower offshore wind costs.
+END ITEM

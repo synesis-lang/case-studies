@@ -1,0 +1,32 @@
+SOURCE @doran2018
+    description: The study examines public perception of different pathways to energy transition, focusing on laypeople's mental representation of pathway components.
+    epistemic_model: Environmental psychology; Cognitive psychology
+    method: Card sorting; Multidimensional scaling; Cluster analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Norway; Germany
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @doran2018
+    text: These results give reason to assume that laypeople from Norway and Germany share a multifaceted understanding of energy transition, yet some differences between samples were present with regard to the substructure of the individual level category.
+    zone: Conclusion
+    chain: multi-faceted_dynamics -> RELATES-TO -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "share a multifaceted understanding of energy transition"; reading: association between laypeople's multifaceted understanding and energy transition, hedged as an assumption from results; insight: public representation of energy transition is structured across individual, societal and technological levels.
+END ITEM
+
+ITEM @doran2018
+    text: Future research can build on the present results to explore the subjective meanings of these structures, possibly identifying barriers to public engagement with energy transition.
+    zone: Gap
+    chain: institutional_barrier -> CONSTRAINS -> public_engagement
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "possibly identifying barriers to public engagement with energy transition"; reading: barriers are a possible future finding, so hypothetical; insight: mental representations may reveal obstacles to engagement, yet these remain unidentified.
+    observation: The barriers are unspecified; the existing concept institutional_barrier is the closest fit.
+END ITEM

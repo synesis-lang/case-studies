@@ -1,0 +1,57 @@
+SOURCE @barney2022
+    description: The study generates future energy system scenarios for the Faroe Islands with EnergyPlan and ranks them with multi-criteria approaches using environmental, social, technical and economic criteria and local stakeholder weights, to include social acceptance in decarbonisation planning.
+    epistemic_model: Not specified
+    method: Modelling; Multi-criteria decision analysis; Stakeholder weighting
+    technology: Offshore technologies
+    location_type: Offshore
+    geographic_context: Faroe Islands
+    studied_population: Local stakeholders; Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @barney2022
+    text: Planning for the decarbonisation of island energy systems is both crucial and fraught with complexities.
+    zone: Background
+END ITEM
+
+ITEM @barney2022
+    text: The process to develop and evaluate these plans needs to encompass not only technical and economic specifics but each plan???s impacts on the environment and local inhabitants must also be considered.
+    zone: Background
+END ITEM
+
+ITEM @barney2022
+    text: In this paper a series of potential future energy systems are generated with the EnergyPlan software for the Faroe Islands before these systems are assessed using a set of criteria covering their environmental, social, technical and economic aspects.
+    zone: Method
+END ITEM
+
+ITEM @barney2022
+    text: These criteria are used by two multi-criteria approaches, along with actual weights obtained from local stakeholders, to rank the energy systems.
+    zone: Method
+END ITEM
+
+ITEM @barney2022
+    text: It is found that there is a clear shift in rankings towards systems employing offshore technologies due to the inclusion of social criteria specifically fitted to the Islands??? resident???s preferences.
+    zone: Result
+    chain: social_criteria -> INFLUENCES -> offshore_technology_ranking
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "clear shift in rankings towards systems employing offshore technologies due to the inclusion of social criteria"; reading: inclusion of social criteria raised rankings of offshore systems, positive direction.
+END ITEM
+
+ITEM @barney2022
+    text: This shift, however, was not sufficient for these offshore scenarios to outperform other scenarios that performed well on the other criteria.
+    zone: Result
+    observation: Limits the previous finding: the ranking shift did not make offshore scenarios top-ranked; no separate relation is coded.
+END ITEM
+
+ITEM @barney2022
+    text: These findings indicate there is likely value in terms of local acceptance for transition planning on the Islands in adjusting to include greater quantities of offshore technologies in future energy strategies.
+    zone: Conclusion
+    chain: offshore_technology_inclusion -> INFLUENCES -> local_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "there is likely value in terms of local acceptance"; reading: hedged implication (likely) that including more offshore technologies would benefit local acceptance.
+END ITEM

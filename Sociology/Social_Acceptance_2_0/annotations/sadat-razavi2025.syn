@@ -1,0 +1,43 @@
+SOURCE @sadat-razavi2025
+    description: Examines public discourse and perceptions of hydrogen imports to Germany through the energy justice framework and the Sustainable Development Goals, using media analysis and a representative survey.
+    epistemic_model: Energy justice; Sustainable Development Goals framework
+    method: Content analysis; Survey
+    technology: Hydrogen imports; Power-to-X
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: General public; Media
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @sadat-razavi2025
+    text: Public perception and acceptance of a changing energy landscape are crucial for enabling a hydrogen economy in Germany.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for enabling a hydrogen economy"; reading: acceptance is stated as a prerequisite, so ENABLES; insight: hydrogen economy development is framed as dependent on public acceptance.
+    observation: Deployment stands for the hydrogen economy.
+END ITEM
+
+ITEM @sadat-razavi2025
+    text: Yet, there is still a high degree of uncertainty in the assessment, expressed by a high number of ``don't know'' answers within the survey.
+    zone: Result
+    chain: uncertainty -> RELATES-TO -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: Power-to-X survey assessment
+    note: evidence: "high degree of uncertainty in the assessment"; reading: uncertainty is expressed in public assessment, with no direction of effect; insight: public views on hydrogen imports remain unformed despite support for renewables.
+END ITEM
+
+ITEM @sadat-razavi2025
+    text: The study highlights the need for stronger science communication and dialogue on hydrogen import strategies.
+    zone: Conclusion
+    chain: communication -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "need for stronger science communication and dialogue"; reading: a recommendation, so Hypothetical; insight: communication is positioned as needed to address public uncertainty about hydrogen imports.
+    observation: Acceptance is implied, not named, in the sentence; the link follows the uncertainty finding.
+END ITEM

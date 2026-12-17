@@ -1,0 +1,33 @@
+SOURCE @lee2023a
+    description: The study contributes a collaborative, energy-justice-based research methodology with Tribal members and empirical evidence on Tribal community preferences and perceived barriers to a renewable energy transition.
+    epistemic_model: Energy justice; Social acceptance of energy systems
+    method: Survey; Collaborative research
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Tribal members
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @lee2023a
+    text: The first contribution is methodological, recognizing more effective and inclusive forms of engagement begin with building reciprocal relationships and collaborative research partnerships operationalizing the tenets of energy justice.
+    zone: Aim
+    chain: energy_justice -> ENABLES -> community_engagement
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "engagement begin with building reciprocal relationships and collaborative research partnerships operationalizing the tenets of energy justice"; reading: relationships and partnerships grounded in energy justice are framed as the starting point of inclusive engagement; insight: inclusive engagement is presented as dependent on justice-based, reciprocal partnerships.
+    observation: Energy_justice stands for the justice-based partnership practice that the sentence presents as the basis of engagement.
+END ITEM
+
+ITEM @lee2023a
+    text: This study reinforces the need for SA research to move beyond asking what technologies receive public support and where those technologies should be sited to consider how access and transparency in planning processes, collaboration, engagement, development, ownership, and ben-efits are organized and can be radically reconfigured to enable the just transition to a decarbonized energy system.
+    zone: Conclusion
+    chain: participation -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "radically reconfigured to enable the just transition"; reading: reorganized access, transparency, ownership and benefits are presented as needed for a just transition; insight: the organization of planning processes matters for a just transition, beyond technology support and siting.
+    observation: Participation stands for access, transparency, collaboration, engagement and ownership in planning.
+END ITEM

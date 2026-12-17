@@ -1,0 +1,99 @@
+SOURCE @baur2023
+    description: The study examines how the visual impact (location and design) of large stationary battery storage affects its social acceptability.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Stationary battery storage
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @baur2023
+    text: Large stationary battery storage (BS) has experienced rapid growth, but only few studies have examined the social acceptability of these.
+    zone: Gap
+END ITEM
+
+ITEM @baur2023
+    text: An online survey is conducted by examining the visual impact (location and design) of BS on acceptability.
+    zone: Method
+    chain: visual_impact -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "examining the visual impact (location and design) of BS on acceptability"; reading: the survey examines whether visual impact affects acceptability, with no answer proposed at this point.
+END ITEM
+
+ITEM @baur2023
+    text: Analyses indicate that BS is more readily accepted in industrial and rural areas compared to residential areas or the participants' immediate neighborhoods.
+    zone: Result
+    chain: industrial_location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: industrial areas, compared to residential areas and immediate neighborhoods
+    note: evidence: "more readily accepted in industrial and rural areas compared to residential areas"; reading: industrial siting is associated with higher acceptance than residential siting.
+    chain: rural_location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: rural areas, compared to residential areas and immediate neighborhoods
+    note: evidence: "more readily accepted in industrial and rural areas compared to residential areas"; reading: rural siting is associated with higher acceptance than residential siting.
+END ITEM
+
+ITEM @baur2023
+    text: Adapting the design of BS to its surroundings can help to increase acceptability in residential areas, whereas battery storage design does not significantly influence acceptability in locations further away from homes.
+    zone: Result
+    chain: design_adaptation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: residential areas
+    note: evidence: "Adapting the design of BS to its surroundings can help to increase acceptability in residential areas"; reading: design adaptation raises acceptance near homes; wording is hedged with 'can help'.
+    chain: design_adaptation -> INFLUENCES -> acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: locations further away from homes
+    note: evidence: "does not significantly influence acceptability in locations further away from homes"; reading: non-significance, so recorded as inconclusive rather than proof of absence.
+END ITEM
+
+ITEM @baur2023
+    text: Finally, findings concerning public support for diverse mitigation measures with regard to the siting of BS in residential areas show that environmental mitigation measures are most supported.
+    zone: Result
+    observation: Describes relative support for mitigation measures, which are not ontology concepts, so no chain is coded.
+END ITEM
+
+ITEM @baur2023
+    text: The findings support the notion that the location and design of BS affect technology acceptability.
+    zone: Conclusion
+    chain: location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the location and design of BS affect technology acceptability"; reading: the authors state that location affects acceptability, with no direction given in this sentence.
+    chain: design -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the location and design of BS affect technology acceptability"; reading: the authors state that design affects acceptability, with no direction given in this sentence.
+END ITEM
+
+ITEM @baur2023
+    text: When possible, BS should be built away from residential areas, for which acceptability is rather low.
+    zone: Conclusion
+    observation: Practical siting recommendation; a prescription rather than a coded relation.
+END ITEM
+
+ITEM @baur2023
+    text: On the other hand, especially industrial areas emerge as a promising location for siting battery storage, with acceptability being very high.
+    zone: Conclusion
+    chain: industrial_location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: industrial areas
+    note: evidence: "industrial areas emerge as a promising location ... with acceptability being very high"; reading: industrial siting is linked to very high acceptance.
+END ITEM
+
+ITEM @baur2023
+    text: If BS is built close to or in residential areas, attention should be paid to minimizing visual intrusion by adapting the exterior of the infrastructure toward its surroundings.
+    zone: Conclusion
+    observation: Design recommendation; the recommendation alone does not establish efficacy, so no chain is coded.
+END ITEM

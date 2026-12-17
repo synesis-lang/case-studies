@@ -1,0 +1,21 @@
+SOURCE @vallejos-romero2023
+    description: Review of social science research on green hydrogen, identifying main research lines, problems and challenges related to its role in energy transitions and climate change.
+    epistemic_model: Social sciences of energy; Socio-technical transitions
+    method: Literature review
+    technology: Green hydrogen
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: 1997-2022
+END SOURCE
+
+ITEM @vallejos-romero2023
+    text: Finally, the lack of familiarity with this technology in many cases constitutes a limitation when evaluating its acceptance.
+    zone: Conclusion
+    chain: technology_knowledge -> CONSTRAINS -> acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the lack of familiarity with this technology in many cases constitutes a limitation when evaluating its acceptance"; reading: lack of knowledge coded under technology_knowledge with the deficit noted; insight: low familiarity hampers the assessment of acceptance of green hydrogen.
+END ITEM

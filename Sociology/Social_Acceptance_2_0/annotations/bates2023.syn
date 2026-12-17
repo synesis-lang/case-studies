@@ -1,0 +1,38 @@
+SOURCE @bates2023
+    description: The study investigates the adoption of direct air carbon capture and storage (DACCS) in Iceland and the potential for its diffusion into other contexts as a global decarbonization solution.
+    epistemic_model: Socio-technical transitions; Innovation diffusion theory
+    method: Interviews; Thematic analysis
+    technology: Direct air carbon capture and storage (DACCS)
+    location_type: Not_specified
+    geographic_context: Iceland
+    stakeholders: Experts
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bates2023
+    text: We also find that experts clearly articulate the necessary conditions for the diffusion of DACCS more broadly, including explicit regulatory measures as guardrails against a ``license to pollute'' as well as bilateral governance structures that include financial investment.
+    zone: Result
+    chain: regulation -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessary conditions for the diffusion of DACCS more broadly, including explicit regulatory measures"; reading: regulation is described as a necessary condition, so ENABLES; insight: regulatory guardrails are seen as prerequisites for scaling DACCS, tied to concern about a license to pollute.
+    chain: investment -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: bilateral governance structures
+    note: evidence: "bilateral governance structures that include financial investment"; reading: financial investment within governance is named as a necessary condition for diffusion; insight: scaling depends on cross-border governance coupled with finance.
+    observation: Diffusion of DACCS is mapped to the existing concept deployment.
+END ITEM
+
+ITEM @bates2023
+    text: Finally, we find that the importance of public acceptance of the technology was noted among all expert groups.
+    zone: Result
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of public acceptance of the technology was noted among all expert groups"; reading: the importance is implied as a prerequisite for diffusion, though the excerpt does not name deployment explicitly; insight: experts across groups see public acceptance as important for DACCS scaling.
+    observation: The excerpt does not name the outcome explicitly; the link to deployment is inferred from the study's focus on diffusion.
+END ITEM

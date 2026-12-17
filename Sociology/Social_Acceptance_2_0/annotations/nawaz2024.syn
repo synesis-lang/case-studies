@@ -1,0 +1,32 @@
+SOURCE @nawaz2024
+    description: Reflects on social implications, justice and public values in early-stage research on offshore direct air carbon capture and storage (DACCS) to make carbon removal more just and aligned with societal priorities.
+    epistemic_model: Energy justice; Just transitions
+    method: Not specified
+    technology: Offshore direct air carbon capture and storage
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @nawaz2024
+    text: We argue that (1) carbon removal's links and associations with extractive industries must be anticipated and that issues of distrust and operational oversight be addressed;
+    zone: Conclusion
+    chain: fossil_fuel_association -> INFLUENCES -> trust
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "links and associations with extractive industries must be anticipated and that issues of distrust"; reading: association with extractive industries implied to generate distrust; argued, so Hypothetical; insight: industry associations may undermine trust in carbon removal.
+    observation: Concept fossil_fuel_association stands for links with extractive industries.
+END ITEM
+
+ITEM @nawaz2024
+    text: (5) discussions of a just transition for carbon removal must go beyond attention to employment to address questions of infrastructure ownership, monitoring and governance.
+    zone: Conclusion
+    chain: property_ownership -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: just transition for carbon removal
+    note: evidence: "must go beyond attention to employment to address questions of infrastructure ownership"; reading: prescriptive requirement; insight: a just transition requires addressing ownership and governance, not just jobs.
+END ITEM

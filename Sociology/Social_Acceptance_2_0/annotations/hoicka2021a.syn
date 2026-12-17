@@ -1,0 +1,47 @@
+SOURCE @hoicka2021a
+    description: The paper discusses the benefits and challenges of Renewable Energy Communities under the EU Renewable Energy Directive (RED II) and provides policy advice for their effective transposition and implementation.
+    epistemic_model: Energy justice; Socio-technical transitions
+    method: Not specified
+    technology: Renewable energy communities
+    location_type: Not_specified
+    geographic_context: European Union
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @hoicka2021a
+    text: RECs are majority owned by local members or shareholders who are authorized to share energy within the community, offering the potential to unlock private investment and financing for renewable energy sources and provide social benefits.
+    zone: Background
+    chain: property_ownership -> ENABLES -> investment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "offering the potential to unlock private investment and financing"; reading: potential effect, hence hypothetical; insight: local ownership is framed as a route to mobilising private capital for renewables.
+END ITEM
+
+ITEM @hoicka2021a
+    text: However, successful implementation and a just energy transition requires the coupling of technological solutions with more open decision making, based on sound analysis, knowledge of engineering, spatial planning, and social science.
+    zone: Conclusion
+    chain: participation -> ENABLES -> energy_justice
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: technological solutions
+    note: evidence: "requires the coupling of technological solutions with more open decision making"; reading: stated as a requirement, so hypothetical and ENABLES; insight: a just transition depends on open decision making alongside technology.
+    observation: Open decision making is mapped to participation.
+END ITEM
+
+ITEM @hoicka2021a
+    text: We argue that financing and ownership models that address renewable energy complementarity, spatial organization of resource potential, demographics, pushback from incumbents, and inclusion of traditionally marginalized groups, are common issues across all Member States that are crucial for the transposition of RED II and a just energy transition.
+    zone: Conclusion
+    chain: financing -> ENABLES -> energy_justice
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for the transposition of RED II and a just energy transition"; reading: authors' argument that these models are necessary; insight: financing and ownership design is a prerequisite for a just transition.
+    chain: property_ownership -> ENABLES -> energy_justice
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for the transposition of RED II and a just energy transition"; reading: authors' argument that these models are necessary; insight: financing and ownership design is a prerequisite for a just transition.
+END ITEM

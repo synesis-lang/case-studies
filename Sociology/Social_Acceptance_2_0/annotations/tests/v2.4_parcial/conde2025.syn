@@ -1,0 +1,63 @@
+SOURCE @conde2025
+    description: This literature review examines the role of Social Representations Theory in understanding societal perspectives on energy transition and how it has been applied to energy policies and projects.
+    epistemic_model: Social Representations Theory
+    method: Literature review; Content analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @conde2025
+    text: Energy transition depends not only on technological and economic changes but is also deeply embedded in the complex social and cultural factors that shape it.
+    zone: Background
+END ITEM
+
+ITEM @conde2025
+    text: However, existing reviews on energy perceptions often focus on psychological, economic, or policy-driven approaches, overlooking the symbolic and discursive dimensions shaping public understanding and engagement.
+    zone: Gap
+END ITEM
+
+ITEM @conde2025
+    text: To address this gap, this literature review examines the role of Social Representations Theory (SRT) in understanding societal perspectives on energy transition.
+    zone: Aim
+END ITEM
+
+ITEM @conde2025
+    text: Using content analysis, we synthesize and critically assess how SRT has been applied to examine the shared values, beliefs, and experiences that influence societal responses to energy policies and projects.
+    zone: Method
+    chain: values -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: experiences
+    note: evidence: "shared values, beliefs, and experiences that influence societal responses to energy policies and projects"; reading: the sentence describes the objects of the SRT-based studies reviewed; societal responses is mapped to acceptance as the closest ontology concept, direction unspecified; no mechanism stated.
+    chain: beliefs -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: experiences
+    note: evidence: "shared values, beliefs, and experiences that influence societal responses to energy policies and projects"; reading: the sentence describes the objects of the SRT-based studies reviewed; societal responses is mapped to acceptance as the closest ontology concept, direction unspecified; no mechanism stated.
+    observation: Societal responses is represented by the acceptance concept as the nearest project concept; the sentence mainly describes the review procedure.
+END ITEM
+
+ITEM @conde2025
+    text: Our findings highlight the theory's potential to uncover how different groups construct and negotiate meanings around energy transition.
+    zone: Result
+END ITEM
+
+ITEM @conde2025
+    text: While SRT-based studies emphasize the importance of social acceptance, we identify a key limitation: an overemphasis on community acceptance of renewable energy without sufficiently questioning the broader socio-economic paradigms driving the energy transition.
+    zone: Result
+    observation: The finding is a limitation of the reviewed literature (overemphasis on community acceptance), which is a critique of research focus rather than a relation between concepts.
+END ITEM
+
+ITEM @conde2025
+    text: This review underscores the need for a holistic approach that integrates social, cultural, and political dimensions to address the complexities of energy transition, moving beyond a technological substitution perspective.
+    zone: Conclusion
+END ITEM
+
+ITEM @conde2025
+    text: By positioning SRT as a valuable framework for understanding the social aspects of energy transition, this study contributes to advancing interdisciplinary discussions and calls for further research incorporating diverse geographic and socio-political contexts.
+    zone: Conclusion
+END ITEM

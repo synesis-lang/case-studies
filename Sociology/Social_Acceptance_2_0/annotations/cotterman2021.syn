@@ -1,0 +1,46 @@
+SOURCE @cotterman2021
+    description: The study integrates social acceptance of nuclear power into an energy systems model to show how sociotechnical constraints alter deep decarbonization pathways and the optimal generation mix.
+    epistemic_model: Energy systems modelling; Risk perception research
+    method: Modelling; Scenario analysis
+    technology: Nuclear power
+    location_type: Onshore
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cotterman2021
+    text: Most often, these pathways minimize system costs or greenhouse gas emissions; with few exceptions, they ignore the constraints imposed by political, social, and economic factors that slow transition processes, making them prone to producing implausible decarbonization pathways.
+    zone: Gap
+    chain: social_criteria -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "constraints imposed by political, social, and economic factors that slow transition processes"; reading: factors slow transition, so CONSTRAINS; insight: models ignoring social constraints yield implausible pathways, leaving a gap in representing acceptance.
+END ITEM
+
+ITEM @cotterman2021
+    text: If risk tolerance concerns constrain nuclear deployment to socially acceptable levels, deep decarbonization scenarios are up to 11% more expensive than the reference scenario and require low-carbon options to be available and replace the reduced nuclear share.
+    zone: Result
+    chain: risk_perception -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: scenario where nuclear deployment is limited to socially acceptable levels
+    note: evidence: "risk tolerance concerns constrain nuclear deployment"; reading: scenario result from modelling; insight: acceptance limits on nuclear raise decarbonization costs and make other low-carbon options necessary.
+    chain: deployment -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: nuclear deployment constrained
+    note: evidence: "up to 11% more expensive than the reference scenario"; reading: constrained nuclear deployment raises system cost; insight: social acceptance limits carry an economic price.
+END ITEM
+
+ITEM @cotterman2021
+    text: Results from this novel framework improve our representation of the effect of social acceptance on the adoption and diffusion of energy technologies.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "effect of social acceptance on the adoption and diffusion of energy technologies"; reading: the framework represents this effect, direction unspecified; insight: acceptance should be modelled as an endogenous determinant of technology diffusion.
+END ITEM

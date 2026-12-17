@@ -1,0 +1,42 @@
+SOURCE @buchmayr2021
+    description: Compares public attitudes towards four renewable energy technologies in Flanders and investigates how local experiences of energy facilities affect overall technology evaluation.
+    epistemic_model: Environmental psychology; Social acceptance of renewable energy
+    method: Survey; Regression analysis
+    technology: Onshore wind; Offshore wind; Waste-to-energy; Biomass power
+    location_type: Mixed
+    geographic_context: Flanders
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @buchmayr2021
+    text: The effect of such local experiences on the overall evaluation of energy technologies was investigated using ordinal regression models.
+    zone: Aim
+    chain: occupant_behaviour -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "effect of such local experiences on the overall evaluation of energy technologies"; reading: effect of local experiences on technology evaluation examined, no answer given; insight: local experience is treated as a possible driver of technology attitudes.
+    observation: Concept occupant_behaviour is used as the closest existing concept for local personal experiences; no better match exists.
+END ITEM
+
+ITEM @buchmayr2021
+    text: In all investigated energy neighborhoods, the personal relationship of the participants to the landscape was a significant predictor of technology attitude.
+    zone: Result
+    chain: place_attachment -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "personal relationship of the participants to the landscape was a significant predictor of technology attitude"; reading: predictive wording, direction not given; insight: attachment to landscape consistently predicts technology attitudes across all four facility types.
+END ITEM
+
+ITEM @buchmayr2021
+    text: This points to the importance of investigating place attachment rather than pure visibility to understand the acceptability of land use for energy provision.
+    zone: Conclusion
+    chain: place_attachment -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "importance of investigating place attachment rather than pure visibility"; reading: author interpretation that place attachment matters for acceptability; insight: place attachment explains acceptability better than visibility alone.
+END ITEM

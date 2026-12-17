@@ -1,0 +1,57 @@
+SOURCE @shen2024
+    description: The study investigates institutional gaps and the dynamics of local resistance that hinder implementation of Taiwan's national renewable energy policy targets for solar farms, through a multi-level governance lens.
+    epistemic_model: Multi-level governance; Energy governance
+    method: Case study
+    technology: Ground-mounted solar power
+    location_type: Onshore
+    geographic_context: Taiwan
+    stakeholders: Local governments; Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @shen2024
+    text: Meanwhile, there has been limited analysis of the institutional gaps that lead to local resistance and the dynamic effects of institutional factors on renewable energy implementation at the local level.
+    zone: Gap
+    chain: institutional_barrier -> INFLUENCES -> conflict
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "institutional gaps that lead to local resistance"; reading: the gap is the lack of analysis of this relation, so it is coded as investigated; insight: institutional shortcomings are an under-studied source of local resistance.
+    observation: Conflict is used as the concept for local resistance.
+END ITEM
+
+ITEM @shen2024
+    text: Compounded together, these six institutional gaps lead to the buildup of negative experiences interacting with the government and the renewable energy industry and feelings of worry, panic, distrust, and injustice among the local populace.
+    zone: Result
+    chain: institutional_barrier -> INFLUENCES -> trust
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "institutional gaps lead to ... distrust"; reading: causal wording, so INFLUENCES with a negative sign; insight: institutional gaps compound into distrust and perceived injustice.
+    chain: institutional_barrier -> INFLUENCES -> equity_perception
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "feelings of ... injustice"; reading: gaps produce perceived injustice; insight: injustice perceptions come from institutional design, not just from projects.
+END ITEM
+
+ITEM @shen2024
+    text: These ultimately trigger resistance attitudes and the adoption of protest actions, hindering solar farm developments from reaching national policy targets.
+    zone: Result
+    chain: conflict -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "hindering solar farm developments from reaching national policy targets"; reading: resistance blocks deployment; insight: local resistance stemming from institutional gaps limits attainment of national targets.
+END ITEM
+
+ITEM @shen2024
+    text: This study highlights the critical role of multi-level governance in facilitating the energy transition, emphasizing that the successful development of renewable energy requires a robust institutional framework.
+    zone: Conclusion
+    chain: policy_framework -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires a robust institutional framework"; reading: the framework is stated as a prerequisite; insight: successful renewable deployment depends on robust institutions.
+END ITEM

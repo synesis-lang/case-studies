@@ -1,0 +1,22 @@
+SOURCE @suarez-paba2022
+    description: The study proposes Natech RateME, an area-wide risk management and rating system framework to evaluate and certify industrial facilities' preparedness for natural hazard-triggered technological accidents (Natech).
+    epistemic_model: Risk governance; Resilience engineering
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @suarez-paba2022
+    text: By evaluating their safety performance, their engagement to develop cooperation mechanisms with local authorities and neighboring communities, and their commitment to disclose risk information, among other aspects, the framework, and the rating system, seek to contribute to overall territorial resilience.
+    zone: Aim
+    chain: stakeholder_assurance -> INFLUENCES -> viability
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "seek to contribute to overall territorial resilience"; reading: weak fit, the framework is expected to contribute to resilience; insight: rating of facility engagement and disclosure is expected to support territorial resilience.
+    observation: Concepts are loose approximations of the excerpt; territorial resilience has no exact existing concept.
+END ITEM

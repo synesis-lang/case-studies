@@ -1,0 +1,43 @@
+SOURCE @schoenauer2022
+    description: The study analyses the gap between general acceptance of hydrogen technology and acceptance of large-scale hydrogen infrastructure implementation, focusing on new pipeline infrastructure.
+    epistemic_model: Social acceptance of energy technologies; Environmental psychology
+    method: Survey; Regression analysis
+    technology: Hydrogen infrastructure; Hydrogen pipelines
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schoenauer2022
+    text: Yet, for the implementation of hydrogen technologies on a large scale it is necessary to consider social acceptance.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "it is necessary to consider social acceptance"; reading: necessity wording gives ENABLES; insight: large-scale hydrogen deployment is framed as dependent on social acceptance.
+END ITEM
+
+ITEM @schoenauer2022
+    text: However, the high level of acceptance is decreasing when it comes to infrastructure implementation in the own neighbourhood.
+    zone: Result
+    chain: site_location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: infrastructure implementation in own neighbourhood
+    note: evidence: "acceptance is decreasing when it comes to infrastructure implementation in the own neighbourhood"; reading: acceptance drops when the siting is local; insight: general support for hydrogen does not carry over to local infrastructure siting.
+    observation: Site_location stands for infrastructure implementation in the own neighbourhood.
+END ITEM
+
+ITEM @schoenauer2022
+    text: The results show that sociodemographic factors, especially the variable age, as well as project-related factors, especially trust in stakeholders, have a high explanatory power.
+    zone: Result
+    chain: trust -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "trust in stakeholders, have a high explanatory power"; reading: explanatory power implies an association with acceptance of pipeline infrastructure, direction not stated; insight: trust in stakeholders is a key project-related factor in acceptance of hydrogen infrastructure.
+    observation: The explained outcome is implied to be acceptance of pipeline infrastructure.
+END ITEM

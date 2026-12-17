@@ -1,0 +1,61 @@
+SOURCE @asayama2017
+    description: Examines how narratives or imaginaries of carbon capture and storage (CCS) technology were constructed in four major Japanese newspapers.
+    epistemic_model: Not specified
+    method: Discourse analysis
+    technology: Carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Japan
+    studied_population: Not specified
+    scale: Meso
+    period: 2006-2013
+END SOURCE
+
+ITEM @asayama2017
+    text: Great expectations have been expressed for carbon capture and storage (CCS) as a key climate change mitigation option, primarily because CCS possesses the political capital to reconcile continued use of fossil fuels with greenhouse gas emissions reduction.
+    zone: Background
+END ITEM
+
+ITEM @asayama2017
+    text: However, technological innovation of CCS has recently stagnated, and therefore, CCS still exists largely as a technological imaginary, is shaped more by narrative than by physical reality.
+    zone: Gap
+END ITEM
+
+ITEM @asayama2017
+    text: This study examines how narratives or imaginaries of CCS technology were constructed in four major Japanese newspapers from 2006 to 2013.
+    zone: Aim
+END ITEM
+
+ITEM @asayama2017
+    text: Based on a discourse analytic approach, we identify three dominant storylines of CCS: (1) the promise of large CO2 storage capacity; (2) the compatibility with the fossil energy regime; and (3) the forefront of high-tech innovation.
+    zone: Result
+END ITEM
+
+ITEM @asayama2017
+    text: The results show that all three storylines are strongly in favor of CCS, inflating blind optimism in the technical prospects of CCS while ignoring the many risks and uncertainties around it.
+    zone: Result
+    chain: media_narrative -> INFLUENCES -> optimism
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "inflating blind optimism in the technical prospects of CCS"; reading: the pro-CCS storylines are said to inflate optimism, an asserted positive effect on optimism.
+END ITEM
+
+ITEM @asayama2017
+    text: Given the complexities of CCS as a socio-technical system, however, the role of media narratives is to enhance broader social learning about CCS.
+    zone: Conclusion
+    chain: media_narrative -> ENABLES -> social_learning
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the role of media narratives is to enhance broader social learning"; reading: a normative role claimed for media narratives, facilitation rather than prerequisite, not tested.
+END ITEM
+
+ITEM @asayama2017
+    text: The paper argues that more plural, balanced, and critical narratives are required to sustain a sound balance between uncertainty and optimism over CCS.
+    zone: Conclusion
+    chain: balanced_narrative -> ENABLES -> balance_between_uncertainty_and_optimism
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "more plural, balanced, and critical narratives are required to sustain a sound balance"; reading: narratives are argued as a prerequisite, a prescription not tested.
+END ITEM

@@ -1,0 +1,211 @@
+TEMPLATE thompson_bible
+# version: "1.0"
+# author: "Thompson Chain Reference Bible"
+
+# ============================================
+# SOURCE FIELDS
+# ============================================
+
+SOURCE FIELDS
+    OPTIONAL reference
+END SOURCE FIELDS
+
+FIELD reference TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Translation or edition of the Bible
+    GUIDELINES
+        Identify the translation or edition from which the verses are drawn.
+        Use a short, stable label that names the work (e.g. Thompson Chain Reference Bible).
+        Keep the same spelling across every reference to the same source.
+        Do not include page numbers, volumes, or other location details here.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# ITEM FIELDS
+# ============================================
+
+ITEM FIELDS
+    REQUIRED passage
+    OPTIONAL text
+    OPTIONAL topic
+    OPTIONAL part
+    OPTIONAL section
+    OPTIONAL heading
+    OPTIONAL position
+END ITEM FIELDS
+
+FIELD passage TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Biblical reference in USX format (e.g. Pro 12:23)
+    GUIDELINES
+        Record the verse reference in USX format: book abbreviation, chapter, and verse.
+        Use the three-letter USX book code (e.g. Gen, Pro, Mat, Rev).
+        Mark verse ranges with a hyphen (e.g. Gen 1:1-25) and single verses without one.
+        Keep one space between the book code and the chapter number.
+        Do not include the translation name or the verse text in this field.
+    END GUIDELINES
+END FIELD
+
+FIELD text TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Verse text from the translation
+    GUIDELINES
+        Quote the verse text literally and completely as it appears in the chosen translation.
+        Preserve the original wording, punctuation, and spelling of the source.
+        Include only the text of the verse named in the passage field, with no added commentary.
+        Keep the quotation consistent with the edition declared in the source reference.
+        Leave the field empty when the corpus indexes references only, without verse text.
+    END GUIDELINES
+END FIELD
+
+FIELD topic TYPE CODE
+    SCOPE ITEM
+    DESCRIPTION Thompson chain topic(s) associated with the verse
+    GUIDELINES
+        Assign every chain topic that the verse genuinely belongs to.
+        Use uppercase spelling with underscores for spaces (e.g. HEAVENS_THE_NATURAL).
+        List multiple topics on one line, separated by a comma and a space (e.g. CREATOR, EARTH).
+        Prefer topics already present in the ontology and reuse their exact spelling.
+        Create a new topic only when the theme is distinct and has no ontology equivalent.
+        Every topic applied must have a corresponding ONTOLOGY block.
+    END GUIDELINES
+END FIELD
+
+# Place of the reference inside the chain, as printed by Thompson
+
+FIELD part TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Lettered part of the topic in which the reference stands (e.g. A FAITH)
+    GUIDELINES
+        Copy the letter and the title of the part, without parentheses.
+        Paired topics (FAITH-UNBELIEF) use the parts to tell one side from the other.
+        Omit the field when the topic has no lettered parts.
+    END GUIDELINES
+END FIELD
+
+FIELD section TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Numbered section inside the part or topic (e.g. 2 Faith Enjoined, Reasons for)
+    GUIDELINES
+        Copy the number and the title of the section, without parentheses.
+        Omit the field when the reference stands outside any numbered section.
+    END GUIDELINES
+END FIELD
+
+FIELD heading TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Heading printed immediately above the reference (e.g. A Defensive Weapon)
+    GUIDELINES
+        Copy Thompson's heading; it states why the verse belongs to the chain.
+        Do not write a heading where Thompson printed none.
+    END GUIDELINES
+END FIELD
+
+FIELD position TYPE SCALE
+    SCOPE ITEM
+    FORMAT [1..9999]
+    DESCRIPTION Position of the reference in the chain, counted from the beginning of the topic
+    GUIDELINES
+        Count every reference of the topic in printed order, starting at 1.
+        The order is Thompson's: following it is walking the chain.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# ONTOLOGY FIELDS
+# ============================================
+
+ONTOLOGY FIELDS
+    OPTIONAL description
+    OPTIONAL see
+    OPTIONAL see_labels
+    OPTIONAL category
+    OPTIONAL locus
+    OPTIONAL icon
+END ONTOLOGY FIELDS
+
+FIELD see TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Topics to which Thompson sends the reader with "SEE", separated by commas
+    GUIDELINES
+        Record only cross-references printed by Thompson, never associations of the annotator.
+        Use the exact spelling of the target topic in this ontology.
+    END GUIDELINES
+END FIELD
+
+FIELD see_labels TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Wording and place of each SEE, as wording [part.section] > TARGET, separated by " | "
+END FIELD
+
+# Reading layers: they are not Thompson's and change no reference and no SEE
+
+FIELD category TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Reading category of the topic, used only to group and draw it in the dashboard
+    VALUES
+        god:       God, Christ and the Spirit: names, attributes, works
+        salvation: Sin and salvation
+        life:      Christian life and character
+        church:    Church, ministry and worship
+        scripture: Scripture, teaching and speech
+        future:    Death, judgment and things to come
+        evil:      Evil and its works
+        angels:    Angels
+        people:    Persons
+        peoples:   Peoples and groups
+        places:    Places
+        home:      Home, body and daily work
+        rule:      Government, law and war
+        temple:    Temple, offerings and feasts
+        creatures: Animals
+        plants:    Plants
+        nature:    Sky, earth, minerals and seasons
+        objects:   Things, tools, money and measures
+    END VALUES
+    GUIDELINES
+        Classify by what the topic names, not by doctrine.
+        The category is an aid to the eye; it supports no claim about the text.
+    END GUIDELINES
+END FIELD
+
+FIELD locus TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Heading of systematic theology under which the topic would stand; a comparison made by this project, not by Thompson
+    VALUES
+        scripture:      Doctrine of Scripture
+        god:            Doctrine of God
+        creation:       Creation and providence
+        angels:         Angels and demons
+        humanity:       Doctrine of humanity
+        sin:            Doctrine of sin
+        christ:         Person and work of Christ
+        spirit:         The Holy Spirit
+        salvation:      Doctrine of salvation
+        christian_life: Christian life and ethics
+        church:         The Church and its mission
+        last_things:    Last things
+    END VALUES
+    GUIDELINES
+        Assign a locus only when the topic is itself theological; leave persons, places and things without one.
+        A topic receives a single locus, the one its title names first.
+    END GUIDELINES
+END FIELD
+
+FIELD icon TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Drawing (web/icons/<name>.svg) that replaces, for this topic, the drawing of its category
+END FIELD
+
+FIELD description TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Entry description when available
+    GUIDELINES
+        Define the topic concisely, identifying the biblical person, place, object, or theme.
+        Lead with the essential category (e.g. son of Amram, the first high priest).
+        Keep the definition independent of any single verse or chain.
+        When homonyms exist, distinguish them to avoid topics with identical descriptions.
+        Leave the field empty only when no reliable definition is available for the topic.
+    END GUIDELINES
+END FIELD

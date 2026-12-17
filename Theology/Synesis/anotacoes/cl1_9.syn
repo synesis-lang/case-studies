@@ -1,0 +1,50 @@
+SOURCE @cl1_9
+END SOURCE
+
+ITEM @cl1_9
+    verso: Cl 1.9
+    forma_gr: συνεσει
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: em toda sapiência e inteligência
+    trecho_gr: εν παση σοφια και συνεσει
+    evidencia: sapiência (σοφια) e inteligência (συνεσει) coordenadas por και, sob o mesmo εν παση
+    chain: synesis -> ASSOCIA_SE_A -> sophia
+END ITEM
+
+ITEM @cl1_9
+    verso: Cl 1.9
+    forma_gr: συνεσει
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: inteligência espiritual
+    trecho_gr: συνεσει πνευματικη
+    evidencia: espiritual (πνευματικη) qualifica inteligência (συνεσει) por concordância de caso dativo
+    chain: pneumatikos -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @cl1_9
+    verso: Cl 1.9
+    forma_gr: συνεσει
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: o conhecimento de sua vontade, em toda sapiência e inteligência
+    trecho_gr: την επιγνωσιν του θεληματος αυτου εν παση σοφια και συνεσει
+    evidencia: o conhecimento (την επιγνωσιν) é recebido εν (em) toda sapiência e inteligência (συνεσει)
+    chain: synesis -> MEIO_DE -> epignosis
+END ITEM
+
+ITEM @cl1_9
+    verso: Cl 1.9
+    forma_gr: συνεσει
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: sejais cheios do conhecimento de sua vontade, em toda sapiência e inteligência
+    trecho_gr: πληρωθητε την επιγνωσιν του θεληματος αυτου εν παση σοφια και συνεσει
+    evidencia: [implícito] Deus é o agente do passivo divino πληρωθητε (sejais cheios)
+    chain: theos -> CONCEDE -> synesis
+END ITEM

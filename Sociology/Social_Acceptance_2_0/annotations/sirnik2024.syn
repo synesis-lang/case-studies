@@ -1,0 +1,58 @@
+SOURCE @sirnik2024
+    description: Examines landscape changes brought by agrivoltaic installations in the Netherlands, addressing a knowledge gap relevant to the social acceptance of solar power.
+    epistemic_model: Landscape studies; Socio-technical transitions
+    method: Case study; Literature review; Fieldwork
+    technology: Agrivoltaics
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @sirnik2024
+    text: Shifts to renewable energy sources, such as solar energy, are crucial for reducing carbon emissions and mitigating climate change.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> carbon_emissions
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "crucial for reducing carbon emissions"; reading: shifts to renewables stated as reducing emissions; insight: renewable shifts are framed as a necessary climate response, motivating acceptance research.
+END ITEM
+
+ITEM @sirnik2024
+    text: Agrivoltaics is a type of multifunctional energy landscape and thus reduces land use conflicts between energy and food production.
+    zone: Background
+    chain: land_use_system -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Negative
+    condition: setting: conflicts between energy and food production
+    note: evidence: "thus reduces land use conflicts"; reading: multifunctional landscape reduces conflict; insight: combining land uses is presented as easing competition between energy and food production.
+    observation: Land_use_system stands for agrivoltaics as a multifunctional energy landscape.
+END ITEM
+
+ITEM @sirnik2024
+    text: This knowledge gap is critical, as there is clear evidence that landscape change often contributes to low levels of acceptance of solar power installations.
+    zone: Gap
+    chain: landscape_value -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: solar power installations
+    note: evidence: "landscape change often contributes to low levels of acceptance"; reading: landscape change is asserted to lower acceptance; insight: visible landscape change is a recurring source of weak acceptance of solar installations.
+    observation: Landscape change is mapped to the existing concept landscape_value.
+END ITEM
+
+ITEM @sirnik2024
+    text: Policy attention to the siting and design of agrivoltaic systems in the landscape is needed to positively influence social acceptance of this relatively novel solution and thereby advance energy transition.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: siting and design of agrivoltaic systems
+    note: evidence: "needed to positively influence social acceptance"; reading: prescriptive recommendation, so hypothetical; insight: policy attention to siting and design is proposed as a lever for acceptance of novel agrivoltaics.
+    chain: social_acceptance -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "thereby advance energy transition"; reading: acceptance presented as a route to transition; insight: acceptance is treated as a precondition for advancing the transition.
+END ITEM

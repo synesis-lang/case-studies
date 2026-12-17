@@ -1,0 +1,32 @@
+SOURCE @gallaher2023
+    description: The study analyzes how federal and regional plans for expanding offshore wind energy in the United States surfaced governance tensions, drawing on the European experience through a multi-level perspective framework.
+    epistemic_model: Multi-level perspective; Socio-ecological systems; Socio-technical transitions
+    method: Not specified
+    technology: Offshore wind energy
+    location_type: Offshore
+    geographic_context: United States; Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @gallaher2023
+    text: In this study, we analyze how federal and regional plans for expanding the OWE sector in the United States brought to the surface decade-long tensions related to multi-scale governance mismatches, jurisdictional conflicts, and unclear pathways for implementing national industrial policies.
+    zone: Aim
+    chain: deployment -> INFLUENCES -> conflict
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "brought to the surface decade-long tensions"; reading: expansion plans are examined as surfacing governance tensions and jurisdictional conflicts; insight: offshore wind expansion exposes long-standing governance mismatches rather than creating them.
+    observation: Deployment is used for the OWE sector expansion plans.
+END ITEM
+
+ITEM @gallaher2023
+    text: These insights provide critical information to ensure that the United States expansion into offshore energy generation is characterized by elements of justice, equity, and inclusive regional economic development.
+    zone: Conclusion
+    chain: energy_justice -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "ensure that the United States expansion into offshore energy generation is characterized by elements of justice, equity"; reading: justice is framed as a desired characteristic of expansion, a prescriptive claim; insight: the study frames justice and equity as conditions for legitimate offshore expansion.
+END ITEM

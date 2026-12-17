@@ -1,0 +1,43 @@
+SOURCE @schubert2015
+    description: The paper presents an analytic framework for energy scenario methodology that accounts for transparency, social acceptance and political feasibility, focusing on the German energy transition.
+    epistemic_model: Energy systems analysis; Political science
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schubert2015
+    text: Beyond that sufficient condition, experience has shown that missing social acceptance may serve as a severe hurdle to the actual implication.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "missing social acceptance may serve as a severe hurdle"; reading: lack of acceptance is framed as a hurdle, so acceptance is coded as a prerequisite for implementation; hedged with 'may'; insight: technological viability alone is insufficient; acceptance is a further condition for realizing scenarios.
+    observation: The 'actual implication' is read as the implementation of scenario targets.
+END ITEM
+
+ITEM @schubert2015
+    text: Furthermore, the functional principles of the surrounding political system may prove inconsistent with the scenario's assumptions or implications.
+    zone: Background
+    chain: policy_framework -> CONSTRAINS -> energy_scenario
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "may prove inconsistent with the scenario's assumptions"; reading: political system principles may limit scenario feasibility; speculative wording; insight: political system logic can undermine otherwise viable scenarios.
+END ITEM
+
+ITEM @schubert2015
+    text: These hurdles may range from subjectively ascribed characteristics of the energy system to political veto-players.
+    zone: Result
+    chain: perception -> CONSTRAINS -> energy_scenario
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "subjectively ascribed characteristics of the energy system to political veto-players"; reading: perceived system characteristics and veto-players are hurdles; hedged 'may range'; insight: both perceptual and institutional hurdles limit scenario realization.
+    observation: Hurdles refer to societal limitations on scenario realization.
+END ITEM

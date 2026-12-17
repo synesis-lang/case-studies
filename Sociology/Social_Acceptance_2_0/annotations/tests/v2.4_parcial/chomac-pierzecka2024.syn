@@ -1,0 +1,56 @@
+SOURCE @chomac-pierzecka2024
+    description: The study analyses the importance of offshore wind farms in Poland's energy system and assesses public perception of their construction.
+    epistemic_model: Not specified
+    method: Literature review; Survey; Statistical analysis
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Poland
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chomac-pierzecka2024
+    text: The purpose of this article is to analyse the importance of offshore wind farms in Poland's energy system and to assess public perception of the changes taking place in this dimension.
+    zone: Aim
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: The article is based on research and critical analysis of the available literature, legal regulations and industry reports, as well as on the results of our own surveys, the scientific findings of which were developed with the application of statistical instruments using PQstat software, ensuring the expected quality of results.
+    zone: Method
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: The findings of the article indicate the significant importance of offshore wind farms in the creation of Poland's energy mix, with differing public attitudes towards their construction.
+    zone: Result
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: The main motivation for majority support of the measure in question are economic reasons, which are connected with the expectation of a real price reduction per 1 kW of energy, as well as increased attractiveness of the region due to investments in this area.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "main motivation for majority support ... are economic reasons"; reading: economic reasons, including expected energy price reduction and regional attractiveness, are presented as the main driver of support; mechanism: expectation of lower energy prices and increased regional attractiveness.
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: The main concern with the measure relates to environmental aspects, with concerns about the functioning of ecosystems in light of the construction and subsequent operation of wind farms.
+    zone: Result
+    chain: environmental_impact -> INFLUENCES -> public_concern
+    status: Affirmed
+    sign: Positive
+    condition: phase: construction and operation
+    note: evidence: "main concern ... relates to environmental aspects, with concerns about the functioning of ecosystems"; reading: environmental impacts on ecosystems are the main source of public concern about wind farm construction and operation.
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: Negative public opinion is also signalled in relation to the potential risk of landscape change in a direction that is undesirable for the studied developed coastal tourist region in Poland.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> public_perception
+    status: Affirmed
+    sign: Negative
+    condition: setting: developed coastal tourist region
+    note: evidence: "Negative public opinion is also signalled in relation to the potential risk of landscape change"; reading: the potential landscape change is linked to negative public opinion; the risk is potential rather than realised.
+END ITEM

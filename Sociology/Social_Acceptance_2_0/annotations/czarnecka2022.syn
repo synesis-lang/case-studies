@@ -1,0 +1,42 @@
+SOURCE @czarnecka2022
+    description: The study examines how the Polish public perceives decarbonization directions and which socio-economic features affect assessment of decarbonization funded by central or local funds, to inform a sustainable energy strategy.
+    epistemic_model: Social sciences; Energy policy studies
+    method: Survey; Chi-square test; Mann-Whitney U test; Kruskal-Wallis test
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Poland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @czarnecka2022
+    text: The risk of social acceptance plays a vital role in Poland, especially in Silesia, influencing the decarbonization process.
+    zone: Background
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influencing the decarbonization process"; reading: acceptance is stated as influencing decarbonization, direction unspecified; insight: acceptance is treated as a pivotal factor shaping decarbonization, especially in Silesia.
+    observation: Decarbonization process is mapped to the existing concept energy_transition.
+END ITEM
+
+ITEM @czarnecka2022
+    text: The study's main objective was to identify socio-economic features that affect the assessment of the decarbonization process in Poland, assuming that respondents used central or local funds to carry out this process.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: setting: decarbonization financed by central or local funds
+    note: evidence: "socio-economic features that affect the assessment of the decarbonization process"; reading: aim of identifying affecting features, so investigated; insight: assessment of decarbonization is expected to vary with respondents' socio-economic characteristics.
+END ITEM
+
+ITEM @czarnecka2022
+    text: Moreover, it was found that people with higher education give less support to the centralization of funds for decarbonization, though they perceive that local funds provide a greater chance of success for decarbonization processes.
+    zone: Result
+    chain: education_training -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: people with higher education; setting: centralized funds for decarbonization
+    note: evidence: "people with higher education give less support to the centralization of funds"; reading: higher education goes with lower support for centralized funding; insight: educated respondents favour local over central funding, suggesting preference for local control.
+END ITEM

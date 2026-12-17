@@ -1,0 +1,47 @@
+SOURCE @evrosimovska2019
+    description: The abstract reports ongoing doctoral research on the success factors and barriers for the internationalization of SMEs, comparing developed and developing countries.
+    epistemic_model: International business; Internationalization theory
+    method: Literature review; Case study; Interviews; Survey
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany; Austria; Serbia; North Macedonia
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @evrosimovska2019
+    text: Many scholars have researched the networking occurrence, that is, the inter-connection of the firm with its foreign partners, customers and suppliers, as the most significant success determinant in internationalization (Sekliuckiene et al 2016, Johanson & Vahlne 2009).
+    zone: Background
+    chain: networking -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "the most significant success determinant in internationalization"; reading: networking is presented as a success determinant; insight: inter-firm connections are treated as the main driver of SME internationalization success.
+    observation: The concept adoption stands in for internationalization success, as no closer existing concept is available.
+END ITEM
+
+ITEM @evrosimovska2019
+    text: SMEs have been viewed as weak and insecure enterprises when compared to bigger companies and crediting organizations are not very willing to finance exporting activities of SMEs (Ruiz and Perez, 2017).
+    zone: Background
+    chain: risk_perception -> CONSTRAINS -> financing
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crediting organizations are not very willing to finance exporting activities"; reading: lenders' view of SMEs as weak and insecure limits financing; insight: perceived weakness restricts SMEs' access to export finance.
+END ITEM
+
+ITEM @evrosimovska2019
+    text: Therefore, lack of capital and shortages of working capital to finance exports has been one of the major challenge for internationalization of SMEs and SMEs should invest in better financial managerial knowledge and expertise in order to efficiently manage the scarce resources and become successful in the international markets.
+    zone: Conclusion
+    chain: financing -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of capital and shortages of working capital"; reading: capital is a prerequisite and its lack is a barrier; insight: capital shortage is a core barrier to SME internationalization.
+    chain: knowledge -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "should invest in better financial managerial knowledge"; reading: a recommendation, so Hypothetical; insight: managerial financial knowledge is proposed as a route to international success.
+END ITEM

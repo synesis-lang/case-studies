@@ -1,0 +1,63 @@
+SOURCE @bidwell2016
+    description: The study examines whether providing in-depth information about wind energy to coastal residents in Michigan changes the substance and strength of their attitudes toward wind energy, testing the information-deficit model.
+    epistemic_model: Information-deficit model
+    method: Quasi-experiment
+    technology: Wind energy
+    location_type: Not_specified
+    geographic_context: Michigan
+    studied_population: Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2016
+    text: The information-deficit model is a common framework for explaining public attitudes toward new technologies, including renewable energy technology. This model assumes that public opposition to technology is based on a lack of quality information.
+    zone: Background
+    chain: information -> CONSTRAINS -> opposition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public opposition to technology is based on a lack of quality information"; reading: the model assumes better information limits opposition; presented as the model's assumption, not tested as such in this sentence.
+    observation: Describes the assumption of the information-deficit model rather than the study's own finding.
+END ITEM
+
+ITEM @bidwell2016
+    text: The siting of facilities, such as commercial wind farms, frequently face opposition from residents of local communities, despite broad public support for renewable energy.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: siting of commercial wind farms
+    note: evidence: "frequently face opposition from residents of local communities"; reading: siting of facilities is actively opposed by local residents, presented as established context.
+END ITEM
+
+ITEM @bidwell2016
+    text: Although social science has been critical of the information-deficit model, providing information to the public can influence both the substance and quality of attitudes.
+    zone: Gap
+    chain: information -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "providing information to the public can influence both the substance and quality of attitudes"; reading: information affects attitudes with no direction stated; asserted as established despite criticism of the model.
+END ITEM
+
+ITEM @bidwell2016
+    text: In this study, residents of coastal communities in Michigan, supportive of wind energy on average, were provided in-depth information about wind energy. Compared with a control group, participants who attended information sessions exhibited greater change in both their general support for wind energy and the strength of those attitudes.
+    zone: Result
+    chain: information -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants who attended information sessions compared with a control group
+    note: evidence: "participants who attended information sessions exhibited greater change in both their general support for wind energy"; reading: information sessions produced greater change in support than the control, direction of change not stated.
+    chain: information -> INFLUENCES -> attitude_strength
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants who attended information sessions compared with a control group
+    note: evidence: "greater change in both ... the strength of those attitudes"; reading: information sessions produced greater change in attitude strength; direction not stated.
+    observation: The sentence pair combines the method description with the finding; classified as Result because the dominant proposition is the group difference.
+END ITEM
+
+ITEM @bidwell2016
+    text: Possible implications for the siting of wind farms and other renewable projects are discussed.
+    zone: Conclusion
+END ITEM

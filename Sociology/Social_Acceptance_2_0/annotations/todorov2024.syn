@@ -1,0 +1,42 @@
+SOURCE @todorov2024
+    description: Review of the progress, rejection and acceptance of the energy transition in Bulgaria, and of options for reducing coal share in power generation, including cleaner coal combustion and biomass.
+    epistemic_model: Just transition; Energy policy
+    method: Literature review; Modelling
+    technology: Coal-fired power plants; Biomass power generation
+    location_type: Onshore
+    geographic_context: Bulgaria
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @todorov2024
+    text: The sustainable energy transition to a low-carbon and climate-neutral economy by 2050 requires a consistent increase in the share of renewable energy sources (RESs) at the expense of the share of fossil fuels.
+    zone: Background
+    chain: deployment -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires a consistent increase in the share of renewable energy sources"; reading: requirement wording gives ENABLES with prerequisite first; insight: the transition is framed as dependent on renewables displacing fossil fuels.
+    observation: Renewable deployment is mapped to the existing concept deployment.
+END ITEM
+
+ITEM @todorov2024
+    text: Three groups of critical gaps (socioeconomic, sociotechnical and cultural and political) were indicated, claimed to be capable of guiding the just transition.
+    zone: Result
+    chain: sociotechnical_approach -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "claimed to be capable of guiding the just transition"; reading: the gaps are claimed, not tested, as guides for the transition; insight: identifying socioeconomic, sociotechnical and political gaps is presented as a route to a just transition.
+END ITEM
+
+ITEM @todorov2024
+    text: The observations allowed us to conclude that in addition to the efforts achieved and ambitious political will, the identification of reliable technological and socioeconomic measures is needed more than ever (accompanied by interdisciplinary research involving the technical, social and environmental and policy factors), while renewables still have long way to go towards complete substitution of the fossil fuels for power generation, transport, and manufacturing.
+    zone: Conclusion
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "identification of reliable technological and socioeconomic measures is needed more than ever"; reading: a stated need is a prerequisite and a prescription, hence hypothetical; insight: progress depends on reliable measures and interdisciplinary research, not only political will.
+END ITEM

@@ -1,0 +1,53 @@
+SOURCE @coleman2009a
+    description: Examines how a CO2 transportation infrastructure linking capture sites to storage locations could be devised across the EU to support Carbon Capture and Storage as a greenhouse gas mitigation option.
+    epistemic_model: Not specified
+    method: Modelling; Spatial analysis; Case study
+    technology: Carbon Capture and Storage; CO2 transport infrastructure
+    location_type: Mixed
+    geographic_context: European Union
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @coleman2009a
+    text: Along with public transport modification, building and consumer efficiency, renewable energy and bio-fuels, among other greenhouse gas mitigation strategies within the European Union (EU), Zero Emission Power utilising Carbon Capture and Storage (CCS) is one of the key options to significantly reduce CO2 quickly as the world begins the transition away from fossil fuels and high CO2 emissions.
+    zone: Background
+END ITEM
+
+ITEM @coleman2009a
+    text: Transporting CO2 from capture locations to storage sites will play an integral part in the implementation of this strategy, as geography, urbanism, regulation, regionalism and currently installed transport systems challenge the ability of the EU and its member states to store billions of tonnes of CO2 before the middle of this century.
+    zone: Gap
+    chain: regulation -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: geography, urbanism, regionalism, installed transport systems
+    note: evidence: "geography, urbanism, regulation, regionalism and currently installed transport systems challenge the ability of the EU and its member states to store billions of tonnes of CO2"; reading: these factors are presented as challenges limiting CCS storage deployment, so CONSTRAINS; regulation stands in for the listed factors.
+    observation: Geography, urbanism, regionalism and installed transport systems are not in the ontology; regulation is coded as the representative constraint and the others are recorded in condition.
+END ITEM
+
+ITEM @coleman2009a
+    text: While the building of a CO2 transportation infrastructure is the primary subject of this paper, no discussion of transport can begin without at least a brief discussion of how and where CO2 will be safely and securely stored, and the identification and rationalization of the capture sites to the storage locations.
+    zone: Object
+END ITEM
+
+ITEM @coleman2009a
+    text: The EU Zero Emissions Technology Platform SSI workgroup report used the latest data available from public sources to identify within each EU member state, both the largest point sources of CO2 emissions and the most likely storage locations.
+    zone: Method
+END ITEM
+
+ITEM @coleman2009a
+    text: The report used as its primary analogue the history of the currently installed natural gas pipeline system in Northwest Europe.
+    zone: Method
+END ITEM
+
+ITEM @coleman2009a
+    text: From that, geographical and urban considerations, physical movement and pressure limitations, CO2 quality variations, regulatory impediments, legal options, economic unknowns and value chains, pubic acceptance and education, along with verifiable, certifiable storage locations, both offshore and onshore were used to create an overall transport scenario that may prove a workable option in the coming decades.
+    zone: Result
+    chain: public_acceptance -> RELATES-TO -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: joint with: regulation, economic_unknowns, education
+    note: evidence: "pubic acceptance and education ... were used to create an overall transport scenario that may prove a workable option"; reading: public acceptance is listed as one design consideration for the transport scenario, with a tentative (may prove) outcome; no direction of effect is stated.
+    observation: Public acceptance is only one of many considerations listed; the link to infrastructure deployment is a weak, unspecified association.
+END ITEM

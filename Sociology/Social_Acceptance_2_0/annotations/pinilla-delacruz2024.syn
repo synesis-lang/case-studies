@@ -1,0 +1,22 @@
+SOURCE @pinilla-delacruz2024
+    description: The study examines the motivations and reluctance factors that prompt or limit public-private collaboration for the energy transition, and how socio-cultural context shapes individuals' perception of it.
+    epistemic_model: Microfoundations in strategy and Organizational Theory; Sensemaking research; Social Exchange Theory
+    method: Case study; Interviews
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Finland
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @pinilla-delacruz2024
+    text: These dimensions shed light on the influence of the socio-cultural context in enhancing trust and consensus as drivers of social exchange in public-private collaboration.
+    zone: Conclusion
+    chain: trust -> INFLUENCES -> public_private_cooperation
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "trust and consensus as drivers of social exchange in public-private collaboration"; reading: trust is framed as a driver, so INFLUENCES with positive sign; insight: socio-cultural context strengthens the trust that underpins collaboration between public and private actors.
+    observation: Consensus is also named as a driver but is not an existing concept, so only trust is chained.
+END ITEM

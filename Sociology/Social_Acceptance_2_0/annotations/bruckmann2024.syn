@@ -1,0 +1,83 @@
+SOURCE @bruckmann2024
+    description: The study experimentally examines the social acceptance (socio-political and market) of citizen-financed rooftop solar PV projects among tenants, focusing on project design, framing and individual predispositions.
+    epistemic_model: Social acceptance of renewable energy; Political psychology
+    method: Survey experiment; Choice experiment
+    technology: Citizen-financed solar PV
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: Tenants
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bruckmann2024
+    text: However, individual installations of PV systems are limited to property owners, excluding most tenants.
+    zone: Gap
+    chain: property_ownership -> CONSTRAINS -> pv_adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: tenants
+    note: evidence: "limited to property owners, excluding most tenants"; reading: ownership limits who can install PV; insight: tenants are structurally excluded from individual PV adoption, motivating inclusive models.
+END ITEM
+
+ITEM @bruckmann2024
+    text: The results show that projects with material reimbursement, a public or community provider, and proximity to local infrastructure are most likely to berated positively and chosen in a choice task.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: material reimbursement design
+    note: evidence: "material reimbursement ... most likely to be rated positively"; reading: design feature raises socio-political acceptance; insight: financial return features make citizen-financed PV more appealing to tenants.
+    chain: public_sector -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: public or community provider
+    note: evidence: "a public or community provider"; reading: provider type raises acceptance; insight: non-commercial providers are preferred.
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: proximity to local infrastructure
+    note: evidence: "proximity to local infrastructure"; reading: siting near infrastructure raises acceptance; insight: siting on existing infrastructure aids acceptance.
+END ITEM
+
+ITEM @bruckmann2024
+    text: Ideological predispositions are strongly correlated with these indicators of socio-political acceptance.
+    zone: Result
+    chain: political_partisanship -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "strongly correlated"; reading: correlation without stated direction; insight: socio-political acceptance of CiFi PV is ideologically patterned.
+    observation: Ideological predispositions mapped to political_partisanship.
+END ITEM
+
+ITEM @bruckmann2024
+    text: Conversely, the analyses also reveal that project design cannot explain concrete investment intentions.
+    zone: Result
+    chain: design_adaptation -> INFLUENCES -> investment
+    status: Negated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "project design cannot explain concrete investment intentions"; reading: explicit absence of effect; insight: design drives socio-political acceptance but not market acceptance.
+END ITEM
+
+ITEM @bruckmann2024
+    text: However, targeted communication can enhance the willingness to invest in CiFi PV among those with lower propensities to invest.
+    zone: Result
+    chain: community_engagement -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those with lower propensities to invest
+    note: evidence: "targeted communication can enhance the willingness to invest"; reading: communication raises willingness; insight: communication works for the least inclined investors.
+    observation: Targeted communication is coded as community_engagement, the closest existing concept.
+END ITEM
+
+ITEM @bruckmann2024
+    text: This approach has the potential to increase investment intentions among politically right-leaning individuals, while it does not appear to significantly deter left-leaning and centrist individuals.
+    zone: Conclusion
+    chain: community_engagement -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: politically right-leaning individuals; setting: collective framing
+    note: evidence: "potential to increase investment intentions among politically right-leaning individuals"; reading: hedged finding; insight: collective framing mobilises right-leaning tenants without alienating others.
+END ITEM

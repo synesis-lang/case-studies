@@ -1,0 +1,93 @@
+SOURCE @biresselioglu2022
+    description: The study assesses levels of awareness, mindset (readiness for action) and action regarding smart energy initiatives across European countries in relation to demographic and socioeconomic variables.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Smart energy systems
+    location_type: Not_specified
+    geographic_context: Western Europe; Eastern Europe
+    studied_population: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @biresselioglu2022
+    text: Energy transition is one of the main pillars of the European Union's climate change strategy suite.
+    zone: Background
+END ITEM
+
+ITEM @biresselioglu2022
+    text: Energy transition calls for empowering citizens and communities regarding energy-related initiatives.
+    zone: Background
+    chain: energy_transition -> ENABLES -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Energy transition calls for empowering citizens and communities"; reading: presented as an established requirement, weak fit for a relation between concepts; the relation is coded as a prerequisite claim.
+END ITEM
+
+ITEM @biresselioglu2022
+    text: Of particular importance are smart energy systems and their potential for involving individuals and communities in energy transition initiatives.
+    zone: Background
+    chain: sociotechnical_approach -> ENABLES -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "smart energy systems and their potential for involving individuals and communities"; reading: smart energy systems are said to facilitate involvement, not to be a strict prerequisite.
+    observation: Smart energy systems have no matching ontology concept; sociotechnical_approach is the closest existing name.
+END ITEM
+
+ITEM @biresselioglu2022
+    text: However, not all citizens are willing to invest in renewable energy or smart appliances.
+    zone: Gap
+END ITEM
+
+ITEM @biresselioglu2022
+    text: Thus, there is a need for implementing smart energy initiatives, which have three main steps, namely, awareness, mindset (readiness for action), and action.
+    zone: Gap
+END ITEM
+
+ITEM @biresselioglu2022
+    text: Bearing in mind the lack of uniformity in this area across the European Union, this manuscript assesses the levels of awareness, mindset, and action utilizing the results of a comprehensive international survey, the ECHOES project, with respect to demographic and socioeconomic variables, such as age, income level, and education level.
+    zone: Aim
+END ITEM
+
+ITEM @biresselioglu2022
+    text: The analysis reveals that 58% of respondents from the West European sample demonstrate a high level of awareness, 56% are ready for action, and 63% already demonstrate action.
+    zone: Result
+END ITEM
+
+ITEM @biresselioglu2022
+    text: The percentages are similar for the East European sample, with 56% demonstrating a high level of awareness, 55% are ready for action, and 66% already demonstrating action.
+    zone: Result
+END ITEM
+
+ITEM @biresselioglu2022
+    text: Overall, women have higher levels of awareness, readiness for action, and action.
+    zone: Result
+    chain: male_gender -> RELATES-TO -> action
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: women versus men; joint with: awareness, readiness for action
+    note: evidence: "women have higher levels of awareness, readiness for action, and action"; reading: being male relates to lower levels, so the sign is Negative; associational wording.
+    chain: male_gender -> RELATES-TO -> awareness
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: women versus men; joint with: action, readiness for action
+    note: evidence: "women have higher levels of awareness"; reading: women score higher than men, associational wording.
+    observation: Readiness for action has no ontology concept and is not coded as a node; the male_gender node is used to express the female advantage as a negative sign.
+END ITEM
+
+ITEM @biresselioglu2022
+    text: For both Western and Eastern European countries, education level and income level are important factors for smart energy adoption, with education levels proving to be more significant for East European countries.
+    zone: Result
+    chain: education -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: income_level; moderator: stronger in East European countries
+    note: evidence: "education level and income level are important factors for smart energy adoption"; reading: described as important factor, no direction stated; education more significant in East European countries.
+    chain: income_level -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: education
+    note: evidence: "income level are important factors for smart energy adoption"; reading: important factor, direction not stated.
+END ITEM

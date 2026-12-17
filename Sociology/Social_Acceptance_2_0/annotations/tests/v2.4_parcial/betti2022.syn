@@ -1,0 +1,63 @@
+SOURCE @betti2022
+    description: The study describes the BLUE DEAL project's citizen survey on perceptions of and attitudes toward marine (blue) renewable energy in the Mediterranean area, with recommendations for replicability and policymaking.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Marine renewable energies
+    location_type: Offshore
+    geographic_context: Mediterranean area
+    studied_population: Citizens
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @betti2022
+    text: An energy transition is needed in order to meet the European pledge of reaching climate neutrality by 2050.
+    zone: Background
+END ITEM
+
+ITEM @betti2022
+    text: Marine renewable energies are still under-deployed in the Mediterranean area for many reasons, including legislative constraints, lower energy availability, and technological readiness.
+    zone: Gap
+    chain: regulation -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: marine renewable energies in the Mediterranean area
+    note: evidence: "under-deployed in the Mediterranean area for many reasons, including legislative constraints"; reading: legislative constraints are named as a limiting reason for deployment.
+    chain: technological_immaturity -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: marine renewable energies in the Mediterranean area
+    note: evidence: "technological readiness"; reading: low technological readiness is named as a reason for under-deployment.
+    observation: Lower energy availability is also named as a reason for under-deployment but is not coded as a separate chain.
+END ITEM
+
+ITEM @betti2022
+    text: An appropriate participatory process including all actors (e.g., policymakers, firms, citizens, and researchers) is necessary for a correct path toward decarbonization.
+    zone: Background
+    chain: participation -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "is necessary for a correct path toward decarbonization"; reading: participation is presented as a prerequisite for decarbonization, a prescriptive claim rather than a tested finding.
+END ITEM
+
+ITEM @betti2022
+    text: The BLUE DEAL project was conceived and implemented by 12 Mediterranean partners to tackle these issues and set the route for blue energy deployment in the Mediterranean area.
+    zone: Object
+END ITEM
+
+ITEM @betti2022
+    text: The survey targeted about 3,000 persons in 12 Mediterranean sites with the aim of bringing citizens into the discussion on future technologies.
+    zone: Method
+END ITEM
+
+ITEM @betti2022
+    text: The results showed that although blue energy is still relatively unknown to the general public (only 42% of respondents were aware of these technologies), there was a general willingness (70%) to host one or more such installations in their areas.
+    zone: Result
+    observation: Reports separate descriptive shares for awareness and willingness to host installations without stating an explicit relation between them, so no chain is coded.
+END ITEM
+
+ITEM @betti2022
+    text: Here, we describe our survey method and some empirical results with suggestions for replicability and recommendations on how to use it for policymaking purposes.
+    zone: Aim
+END ITEM

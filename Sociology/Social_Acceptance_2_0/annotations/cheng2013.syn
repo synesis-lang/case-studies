@@ -1,0 +1,43 @@
+SOURCE @cheng2013
+    description: Describes the 'Green Town' community-scale air-capture CCS concept and evaluates public acceptance of it compared with conventional CCS.
+    epistemic_model: Social acceptance of technology; Public engagement with science
+    method: Survey; Comparative analysis
+    technology: Carbon capture and storage; Direct air capture
+    location_type: Not_specified
+    geographic_context: Southampton; Hamburg
+    stakeholders: General public
+    scale: Macro
+    period: 2011
+END SOURCE
+
+ITEM @cheng2013
+    text: With enhanced public understanding of CO2 mitigation via CCS techniques it is therefore possible to engage the public in the early stage of CCS implementation.
+    zone: Background
+    chain: public_education -> ENABLES -> public_engagement
+    status: Hypothetical
+    sign: Not_applicable
+    condition: phase: early stage of CCS implementation
+    note: evidence: "it is therefore possible to engage the public in the early stage"; reading: understanding is stated as making engagement possible, so ENABLES; insight: public understanding is treated as a prerequisite for early engagement in CCS.
+    observation: Understanding is coded as public_education, the closest existing concept.
+END ITEM
+
+ITEM @cheng2013
+    text: It is shown that generally there was a direct correlation between positive perception of CCS and positive perception of the "Green Town" idea.
+    zone: Result
+    chain: ccs_support -> RELATES-TO -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "direct correlation between positive perception of CCS and positive perception of the Green Town idea"; reading: correlation without causal direction; insight: favourable views of conventional CCS go together with favourable views of Green Town.
+    observation: public_acceptance stands for positive perception of the Green Town idea; ccs_support for positive perception of CCS.
+END ITEM
+
+ITEM @cheng2013
+    text: This provides evidence that the idea of engaging the public through the "Green Town" concept could play an important role in laying a strong foundation for public interest in CCS projects.
+    zone: Conclusion
+    chain: public_engagement -> INFLUENCES -> public_support
+    status: Hypothetical
+    sign: Positive
+    condition: setting: through the Green Town concept
+    note: evidence: "could play an important role in laying a strong foundation for public interest"; reading: hedged with could, so a projected effect; insight: community-embedded demonstration is proposed as a route to building public interest in CCS.
+END ITEM

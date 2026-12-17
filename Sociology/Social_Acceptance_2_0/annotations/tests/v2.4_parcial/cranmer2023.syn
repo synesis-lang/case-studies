@@ -1,0 +1,96 @@
+SOURCE @cranmer2023
+    description: The study evaluates how offshore wind farm distance from shore, project size, turbine size and the presence of birds shape US East Coast residents' visual preferences and willingness to accept projects, as a baseline for longitudinal acceptance studies.
+    epistemic_model: Not specified
+    method: Discrete choice experiment
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: US East Coast
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cranmer2023
+    text: This study provides a baseline for longitudinal studies of public acceptance along the US East Coast, where no utility-scale offshore wind farms have been developed yet.
+    zone: Aim
+END ITEM
+
+ITEM @cranmer2023
+    text: Using a visual-only discrete choice design, we evaluate the preferences of US East Coast residents for offshore wind farms.
+    zone: Method
+END ITEM
+
+ITEM @cranmer2023
+    text: As the offshore wind industry in the US moves forward and wind technology evolves, some developers have revised their project designs to use larger turbines.
+    zone: Background
+END ITEM
+
+ITEM @cranmer2023
+    text: We examine how a wind farm's distance from the shore, project size, and turbine size factor into viewers' visual perception and willingness to accept potential projects.
+    zone: Aim
+    chain: distance_from_shore -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: project_size, turbine_size
+    note: evidence: "examine how a wind farm's distance from the shore, project size, and turbine size factor into ... willingness to accept"; reading: stated as research question, no answer proposed; mechanism: none stated.
+    chain: project_size -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: distance_from_shore, turbine_size
+    note: evidence: "project size ... factor into ... willingness to accept"; reading: examined as a factor, direction not given.
+    chain: turbine_size -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: distance_from_shore, project_size
+    note: evidence: "turbine size factor into ... willingness to accept"; reading: examined as a factor, direction not given.
+END ITEM
+
+ITEM @cranmer2023
+    text: In addition, we test whether the presence of birds in the images impacts viewers' preferences for proposed projects.
+    zone: Aim
+    chain: bird_presence -> INFLUENCES -> preference
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "test whether the presence of birds in the images impacts viewers' preferences"; reading: tested question without proposed answer.
+END ITEM
+
+ITEM @cranmer2023
+    text: We find that distance from shore is overwhelmingly the most important factor for social acceptance, followed by project size, while turbine size had an insignificant effect.
+    zone: Result
+    chain: distance_from_shore -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: project_size
+    note: evidence: "distance from shore is overwhgelmingly the most important factor for social acceptance"; reading: most important factor, direction not stated.
+    chain: project_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: distance_from_shore
+    note: evidence: "followed by project size"; reading: second most important factor, direction not stated.
+    chain: turbine_size -> INFLUENCES -> social_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "turbine size had an insignificant effect"; reading: non-significance treated as inconclusive rather than proof of absence.
+END ITEM
+
+ITEM @cranmer2023
+    text: For participants who viewed images with birds, distance was the only significant factor.
+    zone: Result
+    chain: distance_from_shore -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants who viewed images with birds
+    note: evidence: "distance was the only significant factor"; reading: only significant factor in the bird-image subgroup.
+END ITEM
+
+ITEM @cranmer2023
+    text: Our results suggest that getting to 30 GW by 2030 will require greater attention to public attitudes toward the visual impacts of proposed projects with a focus on the distance from shore.
+    zone: Conclusion
+    chain: attention_to_visual_impact_attitudes -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: reaching 30 GW by 2030
+    note: evidence: "will require greater attention to public attitudes toward the visual impacts"; reading: prescriptive requirement stated as prerequisite for deployment target; mechanism: none stated.
+END ITEM

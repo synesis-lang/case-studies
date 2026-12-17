@@ -1,0 +1,68 @@
+SOURCE @panori2022
+    description: The study investigates the interaction between resource formation processes in new path creation (knowledge creation, market formation, investment mobilization, technology legitimation) and social acceptance of agrobiomass heating.
+    epistemic_model: Evolutionary economic geography; Socio-technical transitions
+    method: Survey
+    technology: Agrobiomass heating
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @panori2022
+    text: Hence, social acceptance and new path creation can be considered as mutually reinforcing processes that are crucial in energy transition.
+    zone: Background
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "mutually reinforcing processes that are crucial in energy transition"; reading: acceptance framed as crucial to transition; insight: acceptance and path creation are positioned as co-dependent drivers of transition.
+    observation: Mutual reinforcement with path creation is simplified here to the acceptance-transition link.
+END ITEM
+
+ITEM @panori2022
+    text: Results indicate that knowledge creation acts as a booster for overall perceptions through awareness and public information, whilst existing knowledge and previous experience can increase the willingness to install agrobiomass heating systems.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: overall perceptions
+    note: evidence: "knowledge creation acts as a booster for overall perceptions"; reading: asserted finding; insight: knowledge creation raises acceptance via awareness and information.
+    chain: public_awareness -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: overall perceptions
+    note: evidence: "through awareness and public information"; reading: stated mechanism of knowledge creation; insight: awareness is the channel through which knowledge builds acceptance.
+    chain: knowledge -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: setting: willingness to install; existing knowledge and previous experience
+    note: evidence: "existing knowledge and previous experience can increase the willingness to install"; reading: finding on installation intention; insight: prior familiarity drives adoption intention.
+END ITEM
+
+ITEM @panori2022
+    text: Regarding market formation, social acceptance is empowered by sourcing agrobiomass and technology through local farmers and manufacturers.
+    zone: Result
+    chain: local_economic_conditions -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: local sourcing through farmers and manufacturers
+    note: evidence: "empowered by sourcing agrobiomass and technology through local farmers and manufacturers"; reading: local sourcing increases acceptance; insight: local value chains strengthen acceptance.
+    observation: Local sourcing is coded as local_economic_conditions.
+END ITEM
+
+ITEM @panori2022
+    text: Cost savings and positive local impacts are significant investment mobilization aspects, whereas agrobiomass initiatives supported by trusted organizations and/or companies act as significant technology legitimation channels for promoting social acceptance.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: investment mobilization
+    note: evidence: "Cost savings and positive local impacts are significant investment mobilization aspects"; reading: significant aspects for acceptance; insight: perceived economic benefits mobilize acceptance.
+    chain: trust -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: technology legitimation; trusted organizations and companies
+    note: evidence: "supported by trusted organizations and/or companies act as significant technology legitimation channels"; reading: trusted backers legitimate technology; insight: trusted institutions act as legitimation channels.
+END ITEM

@@ -1,0 +1,31 @@
+SOURCE @baur2022
+    description: The study assesses public general and local social acceptance of three energy technologies relevant for the German energy transition.
+    epistemic_model: Social acceptance of energy technologies; Environmental psychology
+    method: Survey
+    technology: Stationary battery storage; Biofuel production plants; Hydrogen fuel station
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @baur2022
+    text: In line with this, technology acceptance is of great importance as resistance from the public can slow down or hinder the construction of energy technology projects.
+    zone: Background
+    chain: public_acceptance -> CONSTRAINS -> plant_construction
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "resistance from the public can slow down or hinder the construction"; reading: resistance limits construction, so lack of acceptance is coded as a constraint; insight: public acceptance is a precondition for project realisation, with resistance acting as a barrier.
+    observation: Resistance is the lack of acceptance; the chain is coded through acceptance with the lack noted.
+END ITEM
+
+ITEM @baur2022
+    text: In addition, we discuss which public concerns exist with regard to the respective technologies and how they are more strongly associated with local than general acceptance.
+    zone: Result
+    chain: risk_perception -> RELATES-TO -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: local acceptance more strongly associated than general acceptance
+    note: evidence: "more strongly associated with local than general acceptance"; reading: association without stated direction; insight: public concerns matter more for local acceptance than for general acceptance.
+END ITEM

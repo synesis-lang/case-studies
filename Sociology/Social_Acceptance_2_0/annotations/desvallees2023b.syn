@@ -1,0 +1,43 @@
+SOURCE @desvallees2023b
+    description: Examines, through a case study of France, how scale and place-based dependencies shape opposition to and acceptance of offshore wind across its manufacturing and siting phases.
+    epistemic_model: Social acceptance studies; Socio-technical transitions
+    method: Case study
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: France
+    stakeholders: Local opponents; Local stakeholders
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @desvallees2023b
+    text: Opposition to offshore wind energy can cause major delays in the deployment of this technology, possibly compromising ambitious national strategies for increasing the generation of electricity to meet the net zero emissions target.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Opposition to offshore wind energy can cause major delays in the deployment"; reading: opposition is stated as delaying deployment, coded as lack of acceptance constraining deployment via ENABLES; insight: opposition is framed as a barrier to meeting national decarbonisation targets.
+    observation: Concept coded as public_acceptance, with opposition as its lack.
+END ITEM
+
+ITEM @desvallees2023b
+    text: On the one side, local opponents to offshore wind farms deny their legitimacy on the grounds of their inadequacy within the inherited and centralized French energy system dominated by nuclear energy.
+    zone: Result
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: local opponents
+    note: evidence: "local opponents to offshore wind farms deny their legitimacy"; reading: opponents actively resist offshore wind; insight: local opposition is rooted in the centralized nuclear-dominated energy system rather than only local impacts.
+END ITEM
+
+ITEM @desvallees2023b
+    text: Meanwhile, the development of manufacturing of offshore wind components is not questioned, and even benefits from a large support from local stakeholders.
+    zone: Result
+    chain: plant_construction -> SUPPORTED-BY -> stakeholder_perspective
+    status: Affirmed
+    sign: Not_applicable
+    condition: phase: manufacturing
+    note: evidence: "benefits from a large support from local stakeholders"; reading: manufacturing is backed by local stakeholders; insight: acceptance and opposition coexist across technology phases, manufacturing being accepted while siting is contested.
+    observation: plant_construction used for component manufacturing.
+END ITEM

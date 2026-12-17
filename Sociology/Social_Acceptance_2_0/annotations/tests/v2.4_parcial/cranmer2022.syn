@@ -1,0 +1,76 @@
+SOURCE @cranmer2022
+    description: The study examines how exposure to different media formats (2D photos, 2D and 360-degree videos, immersive cinematic virtual reality) depicting a real wind turbine shifts attitudes, perceptions and support for offshore wind projects among Massachusetts respondents.
+    epistemic_model: Not specified
+    method: Survey; Experiment
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Massachusetts
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cranmer2022
+    text: The U.S. offshore wind energy industry is projected to experience a thousand-fold growth from less than 45 MW today to the target of 110 GW by 2050.
+    zone: Background
+END ITEM
+
+ITEM @cranmer2022
+    text: The industry's modus operandi of presenting the public with 2D photos or 2D videos is inadequate as it does not resolve concerns about projects' visibility and noisiness, but rather per-petuates pre-existing erroneous beliefs.
+    zone: Gap
+    chain: communication -> CONSTRAINS -> public_concern
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "does not resolve concerns about projects' visibility and noisiness"; reading: 2D photos and videos are said to fail to reduce concerns, so communication limits concern resolution; mechanism: not stated.
+END ITEM
+
+ITEM @cranmer2022
+    text: In the present study, we exposed respondents in Massachusetts to either photos, videos (2D, 360 degrees), or immersive cinematic virtual reality displays depicting a real wind turbine.
+    zone: Method
+END ITEM
+
+ITEM @cranmer2022
+    text: We tracked attitude shifts in a pre-post survey about the respondents' views on wind energy, including their per-ceptions of the wind turbine and the expected impact of a hypothetical wind project in their community.
+    zone: Method
+END ITEM
+
+ITEM @cranmer2022
+    text: Exposure to more immersive media resulted in more positive perceptions, as well as larger and more positive changes in support for wind projects.
+    zone: Result
+    chain: communication -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: more immersive media
+    note: evidence: "more immersive media resulted in more positive perceptions"; reading: media immersiveness is reported to raise perceptions of the turbine; mechanism: not stated.
+    chain: communication -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: more immersive media
+    note: evidence: "larger and more positive changes in support for wind projects"; reading: more immersive media produced larger positive shifts in support; mechanism: not stated.
+END ITEM
+
+ITEM @cranmer2022
+    text: We also found large changes in expectations about the soundscape of wind turbines, including when volume levels were not controlled in a lab.
+    zone: Result
+    chain: communication -> INFLUENCES -> expectations
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: volume levels not controlled
+    note: evidence: "large changes in expectations about the soundscape of wind turbines"; reading: media exposure changed expectations about turbine sound, direction not specified; mechanism: not stated.
+END ITEM
+
+ITEM @cranmer2022
+    text: These findings suggest that traditional media (2D photos, videos) may be counterproductive for informing the public about proposed wind projects.
+    zone: Conclusion
+END ITEM
+
+ITEM @cranmer2022
+    text: Immersive, multimodal media (VR, 360 degrees video) provide more accurate audiovisual information in a format that is easily understood by audiences less familiar with wind technology, leading to more positive attitudes toward wind projects.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: audiences less familiar with wind technology; moderator: immersive multimodal media
+    note: evidence: "leading to more positive attitudes toward wind projects"; reading: immersive media is claimed to improve attitudes; mechanism: more accurate audiovisual information that is easily understood.
+END ITEM

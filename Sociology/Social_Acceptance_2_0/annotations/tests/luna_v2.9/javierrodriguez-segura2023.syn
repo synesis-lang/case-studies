@@ -1,0 +1,61 @@
+SOURCE @javierrodriguez-segura2023
+    description: This study examines how plant location and size influence local acceptance of renewable electricity generation technologies in Jaén, Spain.
+    epistemic_model: Environmental social science; Social acceptance of renewable energy
+    method: Survey
+    technology: Photovoltaic technology; Wind energy; Biomass energy
+    location_type: Not_specified
+    geographic_context: Jaén
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: plant_location -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance of RE plants is influenced by their location"; reading: the study reports location as an influence on social acceptance without stating a direction; insight: plant location shapes social acceptance of renewable energy plants.
+    chain: plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance of RE plants is influenced by ... size"; reading: the study reports plant size as an influence on social acceptance without stating a direction; insight: plant size shapes social acceptance of renewable energy plants.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: Although the results suggest that all RE technologies are widely accepted, they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value.
+    zone: Result
+    chain: photovoltaic_technology -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "a preference for photovoltaic energy"; reading: the reported preference indicates greater acceptance of photovoltaic technology; insight: acceptance is broad but varies by technology.
+    chain: medium_plant_size -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "a preference ... for medium-sized plants"; reading: the reported preference indicates greater acceptance of medium-sized plants; insight: acceptance is broad but varies by plant size.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: This article provides information and recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition that is required in order for agreed climate targets to be met.
+    zone: Conclusion
+    chain: social_barriers -> CONSTRAINS -> re_implementation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social barriers to the implementation of RE technologies"; reading: social barriers are presented as restricting implementation; insight: social barriers impede renewable energy implementation.
+    chain: re_implementation -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "helping accelerate the energy transition"; reading: reduced barriers and facilitated implementation are proposed as helping accelerate the transition; insight: facilitating implementation is expected to speed the energy transition.
+    chain: energy_transition -> ENABLES -> climate_targets
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the energy transition that is required in order for agreed climate targets to be met"; reading: the transition is described as necessary for meeting climate targets; insight: meeting the targets depends on the energy transition.
+END ITEM

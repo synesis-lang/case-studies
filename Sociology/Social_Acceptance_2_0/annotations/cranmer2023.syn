@@ -1,0 +1,77 @@
+SOURCE @cranmer2023
+    description: Provides a baseline of US East Coast residents' visual preferences for offshore wind farms, examining how distance from shore, project size, turbine size and bird presence affect visual perception and willingness to accept projects.
+    epistemic_model: Environmental psychology; Visual impact assessment
+    method: Discrete choice experiment
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: US East Coast
+    stakeholders: Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cranmer2023
+    text: We examine how a wind farm's distance from the shore, project size, and turbine size factor into viewers' visual perception and willingness to accept potential projects.
+    zone: Aim
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "distance from the shore"; reading: examined as a factor of willingness to accept; insight: distance from shore is a candidate driver of visual acceptance.
+    chain: design_adaptation -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: project size and turbine size
+    note: evidence: "project size, and turbine size"; reading: design attributes examined for effect on willingness to accept; insight: design choices such as larger turbines may shape acceptance.
+    observation: design_adaptation stands in for project size and turbine size.
+END ITEM
+
+ITEM @cranmer2023
+    text: In addition, we test whether the presence of birds in the images impacts viewers' preferences for proposed projects.
+    zone: Aim
+    chain: environmental_impact -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: images with birds
+    note: evidence: "presence of birds in the images impacts viewers' preferences"; reading: tested effect without stated answer; insight: environmental cues may alter visual preference.
+END ITEM
+
+ITEM @cranmer2023
+    text: We find that distance from shore is overwhelmingly the most important factor for social acceptance, followed by project size, while turbine size had an insignificant effect.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "distance from shore is overwhelmingly the most important factor"; reading: sign inferred from greater distance being preferred is not stated, so direction unspecified in text; insight: distance dominates acceptance over other design attributes.
+    chain: design_adaptation -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: project size
+    note: evidence: "followed by project size"; reading: second most important factor; insight: project size matters but less than distance.
+    chain: design_adaptation -> INFLUENCES -> social_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: turbine size
+    note: evidence: "turbine size had an insignificant effect"; reading: non-significance, not proof of absence; insight: larger turbines did not measurably change acceptance.
+END ITEM
+
+ITEM @cranmer2023
+    text: For participants who viewed images with birds, distance was the only significant factor.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants who viewed images with birds
+    note: evidence: "distance was the only significant factor"; reading: bird presence leaves only distance significant; insight: distance remains key even when other cues are present.
+END ITEM
+
+ITEM @cranmer2023
+    text: Our results suggest that getting to 30 GW by 2030 will require greater attention to public attitudes toward the visual impacts of proposed projects with a focus on the distance from shore.
+    zone: Conclusion
+    chain: attitude -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: attitudes toward visual impacts, focus on distance from shore
+    note: evidence: "will require greater attention to public attitudes"; reading: requirement statement, so hypothetical; insight: deployment targets depend on addressing visual-impact attitudes, especially distance.
+END ITEM

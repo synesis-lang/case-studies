@@ -1,0 +1,31 @@
+SOURCE @diaz-motta2023
+    description: Literature review of the production of renewable ammonia from offshore wind energy, identifying its strengths and challenges for achieving competitiveness.
+    epistemic_model: Energy systems engineering; Techno-economic assessment
+    method: Literature review; Comparative analysis
+    technology: Offshore wind-powered ammonia; Solid oxide electrolysis; Haber-Bosch synthesis
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @diaz-motta2023
+    text: The high production cost of offshore wind energy ammonia, ranging from 600 USD/t NH3 to 1500 USD/t NH3 is identified as the main barrier to its deployment.
+    zone: Result
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the main barrier to its deployment"; reading: cost is stated as a limiter of deployment; insight: economic competitiveness, not social factors, is the main obstacle to offshore wind ammonia uptake.
+END ITEM
+
+ITEM @diaz-motta2023
+    text: However, a significant reduction in the capital cost of offshore wind energy and electrolyzers in the long term as well as enhancements in the operational flexibility of the Haber-Bosch synthesis could make it affordable.
+    zone: Conclusion
+    chain: cost -> INFLUENCES -> economic_viability
+    status: Hypothetical
+    sign: Negative
+    condition: phase: long term; setting: capital cost of offshore wind and electrolyzers
+    note: evidence: "could make it affordable"; reading: hedged prediction that lower cost improves viability; insight: cost reduction is the conditional path to affordability.
+END ITEM

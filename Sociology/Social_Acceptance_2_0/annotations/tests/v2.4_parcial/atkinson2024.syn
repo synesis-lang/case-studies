@@ -1,0 +1,83 @@
+SOURCE @atkinson2024
+    description: The study examines whether optimizing environmental monitoring at geologic CO2 storage sites degrades stakeholder assurance, testing how message complexity and social norms affect public views of CCS.
+    epistemic_model: Not specified
+    method: Survey; Factorial experiment
+    technology: Carbon capture and storage
+    location_type: Mixed
+    geographic_context: Texas; Louisiana; Florida
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @atkinson2024
+    text: Environmental monitoring at geologic CO2 storage sites is required by regulations for the purposes of environmental protection and emissions accounting in the case of leakage to surface.
+    zone: Background
+END ITEM
+
+ITEM @atkinson2024
+    text: However, another very important goal of environmental monitoring is to assure stakeholders that the project is monitored for safety and effectiveness.
+    zone: Background
+    chain: environmental_monitoring -> INFLUENCES -> stakeholder_assurance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "assure stakeholders that the project is monitored for safety and effectiveness"; reading: monitoring is presented as a goal-oriented means of providing assurance, a positive effect stated as established.
+END ITEM
+
+ITEM @atkinson2024
+    text: With current efforts to optimize monitoring for cost-effectiveness, the question remains: will optimization of monitoring approaches degrade stakeholder assurance, or do heavily-instrumented sites communicate higher risk to a stakeholder?
+    zone: Gap
+    chain: monitoring_optimization -> INFLUENCES -> stakeholder_assurance
+    status: Investigated
+    sign: Negative
+    condition: study scope
+    note: evidence: "will optimization of monitoring approaches degrade stakeholder assurance"; reading: posed as an open question, so the relation is investigated; the degrading direction is the one asked about.
+    chain: monitoring_instrumentation -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "do heavily-instrumented sites communicate higher risk to a stakeholder"; reading: open question about whether heavy instrumentation raises perceived risk.
+END ITEM
+
+ITEM @atkinson2024
+    text: We report the results of a stakeholder survey in Gulf Coast states of the US where carbon capture and storage (CCS) is developing quickly.
+    zone: Method
+END ITEM
+
+ITEM @atkinson2024
+    text: We rely on a 2 by 2 factorial experiment in which we manipulate message complexity (complex v. simple) and social norm (support from scientists v. support from community members).
+    zone: Method
+    chain: message_complexity -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: moderator: social norm
+    note: evidence: "manipulate message complexity (complex v. simple)"; reading: manipulated experimentally, but the outcome is only implied by the abstract (support for CCS is measured) and no result is reported.
+    chain: social_norm -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: moderator: message complexity
+    note: evidence: "social norm (support from scientists v. support from community members)"; reading: manipulated in the experiment; effect on support is tested but not reported.
+    observation: The abstract does not name the outcome variable of the manipulations; support for CCS is inferred from the measured attitudes listed later.
+END ITEM
+
+ITEM @atkinson2024
+    text: Subjects were randomly assigned to one of four conditions: 1) complex message with scientist support; 2) complex message with community member support; 3) simple message with scientist support; or 4) simple message with community member support.
+    zone: Method
+END ITEM
+
+ITEM @atkinson2024
+    text: In addition to the experimental stimuli, subjects were also asked about their need for cognition, attitudes toward science and scientists, attitudes about climate change and support for carbon capture and storage (CCS).
+    zone: Method
+END ITEM
+
+ITEM @atkinson2024
+    text: Our sample is drawn from residents in states bordering the western Gulf of Mexico (Texas, Louisiana, Florida) where CO2 geologic storage is being planned both onshore and offshore.
+    zone: Object
+END ITEM
+
+ITEM @atkinson2024
+    text: The results offer important implications for public outreach efforts to key stakeholders.
+    zone: Conclusion
+    observation: No specific finding or relation is reported in the abstract.
+END ITEM

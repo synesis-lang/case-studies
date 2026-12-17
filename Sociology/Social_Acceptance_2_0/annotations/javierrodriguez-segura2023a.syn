@@ -1,0 +1,31 @@
+SOURCE @javierrodriguez-segura2023a
+    description: The study aims to show the factors influencing the perception and acceptance of renewable energy in two European case studies, Jaen province (Spain) and Somogy County (Hungary).
+    epistemic_model: Social acceptance of renewable energy; Energy transition studies
+    method: Survey; Statistical analysis; Contingency tables; Chi-square test; Cramer's V
+    technology: Renewable energy technologies; Solar PV
+    location_type: Not_specified
+    geographic_context: Jaen; Somogy County
+    stakeholders: Residents
+    scale: Macro
+END SOURCE
+
+ITEM @javierrodriguez-segura2023a
+    text: Although the general acceptance of renewable energy in Europe is high, this perception is frequently very different in the local context where renewable energy projects are located, which can be an obstacle to the energy transition.
+    zone: Background
+    chain: community_acceptance -> CONSTRAINS -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: local contexts where projects are located, where perception differs from general acceptance
+    note: evidence: "can be an obstacle to the energy transition"; reading: low local acceptance is presented as a possible barrier, hedged with 'can'; insight: high general acceptance can mask local opposition that hinders the transition.
+    observation: Local-level acceptance is contrasted with general European acceptance.
+END ITEM
+
+ITEM @javierrodriguez-segura2023a
+    text: The applied tests show a high acceptability of all the proposed technologies and locations, with a preference for solar photovoltaic installations and medium sizes, in uncultivated or environmentally degraded areas.
+    zone: Result
+    chain: site_location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: preferred settings are uncultivated or environmentally degraded areas
+    note: evidence: "preference for solar photovoltaic installations and medium sizes, in uncultivated or environmentally degraded areas"; reading: acceptability varies with location and is highest for degraded sites; insight: acceptance depends on the type of site where projects are placed.
+END ITEM

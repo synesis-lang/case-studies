@@ -1,0 +1,41 @@
+SOURCE @mt17_13
+END SOURCE
+
+ITEM @mt17_13
+    verso: Mt 17.13
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entenderam
+    polaridade: afirmada
+    trecho_pt: entenderam os discípulos
+    trecho_gr: συνηκαν οι μαθηται
+    evidencia: os discípulos (οι μαθηται) são o sujeito do verbo entenderam (συνηκαν)
+    chain: mathetes -> EXERCE -> syniemi
+    nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+END ITEM
+
+ITEM @mt17_13
+    verso: Mt 17.13
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entenderam
+    polaridade: afirmada
+    trecho_pt: entenderam os discípulos que lhes dizia isto a respeito de João Batista
+    trecho_gr: συνηκαν οι μαθηται οτι περι ιωαννου του βαπτιστου ειπεν αυτοις
+    evidencia: o objeto do entender é introduzido por οτι: que lhes dizia isto a respeito de João Batista (περι ιωαννου του βαπτιστου)
+    chain: syniemi -> APREENDE -> ioannes
+    nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+END ITEM
+
+ITEM @mt17_13
+    verso: Mt 17.13
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entenderam
+    polaridade: afirmada
+    trecho_pt: entenderam os discípulos que [...] lhes dizia
+    trecho_gr: συνηκαν οι μαθηται οτι [...] ειπεν αυτοις
+    evidencia: [implícito] o que os discípulos entendem é o que Jesus lhes dizia (ειπεν αυτοις); o entendimento procede da palavra de Jesus
+    chain: syniemi -> PROCEDE_DE -> iesous
+    nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+END ITEM

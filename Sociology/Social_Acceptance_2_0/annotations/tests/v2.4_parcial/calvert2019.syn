@@ -1,0 +1,72 @@
+SOURCE @calvert2019
+    description: The paper develops a socioecological, landscape-based perspective on energy transition and applies it to Bermuda to examine how land-use systems and landscape values shape renewable energy deployment.
+    epistemic_model: Not specified
+    method: Case study
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Bermuda
+    studied_population: Not specified
+    scale: Micro
+    period: 1819-2019
+END SOURCE
+
+ITEM @calvert2019
+    text: Energy production systems all over the world are in the early stages of a structural shift from below ground fossil fuels toward above ground energy flows i.e., solar, wind, biomass, and other forms of renewable energy. In other words, the energy transition implies a profound landscape transformation.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> environment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the energy transition implies a profound landscape transformation"; reading: energy transition is stated to change landscapes, direction unspecified; landscape is mapped to the environment concept.
+END ITEM
+
+ITEM @calvert2019
+    text: Theories and practices in energy transition management are currently underpinned by `society-technology' or sociotechnical perspectives drawn from sustainability transition studies, which foreground political-economic rhythms and institutions that contribute to infrastructure lock-in and path dependence.
+    zone: Background
+END ITEM
+
+ITEM @calvert2019
+    text: The significance of these dominant views notwithstanding, they are inattentive to the challenges of landscape transformation and often relegate geographic space to a backdrop upon which sociotechnical transitions take place.
+    zone: Gap
+END ITEM
+
+ITEM @calvert2019
+    text: The purpose of this paper is to foreground a `society-environment' or socioecological perspective of energy transition and, in so doing, begin to take seriously its spatial dimensions.
+    zone: Aim
+END ITEM
+
+ITEM @calvert2019
+    text: Our approach brings the energy landscape concept into dialogue with ideas about the production of space and materiality in order to conceptualize the ways in which an energy transition is intertwined with material landscapes (e.g., landscape aesthetics and land-use patterns), territorial structures acting upon landscapes (e.g., land-use planning policy), and social values drawn from and embedded in those landscapes (e.g., emotional attachments and livelihood strategies).
+    zone: Method
+END ITEM
+
+ITEM @calvert2019
+    text: We apply this approach to an analysis of energy transitions on the British overseas territory of Bermuda from circa 1819 to present day.
+    zone: Method
+END ITEM
+
+ITEM @calvert2019
+    text: The research highlights the broader landscape transformations throughout the island's efforts to establish itself as a British Royal Navy coaling station and then as a tourist destination, and links these histories to the contemporary political ecological factors shaping renewable energy deployment on the island.
+    zone: Result
+    chain: environment -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: Bermuda
+    note: evidence: "contemporary political ecological factors shaping renewable energy deployment on the island"; reading: historical landscape transformations are linked to factors shaping deployment; direction unspecified.
+END ITEM
+
+ITEM @calvert2019
+    text: More specifically, the research identifies how land-use systems and landscape values contribute to `lock in' and `path dependency' that must be destabilized in order to facilitate energy transitions.
+    zone: Result
+    chain: values -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Negative
+    condition: joint with: land-use systems
+    note: evidence: "land-use systems and landscape values contribute to `lock in' and `path dependency' that must be destabilized in order to facilitate energy transitions"; reading: lock-in and path dependency produced by land use and landscape values impede transitions; the lock-in step is collapsed into a direct effect.
+    observation: Land-use systems have no ontology concept and are recorded in the condition of the landscape-values bundle.
+END ITEM
+
+ITEM @calvert2019
+    text: Practically, the paper highlights the need to integrate energy planning with collaborative land-use planning as part of energy transition management.
+    zone: Conclusion
+END ITEM

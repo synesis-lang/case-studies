@@ -1,0 +1,32 @@
+SOURCE @bal2023a
+    description: Review of how individual-level fairness perceptions are studied in energy social science, aiming to map extensions of fairness conceptualizations and measures for a just energy transition.
+    epistemic_model: Energy justice; Environmental psychology; Social justice theory
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Citizens; Consumers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @bal2023a
+    text: We argue that the individual-level perception measures are insufficiently developed within this field, while they are vital for a successful just energy transition.
+    zone: Gap
+    chain: risk_perception -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "they are vital for a successful just energy transition"; reading: individual-level perception measures are argued to be a prerequisite, so ENABLES; insight: underdeveloped perception measures are framed as a bottleneck for a just transition.
+    observation: The concept risk_perception is a poor fit for individual-level perception measures; the closest existing concept was used.
+END ITEM
+
+ITEM @bal2023a
+    text: Importantly, for a successful global energy transition, in-depth insight into the principles underlying people's justice judgments is necessary.
+    zone: Conclusion
+    chain: knowledge -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "in-depth insight into the principles underlying people's justice judgments is necessary"; reading: stated requirement, so ENABLES and Hypothetical; insight: understanding the principles behind justice judgments is positioned as a precondition for global transition success.
+END ITEM

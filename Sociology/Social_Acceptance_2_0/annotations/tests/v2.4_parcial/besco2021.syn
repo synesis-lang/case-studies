@@ -1,0 +1,85 @@
+SOURCE @besco2021
+    description: The study compares public opinion on fracking, clean energy and energy transition in Saskatchewan and North Dakota and examines key predictors of support, separating economic ideology, partisanship and economic ties to industry.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Hydraulic fracturing; Clean energy technologies
+    location_type: Onshore
+    geographic_context: Saskatchewan; North Dakota
+    studied_population: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @besco2021
+    text: The acceleration of climate change necessitates an energy transition in Canada and the United States - one that runs directly counter to the recent explosion of fossil fuel extraction through fracking technology.
+    zone: Background
+    chain: energy_transition -> CONSTRAINS -> fossil_fuel_dependence
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "runs directly counter to the recent explosion of fossil fuel extraction"; reading: the transition is presented as opposed to fracking-based extraction, coded as a restricting relation; no mechanism stated.
+    observation: The energy transition is framed as incompatible with fossil fuel extraction; the concept fossil_fuel_dependence is used as the closest existing node for fracking-based extraction.
+END ITEM
+
+ITEM @besco2021
+    text: Is there public support for transition? What are the key predictors?
+    zone: Aim
+    chain: energy_transition -> SUPPORTED-BY -> citizens
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Is there public support for transition?"; reading: posed as an open research question without a proposed answer, hence Investigated.
+END ITEM
+
+ITEM @besco2021
+    text: This paper examines public opinion in two neighboring jurisdictions that experienced a hydraulic fracturing boom: Saskatchewan and North Dakota.
+    zone: Object
+END ITEM
+
+ITEM @besco2021
+    text: Survey data is used to describe and compare opinions on fracking, clean energy, and energy transition.
+    zone: Method
+END ITEM
+
+ITEM @besco2021
+    text: We find that compared to people in Saskatchewan, North Dakotans actually see less of a conflict between clean energy and fracking: they are more supportive of both.
+    zone: Result
+    observation: A cross-jurisdiction comparison of levels of support, not a relation between concepts; no defensible chain.
+END ITEM
+
+ITEM @besco2021
+    text: We examine predictors suggested by previous research, but aim to more carefully separate economic ideology, partisanship, and economic ties to industry.
+    zone: Aim
+END ITEM
+
+ITEM @besco2021
+    text: Economic ideology functions as expected, in essentially the same way across jurisdictions.
+    zone: Result
+    observation: The direction and outcome of the predictor effect are not specified in the abstract, so no chain is coded.
+END ITEM
+
+ITEM @besco2021
+    text: Partisanship is clearly correlated to attitudes towards energy policy in North Dakota, but the relationship is asymmetric by party and issue.
+    zone: Result
+    chain: partisanship -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: North Dakota; moderator: party and issue
+    note: evidence: "Partisanship is clearly correlated to attitudes towards energy policy in North Dakota"; reading: correlational wording gives RELATES-TO with no stated direction; the asymmetry by party and issue qualifies the relation.
+END ITEM
+
+ITEM @besco2021
+    text: The same asymmetry is not true in Saskatchewan.
+    zone: Result
+    chain: partisanship -> RELATES-TO -> attitude
+    status: Negated
+    sign: Unspecified
+    condition: subgroup: Saskatchewan; moderator: party and issue
+    note: evidence: "The same asymmetry is not true in Saskatchewan"; reading: the asymmetric partisanship-attitude relation is explicitly said not to hold in this jurisdiction.
+END ITEM
+
+ITEM @besco2021
+    text: In North Dakota, there is substantial public support for more investment in clean energy, but much less support for energy transition, while in Saskatchewan, the issue is not politicized.
+    zone: Conclusion
+    observation: Describes levels of support and politicization, not a relation between concepts; no defensible chain.
+END ITEM

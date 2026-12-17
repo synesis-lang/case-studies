@@ -1,0 +1,53 @@
+SOURCE @olvermann2024
+    description: The study examines public attitudes toward electrical field cultivation in agriculture and tests whether value-congruent benefit information enhances positive attitudes, to inform communication strategies for system changes in unfamiliar sectors.
+    epistemic_model: Environmental psychology; Science and risk communication
+    method: Survey; Path analysis
+    technology: Electrical field cultivation
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @olvermann2024
+    text: Although the different benefit foci did not reveal significant differences, problem awareness and knowledge were found to predict positive attitudes toward EFC.
+    zone: Result
+    chain: public_awareness -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "problem awareness and knowledge were found to predict positive attitudes toward EFC"; reading: predictive wording, so INFLUENCES positive; insight: awareness of the underlying problem, rather than benefit framing, is associated with favourable attitudes.
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "knowledge were found to predict positive attitudes"; reading: parallel predictor of attitudes; insight: knowledge contributes to favourable attitudes independently of the benefit focus of the information.
+    chain: communication -> INFLUENCES -> attitude
+    status: Inconclusive
+    sign: Unspecified
+    condition: moderator: different benefit foci of information
+    note: evidence: "different benefit foci did not reveal significant differences"; reading: non-significance, so Inconclusive; insight: value-congruent benefit framing did not measurably shift attitudes.
+    observation: The benefit focus is represented as communication content.
+END ITEM
+
+ITEM @olvermann2024
+    text: For once, results highlight the need to foster overall problem awareness for fossil fuels to garner public support for various pathways.
+    zone: Conclusion
+    chain: public_awareness -> ENABLES -> public_support
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: awareness of problem of fossil fuels
+    note: evidence: "need to foster overall problem awareness for fossil fuels to garner public support"; reading: stated requirement, so ENABLES and Hypothetical; insight: support for transition pathways depends on a shared understanding of the fossil fuel problem.
+END ITEM
+
+ITEM @olvermann2024
+    text: Additionally, results underscore the perceived lack of personal affectedness by transition pathways as a barrier to responding to communication strategies, specifically in unfamiliar sectors such as agriculture.
+    zone: Conclusion
+    chain: personal_and_social_factors -> CONSTRAINS -> communication
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: unfamiliar sectors such as agriculture
+    note: evidence: "perceived lack of personal affectedness ... as a barrier to responding to communication strategies"; reading: barrier wording, so CONSTRAINS; the lack of personal affectedness is the limiter; insight: people who feel unaffected respond less to communication, especially in unfamiliar sectors.
+    observation: Personal affectedness is mapped to the existing concept personal_and_social_factors.
+END ITEM

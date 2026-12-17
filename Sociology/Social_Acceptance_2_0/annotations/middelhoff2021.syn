@@ -1,0 +1,31 @@
+SOURCE @middelhoff2021
+    description: Evaluates the technical and economic feasibility of a rice-straw-fed hybrid concentrated solar biomass plant in the Riverina-Murray region of Australia.
+    epistemic_model: Techno-economic assessment; Energy systems engineering
+    method: Case study; Modelling
+    technology: Hybrid concentrated solar biomass (HCSB) plant; Concentrated solar power; Biomass boiler
+    location_type: Onshore
+    geographic_context: Riverina-Murray
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @middelhoff2021
+    text: Cost-efficient dispatchable renewable technologies are critical for enabling the energy transition towards 100% renewable generation.
+    zone: Background
+    chain: technology_performance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "critical for enabling the energy transition"; reading: stated as a prerequisite, so ENABLES; insight: cost-efficient dispatchable technologies are framed as a precondition for the transition; the concept is mapped loosely to technology_performance.
+END ITEM
+
+ITEM @middelhoff2021
+    text: Considering the economic feasibility, assuming an internal rate of return (IRR) of 11%, viable deployment requires an electricity price of AU 120-350/MWh.
+    zone: Result
+    chain: pricing -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: assuming an internal rate of return of 11%
+    note: evidence: "viable deployment requires an electricity price"; reading: requirement wording gives a prerequisite, so ENABLES; insight: deployment viability depends on reaching a threshold electricity price.
+END ITEM

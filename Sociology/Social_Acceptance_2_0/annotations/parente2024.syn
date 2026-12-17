@@ -1,0 +1,53 @@
+SOURCE @parente2024
+    description: Examines stakeholders' perceptions of hydrogen production sources through a social construction of technology lens, addressing the gap in studies focused on hydrogen production.
+    epistemic_model: Social construction of technology; Social representations theory
+    method: Interviews; Survey
+    technology: Hydrogen production
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Stakeholders; NGOs
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @parente2024
+    text: Their perceptions are based on prior knowledge of hydrogen technologies, with participants seeking information from specialized sources or from activities promoted by their organizations.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceptions are based on prior knowledge of hydrogen technologies"; reading: prior knowledge is the basis of perceptions, affirmed as a finding; insight: perceptions of hydrogen production are anchored in existing knowledge rather than formed anew.
+    observation: Perceptions are coded as attitude.
+END ITEM
+
+ITEM @parente2024
+    text: Furthermore, unlike the benefits, the perception of risk appears to have no impact on perceptions' construction.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> attitude
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perception of risk appears to have no impact"; reading: hedged no-effect finding, so Inconclusive; insight: perceived benefits, not risks, appear to shape hydrogen perceptions.
+END ITEM
+
+ITEM @parente2024
+    text: High confidence in science appears to minimize the recognition of potential risks and bolster the recognition of potential benefits.
+    zone: Result
+    chain: trust -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: high confidence in science
+    note: evidence: "minimize the recognition of potential risks"; reading: hedged finding with appears; insight: confidence in science lowers risk recognition.
+    observation: Confidence in science is coded as trust.
+END ITEM
+
+ITEM @parente2024
+    text: This exclusion of civil society from decision-making may justify the NGO group's critical stance towards hydrogen.
+    zone: Conclusion
+    chain: participation -> INFLUENCES -> attitude
+    status: Hypothetical
+    sign: Positive
+    condition: subgroup: NGO group
+    note: evidence: "exclusion of civil society from decision-making may justify the NGO group's critical stance"; reading: speculative explanation, so Hypothetical; insight: exclusion from decision-making may drive critical stances among NGOs.
+END ITEM

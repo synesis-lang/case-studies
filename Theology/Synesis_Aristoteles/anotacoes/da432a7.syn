@@ -1,0 +1,38 @@
+SOURCE @da432a7
+END SOURCE
+
+ITEM @da432a7
+    bekker: 432a8
+    forma_gr: ξυνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: no one can learn or understand anything in the absence of sense
+    trecho_gr: οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη
+    evidencia: entender (ξυνείη) e aprender (μάθοι) coordenados por οὐδέ, sob a mesma negação
+    chain: syniemi -> ASSOCIA_SE_A -> manthano
+END ITEM
+
+ITEM @da432a7
+    bekker: 432a8
+    forma_gr: ξυνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: no one can learn or understand anything in the absence of sense
+    trecho_gr: οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη
+    evidencia: sem perceber (μὴ αἰσθανόμενος), ninguém entende (ξυνείη): a negação recai sobre o entender, e a falta de percepção é a condição que o bloqueia
+    chain: syniemi -> IMPEDIDO_POR -> aisthanomai
+END ITEM
+
+ITEM @da432a7
+    bekker: 432a8
+    forma_gr: ξυνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: no one can learn or understand anything in the absence of sense
+    trecho_gr: καὶ διὰ τοῦτο οὔτε μὴ αἰσθανόμενος μηθὲν οὐθὲν ἂν μάθοι οὐδὲ ξυνείη
+    evidencia: por isso (διὰ τοῦτο): o entender (ξυνείη) tem condição prévia na percepção (αἰσθανόμενος)
+    chain: syniemi -> PROCEDE_DE -> aisthanomai
+END ITEM

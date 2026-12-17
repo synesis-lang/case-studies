@@ -1,0 +1,42 @@
+SOURCE @lavidas2018
+    description: The study assesses the potential of combined offshore wind and wave energy stations west of Crete to complement wind production variability and reduce spatial constraints and public acceptance issues.
+    epistemic_model: Renewable energy engineering; Energy systems analysis
+    method: Spatio-temporal correlation analysis
+    technology: Offshore wind; Wave energy; Hybrid wind-wave stations
+    location_type: Offshore
+    geographic_context: Crete
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @lavidas2018
+    text: Offshore resources benefit from higher energy density, smaller visual impacts, and higher availability levels.
+    zone: Background
+    chain: site_location -> INFLUENCES -> visual_impact
+    status: Affirmed
+    sign: Negative
+    condition: setting: offshore locations
+    note: evidence: "smaller visual impacts"; reading: offshore siting is stated to bring smaller visual impacts; insight: offshore siting is presented as an advantage because it reduces visual impact, a common acceptance concern.
+END ITEM
+
+ITEM @lavidas2018
+    text: Temporal variability of production is a limiting factor for wider adaptation of large offshore farms.
+    zone: Gap
+    chain: uncertainty -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: large offshore farms
+    note: evidence: "limiting factor for wider adaptation"; reading: production variability is named as a limiter of deployment; insight: technical intermittency restricts the scaling of offshore wind.
+    observation: Temporal variability of production is mapped to the existing concept uncertainty.
+END ITEM
+
+ITEM @lavidas2018
+    text: Spatio-temporal correlation of wind and wave energy production exhibit that wind and wave hybrid stations can contribute significant amounts of clean energy, while at the same time reducing spatial constrains and public acceptance issues.
+    zone: Result
+    chain: technology_choice -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: wind and wave hybrid stations
+    note: evidence: "reducing spatial constrains and public acceptance issues"; reading: hybrid stations are said to reduce acceptance issues; insight: combining technologies is framed as easing acceptance problems, not directly tested.
+END ITEM

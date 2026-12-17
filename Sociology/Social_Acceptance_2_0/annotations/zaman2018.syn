@@ -1,0 +1,32 @@
+SOURCE @zaman2018
+    description: The study identifies and analyses the predominant factors related to coal-based power generation in Bangladesh and assesses their relative importance.
+    epistemic_model: Socio-technical transitions; Energy policy analysis
+    method: Systematic literature review; Interviews; Analytical Hierarchy Process
+    technology: Coal-based power generation
+    location_type: Onshore
+    geographic_context: Bangladesh
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @zaman2018
+    text: Conversely, developing countries tend to be locked in fossil fuels and foster coal-based energy structures, emphasizing reliable and cost-effective energy provision and sidelining environmental concerns.
+    zone: Background
+    chain: infrastructure_lock_in -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: developing countries
+    note: evidence: "locked in fossil fuels"; reading: lock-in framed as hindering low-carbon transition, implied by contrast with developed countries; insight: dependence on fossil infrastructure and priority on reliable, cheap supply can sideline low-carbon transformation.
+END ITEM
+
+ITEM @zaman2018
+    text: Participative policy frameworks should be deployed in coal plant projects, and active monitoring systems are necessary to reduce the negative consequences associated with increased electrification and energy consumption.
+    zone: Conclusion
+    chain: environmental_monitoring -> ENABLES -> environmental_impact
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "active monitoring systems are necessary to reduce the negative consequences"; reading: prescriptive requirement, so hypothetical; insight: managing coal expansion impacts is framed as dependent on monitoring.
+    observation: Environmental_impact stands in for the negative consequences to be reduced.
+END ITEM

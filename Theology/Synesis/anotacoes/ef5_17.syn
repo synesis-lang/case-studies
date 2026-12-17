@@ -1,0 +1,41 @@
+SOURCE @ef5_17
+END SOURCE
+
+ITEM @ef5_17
+    verso: Ef 5.17
+    forma_gr: συνιεντες
+    lema: syniemi
+    termo_pt: entendei
+    polaridade: ordenada
+    trecho_pt: não sejais imprudentes, mas entendei
+    trecho_gr: μη γινεσθε αφρονες αλλα συνιεντες
+    evidencia: entendei (συνιεντες) e imprudentes (αφρονες) em antítese explícita por αλλα (mas)
+    chain: syniemi -> OPOE_SE_A -> aphron
+    nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+END ITEM
+
+ITEM @ef5_17
+    verso: Ef 5.17
+    forma_gr: συνιεντες
+    lema: syniemi
+    termo_pt: entendei
+    polaridade: ordenada
+    trecho_pt: entendei qual seja a vontade
+    trecho_gr: συνιεντες τι το θελημα
+    evidencia: entendei (συνιεντες) qual seja a vontade (θελημα): o pronome interrogativo τι introduz o objeto do entender
+    chain: syniemi -> APREENDE -> thelema
+    nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+END ITEM
+
+ITEM @ef5_17
+    verso: Ef 5.17
+    forma_gr: συνιεντες
+    lema: syniemi
+    termo_pt: entendei
+    polaridade: ordenada
+    trecho_pt: entendei qual seja a vontade do Senhor
+    trecho_gr: συνιεντες τι το θελημα του κυριου
+    evidencia: entendei (συνιεντες) tem por objeto a vontade (το θελημα) do Senhor (του κυριου): genitivo que indica de quem procede a vontade
+    chain: syniemi -> APREENDE -> thelema -> PROCEDE_DE -> kyrios
+    nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+END ITEM

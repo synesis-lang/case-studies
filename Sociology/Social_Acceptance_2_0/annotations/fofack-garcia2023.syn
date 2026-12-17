@@ -1,0 +1,22 @@
+SOURCE @fofack-garcia2023
+    description: The study analyses how decision-makers validating the Environmental Impact Assessment of one of France's first floating offshore wind farms perceive and value the marine ecosystem, and how ecological factors shape licensing decisions.
+    epistemic_model: Social-ecological systems; Environmental governance
+    method: Ethnography; Network analysis
+    technology: Floating offshore wind
+    location_type: Offshore
+    geographic_context: Bay of Biscay
+    stakeholders: Policymakers; Local authorities
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @fofack-garcia2023
+    text: How do ecological factors shape decision-making, and what ecological factors are involved?
+    zone: Aim
+    chain: environmental_impact -> INFLUENCES -> policy
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "How do ecological factors shape decision-making"; reading: question posed without an answer, so Investigated; the concept policy stands in for decision-making; insight: licensing of floating wind is treated as shaped by ecological considerations, whose role is still to be established.
+    observation: Ecological factors are mapped to environmental_impact and decision-making to policy, the closest existing concepts.
+END ITEM

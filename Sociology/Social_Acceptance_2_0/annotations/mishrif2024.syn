@@ -1,0 +1,57 @@
+SOURCE @mishrif2024
+    description: Assesses Omani consumers' solar energy use, barriers, policy needs and willingness to use solar energy in the future for sustainable development.
+    epistemic_model: Energy transition studies; Consumer behaviour
+    method: Survey; Principal component analysis; Kruskal-Wallis H-test
+    technology: Solar PV
+    location_type: Not_specified
+    geographic_context: Oman
+    stakeholders: Consumers; Residents; Commercial units
+    scale: Meso
+    period: 2023
+END SOURCE
+
+ITEM @mishrif2024
+    text: However, energy transition towards renewables has been slow in developing countries, particularly in the oil-rich Arab Gulf countries.
+    zone: Gap
+    chain: energy_transition -> RELATES-TO -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "energy transition towards renewables has been slow"; reading: weak association; insight: slow transition in oil-rich contexts is framed as unresolved problem.
+END ITEM
+
+ITEM @mishrif2024
+    text: The main barriers identified include high installation costs, high maintenance costs, and lack of awareness.
+    zone: Result
+    chain: installation_cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "barriers identified include high installation costs"; reading: barrier means constraint on solar use; insight: upfront cost is a main barrier to solar uptake.
+    chain: public_awareness -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of awareness"; reading: awareness deficit noted, coded as awareness's own relation; insight: awareness is a prerequisite for solar uptake.
+    observation: Maintenance cost is not coded separately.
+END ITEM
+
+ITEM @mishrif2024
+    text: The potential for growth in solar energy consumption and use depends on the capacity of the government to provide substantial incentives, financial support, improved quality, implement public-private partnership programs, as well as introduce a clear solar energy policy.
+    zone: Conclusion
+    chain: economic_incentive -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "depends on the capacity of the government to provide substantial incentives"; reading: dependency wording gives prerequisite; insight: growth hinges on government capacity.
+    chain: public_private_cooperation -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "implement public-private partnership programs"; reading: prerequisite; insight: partnerships are seen as needed for growth.
+    chain: policy -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "introduce a clear solar energy policy"; reading: prerequisite; insight: policy clarity is seen as needed for solar growth.
+END ITEM

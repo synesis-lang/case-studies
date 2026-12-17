@@ -1,0 +1,53 @@
+SOURCE @wojcik-jurkiewicz2021
+    description: The study identifies how the Polish public perceives the determinants of decarbonisation within the energy transformation, in order to inform a sustainable energy strategy for Poland.
+    epistemic_model: Energy policy; Social acceptance research
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Poland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @wojcik-jurkiewicz2021
+    text: Governments must implement policies that are environmentally friendly, cost-effective, but, most of all, socially acceptable.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> policy
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "most of all, socially acceptable"; reading: prescriptive wording (must) makes social acceptance a prerequisite for policy implementation, so Hypothetical; insight: policy viability in decarbonisation depends on social acceptability beyond environmental and cost criteria.
+END ITEM
+
+ITEM @wojcik-jurkiewicz2021
+    text: Social acceptance risk plays a significant role in Poland, influencing the decarbonisation process.
+    zone: Background
+    chain: risk -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Social acceptance risk plays a significant role in Poland, influencing the decarbonisation process"; reading: asserted effect without direction, so sign Unspecified; insight: risk of low social acceptance is treated as a factor shaping the pace of decarbonisation.
+    observation: Decarbonisation is mapped to the existing concept energy_transition.
+END ITEM
+
+ITEM @wojcik-jurkiewicz2021
+    text: Societal awareness, how people perceive the government's actions, and what they expect in this regard is crucial.
+    zone: Conclusion
+    chain: public_awareness -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "is crucial"; reading: the sentence does not name the outcome; the outcome is taken from the surrounding decarbonisation context, so this is weakly supported; insight: public awareness, perceptions of government action and expectations are treated as key to decarbonisation.
+    chain: perception -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "is crucial"; reading: the sentence does not name the outcome; the outcome is taken from the surrounding decarbonisation context, so this is weakly supported; insight: public awareness, perceptions of government action and expectations are treated as key to decarbonisation.
+    chain: expectation -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "is crucial"; reading: the sentence does not name the outcome; the outcome is taken from the surrounding decarbonisation context, so this is weakly supported; insight: public awareness, perceptions of government action and expectations are treated as key to decarbonisation.
+    observation: The excerpt does not name the outcome; decarbonisation is taken from the abstract's context.
+END ITEM

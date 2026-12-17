@@ -1,0 +1,43 @@
+SOURCE @harrison-atlas2022
+    description: Investigates how wind technology development and innovation have shaped land use interactions with social and ecological systems and land area requirements in the United States.
+    epistemic_model: Land system science; Sustainability science
+    method: Spatial analysis
+    technology: Wind power
+    location_type: Onshore
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: 2000-2020
+END SOURCE
+
+ITEM @harrison-atlas2022
+    text: Since 2000, we find dynamic land occupancy patterns and regional trends that are driven by advancing technology and geographic factors.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> land_use_system
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "driven by advancing technology and geographic factors"; reading: wording of driving implies an effect with no stated direction; insight: technology change reshapes land occupancy patterns rather than leaving them static.
+    observation: Period start from 'Since 2000'; the end year is not given in the abstract.
+END ITEM
+
+ITEM @harrison-atlas2022
+    text: Despite broadly decreasing capacity densities, offsetting technology improvements have stabilized power densities.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "offsetting technology improvements have stabilized power densities"; reading: technology improvements counteract declining capacity density; insight: technological progress compensates for lower capacity density, maintaining power density.
+END ITEM
+
+ITEM @harrison-atlas2022
+    text: Increased land-use and sustainability feedback in technology and plant design will be critical to sustainable management of wind power.
+    zone: Conclusion
+    chain: sustainability_criteria -> ENABLES -> design_adaptation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will be critical to sustainable management of wind power"; reading: stated as a future requirement, hence hypothetical; insight: sustainable wind management depends on feeding land-use and sustainability considerations into technology and plant design.
+    observation: Concept names approximate the excerpt; 'design_adaptation' stands for technology and plant design changes.
+END ITEM

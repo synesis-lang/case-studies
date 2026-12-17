@@ -1,0 +1,52 @@
+SOURCE @bhattarai2024
+    description: The study investigates how socio-economic factors and climate change perceptions influence household energy preferences in Nepal, aiming to build a model of key variables and compare their respective impacts.
+    epistemic_model: Energy social science; Environmental behaviour research
+    method: Survey; Literature review; Regression analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Nepal
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bhattarai2024
+    text: Our study investigates the relatively unexplored relationships between socio-economic factors and perceptions of climate change and their influence on household energy preferences in developing contexts, taking the case of Nepal.
+    zone: Aim
+    chain: climate_change_belief -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "their influence on household energy preferences"; reading: climate perceptions examined as influencing energy preferences, mapped to attitude; insight: climate perception is treated as a possible driver of household energy choices, a relationship described as unexplored.
+    observation: Household energy preferences are mapped to the existing concept attitude; socio-economic factors are not named specifically so no chain was created for them.
+END ITEM
+
+ITEM @bhattarai2024
+    text: The identified key socio-economic factors include urbanization, education levels, and the availability of energy alternatives indicating a wide disparity in the energy access and use across the different socio-economic categories of Nepal.
+    zone: Result
+    chain: education_training -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "key socio-economic factors include urbanization, education levels"; reading: identified as significant factors in the energy preference models; insight: education shapes household energy preferences, with disparities across socio-economic categories.
+END ITEM
+
+ITEM @bhattarai2024
+    text: Hence, our findings highlight the need for better access to modern energy and financial incentives, mostly to the rural remote areas, and community-awareness initiatives throughout the country supported by comprehensive energy policies for sustainable renewable energy transition at the household level as well as in mitigation of the impacts of climate change.
+    zone: Conclusion
+    chain: electricity_access -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: rural remote areas
+    note: evidence: "need for better access to modern energy and financial incentives"; reading: prescriptive requirement, so Hypothetical; insight: household renewable transition is presented as dependent on access, incentives and supportive policy.
+    chain: economic_incentive -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: rural remote areas
+    note: evidence: "need for better access to modern energy and financial incentives"; reading: prescriptive requirement, so Hypothetical; insight: household renewable transition is presented as dependent on access, incentives and supportive policy.
+    chain: policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: rural remote areas
+    note: evidence: "need for better access to modern energy and financial incentives"; reading: prescriptive requirement, so Hypothetical; insight: household renewable transition is presented as dependent on access, incentives and supportive policy.
+END ITEM

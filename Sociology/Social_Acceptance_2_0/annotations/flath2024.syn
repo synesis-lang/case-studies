@@ -1,0 +1,42 @@
+SOURCE @flath2024
+    description: The study examines the coherence between the German federal and Länder hydrogen strategies and the coordination challenges in a multi-level federal system.
+    epistemic_model: Multi-level governance; Federalism studies
+    method: Not specified
+    technology: Hydrogen technologies
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @flath2024
+    text: We find a fragmentation of the different strategic goals and approaches towards the market ramp-up of hydrogen technologies, which results from a deficient multilateral coordination within the federal system.
+    zone: Result
+    chain: coordination -> INFLUENCES -> policy_framework
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "results from a deficient multilateral coordination"; reading: deficient coordination is stated as the cause of strategic fragmentation, so the effect of coordination on policy coherence is positive; insight: weak coordination in federal systems fragments hydrogen strategies, undermining a coherent market ramp-up.
+    observation: Concept 'coordination' is new; 'policy_framework' stands for the coherence of strategies.
+END ITEM
+
+ITEM @flath2024
+    text: Hydrogen coordination in Germany is constrained by party-political and territorial conflicts, but also by the interaction between intra- and intergovernmental dynamics.
+    zone: Result
+    chain: conflict -> CONSTRAINS -> coordination
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: party-political and territorial conflicts
+    note: evidence: "constrained by party-political and territorial conflicts"; reading: conflicts are stated as limiting coordination; insight: political and territorial conflicts, not only technical issues, limit hydrogen governance.
+END ITEM
+
+ITEM @flath2024
+    text: Thus, to prevent fragmentation of complex energy transition issues, such as hydrogen, regular coordination is required at both the intra- and intergovernmental levels.
+    zone: Conclusion
+    chain: coordination -> ENABLES -> policy_framework
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: intra- and intergovernmental levels
+    note: evidence: "regular coordination is required"; reading: coordination is a prerequisite for preventing fragmentation; a prescription, hence Hypothetical; insight: regular coordination across government levels is needed for coherent energy transition strategies.
+END ITEM

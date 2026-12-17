@@ -1,0 +1,32 @@
+SOURCE @mclachlan2009
+    description: The study assesses how opposition and support form in the case of the Wave Hub wave energy development in Cornwall, arguing that stakeholder responses relate to symbolic interpretations of the technology and place.
+    epistemic_model: Environmental sociology; Place and symbolic meaning theory
+    method: Interviews; Case study; Content analysis
+    technology: Wave energy
+    location_type: Offshore
+    geographic_context: Cornwall
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @mclachlan2009
+    text: It is argued that stakeholder responses to renewable energy developments are, in part, related to interpretations of what both the technology and the location or `place' are seen to represent or symbolise.
+    zone: Aim
+    chain: place_attachment -> RELATES-TO -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "stakeholder responses to renewable energy developments are, in part, related to interpretations"; reading: associative wording, so RELATES-TO; insight: responses depend partly on symbolic meanings of technology and place, not just on technical features.
+    observation: Concepts are approximated: place interpretations mapped to place_attachment and stakeholder responses to public_acceptance.
+END ITEM
+
+ITEM @mclachlan2009
+    text: These interpretations gave rise to various symbolic logics of opposition and support, some of which are outlined.
+    zone: Result
+    chain: socio-technical_narrative -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "gave rise to various symbolic logics of opposition and support"; reading: causal wording, direction varies; insight: symbolic interpretations generate both opposition and support rather than a single response.
+END ITEM

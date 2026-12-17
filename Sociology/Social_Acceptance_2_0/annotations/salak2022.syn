@@ -1,0 +1,42 @@
+SOURCE @salak2022
+    description: Examines how mixes of wind, photovoltaic and power line renewable energy infrastructure affect people's preferences for different landscape types in Switzerland.
+    epistemic_model: Landscape preference research; Environmental psychology
+    method: Survey; Discrete choice experiment; Hierarchical Bayes analysis; Choice simulation
+    technology: Wind; Solar PV; Power lines
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @salak2022
+    text: This paper examines how mixes (wind, photovoltaic, power lines) of different renewable energy infrastructure (REI) impact people's preferences for various landscape types.
+    zone: Aim
+    chain: deployment -> INFLUENCES -> preference
+    status: Investigated
+    sign: Unspecified
+    condition: setting: varying landscape types
+    note: evidence: "how mixes (wind, photovoltaic, power lines) of different renewable energy infrastructure (REI) impact people's preferences"; reading: investigated question about effect of infrastructure mixes on preferences, direction unstated; insight: preferences depend on the combination of infrastructure and landscape context.
+    observation: Deployment stands for renewable energy infrastructure.
+END ITEM
+
+ITEM @salak2022
+    text: REI scenarios including overhead power lines perform consistently lower than scenarios without power lines.
+    zone: Result
+    chain: deployment -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: scenarios with overhead power lines
+    note: evidence: "scenarios including overhead power lines perform consistently lower"; reading: power line inclusion lowers preference; insight: power lines make infrastructure scenarios less preferred.
+END ITEM
+
+ITEM @salak2022
+    text: Overall, high preferences for scenarios with low REI indicate that society still lacks awareness of the need for massive REI implementation to achieve a sustainable energy transition.
+    zone: Conclusion
+    chain: public_awareness -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "society still lacks awareness of the need for massive REI implementation"; reading: interpretation hedged by indicate; the lack of awareness is noted; insight: preference for low infrastructure reveals an awareness deficit that hinders the scale of deployment needed.
+END ITEM

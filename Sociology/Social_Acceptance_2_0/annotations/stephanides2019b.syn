@@ -1,0 +1,37 @@
+SOURCE @stephanides2019b
+    description: The study explores public attitudes and acceptability among Aegean islanders towards green energy solutions from the TILOS battery storage project, to inform sustainable energy transition on non-interconnected islands.
+    epistemic_model: Social acceptance of energy; Market segmentation
+    method: Survey; Segmentation analysis
+    technology: Battery energy storage; Renewable energy technologies
+    location_type: Onshore
+    geographic_context: Aegean Sea islands
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @stephanides2019b
+    text: However, past research at an international level suggests that local opposition might undermine otherwise promising transition plans.
+    zone: Background
+    chain: energy_transition -> CONTESTED-BY -> residents
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "local opposition might undermine otherwise promising transition plans"; reading: opposition by locals framed as a possible threat, hedged with might; insight: local resistance can derail technically promising transition plans.
+    observation: Opposition is attributed to past international research.
+END ITEM
+
+ITEM @stephanides2019b
+    text: Numerous personal/demographic factors influence the likelihood of accepting specific sustainable energy technologies and, subsequently, only a group of individuals who are young, male, knowledgeable and concerned about the environment are expected to support the proposed technological transition.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Numerous personal/demographic factors influence the likelihood of accepting"; reading: direction unspecified; insight: acceptance is unevenly distributed across demographic groups.
+    chain: knowledge -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: young, male islanders
+    note: evidence: "young, male, knowledgeable and concerned about the environment are expected to support"; reading: support expected only for a specific segment; insight: full replication support is limited to a narrow segment.
+END ITEM

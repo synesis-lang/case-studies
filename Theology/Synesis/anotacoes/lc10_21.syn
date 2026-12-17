@@ -1,0 +1,42 @@
+SOURCE @lc10_21
+END SOURCE
+
+ITEM @lc10_21
+    verso: Lc 10.21
+    forma_gr: συνετων
+    lema: synetos
+    termo_pt: entendidos
+    polaridade: afirmada
+    trecho_pt: escondeste estas coisas aos sábios e entendidos
+    trecho_gr: απεκρυψας ταυτα απο σοφων και συνετων
+    evidencia: Pai (πατερ) escondeste (απεκρυψας) estas coisas dos entendidos (συνετων): o verbo esconder, com sujeito Pai e complemento com a preposição απο, indica que Deus removeu a revelação do grupo dos entendidos.
+    chain: pater -> REMOVE -> synetos
+    nota: a Almeida traduz o adjetivo plural συνετων pelo substantivo plural "entendidos"
+END ITEM
+
+ITEM @lc10_21
+    verso: Lc 10.21
+    forma_gr: συνετων
+    lema: synetos
+    termo_pt: entendidos
+    polaridade: afirmada
+    trecho_pt: aos sábios e entendidos
+    trecho_gr: απο σοφων και συνετων
+    evidencia: sábios (σοφων) e (και) entendidos (συνετων) coordenados por και, ambos regidos pela preposição απο
+    chain: synetos -> ASSOCIA_SE_A -> sophos
+    nota: a Almeida traduz o adjetivo plural συνετων pelo substantivo plural "entendidos"
+END ITEM
+
+ITEM @lc10_21
+    verso: Lc 10.21
+    forma_gr: συνετων
+    lema: synetos
+    termo_pt: entendidos
+    polaridade: afirmada
+    trecho_pt: escondeste estas coisas aos sábios e entendidos, e as revelaste às crianças
+    trecho_gr: απεκρυψας ταυτα απο σοφων και συνετων και απεκαλυψας αυτα νηπιοις
+    evidencia: entendidos (συνετων) e crianças (νηπιοις) em contraste explícito: Deus escondeu dos primeiros e revelou aos segundos, marcado pela oposição απο...αποκαλυπτω
+    chain: synetos -> OPOE_SE_A -> nepios
+    nota: a Almeida traduz o adjetivo plural συνετων pelo substantivo plural "entendidos"
+END ITEM
+

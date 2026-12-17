@@ -1,0 +1,33 @@
+SOURCE @gordon2023a
+    description: The paper develops a socio-technical systems framework for overcoming barriers to the domestic hydrogen transition in the UK, covering both techno-economic and social acceptance dimensions.
+    epistemic_model: Socio-technical systems theory; Energy transitions
+    method: Not specified
+    technology: Hydrogen
+    location_type: Not_specified
+    geographic_context: United Kingdom
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @gordon2023a
+    text: However, prospective hydrogen futures, and especially the domestic hydrogen transition, face multiple barriers which reflect the cross-sectoral dynamics of achieving economies of scale and social acceptance.
+    zone: Gap
+    chain: multi-faceted_dynamics -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: domestic hydrogen transition
+    note: evidence: "face multiple barriers which reflect the cross-sectoral dynamics"; reading: barriers are tied to dynamics of achieving scale and acceptance, coded as a constraint on deployment; insight: acceptance is one of several interlinked cross-sectoral conditions that hinder the domestic transition.
+    observation: Deployment stands for the hydrogen transition; the barriers are attributed to dynamics of achieving economies of scale and social acceptance.
+END ITEM
+
+ITEM @gordon2023a
+    text: In parallel to techno-economic feasibility, the right policies will be needed to create an even playing field for green hydrogen technologies, while also supporting stakeholder symbiosis and consumer buy-in.
+    zone: Conclusion
+    chain: policy -> ENABLES -> acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the right policies will be needed"; reading: a prerequisite stated as a future requirement, so Hypothetical; insight: consumer buy-in is framed as dependent on policy design, alongside techno-economic feasibility.
+    observation: Acceptance represents consumer buy-in and stakeholder symbiosis.
+END ITEM

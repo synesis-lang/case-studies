@@ -1,0 +1,74 @@
+SOURCE @merk2022
+    description: The study examines how exporting or importing CO2 (nationality of CO2 source and storage site) affects public perceptions of carbon capture and storage in Germany and Norway.
+    epistemic_model: Construal level theory; Environmental psychology
+    method: Survey; Fractional factorial survey experiment
+    technology: Carbon capture and storage
+    location_type: Mixed
+    geographic_context: Germany; Norway
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @merk2022
+    text: Large-scale deployment of Carbon Capture and Storage (CCS) is part of the pathways for limiting global warming to 1.5 degrees C and yet, negative public perceptions of CCS have challenged the realization of several projects in Europe over the last decade.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "negative public perceptions of CCS have challenged the realization of several projects"; reading: negative perceptions hinder project realization, so acceptance is treated as a prerequisite; insight: public acceptance is a bottleneck for CCS deployment despite its climate role.
+    observation: Concept public_acceptance is used for public perceptions; the sentence is coded as the acceptance-deployment relation.
+END ITEM
+
+ITEM @merk2022
+    text: We find that respondents from both countries do not evaluate offshore and onshore storage differently but otherwise we find substantial differences between countries.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: offshore versus onshore storage
+    note: evidence: "do not evaluate offshore and onshore storage differently"; reading: no difference found, treated as non-significance; insight: offshore versus onshore storage siting does not shift evaluations in either country.
+END ITEM
+
+ITEM @merk2022
+    text: Norwegian respondents react to the experimental manipulation: despite an overall more positive attitude toward CCS, they evaluate a project where foreign sourced CO2 is stored in Norway substantially more negatively compared to a project where domestically sourced CO2 is stored in Norway.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: Norwegian respondents; setting: foreign-sourced versus domestic CO2 stored in Norway
+    note: evidence: "foreign sourced CO2 is stored in Norway substantially more negatively"; reading: CO2 import lowers evaluations; insight: foreign CO2 import erodes support even among a generally positive public.
+    observation: Nationality of CO2 source is coded under site_location as the closest existing concept.
+END ITEM
+
+ITEM @merk2022
+    text: By contrast, German respondents are not affected by the variation of the nationality of emissions or the storage site.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Negated
+    sign: Unspecified
+    condition: subgroup: German respondents
+    note: evidence: "not affected by the variation of the nationality of emissions or the storage site"; reading: explicit absence of effect; insight: German respondents are insensitive to CO2 origin and storage location.
+END ITEM
+
+ITEM @merk2022
+    text: We connect this finding to construal level theory, arguing that Germans are more psychologically distanced from CCS than Norwegians due to differences in general familiarity with CCS and the political support for CCS; this makes them less sensitive to our experimental manipulation.
+    zone: Conclusion
+    chain: knowledge -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: Germans versus Norwegians
+    note: evidence: "due to differences in general familiarity with CCS and the political support for CCS"; reading: speculative explanation of the country difference through psychological distance; insight: familiarity and political support may determine sensitivity of public reactions to CCS siting.
+    observation: Familiarity is coded as knowledge.
+END ITEM
+
+ITEM @merk2022
+    text: The uncovered decrease in public support for CCS when CO2 is exported from Germany to Norway challenges the feasibility of the current plans of Northern European states for a CO2 transport and storage infrastructure.
+    zone: Conclusion
+    chain: public_support -> ENABLES -> feasibility
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: CO2 export from Germany to Norway
+    note: evidence: "decrease in public support ... challenges the feasibility"; reading: reduced support undermines feasibility of cross-border CO2 infrastructure; insight: cross-border CO2 transport risks losing the public support it needs.
+END ITEM

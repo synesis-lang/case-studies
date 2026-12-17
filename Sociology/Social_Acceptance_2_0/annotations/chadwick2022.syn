@@ -1,0 +1,37 @@
+SOURCE @chadwick2022
+    description: A review synthesising research findings into a framework of psycho-social influences on household adoption and rejection of energy technology in energy transitions.
+    epistemic_model: Consumer behaviour; Environmental psychology
+    method: Systematic review; Thematic analysis; Meta-analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: OECD countries
+    stakeholders: Households; Consumers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @chadwick2022
+    text: Applying this framework identifies affective influences - uncertainty, control, trust - as a key difference between findings for rejection rather than adoption, and innovative rather than established technologies.
+    zone: Result
+    chain: uncertainty -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: rejection versus adoption; innovative versus established technologies
+    note: evidence: "affective influences - uncertainty, control, trust - as a key difference"; reading: affective influences differentiate rejection from adoption; insight: affective factors distinguish rejection from adoption, especially for innovative technologies.
+    chain: trust -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: rejection versus adoption; innovative versus established technologies
+    note: evidence: "affective influences - uncertainty, control, trust"; reading: trust is among the affective influences differing between rejection and adoption; insight: trust matters differently for rejecting versus adopting technology.
+    observation: Control is not mapped as it is not an existing concept; same pattern applies.
+END ITEM
+
+ITEM @chadwick2022
+    text: 1. Using the framework to broaden the range of influences on household decisions will improve energy sector's ability to engage households in energy transitions.
+    zone: Conclusion
+    chain: sociotechnical_approach -> INFLUENCES -> community_engagement
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "will improve energy sector's ability to engage households"; reading: predicted implication of the framework; insight: broader behavioural framing is expected to improve household engagement.
+END ITEM

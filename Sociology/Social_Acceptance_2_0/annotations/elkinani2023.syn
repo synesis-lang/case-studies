@@ -1,0 +1,22 @@
+SOURCE @elkinani2023
+    description: Structured literature review of the resource, technical, economic, environmental and social aspects of onshore and offshore wind energy, focused on France.
+    epistemic_model: Sustainability assessment; Energy systems analysis
+    method: Structured literature review
+    technology: Onshore wind; Offshore wind
+    location_type: Mixed
+    geographic_context: France
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @elkinani2023
+    text: This is important as the combined consideration of these aspects is necessary for the sustainable implementation of wind energy projects.
+    zone: Conclusion
+    chain: sustainability_criteria -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "combined consideration of these aspects is necessary for the sustainable implementation"; reading: necessity wording gives ENABLES; stated as a requirement, so Hypothetical; insight: sustainable wind deployment depends on jointly considering technical, economic, environmental and social aspects rather than any one alone.
+    observation: The combined aspects are technical, economic, environmental and social; sustainability_criteria is used as the closest existing concept for their combined consideration.
+END ITEM

@@ -1,0 +1,36 @@
+SOURCE @galeano2024
+    description: Analysis of the potential integration and implications of Small Modular Reactors into Colombia's energy matrix amid the global energy transition and climate change.
+    epistemic_model: Energy policy; Energy transitions
+    method: Not specified
+    technology: Small Modular Reactors
+    location_type: Onshore
+    geographic_context: Colombia
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @galeano2024
+    text: Additionally, the article examines Colombia's historical and future trajectory in nuclear energy, emphasizing the importance of a robust regulatory framework, sustainable mining practices, public education, and awareness.
+    zone: Aim
+    chain: regulatory_framework -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of a robust regulatory framework"; reading: framework presented as important for nuclear trajectory, treated as prerequisite; insight: nuclear development is framed as dependent on institutional preconditions.
+    chain: public_education -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of ... public education, and awareness"; reading: education emphasized as needed for nuclear development; insight: public education is positioned as a precondition for nuclear deployment.
+END ITEM
+
+ITEM @galeano2024
+    text: The study concludes with strategic recommendations for Colombia, advocating for continuous training, international cooperation, exploration of economic opportunities, and investment in renewable energies alongside nuclear power to ensure a sustainable and diversified energy future.
+    zone: Conclusion
+    chain: international_collaboration -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "advocating for continuous training, international cooperation"; reading: recommendation, not tested effect; insight: cooperation and training are proposed as enablers of a diversified energy future.
+END ITEM

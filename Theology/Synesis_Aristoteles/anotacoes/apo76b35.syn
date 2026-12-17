@@ -1,0 +1,38 @@
+SOURCE @apo76b35
+END SOURCE
+
+ITEM @apo76b35
+    bekker: 76b37
+    forma_gr: ξυνίεσθαι
+    lema: syniemi
+    termo_en: to be understood
+    polaridade: afirmada
+    trecho_en: Definitions require only to be understood
+    trecho_gr: τοὺς δ' ὅρους μόνον ξυνίεσθαι δεῖ
+    evidencia: entender (ξυνίεσθαι) tem como objeto os termos (τοὺς ὅρους), no acusativo
+    chain: syniemi -> APREENDE -> horos
+END ITEM
+
+ITEM @apo76b35
+    bekker: 76b37
+    forma_gr: ξυνίεσθαι
+    lema: syniemi
+    termo_en: to be understood
+    polaridade: afirmada
+    trecho_en: Definitions require only to be understood, and this is not hypothesis
+    trecho_gr: τοὺς δ' ὅρους μόνον ξυνίεσθαι δεῖ· τοῦτο δ' οὐχ ὑπόθεσις
+    evidencia: entender (ξυνίεσθαι) e hipótese (ὑπόθεσις) em antítese por δέ: os termos só precisam ser entendidos, e isso não é hipótese (τοῦτο δ' οὐχ ὑπόθεσις)
+    chain: syniemi -> OPOE_SE_A -> hypothesis
+END ITEM
+
+ITEM @apo76b35
+    bekker: 76b37
+    forma_gr: ξυνίεσθαι
+    lema: syniemi
+    termo_en: to be understood
+    polaridade: afirmada
+    trecho_en: Definitions require only to be understood, and this is not hypothesis-unless it be contended that the pupil's hearing is also an hypothesis
+    trecho_gr: τοὺς δ' ὅρους μόνον ξυνίεσθαι δεῖ· τοῦτο δ' οὐχ ὑπόθεσις (εἰ μὴ καὶ τὸ ἀκούειν ὑπόθεσίν τις εἶναι φήσει)
+    evidencia: entender (ξυνίεσθαι) e ouvir (ἀκούειν) equiparados na condicional: a menos que alguém diga que também o ouvir é hipótese (εἰ μὴ καὶ τὸ ἀκούειν ὑπόθεσίν τις εἶναι φήσει)
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM

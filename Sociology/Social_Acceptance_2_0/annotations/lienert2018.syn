@@ -1,0 +1,83 @@
+SOURCE @lienert2018
+    description: The study investigates whether providing information on visual and health impacts of underground high-voltage power lines influences public perception and acceptance in the context of grid expansion in Switzerland.
+    epistemic_model: Environmental psychology; Risk perception research
+    method: Not specified
+    technology: Underground high-voltage power lines; Overhead high-voltage power lines
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lienert2018
+    text: However, grid expansion projects often confront social acceptance issues.
+    zone: Background
+    chain: deployment -> CONSTRAINS -> social_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "grid expansion projects often confront social acceptance issues"; reading: weak fit, acceptance problems framed as obstacle; insight: grid expansion meets acceptance problems.
+END ITEM
+
+ITEM @lienert2018
+    text: Given the importance of visual and health impacts on public acceptance of HVPLs, the present study investigates whether providing people with relevant information on these aspects of undergrounding influences people's perception.
+    zone: Aim
+    chain: communication -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "whether providing people with relevant information ... influences people's perception"; reading: investigated question; insight: information about drawbacks may reshape perception of underground lines.
+    chain: visual_impact -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "importance of visual and health impacts on public acceptance"; reading: presented as established importance; insight: visual and health impacts matter for acceptance.
+    observation: Health impacts are not mapped to a separate concept.
+END ITEM
+
+ITEM @lienert2018
+    text: The results show that, after receiving this information, participants viewed underground HVPLs with lower acceptance, lower perceived benefits, higher perceived risks, and less positive feelings.
+    zone: Result
+    chain: communication -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: underground HVPLs
+    note: evidence: "after receiving this information, participants viewed underground HVPLs with lower acceptance"; reading: information lowered acceptance; insight: information on drawbacks erodes acceptance of undergrounding.
+    chain: communication -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Positive
+    condition: setting: underground HVPLs
+    note: evidence: "higher perceived risks"; reading: information increased perceived risk; insight: information heightens risk perception.
+END ITEM
+
+ITEM @lienert2018
+    text: Although public acceptance remained higher for underground HVPLs compared with overhead HVPLs, our study reveals that information provision reduces perceived differences between the two technologies.
+    zone: Result
+    chain: communication -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Negative
+    condition: setting: underground versus overhead HVPLs
+    note: evidence: "information provision reduces perceived differences"; reading: information narrows the advantage of undergrounding; insight: information erodes but does not remove undergrounding preference.
+END ITEM
+
+ITEM @lienert2018
+    text: Furthermore, our results show that affective reactions to underground HVPLs have an indirect effect on public acceptance.
+    zone: Result
+    chain: attitude -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: indirect effect
+    note: evidence: "affective reactions ... have an indirect effect on public acceptance"; reading: affect is mapped to attitude; insight: feelings shape acceptance indirectly.
+    observation: Affective reactions mapped to attitude.
+END ITEM
+
+ITEM @lienert2018
+    text: We conclude that providing people with relevant information on possible drawbacks related to undergrounding is a necessary precondition for informed decision-making in the context of grid expansions.
+    zone: Conclusion
+    chain: communication -> ENABLES -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessary precondition for informed decision-making"; reading: prerequisite wording gives ENABLES; informed decision-making mapped to participation; insight: transparency about drawbacks is required for informed decisions.
+END ITEM

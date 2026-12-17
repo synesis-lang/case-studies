@@ -1,0 +1,32 @@
+SOURCE @romdhane2022
+    description: The paper presents a workflow for screening, monitoring and remediating legacy wells to support offshore large-scale CO2 storage in the North Sea, focusing on well integrity.
+    epistemic_model: Reservoir engineering; Geophysics
+    method: Modelling
+    technology: Offshore CO2 storage; Carbon capture and storage
+    location_type: Offshore
+    geographic_context: Norwegian Continental Shelf
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @romdhane2022
+    text: In addition to large aquifers, shut down oil and gas fields in the North Sea are logical candidates for offshore large-scale CO2 storage because of their proven storage capacity, reliable caprock integrity, established infrastructure, and public acceptance.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: shut down oil and gas fields in the North Sea
+    note: evidence: "logical candidates ... because of their ... public acceptance"; reading: acceptance is listed as one reason making fields suitable, so treated as an enabler; insight: existing public acceptance of oil and gas fields is treated as an asset for siting CO2 storage.
+    observation: Public acceptance is one of several listed reasons; the abstract does not examine it.
+END ITEM
+
+ITEM @romdhane2022
+    text: However, in some cases, old and legacy wells are subject to high uncertainties in their integrity, and they can compromise CO2 containment in such reservoirs.
+    zone: Gap
+    chain: uncertainty -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: old and legacy wells in reservoirs
+    note: evidence: "subject to high uncertainties in their integrity, and they can compromise CO2 containment"; reading: well integrity uncertainty limits the viability of storage; insight: legacy wells undermine the suitability of otherwise attractive storage sites.
+END ITEM

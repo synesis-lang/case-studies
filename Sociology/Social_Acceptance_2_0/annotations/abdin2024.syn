@@ -1,0 +1,36 @@
+SOURCE @abdin2024
+    description: Review of hydrogen co-firing with natural gas for power generation, examining its benefits, challenges, economic implications and societal acceptance.
+    epistemic_model: Energy transition studies; Techno-economic assessment
+    method: Literature review; Case study
+    technology: Hydrogen co-firing with natural gas
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @abdin2024
+    text: This study examines its benefits, including emissions reduction, enhanced efficiency, and compatibility with existing infrastructure.
+    zone: Aim
+    chain: hydrogen_cofiring -> INFLUENCES -> emissions
+    status: Investigated
+    sign: Negative
+    condition: study scope
+    note: evidence: "benefits, including emissions reduction"; reading: the study examines emissions reduction as a benefit of co-firing, so it is Investigated; insight: emissions reduction is framed as a core benefit shaping the case for hydrogen co-firing.
+END ITEM
+
+ITEM @abdin2024
+    text: Ultimately, this comprehensive analysis underscores the essential role of hydrogen co-firing in the energy sector and advocates for a comprehensive strategy that synergizes technological progress, economic viability, regulatory support, and public engagement to promote a resilient and sustainable energy future.
+    zone: Conclusion
+    chain: regulatory_support -> ENABLES -> hydrogen_cofiring
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: technological_progress, economic_viability, public_engagement
+    note: evidence: "advocates for a comprehensive strategy that synergizes technological progress, economic viability, regulatory support, and public engagement"; reading: a prescriptive strategy, so Hypothetical; insight: adoption is framed as needing combined technical, economic, regulatory and social conditions rather than a single driver.
+    chain: public_engagement -> ENABLES -> hydrogen_cofiring
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: technological_progress, economic_viability, regulatory_support
+    note: evidence: "synergizes ... public engagement"; reading: recommended prerequisite, so Hypothetical; insight: public engagement is positioned as a required element of the adoption strategy.
+END ITEM

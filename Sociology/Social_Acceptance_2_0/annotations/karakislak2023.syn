@@ -1,0 +1,47 @@
+SOURCE @karakislak2023
+    description: The study explores the relationship between social norms and perceived justice as a conceptual framework to explain how they affect perceptions of wind energy projects.
+    epistemic_model: Social psychology; Environmental justice
+    method: Systematic review; Interviews
+    technology: Wind energy projects
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @karakislak2023
+    text: This study highlights the importance of social norms and their influence on perceived justice regarding WEP, which has been neglected in the literature so far.
+    zone: Gap
+    chain: social_norm -> INFLUENCES -> equity_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "importance of social norms and their influence on perceived justice"; reading: asserted as neglected relation; insight: the norm-justice link is a missing piece in explaining wind project acceptance.
+    observation: Perceived justice is mapped to equity_perception.
+END ITEM
+
+ITEM @karakislak2023
+    text: The results argue that social norms surface in situations where all the key elements of a project are decided without public impact.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> social_norm
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "social norms surface in situations where all the key elements of a project are decided without public impact"; reading: argued from results; insight: exclusion of the public from decisions triggers norm emergence.
+END ITEM
+
+ITEM @karakislak2023
+    text: Moreover, social norms and perceived justice would explain several responses, such as local conflicts, or the motivation to further develop WEP.
+    zone: Conclusion
+    chain: social_norm -> INFLUENCES -> conflict
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "would explain several responses, such as local conflicts"; reading: conditional wording; insight: norms may shape local opposition.
+    chain: equity_perception -> INFLUENCES -> conflict
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perceived justice would explain ... local conflicts"; reading: hypothetical; insight: justice perceptions may shape conflict.
+END ITEM

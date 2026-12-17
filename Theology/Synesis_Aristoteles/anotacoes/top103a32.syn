@@ -1,0 +1,62 @@
+SOURCE @top103a32
+END SOURCE
+
+ITEM @top103a32
+    bekker: 103a35
+    forma_gr: συνιεὶς
+    lema: syniemi
+    termo_en: not to understand
+    polaridade: negada
+    trecho_en: whenever the person to whom we give the order happens not to understand us
+    trecho_gr: ὅταν τύχῃ μὴ συνιεὶς ᾧ τὴν πρόσταξιν ποιούμεθα
+    evidencia: [implícito] O particípio συνιεὶς concorda com o sujeito implícito da oração, a pessoa a quem a ordem é dada (ᾧ τὴν πρόσταξιν ποιούμεθα), indicando que ela não exerce o entender.
+    chain: anthropos -> EXERCE -> syniemi
+END ITEM
+
+ITEM @top103a32
+    bekker: 103a35
+    forma_gr: συνιεὶς
+    lema: syniemi
+    termo_en: not to understand
+    polaridade: negada
+    trecho_en: whenever the person to whom we give the order happens not to understand us
+    trecho_gr: ὅταν τύχῃ μὴ συνιεὶς ᾧ τὴν πρόσταξιν ποιούμεθα
+    evidencia: O pronome relativo ᾧ retoma a ordem (πρόσταξιν) como objeto do entender: a pessoa não entende aquilo que lhe ordenamos.
+    chain: syniemi -> APREENDE -> prostaxis
+END ITEM
+
+ITEM @top103a32
+    bekker: 103a36
+    forma_gr: συνήσοντος
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: he will, we think, understand better from some accidental feature
+    trecho_gr: ὡς ἀπὸ τοῦ συμβεβηκότος αὐτοῦ μᾶλλον συνήσοντος
+    evidencia: [implícito] O particípio συνήσοντος refere-se ao sujeito implícito da oração, a pessoa a quem a ordem é dada, que passará a exercer o entender.
+    chain: anthropos -> EXERCE -> syniemi
+END ITEM
+
+ITEM @top103a32
+    bekker: 103a36
+    forma_gr: συνήσοντος
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: he will, we think, understand better from some accidental feature
+    trecho_gr: ὡς ἀπὸ τοῦ συμβεβηκότος αὐτοῦ μᾶλλον συνήσοντος
+    evidencia: A preposição ἀπό com genitivo indica a origem do entender: a pessoa entenderá melhor a partir do acidente (συμβεβηκότος).
+    chain: syniemi -> PROCEDE_DE -> symbaino
+END ITEM
+
+ITEM @top103a32
+    bekker: 103a36
+    forma_gr: συνήσοντος
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: we change our description, whenever the person to whom we give the order happens not to understand us; he will, we think, understand better from some accidental feature
+    trecho_gr: μεταβάλλομεν ὅταν τύχῃ μὴ συνιεὶς ᾧ τὴν πρόσταξιν ποιούμεθα, ὡς ἀπὸ τοῦ συμβεβηκότος αὐτοῦ μᾶλλον συνήσοντος
+    evidencia: A mudança de descrição (μεταβάλλομεν) e o entender (συνήσοντος) aparecem em sequência ligada por ὡς: mudamos a descrição porque a pessoa entenderá melhor.
+    chain: syniemi -> ASSOCIA_SE_A -> metaballo
+END ITEM

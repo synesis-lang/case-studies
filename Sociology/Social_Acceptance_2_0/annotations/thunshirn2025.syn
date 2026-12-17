@@ -1,0 +1,82 @@
+SOURCE @thunshirn2025
+    description: The study analyzes the adoption of smart home energy management systems (HEMS) through the lens of the digital divide debate, examining how social status and digital competency shape who adopts them.
+    epistemic_model: Digital divide theory; Energy justice
+    method: Survey; Regression analysis; Moderation analysis
+    technology: Smart home energy management systems
+    location_type: Onshore
+    geographic_context: Vienna
+    stakeholders: Residents
+    scale: Micro
+    period: 2023
+END SOURCE
+
+ITEM @thunshirn2025
+    text: While these measures can contribute to decarbonization, they also raise questions about unequal accessibility for different social strata.
+    zone: Background
+    chain: energy_efficiency -> INFLUENCES -> inequality
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "raise questions about unequal accessibility for different social strata"; reading: raised as a question, so hypothetical; insight: energy measures may widen inequality in access even while supporting decarbonization.
+    observation: Measures refer to HEMS for efficiency, flexibility and renewable integration.
+END ITEM
+
+ITEM @thunshirn2025
+    text: People with limited financial means and lower digital competencies may have greater difficulty participating in such measures, while others can more easily reap the benefits.
+    zone: Background
+    chain: capital -> CONSTRAINS -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: people with limited financial means
+    note: evidence: "limited financial means ... greater difficulty participating"; reading: hedged with may; insight: financial resources shape who can take part in energy measures.
+    chain: knowledge -> CONSTRAINS -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: people with lower digital competencies
+    note: evidence: "lower digital competencies may have greater difficulty participating"; reading: hedged with may; insight: digital skills act as a barrier to participation.
+END ITEM
+
+ITEM @thunshirn2025
+    text: By aggregating multiple digitalization indicators of residential smart energy use, it shows how HEMS adoption is influenced by socio-demographic characteristics, digital competency, social status, modernity, and housing situation.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "HEMS adoption is influenced by socio-demographic characteristics, digital competency, social status, modernity, and housing situation"; reading: factors grouped as personal and social factors; insight: adoption is shaped by social position and context.
+END ITEM
+
+ITEM @thunshirn2025
+    text: The results show that those of higher social status, who live in single-family homes and have greater concerns about climate change, use significantly more HEMS technologies.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: higher social status, single-family homes
+    note: evidence: "greater concerns about climate change, use significantly more HEMS technologies"; reading: significant association found; insight: climate concern accompanies higher adoption alongside privileged status.
+END ITEM
+
+ITEM @thunshirn2025
+    text: Also, men and younger residents adopt more HEMS technologies while income and education level are not significant.
+    zone: Result
+    chain: gender -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: men
+    note: evidence: "men and younger residents adopt more HEMS technologies"; reading: men adopt more; insight: adoption is gendered.
+    chain: education_training -> INFLUENCES -> adoption
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "income and education level are not significant"; reading: non-significance, so inconclusive; insight: conventional socioeconomic indicators did not explain adoption.
+END ITEM
+
+ITEM @thunshirn2025
+    text: A moderation analysis shows that HEMS adoption is moderated by the housing type, with home ownership as an enabling factor for adoption.
+    zone: Result
+    chain: property_ownership -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: moderator: housing type
+    note: evidence: "home ownership as an enabling factor for adoption"; reading: ownership described as enabling; insight: housing tenure and type condition who can adopt HEMS.
+END ITEM

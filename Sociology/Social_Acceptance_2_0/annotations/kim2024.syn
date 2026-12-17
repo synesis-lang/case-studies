@@ -1,0 +1,37 @@
+SOURCE @kim2024
+    description: The study examines regulatory and public acceptance challenges for integrating Small Modular Reactors into maritime propulsion.
+    epistemic_model: Maritime law; Nuclear regulation; Socio-technical transitions
+    method: Not specified
+    technology: Small modular reactors for maritime propulsion
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kim2024
+    text: A unified, harmonized regulatory framework is essential to ensure safety, radioactive waste management, and accident prevention.
+    zone: Conclusion
+    chain: regulatory_framework -> ENABLES -> risk
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "A unified, harmonized regulatory framework is essential to ensure safety"; reading: framed as a requirement, so Hypothetical; insight: harmonized regulation is presented as a prerequisite for managing nuclear-maritime risks.; mechanism: none stated
+    observation: The outcome concept 'risk' stands for safety, waste management and accident prevention (risk control).
+END ITEM
+
+ITEM @kim2024
+    text: Public acceptance remains a vital factor, requiring rigorous environmental impact assessments (EIAs) and transparent communication to build trust and align SMR-powered vessels with global sustainability objectives.
+    zone: Conclusion
+    chain: environmental_impact -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requiring rigorous environmental impact assessments (EIAs)"; reading: requirement wording, prescriptive; insight: acceptance is tied to demonstrated environmental scrutiny of vessels.
+    chain: communication -> ENABLES -> trust
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "transparent communication to build trust"; reading: communication presented as a prerequisite for trust; insight: transparency is the stated route to trust in SMR vessels.
+END ITEM

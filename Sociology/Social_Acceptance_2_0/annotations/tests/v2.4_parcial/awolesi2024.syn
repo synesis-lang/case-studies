@@ -1,0 +1,87 @@
+SOURCE @awolesi2024
+    description: Systematically reviews the energy literature to identify drivers of current energy transitions, countries with advanced transition programs, and the roles of energy literacy and energy justice in achieving an inclusive and sustainable energy transition.
+    epistemic_model: Not specified
+    method: Systematic review; Literature review; Case study
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Nordic countries; Germany; Poland
+    studied_population: Not specified
+    scale: Macro
+    period: 2001-2023
+END SOURCE
+
+ITEM @awolesi2024
+    text: This paper surveys the energy literature and systematically reviews the path to an inclusive and sustainable energy transition by exploring factors that drive the current energy transitions, countries with advanced energy transition programs, and the roles of energy literacy and justice in energy transition.
+    zone: Aim
+END ITEM
+
+ITEM @awolesi2024
+    text: Utilizing an exhaustive literature search from 2001 to 2023 via the Scopus database, the study identifies strong policy frameworks, technological advancements, economic incentives, and international collaborations as pivotal factors in successful energy transitions.
+    zone: Result
+    chain: policy -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: technological_advancement, economic_incentive, international_collaboration
+    note: evidence: "strong policy frameworks ... as pivotal factors in successful energy transitions"; reading: identified as pivotal enabling factor from the review; facilitation rather than a stated strict prerequisite.
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: policy, economic_incentive, international_collaboration
+    note: evidence: "technological advancements ... as pivotal factors in successful energy transitions"; reading: pivotal enabling factor identified by the review.
+    chain: economic_incentive -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: policy, technological_advancement, international_collaboration
+    note: evidence: "economic incentives ... as pivotal factors in successful energy transitions"; reading: pivotal enabling factor identified by the review.
+    chain: international_collaboration -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: policy, technological_advancement, economic_incentive
+    note: evidence: "international collaborations as pivotal factors in successful energy transitions"; reading: pivotal enabling factor identified by the review.
+END ITEM
+
+ITEM @awolesi2024
+    text: Case studies from the Nordic countries, Germany, and Poland highlight diverse approaches and significant progress, revealing valuable lessons for global application.
+    zone: Result
+END ITEM
+
+ITEM @awolesi2024
+    text: Although energy literacy emerges as crucial for public acceptance and participation, fostering informed decision-making and supportive behaviors toward renewable energy initiatives, energy justice ensures equitable access to the benefits of energy transitions, addressing socio-economic impacts on marginalized communities.
+    zone: Result
+    chain: energy_literacy -> ENABLES -> public_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "energy literacy emerges as crucial for public acceptance and participation"; reading: described as crucial, interpreted as enabling; mechanism: fosters informed decision-making and supportive behaviors toward renewable energy initiatives.
+    chain: energy_literacy -> ENABLES -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for public acceptance and participation"; reading: crucial for participation, read as enabling rather than a strict prerequisite.
+    chain: energy_justice -> ENABLES -> equity
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "energy justice ensures equitable access to the benefits of energy transitions"; reading: energy justice secures equitable access to transition benefits, addressing impacts on marginalized communities.
+END ITEM
+
+ITEM @awolesi2024
+    text: The study identifies a scarcity of research that articulates and integrates energy literacy and justice concurrently within the purview of energy transition.
+    zone: Gap
+END ITEM
+
+ITEM @awolesi2024
+    text: The paper recommends the adoption, integration, and institutionalization of frameworks that concurrently propagate energy literacy and guide fair and equitable energy transitions.
+    zone: Conclusion
+END ITEM
+
+ITEM @awolesi2024
+    text: The frameworks should encourage active community involvement, promote community ownership of renewable energy projects, ensure transparency and inclusivity, implement measures for equitable economic benefits, protect livelihoods, address historical distrust, and leverage social media to promote energy literacy and justice.
+    zone: Conclusion
+    observation: Prescriptive recommendations about framework content; no single testable relation is stated.
+END ITEM
+
+ITEM @awolesi2024
+    text: Finally, the continuous monitoring and evaluation of energy transition initiatives are crucial to ensure that they meet evolving societal needs and environmental goals.
+    zone: Conclusion
+END ITEM

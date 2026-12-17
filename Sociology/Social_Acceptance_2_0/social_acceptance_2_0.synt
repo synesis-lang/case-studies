@@ -1,0 +1,808 @@
+TEMPLATE social_acceptance
+
+# version: 2.9
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    REQUIRED description, epistemic_model, method
+    OPTIONAL technology, location_type, geographic_context, stakeholders, scale, period
+END SOURCE FIELDS
+
+FIELD description TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION One-sentence summary of the study's focus and explicit research objective.
+    GUIDELINES
+        Write one sentence using only the abstract. State the central
+        focus and, when supported, the research question or objective.
+        Do not invent an unstated objective. Mention the technology domain when
+        named. Omit methods, results and implications unless indispensable to
+        identify the focus.
+    END GUIDELINES
+END FIELD
+
+FIELD epistemic_model TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Knowledge area or theoretical framework that frames the study.
+    GUIDELINES
+        Identify the theoretical framework or, when none is named, the knowledge
+        area that frames the study. When no framework is stated, infer the area
+        from the methodology and domain, using established disciplinary names.
+        Prefer a named theory when the abstract gives one. Give one to three
+        entries separated by ";", without methods, constructs or study objects.
+        Correct: Values-Beliefs-Norms theory
+        Correct: Environmental psychology; Visual impact assessment
+        Correct: Socio-technical transitions
+        Wrong: Online survey; place attachment; offshore wind farms
+    END GUIDELINES
+END FIELD
+
+FIELD method TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Explicit research designs, data collection methods and analytical procedures.
+    GUIDELINES
+        Record methods named and used by the study. Separate several with ";".
+        Prefer these names when the abstract uses an equivalent term, otherwise
+        keep the specialized name used by the abstract:
+        Survey; Interviews; Focus groups; Case study; Ethnography; Workshop;
+        Discrete choice experiment; Q-methodology; Content analysis; Discourse analysis;
+        Literature review; Systematic review; Meta-analysis; Regression analysis;
+        Structural equation modeling; Path analysis; Spatial analysis; Modelling.
+        Correct: Survey; Regression analysis; Path analysis
+        Wrong: Online survey of 1,200 homeowners (sample and population are not methods)
+        Do not infer methods or substitute software, data sources or the study topic.
+        Without an explicitly named method: Not specified.
+    END GUIDELINES
+END FIELD
+
+FIELD technology TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Energy technologies whose acceptance the study examines.
+    GUIDELINES
+        List technologies actually examined, not incidental examples, separated
+        by ";". Use the named technology and keep qualifiers that define the
+        kind of technology: siting (offshore, onshore, nearshore), configuration (floating,
+        fixed-bottom, rooftop, utility-scale) or conversion route (PV, CSP).
+        Drop attributes of a particular project, such as turbine count or capacity.
+        Do not replace a named technology with a broader energy category.
+        An umbrella term used by the abstract itself (e.g. renewable energy
+        technologies) is recorded as written when no specific technology is named.
+        Correct: Floating offshore wind
+        Wrong: 12 MW floating offshore wind pilot
+        Correct: Stationary battery storage
+        Wrong: Energy storage (when stationary battery storage is specified)
+        Correct: Onshore wind; Solar PV
+        Without any technology term, including general energy policy: Not specified.
+    END GUIDELINES
+END FIELD
+
+FIELD location_type TYPE ENUMERATED
+    SCOPE SOURCE
+    DESCRIPTION Physical siting of the technologies studied, as supported by the abstract.
+    VALUES
+        Offshore: Installations at sea, including nearshore projects
+        Onshore: Installations on land
+        Mixed: The study explicitly covers installations both at sea and on land
+        Not_specified: Siting is absent, ambiguous or not applicable
+    END VALUES
+    GUIDELINES
+        Classify technology siting, not the residence of respondents.
+        Use explicit siting or an unambiguous technology name such as offshore wind.
+        Do not infer the location of a whole system from an ancillary component
+        such as an intake pipe. Use Mixed for an explicitly combined land-sea
+        system; otherwise use Not_specified if the abstract leaves siting unclear.
+    END GUIDELINES
+END FIELD
+
+FIELD geographic_context TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Geopolitical or administrative territories (e.g., countries, regions, cities) where the studied population, cases or data are located.
+    GUIDELINES
+        Name the territories that form the explicit geographic scope of the
+        data or cases. For each, use only the most specific unit the abstract
+        supports, without stacking levels. Separate several with ";".
+        A territory that appears only as a finding, or as general context,
+        is not the scope. Do not infer location from authors, journal or language.
+        Without a named territory: Not specified
+        Correct: O'ahu
+        Wrong: O'ahu, Hawaii, USA
+        Correct: Germany; Japan
+        Wrong: Germany and Japan
+    END GUIDELINES
+END FIELD
+
+FIELD stakeholders TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Human groups or stakeholders whose views, behavior or actions are empirical targets.
+    GUIDELINES
+        TEST: Whose views, behavior or actions does the study observe?
+        Use plural group names or established collective names, without sample
+        sizes, geographic anchors or methodological notes. Separate groups with ";".
+        Preserve qualifiers defining the target population.
+        Prefer these names when the abstract uses an equivalent term (householders -> Households):
+        Residents; Coastal residents; Tourists; Landowners;
+        Fishers; Consumers; Households; Students; Experts; Policymakers; Developers;
+        Investors; Local authorities; Civil society organisations; General public.
+        Correct: Large-scale agricultural landowners
+        Wrong: Large-scale agricultural landowners in Texas (n=401)
+        Correct: Policymakers; Experts
+        Generic terms such as actors, stakeholders or community without a named
+        group do not identify a population: write Not specified.
+        Reviews: record a population only when the abstract explicitly identifies
+        it as the target of the reviewed empirical studies. Documents or policies
+        alone do not establish a studied human population.
+        Without an identifiable empirical target population: Not specified.
+    END GUIDELINES
+END FIELD
+
+FIELD scale TYPE ENUMERATED
+    SCOPE SOURCE
+    DESCRIPTION Geographic extent of the observed population, data or cases.
+    VALUES
+        Micro: One site, project, community, municipality or small cluster of adjacent municipalities
+        Meso: A sub-national region or coverage across a single country beyond a local cluster
+        Macro: Data or cases explicitly spanning two or more countries, or a global dataset
+        Not_specified: Geographic extent is not sufficiently delimited or is not applicable
+    END VALUES
+    GUIDELINES
+        Classify the extent of the data or cases, not the reach of conclusions.
+        A single local project is Micro even when national policy is discussed.
+        A national sample or single-country policy analysis is Meso.
+        Two local cases in different countries are Macro under this geographic rule;
+        Macro does not imply national representativeness or a large sample.
+        A country name alone does not establish Meso when sample extent is unclear.
+        Reviews use the explicit geographic scope of included studies; theoretical
+        papers without delimited cases use Not_specified.
+        Write only the literal value from VALUES, without explanation.
+    END GUIDELINES
+END FIELD
+
+FIELD period TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Explicit years covered by observations, fieldwork or analyzed data.
+    GUIDELINES
+        Record years tied to the analyzed data, including secondary-data coverage.
+        Prefer observation coverage over the date data were downloaded or retrieved.
+        For reviews, use the explicit publication-year coverage of included studies.
+        Do not use this paper's publication year, historical background or policy targets.
+        Use YYYY for a year and YYYY-YYYY for an explicit interval; discard months
+        and days. Separate disjoint years or intervals with ";"; do not fill gaps.
+        Correct: 2014-2017
+        Correct: 2014; 2017 (two separate observation years)
+        Without an explicit data-coverage or fieldwork year: Not specified.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED text, zone
+    REQUIRED BUNDLE chain, status, sign, condition, note
+    OPTIONAL observation
+END ITEM FIELDS
+
+FIELD text TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Literal excerpt expressing a substantive rhetorical or analytical contribution.
+    GUIDELINES
+        Copy the abstract exactly, preserving punctuation and language.
+        Use one complete sentence as the standard unit. Group up to three
+        consecutive sentences only when they share a rhetorical function and
+        form one argument. Do not enlarge an ITEM across rhetorical functions
+        merely to resolve a reference; clarify the referent in observation instead.
+        Never rewrite, join distant sentences or split a sentence across ITEMs.
+        For a sentence with multiple functions, keep it whole and classify by
+        the dominant function of its main proposition.
+        Preserve source order.
+        SELECTION TEST, applied to each sentence BEFORE copying it; select the
+        sentence only when all three answers are YES:
+        (a) Does it state, motivate, test or interpret something about the
+        acceptance of energy technologies or its factors?
+        (b) Does it itself name at least two substantive concepts (not
+        placeholders such as factors, drivers, determinants, issues or themes)?
+        (c) Does it state a relation between them (an effect, a requirement, a
+        limitation, an opposition, a backing or an explicit association)?
+        Otherwise skip the sentence, whatever its zone. Concepts named side by
+        side, a list of topics, or a description of data and procedures fail (c).
+        The ITEMs feed a knowledge graph: an ITEM without a relation is a dead end
+        there, so every selected ITEM has one or more complete bundles.
+        Wrong: "This article examines the factors that lead to community support
+        and opposition": no factor is named; skip.
+        Wrong: "The paper examines the relevant literature to identify major themes
+        and factors in renewable energy development": skip.
+        Sentences that pass the test can come from any zone, not only the findings:
+        an aim or question that examines how X affects Y (status Investigated);
+        a method sentence that names X and Y and the relation it tests; a background
+        claim or a gap about a relation; a contribution or conclusion stating
+        that X is key to Y. A mechanism is not required.
+        Measurement is not a relation: indicators or dimensions used to
+        operationalize a construct are not linked to it by a chain.
+        Keep null, negative and inconclusive findings when relevant.
+        Skip metadiscursive transitions and repetitions of the same claim with
+        the same status, conditions and evidence. A hypothesis and its tested
+        result are distinct contributions even when they concern the same relation.
+        SEVERAL RELATIONS IN ONE ITEM: when a sentence expresses several relations,
+        keep ONE ITEM and give it one complete bundle (chain, status, sign,
+        condition, note) per relation, in the order the relations appear.
+        Never duplicate an excerpt across ITEMs.
+        There is no minimum or target number of ITEMs per abstract.
+        Correct: "This paper analyses how control over the use of appliances and
+        data security perceptions influence the social acceptance of load-shifting
+        programmes": control -> INFLUENCES -> social_acceptance and
+        data_security_perception -> INFLUENCES -> social_acceptance, Investigated.
+        Wrong: "the social perspective is operationalised through three forms of
+        participation, namely procedural, democratic representative and financial
+        participation": a measurement design, not a relation; not annotated.
+        Correct: "smart home tools will play a key role to increase awareness of
+        families' energy consumption": smart_home_technology -> INFLUENCES ->
+        awareness, Hypothetical (a prediction).
+    END GUIDELINES
+END FIELD
+
+FIELD zone TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Dominant rhetorical function of the ITEM in the abstract's argument.
+    VALUES
+        Aim: Research intent, question, hypothesis or theoretical lens adopted by the current study
+        Gap: Absence, limitation, controversy or unresolved problem, including a future research need
+        Method: Research design, data collection or analytical procedure
+        Result: Empirical finding or conceptual/analytical result produced by the study
+        Conclusion: Interpretation, implication, practical recommendation or contribution derived from the study
+        Object: Definition or delimitation of the focal entity or phenomenon without another dominant function
+        Background: Prior knowledge or general context presented as established
+    END VALUES
+    GUIDELINES
+        Classify by function, not trigger words. A zone does not establish a
+        relation's epistemic status; that is recorded separately in status.
+        In "X; yet Y" or "X, however Y", the contrasting clause Y carries the
+        main proposition: "cost is often cited; yet its effect on local support is unknown" is Gap.
+        Use these boundaries when needed:
+        Background vs Gap: established context versus what is missing or unresolved.
+        Background vs Result: prior knowledge versus this study's own finding.
+        Object vs Background: delimiting the focal object versus setting general context.
+        Object vs Method: what is studied versus how it is investigated.
+        Aim vs Object: an investigative intention versus naming the subject.
+        Aim vs Background: adopting a theoretical lens versus presenting earlier theory.
+        Aim vs Conclusion: intended investigation versus a delivered interpretation or proposal.
+        Result vs Conclusion: what was found or derived versus what it means or implies.
+        A proposed conceptual structure can be Result without empirical testing;
+        its claimed implications belong to Conclusion.
+        A practical recommendation is Conclusion; a need for further research is Gap.
+    END GUIDELINES
+END FIELD
+
+FIELD chain TYPE CHAIN
+    SCOPE ITEM
+    ARITY >= 2
+    DESCRIPTION Text-supported relation between ontology concepts; a sequential pathway is recorded link by link.
+    RELATIONS
+        ENABLES: A makes B possible or is stated to be a prerequisite for B
+        INFLUENCES: A affects or changes B with an asserted direction; does not by itself establish causality
+        CONSTRAINS: A restricts, reduces or blocks B or its viability
+        CONTESTED-BY: A is actively opposed or challenged by B
+        SUPPORTED-BY: A is actively supported or endorsed by B
+        RELATES-TO: A and B have an explicit association without a supported direction of effect
+    END RELATIONS
+    GUIDELINES
+        EVIDENCE: create a chain only when the excerpt itself names both concepts
+        and states a relation between them. Never introduce a concept the excerpt
+        does not name, even to give a sentence a chain; an excerpt without a stated
+        relation is not annotated. Mere co-occurrence is not a relation:
+        "high costs and low awareness were reported" relates nothing to anything.
+        Hypotheses, questions and negative findings can express relations:
+        preserve them via status. Do not weaken a named relation merely because it
+        is hypothetical or negated. If none of the six relations represents the
+        claim, do not annotate the excerpt; do not stretch RELATES-TO to fit.
+        A lack or absence of X is coded with X's own relation, and the lack goes
+        in note: "its deployment has historically been hindered by the lack of a
+        sound business case" -> Business_Case -> ENABLES -> Deployment, with the
+        deficit noted.
+        Levels and amounts go in sign or condition, not in the name:
+        Farm_Size (condition: large farms), not Large_Wind_Farms.
+
+        EACH RELATION IS A BUNDLE: every chain is followed by its own status, sign,
+        condition and note. Several relations in one excerpt are several bundles
+        in the same ITEM. The relation type does not change when the claim is
+        hypothetical, investigated, negated or inconclusive: status records that.
+        For INFLUENCES and RELATES-TO, the direction of the effect goes in sign.
+
+        RELATION SELECTION PRIORITY: ENABLES > INFLUENCES > CONSTRAINS > CONTESTED-BY > SUPPORTED-BY > RELATES-TO
+        The priority only breaks a tie when the wording fits two types equally;
+        the excerpt's wording decides first.
+
+        Selection tests for each relation type, answered from the excerpt, never
+        from general knowledge:
+        ENABLES: 'Does the excerpt state that A is needed for B or makes B possible?'
+        If YES, use ENABLES. Direction: prerequisite -> outcome. Wording that only
+        says A helps, favours or increases B is INFLUENCES with sign Positive.
+        INFLUENCES: 'Does the excerpt say A increases, decreases or modifies B?' If YES, use INFLUENCES. Direction: cause -> effect.
+        CONSTRAINS: 'Does the excerpt say A limits, hinders or blocks B?' If YES, use CONSTRAINS. Direction: limiter -> constrained.
+        CONTESTED-BY: 'Is A actively resisted by B, an actor?' If YES, use CONTESTED-BY. NOT for technical/economic barriers.
+        Direction: contested object FIRST, opposing actor SECOND:
+        "in the face of resistance from entrenched incumbents" -> Transition -> CONTESTED-BY -> Incumbent.
+        Wrong: Incumbent -> CONTESTED-BY -> Transition (the actor is never first).
+        SUPPORTED-BY: 'Is A actively backed by B, an actor?' If YES, use SUPPORTED-BY.
+        Mirror of CONTESTED-BY: supported object FIRST, backing actor SECOND.
+        RELATES-TO: an association the excerpt states explicitly without a direction
+        (associated with, correlated with, linked to). LAST RESORT: never use it
+        for co-occurrence or for a relation another type represents.
+
+        DIRECTION GUIDELINES based on linguistic cues:
+        REVERSE direction when text uses goal/dependency/limitation language:
+        'in order to', 'to achieve', 'is needed for' -> prerequisite FIRST
+        'requires', 'depends on', 'needs', 'relies on' -> dependency FIRST
+        'is limited by', 'is constrained by' -> limiter FIRST
+        Examples:
+        'Policy needed to enable deployment' -> Policy -> ENABLES -> Deployment
+        'Deployment requires policy' -> Policy -> ENABLES -> Deployment
+        'Deployment limited by cost' -> Cost -> CONSTRAINS -> Deployment
+
+        MAINTAIN direction when text uses causal/enabling/effect language:
+        'leads to', 'causes', 'drives', 'results in' -> cause FIRST
+        'enables', 'facilitates', 'allows' -> enabler FIRST
+        'increases', 'decreases', 'affects' -> cause FIRST
+        Examples:
+        'Trust leads to acceptance' -> Trust -> INFLUENCES -> Acceptance
+        'Financing enables investment' -> Financing -> ENABLES -> Investment
+
+        MODERATION/INTERACTION pattern:
+        'C changes the A->B relationship' = ONE bundle A -> INFLUENCES -> B, with
+        C in its condition as "moderator: C". Do not create a C -> B bundle unless
+        the excerpt also states C's own effect on B.
+        Example: 'Trust moderates cost-acceptance' produces:
+        Cost -> INFLUENCES -> Acceptance (condition: moderator: trust)
+        A qualifier that applies to several parallel relations ('as long as',
+        'only when', 'provided that') goes in the condition of EVERY bundle it
+        qualifies, not only the first or last one.
+
+        LOGIC CHECK: Prerequisite/cause FIRST, outcome/effect SECOND.
+        Avoid circular chains and illogical reversals (e.g., Acceptance -> ENABLES -> Trust).
+
+        SEQUENTIAL vs PARALLEL CHAINS (CRITICAL):
+
+        SEQUENTIAL (A->B->C): when factors form a causal pathway, create ONE bundle
+        per link, in pathway order, so that each link has its own status, sign,
+        condition and note. The note of the first link states the whole pathway.
+        Example: 'Ownership enables financing which enables deployment'
+        CORRECT: two bundles in the same ITEM:
+        Ownership -> ENABLES -> Financing
+        Financing -> ENABLES -> Deployment
+        INCORRECT: Ownership -> ENABLES -> Financing -> ENABLES -> Deployment
+        (one status, sign and condition cannot describe two links)
+
+        PARALLEL (X,Y,Z->A): Create SEPARATE bundles in the same ITEM when multiple
+        factors independently affect the same outcome.
+        Example: 'Environmental concern, education, trust determine participation'
+        CORRECT: Three bundles in the same ITEM, each with its own chain, status,
+        sign, condition and note:
+        Environmental_Concern -> INFLUENCES -> Participation
+        Education -> INFLUENCES -> Participation
+        Trust -> INFLUENCES -> Participation
+
+        INCORRECT: Mixing parallel pathways in one chain.
+        TEST: If the same outcome factor appears in multiple independent causal paths,
+        split into separate bundles.
+
+        MULTI-FACTOR CONVERGENCE (several factors to the same outcome):
+        Create a separate bundle for each factor-outcome relation.
+        Use "joint with: x, y" in condition only when the excerpt states that the
+        factors act together (jointly, in combination, interaction); a list of
+        factors alone does not. The number of factors never creates a joint effect.
+        The insight of the first bundle states the convergence pattern.
+
+        CONDITIONAL EFFECTS: follow the MODERATION pattern: one bundle for the
+        conditioned relation, with the condition recorded in its condition.
+
+        FACTOR NAMING in chains:
+        Use singular substantive forms consistently.
+        Use underscores for multi-word concepts (e.g., Public_Acceptance, Risk_Perception).
+        All concepts in chains MUST exist as ONTOLOGY entries.
+        Name the factor, never its level, size or amount: the level goes in
+        condition, the direction in sign.
+        Correct: Plant_Size -> INFLUENCES -> Acceptance (condition: setting: medium-sized plants)
+        Wrong: Medium_Plant_Size, Large_Wind_Farms, High_Cost, Low_Trust
+        Research methods, data sources and study designs are never concepts
+        (e.g., Survey, Interviews, Literature_Review, Workshop, Case_Study): a method
+        sentence is annotated only through the constructs it relates.
+
+        FACTOR GRANULARITY CONTROL (CRITICAL - Minimize concept proliferation):
+
+        Apply the Stakeholder Measurability Criterion:
+        'Can a stakeholder directly perceive, measure, or act upon this concept
+        without specialized technical/academic knowledge?'
+
+        For Community/Market/Socio-political factors:
+        YES -> Keep specific term when stakeholder experience differs meaningfully:
+        Risk_Perception, Procedural_Justice, Place_Attachment, Energy_Independence
+        NO -> Generalize to stakeholder-relevant core:
+        'institutional trust' + 'interpersonal trust' -> Trust
+        'distributive justice' + 'allocative fairness' -> Justice
+
+        For Technical-Scientific factors:
+        PRESERVE technical terminology (Capacity_Factor, Grid_Integration).
+
+        PRESERVE DISTINCTIONS when stakeholder experiences differ:
+        Policy is not Regulation. Acceptance is not Resistance. Willingness is not Behavior.
+
+        AVOID COMPOUND FACTORS - Split into core + modifier:
+        'Responsible Research and Innovation Framework' -> Research_Framework or Innovation_Framework
+        'Community Energy Storage Implementation' -> Energy_Storage or Storage_Implementation
+        'Renewable Energy Deployment' -> Deployment (context is energy transition)
+        'Participation Willingness' -> Participation or Willingness (choose based on emphasis)
+
+        GENERALIZATION HIERARCHY (Apply from most general that preserves meaning):
+        Level 1 - Core concept: Acceptance, Deployment, Policy, Trust, Cost
+        Level 2 - Qualified concept (when distinction matters): Public_Acceptance, Community_Trust
+        Level 3 - Full specification (only when Level 2 loses critical meaning): Offshore_Wind_Acceptance
+
+        DECISION RULE FOR GRANULARITY:
+        'Is this term a recurring construct of acceptance research, or a wording
+        particular to this study?'
+        Recurring construct (Place_Attachment, Procedural_Justice) -> Keep specific term (enables pattern detection)
+        Wording particular to this study -> Generalize to Level 1-2 (reduces noise)
+        Aim for a compact vocabulary that many abstracts can share.
+
+        PRESERVE SPECIFICITY ONLY WHEN:
+        Stakeholder experience meaningfully differs (Procedural_Justice is not Justice)
+        Technical precision required (Capacity_Factor vs generic Performance)
+        Core theoretical distinction (Acceptance is not Resistance, Policy is not Regulation)
+    END GUIDELINES
+END FIELD
+
+FIELD status TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Epistemic status of the chain in the same bundle, as presented in the abstract.
+    VALUES
+        Affirmed: The text asserts the relation as a finding, established claim or supported conceptual argument
+        Hypothetical: The text proposes the relation as a hypothesis, expectation or untested possibility
+        Investigated: The text asks or examines whether the relation holds without proposing an answer
+        Negated: The text explicitly asserts that the relation does not hold
+        Inconclusive: The text reports insufficient evidence, non-significance or an unresolved/mixed result
+    END VALUES
+    GUIDELINES
+        Applies only to the chain of the same bundle.
+        Decide from the proposition, not the zone or isolated modal words.
+        A question without an answer is Investigated; a proposed answer is Hypothetical.
+        An asserted claim is Affirmed unless it reports absence or unresolved evidence.
+        An interpretation of the study's own findings hedged with suggest, indicate
+        or may is Affirmed; keep the hedge in note.
+        What the findings show, even hedged, is Affirmed. What must, should or
+        will be needed in future (a requirement or prescription) is Hypothetical,
+        even when stated as a conclusion.
+        A speculative explanation that goes beyond what was measured ("this may
+        stem from", "possibly because", "may be due to") is Hypothetical, even in
+        a results sentence: the hedge marks an unmeasured cause, not a finding.
+        "The findings suggest that individual alignment with broader energy
+        transition narratives explains local solar farm support": Affirmed.
+        "The success of GH in the US will require massive investments, public and
+        private collaboration and regulatory support": Hypothetical.
+        A concern, fear or expectation voiced by actors about a potential effect is
+        Hypothetical, with the attribution in observation. An unsigned "impact"
+        uses INFLUENCES with sign Unspecified, not CONSTRAINS.
+        Non-significance or failure to find evidence is Inconclusive, not proof
+        of absence. Use Negated only for an explicit claim of absence; when a
+        "no effect" statement summarizes non-significance, use Inconclusive.
+        For Negated and Inconclusive, keep the tested relation, not its opposite.
+        "Training did not significantly reduce opposition":
+        training -> CONSTRAINS -> opposition; Inconclusive.
+        "The grid upgrade is not opposed by residents":
+        grid_upgrade -> CONTESTED-BY -> residents; Negated.
+        "We hypothesize that trust increases acceptance":
+        trust -> INFLUENCES -> acceptance; Hypothetical; sign Positive.
+        A recommendation alone does not establish efficacy. If it proposes an
+        effect, code that effect as Hypothetical unless the excerpt reports support.
+        Mixed subgroup findings with explicit separate outcomes get one separate
+        annotation and condition each, not a blanket Inconclusive label.
+        Affirmed records the author's claim, not independent causal verification.
+    END GUIDELINES
+END FIELD
+
+FIELD sign TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Direction of the effect or association expressed by the chain of the same bundle.
+    VALUES
+        Positive: More of A goes with or produces more of B
+        Negative: More of A goes with or produces less of B
+        Unspecified: The text gives no direction for an INFLUENCES or RELATES-TO link
+        Not_applicable: The relation already encodes its direction (ENABLES, CONSTRAINS, CONTESTED-BY, SUPPORTED-BY)
+    END VALUES
+    GUIDELINES
+        Applies only to the chain of the same bundle.
+        INFLUENCES and RELATES-TO take Positive, Negative or Unspecified.
+        ENABLES, CONSTRAINS, CONTESTED-BY and SUPPORTED-BY always take Not_applicable.
+        Record the sign stated by the text, even for Hypothetical, Negated or
+        Inconclusive links; never infer it from common sense.
+        "Partisanship is clearly correlated to attitudes towards energy policy"
+        gives no direction: Unspecified.
+        "A direct correlation between positive perception of CCS and positive
+        perception of the Green Town idea": Positive.
+    END GUIDELINES
+END FIELD
+
+FIELD condition TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Limits under which the chain of the same bundle holds, narrower than the study scope.
+    GUIDELINES
+        Applies only to the chain of the same bundle.
+        Record only qualifiers narrower than, or absent from, the SOURCE scope:
+        subgroup, construction phase, technology subset, moderator, joint factors,
+        or the population when it differs from stakeholders.
+        Use these labels, separated by ";": subgroup: ...; phase: ...;
+        moderator: ...; joint with: ...; population: ...; setting: ...
+        Do not repeat the study's population, site or technology already recorded in SOURCE.
+        Without a narrower qualifier: study scope
+        Correct: joint with: perceived_fairness, trust_in_developer
+        Correct: phase: after commissioning
+        Wrong: residents of Lower Saxony; 30-turbine onshore wind farm (repeats SOURCE)
+    END GUIDELINES
+END FIELD
+
+FIELD note TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Textual support, reading and analytical insight of the chain of the same bundle.
+    GUIDELINES
+        Applies only to the chain of the same bundle.
+        Use this fixed form, each part separated by ";":
+        evidence: "<shortest quote that supports the relation>";
+        reading: <why this relation, direction and status; necessity versus
+        facilitation; predictive versus causal wording; hedges such as suggest>;
+        insight: <what the relation reveals about acceptance, in at most 25 words>;
+        mechanism: <how or why the relation works, only when the text states it>.
+        The insight is an analytical memo, not a restatement of the excerpt:
+        state the significance the abstract supports, such as a paradox, a
+        trade-off or a condition. Never add a policy prescription or a cause the
+        abstract does not state.
+        Correct: insight: knowledge gain amplifies rather than reduces ideological
+        polarization (from "knowledge gain intensified the political divides").
+        Wrong: insight: the excerpt describes how knowledge relates to opinion.
+        Omit the mechanism part when the text states no mechanism.
+        Omit numerical detail unless it changes the claim's meaning or scope.
+        Keep it within 80 words. If the note cannot justify the chain, drop the chain.
+    END GUIDELINES
+END FIELD
+
+FIELD observation TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Optional ITEM-level attribution or explanation not belonging to the chain.
+    GUIDELINES
+        Use only to identify the source of an attributed claim,
+        explain a referent, or explain a consequential zone ambiguity.
+        Never restate the note. Omit when none of these circumstances applies.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    REQUIRED ontology_description
+    OPTIONAL topic, aspect, dimension, confidence, reasoning, rgt_element_a, rgt_element_b, theoretical_significance
+END ONTOLOGY FIELDS
+
+FIELD ontology_description TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Semantic definition grounded in the concept's observed uses in the corpus.
+    GUIDELINES
+        Define what the concept means in the supplied excerpts, in 1 to 3 sentences
+        and at most 60 words, covering when the evidence allows:
+        core meaning in the energy transition domain; what distinguishes it from
+        close concepts; how stakeholders perceive or experience it.
+        Define the concept, not the study: leave out the population, site, project
+        and measurement instrument of the excerpts unless they define the concept.
+        Correct: A favourable stance toward a technology or project, expressed as
+        backing it.
+        Wrong: Support for agrivoltaics among farmers, shaped by income and land
+        tenure (names one study's technology and population and assigns causal roles)
+        Sparse evidence permits a short definition, not imported background knowledge.
+        Do not add properties, theories or stakeholder experiences absent from the excerpts.
+        Listed relations may be hypothetical, investigated or inconclusive claims:
+        do not treat them as established, and keep the definition neutral about
+        causal roles. Focus on what the concept is, not on how it is classified.
+        Record meaningful differences in usage rather than imposing a universal meaning.
+    END GUIDELINES
+END FIELD
+
+FIELD topic TYPE TOPIC
+    SCOPE ONTOLOGY
+    DESCRIPTION Broad parent-level thematic category grouping concepts by subject matter.
+    GUIDELINES
+        Choose a broad parent-level category. Reuse a supplied category when it fits.
+        Preferred categories: Governance; Economics; Worldview; Technology;
+        Environment; Social; Knowledge; Behavior; Communication; Infrastructure;
+        Planning; Research; Participation; Risk; Actors.
+        Create a new category only when none of these fits, and make it parent-level:
+        at least three other concepts could plausibly share it.
+        For a subtype, use the category of its parent concept (hypernym).
+        Correct: regulatory_framework -> Governance; investment_cost -> Economics
+        Wrong: Policy_and_Regulation (too specific; use Governance)
+        This field groups subject matter; aspect classifies modal nature. They need not coincide.
+        Use Title_Case with underscores for multi-word categories.
+    END GUIDELINES
+END FIELD
+
+FIELD aspect TYPE ORDERED
+    SCOPE ONTOLOGY
+    DESCRIPTION Primary modal nature of the concept using the project's Dooyeweerd framework.
+    VALUES
+        [0] Undefined: No defensible primary aspect in the available evidence
+        [1] Quantitative: Measurements, statistics, discrete quantities
+        [2] Spatial: Location, geography, spatial relationships
+        [3] Kinematic: Movement, flow, temporal dynamics
+        [4] Physical: Material properties, forces, energy systems
+        [5] Biotic: Ecology, health and life
+        [6] Sensitive: Perception, emotion, immediate psychological responses
+        [7] Analytical: Analysis, distinction, research methods
+        [8] Formative: Planning, design, innovation, construction of artifacts
+        [9] Lingual: Communication, documentation, information, language
+        [10] Social: Community relations, networks, collective dynamics
+        [11] Economic: Costs, markets, finance, economic incentives
+        [12] Aesthetic: Visual qualities, aesthetics, harmony, beauty
+        [13] Juridical: Law, regulation, rights, institutional governance
+        [14] Ethical: Moral responsibility, equity, duty
+        [15] Fiducial: Trust, conviction, foundational beliefs, worldview, faith
+    END VALUES
+    GUIDELINES
+        Decide by the concept's meaning in the excerpts, then its definition,
+        then its name. Relations and co-occurrences are auxiliary evidence only:
+        any aspect may contain enabling, constraining or influencing concepts.
+        
+        Typical anchors, overridden when the excerpts show another meaning:
+        costs, prices, markets, investment -> 11; 
+        laws, regulation, rights, governance -> 13;
+        trust, values, beliefs, worldview -> 15; 
+        perception, emotion, attitudes -> 6;
+        ecology, environmental impact, health -> 5; 
+        communities, networks, participation -> 10;
+        information, communication, media -> 9; 
+        planning, design, innovation -> 8;
+        research methods, assessment procedures -> 7; 
+        justice, equity, responsibility -> 14;
+        landscape, visual quality -> 12; 
+        location, distance, siting -> 2;
+        energy systems, material properties -> 4; 
+        measures and quantities -> 1.
+
+        Useful boundaries:
+        Quantitative vs Analytical: a measure versus a procedure of analysis.
+        Physical vs Formative: material properties versus design or construction.
+        Analytical vs Formative: producing knowledge versus producing plans or artifacts.
+        Sensitive vs Fiducial: immediate perception or emotion versus trust or conviction.
+        Juridical vs Ethical: rights and enforceable rules versus moral responsibility.
+        Technical concepts are not all Analytical.
+        Use Undefined when no primary aspect is defensible; justify consequential
+        alternatives in reasoning.
+    END GUIDELINES
+END FIELD
+
+FIELD dimension TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Predominant acceptance context in corpus uses, using the project's Wuestenhagen/Wolsink/Buerer-inspired classification without ordinal rank.
+    VALUES
+        Undefined: No predominant context can be established, or classification is not applicable
+        Community_Acceptance: Local residents, community actors and place-based acceptance
+        Market_Acceptance: Consumers, investors and market adoption
+        Socio-Political_Acceptance: Public legitimacy, institutions and broader policy acceptance
+        Technical-Scientific: Scientific or technical evaluation context retained for this project
+    END VALUES
+    GUIDELINES
+        Uses the Wuestenhagen, Wolsink and Buerer acceptance framework as a
+        corpus-use summary, not an intrinsic or exclusive property of a concept.
+        Classify by the stakeholder role and acceptance context in the excerpts.
+        When the role is not explicit, use these cues as secondary evidence:
+        local residents, visitors, tourists, place, siting, landscape, community
+        trust -> Community_Acceptance (place-based acceptance includes non-residents);
+        consumers, investors, prices, purchase, market uptake -> Market_Acceptance;
+        policy, institutions, legitimacy, national public opinion -> Socio-Political_Acceptance;
+        research methods, assessments, technical performance -> Technical-Scientific.
+        Consumers are not Community merely because they reside locally; classify
+        the role studied. Technical subject matter alone does not imply Technical-Scientific.
+        If distinct contexts are present with no defensible predominance, use
+        Undefined and name those contexts in reasoning.
+        Write the literal label from VALUES, not a numeric index.
+    END GUIDELINES
+END FIELD
+
+FIELD confidence TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Interpretive confidence in the definition and ontology classifications actually assigned.
+    VALUES
+        LOW: Available evidence leaves substantial semantic ambiguity or competing interpretations
+        MEDIUM: Evidence supports the interpretation but requires a material normalization or boundary decision
+        HIGH: Meaning and assigned classifications are directly and unambiguously supported
+    END VALUES
+    GUIDELINES
+        Rates the definition and classifications assigned, not empirical truth.
+        Use the lowest confidence among the definition and classifications
+        actually assigned. Frequency and source count are not confidence measures:
+        a rare concept may be clear; a frequent concept may be ambiguous.
+        Omitted synthesis fields do not lower confidence. An explicit absence
+        of a predominant dimension need not mean uncertain interpretation.
+        Explain material uncertainty in reasoning.
+    END GUIDELINES
+END FIELD
+
+FIELD reasoning TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Concise evidence-based justification of consequential ontology decisions.
+    GUIDELINES
+        Write at most 60 words in this order, skipping parts that need no explanation:
+        aspect: why this modal aspect; dimension: which stakeholder role or
+        acceptance context supports it; uncertainty: competing readings or
+        divergent uses; synthesis: the evidence behind theoretical_significance
+        when filled, and the perspective behind RGT poles only when the desirable
+        pole is debatable.
+        Cite short expressions from the supplied excerpts. Never invent source keys.
+        Do not enumerate co-factors or estimate corpus statistics.
+    END GUIDELINES
+END FIELD
+
+FIELD rgt_element_a TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Functional or desirable pole of an analyst-proposed bipolar construct (Repertory Grid).
+    GUIDELINES
+        Fill both poles for every concept. They are a generic bipolar construct
+        that orients comparison across the ontology; the excerpts need not
+        contrast them, but the poles must preserve the concept's meaning there.
+        This pole is the functional or desirable form, so that the A pole is
+        comparable across concepts. Desirable is judged from the project's
+        analytical standpoint, advancing a fair and accepted energy transition;
+        it is not a claim made by the excerpts. Use Title_Case with underscores:
+        trust -> High_Trust; acceptance -> High_Acceptance; opposition -> Low_Opposition;
+        cost -> Low_Cost (low is desirable); risk_perception -> Low_Risk_Perception;
+        deployment -> Rapid_Deployment; energy_transition -> Accelerated_Energy_Transition;
+        policy -> Clear_Policy_Framework; distance -> Greater_Distance;
+        governance -> Effective_Governance; environmental_impact -> Low_Environmental_Impact.
+        Psychological and social concepts: natural oppositions as stakeholders
+        experience them. Economic concepts: reverse polarity when less is better.
+        Institutional concepts: functional versus dysfunctional forms.
+        When no pole is desirable (a category such as gender), name the two
+        categories themselves, in no evaluative order, and never turn
+        the poles into another concept such as attitudes: gender -> Male.
+        Poles must be empirically distinguishable, stakeholder-comprehensible
+        and, when a desirable pole exists, evaluatively meaningful. They are analyst-proposed, never constructs
+        elicited from participants.
+    END GUIDELINES
+END FIELD
+
+FIELD rgt_element_b TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Reduced, absent or dysfunctional pole paired with rgt_element_a.
+    GUIDELINES
+        Express the reduced, absent, compromised or opposite form of the same
+        construct, in Title_Case with underscores:
+        High_Trust / Low_Trust; Low_Cost / High_Cost; Rapid_Deployment / Slow_Deployment;
+        Clear_Policy_Framework / Unclear_Policy_Framework;
+        Greater_Distance / Shorter_Distance; Effective_Governance / Ineffective_Governance;
+        Male / Female (a category without a desirable pole).
+        Do not change perspective or combine different dimensions. Prefer a
+        functional or experiential contrast over a purely verbal negation.
+        Fill always together with rgt_element_a.
+    END GUIDELINES
+END FIELD
+
+FIELD theoretical_significance TYPE SCALE
+    SCOPE ONTOLOGY
+    FORMAT [0..5]
+    DESCRIPTION Optional assessment of a concept's explanatory role in the corpus's theoretical arguments.
+    GUIDELINES
+        Assess using conceptual arguments and mechanisms actually articulated
+        in the supplied excerpts. Do not substitute frequency, source diversity
+        or graph degree for theoretical role.
+        0: Reviewed material establishes no theoretical role.
+        1: Contextual concept without a developed explanatory role.
+        2: Supports a narrow explanatory claim without an articulated mechanism.
+        3: Has an explicit role in an articulated mechanism or theoretical proposition.
+        4: Organizes multiple articulated mechanisms or propositions into an explanation.
+        5: Is indispensable to an explicit integrative theoretical argument in the corpus.
+        Levels 4 and 5 require several supplied excerpts from different sources
+        that show those mechanisms; with fewer, do not exceed 3.
+        Use the highest level fully supported and justify it in reasoning.
+        Insufficient material means omission, not zero. Theoretical role does not
+        establish empirical validity.
+    END GUIDELINES
+END FIELD

@@ -1,0 +1,47 @@
+SOURCE @steeneveldt2006a
+    description: The article reviews experience with CO2 capture and storage and discusses the conditions, such as public acceptance, regulatory approval, cost and economic incentives, that determine its widespread implementation.
+    epistemic_model: Energy policy; Techno-economic assessment
+    method: Not specified
+    technology: CO2 capture and storage
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @steeneveldt2006a
+    text: Widespread implementation of fully-integrated CO2 value chains will nonetheless depend on achieving public acceptance and regulatory approval for CO2 storage, cost reduction for CO2 capture and sufficient economic incentives for the key actors involved.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will nonetheless depend on achieving public acceptance"; reading: dependency wording gives a prerequisite, a future requirement so Hypothetical; insight: public acceptance is one of several necessary conditions for CCS deployment.
+    chain: regulatory_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "regulatory approval for CO2 storage"; reading: listed as a prerequisite for implementation; insight: regulatory approval is a parallel necessary condition alongside acceptance.
+    chain: cost -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: CO2 capture
+    note: evidence: "cost reduction for CO2 capture"; reading: cost reduction is required, so cost limits deployment; insight: high capture cost is a barrier to be overcome.
+    chain: economic_incentive -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: key actors involved
+    note: evidence: "sufficient economic incentives for the key actors"; reading: stated as a prerequisite; insight: actor incentives are required for implementation.
+END ITEM
+
+ITEM @steeneveldt2006a
+    text: The adequacy of economic incentives will strongly influence how quickly producers and users of fossil fuels are able to close the knowing-doing gap for CO2 capture and storage.
+    zone: Conclusion
+    chain: economic_incentive -> INFLUENCES -> adoption
+    status: Hypothetical
+    sign: Positive
+    condition: subgroup: producers and users of fossil fuels
+    note: evidence: "will strongly influence how quickly"; reading: predictive wording; closing the knowing-doing gap is coded as adoption; insight: incentives determine the speed of translating CCS knowledge into practice.
+    observation: Closing the knowing-doing gap is interpreted as adoption of CCS.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @stephens2008
+    description: The paper proposes the SPEED framework for the integrated analysis of regulatory, legal, political, economic and social factors influencing state-level deployment decisions for emerging energy technologies.
+    epistemic_model: Technology diffusion; Environmental policy; Risk perception
+    method: Not specified
+    technology: Emerging energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @stephens2008
+    text: Stabilizing atmospheric concentrations of greenhouse gases to reduce the risks of climate change requires a major transition in society's energy infrastructure; yet despite a growing sense of urgency, deployment of alternative emerging energy technologies has been slow and uncertain.
+    zone: Background
+    chain: energy_transition -> ENABLES -> emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires a major transition in society's energy infrastructure"; reading: stabilizing greenhouse gas concentrations is stated as requiring the transition, so it is a prerequisite; insight: climate goals depend on an energy transition that is progressing slowly.
+    observation: Emissions stands in for stabilizing greenhouse gas concentrations to reduce climate risks.
+END ITEM
+
+ITEM @stephens2008
+    text: This paper proposes a systematic, interdisciplinary framework for the integrated analysis of regulatory, legal, political, economic, and social factors that influence energy technology deployment decisions at the state level to enhance awareness of the interconnections and enable improved energy policy and planning and accelerated change in society's energy infrastructure.
+    zone: Aim
+    chain: regulatory_framework -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: state level
+    note: evidence: "factors that influence energy technology deployment decisions"; reading: the framework proposes analysing these factors as influences on deployment, with no direction stated; insight: deployment is framed as shaped by interlinked institutional and social factors.
+END ITEM
+
+ITEM @stephens2008
+    text: This framework, Socio-Political Evaluation of Energy Deployment, (SPEED), integrates analysis of laws, regulations, institutions and policy actors as well as varying regional perceptions and levels of awareness about the risks and benefits of emerging energy technologies to facilitate improved understanding of the complex interconnected components of state energy systems.
+    zone: Object
+    chain: risk_perception -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: varying regional perceptions and awareness
+    note: evidence: "perceptions and levels of awareness about the risks and benefits"; reading: the framework treats perceptions as a component of the system shaping deployment; insight: regional differences in risk awareness are treated as part of deployment dynamics.
+END ITEM

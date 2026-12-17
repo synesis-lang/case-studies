@@ -1,0 +1,32 @@
+SOURCE @hernandez-fontes2020
+    description: The study examines socio-economic and environmental factors that may affect the introduction of ocean energy harvesting in areas without electricity on the coast of Michoacan, Mexico.
+    epistemic_model: Environmental assessment; Energy geography
+    method: Spatial analysis
+    technology: Ocean energy; Wave energy; Ocean thermal energy; Marine current energy
+    location_type: Offshore
+    geographic_context: Michoacan
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @hernandez-fontes2020
+    text: However, even though various technologies are becoming available, there are several socio-environmental constraints that impinge on the viability of ocean energy conversion projects in isolated communities.
+    zone: Background
+    chain: environmental_impact -> CONSTRAINS -> viability
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "socio-environmental constraints that impinge on the viability"; reading: constraints limit viability, so CONSTRAINS; insight: socio-environmental conditions can limit the viability of ocean energy in isolated communities even when technology is available.
+    observation: The concept environmental_impact stands in for socio-environmental constraints.
+END ITEM
+
+ITEM @hernandez-fontes2020
+    text: The infrastructure for grid connection and technical and logistical support is limited, and the topography near the coast is complex.
+    zone: Result
+    chain: infrastructure_distance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "infrastructure for grid connection and technical and logistical support is limited"; reading: the limitation is implied to hinder deployment, but the excerpt does not state this explicitly; insight: limited infrastructure is a practical barrier to ocean energy in remote settlements.
+END ITEM

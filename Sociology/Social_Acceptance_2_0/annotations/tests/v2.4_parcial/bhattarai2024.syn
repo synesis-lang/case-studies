@@ -1,0 +1,91 @@
+SOURCE @bhattarai2024
+    description: The study investigates how socio-economic factors and climate change perceptions influence household energy preferences in Nepal, aiming to build a robust model of key variables and compare their respective impacts.
+    epistemic_model: Not specified
+    method: Survey; Literature review; Ordinal logistic regression
+    technology: Renewable energy technologies; Grid electricity
+    location_type: Not_specified
+    geographic_context: Nepal
+    studied_population: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bhattarai2024
+    text: Our study investigates the relatively unexplored relationships between socio-economic factors and perceptions of climate change and their influence on household energy preferences in developing contexts, taking the case of Nepal.
+    zone: Object
+END ITEM
+
+ITEM @bhattarai2024
+    text: We aim to achieve two objectives: to create a robust model identifying key socio-economic and climate perception variables affecting household energy behaviour; and to compare the respective impacts of these factors.
+    zone: Aim
+END ITEM
+
+ITEM @bhattarai2024
+    text: Applying a mixed-method approach, we surveyed 323 households across 49 districts and three physiographic regions (high hills, mid hills and Terai plains) of Nepal. We fixed the explanatory and response variables through literature review and evaluated three ordinal logistic regression models: one focused solely on socio-economic factors, the second only on climate perception and the third a composite model integrating both.
+    zone: Method
+END ITEM
+
+ITEM @bhattarai2024
+    text: Data statistics showed that 47 % of the respondents preferred no change to their existing energy status, 23 % opted to rely completely on grid-electricity, 14 % favoured switching to renewables, while 16 % preferred an optimal combination of grid-electricity and renewables for their household use.
+    zone: Result
+END ITEM
+
+ITEM @bhattarai2024
+    text: The Composite-model was found to be the best fit model for our dataset.
+    zone: Result
+END ITEM
+
+ITEM @bhattarai2024
+    text: The identified key socio-economic factors include urbanization, education levels, and the availability of energy alternatives indicating a wide disparity in the energy access and use across the different socio-economic categories of Nepal.
+    zone: Result
+    chain: urbanization -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: education, availability_of_energy_alternatives
+    note: evidence: "key socio-economic factors include urbanization, education levels, and the availability of energy alternatives"; reading: identified as significant predictors of household energy preference, no direction given.
+    chain: education -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: urbanization, availability_of_energy_alternatives
+    note: evidence: "key socio-economic factors include urbanization, education levels"; reading: identified as significant predictor, no direction given.
+    chain: availability_of_energy_alternatives -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: urbanization, education
+    note: evidence: "the availability of energy alternatives"; reading: identified as significant predictor, no direction given.
+END ITEM
+
+ITEM @bhattarai2024
+    text: Likewise, magnitude and timing of summer and winter rainfall, changes in the household energy demands and community level subsidies were found to be the significant climate change perception variables.
+    zone: Result
+    chain: rainfall_perception -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: energy_demand_change_perception, community_subsidies
+    note: evidence: "magnitude and timing of summer and winter rainfall ... significant climate change perception variables"; reading: significant predictor of household energy preference, no direction given.
+    chain: energy_demand -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: rainfall_perception, community_subsidies
+    note: evidence: "changes in the household energy demands"; reading: significant perception variable, no direction given.
+    chain: community_subsidies -> RELATES-TO -> household_energy_preference
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: rainfall_perception, energy_demand
+    note: evidence: "community level subsidies"; reading: significant perception variable, no direction given.
+END ITEM
+
+ITEM @bhattarai2024
+    text: Hence, our findings highlight the need for better access to modern energy and financial incentives, mostly to the rural remote areas, and community-awareness initiatives throughout the country supported by comprehensive energy policies for sustainable renewable energy transition at the household level as well as in mitigation of the impacts of climate change.
+    zone: Conclusion
+    chain: energy_policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: rural remote areas
+    note: evidence: "comprehensive energy policies for sustainable renewable energy transition"; reading: policy recommendation, efficacy not tested; facilitation rather than proven prerequisite.
+END ITEM
+
+ITEM @bhattarai2024
+    text: By enhancing this policy-science-society interface, our research contributes valuable insights for developing effective strategies to promote renewable energy adoption in similar developing contexts.
+    zone: Conclusion
+END ITEM

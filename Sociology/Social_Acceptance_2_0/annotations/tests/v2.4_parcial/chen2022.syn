@@ -1,0 +1,73 @@
+SOURCE @chen2022
+    description: The study analyses national media representation of energy storage in China to uncover its socio-political context and what it implies for large-scale energy storage development.
+    epistemic_model: Socio-Political Evaluation of Energy Deployment (SPEED) framework
+    method: Content analysis
+    technology: Energy storage
+    location_type: Not_specified
+    geographic_context: China
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chen2022
+    text: The development of energy storage (ES) technology is essential for a sustainable energy transition; however, the socio-political context of ES tends to make its large-scale development challenging, which requires more attention.
+    zone: Gap
+    chain: energy_storage -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "development of energy storage (ES) technology is essential for a sustainable energy transition"; reading: essential is read as a prerequisite claim, so ENABLES; stated as established background.
+    chain: socio_political_context -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: scale: large-scale development
+    note: evidence: "socio-political context of ES tends to make its large-scale development challenging"; reading: context restricts large-scale deployment of energy storage.
+END ITEM
+
+ITEM @chen2022
+    text: Given the role of media discourse in both reflecting and influencing such socio-technical processes, we initially analysed the national media representation of ES in China based on the Socio-Political Evaluation of Energy Deployment (SPEED) framework.
+    zone: Aim
+END ITEM
+
+ITEM @chen2022
+    text: We did this by analysing 156 ES-related articles from two Chinese mainstream newspapers, People's Daily and China Daily.
+    zone: Method
+END ITEM
+
+ITEM @chen2022
+    text: Through investigating the framing and frequency of articles, the particular ES technology mentioned, and the stakeholders involved, we identify (1) a generally promising pathway of ES development due to its transformative role in China's low-carbon energy transition and its alignments with other national priorities and interests;
+    zone: Result
+    chain: energy_storage -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: China's low-carbon transition as framed in national media
+    note: evidence: "transformative role in China's low-carbon energy transition"; reading: media framing portrays energy storage as enabling the low-carbon transition; facilitation rather than strict necessity.
+    observation: The promising pathway is also attributed to alignment with national priorities; this is not coded as a separate relation because no distinct concept pair is clearly stated.
+END ITEM
+
+ITEM @chen2022
+    text: (2) some uncertainties about ES development regarding local institutional inertia and how people interact with ES technologies, which could hinder an ES transition;
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: local institutions
+    note: evidence: "local institutional inertia ... could hinder an ES transition"; reading: modal 'could' marks an uncertain, possible constraint rather than a demonstrated one.
+END ITEM
+
+ITEM @chen2022
+    text: and (3) domestic complexity and dynamics underpinning ES technologies, reflecting a supportive attitude of the Chinese government and a top-down governance system.
+    zone: Result
+    chain: energy_storage -> SUPPORTED-BY -> government_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: as represented in national media
+    note: evidence: "reflecting a supportive attitude of the Chinese government"; reading: government is the actor supporting energy storage, so SUPPORTED-BY with technology first.
+    observation: The top-down governance system is reported alongside government support but without an explicit relation between concepts.
+END ITEM
+
+ITEM @chen2022
+    text: Our findings help to uncover the unique socio-political environment around ES in China, how audiences are informed, and the support provided to stakeholders' strategies.
+    zone: Conclusion
+END ITEM

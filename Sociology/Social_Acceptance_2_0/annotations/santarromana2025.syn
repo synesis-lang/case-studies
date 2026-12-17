@@ -1,0 +1,52 @@
+SOURCE @santarromana2025
+    description: The study uses a multi-criteria model to assess all potential offshore wind sites in continental US federal waters, contrasting developer and other stakeholder perspectives to inform deployment.
+    epistemic_model: Multi-criteria decision analysis; Energy systems analysis
+    method: Modelling; Spatial analysis
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: United States
+    stakeholders: Developers; Policymakers; Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @santarromana2025
+    text: Offshore wind can be a key contributor to energy system decarbonization, but its deployment in certain regions has been slow, partly due to opposition from disparate interests.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> stakeholder_perspective
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: certain regions
+    note: evidence: "deployment in certain regions has been slow, partly due to opposition from disparate interests"; reading: opposition actively resists deployment; insight: slow deployment is partly attributed to opposition by actors with differing interests.
+    observation: Stakeholder_perspective stands in for the 'disparate interests' that oppose deployment.
+END ITEM
+
+ITEM @santarromana2025
+    text: Failure to sufficiently address the concerns of external stakeholders could continue to hamper deployment.
+    zone: Background
+    chain: stakeholder_perspective -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "could continue to hamper deployment"; reading: hedged claim that unaddressed stakeholder concerns limit deployment; insight: unaddressed external stakeholder concerns are framed as a potential persistent barrier to deployment.
+END ITEM
+
+ITEM @santarromana2025
+    text: First, while developers prefer larger plants, we find that these facilities are more fragile-they are sensitive to location, and their impacts are more uncertain than smaller plants.
+    zone: Result
+    chain: plant_size -> INFLUENCES -> uncertainty
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: larger plants compared with smaller plants
+    note: evidence: "their impacts are more uncertain than smaller plants"; reading: larger plants show greater impact uncertainty; insight: the plant size developers prefer carries more uncertain impacts and location sensitivity.
+END ITEM
+
+ITEM @santarromana2025
+    text: Third, there are few areas on the US West Coast where developer and stakeholder preferences align, suggesting a need to reduce stakeholder-plant interactions or locate facilities in deeper waters than current technology allows.
+    zone: Conclusion
+    chain: technological_advancement -> ENABLES -> site_location
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: US West Coast
+    note: evidence: "locate facilities in deeper waters than current technology allows"; reading: siting in deeper waters is presented as requiring technology beyond the current state; insight: West Coast alignment between developers and stakeholders may depend on technology allowing deeper siting.
+END ITEM

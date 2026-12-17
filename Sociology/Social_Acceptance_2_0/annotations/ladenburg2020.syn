@@ -1,0 +1,46 @@
+SOURCE @ladenburg2020
+    description: The study explores spatial preferences for onshore versus offshore wind turbines, considering visual impact and costs and controlling for respondents' socioeconomic characteristics.
+    epistemic_model: Environmental economics; Spatial analysis of preferences
+    method: Stated preference study; Spatial analysis
+    technology: Onshore wind; Offshore wind
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Residents
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @ladenburg2020
+    text: Nonetheless, public opposition has been increasing and the discussion regarding siting wind turbines onshore or offshore is consistently present in public discourse.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public opposition has been increasing"; reading: opposition to wind deployment is asserted as established context; insight: siting debates accompany growing opposition even as capacity expands.
+END ITEM
+
+ITEM @ladenburg2020
+    text: Furthermore, spatial data is found to be significant with regard to the preferences of the respondents, particularly respondents' distance to the coast and potential offshore wind farms and the number of wind turbines seen from the residence and the number of turbines in the postal area.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: distance to the coast and to potential offshore wind farms
+    note: evidence: "spatial data is found to be significant"; reading: significant effect with no direction given; insight: spatial proximity to turbines shapes siting preferences.
+    chain: visual_impact -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: number of turbines seen from residence and in postal area
+    note: evidence: "number of wind turbines seen from the residence"; reading: exposure to turbines is significant, direction unstated; insight: existing turbine exposure matters for preferences.
+END ITEM
+
+ITEM @ladenburg2020
+    text: As a secondary result, findings suggest socioeconomic characteristics such as age and income are significantly related to respondents' preferences, in line with previous research.
+    zone: Result
+    chain: personal_and_social_factors -> RELATES-TO -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: age and income
+    note: evidence: "significantly related to respondents' preferences"; reading: association without direction, hedged with suggest; insight: socioeconomic traits are consistently linked to siting preferences.
+END ITEM

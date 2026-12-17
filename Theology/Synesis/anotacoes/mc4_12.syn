@@ -1,0 +1,68 @@
+SOURCE @mc4_12
+END SOURCE
+
+ITEM @mc4_12
+    verso: Mc 4.12
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: não entendam. De modo que não se convertam
+    trecho_gr: μη συνιωσιν μηποτε επιστρεψωσιν
+    evidencia: A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não se converterem (επιστρεψωσιν). A relação vale para a falta de entendimento.
+    chain: syniemi -> RESULTA_EM -> epistrepho
+    nota: A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.
+END ITEM
+
+ITEM @mc4_12
+    verso: Mc 4.12
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: não entendam. De modo que não se convertam, e lhes sejam perdoados os pecados
+    trecho_gr: μη συνιωσιν μηποτε επιστρεψωσιν και αφεθη αυτοις τα αμαρτηματα
+    evidencia: A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não lhes serem perdoados (αφεθη) os pecados. A relação vale para a falta de entendimento.
+    chain: syniemi -> RESULTA_EM -> aphiemi
+    nota: A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.
+END ITEM
+
+ITEM @mc4_12
+    verso: Mc 4.12
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: vendo, vejam e não atentem; e ouvindo, ouçam e não entendam
+    trecho_gr: βλεποντες βλεπωσιν και μη ιδωσιν και ακουοντες ακουωσιν και μη συνιωσιν
+    evidencia: O não entender (μη συνιωσιν) e o não atentar (μη ιδωσιν) estão coordenados por και, em paralelismo com o ouvir (ακουοντες ακουωσιν). A relação vale para a falta de entendimento.
+    chain: syniemi -> ASSOCIA_SE_A -> horao
+    nota: A Almeida traduz μη ιδωσιν por 'não atentem', captando o sentido de percepção além da visão física.
+END ITEM
+
+ITEM @mc4_12
+    verso: Mc 4.12
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: ouvindo, ouçam e não entendam
+    trecho_gr: ακουοντες ακουωσιν και μη συνιωσιν
+    evidencia: O não entender (μη συνιωσιν) e o ouvir (ακουοντες ακουωσιν) estão coordenados por και, em paralelismo com o ver e não atentar. A relação vale para a falta de entendimento.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: A Almeida traduz μη συνιωσιν por 'não entendam', mantendo o subjuntivo de finalidade.
+END ITEM
+
+ITEM @mc4_12
+    verso: Mc 4.12
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: Para que vendo, vejam e não atentem; e ouvindo, ouçam e não entendam
+    trecho_gr: ινα βλεποντες βλεπωσιν και μη ιδωσιν και ακουοντες ακουωσιν και μη συνιωσιν
+    evidencia: [implícito] o sujeito de não entendam (μη συνιωσιν) são os que estão de fora (εκεινοις δε τοις εξω, Mc 4.11)
+    chain: exo -> EXERCE -> syniemi
+    nota: O sujeito de συνιωσιν é os de fora, identificado no versículo 11.
+END ITEM
+

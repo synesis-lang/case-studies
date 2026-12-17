@@ -1,0 +1,50 @@
+SOURCE @en1151a5
+END SOURCE
+
+ITEM @en1151a5
+    bekker: 1151a9
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: fools
+    polaridade: negada
+    trecho_en: Milesians are no fools, ’tis true But yet they act as fools would do
+    trecho_gr: Μιλήσιοι ἀξύνετοι μὲν οὐκ εἰσίν, δρῶσιν δ' οἷάπερ ἀξύνετοι
+    evidencia: asynetos (ἀξύνετοι) e agir (δρῶσιν) em antítese por μέν/δέ: os milésios não são asynetoi, mas agem como asynetoi
+    chain: asynetos -> OPOE_SE_A -> drao
+END ITEM
+
+ITEM @en1151a5
+    bekker: 1151a9
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: fools
+    polaridade: negada
+    trecho_en: just as Demodocus wrote of the people of Miletus— Milesians are no fools, ’tis true But yet they act as fools would do. Similarly the unrestrained are not unjust
+    trecho_gr: ὥσπερ τὸ Δημοδόκου εἰς Μιλησίους "Μιλήσιοι ἀξύνετοι μὲν οὐκ εἰσίν, δρῶσιν δ' οἷάπερ ἀξύνετοι," καὶ οἱ ἀκρατεῖς ἄδικοι μὲν οὐκ εἰσίν
+    evidencia: a citação dos milésios (ἀξύνετοι) é introduzida por ὥσπερ como comparação com os incontinentes (οἱ ἀκρατεῖς), que não são injustos mas agem injustamente
+    chain: asynetos -> ASSOCIA_SE_A -> akrates
+END ITEM
+
+ITEM @en1151a5
+    bekker: 1151a10
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: fools
+    polaridade: afirmada
+    trecho_en: But yet they act as fools would do
+    trecho_gr: δρῶσιν δ' οἷάπερ ἀξύνετοι
+    evidencia: asynetos (ἀξύνετοι) e agir (δρῶσιν) em paralelismo comparativo por οἷάπερ: agem como asynetoi agiriam
+    chain: asynetos -> ASSOCIA_SE_A -> drao
+END ITEM
+
+ITEM @en1151a5
+    bekker: 1151a10
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: fools
+    polaridade: afirmada
+    trecho_en: just as Demodocus wrote of the people of Miletus— Milesians are no fools, ’tis true But yet they act as fools would do. Similarly the unrestrained are not unjust
+    trecho_gr: ὥσπερ τὸ Δημοδόκου εἰς Μιλησίους "Μιλήσιοι ἀξύνετοι μὲν οὐκ εἰσίν, δρῶσιν δ' οἷάπερ ἀξύνετοι," καὶ οἱ ἀκρατεῖς ἄδικοι μὲν οὐκ εἰσίν
+    evidencia: a citação dos milésios (ἀξύνετοι) é introduzida por ὥσπερ como comparação com os incontinentes (οἱ ἀκρατεῖς), que não são injustos mas agem injustamente
+    chain: asynetos -> ASSOCIA_SE_A -> akrates
+END ITEM

@@ -1,0 +1,74 @@
+SOURCE @pol1291a24
+END SOURCE
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: which is the special business of political common sense
+    trecho_gr: ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: συνέσεως no genitivo singular qualificado pelo adjetivo πολιτικῆς, também no genitivo singular, formando a expressão συνέσεως πολιτικῆς
+    chain: politikos -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: that engaged in deliberation, which is the special business of political common sense
+    trecho_gr: τὸ βουλευόμενον, ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: τὸ βουλευόμενον, a classe que delibera, é retomada pelo pronome relativo ὅπερ, cujo predicado é συνέσεως πολιτικῆς ἔργον, ligando a deliberação à synesis pela cópula ἐστί
+    chain: synesis -> ASSOCIA_SE_A -> bouleuo
+END ITEM
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: which is the special business of political common sense
+    trecho_gr: ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: συνέσεως no genitivo singular ligado a ἔργον, também no nominativo singular, pela cópula ἐστί, indicando que a synesis é a obra ou função própria da classe deliberativa
+    chain: synesis -> ASSOCIA_SE_A -> ergon
+END ITEM
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: the warrior class, the class engaged in the administration of justice, and that engaged in deliberation, which is the special business of political common sense
+    trecho_gr: τὸ πολεμικὸν καὶ τὸ μετέχον δικαιοσύνης δικαστικῆς, πρὸς δὲ τούτοις τὸ βουλευόμενον, ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: τὸ πολεμικόν, a classe guerreira, aparece em série com τὸ μετέχον δικαιοσύνης δικαστικῆς e τὸ βουλευόμενον, este último ligado à synesis por ὅπερ, formando um paralelismo de partes superiores da cidade
+    chain: synesis -> ASSOCIA_SE_A -> polemikos
+END ITEM
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: the warrior class, the class engaged in the administration of justice, and that engaged in deliberation, which is the special business of political common sense
+    trecho_gr: τὸ πολεμικὸν καὶ τὸ μετέχον δικαιοσύνης δικαστικῆς, πρὸς δὲ τούτοις τὸ βουλευόμενον, ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: τὸ μετέχον δικαιοσύνης δικαστικῆς, a classe que participa da justiça judicativa, aparece em série com τὸ πολεμικόν e τὸ βουλευόμενον, este último ligado à synesis por ὅπερ, formando um paralelismo de partes superiores da cidade
+    chain: synesis -> ASSOCIA_SE_A -> dikaiosyne
+END ITEM
+
+ITEM @pol1291a24
+    bekker: 1291a28
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: political common sense
+    polaridade: afirmada
+    trecho_en: the higher parts of states, that is to say, the warrior class, the class engaged in the administration of justice, and that engaged in deliberation, which is the special business of political common sense-these are more essential to the state than the parts which minister to the necessaries of life
+    trecho_gr: καὶ πόλεων τὰ τοιαῦτα μᾶλλον θετέον τῶν εἰς τὴν ἀναγκαίαν χρῆσιν συντεινόντων, τὸ πολεμικὸν καὶ τὸ μετέχον δικαιοσύνης δικαστικῆς, πρὸς δὲ τούτοις τὸ βουλευόμενον, ὅπερ ἐστὶ συνέσεως πολιτικῆς ἔργον
+    evidencia: τὰ τοιαῦτα, que inclui a classe deliberativa ligada à synesis, é contraposta por μᾶλλον... τῶν εἰς τὴν ἀναγκαίαν χρῆσιν συντεινόντων, as partes que tendem ao uso necessário, estabelecendo uma antítese entre as partes superiores e as necessárias
+    chain: synesis -> OPOE_SE_A -> anagkaios
+END ITEM

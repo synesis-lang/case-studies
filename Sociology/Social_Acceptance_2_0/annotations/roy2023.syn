@@ -1,0 +1,66 @@
+SOURCE @roy2023
+    description: Review compiling GHG emission reduction initiatives, including CCS and CCU, their technological advances, and their economic, environmental and societal implications, including public acceptance.
+    epistemic_model: Environmental policy; Socio-technical transitions
+    method: Literature review
+    technology: Carbon capture and storage; Carbon capture and utilization
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @roy2023
+    text: CCS processes require less energy compared with CCU and thus tend to be more cost-effective than CCU.
+    zone: Result
+    chain: energy_consumption -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "require less energy compared with CCU and thus tend to be more cost-effective"; reading: lower energy requirement leads to lower cost, hedged with 'tend to'; insight: energy intensity drives the cost gap between CCS and CCU.
+END ITEM
+
+ITEM @roy2023
+    text: Both CCS and CCU have challenges, and public perception of these initiatives seems to be complex or not satisfactory for deploying large-scale projects, which hinders meeting the GHG emission reduction targets of different jurisdictions.
+    zone: Result
+    chain: perception -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: large-scale projects
+    note: evidence: "public perception ... not satisfactory for deploying large-scale projects, which hinders"; reading: perception limits deployment, hedged with 'seems'; insight: unfavourable public perception can block the scale-up needed for emission targets.
+END ITEM
+
+ITEM @roy2023
+    text: The acceptance of CCU seems to be higher compared to that of CCS because of the concerns about land-use complexities.
+    zone: Result
+    chain: land_use_system -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Negative
+    condition: subgroup: CCS compared with CCU
+    note: evidence: "because of the concerns about land-use complexities"; reading: speculative explanation of the acceptance gap, hedged with 'seems'; insight: land-use concerns may lower CCS acceptance relative to CCU.
+END ITEM
+
+ITEM @roy2023
+    text: Stringent policies, financial incentives/benefits, stakeholder participation and technological advances would be crucial for the transition; however, technological advances and policy initiatives must be justified by a broader sustainability check to avoid the risk of investment and climate change.
+    zone: Conclusion
+    chain: policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Stringent policies ... would be crucial for the transition"; reading: stated as a requirement, so hypothetical; insight: policy is framed as a prerequisite for the transition.
+    chain: economic_incentive -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "financial incentives/benefits ... crucial for the transition"; reading: requirement; insight: incentives are treated as a precondition.
+    chain: participation -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "stakeholder participation ... crucial for the transition"; reading: requirement; insight: participation is treated as a precondition.
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technological advances ... crucial for the transition"; reading: requirement; insight: technology progress is treated as necessary but must pass a sustainability check.
+END ITEM

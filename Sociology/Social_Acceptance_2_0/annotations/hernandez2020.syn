@@ -1,0 +1,22 @@
+SOURCE @hernandez2020
+    description: The study builds a research, development, demonstration and deployment roadmap for solar and wind energy so that a low-carbon transition reinforces both climate goals and the Sustainable Development Goals.
+    epistemic_model: Innovation systems approach; Sustainability science
+    method: Workshop; Scientometric analysis
+    technology: Solar energy; Wind energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @hernandez2020
+    text: A global energy transition from fossil fuels to renewable energy may mitigate climate change but may also undermine the capacity to achieve some or all 17 Sustainable Development Goals (SDGs).
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> climate_change_belief
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "may mitigate climate change"; reading: hedged claim of mitigation, so Hypothetical; insight: the transition is double-edged, helping climate goals while risking other sustainability goals; mechanism: not stated.
+    observation: The concept climate_change_belief is the nearest existing concept for climate change mitigation and is an imperfect fit.
+END ITEM

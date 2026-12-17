@@ -1,0 +1,86 @@
+SOURCE @aghlimoghadam2022
+    description: The study examines determinants of governmental organisations' attitudes towards photovoltaics in Iran, a fossil fuel-rich global south country with a top-down energy transition structure.
+    epistemic_model: Not specified
+    method: Interviews
+    technology: Photovoltaics
+    location_type: Not_specified
+    geographic_context: Golestan; Guilan; Tehran
+    studied_population: Governmental organisations
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aghlimoghadam2022
+    text: To examine the social acceptance of renewable energy infrastructures regarding their position in the success of energy transition, attitudes towards these technologies have been increasingly recognised to play an important role.
+    zone: Background
+    chain: attitude -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "attitudes towards these technologies have been increasingly recognised to play an important role"; reading: attitudes are presented as important for energy transition success, direction unspecified.
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Notably, most of empirical literature has focused on the global northern countries, with bottom-up transition governance structure.
+    zone: Gap
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: In this paper, we study attitudes towards photovoltaics in Iran, as a fossil fuel-rich country of the global south, with a top-down energy transition structure and committed to UNFCCC.
+    zone: Object
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Aiming at finding determinants of attitudes towards PV, we conducted 15 qualitative interviews in 10 governmental organisations in Golestan, Guilan and Tehran.
+    zone: Method
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: We find accessing electricity and diversifying electricity resources via PV as the key technical drivers, and the upstream policies as the key political drivers towards PV adoption.
+    zone: Result
+    chain: electricity_access -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: electricity_diversification, policy
+    note: evidence: "accessing electricity ... as the key technical drivers"; reading: a driver of PV adoption, so positive influence.
+    chain: electricity_diversification -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: electricity_access, policy
+    note: evidence: "diversifying electricity resources via PV as the key technical drivers"; reading: a driver of PV adoption, so positive influence.
+    chain: policy -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: electricity_access, electricity_diversification
+    note: evidence: "upstream policies as the key political drivers towards PV adoption"; reading: upstream policies drive PV adoption.
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Though the weak policies (design and implementation), privileging economic and technical obstacles, do hinder the PV adoption and shape negative attitudes toward it.
+    zone: Result
+    chain: weak_policy -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "weak policies ... do hinder the PV adoption"; reading: weak policy design and implementation restricts PV adoption.
+    chain: weak_policy -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "shape negative attitudes toward it"; reading: weak policies produce negative attitudes towards PV.
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: We realise that the previous literature overlooked the fossil fuel-rich countries and their energy transition governance structure.
+    zone: Gap
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Our findings imply that better-designed upstream policies with a more enabling policy framework are needed to motivate actions on the governmental organisation level.
+    zone: Conclusion
+    chain: policy -> ENABLES -> action
+    status: Hypothetical
+    sign: Not_applicable
+    condition: governmental organisation level
+    note: evidence: "policies ... are needed to motivate actions"; reading: a prescriptive implication stating policies as a prerequisite for action, hence Hypothetical.
+END ITEM

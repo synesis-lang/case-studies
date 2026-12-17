@@ -1,0 +1,62 @@
+SOURCE @ha588b30
+END SOURCE
+
+ITEM @ha588b30
+    bekker: 589a1
+    forma_gr: συνετώτερα
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: other animals are more intelligent and endowed with memory
+    trecho_gr: τὰ δὲ συνετώτερα καὶ κοινωνοῦντα μνήμης
+    evidencia: mais inteligentes (συνετώτερα) e que participam da memória (κοινωνοῦντα μνήμης) coordenados por καί, em série de características dos animais que convivem mais com a prole
+    chain: synetos -> ASSOCIA_SE_A -> koinoneo
+END ITEM
+
+ITEM @ha588b30
+    bekker: 589a1
+    forma_gr: συνετώτερα
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: other animals are more intelligent and endowed with memory
+    trecho_gr: τὰ δὲ συνετώτερα καὶ κοινωνοῦντα μνήμης
+    evidencia: mais inteligentes (συνετώτερα) e que participam da memória (κοινωνοῦντα μνήμης) coordenados por καί; a memória (μνήμης) é o genitivo regido pelo particípio κοινωνοῦντα
+    chain: synetos -> ASSOCIA_SE_A -> mneme
+END ITEM
+
+ITEM @ha588b30
+    bekker: 589a1
+    forma_gr: συνετώτερα
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: other animals are more intelligent and endowed with memory, and they live with their offspring for a longer period and on a more social footing
+    trecho_gr: τὰ δὲ συνετώτερα καὶ κοινωνοῦντα μνήμης ἐπὶ πλέον καὶ πολιτικώτερον χρῶνται τοῖς ἀπογόνοις
+    evidencia: os animais mais inteligentes (συνετώτερα) e que participam da memória usam (χρῶνται) a prole de modo mais político; a série de particípios qualificadores desemboca no verbo principal χρῶνται, indicando consequência do caráter mais inteligente
+    chain: synetos -> RESULTA_EM -> chraomai
+END ITEM
+
+ITEM @ha588b30
+    bekker: 589a1
+    forma_gr: συνετώτερα
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: other animals are more intelligent and endowed with memory, and they live with their offspring for a longer period and on a more social footing
+    trecho_gr: τὰ δὲ συνετώτερα καὶ κοινωνοῦντα μνήμης ἐπὶ πλέον καὶ πολιτικώτερον χρῶνται τοῖς ἀπογόνοις
+    evidencia: mais inteligentes (συνετώτερα) e de modo mais político (πολιτικώτερον) ligados pela oração: o advérbio comparativo πολιτικώτερον modifica o verbo χρῶνται, cujo sujeito são os animais συνετώτερα
+    chain: synetos -> ASSOCIA_SE_A -> politikos
+END ITEM
+
+ITEM @ha588b30
+    bekker: 589a1
+    forma_gr: συνετώτερα
+    lema: synetos
+    termo_en: more intelligent
+    polaridade: afirmada
+    trecho_en: other animals are more intelligent and endowed with memory, and they live with their offspring for a longer period and on a more social footing
+    trecho_gr: τὰ δὲ συνετώτερα καὶ κοινωνοῦντα μνήμης ἐπὶ πλέον καὶ πολιτικώτερον χρῶνται τοῖς ἀπογόνοις
+    evidencia: os animais mais inteligentes (συνετώτερα) usam (χρῶνται) a prole (τοῖς ἀπογόνοις) como objeto do dativo; a prole é o objeto da convivência prolongada e mais política
+    chain: synetos -> APREENDE -> apogonos
+END ITEM

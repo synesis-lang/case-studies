@@ -1,0 +1,21 @@
+SOURCE @psarra2024
+    description: The study investigates how heat pump users and their neighbors in Groningen perceive heat pumps, considering societal, technological, economic, environmental and political aspects.
+    epistemic_model: Social acceptance of energy technologies; Subjectivity studies
+    method: Q-methodology
+    technology: Heat pumps
+    location_type: Onshore
+    geographic_context: Groningen
+    stakeholders: Heat pump users; Neighbors
+    scale: Micro
+END SOURCE
+
+ITEM @psarra2024
+    text: Social influence considerations often hint at the necessity of making prior agreements with the neighbors.
+    zone: Result
+    chain: social_norm -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessity of making prior agreements with the neighbors"; reading: agreement with neighbors is framed as a prerequisite, so ENABLES; insight: neighbor agreement is seen as a precondition for heat pump uptake, making adoption a collective matter.
+    observation: Social_norm stands in for the neighbor social influence; adoption is implied by the heat pump context.
+END ITEM

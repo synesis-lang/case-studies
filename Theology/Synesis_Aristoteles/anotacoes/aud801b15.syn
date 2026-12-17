@@ -1,0 +1,50 @@
+SOURCE @aud801b15
+END SOURCE
+
+ITEM @aud801b15
+    bekker: 801b16
+    forma_gr: συνίεμεν
+    lema: syniemi
+    termo_en: we understand
+    polaridade: afirmada
+    trecho_en: when we hear one person speaking, we understand better
+    trecho_gr: μᾶλλον ἑνὸς ἀκούοντες συνίεμεν
+    evidencia: entender (συνίεμεν) e ouvir (ἀκούοντες) coordenados na mesma oração, com o particípio ἀκούοντες indicando a circunstância do entender
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @aud801b15
+    bekker: 801b16
+    forma_gr: συνίεμεν
+    lema: syniemi
+    termo_en: we understand
+    polaridade: afirmada
+    trecho_en: we understand better than when we hear a number of persons saying the same thing at the same time
+    trecho_gr: μᾶλλον ἑνὸς ἀκούοντες συνίεμεν ἢ πολλῶν ἅμα ταὐτὰ λεγόντων
+    evidencia: o entender (συνίεμεν) é comparado em grau: melhor com um só falante (ἑνὸς) e pior com muitos falando ao mesmo tempo (πολλῶν ἅμα ταὐτὰ λεγόντων), marcado por μᾶλλον... ἤ
+    chain: syniemi -> IMPEDIDO_POR -> lego
+END ITEM
+
+ITEM @aud801b15
+    bekker: 801b16
+    forma_gr: συνίεμεν
+    lema: syniemi
+    termo_en: we understand
+    polaridade: afirmada
+    trecho_en: we understand better than when we hear a number of persons saying the same thing at the same time [...] we hear still less well when the oboe and lyre are played at the same time, because the sounds confuse one another
+    trecho_gr: διὸ καὶ μᾶλλον ἑνὸς ἀκούοντες συνίεμεν ἢ πολλῶν ἅμα ταὐτὰ λεγόντων [...] πολὺ ἧττον, ὅταν προσαυλῇ τις ἅμα καὶ κιθαρίζῃ, διὰ τὸ συγχεῖσθαι τὰς φωνὰς ὑπὸ τῶν ἑτέρων
+    evidencia: o entender (συνίεμεν) é dificultado quando as vozes (τὰς φωνὰς) se confundem (συγχεῖσθαι), marcado por διὰ τὸ com infinitivo
+    chain: syniemi -> IMPEDIDO_POR -> phone
+END ITEM
+
+ITEM @aud801b15
+    bekker: 801b16
+    forma_gr: συνίεμεν
+    lema: syniemi
+    termo_en: we understand
+    polaridade: afirmada
+    trecho_en: when we hear one person speaking, we understand better
+    trecho_gr: μᾶλλον ἑνὸς ἀκούοντες συνίεμεν
+    evidencia: o entender (συνίεμεν) tem condição prévia no ouvir (ἀκούοντες), expresso pelo particípio que indica a circunstância em que o entender ocorre
+    chain: syniemi -> PROCEDE_DE -> akouo
+END ITEM

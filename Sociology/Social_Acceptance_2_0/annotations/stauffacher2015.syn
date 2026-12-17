@@ -1,0 +1,42 @@
+SOURCE @stauffacher2015
+    description: The study analyzes how deep geothermal energy has been discussed in Swiss mass media, focusing on actors, arguments and frames.
+    epistemic_model: Framing theory; Media studies
+    method: Content analysis
+    technology: Deep geothermal energy
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: Not specified
+    scale: Meso
+    period: 1997-2013
+END SOURCE
+
+ITEM @stauffacher2015
+    text: Its success will depend both on technological progress and on public reaction to this technology.
+    zone: Background
+    chain: technological_advancement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will depend both on technological progress and on public reaction"; reading: dependency wording gives ENABLES with prerequisites first; success is read as deployment, and public reaction as public acceptance; insight: deployment is framed as requiring public reaction as well as technical progress.
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will depend both on technological progress and on public reaction"; reading: dependency wording gives ENABLES with prerequisites first; success is read as deployment, and public reaction as public acceptance; insight: deployment is framed as requiring public reaction as well as technical progress.
+    observation: Both bundles code the claim that geothermal success depends on technology and public reaction. 'Success' is read as deployment.
+END ITEM
+
+ITEM @stauffacher2015
+    text: We discuss how these frames might impede the future development of deep geothermal energy and conclude by stressing the importance of transparency and public engagement in the siting process of future geothermal projects.
+    zone: Conclusion
+    chain: media_narrative -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "these frames might impede the future development"; reading: hedged 'might' marks a possible constraint, not a measured one; insight: media frames, especially risk framing, may restrict geothermal development.
+    chain: public_engagement -> ENABLES -> site_location
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: siting process of future projects
+    note: evidence: "importance of transparency and public engagement in the siting process"; reading: a recommendation, so hypothetical; insight: engagement is positioned as important for siting.
+END ITEM

@@ -1,0 +1,38 @@
+SOURCE @soma2019a
+    description: The study explores social innovation in maritime spatial planning by assessing offshore wind energy, offshore mussel cultivation and offshore seaweed farming in the Dutch North Sea.
+    epistemic_model: Social innovation theory; Maritime spatial planning
+    method: Not specified
+    technology: Offshore wind energy
+    location_type: Offshore
+    geographic_context: Dutch North Sea
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @soma2019a
+    text: The assessment shows that, while existing systems of social innovation are favourable to the offshore wind expansions, the barriers to grow for the offshore mussel sector include low willingness to change within the sector, and disadvantageous governmental support to change.
+    zone: Result
+    chain: social_innovation -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: offshore wind expansion
+    note: evidence: "existing systems of social innovation are favourable to the offshore wind expansions"; reading: favourable wording is INFLUENCES positive; insight: existing social innovation systems support offshore wind growth while other sectors face barriers.
+    chain: government_support -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: offshore mussel sector
+    note: evidence: "disadvantageous governmental support to change"; reading: the lack of government support is coded under its own relation and noted as a deficit; insight: inadequate government support hinders sector growth.
+    observation: Deployment here stands for sector expansion/growth.
+END ITEM
+
+ITEM @soma2019a
+    text: Maritime spatial planning can play a more influential role for change if tackling main challenges, including inclusiveness, accountability, private user rights and realisation of organisation or reorganisation, and if making use of the potentials of knowledge brokers when sectors are advancing with new technologies.
+    zone: Conclusion
+    chain: land_use_planning -> INFLUENCES -> social_innovation
+    status: Hypothetical
+    sign: Positive
+    condition: condition: tackling challenges such as inclusiveness and accountability, and using knowledge brokers
+    note: evidence: "can play a more influential role for change if tackling main challenges"; reading: conditional prescription, hence hypothetical; insight: planning's influence on change depends on addressing inclusiveness and accountability.
+    observation: Land_use_planning is used as the closest existing concept for maritime spatial planning.
+END ITEM

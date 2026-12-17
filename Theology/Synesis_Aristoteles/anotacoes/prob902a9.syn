@@ -1,0 +1,158 @@
+SOURCE @prob902a9
+END SOURCE
+
+ITEM @prob902a9
+    bekker: 902a13
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they hear [and find voice] and understand what they hear and speak and express themselves clearly all at the same time
+    trecho_gr: ἀκούει τε ἅμα καὶ φωνεῖ καὶ ξυνίησι κατὰ τὴν ἀκοὴν καὶ λέγει καὶ σαφηνίζει
+    evidencia: entender (ξυνίησι) e ouvir (ἀκούει) coordenados por τε...καί, em série de capacidades que se completam juntas
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a13
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they hear [and find voice] and understand what they hear and speak and express themselves clearly all at the same time
+    trecho_gr: ἀκούει τε ἅμα καὶ φωνεῖ καὶ ξυνίησι κατὰ τὴν ἀκοὴν καὶ λέγει καὶ σαφηνίζει
+    evidencia: entender (ξυνίησι) e emitir voz (φωνεῖ) coordenados por τε...καί, em série de capacidades que se completam juntas
+    chain: syniemi -> ASSOCIA_SE_A -> phoneo
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a13
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they hear [and find voice] and understand what they hear and speak and express themselves clearly all at the same time
+    trecho_gr: ἀκούει τε ἅμα καὶ φωνεῖ καὶ ξυνίησι κατὰ τὴν ἀκοὴν καὶ λέγει καὶ σαφηνίζει
+    evidencia: entender (ξυνίησι) e falar (λέγει) coordenados por καί, em série de capacidades que se completam juntas
+    chain: syniemi -> ASSOCIA_SE_A -> lego
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a13
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they hear [and find voice] and understand what they hear and speak and express themselves clearly all at the same time
+    trecho_gr: ἀκούει τε ἅμα καὶ φωνεῖ καὶ ξυνίησι κατὰ τὴν ἀκοὴν καὶ λέγει καὶ σαφηνίζει
+    evidencia: entender (ξυνίησι) e expressar com clareza (σαφηνίζει) coordenados por καί, em série de capacidades que se completam juntas
+    chain: syniemi -> ASSOCIA_SE_A -> saphenizo
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a13
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they hear [and find voice] and understand what they hear and speak and express themselves clearly all at the same time
+    trecho_gr: ἀκούει τε ἅμα καὶ φωνεῖ καὶ ξυνίησι κατὰ τὴν ἀκοὴν καὶ λέγει καὶ σαφηνίζει
+    evidencia: entender (ξυνίησι) ocorre segundo a audição (κατὰ τὴν ἀκοήν), preposição κατά com acusativo indicando a esfera ou instrumento
+    chain: akoe -> MEIO_DE -> syniemi
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a15
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: some children understand before the faculty by which they converse is set free for use
+    trecho_gr: τὰ μὲν ξυνίησι πρότερον ἢ τοῦτο τὸ μόριον ἀπολυθῆναι ᾧ διαλέγεται
+    evidencia: entender (ξυνίησι) ocorre antes (πρότερον) de o órgão ser liberado (ἀπολυθῆναι), comparação temporal com ἤ
+    chain: syniemi -> ASSOCIA_SE_A -> apolyo
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a15
+    forma_gr: ξυνίησι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: some children understand before the faculty by which they converse is set free for use
+    trecho_gr: τὰ μὲν ξυνίησι πρότερον ἢ τοῦτο τὸ μόριον ἀπολυθῆναι ᾧ διαλέγεται
+    evidencia: entender (ξυνίησι) e conversar (διαλέγεται) ligados pela oração relativa ᾧ, que identifica o órgão pelo qual se conversa
+    chain: syniemi -> ASSOCIA_SE_A -> dialego
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a17
+    forma_gr: συνετῶς
+    lema: synetos
+    termo_en: intelligently
+    polaridade: negada
+    trecho_en: The latter, then, would not converse intelligently
+    trecho_gr: ταῦτα μὲν οὖν οὐκ ἂν διαλεχθείη συνετῶς
+    evidencia: conversar (διαλεχθείη) qualificado pelo advérbio συνετῶς, que descreve o modo da conversa
+    chain: synetos -> QUALIFICA -> dialego
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a17
+    forma_gr: συνετῶς
+    lema: synetos
+    termo_en: intelligently
+    polaridade: negada
+    trecho_en: The latter, then, would not converse intelligently (for they merely repeat what they hear)
+    trecho_gr: ταῦτα μὲν οὖν οὐκ ἂν διαλεχθείη συνετῶς (ἃ γὰρ ἂν ἀκούσωσι, διαλέγονται)
+    evidencia: conversar com entendimento (συνετῶς) explicado por repetir o que ouvem (ἃ γὰρ ἂν ἀκούσωσι, διαλέγονται), oração causal γάρ
+    chain: synetos -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a21
+    forma_gr: ξυνιεῖσι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: in those in whose souls perception through hearing has been perfected before the organ by which the voice is first set in motion and speech is formed, the full power and freeing of the organ of speech sometimes comes to pass when they already understand a great deal
+    trecho_gr: ὅσοις δὲ ἔμπροσθεν ἡ κατὰ τὴν ἀκοὴν αἴσθησις διακριβοῦται ἐν τῇ ψυχῇ, ᾧ πρώτῳ κινοῦσι τὴν φωνὴν καὶ ποιοῦσι λόγον, τούτοις ἐνίοτε γίνεται ἤδη ξυνιεῖσι πολλὰ
+    evidencia: entender (ξυνιεῖσι) ocorre quando a percepção (αἴσθησις) pela audição já foi aperfeiçoada antes (ἔμπροσθεν...διακριβοῦται), indicando condição prévia
+    chain: syniemi -> PROCEDE_DE -> aisthesis
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a21
+    forma_gr: ξυνιεῖσι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: in those in whose souls perception through hearing has been perfected before the organ by which the voice is first set in motion and speech is formed, the full power and freeing of the organ of speech sometimes comes to pass when they already understand a great deal
+    trecho_gr: ὅσοις δὲ ἔμπροσθεν ἡ κατὰ τὴν ἀκοὴν αἴσθησις διακριβοῦται ἐν τῇ ψυχῇ, ᾧ πρώτῳ κινοῦσι τὴν φωνὴν καὶ ποιοῦσι λόγον, τούτοις ἐνίοτε γίνεται ἤδη ξυνιεῖσι πολλὰ
+    evidencia: a percepção que precede o entender (ξυνιεῖσι) é aperfeiçoada na alma (ἐν τῇ ψυχῇ), preposição ἐν com dativo indicando sede
+    chain: psyche -> RESIDE_EM -> syniemi
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a21
+    forma_gr: ξυνιεῖσι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: the full power and freeing of the organ of speech sometimes comes to pass when they already understand a great deal
+    trecho_gr: τούτοις ἐνίοτε γίνεται ἤδη ξυνιεῖσι πολλὰ καὶ δύναμίς τις τοῦ μορίου καὶ ἀπόλυσις
+    evidencia: entender (ξυνιεῖσι) e a capacidade do órgão (δύναμίς τις τοῦ μορίου) ocorrem juntos, coordenados por καί
+    chain: syniemi -> ASSOCIA_SE_A -> dynamis
+END ITEM
+
+ITEM @prob902a9
+    bekker: 902a21
+    forma_gr: ξυνιεῖσι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: the full power and freeing of the organ of speech sometimes comes to pass when they already understand a great deal
+    trecho_gr: τούτοις ἐνίοτε γίνεται ἤδη ξυνιεῖσι πολλὰ καὶ δύναμίς τις τοῦ μορίου καὶ ἀπόλυσις
+    evidencia: entender (ξυνιεῖσι) e a liberação do órgão (ἀπόλυσις) ocorrem juntos, coordenados por καί
+    chain: syniemi -> ASSOCIA_SE_A -> apolysis
+END ITEM

@@ -1,0 +1,53 @@
+SOURCE @bilgin2024
+    description: The study develops a Transformer-based multi-label NLP model to analyse social media comments and determine how Turkish society's perception of the green energy transition evolves over time.
+    epistemic_model: Not specified
+    method: Natural language processing; Transformer model; Multi-label classification
+    technology: Green energy
+    location_type: Not_specified
+    geographic_context: Turkey
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bilgin2024
+    text: Green energy refers to energy derived from renewable sources such as solar, wind, hydro, and biomass, which are environmentally sustainable.
+    zone: Object
+END ITEM
+
+ITEM @bilgin2024
+    text: It aims to reduce reliance on fossil fuels and mitigate environmental impacts.
+    zone: Background
+END ITEM
+
+ITEM @bilgin2024
+    text: In the Turkish context, alongside positive sentiments regarding the establishment of energy plants, there are also prevalent negative perspectives.
+    zone: Background
+END ITEM
+
+ITEM @bilgin2024
+    text: Societal responses to the transition towards green energy can be effectively gauged through the analysis of individual comments. However, manually examining thousands of comments is both time-consuming and impractical.
+    zone: Gap
+    observation: Manual analysis of comments is identified as the methodological problem motivating the NLP approach.
+END ITEM
+
+ITEM @bilgin2024
+    text: The primary objective of this investigation is to ascertain the evolving perception of Turkish society regarding the transition to green energy over time and to conduct a comprehensive analysis utilizing NLP.
+    zone: Aim
+END ITEM
+
+ITEM @bilgin2024
+    text: This study presents a defined NLP procedure that utilizes a multi-labeled NLP model, with a particular emphasis on the analysis of comments on social media classified as ``dirty text''.
+    zone: Method
+END ITEM
+
+ITEM @bilgin2024
+    text: Consequently, the measured accuracy rates for the risk, environment, and cost labels are, respectively, 0.950, 0.924, and 0.913, whereas the ROC AUC scores are 0.896, 0.902, and 0.923. The obtained results indicate that the developed model yielded successful outcomes.
+    zone: Result
+    observation: Reports model classification performance for risk, environment and cost labels; no relation between acceptance concepts is tested.
+END ITEM
+
+ITEM @bilgin2024
+    text: The insights derived from the study aim to guide decision-makers in formulating policies for the transition.
+    zone: Conclusion
+END ITEM

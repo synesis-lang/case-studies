@@ -1,0 +1,364 @@
+TEMPLATE synesis_nt
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    REQUIRED recorte ON DATASET "recorte.id"
+    REQUIRED referencia ON DATASET "texto.referencia"
+    REQUIRED texto_pt ON DATASET "texto.pt"
+    REQUIRED texto_gr ON DATASET "texto.gr"
+END SOURCE FIELDS
+
+FIELD recorte TYPE TEXT
+    SCOPE SOURCE
+    IDENTIFIES recorte
+    DESCRIPTION Identificador do recorte, igual ao nome do arquivo TOML e ao bibref
+END FIELD
+
+FIELD referencia TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Referência bíblica do recorte (ex.: Mt 13.13-15)
+END FIELD
+
+FIELD texto_pt TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto do recorte na Almeida Original, versão de referência do estudo
+END FIELD
+
+FIELD texto_gr TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto do recorte no Textus Receptus, âncora grega (sem acentos)
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED verso
+    REQUIRED forma_gr
+    REQUIRED lema
+    REQUIRED termo_pt
+    REQUIRED polaridade
+    REQUIRED trecho_pt
+    REQUIRED trecho_gr
+    REQUIRED evidencia
+    REQUIRED chain
+    OPTIONAL nota
+END ITEM FIELDS
+
+# Ocorrência
+
+FIELD verso TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Versículo da ocorrência (ex.: Mt 13.14)
+    GUIDELINES
+        Cada ITEM registra UMA relação de uma ocorrência: uma evidência e uma cadeia.
+        Uma ocorrência quase nunca tem uma relação só. Gere um ITEM para cada relação que o texto sustenta; o normal são de três a oito ITEMs por ocorrência.
+        Toda entrada de `ocorrencias` precisa ter ao menos um ITEM.
+        Os ITEMs da mesma ocorrência repetem `verso`, `forma_gr`, `lema`, `termo_pt` e `polaridade`.
+        Copie `verso` da entrada correspondente de `ocorrencias`.
+        Exemplo completo, Cl 1.9 ("sejais cheios do conhecimento de sua vontade, em toda sapiência e inteligência espiritual"), uma ocorrência e quatro ITEMs:
+        - synesis -> ASSOCIA_SE_A -> sophia (sapiência e inteligência coordenadas por και)
+        - pneumatikos -> QUALIFICA -> synesis (espiritual qualifica inteligência)
+        - synesis -> MEIO_DE -> epignosis (o conhecimento é recebido εν sapiência e inteligência)
+        - theos -> CONCEDE -> synesis ([implícito] agente do passivo divino πληρωθητε)
+        Errado: um único ITEM para a ocorrência de Cl 1.9.
+    END GUIDELINES
+END FIELD
+
+FIELD forma_gr TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Forma grega exata da ocorrência no Textus Receptus
+    GUIDELINES
+        Copie `forma_gr` da entrada de `ocorrencias`, letra por letra.
+        O texto grego deste estudo não tem acentos nem maiúsculas; não os acrescente.
+        Correto: συνηκατε
+        Errado: Συνήκατε
+    END GUIDELINES
+END FIELD
+
+FIELD lema TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Lema da família synesis a que a ocorrência pertence
+    VALUES
+        synesis:  σύνεσις, substantivo (Strong G4907)
+        syniemi:  συνίημι, verbo (Strong G4920)
+        synetos:  συνετός, adjetivo (Strong G4908)
+        asynetos: ἀσύνετος, adjetivo privativo (Strong G801)
+    END VALUES
+    GUIDELINES
+        Copie `lema` da entrada de `ocorrencias`. Ele foi determinado pelo número de Strong.
+    END GUIDELINES
+END FIELD
+
+FIELD termo_pt TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Palavra ou expressão da Almeida Original que traduz a ocorrência
+    GUIDELINES
+        Copie de `texto.pt` a menor expressão que traduz a forma grega, com a flexão do texto.
+        Quando a tradução usa mais de uma palavra para a forma grega, copie todas.
+        Quando o mesmo versículo traz a família synesis mais de uma vez, cada ITEM recebe a palavra da sua ocorrência.
+        Se a Almeida não traduz a forma, escreva [sem correspondente] e explique em `nota`.
+        Correto: Entendestes
+        Errado: entender
+        Errado: Entendestes todas estas coisas
+        Correto: Sem entendimento
+        Errado: entendimento
+    END GUIDELINES
+END FIELD
+
+FIELD polaridade TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Modalidade gramatical da oração em que a ocorrência aparece
+    VALUES
+        afirmada:    a oração afirma que o entendimento ocorre, ocorrerá ou existe
+        negada:      a oração nega o entendimento ou o declara ausente
+        interrogada: pergunta aberta sobre o entendimento, sem resposta pressuposta
+        ordenada:    imperativo ou exortação a entender
+    END VALUES
+    GUIDELINES
+        Decida pela gramática da oração, não pela avaliação teológica da cena.
+        Negação explícita (ου, μη, ουδε, ουπω) ou oração final negativa (ινα μη, μηποτε): negada.
+        Pergunta retórica: classifique pela resposta que ela pressupõe; interrogada fica para a pergunta aberta.
+        Para asynetos o lema já carrega a falta de entendimento; a polaridade descreve a oração.
+        Deus remover, ocultar ou anular o entendimento não torna a oração negada: a remoção fica na relação REMOVE e a oração é afirmada.
+        Correto: "escondeste estas coisas aos sábios e entendidos" (Mt 11.25) -> afirmada
+        Correto: "Não considerais, nem entendeis?" (Mc 8.17) -> negada
+        Correto: "Entendestes todas estas coisas? Responderam eles: Sim" (Mt 13.51) -> interrogada
+        Correto: "Ouvi vós, e entendei" (Mt 15.10) -> ordenada
+        Correto: "Até vós outros estais ainda sem entendimento?" (Mt 15.16, asynetos, pressupõe sim) -> afirmada
+    END GUIDELINES
+END FIELD
+
+# Trecho
+
+FIELD trecho_pt TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho da Almeida Original que fundamenta a relação do ITEM
+    GUIDELINES
+        Copie de `texto.pt`, letra por letra, o menor trecho que contém a tradução da ocorrência e a palavra ligada pela cadeia.
+        Mantenha grafia, acentos e pontuação do texto; não corrija nem modernize.
+        Não inclua o número de versículo entre parênteses.
+        Quando as duas palavras estão distantes, copie os dois segmentos separados por [...].
+        Quando o outro nó é [implícito], copie o segmento com a ocorrência e com a palavra que o exige (o verbo no passivo, o pronome).
+        Correto: em toda sapiência e inteligência espiritual
+        Errado: "em toda sapiência e inteligência espiritual"
+        Errado: E portanto, também desde o dia em que isto ouvimos, não cessamos de orar por vós; e pedir que sejais cheios do conhecimento de sua vontade, em toda sapiência e inteligência espiritual.
+        Correto: Porque o coração deste povo está engrossado [...] e entendam com o coração
+    END GUIDELINES
+END FIELD
+
+FIELD trecho_gr TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho do Textus Receptus correspondente ao trecho_pt
+    GUIDELINES
+        Copie de `texto.gr`, letra por letra, o trecho grego que corresponde a `trecho_pt`.
+        O trecho precisa conter `forma_gr` da ocorrência.
+        O texto grego deste estudo não tem acentos, maiúsculas nem pontuação; não os acrescente.
+        Use [...] nos mesmos pontos em que `trecho_pt` usa.
+        Correto: εν παση σοφια και συνεσει πνευματικη
+        Errado: ἐν πάσῃ σοφίᾳ καὶ συνέσει πνευματικῇ
+        Correto: επαχυνθη γαρ η καρδια του λαου τουτου [...] και τη καρδια συνωσιν
+    END GUIDELINES
+END FIELD
+
+# Relações
+
+FIELD evidencia TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Base textual da cadeia do ITEM: palavras, marcador gramatical e direção
+    GUIDELINES
+        A evidência justifica a única cadeia do ITEM.
+        Cite cada palavra em português seguida da forma grega entre parênteses.
+        Nomeie o marcador gramatical que sustenta a relação: conjunção, caso, preposição, oração final, paralelismo.
+        Quando a ocorrência é negada, diga se a relação vale para a falta de entendimento.
+        Quando um nó não está escrito no recorte, comece com [implícito] e diga de onde ele vem: passivo divino, sujeito oculto ou referente de pronome.
+        O referente de um nó [implícito] precisa estar em `texto.pt`, em `texto.contexto_pt` ou ser exigido pela gramática.
+        Descreva o que o texto diz. Não use vocabulário de fora da Bíblia (faculdade, virtude, telos, cognição, intelecto, epistemologia).
+        Correto: sapiência (σοφια) e inteligência (συνεσει) coordenadas por και, sob o mesmo εν παση
+        Correto: [implícito] Deus é o agente do passivo divino πληρωθητε (sejais cheios)
+        Errado: O sujeito de πληρωθητε é [implícito] Deus (a marca precisa abrir a evidência)
+        Errado: a synesis é a faculdade integrativa que conduz ao telos da obediência
+        Errado: inteligência e sapiência são virtudes intelectuais complementares
+    END GUIDELINES
+END FIELD
+
+FIELD chain TYPE CHAIN
+    SCOPE ITEM
+    ARITY >= 2
+    DESCRIPTION Relação construída pelo texto entre o termo da família synesis e uma palavra do recorte
+    RELATIONS
+        CONCEDE:      A dá, abre ou revela B, ou concede algo a B (agente favorável)
+        REMOVE:       A destrói, anula, oculta ou nega B, ou oculta algo de B (agente contrário)
+        EXERCE:       A possui ou exerce o entendimento B: sujeito do verbo ou genitivo de posse
+        APREENDE:     A (termo da família) tem B como objeto do entender
+        RESIDE_EM:    A tem B como sede, só órgão interior (καρδια, νους, διανοια), com ou sem εν ou dativo
+        QUALIFICA:    A qualifica B (adjetivo ou genitivo de qualidade, nunca o possuidor)
+        ASSOCIA_SE_A: A e B aparecem coordenados, em série ou em paralelismo
+        OPOE_SE_A:    A e B estão em antítese explícita
+        PROCEDE_DE:   A tem origem ou condição prévia em B
+        RESULTA_EM:   A produz B como fim ou consequência (ινα, εις, ωστε, του + infinitivo, ou sequência de ações dependentes ligadas por και)
+        IMPEDIDO_POR: A é bloqueado por B
+        MEIO_DE:      A é o instrumento ou a esfera de B
+    END RELATIONS
+    CONTEXT FROM DATASET "recorte", "texto", "ocorrencias"
+    GUIDELINES
+        Cada ITEM tem uma só cadeia, que liga o termo da família synesis do ITEM a uma palavra do recorte. O termo do ITEM aparece na cadeia.
+        Exaustividade: cada palavra do recorte que a gramática liga ao termo, direta ou indiretamente por uma só palavra intermediária, gera um ITEM.
+        Não ligue palavras que apenas aparecem no mesmo recorte, sem vínculo sintático.
+
+        NÓS
+        Os nós são lemas gregos transliterados de palavras de `texto.gr`: substantivos, verbos, adjetivos e nomes próprios.
+        Artigos, preposições, conjunções, partículas, negações e quantificadores (πας, ολος) não são nós; cite-os na evidência.
+        Verbos de dar, abrir, revelar, ocultar ou destruir viram a relação (CONCEDE, REMOVE), não nós.
+        Pronome: o nó é o referente (iesous, mathetes, laos, theos), marcado [implícito] na evidência; o pronome nunca é nó.
+        Toda cadeia liga duas palavras diferentes.
+        Palavras que estão só em `texto.contexto_pt` servem para identificar referentes; não viram nós, exceto como [implícito].
+        Correto: synesis -> ASSOCIA_SE_A -> sophia
+        Errado: synesis -> ASSOCIA_SE_A -> kai
+        Errado: synesis -> RESULTA_EM -> santificacao
+        Errado: Entendimento -> ASSOCIA_SE_A -> Sabedoria
+        Errado: autos -> EXERCE -> syniemi
+        Errado: ego -> REMOVE -> synesis
+        Errado: syniemi -> EXERCE -> syniemi
+        Correto: synetos -> EXERCE -> synesis (inteligência dos entendidos: genitivo de posse)
+        Errado: synetos -> QUALIFICA -> synesis
+        Errado: synesis -> RESIDE_EM -> synetos
+        Ações em sequência ligadas por και, em que cada uma depende da anterior, formam cadeia RESULTA_EM.
+        Termos paralelos ou em série, sem dependência entre si, são ASSOCIA_SE_A.
+        Correto (Mt 13.15, "entendam com o coração, e se convertam, e eu os sare"): syniemi -> RESULTA_EM -> epistrepho -> RESULTA_EM -> iaomai
+        Correto (Mt 13.15, "vejam com os olhos, e ouçam com os ouvidos, e entendam"): syniemi -> ASSOCIA_SE_A -> akouo
+        Errado: syniemi -> ASSOCIA_SE_A -> epistrepho
+
+        FORMA DO NÓ
+        Lema em forma de dicionário, transliterado em minúsculas, sem acentos, sem espaços.
+        η -> e, ω -> o, υ -> y (mas αυ -> au, ευ -> eu, ου -> ou), θ -> th, φ -> ph, χ -> ch, ψ -> ps, ξ -> x, γγ -> ng, espírito áspero -> h.
+        Correto: kardia, nous, theos, kyrios, pneumatikos, epignosis, graphe, iesous, hagios, akouo, epistrepho
+        Errado: καρδια
+        Errado: kardias
+        Errado: coracao
+        Errado: Kardia
+
+        DIREÇÃO
+        Leia `A -> RELAÇÃO -> B` segundo a definição da relação. Em ASSOCIA_SE_A e OPOE_SE_A, o termo da família vem primeiro.
+        Prefira cadeias de dois nós. Use três nós só quando o próprio texto encadeia (o Senhor dá entendimento para algo).
+        Correto: kyrios -> CONCEDE -> synesis
+        Correto: syniemi -> RESIDE_EM -> kardia
+        Correto: syniemi -> IMPEDIDO_POR -> poroo -> RESIDE_EM -> kardia
+        Errado: synesis -> CONCEDE -> kyrios
+
+        NEGAÇÃO
+        A negação não muda a relação; ela fica em `polaridade` e é explicada na evidência.
+        Correto (Mc 6.52, negada): syniemi -> IMPEDIDO_POR -> poroo
+    END GUIDELINES
+END FIELD
+
+FIELD nota TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Observação textual: tradução sem correspondente, ambiguidade de referente, divergência entre português e grego
+    GUIDELINES
+        Use apenas para fatos do texto que as cadeias não registram.
+        Correto: a Almeida traduz o particípio συνιων por uma oração relativa ("que entenda")
+        Errado: resumo teológico da passagem
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    REQUIRED lema_gr
+    REQUIRED strong
+    REQUIRED glosa_pt
+    REQUIRED definicao
+    OPTIONAL categoria
+    OPTIONAL icone
+END ONTOLOGY FIELDS
+
+# Apresentação do mapa (não entra nas relações nem nas definições)
+
+FIELD categoria TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Categoria de leitura do lema, usada só para desenhar o mapa; não é conceito analítico, não muda relações nem definições
+    VALUES
+        familia:      os quatro lemas da família σύνεσις
+        divino:       Deus e os nomes que o texto dá a quem concede ou oculta (Pai, Senhor, Jesus, Cristo)
+        pessoas:      pessoas e grupos que entendem ou não entendem (discípulos, povo, multidão, gentios, sábios)
+        interior:     sedes interiores que o texto nomeia (coração, sentido, alma, forças)
+        sentidos:     ouvir e ver
+        palavra:      o que se dá a entender (palavra, Escritura, parábola, doutrina, mistério, vontade)
+        mente:        outras operações do pensar (considerar, conhecer, buscar, contender, medir, ler)
+        bloqueio:     o que fecha o entender (endurecer, engrossar, fechar os olhos, entenebrecer, encobrir)
+        consequencia: o que se segue ao entender ou à sua falta (converter-se, curar, perdoar, dar fruto, ser arrebatada a palavra)
+        conduta:      ações e atitudes ligadas ao entender (amar, glorificar, dar graças, ousar)
+        qualidade:    qualidades associadas (sabedoria, amor, espiritual, riquezas, e os vícios de Rm 1.31)
+        coisas:       coisas da cena (pão, fermento, mão)
+    END VALUES
+    GUIDELINES
+        Classifique pelo que o lema designa no recorte, não por doutrina.
+        Quando um lema caberia em duas categorias, escolha a da relação mais frequente que ele tem com a família.
+        Correto: kardia -> interior
+        Correto: kammyo -> bloqueio (fechar os olhos impede o entender)
+        Errado: theos -> familia
+    END GUIDELINES
+END FIELD
+
+FIELD icone TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Nome do desenho (web/icones/<nome>.svg) que substitui, para este lema, o desenho da sua categoria
+    GUIDELINES
+        Omita quando o desenho da categoria serve. Use só nomes de desenhos que existem no painel.
+        Correto: ouvido (para akouo, na categoria sentidos, cujo desenho é o olho)
+    END GUIDELINES
+END FIELD
+
+FIELD lema_gr TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Lema em grego, forma de dicionário com acentos
+    GUIDELINES
+        Correto: καρδία
+        Errado: καρδιας
+    END GUIDELINES
+END FIELD
+
+FIELD strong TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Número de Strong do lema (ex.: G2588)
+    GUIDELINES
+        Use o número de Strong do lema grego, com o prefixo G.
+        O verificador do projeto confere esse número contra as palavras do Textus Receptus em cada recorte; um número errado aparece como nó fora do recorte.
+        Para um nó [implícito] que não aparece em nenhum recorte, diga em `definicao` que ele é implícito.
+        Correto: G2588
+        Errado: 2588
+    END GUIDELINES
+END FIELD
+
+FIELD glosa_pt TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Palavras da Almeida Original que traduzem o lema nos recortes, separadas por vírgula
+    GUIDELINES
+        Liste só traduções que aparecem nos recortes anotados, na forma de dicionário.
+        Correto: coração
+        Correto: entendimento, inteligência
+    END GUIDELINES
+END FIELD
+
+FIELD definicao TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Definição construída apenas a partir das ocorrências do corpus, com as referências
+    GUIDELINES
+        Defina o lema pelo que os recortes dizem dele: quem o concede ou remove, quem o exerce, o que apreende, onde reside, a que se associa, a que se opõe, o que produz.
+        Baseie-se nas relações observadas e nos exemplos; cada afirmação precisa corresponder a uma relação observada.
+        Não escreva referências bíblicas: o projeto acrescenta a lista exata dos versículos depois da definição.
+        Não use léxicos (BDAG, Louw-Nida, Strong), o grego clássico, a filosofia nem a teologia sistemática.
+        Não use vocabulário de fora da Bíblia (faculdade, virtude, telos, cognição, intelecto, epistemologia).
+        Se uma única relação foi observada, a definição é uma frase curta que a descreve.
+        Correto: Coração; sede do entender; quando endurecido, impede o entender.
+        Errado: Coração; sede do entender (Mc 6.52; Mc 8.17).
+        Errado: Centro da vida interior do homem, sede das emoções e da vontade.
+    END GUIDELINES
+END FIELD

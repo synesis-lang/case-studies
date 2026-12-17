@@ -1,0 +1,47 @@
+SOURCE @chen2022
+    description: Analyses how Chinese national newspapers represent energy storage, using the SPEED framework, to understand its socio-political context for large-scale development.
+    epistemic_model: Socio-Political Evaluation of Energy Deployment (SPEED) framework; Media studies
+    method: Content analysis
+    technology: Energy storage
+    location_type: Not_specified
+    geographic_context: China
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chen2022
+    text: The development of energy storage (ES) technology is essential for a sustainable energy transition; however, the socio-political context of ES tends to make its large-scale development challenging, which requires more attention.
+    zone: Gap
+    chain: energy_storage -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "essential for a sustainable energy transition"; reading: stated as prerequisite, so ENABLES; insight: storage is framed as a necessary condition for the transition.
+    chain: social_criteria -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: large-scale development of energy storage
+    note: evidence: "socio-political context of ES tends to make its large-scale development challenging"; reading: context limits deployment; insight: socio-political context, not only technology, constrains scaling.
+    observation: Concept energy_storage is not in the existing list and is created as a new concept; social_criteria stands for the socio-political context.
+END ITEM
+
+ITEM @chen2022
+    text: (2) some uncertainties about ES development regarding local institutional inertia and how people interact with ES technologies, which could hinder an ES transition;
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: local institutional inertia
+    note: evidence: "local institutional inertia ... could hinder an ES transition"; reading: hedged finding from media framing, so Affirmed; insight: local institutional inertia is a perceived obstacle to the storage transition.
+END ITEM
+
+ITEM @chen2022
+    text: (3) domestic complexity and dynamics underpinning ES technologies, reflecting a supportive attitude of the Chinese government and a top-down governance system.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "reflecting a supportive attitude of the Chinese government and a top-down governance system"; reading: the media representation reflects government support; insight: the top-down governance context shapes the supportive stance toward storage.
+END ITEM

@@ -1,0 +1,43 @@
+SOURCE @walker2024
+    description: The study examines public views, expectations and support for Local Smart Grids in the UK and Canada, including how the 'four Ds' and demographic factors explain support for energy system change.
+    epistemic_model: Social science of energy transitions; Energy justice
+    method: Survey
+    technology: Local Smart Grids
+    location_type: Onshore
+    geographic_context: United Kingdom; Canada
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @walker2024
+    text: Yet, due to their recent arrival, there is very little social scientific research that has aimed to better understand public views, expectations, and support for this change.
+    zone: Gap
+    chain: expectation -> RELATES-TO -> support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "public views, expectations, and support for this change"; reading: weak link; the gap sentence only lists views, expectations and support as under-researched; insight: public expectations and support for smart grids are poorly understood because the technology is new.
+END ITEM
+
+ITEM @walker2024
+    text: This analysis highlights within- and between-country trends, including how the variation in responses regarding the ``four Ds,'' demographic factors, and other variables may explain the differences we see in terms of support for energy system change in the UK and Canada.
+    zone: Result
+    chain: perception -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "variation in responses regarding the ``four Ds,''"; reading: the four Ds and demographics are said to explain differences in support, hedged with may; direction not given; insight: views on the four Ds help explain cross-country differences in support.
+    observation: Perception stands for responses regarding the four Ds.
+END ITEM
+
+ITEM @walker2024
+    text: Our analysis also shows that there are common elements, including the importance of the decentralization, and especially the democratization of energy in shaping support.
+    zone: Result
+    chain: participation -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the democratization of energy in shaping support"; reading: democratization is named as important in shaping support; direction unstated; insight: democratization of energy is a shared driver of support across both countries.
+    observation: Participation is used as a proxy for democratization of energy.
+END ITEM

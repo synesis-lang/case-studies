@@ -1,0 +1,43 @@
+SOURCE @wang2023
+    description: The study explores the role of rooted and multidimensional social capital in villagers' willingness to adopt residential rooftop PV (RRPV) and identifies characteristics of rural information transmission and opinion leaders.
+    epistemic_model: Social capital theory; Technology acceptance
+    method: Modelling
+    technology: Residential rooftop PV
+    location_type: Onshore
+    geographic_context: China
+    stakeholders: Villagers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @wang2023
+    text: The mobilisation of diverse social capital is critical to the promotion of renewable energy technologies.
+    zone: Background
+    chain: capital -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "mobilisation of diverse social capital is critical to the promotion"; reading: critical wording implies a prerequisite, so ENABLES; insight: social capital is framed as a necessary resource for renewable technology uptake.
+    observation: Promotion of renewable energy technologies is coded as adoption.
+END ITEM
+
+ITEM @wang2023
+    text: The results show that (1) structural and relational social capital promote villagers' willingness to adopt RRPV through two mechanisms: information transmission and social influence, with the former being stronger.
+    zone: Result
+    chain: capital -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: structural and relational social capital
+    note: evidence: "promote villagers' willingness to adopt RRPV"; reading: positive effect found; insight: social capital raises adoption willingness mainly via information transmission rather than social influence.; mechanism: information transmission and social influence, the former stronger.
+    observation: Willingness to adopt is coded as adoption.
+END ITEM
+
+ITEM @wang2023
+    text: (2) Structural social capital tends to play a role through villagers' usefulness, benefits and environmental perceptions, whereas relational social capital tends to focus on ease of use, cost and risk perceptions.
+    zone: Result
+    chain: capital -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: structural social capital acts via usefulness, benefit and environmental perceptions; relational via ease of use, cost and risk perceptions
+    note: evidence: "tends to play a role through villagers' usefulness, benefits and environmental perceptions"; reading: direction not stated, so Unspecified; insight: different social capital dimensions operate through distinct perception types.
+END ITEM

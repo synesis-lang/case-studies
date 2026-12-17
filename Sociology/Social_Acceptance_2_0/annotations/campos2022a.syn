@@ -1,0 +1,48 @@
+SOURCE @campos2022a
+    description: The study explores how to advance a sustainable energy transition and carbon neutrality in Portugal through a democratic and inclusive process, examining stakeholder perceptions, values and concerns about distributed and centralized energy models.
+    epistemic_model: Sustainability transitions research
+    method: Interviews; Survey; Workshop
+    technology: Distributed energy systems; Centralized energy systems; Solar energy; Green hydrogen; Lithium mining
+    location_type: Not_specified
+    geographic_context: Portugal
+    stakeholders: Experts; Policymakers; Civil society organisations; Developers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @campos2022a
+    text: The study draws on the hypothesis that stakeholders across the state, market, community and third sector spheres, while equally supporting decarbonization, have different perceptions, values, and concerns regarding the social, environmental, and technological dynamics of the energy transition that need to be better understood for accelerating the transition.
+    zone: Aim
+    chain: stakeholder_perspective -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: state, market, community and third sector stakeholders
+    note: evidence: "need to be better understood for accelerating the transition"; reading: understanding differing perceptions is posed as a prerequisite for acceleration, hypothetical; insight: differing stakeholder views despite shared support for decarbonization are treated as key to transition speed.
+END ITEM
+
+ITEM @campos2022a
+    text: The results indicate there is a significant convergence on the fact that decarbonization is a priority that needs to be supported by inclusive and democratic processes.
+    zone: Result
+    chain: participation -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "needs to be supported by inclusive and democratic processes"; reading: inclusive and democratic processes are stated as needed for decarbonization; insight: stakeholders converge on inclusiveness as a precondition for decarbonization.
+    observation: Inclusive and democratic processes are mapped to participation.
+END ITEM
+
+ITEM @campos2022a
+    text: These findings outline some avenues for future research, where participation and transparency become anchors for a sustainable and inclusive transition.
+    zone: Conclusion
+    chain: participation -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "participation and transparency become anchors"; reading: proposed as anchors for future work, so hypothetical; insight: participation and transparency are framed as foundations of an inclusive transition.
+    chain: communication -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "participation and transparency become anchors"; reading: proposed as anchors for future work, so hypothetical; insight: participation and transparency are framed as foundations of an inclusive transition.
+    observation: Transparency is mapped to communication.
+END ITEM

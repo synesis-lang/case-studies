@@ -1,0 +1,47 @@
+SOURCE @dunlap2023
+    description: The article explores how the Mina do Barroso open-pit lithium mine in northern Portugal is being made, focusing on the company's efforts to engineer social acceptance amid local opposition.
+    epistemic_model: Political ecology; Critical social science of extractivism
+    method: Not specified
+    technology: Open-pit lithium mining
+    location_type: Onshore
+    geographic_context: Barroso
+    stakeholders: Local communities; Climate activists; Civil society organisations; Mining companies; Policymakers
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @dunlap2023
+    text: The European Commission and the Portuguese government are applying increasing political pressures to establish this mine to make international decarbonization benchmarks through rapidly expanding electric vehicles (EVs) and energy storage system (ESS).
+    zone: Background
+    chain: policy -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "applying increasing political pressures to establish this mine"; reading: political pressure is described as driving the establishment of the mine; insight: state pressure for decarbonization targets pushes extraction projects forward.
+END ITEM
+
+ITEM @dunlap2023
+    text: The Barroso agrarian communities are threatened with extensive socio-ecological impacts, leading locals, (some) climate activists and environmental organizations to reject this mining project.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "leading locals, (some) climate activists and environmental organizations to reject this mining project"; reading: opposition actors actively resist the mine; insight: anticipated socio-ecological harm drives local rejection.
+    chain: environmental_impact -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "threatened with extensive socio-ecological impacts, leading locals... to reject"; reading: perceived impacts lead to rejection; insight: socio-ecological threat undermines acceptance.
+END ITEM
+
+ITEM @dunlap2023
+    text: We explore the subtle efforts attempting to engineer the social acceptance of the Mina do Barroso, revealing the `slow' social warfare tactics employed by the company to infiltrate rural social bonds, exploit psycho-social vulnerabilities and attempt to disable anti-mining organizing and unity within the region.
+    zone: Aim
+    chain: communication -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: company tactics
+    note: evidence: "efforts attempting to engineer the social acceptance"; reading: company tactics are examined as attempts to shape acceptance; insight: acceptance is treated as engineered through social pacification rather than organically produced.
+    observation: The company tactics are mapped to the generic concept communication.
+END ITEM

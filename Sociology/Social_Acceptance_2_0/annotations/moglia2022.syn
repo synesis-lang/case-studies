@@ -1,0 +1,42 @@
+SOURCE @moglia2022
+    description: The paper presents a hybrid Agent-Based-Modelling/statistical adoption prediction framework for residential solar PV uptake, demonstrated for the Melbourne metropolitan region.
+    epistemic_model: Behavioural theory; Diffusion of innovations
+    method: Agent-based modelling; Modelling; Spatial analysis
+    technology: Residential solar PV
+    location_type: Onshore
+    geographic_context: Melbourne
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @moglia2022
+    text: We provide empirical data affecting households' propensity to adopt, including perceptions of solar PV systems, the role of tenure and urban location.
+    zone: Result
+    chain: perception -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "empirical data affecting households' propensity to adopt, including perceptions of solar PV systems"; reading: perceptions are named as affecting propensity to adopt, direction unspecified; insight: household perceptions are an empirical driver of solar PV uptake.
+    chain: property_ownership -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the role of tenure"; reading: tenure is listed as affecting propensity to adopt, with no direction given; insight: tenure status shapes household adoption propensity.
+    chain: site_location -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "urban location"; reading: urban location is listed among factors affecting propensity to adopt, with no direction given; insight: spatial context matters for solar PV adoption.
+    observation: The concept perception is not in the project list; it is used here as a new concept.
+END ITEM
+
+ITEM @moglia2022
+    text: We demonstrate the approach in the context of Melbourne metropolitan region, Australia; and draw on housing approval data to demonstrate the role of housing construction in accelerating adoption.
+    zone: Result
+    chain: plant_construction -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: setting: housing construction
+    note: evidence: "the role of housing construction in accelerating adoption"; reading: housing construction is said to accelerate adoption; insight: new housing construction speeds residential solar PV uptake.
+END ITEM

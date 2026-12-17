@@ -1,0 +1,67 @@
+SOURCE @ee1220a5
+END SOURCE
+
+ITEM @ee1220a5
+    bekker: 1220a6
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: afirmada
+    trecho_en: we praise not only the just but also the intelligent and the wise
+    trecho_gr: ἐπαινοῦμεν γὰρ οὐ μόνον τοὺς δικαίους ἀλλὰ καὶ τοὺς συνετοὺς καὶ τοὺς σοφούς
+    evidencia: inteligentes (συνετοὺς) e justos (δικαίους) coordenados por οὐ μόνον... ἀλλὰ καί, em série de adjetivos louvados
+    chain: synetos -> ASSOCIA_SE_A -> dikaios
+    nota: a tradução verte συνετοὺς por "the intelligent"
+END ITEM
+
+ITEM @ee1220a5
+    bekker: 1220a6
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: afirmada
+    trecho_en: we praise not only the just but also the intelligent and the wise
+    trecho_gr: ἐπαινοῦμεν γὰρ οὐ μόνον τοὺς δικαίους ἀλλὰ καὶ τοὺς συνετοὺς καὶ τοὺς σοφούς
+    evidencia: inteligentes (συνετοὺς) e sábios (σοφούς) coordenados por καί, em série de adjetivos louvados
+    chain: synetos -> ASSOCIA_SE_A -> sophos
+    nota: a tradução verte συνετοὺς por "the intelligent"
+END ITEM
+
+ITEM @ee1220a5
+    bekker: 1220a6
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: afirmada
+    trecho_en: we praise not only the just but also the intelligent
+    trecho_gr: ἐπαινοῦμεν γὰρ οὐ μόνον τοὺς δικαίους ἀλλὰ καὶ τοὺς συνετοὺς
+    evidencia: [implícito] sujeito de ἐπαινοῦμεν (nós) louva os inteligentes (τοὺς συνετοὺς), acusativo plural masculino; o inteligente é possuído por homens
+    chain: anthropos -> EXERCE -> synetos
+    nota: a tradução verte συνετοὺς por "the intelligent"
+END ITEM
+
+ITEM @ee1220a5
+    bekker: 1220a6
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: afirmada
+    trecho_en: we praise not only the just but also the intelligent [...] what is praiseworthy is either the virtue or its act
+    trecho_gr: ἐπαινοῦμεν γὰρ οὐ μόνον τοὺς δικαίους ἀλλὰ καὶ τοὺς συνετοὺς [...] ἐπαινετὸν γὰρ ὑπέκειτο ἡ ἀρετὴ ἢ τὸ ἔργον
+    evidencia: o inteligente (συνετοὺς) é louvado (ἐπαινοῦμεν); o louvável (ἐπαινετὸν) é a virtude ou sua obra, e o inteligente está entre os louvados
+    chain: epainetos -> QUALIFICA -> synetos
+    nota: a tradução verte συνετοὺς por "the intelligent"
+END ITEM
+
+ITEM @ee1220a5
+    bekker: 1220a6
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: afirmada
+    trecho_en: we praise not only the just but also the intelligent [...] what is praiseworthy is either the virtue or its act
+    trecho_gr: ἐπαινοῦμεν γὰρ οὐ μόνον τοὺς δικαίους ἀλλὰ καὶ τοὺς συνετοὺς [...] ἐπαινετὸν γὰρ ὑπέκειτο ἡ ἀρετὴ ἢ τὸ ἔργον
+    evidencia: o inteligente (συνετοὺς) é louvado; o louvável (ἐπαινετὸν) é a virtude (ἀρετὴ) ou sua obra; o inteligente associa-se à virtude por ser objeto de louvor
+    chain: synetos -> ASSOCIA_SE_A -> arete
+    nota: a tradução verte συνετοὺς por "the intelligent"
+END ITEM

@@ -1,0 +1,50 @@
+SOURCE @en1143b6
+END SOURCE
+
+ITEM @en1143b6
+    bekker: 1143b7
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: a man is considerate, understanding and intelligent by nature
+    trecho_gr: γνώμην δ' ἔχειν καὶ σύνεσιν καὶ νοῦν
+    evidencia: σύνεσιν (σύνεσιν) e γνώμην (γνώμην) coordenados por καί, em série com νοῦν (νοῦν), sob o mesmo verbo ἔχειν
+    chain: synesis -> ASSOCIA_SE_A -> gnome
+END ITEM
+
+ITEM @en1143b6
+    bekker: 1143b7
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: a man is considerate, understanding and intelligent by nature
+    trecho_gr: γνώμην δ' ἔχειν καὶ σύνεσιν καὶ νοῦν
+    evidencia: σύνεσιν (σύνεσιν) e νοῦν (νοῦν) coordenados por καί, em série com γνώμην (γνώμην), sob o mesmo verbo ἔχειν
+    chain: synesis -> ASSOCIA_SE_A -> nous
+END ITEM
+
+ITEM @en1143b6
+    bekker: 1143b7
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: these qualities are a natural gift, and that a man is considerate, understanding and intelligent by nature
+    trecho_gr: φυσικὰ δοκεῖ εἶναι ταῦτα, καὶ φύσει σοφὸς μὲν οὐδείς, γνώμην δ' ἔχειν καὶ σύνεσιν καὶ νοῦν
+    evidencia: σύνεσιν (σύνεσιν) é uma das qualidades (ταῦτα) que são dons naturais (φυσικὰ) e que se tem por natureza (φύσει)
+    chain: synesis -> PROCEDE_DE -> physis
+END ITEM
+
+ITEM @en1143b6
+    bekker: 1143b7
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: a man is considerate, understanding and intelligent by nature
+    trecho_gr: γνώμην δ' ἔχειν καὶ σύνεσιν καὶ νοῦν
+    evidencia: [implícito] o sujeito de ἔχειν é o homem (τις), que possui σύνεσιν (σύνεσιν) como qualidade natural
+    chain: anthropos -> EXERCE -> synesis
+END ITEM

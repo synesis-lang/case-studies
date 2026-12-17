@@ -1,0 +1,42 @@
+SOURCE @javierrodriguez-segura2023
+    description: Study of the factors that most influence local acceptance or rejection of photovoltaic, wind and biomass electricity generation in the province of Jaén, southern Spain.
+    epistemic_model: Social acceptance of renewable energy; Environmental psychology
+    method: Survey
+    technology: Solar PV; Onshore wind; Biomass
+    location_type: Onshore
+    geographic_context: Jaén
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: site_location -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance of RE plants is influenced by their location and size"; reading: asserted survey finding, direction not given; insight: where a plant is sited shapes local acceptance, so acceptance is not technology-dependent only.
+    chain: plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influenced by their location and size"; reading: size is a parallel factor with unspecified direction; insight: plant scale matters to acceptance, with medium size preferred elsewhere in the abstract.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: This article provides information and recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition that is required in order for agreed climate targets to be met.
+    zone: Conclusion
+    chain: policy -> CONSTRAINS -> social_barrier
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policies, plans and future studies that will enable social barriers ... to be reduced"; reading: prescriptive expectation, so hypothetical; insight: informed policy is expected to reduce social barriers to deployment.
+    chain: social_barrier -> CONSTRAINS -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition"; reading: barrier reduction is expected to speed the transition; insight: social barriers are framed as a brake on the energy transition.
+    observation: social_barrier is a new concept not in the existing list.
+END ITEM

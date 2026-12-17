@@ -1,0 +1,57 @@
+SOURCE @hoppe2023
+    description: Investigates German citizens' views on and acceptability of a phase-out of internal combustion engine vehicles (ICEVs) and the factors predicting it.
+    epistemic_model: Environmental psychology; Public opinion research
+    method: Survey; Random forest classification; Regression analysis
+    technology: Internal combustion engine vehicles phase-out; Electric vehicles
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: 2021
+END SOURCE
+
+ITEM @hoppe2023
+    text: Acceptability is best predicted by the degree to which environmental problems are attributed to ICEVs, followed by respondents' willingness to abandon cars altogether or adopt electric vehicles (EVs).
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "best predicted by the degree to which environmental problems are attributed to ICEVs"; reading: predictive wording, coded as influence; insight: attribution of environmental problems to ICEVs is the strongest correlate of phase-out acceptability.; mechanism: not stated
+    chain: adoption -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "willingness to abandon cars altogether or adopt electric vehicles"; reading: predictive association; insight: personal willingness to change behaviour aligns with policy acceptability.
+    observation: Acceptability refers to acceptance of the ICEV phase-out.
+END ITEM
+
+ITEM @hoppe2023
+    text: Our results further indicate that acceptability can be increased by providing people with information that present EVs in a more favourable, and ICEVs in a less favourable light.
+    zone: Result
+    chain: communication -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: framing favouring EVs and disfavouring ICEVs
+    note: evidence: "acceptability can be increased by providing people with information"; reading: findings indicate effect; insight: favourable framing of alternatives raises acceptability of the phase-out.
+END ITEM
+
+ITEM @hoppe2023
+    text: When the European Commission proposed to ban the sale of ICEVs by 2035, we conducted a follow-up survey to investigate whether this had influenced acceptability in Germany - with the result that it had not.
+    zone: Result
+    chain: policy -> INFLUENCES -> acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: European Commission 2035 ban proposal
+    note: evidence: "whether this had influenced acceptability in Germany - with the result that it had not"; reading: no influence found, tested relation kept; insight: announcing an EU-level ban did not shift national acceptability.
+END ITEM
+
+ITEM @hoppe2023
+    text: In terms of concrete policies, pull measures such as public transport or electric vehicle purchase subsidies are preferred by the public over more restrictive policies such as taxes or bans.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: pull measures versus taxes or bans
+    note: evidence: "pull measures ... are preferred by the public over more restrictive policies"; reading: preference comparison; insight: incentive-based measures gain more public support than restrictive ones.
+END ITEM

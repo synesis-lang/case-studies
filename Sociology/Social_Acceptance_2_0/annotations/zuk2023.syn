@@ -1,0 +1,47 @@
+SOURCE @zuk2023
+    description: The article analyses how the sense of social security and anticipated socio-economic deprivation related to decarbonisation shape the attitudes of Turoszow Basin residents in Poland towards energy transition and climate challenges.
+    epistemic_model: Political sociology; Energy transition studies
+    method: Survey
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Turoszow Basin
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @zuk2023
+    text: Article draws attention to the close relationship between the perception of economic challenges and of threats to social security and attitudes towards climate and environmental issues among the residents of coal basins.
+    zone: Result
+    chain: risk_perception -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "close relationship between the perception of economic challenges and of threats to social security and attitudes"; reading: explicit association without stated direction; insight: perceived economic and social-security threats are tied to climate attitudes in coal regions.
+    observation: Perception of economic challenges and social security threats is mapped to risk_perception.
+END ITEM
+
+ITEM @zuk2023
+    text: These multidimensional factors shaping opinions on energy transition ultimately translate into ideological and political sympathies.
+    zone: Background
+    chain: attitude -> INFLUENCES -> political_identification
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "ultimately translate into ideological and political sympathies"; reading: opinions on energy transition are said to translate into political sympathies; insight: energy transition views carry political-identity consequences.
+END ITEM
+
+ITEM @zuk2023
+    text: The obtained results indicate that not only does the current economic and financial situation of coal basin residents shape their attitudes to the decarbonisation process, but also their anticipated personal material situation after the closure of the mine and the implementation of energy transition may have a great impact on the current assessment of transition goals as well as their perception of climate change and the negative effects of the mining industry.
+    zone: Result
+    chain: local_economic_conditions -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "current economic and financial situation of coal basin residents shape their attitudes"; reading: asserted finding without direction; insight: present economic circumstances condition attitudes to decarbonisation.
+    chain: expectation -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: anticipated material situation after mine closure
+    note: evidence: "anticipated personal material situation ... may have a great impact"; reading: hedged interpretation of findings, so Affirmed; insight: anticipated future deprivation shapes current assessment of transition goals, beyond present conditions.
+END ITEM

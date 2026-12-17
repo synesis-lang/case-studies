@@ -1,0 +1,42 @@
+SOURCE @nilson2022
+    description: Explores public preferences and support for three scales of solar energy (utility-scale, community, rooftop) among residents of Upstate New York.
+    epistemic_model: Environmental sociology; Public opinion research
+    method: Survey; Interviews; Content analysis
+    technology: Utility-scale solar; Community solar; Rooftop solar
+    location_type: Onshore
+    geographic_context: Upstate New York
+    stakeholders: Residents
+    scale: Meso
+    period: 2020
+END SOURCE
+
+ITEM @nilson2022
+    text: We find that support for utility scale solar is significantly lower than support for community or rooftop solar.
+    zone: Result
+    chain: plant_size -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: utility scale versus community or rooftop solar
+    note: evidence: "support for utility scale solar is significantly lower"; reading: scale of project affects support, lower for utility scale; insight: generic solar support masks lower backing for large utility-scale projects.
+END ITEM
+
+ITEM @nilson2022
+    text: The survey findings are complemented by fieldwork (interviews, public comments, editorials) which demonstrate that direct experience with utility development in or near one's community helps spur public discourse and the subsequent formation of better developed attitudes towards utility solar.
+    zone: Result
+    chain: deployment -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: setting: direct experience with utility development in or near community
+    note: evidence: "direct experience with utility development"; reading: experience spurs discourse and better developed attitudes; insight: local exposure to projects shapes more developed attitudes rather than simply more favourable ones.
+END ITEM
+
+ITEM @nilson2022
+    text: Furthermore, many residents categorize utility solar as an industrial activity that would negatively impact the existing rural landscape.
+    zone: Result
+    chain: plant_size -> INFLUENCES -> landscape_value
+    status: Affirmed
+    sign: Negative
+    condition: setting: utility solar perceived as industrial activity
+    note: evidence: "negatively impact the existing rural landscape"; reading: residents' perceived impact of utility solar on rural landscape; insight: industrial framing of utility solar drives landscape-based concerns.
+    observation: Perceived impact attributed to residents; the concept plant_size stands in for utility scale.
+END ITEM

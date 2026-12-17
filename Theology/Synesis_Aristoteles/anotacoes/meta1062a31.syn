@@ -1,0 +1,41 @@
+SOURCE @meta1062a31
+END SOURCE
+
+ITEM @meta1062a31
+    bekker: 1062a35
+    forma_gr: συνιεὶς
+    lema: syniemi
+    termo_en: without understanding
+    polaridade: negada
+    trecho_en: he adopted this opinion without understanding what his statement involves
+    trecho_gr: οὐ συνιεὶς ἑαυτοῦ τί ποτε λέγει, ταύτην ἔλαβε τὴν δόξαν
+    evidencia: [implícito] Heráclito (τὸν Ἡράκλειτον) é o sujeito do particípio συνιεὶς, que descreve a ação de entender que ele não exerce.
+    chain: herakleitos -> EXERCE -> syniemi
+    nota: A tradução inglesa verte οὐ συνιεὶς por 'without understanding', uma locução adverbial que omite o sujeito explícito do particípio grego.
+END ITEM
+
+ITEM @meta1062a31
+    bekker: 1062a35
+    forma_gr: συνιεὶς
+    lema: syniemi
+    termo_en: without understanding
+    polaridade: negada
+    trecho_en: without understanding what his statement involves
+    trecho_gr: οὐ συνιεὶς ἑαυτοῦ τί ποτε λέγει
+    evidencia: O entender (συνιεὶς) tem como objeto a oração interrogativa indireta 'o que ele diz' (τί ποτε λέγει), introduzida pelo pronome interrogativo τί.
+    chain: syniemi -> APREENDE -> lego
+    nota: A tradução inglesa verte οὐ συνιεὶς por 'without understanding', uma locução adverbial que omite o sujeito explícito do particípio grego.
+END ITEM
+
+ITEM @meta1062a31
+    bekker: 1062a35
+    forma_gr: συνιεὶς
+    lema: syniemi
+    termo_en: without understanding
+    polaridade: negada
+    trecho_en: he adopted this opinion without understanding what his statement involves
+    trecho_gr: οὐ συνιεὶς ἑαυτοῦ τί ποτε λέγει, ταύτην ἔλαβε τὴν δόξαν
+    evidencia: A falta de entendimento (οὐ συνιεὶς) é a circunstância em que Heráclito adotou (ἔλαβε) essa opinião (ταύτην τὴν δόξαν), com o particípio expressando a condição da ação principal.
+    chain: syniemi -> RESULTA_EM -> lambano
+    nota: A tradução inglesa verte οὐ συνιεὶς por 'without understanding', uma locução adverbial que omite o sujeito explícito do particípio grego.
+END ITEM

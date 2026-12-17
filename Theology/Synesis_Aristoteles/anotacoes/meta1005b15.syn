@@ -1,0 +1,28 @@
+SOURCE @meta1005b15
+END SOURCE
+
+ITEM @meta1005b15
+    bekker: 1005b15
+    forma_gr: ξυνιέντα
+    lema: syniemi
+    termo_en: understands
+    polaridade: afirmada
+    trecho_en: who understands anything that is
+    trecho_gr: τὸν ὁτιοῦν ξυνιέντα τῶν ὄντων
+    evidencia: entender (ξυνιέντα) tem como objeto as coisas que são (τῶν ὄντων), no genitivo partitivo.
+    chain: syniemi -> APREENDE -> eimi
+    nota: A tradução verte τῶν ὄντων por 'anything that is', explicitando o objeto do entender.
+END ITEM
+
+ITEM @meta1005b15
+    bekker: 1005b15
+    forma_gr: ξυνιέντα
+    lema: syniemi
+    termo_en: understands
+    polaridade: afirmada
+    trecho_en: who understands anything that is [...] who knows anything
+    trecho_gr: τὸν ὁτιοῦν ξυνιέντα τῶν ὄντων [...] τῷ ὁτιοῦν γνωρίζοντι
+    evidencia: entender (ξυνιέντα) e conhecer (γνωρίζοντι) aparecem em orações paralelas (μέν/δέ implícito na estrutura γάρ... δέ), ambas ligadas ao princípio não-hipotético.
+    chain: syniemi -> ASSOCIA_SE_A -> gnorizo
+    nota: A tradução verte ξυνιέντα por 'understands' e γνωρίζοντι por 'knows', mantendo o paralelismo.
+END ITEM

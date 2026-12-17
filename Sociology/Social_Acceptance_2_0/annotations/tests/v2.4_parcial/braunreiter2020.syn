@@ -1,0 +1,77 @@
+SOURCE @braunreiter2020
+    description: The study explores how the Swiss public's expectations of future energy systems relate to acceptability of energy policies and to techno-economic energy scenario projections.
+    epistemic_model: Not specified
+    method: Survey; Cluster analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Switzerland
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @braunreiter2020
+    text: Various countries have pledged to carry out system-wide energy transitions to address climate change.
+    zone: Background
+END ITEM
+
+ITEM @braunreiter2020
+    text: This requires taking strategic decisions with long-term consequences under conditions of considerable uncertainty.
+    zone: Background
+END ITEM
+
+ITEM @braunreiter2020
+    text: However, relatively little is known about how energy scenarios shape preferences and expectations of the public.
+    zone: Gap
+    chain: energy_scenarios -> INFLUENCES -> public_expectations
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "relatively little is known about how energy scenarios shape preferences and expectations of the public"; reading: the influence of scenarios on public expectations is posed as an unresolved question, so Investigated with unspecified direction.
+END ITEM
+
+ITEM @braunreiter2020
+    text: We use an explorative research design to assess the publics' expectations of future energy systems through an online survey among Swiss residents (N = 797).
+    zone: Method
+END ITEM
+
+ITEM @braunreiter2020
+    text: We identified four significantly different clusters of people with distinct expectations about the future energy system, each seeing different implications for the acceptability of energy policies and the compatibility with projections of techno-economic energy scenarios.
+    zone: Result
+    chain: public_expectations -> RELATES-TO -> policy_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: four clusters of respondents
+    note: evidence: "each seeing different implications for the acceptability of energy policies"; reading: expectation clusters differ in the implications they see for policy acceptability, an association without a stated direction.
+    observation: Policy acceptance is not in the existing concept list; it is expressed as a new concept equivalent to acceptability of energy policies.
+END ITEM
+
+ITEM @braunreiter2020
+    text: Cluster 1 expects a system-wide energy transition towards renewable energy sources that is similar to the policy-relevant national energy scenario.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2020
+    text: Cluster 2 also expects an energy transition, but believes it will lead to a range of technical challenges, societal conflicts and controversies with neighboring countries.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2020
+    text: Cluster 3 is the only cluster not expecting significant changes in the future energy system and thus not anticipating an energy transition.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2020
+    text: Cluster 4's expectations are between cluster 1 and 2, but it anticipates a huge increase in per capita electricity demand while prices are expected to remain low.
+    zone: Result
+END ITEM
+
+ITEM @braunreiter2020
+    text: The study at hand offers some initial insights into the interdependencies between energy transition pathways outlined in techno-economic energy scenarios and the energy system expectations of the public.
+    zone: Conclusion
+END ITEM
+
+ITEM @braunreiter2020
+    text: These insights are essential for gaining a better understanding of whether and how energy scenarios can contribute to informed public debates about energy futures and how desirable pathways towards them might look like.
+    zone: Conclusion
+END ITEM

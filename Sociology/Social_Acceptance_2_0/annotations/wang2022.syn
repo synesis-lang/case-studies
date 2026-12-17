@@ -1,0 +1,62 @@
+SOURCE @wang2022
+    description: The study examines the influencing factors of the willingness to adopt residential rooftop PV products among villagers in rural China, combining social capital, TAM and perceived risk theory.
+    epistemic_model: Social capital theory; Technology acceptance model; Perceived risk theory
+    method: Survey; Structural equation modeling
+    technology: Residential rooftop PV
+    location_type: Onshore
+    geographic_context: China
+    stakeholders: Villagers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @wang2022
+    text: 1) social network has a significant impact on the willingness of villagers to adopt rooftop PV products.
+    zone: Result
+    chain: social_network -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social network has a significant impact on the willingness of villagers to adopt rooftop PV products"; reading: significant effect, direction not stated; insight: social ties shape rural households' willingness to adopt rooftop PV.
+    observation: Willingness to adopt is coded as adoption; social_network is a new concept.
+END ITEM
+
+ITEM @wang2022
+    text: 2) Perceived usefulness, perceived ease of use and perceived risk play multiple mediating roles.
+    zone: Result
+    chain: social_network -> INFLUENCES -> perceived_usefulness -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "play multiple mediating roles"; reading: mediation of the social network-adoption link; insight: social network acts on adoption through TAM beliefs.
+    chain: social_network -> INFLUENCES -> perceived_ease_of_use -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "play multiple mediating roles"; reading: mediation; insight: ease of use transmits network effects to adoption.
+    chain: social_network -> INFLUENCES -> risk_perception -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perceived risk play multiple mediating roles"; reading: mediation; insight: risk perception transmits network effects to adoption.
+END ITEM
+
+ITEM @wang2022
+    text: 3) The parallel mediating effect of villagers' perceived risk on the relationship between social network and adoption intention is much higher than the other two paths.
+    zone: Result
+    chain: social_network -> INFLUENCES -> risk_perception -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: parallel mediation
+    note: evidence: "parallel mediating effect of villagers' perceived risk"; reading: strongest of three parallel paths; insight: risk perception is the dominant channel linking social networks to adoption.
+END ITEM
+
+ITEM @wang2022
+    text: 4) The chain mediating effect of perceived risk and perceived ease of use on the relationship between social network and villagers' adoption intention is much higher than the other two paths.
+    zone: Result
+    chain: social_network -> INFLUENCES -> risk_perception -> INFLUENCES -> perceived_ease_of_use -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: chain mediation
+    note: evidence: "chain mediating effect of perceived risk and perceived ease of use"; reading: sequential pathway stronger than other chain paths; insight: networks shape risk perception, which shapes ease-of-use judgments and adoption.
+END ITEM

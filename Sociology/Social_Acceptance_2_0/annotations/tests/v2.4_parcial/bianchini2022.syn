@@ -1,0 +1,68 @@
+SOURCE @bianchini2022
+    description: The study reviews the current status of small wind turbine technology in terms of maturity, diffusion and cost, and proposes five grand challenges, including social acceptance, to foster its development.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Small wind turbines
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bianchini2022
+    text: While modern wind turbines have become by far the largest rotating machines on Earth with further upscaling planned for the future, a renewed interest in small wind turbines (SWTs) is fostering energy transition and smart grid development.
+    zone: Background
+    chain: small_wind_turbines -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "a renewed interest in small wind turbines (SWTs) is fostering energy transition"; reading: renewed interest is stated as fostering the transition, a positive influence; mechanism: not stated.
+    observation: The actual driver is the renewed interest in SWTs; it is mapped to the technology concept.
+END ITEM
+
+ITEM @bianchini2022
+    text: Small machines have traditionally not received the same level of aerodynamic refinement as their larger counterparts, resulting in lower efficiency, lower capacity factors, and therefore a higher cost of energy.
+    zone: Background
+    chain: aerodynamic_refinement -> INFLUENCES -> efficiency
+    status: Affirmed
+    sign: Positive
+    condition: small wind turbines compared with larger turbines
+    note: evidence: "not received the same level of aerodynamic refinement ... resulting in lower efficiency"; reading: less refinement leads to lower efficiency, so refinement raises efficiency; mechanism: not stated.
+    chain: efficiency -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Negative
+    condition: small wind turbines compared with larger turbines
+    note: evidence: "lower efficiency, lower capacity factors, and therefore a higher cost of energy"; reading: lower efficiency and capacity factors result in higher energy cost, a negative effect of efficiency on cost; mechanism: not stated.
+END ITEM
+
+ITEM @bianchini2022
+    text: In an effort to reduce this gap, research programs are developing worldwide.
+    zone: Background
+END ITEM
+
+ITEM @bianchini2022
+    text: With this background, the scope of the present study is 2-fold. In the first part of this paper, an overview of the current status of the technology is presented in terms of technical maturity, diffusion, and cost.
+    zone: Aim
+END ITEM
+
+ITEM @bianchini2022
+    text: The second part of the study proposes five grand challenges that are thought to be key to fostering the development of small wind turbine technology in the near future, i.e. (1) improving energy conversion of modern SWTs through better design and control, especially in the case of turbulent wind; (2) better predicting long-term turbine performance with limited resource measurements and proving reliability; (3) improving the economic viability of small wind energy; (4) facilitating the contribution of SWTs to the energy demand and electrical system integration; (5) fostering engagement, social acceptance, and deployment for global distributed wind markets.
+    zone: Conclusion
+    chain: engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: global distributed wind markets
+    note: evidence: "fostering engagement, social acceptance, and deployment for global distributed wind markets"; reading: framed as a proposed challenge thought to be key, not a tested relation; facilitation rather than necessity is implied; mechanism: not stated.
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: global distributed wind markets
+    note: evidence: "fostering engagement, social acceptance, and deployment"; reading: proposed challenge, social acceptance presented as key to deployment, hypothetical; mechanism: not stated.
+    observation: Only challenge (5) concerns acceptance; the other challenges are technical or economic.
+END ITEM
+
+ITEM @bianchini2022
+    text: To tackle these challenges, a series of unknowns and gaps are first identified and discussed. Based on them, improvement areas are suggested, for which 10 key enabling actions are finally proposed.
+    zone: Method
+END ITEM

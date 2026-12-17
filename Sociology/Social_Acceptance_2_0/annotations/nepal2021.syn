@@ -1,0 +1,42 @@
+SOURCE @nepal2021
+    description: The study formulates policy lessons for ASEAN economies and governments on facilitating the development and deployment of green energy technologies and alternative energy options, based on a case review of the region.
+    epistemic_model: Energy policy; Energy transition studies
+    method: Case study; Literature review
+    technology: Carbon capture and storage; Hydrogen energy; Nuclear energy; Renewable energy sources
+    location_type: Not_specified
+    geographic_context: ASEAN
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @nepal2021
+    text: We find that carbon capture and storage (CCS) technologies will allow the ASEAN to continue to use fossil fuels while achieving sustainable economic growth as coal demand increases in the region.
+    zone: Result
+    chain: ccs -> ENABLES -> fossil_based_economy
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "CCS technologies will allow the ASEAN to continue to use fossil fuels"; reading: ENABLES because CCS is stated to make continued fossil fuel use compatible with growth; insight: CCS is framed as a bridge letting fossil-fuel dependence persist alongside sustainability goals.
+    observation: Fossil_based_economy stands for continued fossil fuel use.
+END ITEM
+
+ITEM @nepal2021
+    text: The deployment of CCS technologies will also act as an enabler of hydrogen energy as a green energy solution in the region in the longer term.
+    zone: Result
+    chain: ccs_deployment -> ENABLES -> hydrogen_production
+    status: Affirmed
+    sign: Not_applicable
+    condition: phase: longer term
+    note: evidence: "act as an enabler of hydrogen energy"; reading: explicit enabler wording, forward-looking claim presented as a finding; insight: CCS deployment is positioned as a stepping stone toward a hydrogen economy.
+END ITEM
+
+ITEM @nepal2021
+    text: Increasing both the public and private sector energy investments and development of CCS technologies in the longer term are necessary complementary policies to maximize the benefits of greater deployment of renewable energy sources in the region and combat climate change.
+    zone: Conclusion
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: phase: longer term
+    note: evidence: "necessary complementary policies to maximize the benefits of greater deployment"; reading: a prescription of necessity, so ENABLES and Hypothetical; insight: renewable deployment benefits are presented as dependent on sustained public and private investment.
+END ITEM

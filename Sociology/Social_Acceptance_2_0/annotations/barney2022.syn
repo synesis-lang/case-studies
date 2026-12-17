@@ -1,0 +1,31 @@
+SOURCE @barney2022
+    description: The study evaluates future decarbonised energy system scenarios for the Faroe Islands using multi-criteria assessment that includes social criteria reflecting residents' preferences, to rank systems and gauge local acceptance of offshore technologies.
+    epistemic_model: Energy systems planning; Multi-criteria decision analysis
+    method: Modelling; Multi-criteria decision analysis
+    technology: Offshore technologies
+    location_type: Offshore
+    geographic_context: Faroe Islands
+    stakeholders: Residents
+    scale: Meso
+END SOURCE
+
+ITEM @barney2022
+    text: It is found that there is a clear shift in rankings towards systems employing offshore technologies due to the inclusion of social criteria specifically fitted to the Islands??? resident???s preferences.
+    zone: Result
+    chain: social_criteria -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: ranking of offshore technology systems
+    note: evidence: "clear shift in rankings towards systems employing offshore technologies due to the inclusion of social criteria"; reading: inclusion of social criteria raised offshore system rankings; insight: accounting for resident preferences changes which energy systems appear preferable.
+    observation: Concept social_criteria is not in the existing list; deployment stands for offshore technology system adoption in plans.
+END ITEM
+
+ITEM @barney2022
+    text: These findings indicate there is likely value in terms of local acceptance for transition planning on the Islands in adjusting to include greater quantities of offshore technologies in future energy strategies.
+    zone: Conclusion
+    chain: deployment -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: more offshore technologies in future energy strategies
+    note: evidence: "likely value in terms of local acceptance"; reading: hedged implication, not tested directly; insight: greater offshore inclusion is expected to align plans with local acceptance.
+END ITEM

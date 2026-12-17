@@ -1,0 +1,27 @@
+SOURCE @nawaz2023
+    description: The study explores how public views on four marine negative emission technologies relate to perceived climate severity and urgency and to beliefs about marine environments.
+    epistemic_model: Environmental psychology; Risk perception research
+    method: Survey
+    technology: Coastal restoration; Ocean alkalinity enhancement; Ocean fertilization; Offshore direct air carbon capture and storage
+    location_type: Offshore
+    geographic_context: British Columbia; Washington state
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @nawaz2023
+    text: We find that perceived severity and urgency of climate change predicts greater comfort with all NETs studied, and views of marine environments as adaptable, fragile and manageable vary in predicting both greater and lesser comfort.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceived severity and urgency of climate change predicts greater comfort with all NETs studied"; reading: predictive wording, so INFLUENCES; insight: climate concern goes with openness to marine interventions across all technologies.
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: views of marine environments as adaptable, fragile or manageable
+    note: evidence: "vary in predicting both greater and lesser comfort"; reading: direction varies by view; insight: beliefs about the marine environment shape comfort in mixed directions.
+    observation: Comfort with NETs is treated as the acceptance outcome; marine environment beliefs are coded as attitude.
+END ITEM

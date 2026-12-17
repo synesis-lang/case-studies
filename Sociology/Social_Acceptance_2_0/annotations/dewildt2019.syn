@@ -1,0 +1,53 @@
+SOURCE @dewildt2019
+    description: The paper aims to anticipate social acceptance issues in the deployment of the smart electricity grid by identifying underlying value conflicts.
+    epistemic_model: Value-sensitive design; Science and technology studies
+    method: Not specified
+    technology: Smart electricity grid
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @dewildt2019
+    text: Its successful deployment is however jeopardized by social acceptance issues, such as concerns related to privacy and fairness.
+    zone: Background
+    chain: social_acceptance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "jeopardized by social acceptance issues"; reading: acceptance issues limit deployment, so CONSTRAINS; insight: privacy and fairness concerns are presented as obstacles to smart grid rollout.
+    observation: Stated as established background; the acceptance issues are named as concerns about privacy and fairness.
+END ITEM
+
+ITEM @dewildt2019
+    text: Due to unsatisfied expectations concerning values, social discontent may arise.
+    zone: Background
+    chain: expectation -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Negative
+    condition: setting: unsatisfied expectations concerning values
+    note: evidence: "social discontent may arise"; reading: hedged background claim, discontent treated as lack of acceptance; insight: unmet value expectations are the proposed source of acceptance problems.
+END ITEM
+
+ITEM @dewildt2019
+    text: As resolving value conflicts requires resources, this paper suggests three factors to prioritize their resolution: severity of resulting acceptance issues, resolvability of conflicts, and the level of resources required.
+    zone: Conclusion
+    chain: resource_allocation -> ENABLES -> conflict
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "resolving value conflicts requires resources"; reading: resources are a prerequisite for resolving conflicts; insight: resolving value conflicts is resource-dependent, so prioritization is needed.
+    observation: Conflict here refers to value conflicts.
+END ITEM
+
+ITEM @dewildt2019
+    text: Affordable policies are currently limited, but the impact in terms of social acceptance may be large.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: affordable policies addressing socio-economic disparities
+    note: evidence: "impact in terms of social acceptance may be large"; reading: hedged expectation about policy impact; insight: although few affordable policies exist, they could matter a lot for acceptance.
+END ITEM

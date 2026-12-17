@@ -1,0 +1,32 @@
+SOURCE @mabon2014
+    description: The paper challenges the argument that public and stakeholder support is easier to obtain for offshore than onshore CO2 storage, and identifies acceptance challenges for sub-seabed CO2 storage in Scotland.
+    epistemic_model: Social acceptance of energy technologies; Science and technology studies
+    method: Interviews
+    technology: Sub-seabed CO2 storage; CCS
+    location_type: Offshore
+    geographic_context: Scotland
+    stakeholders: Stakeholders; Informed publics
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @mabon2014
+    text: This paper challenges the argument often put forward that, due to the greater distances from centres of population, it will be `easier' to garner public and stakeholder support for offshore CO2 storage than onshore.
+    zone: Aim
+    chain: infrastructure_distance -> INFLUENCES -> public_support
+    status: Negated
+    sign: Positive
+    condition: setting: offshore versus onshore CO2 storage
+    note: evidence: "greater distances from centres of population"; reading: the paper contests the claim that distance makes support easier, so the relation is negated; insight: distance from population does not by itself secure public and stakeholder support for storage.
+    observation: The argument is attributed to prior claims that the paper challenges.
+END ITEM
+
+ITEM @mabon2014
+    text: Whilst existing policy for sub-seabed CO2 storage is cognisant of the need for societal engagement, it may be the case that these regulations may need further reinforcement to ensure future developments are able to address social acceptability issues as fully as possible.
+    zone: Conclusion
+    chain: regulation -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "may need further reinforcement to ensure future developments are able to address social acceptability"; reading: a prescription about what regulation may need, hence hypothetical; insight: existing engagement-aware regulation may be insufficient to secure social acceptability.
+END ITEM

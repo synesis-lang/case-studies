@@ -1,0 +1,31 @@
+SOURCE @vanderschoor2016
+    description: In-depth study of emerging local community energy initiatives and their networks, examining how they challenge centralized energy decision-making and link to local, regional and national networks.
+    epistemic_model: Actor-Network Theory; Social Movement Theory
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Citizens; Local communities
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @vanderschoor2016
+    text: The transformation from the current energy system to a decentralized renewable energy system requires the transformation of communities into energy neutral or even energy producing communities.
+    zone: Background
+    chain: community_engagement -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires the transformation of communities into energy neutral or even energy producing communities"; reading: requirement wording gives ENABLES with prerequisite first; community_engagement is used as the closest existing concept for community transformation; insight: the energy transition is framed as dependent on communities becoming energy producers.
+END ITEM
+
+ITEM @vanderschoor2016
+    text: Furthermore, we draw attention to the way community energy networks provide a social innovation while realizing a decentralized and decarbonized energy system.
+    zone: Conclusion
+    chain: networking -> ENABLES -> social_innovation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "community energy networks provide a social innovation"; reading: networks are presented as the means through which social innovation arises; insight: community networks are framed as vehicles of social innovation that also realize a decentralized, decarbonized system.
+END ITEM

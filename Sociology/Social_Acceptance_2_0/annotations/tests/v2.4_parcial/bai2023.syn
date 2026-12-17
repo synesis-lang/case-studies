@@ -1,0 +1,53 @@
+SOURCE @bai2023
+    description: The study assesses the energy security status of Southeast Asia and identifies the critical factors affecting sustainable energy transition in the region.
+    epistemic_model: Not specified
+    method: PESTEL analysis; Fuzzy multi-criteria decision making
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Southeast Asia
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bai2023
+    text: Southeast Asia, one of the world's most vibrant economies, faces significant challenges in enhancing energy security and mitigating carbon emissions.
+    zone: Background
+END ITEM
+
+ITEM @bai2023
+    text: This study provides a holistic view of the energy security status in Southeast Asia by presenting energy facts from six aspects and identify the critical factors affecting sustainable energy transition in this region with the techniques of political, economic, social, technological, environmental, and legal (PESTEL) Analysis and fuzzy Multi Criteria Decision Making (MCDM) methods.
+    zone: Aim
+END ITEM
+
+ITEM @bai2023
+    text: It indicates that: (1) Southeast Asia performs well in enhancing energy supply but awkwardly in sustainable energy transition, and great divergence exists among different countries;
+    zone: Result
+    observation: Descriptive performance assessment of energy supply and transition; no relation between concepts is expressed.
+END ITEM
+
+ITEM @bai2023
+    text: (2) The economic aspect is the most important in sustainable energy transition, followed by the technological, environmental and political aspects;
+    zone: Result
+    chain: economic_impact -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "The economic aspect is the most important in sustainable energy transition"; reading: economic aspect ranked as the most important factor of the transition, with no direction of effect stated, so INFLUENCES with Unspecified sign; ranking is relative to technological, environmental and political aspects.
+END ITEM
+
+ITEM @bai2023
+    text: (3) Important factors influencing sustainable energy transition in Southeast Asia include political instability, backward economy, uncertain social acceptance, insufficient energy infrastructure, restrictions of geographical conditions, and limited government efforts.
+    zone: Result
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: political_instability, backward_economy, insufficient_energy_infrastructure, geographical_conditions, limited_government_efforts
+    note: evidence: "Important factors influencing sustainable energy transition ... include ... uncertain social acceptance"; reading: uncertain social acceptance is listed among important factors influencing the transition, direction not stated.
+    chain: weak_policy -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: political_instability, backward_economy, social_acceptance, insufficient_energy_infrastructure, geographical_conditions
+    note: evidence: "limited government efforts"; reading: limited government efforts are listed among the important factors influencing the transition, direction not stated.
+    observation: Other listed factors (political instability, backward economy, insufficient energy infrastructure, geographical conditions) are not coded as separate bundles because no matching ontology concepts exist.
+END ITEM

@@ -1,0 +1,21 @@
+SOURCE @pulselli2022
+    description: The study develops a replicable Blue Energy planning framework for marine areas, integrating climate, environmental, landscape, marine-activity and social acceptance aspects, applied to three Mediterranean sites.
+    epistemic_model: Spatial planning; Interdisciplinary energy transition studies
+    method: Case study; Spatial analysis; Workshop; Modelling
+    technology: Offshore floating wind; Wave energy converters; Blue energy
+    location_type: Offshore
+    geographic_context: Greece; Croatia; Cyprus
+    stakeholders: Experts
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @pulselli2022
+    text: Nevertheless, the implementation of integrated solutions to exploit MES in marine areas does not just concern technological issues; it requires inclusive planning practices considering different aspects regarding climate and environmental impacts, landscape compatibility, interference with other marine activities (such as shipping, fishing, and tourism), and social acceptance.
+    zone: Background
+    chain: land_use_planning -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "it requires inclusive planning practices"; reading: requirement wording indicates a prerequisite; insight: deployment of marine energy depends on inclusive planning that addresses social acceptance and other non-technological aspects, not only on technology.
+END ITEM

@@ -1,0 +1,47 @@
+SOURCE @rubino2023
+    description: The paper reviews policy drivers and three policy goals (public understanding and acceptance, permitting efficiency, economic incentives) that could expand U.S. marine aquaculture.
+    epistemic_model: Public policy analysis; Marine resource governance
+    method: Not specified
+    technology: Marine aquaculture
+    location_type: Offshore
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @rubino2023
+    text: The constraints often cited are lack of social license, an inefficient and uncoordinated permitting system, and the absence of supportive government programs similar to those enjoyed by terrestrial agriculture.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of social license"; reading: lack of social license is cited as a constraint, coded as social acceptance enabling deployment with the deficit noted; insight: missing social license is framed as a structural barrier to aquaculture expansion.
+    chain: regulatory_framework -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "an inefficient and uncoordinated permitting system"; reading: the permitting deficit is cited as a constraint; insight: regulatory inefficiency limits production.
+    chain: government_support -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "absence of supportive government programs"; reading: absence of support is cited as a constraint; insight: unlike terrestrial agriculture, marine aquaculture lacks government backing.
+    observation: Constraints are attributed to commonly cited sources, including national commissions.
+END ITEM
+
+ITEM @rubino2023
+    text: The paper first outlines key policy drivers prompting a reevaluation of US marine aquaculture policy (human health and nutrition, climate change, and market disruptions caused by the coronavirus) and then focuses on three critical policy goals that could contribute to expanding U.S. seafood farming: improve public understanding and acceptance, enhance the efficiency and timeliness of the aquaculture permitting process, and expand economic incentives to foster aquaculture development.
+    zone: Aim
+    chain: public_education -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "improve public understanding and acceptance"; reading: proposed policy goal expected to contribute to expansion; insight: public understanding is treated as a route to acceptance.
+    chain: economic_incentive -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "expand economic incentives to foster aquaculture development"; reading: proposed goal; insight: incentives are seen as fostering development.
+END ITEM

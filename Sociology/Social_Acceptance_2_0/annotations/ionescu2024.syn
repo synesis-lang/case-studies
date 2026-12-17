@@ -1,0 +1,54 @@
+SOURCE @ionescu2024
+    description: The paper examines how NuScale, a newcomer with an approval setback and untested technology, can build six small modular reactors in Romania, integrate them into the grid and win public acceptance by 2030.
+    epistemic_model: Energy policy; Political economy of energy transitions
+    method: Not specified
+    technology: Small modular reactors; Nuclear power plants
+    location_type: Onshore
+    geographic_context: Romania
+    stakeholders: Local communities; Policymakers; Civil society organisations
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @ionescu2024
+    text: However, new nuclear capacities may pose considerable challenges, especially in terms of costs (Dumitrescu, 2023).
+    zone: Background
+    chain: cost -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "may pose considerable challenges, especially in terms of costs"; reading: cost is framed as a possible limiter of new nuclear capacity, hedged with 'may'; insight: cost is flagged as the main anticipated obstacle to nuclear expansion.
+    observation: Claim attributed to Dumitrescu (2023).
+END ITEM
+
+ITEM @ionescu2024
+    text: The watchdog Greenpeace warned about the project's high costs and the long construction timeframe.
+    zone: Background
+    chain: cost -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "warned about the project's high costs"; reading: an NGO warning about a potential effect, so a concern; insight: civil society frames cost as a risk to the project.
+    observation: Concern voiced by Greenpeace.
+END ITEM
+
+ITEM @ionescu2024
+    text: In addition, the location of the new plant had been decided without prior consultation from the local community, claimed the NGO (Greenpeace, 2022).
+    zone: Background
+    chain: top_down_decision_making -> INFLUENCES -> community_acceptance
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "decided without prior consultation from the local community"; reading: the NGO claims siting without consultation, implying weaker local acceptance; insight: lack of consultation is portrayed as undermining local legitimacy.
+    observation: Claim attributed to Greenpeace; the negative effect is implied by the context, not stated.
+END ITEM
+
+ITEM @ionescu2024
+    text: This paper attempts to determine how a newcomer to the nuclear energy market, with a significant approval setback in its home country, using untested technology, can complete the construction of six small modular reactors in Romania, integrate those into the national grid and win over the public acceptance by 2030.
+    zone: Aim
+    chain: technological_maturity -> INFLUENCES -> public_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "using untested technology"; reading: the paper asks how acceptance can be won despite untested technology; insight: technological immaturity is posed as a challenge to public acceptance.
+END ITEM

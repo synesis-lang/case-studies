@@ -1,0 +1,41 @@
+SOURCE @ariztia2019
+    description: The study describes the domestic and non-domestic practices and infrastructures through which heating is organized, examining a heater replacement policy program in Chile through the concept of heating ecologies.
+    epistemic_model: Social practice theory; Sociology of energy consumption
+    method: Ethnography; Interviews
+    technology: Less polluting domestic heaters; Firewood heating
+    location_type: Onshore
+    geographic_context: Chile
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ariztia2019
+    text: We focus on two specific aspects of this change which proved to be particularly relevant in terms of the adoption of the new heaters: first, the change in the infrastructures and practices of fuel provision and, second, the change in the infrastructures and practices of maintenance and repair.
+    zone: Result
+    chain: fuel_provision -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "particularly relevant in terms of the adoption of the new heaters"; reading: changes in fuel provision and maintenance/repair are found relevant to adoption, direction not given; insight: adoption of new heaters depends on changes in surrounding infrastructures and practices, not only the device.
+    chain: maintenance_practice -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "particularly relevant in terms of the adoption of the new heaters"; reading: changes in fuel provision and maintenance/repair are found relevant to adoption, direction not given; insight: adoption of new heaters depends on changes in surrounding infrastructures and practices, not only the device.
+    chain: maintenance_practice -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "maintenance and repair"; reading: second aspect relevant to adoption; insight: repair infrastructures shape uptake of new heaters.
+END ITEM
+
+ITEM @ariztia2019
+    text: The article ends by suggesting that further understanding of heating ecologies - their dynamics and changes - could be a critical element for explaining the success or failure of low carbon domestic technological transitions and policy intervention.
+    zone: Conclusion
+    chain: heating_ecology -> INFLUENCES -> policy_success
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "could be a critical element for explaining the success or failure"; reading: tentative suggestion, hedged with could; insight: policy outcomes of low carbon transitions may hinge on existing heating ecologies.
+END ITEM

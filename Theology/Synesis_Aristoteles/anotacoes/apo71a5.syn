@@ -1,0 +1,50 @@
+SOURCE @apo71a5
+END SOURCE
+
+ITEM @apo71a5
+    bekker: 71a7
+    forma_gr: ξυνιέντων
+    lema: syniemi
+    termo_en: an audience that accepts its premisses
+    polaridade: afirmada
+    trecho_en: the syllogism assuming an audience that accepts its premisses
+    trecho_gr: οἱ μὲν λαμβάνοντες ὡς παρὰ ξυνιέντων
+    evidencia: O entender (ξυνιέντων) aparece na descrição do modo como o silogismo (συλλογισμῶν) obtém a instrução: os que silogizam tomam as premissas como de quem entende. A relação é de associação entre o entender e o procedimento silogístico.
+    chain: syniemi -> ASSOCIA_SE_A -> syllogismos
+END ITEM
+
+ITEM @apo71a5
+    bekker: 71a7
+    forma_gr: ξυνιέντων
+    lema: syniemi
+    termo_en: an audience that accepts its premisses
+    polaridade: afirmada
+    trecho_en: the syllogism assuming an audience that accepts its premisses
+    trecho_gr: οἱ μὲν λαμβάνοντες ὡς παρὰ ξυνιέντων
+    evidencia: O particípio λαμβάνοντες (tomando) rege o complemento παρὰ ξυνιέντων (de quem entende): o tomar as premissas está associado ao entender daqueles de quem se tomam.
+    chain: syniemi -> ASSOCIA_SE_A -> lambano
+END ITEM
+
+ITEM @apo71a5
+    bekker: 71a7
+    forma_gr: ξυνιέντων
+    lema: syniemi
+    termo_en: an audience that accepts its premisses
+    polaridade: afirmada
+    trecho_en: for each of these latter makes use of old knowledge to impart new, the syllogism assuming an audience that accepts its premisses
+    trecho_gr: ἀμφότεροι γὰρ διὰ προγινωσκομένων ποιοῦνται τὴν διδασκαλίαν, οἱ μὲν λαμβάνοντες ὡς παρὰ ξυνιέντων
+    evidencia: O entender (ξυνιέντων) aparece no contexto da instrução (διδασκαλίαν): os que silogizam fazem a instrução tomando as premissas como de quem entende. O entender está associado ao processo de instrução.
+    chain: syniemi -> ASSOCIA_SE_A -> didaskalia
+END ITEM
+
+ITEM @apo71a5
+    bekker: 71a7
+    forma_gr: ξυνιέντων
+    lema: syniemi
+    termo_en: an audience that accepts its premisses
+    polaridade: afirmada
+    trecho_en: for each of these latter makes use of old knowledge to impart new, the syllogism assuming an audience that accepts its premisses
+    trecho_gr: ἀμφότεροι γὰρ διὰ προγινωσκομένων ποιοῦνται τὴν διδασκαλίαν, οἱ μὲν λαμβάνοντες ὡς παρὰ ξυνιέντων
+    evidencia: A instrução é feita por meio de conhecimentos prévios (διὰ προγινωσκομένων), e o silogismo toma as premissas como de quem entende (παρὰ ξυνιέντων). O entender da audiência tem como condição prévia o conhecimento prévio.
+    chain: syniemi -> PROCEDE_DE -> progignosko
+END ITEM

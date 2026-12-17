@@ -1,0 +1,11 @@
+PROJECT social_acceptance_2_0
+
+TEMPLATE "social_acceptance_2_0.synt"
+INCLUDE BIBLIOGRAPHY "sources/*.bib"
+INCLUDE ANNOTATIONS "annotations/*.syn"
+INCLUDE ONTOLOGY "social_acceptance_2_0.syno"
+
+DESCRIPTION
+Social Acceptance 2.0 (OTIC/DGT7): 453 abstracts sobre aceitacao social de tecnologias de energia na transicao energetica, codificados com o template v2.9.
+END DESCRIPTION
+END PROJECT

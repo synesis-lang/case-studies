@@ -1,0 +1,22 @@
+SOURCE @horeth2020
+    description: The paper discusses technical solutions and challenges of dielectric testing of extruded HVDC cables used for power transmission from remote renewable plants.
+    epistemic_model: Electrical engineering; High-voltage technology
+    method: Not specified
+    technology: HVDC cables
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @horeth2020
+    text: Recent market trends towards power generation in remote renewable power plants such as concentrated solar power plants in desserts or off-shore wind parks, the economic interests for long distance power transmission as well as the negative public perception of overhead lines lead to an increasing attractiveness of power transmission via HVDC (High Voltage Direct Current) cables.
+    zone: Background
+    chain: public_acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Negative
+    condition: setting: negative public perception of overhead lines
+    note: evidence: "negative public perception of overhead lines lead to an increasing attractiveness of power transmission via HVDC"; reading: perception of overhead lines is stated as a driver of HVDC attractiveness; insight: negative perception of one technology pushes interest toward an alternative; the concept is mapped loosely to existing concepts.
+    observation: Concepts are approximated with existing project concepts; public perception of overhead lines is treated as acceptance.
+END ITEM

@@ -1,0 +1,67 @@
+SOURCE @stadelmann-steffen2021
+    description: Investigates the link between existing domestic energy policies and individual policy instrument preferences in 21 European countries from a policy feedback perspective.
+    epistemic_model: Policy feedback theory; Political science
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Europe
+    stakeholders: Citizens
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @stadelmann-steffen2021
+    text: Recent research and real-world processes suggest that effective climate change mitigation policies are not feasible without at least a certain degree of public support.
+    zone: Background
+    chain: public_support -> ENABLES -> policy_success
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "not feasible without at least a certain degree of public support"; reading: public support is stated as a prerequisite, so ENABLES; insight: policy effectiveness is treated as dependent on a minimum level of public backing.
+    observation: Policy success refers to effective climate change mitigation policies.
+END ITEM
+
+ITEM @stadelmann-steffen2021
+    text: Hence, we investigate the link between existing domestic energy policies and individual policy instrument preferences in 21 European countries.
+    zone: Aim
+    chain: policy -> INFLUENCES -> preference
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "investigate the link between existing domestic energy policies and individual policy instrument preferences"; reading: a question about the link, direction unspecified; insight: existing policy is examined as a possible source of citizens' future policy preferences.
+END ITEM
+
+ITEM @stadelmann-steffen2021
+    text: High political trust and strong climate change attitudes are expected to strengthen this relationship.
+    zone: Aim
+    chain: policy -> INFLUENCES -> preference
+    status: Hypothetical
+    sign: Positive
+    condition: moderator: trust; climate_change_belief
+    note: evidence: "expected to strengthen this relationship"; reading: trust and climate attitudes are expected moderators of the policy-preference link; insight: policy feedback is expected to be conditional on trust and attitudes.
+END ITEM
+
+ITEM @stadelmann-steffen2021
+    text: Our results do not lend support to a general link between existing policies and future policy preferences.
+    zone: Result
+    chain: policy -> INFLUENCES -> preference
+    status: Inconclusive
+    sign: Unspecified
+    condition: general population
+    note: evidence: "do not lend support to a general link"; reading: lack of support is non-significance, so Inconclusive; insight: existing policies do not generally shape preferences.
+END ITEM
+
+ITEM @stadelmann-steffen2021
+    text: However, we find evidence of a positive policy feedback in individuals with strong climate change attitudes and/or high levels of political trust, which, depending on each country's current energy policy, either hinders or facilitates the energy transition.
+    zone: Result
+    chain: policy -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: individuals with strong climate change attitudes and/or high political trust
+    note: evidence: "evidence of a positive policy feedback in individuals with strong climate change attitudes"; reading: positive feedback found only in subgroups; insight: policy feedback appears only among trusting, climate-concerned citizens.
+    chain: policy -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: country's current energy policy
+    note: evidence: "either hinders or facilitates the energy transition"; reading: effect direction depends on the existing national policy; insight: feedback can reinforce either progress or inertia.
+END ITEM

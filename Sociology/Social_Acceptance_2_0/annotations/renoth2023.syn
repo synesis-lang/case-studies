@@ -1,0 +1,42 @@
+SOURCE @renoth2023
+    description: Systematic review of research since 2011 on community acceptance, as a dimension of social acceptance, of geothermal technology, grouping the acceptance factors studied.
+    epistemic_model: Social acceptance of energy technologies; Community acceptance
+    method: Systematic review
+    technology: Geothermal energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: 2011-2023
+END SOURCE
+
+ITEM @renoth2023
+    text: Social acceptance is a decisive factor in the successful implementation of geothermal projects.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Social acceptance is a decisive factor in the successful implementation"; reading: decisive factor treated as a prerequisite for implementation; insight: acceptance is framed as a precondition for geothermal project success.
+END ITEM
+
+ITEM @renoth2023
+    text: Deeper knowledge, in particular about the technical aspects of geothermal energy generation, might enable a more comprehensive and holistic view on geothermal technology.
+    zone: Conclusion
+    chain: knowledge -> ENABLES -> perception
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: technical knowledge about geothermal energy generation
+    note: evidence: "might enable a more comprehensive and holistic view"; reading: hedged with might, so a proposed possibility; insight: technical knowledge may broaden how geothermal technology is perceived.
+    observation: The 'holistic view' is mapped to the existing concept perception.
+END ITEM
+
+ITEM @renoth2023
+    text: Furthermore, the integration of all relevant groups of stakeholders in the process of implementation of geothermal projects strongly influences their social acceptance.
+    zone: Conclusion
+    chain: community_engagement -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "strongly influences their social acceptance"; reading: asserted as a conclusion of the review; the positive sign is implied by 'integration'; insight: involving all stakeholder groups is a strong driver of acceptance.
+END ITEM

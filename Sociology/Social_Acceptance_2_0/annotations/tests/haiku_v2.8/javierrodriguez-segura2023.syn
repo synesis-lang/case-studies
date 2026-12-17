@@ -1,0 +1,52 @@
+SOURCE @javierrodriguez-segura2023
+    description: Identifies the local factors (location, size, criteria) that influence public acceptance or rejection of photovoltaic, wind and biomass electricity generation projects in the province of Jaén, Spain.
+    epistemic_model: Social acceptance of renewable energy; Environmental psychology
+    method: Survey
+    technology: Photovoltaic; Wind; Biomass
+    location_type: Mixed
+    geographic_context: Jaén; Spain
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: location -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the social acceptance of RE plants is influenced by their location and size"; reading: direct affirmed finding of influence without stated direction; insight: siting is a key determinant of local acceptance.
+    chain: plant_size -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influenced by their location and size"; reading: affirmed influence of size without stated direction; insight: project scale shapes local acceptance.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: Although the results suggest that all RE technologies are widely accepted, they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value.
+    zone: Result
+    chain: photovoltaic -> SUPPORTED-BY -> acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: technology: photovoltaic
+    note: evidence: "a preference for photovoltaic energy"; reading: preference reported as a finding; insight: photovoltaic is the most favoured technology locally.
+    chain: low_natural_value_site -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: medium-sized plants
+    note: evidence: "medium-sized plants in sites with low natural value"; reading: preference for such sites stated as finding; insight: siting in low-value areas raises acceptance.
+    observation: The 'although' clause expresses a general acceptance claim that is recorded in the same finding.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: This article provides information and recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition that is required in order for agreed climate targets to be met.
+    zone: Conclusion
+    chain: social_barriers -> CONSTRAINS -> re_implementation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "enable social barriers to the implementation of RE technologies to be reduced"; reading: recommendation proposing reduction of a constraint, untested; insight: social barriers are framed as limiting RE deployment.
+END ITEM

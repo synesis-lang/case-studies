@@ -1,0 +1,48 @@
+SOURCE @kadar2023
+    description: The study examines Israeli citizens' perceptions of climate change and their awareness of renewable energy technologies and national energy policy, to assess social acceptance in Israel's energy transition.
+    epistemic_model: Environmental psychology; Energy social science
+    method: Survey
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Israel
+    stakeholders: Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @kadar2023
+    text: Individual-level factors such as gender, age, and education were included in the survey to assess their possible influence on replies.
+    zone: Method
+    chain: gender -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "to assess their possible influence on replies"; reading: individual factors tested for influence on survey replies, no answer given; insight: demographic characteristics are treated as potential shapers of perceptions of energy and climate issues.
+    chain: education_training -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "to assess their possible influence on replies"; reading: individual factors tested for influence on survey replies, no answer given; insight: demographic characteristics are treated as potential shapers of perceptions of energy and climate issues.
+    observation: Replies are mapped to the attitude concept; age is not in the concept list and is omitted.
+END ITEM
+
+ITEM @kadar2023
+    text: These findings are evaluated as a barrier to public engagement within the renewable energy development process in Israel.
+    zone: Conclusion
+    chain: knowledge -> CONSTRAINS -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "evaluated as a barrier to public engagement"; reading: the lacks of knowledge, awareness and trust are judged to hinder engagement; insight: deficits in knowledge, awareness and trust jointly obstruct public participation in renewable development.
+    chain: public_awareness -> CONSTRAINS -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "evaluated as a barrier to public engagement"; reading: the lacks of knowledge, awareness and trust are judged to hinder engagement; insight: deficits in knowledge, awareness and trust jointly obstruct public participation in renewable development.
+    chain: trust -> CONSTRAINS -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "evaluated as a barrier to public engagement"; reading: the lacks of knowledge, awareness and trust are judged to hinder engagement; insight: deficits in knowledge, awareness and trust jointly obstruct public participation in renewable development.
+    observation: The referent 'these findings' is the lack of accurate knowledge, lack of policy awareness and lack of trust in citizens' role.
+END ITEM

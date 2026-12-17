@@ -1,0 +1,33 @@
+SOURCE @brunet2022
+    description: The study analyzes the extent to which on-grid solar PV power plants in six African countries act as a vector for sustainable development and poverty alleviation, and the role of governments in this.
+    epistemic_model: Sustainable development; Energy policy
+    method: Case study; Content analysis
+    technology: On-grid solar PV power plants
+    location_type: Onshore
+    geographic_context: Burkina Faso; Madagascar; Morocco; Rwanda; Senegal; South Africa
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @brunet2022
+    text: Our results give us the opportunity to identify the role of governments in enhancing solar PV sustainability for poverty alleviation.
+    zone: Result
+    chain: government_role -> INFLUENCES -> sustainability_criteria
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "role of governments in enhancing solar PV sustainability"; reading: governments are said to enhance sustainability, so INFLUENCES positive; insight: state action is presented as a lever for making solar PV deliver sustainability benefits.
+    observation: Sustainability_criteria stands in for solar PV sustainability.
+END ITEM
+
+ITEM @brunet2022
+    text: According to the sustainability model derived from our results based on contextual and structural variables, we found that, unless appropriate adjustments are made, grid-connected photovoltaic solar power plants have a limited impact on sustainable development and poverty abatement, especially at the local level.
+    zone: Conclusion
+    chain: design_adaptation -> ENABLES -> economic_value
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: especially at the local level
+    note: evidence: "unless appropriate adjustments are made"; reading: adjustments are a prerequisite for greater impact on development and poverty abatement; insight: PV plants alone deliver limited local benefits without adjustments.
+    observation: Economic_value is used loosely for development and poverty abatement benefits.
+END ITEM

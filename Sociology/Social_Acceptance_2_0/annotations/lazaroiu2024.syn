@@ -1,0 +1,32 @@
+SOURCE @lazaroiu2024
+    description: Social analysis of how large-city populations perceive integrating renewable energy sources and smart home devices to transform existing houses towards economic wellbeing and decarbonization.
+    epistemic_model: Energy social science; Sociology of technology
+    method: Interviews
+    technology: Smart home technologies; Renewable energy sources
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Residents; Households
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @lazaroiu2024
+    text: In the smart home will play a key role to increase awareness of families' energy consumption.
+    zone: Background
+    chain: technology_choice -> INFLUENCES -> public_awareness
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "will play a key role to increase awareness of families' energy consumption"; reading: predictive wording, so Hypothetical; insight: smart home tools are expected to raise household awareness of energy use.
+    observation: The excerpt's sentence fragment refers to household appliances and control tools in the smart home; the chain uses the existing concept technology_choice as the closest fit for smart home technology.
+END ITEM
+
+ITEM @lazaroiu2024
+    text: IoT (Internet of Things) devices for the smart home allow us to monitor consumption and pay attention to efficiently energy use.
+    zone: Background
+    chain: technology_choice -> ENABLES -> energy_efficiency
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "allow us to monitor consumption and pay attention to efficiently energy use"; reading: IoT devices make monitoring possible, which supports efficient use; insight: monitoring capability is presented as a precondition for efficient household energy use.
+END ITEM

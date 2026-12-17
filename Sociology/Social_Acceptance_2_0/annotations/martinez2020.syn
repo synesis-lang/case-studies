@@ -1,0 +1,52 @@
+SOURCE @martinez2020
+    description: The study analyses the effectiveness of social impact assessment (SIA) as a policy tool addressing social opposition to renewable energy projects in Mexico.
+    epistemic_model: Socio-technical transitions; Policy analysis
+    method: Not specified
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Mexico
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @martinez2020
+    text: Social opposition to renewable energy (RE) projects has become a significant issue both for the deployment of RE technologies and the social justice of this process.
+    zone: Background
+    chain: conflict -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Social opposition to renewable energy (RE) projects has become a significant issue"; reading: opposition framed as a problem for deployment; insight: opposition is a deployment problem and also a justice concern.
+END ITEM
+
+ITEM @martinez2020
+    text: Yet, its effectiveness is constrained by diverse issues related to its institutional and regulatory design, government implementation, practices of companies and consultants, and restricted social involvement.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> policy_success
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: SIA institutional and regulatory design, government implementation, company and consultant practices, restricted social involvement
+    note: evidence: "its effectiveness is constrained by diverse issues"; reading: several institutional factors limit SIA effectiveness; insight: SIA effectiveness is limited by institutional design and implementation rather than by the instrument alone.
+    observation: Its refers to the SIA; the diverse issues are grouped under institutional barriers.
+END ITEM
+
+ITEM @martinez2020
+    text: Moreover, the sector's socio-technical arrangement (priorities, organization, experience, and policies) strongly influences the performance of SIAs and accounts for the lack of consideration of social aspects in project design and planning.
+    zone: Result
+    chain: sociotechnical_approach -> INFLUENCES -> policy_success
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "strongly influences the performance of SIAs"; reading: direction of effect not stated; insight: the sector's socio-technical arrangement shapes how well SIAs perform.
+END ITEM
+
+ITEM @martinez2020
+    text: We argue that without a substantial internalization of the social dimension in the priorities, policy, and planning of RE, the SIA would be limited to a problem-fixing role, which would constrain the effective management of social impacts.
+    zone: Conclusion
+    chain: social_criteria -> ENABLES -> policy_success
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "without a substantial internalization of the social dimension"; reading: internalization of the social dimension presented as a prerequisite for effective SIA; insight: SIA is limited to a fixing role unless social concerns are built into RE priorities and planning.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @mishra2023
+    description: The study explores local entrepreneurs' perceptions of social, economic and technological factors shaping rural entrepreneurship dynamics and low-cost solar energy access in poor communities of India, and identifies strategies to improve institutional support.
+    epistemic_model: System dynamics; Entrepreneurship studies
+    method: Community-based system dynamics; Workshop; Modelling; Survey
+    technology: Solar off-grid products; Energy-efficient devices; Stationary battery storage
+    location_type: Onshore
+    geographic_context: Bihar
+    stakeholders: Entrepreneurs; Retailers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @mishra2023
+    text: Results indicate that training and subsequent experience in the project and business helped reinforce the entrepreneur's skills.
+    zone: Result
+    chain: education_training -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "training and subsequent experience in the project and business helped reinforce the entrepreneur's skills"; reading: skills mapped to knowledge, a positive effect; insight: training and business experience build the entrepreneurs' capability that underpins local energy provision.
+    observation: Entrepreneur skills mapped to the existing concept knowledge.
+END ITEM
+
+ITEM @mishra2023
+    text: Repair service and sales of energy products contributed in building trust and awareness in the community, thereby increasing demand for solar and energy-efficient products.
+    zone: Result
+    chain: post_sales_intervention -> INFLUENCES -> trust
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Repair service and sales of energy products contributed in building trust"; reading: repair service builds trust; insight: after-sales service builds community trust, which supports uptake of solar products.
+    chain: post_sales_intervention -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "building trust and awareness in the community"; reading: repair and sales raise awareness; insight: local retail presence spreads awareness of solar products.
+    chain: trust -> INFLUENCES -> energy_demand
+    status: Affirmed
+    sign: Positive
+    condition: joint with: public_awareness
+    note: evidence: "thereby increasing demand for solar and energy-efficient products"; reading: trust and awareness increase demand; insight: community trust and awareness translate into demand for solar products.
+END ITEM

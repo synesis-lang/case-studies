@@ -1,0 +1,22 @@
+SOURCE @newell2024
+    description: The paper examines how citizen engagement with just transitions to a low-carbon economy can be deepened by drawing on lessons from earlier engagement and justice struggles.
+    epistemic_model: Just transitions; Deliberative democracy
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @newell2024
+    text: Such rapid and farreaching changes in the adoption of low-carbon technologies, lifestyle changes and labour relations require meaningful public engagement for policy to be both effective and equitable.
+    zone: Background
+    chain: public_engagement -> ENABLES -> policy_success
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "require meaningful public engagement for policy to be both effective and equitable"; reading: 'require' marks a prerequisite, so ENABLES; insight: engagement is framed as a precondition for policy that is both effective and equitable.
+    observation: Policy being both effective and equitable is coded as policy_success.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @pasqualetti2011a
+    description: The article examines the nature of public challenges to the development of geothermal, wind, and solar energy projects in the United States, Scotland, and Mexico.
+    epistemic_model: Human geography; Social acceptance of renewable energy
+    method: Case study
+    technology: Geothermal energy; Onshore wind; Solar energy
+    location_type: Onshore
+    geographic_context: United States; Scotland; Mexico
+    stakeholders: Residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @pasqualetti2011a
+    text: Although many people would consider this quickening pace good news, the transition from conventional resources has encountered public resistance.
+    zone: Background
+    chain: energy_transition -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the transition from conventional resources has encountered public resistance"; reading: resistance by the public to the transition is an actor-based opposition; insight: accelerated renewable deployment does not guarantee public welcome, as the transition meets resistance.
+END ITEM
+
+ITEM @pasqualetti2011a
+    text: The common thread in the public reservations about renewable energy is landscape change and the consequent disruption such change produces to established ways of life for those who are nearby.
+    zone: Result
+    chain: landscape_value -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: population: people living nearby
+    note: evidence: "landscape change and the consequent disruption"; reading: landscape change is the common source of public reservations, coded as negative influence on acceptance; insight: opposition stems from disruption of established ways of life, not from the technology itself.
+    observation: Landscape change is mapped to the existing concept landscape_value.
+END ITEM
+
+ITEM @pasqualetti2011a
+    text: The more suitable and expedient approach would be to consider the challenges of development as predominantly social matters with technical components, rather than the other way around.
+    zone: Conclusion
+    chain: social_criteria -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "predominantly social matters with technical components"; reading: a recommendation to prioritise social framing over technical framing, so hypothetical; insight: rebalancing planning toward social considerations is presented as the route to successful development.
+END ITEM

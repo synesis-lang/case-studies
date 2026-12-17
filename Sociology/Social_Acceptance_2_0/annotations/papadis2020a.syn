@@ -1,0 +1,52 @@
+SOURCE @papadis2020a
+    description: The article critically reviews technologies, policies and solutions for reducing carbon emissions in the energy sector and identifies challenges to decarbonization.
+    epistemic_model: Energy policy; Sustainability transitions
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @papadis2020a
+    text: In order to limit the effects of climate change, the carbon dioxide emissions associated with the energy sector need to be reduced.
+    zone: Background
+    chain: emissions -> INFLUENCES -> climate_change_belief
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "limit the effects of climate change"; reading: weak fit, reduction of emissions is needed to limit climate change effects; insight: emission reduction is framed as a requirement for limiting climate change.
+    observation: The concept climate_change_belief is a loose stand-in for climate change effects.
+END ITEM
+
+ITEM @papadis2020a
+    text: Significant reductions can be achieved by using appropriate technologies and policies.
+    zone: Background
+    chain: policy -> INFLUENCES -> emissions
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "Significant reductions can be achieved by using appropriate technologies and policies"; reading: policies are stated to reduce emissions; insight: policy is presented as a lever for emission reductions alongside technologies.
+END ITEM
+
+ITEM @papadis2020a
+    text: Nevertheless, this process will be very challenging for humanity due to high capital requirements, the competition among energy sectors for decarbonization options, inconsistent environmental policies and public acceptance of changes in energy use.
+    zone: Conclusion
+    chain: capital -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "challenging for humanity due to high capital requirements"; reading: capital requirements are named as a challenge to decarbonization; insight: financial demands hinder the decarbonization process.
+    chain: environmental_regulation -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope; inconsistent environmental policies
+    note: evidence: "inconsistent environmental policies"; reading: policy inconsistency is a named challenge; insight: policy incoherence hinders decarbonization.
+    chain: public_acceptance -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public acceptance of changes in energy use"; reading: acceptance is named as a challenge to decarbonization; insight: public acceptance is treated as a barrier to the decarbonization process.
+END ITEM

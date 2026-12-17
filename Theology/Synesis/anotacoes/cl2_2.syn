@@ -1,0 +1,81 @@
+SOURCE @cl2_2
+END SOURCE
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: da inteira certeza da inteligência
+    trecho_gr: της πληροφοριας της συνεσεως
+    evidencia: inteligência (συνεσεως) no genitivo qualifica a certeza (πληροφοριας): a certeza é da inteligência
+    chain: plerophoria -> QUALIFICA -> synesis
+    nota: a Almeida traduz πληροφοριας της συνεσεως como "inteira certeza da inteligência"
+END ITEM
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: inteligência, para conhecimento
+    trecho_gr: συνεσεως εις επιγνωσιν
+    evidencia: a inteligência (συνεσεως) é o meio para o conhecimento (επιγνωσιν), marcado pela preposição εις
+    chain: synesis -> RESULTA_EM -> epignosis
+    nota: a Almeida traduz εις επιγνωσιν como "para conhecimento"
+END ITEM
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: todas as riquezas da inteira certeza da inteligência
+    trecho_gr: παντα πλουτον της πληροφοριας της συνεσεως
+    evidencia: a inteligência (συνεσεως) está ligada às riquezas (πλουτον) pela preposição εις, que indica a esfera para a qual se dirige a consolação
+    chain: synesis -> ASSOCIA_SE_A -> ploutos
+    nota: a Almeida traduz εις παντα πλουτον como "para todas as riquezas"
+END ITEM
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: Para que seus corações sejam consolados [...] da inteligência
+    trecho_gr: ινα παρακληθωσιν αι καρδιαι αυτων [...] της συνεσεως
+    evidencia: a consolação dos corações (καρδιαι) conduz à inteligência (συνεσεως), ligada pela oração final ινα
+    chain: synesis -> RESIDE_EM -> kardia
+    nota: a Almeida traduz ινα παρακληθωσιν αι καρδιαι como "para que seus corações sejam consolados"
+END ITEM
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: seus corações sejam consolados, e estejam unidos em amor; e isso para todas as riquezas da inteira certeza da inteligência
+    trecho_gr: παρακληθωσιν αι καρδιαι αυτων συμβιβασθεντων εν αγαπη και εις παντα πλουτον της πληροφοριας της συνεσεως
+    evidencia: a inteligência (συνεσεως) está ligada ao amor (αγαπη) pela sequência da oração final ινα, que coordena a consolação, a união em amor e a riqueza da inteligência
+    chain: synesis -> ASSOCIA_SE_A -> agape
+    nota: a Almeida traduz εν αγαπη como "em amor"
+END ITEM
+
+ITEM @cl2_2
+    verso: Cl 2.2
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: inteligência, para conhecimento do mistério
+    trecho_gr: συνεσεως εις επιγνωσιν του μυστηριου
+    evidencia: a inteligência (συνεσεως) conduz ao conhecimento do mistério (μυστηριου), ligado pela preposição εις e pelo genitivo του μυστηριου
+    chain: synesis -> APREENDE -> mysterion
+    nota: a Almeida traduz του μυστηριου como "do mistério"
+END ITEM
+

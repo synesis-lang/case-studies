@@ -1,0 +1,59 @@
+SOURCE @bailey2011
+    description: The study examines public opinion on a wave energy test site under construction off the coast of Southwest UK, asking how genuinely 'out of sight and out of mind' marine renewables are, and uses risk and reward perception to explore future public attitudes.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Wave energy
+    location_type: Offshore
+    geographic_context: Southwest UK
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bailey2011
+    text: Public concern about the visual and environmental impacts of renewable-energy projects has been a major factor behind the stalling or rejection of many planning applications for on-shore renewables developments.
+    zone: Background
+    chain: onshore_renewable_energy_project -> CONTESTED-BY -> public_concern
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: onshore developments; planning applications
+    note: evidence: "Public concern about the visual and environmental impacts ... major factor behind the stalling or rejection"; reading: concern leads to opposition and stalled or rejected planning applications; mechanism: visual and environmental impacts trigger concern.
+    observation: Concept names for the chain are new (not in the existing list): onshore_renewable_energy_project, public_concern.
+END ITEM
+
+ITEM @bailey2011
+    text: Siting renewables facilities in off-shore locations would appear to reduce this tension but, as yet, limited research has been conducted on public attitudes to marine renewables-particularly tidal and wave power-to establish how genuinely `out of sight and out of mind' such developments are in the public mind.
+    zone: Gap
+    chain: offshore_siting -> CONSTRAINS -> opposition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: offshore siting of renewables
+    note: evidence: "would appear to reduce this tension"; reading: presented as an untested expectation that offshore siting lessens opposition; the gap is that little research has tested it.
+    observation: Zone is Gap because the main proposition is the limited research on public attitudes to marine renewables; concept offshore_siting is new.
+END ITEM
+
+ITEM @bailey2011
+    text: This paper presents a quantitative study of public opinions on a test site for wave energy currently under construction near the coast of the Southwest UK.
+    zone: Method
+END ITEM
+
+ITEM @bailey2011
+    text: The findings suggest general public support for wave energy as an economically beneficial method of power generation with few adverse side-effects.
+    zone: Result
+    chain: wave_energy -> SUPPORTED-BY -> general_public
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "general public support for wave energy"; reading: support is the finding; hedge 'suggest' reflects interpretation of own results; mechanism: perceived economic benefit and few adverse side-effects.
+    observation: Concept names wave_energy and general_public are new.
+END ITEM
+
+ITEM @bailey2011
+    text: The merits of quantitative and qualitative research on public attitudes towards renewable-energy technologies are then discussed and concepts of risk and reward perception are used to explore the possible future dynamics of public attitudes towards `future' renewables technologies like wave energy.
+    zone: Aim
+END ITEM
+
+ITEM @bailey2011
+    text: We conclude with reflections on risk and reward perceptions as a heuristic device for defining future directions for research on public attitudes towards different renewable-energy technologies.
+    zone: Conclusion
+END ITEM

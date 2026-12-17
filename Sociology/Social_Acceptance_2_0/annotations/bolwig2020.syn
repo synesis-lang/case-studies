@@ -1,0 +1,41 @@
+SOURCE @bolwig2020
+    description: The study outlines a framework to account for social acceptance in modelling energy-transition pathways for onshore wind power and power transmission in the Nordic-Baltic energy region.
+    epistemic_model: Socio-technical transitions; Energy systems analysis
+    method: Qualitative analysis; Modelling
+    technology: Onshore wind; Power transmission
+    location_type: Onshore
+    geographic_context: Nordic-Baltic energy region
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bolwig2020
+    text: The results indicate that if low social acceptance were to restrict investments in onshore wind power, costlier solar photovoltaics and offshore wind power would step in.
+    zone: Result
+    chain: social_acceptance -> ENABLES -> investment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: scenario of low social acceptance restricting onshore wind investment
+    note: evidence: "low social acceptance were to restrict investments in onshore wind power"; reading: scenario-based modelling result, acceptance treated as prerequisite for investment; insight: low acceptance shifts the energy mix toward costlier alternatives.
+END ITEM
+
+ITEM @bolwig2020
+    text: There are important distributional effects: no restrictions on transmission line investments benefit power producers while raising consumer prices in the Nordic-Baltic energy region, while very low social acceptance of onshore wind power would lead to 12% higher consumer costs.
+    zone: Result
+    chain: social_acceptance -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: very low acceptance of onshore wind power; population: consumers
+    note: evidence: "very low social acceptance of onshore wind power would lead to 12% higher consumer costs"; reading: modelled scenario effect; insight: low acceptance carries distributional costs borne by consumers.
+END ITEM
+
+ITEM @bolwig2020
+    text: The results imply that socio-technical and political factors such as social acceptance may significantly affect transition pathway scenarios based on techno-economic variables alone.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance may significantly affect transition pathway scenarios"; reading: hedged interpretation of findings; insight: techno-economic pathways alone omit acceptance effects that can alter outcomes.
+END ITEM

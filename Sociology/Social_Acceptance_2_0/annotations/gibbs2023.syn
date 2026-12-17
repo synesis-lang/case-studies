@@ -1,0 +1,22 @@
+SOURCE @gibbs2023
+    description: The study examines how perceptions of equity are socially constructed among contractors in global offshoring arrangements.
+    epistemic_model: Equity theory; Organizational behaviour
+    method: Case study
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Global contractors
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @gibbs2023
+    text: These contextual differences combined to produce social comparison processes that led to the construction of different equity perceptions.
+    zone: Result
+    chain: social_comparison -> INFLUENCES -> equity_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: contextual differences
+    note: evidence: "social comparison processes that led to the construction of different equity perceptions"; reading: causal wording 'led to' gives INFLUENCES, direction unspecified; insight: equity perceptions of similar assignments diverge through context-dependent social comparison.
+    observation: The study is on offshore outsourcing of work, not energy technology acceptance; concepts are new to the project vocabulary.
+END ITEM

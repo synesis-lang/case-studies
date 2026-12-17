@@ -1,0 +1,48 @@
+SOURCE @langer2016a
+    description: The study identifies factors influencing the acceptance of wind energy and selects those most relevant for wind energy acceptance in Bavaria.
+    epistemic_model: Social acceptance of renewable energy; Environmental psychology
+    method: Not specified
+    technology: Wind energy
+    location_type: Onshore
+    geographic_context: Bavaria
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @langer2016a
+    text: Acceptance plays an important role in the successful adoption of wind energy technology.
+    zone: Background
+    chain: acceptance -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Acceptance plays an important role in the successful adoption"; reading: acceptance is framed as important for adoption, so ENABLES; insight: acceptance is treated as a prerequisite for successful technology adoption.
+END ITEM
+
+ITEM @langer2016a
+    text: Using a qualitative approach, the results indicate that the perception of political processes, such as the recent enacting of the 10-H regulation in Bavaria, influences the acceptance towards wind energy, as trust and transparency in political processes are essential.
+    zone: Result
+    chain: regulation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: perception of political processes, e.g. the 10-H regulation
+    note: evidence: "perception of political processes ... influences the acceptance"; reading: the findings indicate an influence with no direction given; insight: how political processes are perceived shapes wind acceptance, beyond the technology itself.
+    chain: trust -> ENABLES -> acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: trust in political processes
+    note: evidence: "trust and transparency in political processes are essential"; reading: described as essential, so a prerequisite; insight: trust in political processes is a precondition for wind acceptance.
+    observation: Transparency is also named as essential, but no existing concept was used for it.
+END ITEM
+
+ITEM @langer2016a
+    text: In addition, the paper reveals the importance of the distributive justice, focusing in particular on the subitem envy, which can be considered on a neighboring or regional level.
+    zone: Result
+    chain: benefit_distribution -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: envy at neighboring or regional level
+    note: evidence: "the importance of the distributive justice"; reading: the importance of distributive justice is read as an influence on acceptance, with no direction stated; insight: perceived unfair distribution, such as envy of neighbors, matters for wind acceptance.
+    observation: The sentence does not name acceptance; it is implied by the study's focus.
+END ITEM

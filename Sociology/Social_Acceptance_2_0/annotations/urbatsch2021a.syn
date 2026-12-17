@@ -1,0 +1,57 @@
+SOURCE @urbatsch2021a
+    description: The study examines whether religiosity and fundamentalist biblical beliefs shape US adults' support for government funding of alternative energy development.
+    epistemic_model: Sociology of religion; Political psychology
+    method: Survey; Regression analysis
+    technology: Alternative energy sources
+    location_type: Not_specified
+    geographic_context: United States
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @urbatsch2021a
+    text: Religious values and beliefs influence many attitudes relating to the environment, suggesting that they are also likely to shape preferences over energy policy.
+    zone: Background
+    chain: personal_and_social_factors -> INFLUENCES -> preference
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "likely to shape preferences over energy policy"; reading: extrapolation from environmental attitudes, so a proposed relation; insight: religious values are expected to carry over from environmental attitudes into energy policy preferences.
+    observation: Religious values and beliefs are mapped to the existing concept personal_and_social_factors.
+END ITEM
+
+ITEM @urbatsch2021a
+    text: Several years' responses from the General Social Survey, a large, nationally representative poll of United States adults, confirm that, in this context, the association between greater religiosity and lesser support for pro-environmental policy extends to questions of energy transition: more fervently religious respondents, and those who more fully endorse fundamentalist interpretations of the Christian Bible, are less likely to support government funding of developing alternative energy sources.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: more fervently religious respondents and fundamentalist Bible interpreters
+    note: evidence: "less likely to support government funding of developing alternative energy sources"; reading: survey-based association reported as a finding; insight: stronger religiosity goes with weaker support for public funding of alternative energy.
+END ITEM
+
+ITEM @urbatsch2021a
+    text: This result holds even when accounting for respondents' broader attitudes towards environmental and science policy.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Negative
+    condition: moderator: controlling for broader attitudes towards environmental and science policy
+    note: evidence: "This result holds even when accounting for"; reading: robustness to controls; insight: the religiosity effect on energy policy support is not reducible to general environmental or science attitudes.
+END ITEM
+
+ITEM @urbatsch2021a
+    text: The connection between religiosity on attitudes towards energy policy is more robust in some Christian traditions than others: among Catholics, though not Protestants, it appears even when controlling for broader ideological positions.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: Catholics; moderator: controlling for broader ideological positions
+    note: evidence: "among Catholics, though not Protestants, it appears even when controlling"; reading: subgroup-specific robustness; insight: the religiosity link survives ideology controls only among Catholics, not Protestants.
+    chain: personal_and_social_factors -> INFLUENCES -> attitude
+    status: Inconclusive
+    sign: Unspecified
+    condition: subgroup: Protestants; moderator: controlling for broader ideological positions
+    note: evidence: "though not Protestants"; reading: the link does not appear under ideology controls; insight: denominational context conditions whether religiosity matters beyond ideology.
+END ITEM

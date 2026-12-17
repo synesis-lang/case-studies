@@ -1,0 +1,22 @@
+SOURCE @sangiuliano2017
+    description: The paper examines the physics, technology, environmental impacts, economic barriers and marine spatial planning of tidal current turbines and assesses their implementation potential in Canada, China and Norway.
+    epistemic_model: Energy systems engineering; Marine spatial planning
+    method: Literature review; Modelling
+    technology: Tidal current turbines
+    location_type: Offshore
+    geographic_context: Canada; China; Norway
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @sangiuliano2017
+    text: Such implications have prompted many governments globally to advocate for the adoption of renewable energy systems in order to reduce GHG emissions.
+    zone: Background
+    chain: adoption -> ENABLES -> emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "advocate for the adoption of renewable energy systems in order to reduce GHG emissions"; reading: adoption is framed as a means to reduce emissions (goal language); insight: governments treat renewable adoption as the route to emissions reduction, a policy-driven rationale for deployment.
+    observation: Governments are the actors whose advocacy is reported; the abstract does not observe them empirically.
+END ITEM

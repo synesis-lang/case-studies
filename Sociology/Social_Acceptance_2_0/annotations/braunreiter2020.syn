@@ -1,0 +1,59 @@
+SOURCE @braunreiter2020
+    description: The study assesses the Swiss public's expectations of future energy systems and how these relate to the acceptability of energy policies and to techno-economic energy scenarios.
+    epistemic_model: Energy transition studies; Science and technology studies
+    method: Survey; Cluster analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @braunreiter2020
+    text: Besides being a decision support instrument for policy-makers, energy scenarios are widely recognized as a way of shaping the expectations of experts and of influencing energy policy more generally.
+    zone: Background
+    chain: energy_scenario -> INFLUENCES -> expectation
+    status: Affirmed
+    sign: Unspecified
+    condition: population: experts
+    note: evidence: "shaping the expectations of experts and of influencing energy policy"; reading: widely recognized effect, direction unspecified; insight: scenarios are seen as shaping expert expectations and policy, not only as neutral decision support.
+    chain: energy_scenario -> INFLUENCES -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: population: experts
+    note: evidence: "shaping the expectations of experts and of influencing energy policy"; reading: widely recognized effect, direction unspecified; insight: scenarios are seen as shaping expert expectations and policy, not only as neutral decision support.
+    observation: The concept energy_scenario is new and not in the existing project concepts.
+END ITEM
+
+ITEM @braunreiter2020
+    text: However, relatively little is known about how energy scenarios shape preferences and expectations of the public.
+    zone: Gap
+    chain: energy_scenario -> INFLUENCES -> expectation
+    status: Investigated
+    sign: Unspecified
+    condition: population: public
+    note: evidence: "little is known about how energy scenarios shape preferences and expectations of the public"; reading: unresolved relation framed as a gap; insight: the scenario effect on public expectations is unexplored, unlike for experts.
+END ITEM
+
+ITEM @braunreiter2020
+    text: We identified four significantly different clusters of people with distinct expectations about the future energy system, each seeing different implications for the acceptability of energy policies and the compatibility with projections of techno-economic energy scenarios.
+    zone: Result
+    chain: expectation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: four expectation clusters
+    note: evidence: "each seeing different implications for the acceptability of energy policies"; reading: expectation clusters differ in implications for policy acceptability; insight: public expectations of the energy system are heterogeneous and carry different implications for policy acceptability.
+    observation: Acceptance here refers to the acceptability of energy policies.
+END ITEM
+
+ITEM @braunreiter2020
+    text: Cluster 2 also expects an energy transition, but believes it will lead to a range of technical challenges, societal conflicts and controversies with neighboring countries.
+    zone: Result
+    chain: energy_transition -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: cluster 2
+    note: evidence: "believes it will lead to a range of technical challenges, societal conflicts"; reading: expectation held by cluster 2 members, not a measured effect; insight: some publics expect the transition to bring conflicts and challenges even while expecting it to happen.
+    observation: The transition-conflict link is a belief of cluster 2, not a tested causal effect.
+END ITEM

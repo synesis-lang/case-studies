@@ -1,0 +1,66 @@
+SOURCE @awolesi2024
+    description: Systematic review of the path to an inclusive and sustainable energy transition, examining drivers of transitions, countries with advanced programs, and the roles of energy literacy and energy justice.
+    epistemic_model: Energy transition studies; Energy justice
+    method: Systematic review; Literature review; Case study
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Nordic countries; Germany; Poland
+    stakeholders: Not specified
+    scale: Macro
+    period: 2001-2023
+END SOURCE
+
+ITEM @awolesi2024
+    text: Utilizing an exhaustive literature search from 2001 to 2023 via the Scopus database, the study identifies strong policy frameworks, technological advancements, economic incentives, and international collaborations as pivotal factors in successful energy transitions.
+    zone: Result
+    chain: policy_framework -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "strong policy frameworks ... as pivotal factors in successful energy transitions"; reading: pivotal factor wording treated as positive influence; insight: policy strength is a key driver of transition success.
+    chain: technological_advancement -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "technological advancements"; reading: parallel factor; insight: technology progress is one of several convergent drivers.
+    chain: economic_incentive -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "economic incentives"; reading: parallel factor; insight: financial incentives are among convergent drivers.
+    chain: international_collaboration -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "international collaborations"; reading: parallel factor; insight: cross-border cooperation is among convergent drivers.
+END ITEM
+
+ITEM @awolesi2024
+    text: Although energy literacy emerges as crucial for public acceptance and participation, fostering informed decision-making and supportive behaviors toward renewable energy initiatives, energy justice ensures equitable access to the benefits of energy transitions, addressing socio-economic impacts on marginalized communities.
+    zone: Result
+    chain: energy_literacy -> ENABLES -> public_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "energy literacy emerges as crucial for public acceptance and participation"; reading: crucial implies prerequisite; insight: literacy is framed as necessary for acceptance.
+    chain: energy_literacy -> ENABLES -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for public acceptance and participation"; reading: prerequisite; insight: literacy underpins participation.
+    chain: energy_justice -> ENABLES -> equitable_access
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "energy justice ensures equitable access to the benefits"; reading: ensures implies enabling; insight: justice secures fair distribution of benefits.
+END ITEM
+
+ITEM @awolesi2024
+    text: The study identifies a scarcity of research that articulates and integrates energy literacy and justice concurrently within the purview of energy transition.
+    zone: Gap
+    chain: energy_literacy -> RELATES-TO -> energy_justice
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "scarcity of research that articulates and integrates energy literacy and justice"; reading: integration is under-researched; insight: the joint role of literacy and justice remains unresolved.
+END ITEM

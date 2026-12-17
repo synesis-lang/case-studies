@@ -1,0 +1,46 @@
+SOURCE @ahmadi2021
+    description: The study assesses the impacts of interconnected renewable-energy and desalination transition plans on social equity (distributive justice) in southern coastal Iran, to include equity in the energy-water nexus evaluation.
+    epistemic_model: Social equity theories; distributive justice
+    method: Scenario analysis; Modelling; Quantitative distributive justice evaluation
+    technology: Renewable-powered desalination; Variable renewable energy
+    location_type: Onshore
+    geographic_context: Southern coast of Iran
+    studied_population: Rural households; Urban households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ahmadi2021
+    text: This work deals with two interconnected transitions happening in the Middle East, firstly, the transition towards energy systems with a high share of variable renewable resources; and secondly, the transition towards water systems with a share of supply coming from desalination.
+    zone: Object
+END ITEM
+
+ITEM @ahmadi2021
+    text: This study aims to assess the impacts of these transition plans on social equity in a case study of the southern coast of Iran, where the community faces severe water scarcity and there is ready access to seawater for desalination.
+    zone: Aim
+    chain: energy_water_transition -> INFLUENCES -> social_equity
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "assess the impacts of these transition plans on social equity"; reading: the study examines the effect of transition plans on equity without stating an answer, so Investigated with unspecified direction.
+END ITEM
+
+ITEM @ahmadi2021
+    text: The main contribution of this research is to consider social equity as a key factor in the nexus evaluation of energy-water transition plans.
+    zone: Conclusion
+END ITEM
+
+ITEM @ahmadi2021
+    text: In order to achieve more realistic and sustainable water-energy supply planning, the study focuses on a quantitative distributive justice evaluation of the proposed scenarios, with consideration of related social equity theories and Iran's particularities, using the following proxy indicators: subsidies, taxation, job creation, NOx emissions, as well as environmental concerns.
+    zone: Method
+END ITEM
+
+ITEM @ahmadi2021
+    text: In the proposed scenarios with decentralized desalination, shifting a portion of job creation and subsidies for desalination and their renewable energy supply from urban areas and reallocating them to rural areas led to a balance in the distribution of benefits and burdens between rural and urban households, while addressing the issue of excluding rural households from the benefits and opportunities provided by renewable-powered desalination projects.
+    zone: Result
+    chain: benefit_reallocation -> INFLUENCES -> distributive_justice
+    status: Affirmed
+    sign: Positive
+    condition: scenarios with decentralized desalination
+    note: evidence: "led to a balance in the distribution of benefits and burdens between rural and urban households"; reading: reallocating jobs and subsidies to rural areas improved the balance of benefits and burdens, i.e. distributive justice; mechanism: shifting jobs and subsidies from urban to rural areas.
+END ITEM

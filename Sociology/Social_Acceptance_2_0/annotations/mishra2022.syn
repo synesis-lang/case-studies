@@ -1,0 +1,31 @@
+SOURCE @mishra2022
+    description: The study identifies and prioritizes critical challenges to IoT-enabled renewable energy use from the consumers' perspective in emerging economies such as India.
+    epistemic_model: Socio-technical transitions; Technology acceptance
+    method: Exploratory factor analysis; Fuzzy DEMATEL; Survey
+    technology: IoT-enabled renewable energy
+    location_type: Not_specified
+    geographic_context: India
+    stakeholders: Consumers
+    scale: Meso
+END SOURCE
+
+ITEM @mishra2022
+    text: While energy digitalization is mainly governed by technological progress, the societal acceptance of such emerging technologies is essential for a successful energy transition.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "societal acceptance of such emerging technologies is essential for a successful energy transition"; reading: essential signals a prerequisite, so ENABLES; insight: acceptance of digital technologies is framed as a precondition for transition success beyond technological progress.
+END ITEM
+
+ITEM @mishra2022
+    text: The findings indicate that technological challenges constitute the most critical cause barrier that affects other category barriers.
+    zone: Result
+    chain: technological_barrier -> INFLUENCES -> social_barrier
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "technological challenges constitute the most critical cause barrier that affects other category barriers"; reading: causal group in DEMATEL, direction unspecified; insight: technological barriers drive other barrier categories, so they are a root cause of IoT adoption challenges."
+    observation: Other category barriers are generalized here to social_barrier, since the abstract does not name them in this sentence.
+END ITEM

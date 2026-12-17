@@ -1,0 +1,56 @@
+SOURCE @aghlimoghadam2022
+    description: The study investigates determinants of governmental organisations' attitudes towards photovoltaics in Iran, a fossil fuel-rich global south country with a top-down energy transition structure.
+    epistemic_model: Social acceptance theory; Attitude theory
+    method: Interviews
+    technology: Solar PV
+    location_type: Not_specified
+    geographic_context: Golestan; Guilan; Tehran
+    stakeholders: Governmental organisations
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aghlimoghadam2022
+    text: We find accessing electricity and diversifying electricity resources via PV as the key technical drivers, and the upstream policies as the key political drivers towards PV adoption.
+    zone: Result
+    chain: electricity_access -> INFLUENCES -> pv_adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "accessing electricity and diversifying electricity resources via PV as the key technical drivers"; reading: named as drivers, so INFLUENCES positive; insight: technical needs for electricity supply motivate PV adoption among governmental organisations.
+    chain: resource_diversification -> INFLUENCES -> pv_adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "diversifying electricity resources via PV as the key technical drivers"; reading: parallel technical driver; insight: diversification of supply is a distinct technical motivation for PV adoption.
+    chain: policy -> INFLUENCES -> pv_adoption
+    status: Affirmed
+    sign: Positive
+    condition: setting: upstream policies
+    note: evidence: "upstream policies as the key political drivers"; reading: political driver; insight: top-down upstream policy is the main political lever for PV adoption.
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Though the weak policies (design and implementation), privileging economic and technical obstacles, do hinder the PV adoption and shape negative attitudes toward it.
+    zone: Result
+    chain: policy -> CONSTRAINS -> pv_adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: weak policy design and implementation
+    note: evidence: "weak policies (design and implementation)... do hinder the PV adoption"; reading: hindrance is a constraint; insight: weak policy, not only economic or technical barriers, obstructs adoption.
+    chain: policy -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Negative
+    condition: setting: weak policies
+    note: evidence: "shape negative attitudes toward it"; reading: weak policy produces negative attitudes; insight: policy weakness shapes attitudes toward PV.
+END ITEM
+
+ITEM @aghlimoghadam2022
+    text: Our findings imply that better-designed upstream policies with a more enabling policy framework are needed to motivate actions on the governmental organisation level.
+    zone: Conclusion
+    chain: policy -> ENABLES -> action
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: governmental organisation level
+    note: evidence: "are needed to motivate actions"; reading: stated as a prerequisite, prescriptive; insight: better-designed upstream policy is a precondition for organisational action on PV.
+END ITEM

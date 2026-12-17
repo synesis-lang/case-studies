@@ -1,0 +1,26 @@
+PROJECT synesis_nt
+
+TEMPLATE "synesis_nt.synt"
+INCLUDE DATASET "recortes/*.toml"
+INCLUDE ANNOTATIONS "anotacoes/*.syn"
+INCLUDE ONTOLOGY "synesis_nt.syno"
+
+METADATA
+    version: 0.1
+    author: Christian De Britto
+    dataset: Família synesis no Novo Testamento — Almeida Original e Textus Receptus
+END METADATA
+
+DESCRIPTION
+Estudo exegético exaustivo da família σύνεσις no Novo Testamento: σύνεσις
+(synesis), συνίημι (syniemi), συνετός (synetos) e ἀσύνετος (asynetos), 42
+ocorrências em 37 recortes. Cada recorte traz o texto da Almeida Original e
+do Textus Receptus; o português é a referência de leitura e o grego, a âncora.
+Cada ITEM é uma relação de uma ocorrência: liga o termo a uma palavra do
+recorte segundo a gramática do texto, com o trecho que a fundamenta. Os nós são lemas gregos do
+próprio texto, definidos apenas pelo uso no corpus. O mapa resultante descreve
+como a Escritura relaciona o entendimento a outras realidades e servirá de
+grade para ler, depois, Platão e Aristóteles a partir da Bíblia.
+END DESCRIPTION
+
+END PROJECT

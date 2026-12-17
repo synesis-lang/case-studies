@@ -1,0 +1,62 @@
+SOURCE @nitsch2019
+    description: The study estimates the land available for potential wind power expansion in Czechia using observed site characteristics of existing wind power installations in Austria and Denmark.
+    epistemic_model: Energy systems analysis; Land use science
+    method: Spatial analysis; Sensitivity analysis
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Czechia; Austria; Denmark
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @nitsch2019
+    text: Besides climatic conditions, the deployment of wind energy is limited by technical, social, economic, and environmental factors.
+    zone: Background
+    chain: social_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the deployment of wind energy is limited by technical, social, economic, and environmental factors"; reading: limitation wording gives CONSTRAINS; insight: social factors are a recognised limit on wind deployment alongside technical and economic ones.
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "limited by technical, social, economic, and environmental factors"; reading: parallel limiting factor; insight: deployment faces multiple concurrent constraints.
+    chain: financial_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "limited by technical, social, economic, and environmental factors"; reading: economic factors as limit; insight: economic limits join other constraints on deployment.
+    chain: environmental_impact -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "limited by technical, social, economic, and environmental factors"; reading: environmental factors as limit; insight: environmental considerations restrict where wind can be deployed.
+END ITEM
+
+ITEM @nitsch2019
+    text: In a sensitivity analysis, we have examined that the availability of potential sites depends mainly on the population density, the human impact on land, prevailing wind speeds, and the height above sea level.
+    zone: Result
+    chain: population_density -> ENABLES -> site_feasibility
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "availability of potential sites depends mainly on the population density"; reading: dependency wording gives the dependency first; insight: settlement density is a key determinant of where wind sites are available.
+    chain: environmental_impact -> ENABLES -> site_feasibility
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "depends mainly on ... the human impact on land"; reading: dependency wording; insight: human impact on land shapes site availability.
+    observation: Population_density is a new concept; 'human impact on land' is mapped to environmental_impact.
+END ITEM
+
+ITEM @nitsch2019
+    text: Available land area indicated possible overestimation of wind power capacities proposed in the recent studies on the renewable energy transition. Hence, more rigorous consideration of land availability is required for assessments of potential wind power expansion.
+    zone: Conclusion
+    chain: site_feasibility -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "more rigorous consideration of land availability is required"; reading: requirement for assessing expansion, prescriptive; insight: land availability is a prerequisite for credible wind expansion potentials.
+END ITEM

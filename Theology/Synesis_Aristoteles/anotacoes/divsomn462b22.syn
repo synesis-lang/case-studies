@@ -1,0 +1,38 @@
+SOURCE @divsomn462b22
+END SOURCE
+
+ITEM @divsomn462b22
+    bekker: 462b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: wit
+    polaridade: afirmada
+    trecho_en: surpasses the wit of man
+    trecho_gr: ὑπὲρ τὴν ἡμετέραν εἶναι δόξειεν ἂν σύνεσιν
+    evidencia: entendimento (σύνεσιν) é o objeto de descobrir (εὑρεῖν), e o que se descobre é a explicação do prever (προορᾶν) de certas pessoas; o genitivo absoluto ἀφαιρεθείσης e a construção com infinitivo ligam o entender ao ato de prever
+    chain: synesis -> APREENDE -> proorao
+END ITEM
+
+ITEM @divsomn462b22
+    bekker: 462b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: wit
+    polaridade: afirmada
+    trecho_en: surpasses the wit of man
+    trecho_gr: ὑπὲρ τὴν ἡμετέραν εἶναι δόξειεν ἂν σύνεσιν
+    evidencia: [implícito] o entendimento (σύνεσιν) é qualificado como nosso (ἡμετέραν), referindo-se aos seres humanos; o adjetivo possessivo indica o possuidor do entendimento
+    chain: anthropos -> EXERCE -> synesis
+END ITEM
+
+ITEM @divsomn462b22
+    bekker: 462b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: wit
+    polaridade: afirmada
+    trecho_en: to discover the explanation of which surpasses the wit of man
+    trecho_gr: τοῦ γὰρ περὶ τῶν ἐφ' Ἡρακλείαις στήλαις ἢ τῶν ἐν Βορυσθένει προορᾶν τινας ὑπὲρ τὴν ἡμετέραν εἶναι δόξειεν ἂν σύνεσιν εὑρεῖν τὴν ἀρχήν [...] εὑρεῖν τὴν ἀρχήν
+    evidencia: entendimento (σύνεσιν) é o objeto direto de descobrir (εὑρεῖν), ligado pela construção de acusativo com infinitivo; o descobrir a explicação é o que excede o entendimento
+    chain: synesis -> ASSOCIA_SE_A -> heurisko
+END ITEM

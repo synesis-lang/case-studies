@@ -1,0 +1,52 @@
+SOURCE @calvert2019
+    description: The paper foregrounds a socioecological, spatially attentive perspective on energy transition and applies it to Bermuda's energy landscape history and renewable energy deployment.
+    epistemic_model: Political ecology; Sustainability transition studies; Energy landscape theory
+    method: Case study
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Bermuda
+    stakeholders: Not specified
+    scale: Micro
+    period: 1819-2019
+END SOURCE
+
+ITEM @calvert2019
+    text: Theories and practices in energy transition management are currently underpinned by `society-technology' or sociotechnical perspectives drawn from sustainability transition studies, which foreground political-economic rhythms and institutions that contribute to infrastructure lock-in and path dependence.
+    zone: Background
+    chain: institutional_barrier -> INFLUENCES -> infrastructure_lock_in
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "institutions that contribute to infrastructure lock-in and path dependence"; reading: institutions are said to contribute to lock-in; insight: dominant sociotechnical views explain inertia in transitions through institutions.
+    observation: Concept infrastructure_lock_in is not in the existing list and is created as new.
+END ITEM
+
+ITEM @calvert2019
+    text: More specifically, the research identifies how land-use systems and landscape values contribute to `lock in' and `path dependency' that must be destabilized in order to facilitate energy transitions.
+    zone: Result
+    chain: land_use_system -> INFLUENCES -> infrastructure_lock_in
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "land-use systems and landscape values contribute to `lock in'"; reading: finding of the case analysis; insight: spatial and value structures of landscapes entrench existing energy pathways.
+    chain: landscape_value -> INFLUENCES -> infrastructure_lock_in
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "landscape values contribute to `lock in'"; reading: parallel factor; insight: social values embedded in landscapes can sustain path dependency.
+    chain: infrastructure_lock_in -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "must be destabilized in order to facilitate energy transitions"; reading: lock-in must be removed for transitions; insight: destabilizing lock-in is a prerequisite for transition.
+END ITEM
+
+ITEM @calvert2019
+    text: Practically, the paper highlights the need to integrate energy planning with collaborative land-use planning as part of energy transition management.
+    zone: Conclusion
+    chain: land_use_planning -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "need to integrate energy planning with collaborative land-use planning"; reading: prescriptive requirement; insight: transition management depends on integrating land-use planning.
+END ITEM

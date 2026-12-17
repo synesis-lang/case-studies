@@ -1,0 +1,47 @@
+SOURCE @kallis2021
+    description: Examines, through a thematic literature review, how community engagement on renewable energy developments can address the particular challenges of island communities, including benefit distribution, trust and conflict.
+    epistemic_model: Energy justice; Community engagement studies
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kallis2021
+    text: However, significant challenges exist in achieving fair distribution in the benefits and costs of developments located on or around islands and in engaging local communities on proposals for installations.
+    zone: Gap
+    chain: benefit_distribution -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: islands
+    note: evidence: "significant challenges exist in achieving fair distribution in the benefits and costs"; reading: challenges in fair distribution are framed as obstacles to developments; insight: fairness in sharing benefits and costs is a recognised hurdle for island renewable developments.
+    observation: The challenge relation is loosely worded; the deployment link is an interpretation of 'developments'.
+END ITEM
+
+ITEM @kallis2021
+    text: The review indicates that island communities appeared to be particularly concerned with ensuring that engagement processes give adequate priority to securing local benefits and incorporate credible mechanisms for managing intra-community conflicts.
+    zone: Result
+    chain: community_engagement -> ENABLES -> benefit_distribution
+    status: Affirmed
+    sign: Not_applicable
+    condition: population: island communities
+    note: evidence: "engagement processes give adequate priority to securing local benefits"; reading: communities want engagement to secure local benefits; hedged with 'appeared'; insight: island communities judge engagement by whether it delivers local benefits.
+    chain: community_engagement -> ENABLES -> conflict
+    status: Affirmed
+    sign: Not_applicable
+    condition: population: island communities
+    note: evidence: "credible mechanisms for managing intra-community conflicts"; reading: engagement is expected to include mechanisms to manage conflict; insight: credible conflict management is an expected feature of engagement on islands.
+END ITEM
+
+ITEM @kallis2021
+    text: The article concludes by arguing that islands provide important arenas for testing not just new energy technologies but also ways to improve the integration of justice principles into community engagement on energy issues.
+    zone: Conclusion
+    chain: energy_justice -> INFLUENCES -> community_engagement
+    status: Hypothetical
+    sign: Positive
+    condition: setting: islands as testing arenas
+    note: evidence: "improve the integration of justice principles into community engagement"; reading: argued proposal that justice principles can improve engagement; insight: islands may serve as testbeds for justice-oriented engagement.
+END ITEM

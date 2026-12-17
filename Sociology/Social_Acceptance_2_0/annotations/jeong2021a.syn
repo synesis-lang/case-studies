@@ -1,0 +1,37 @@
+SOURCE @jeong2021a
+    description: The study investigates South Koreans' public acceptance of converting coal-fired power plants to natural gas-fired ones to reduce CO2 emissions, and the factors affecting it.
+    epistemic_model: Energy social science; Environmental economics
+    method: Survey; Interviews; Regression analysis
+    technology: Coal-to-gas fuel conversion of power plants
+    location_type: Onshore
+    geographic_context: South Korea
+    stakeholders: General public; Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jeong2021a
+    text: This fuel transition can succeed only if it receives the public support.
+    zone: Background
+    chain: public_support -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "can succeed only if it receives the public support"; reading: stated as a prerequisite, so ENABLES; insight: public support is framed as a necessary condition for the success of the coal-to-gas fuel transition.
+END ITEM
+
+ITEM @jeong2021a
+    text: For example, people living in the Seoul Metropolitan area, people who use electricity for heating, people with a low education level, young people, and high-income people were more receptive of the fuel transition than others.
+    zone: Result
+    chain: education_training -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: people with a low education level were more receptive
+    note: evidence: "people with a low education level"; reading: lower education goes with higher acceptance; insight: acceptance of the fuel transition is higher among less-educated respondents.
+    chain: energy_cost -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: high-income people
+    note: evidence: "high-income people were more receptive"; reading: income is not an existing concept, so energy_cost is a loose proxy and the mapping is weak; insight: higher-income respondents were more accepting of the transition.
+    observation: Other subgroup findings (age, region, heating type) are not coded because no matching concepts exist in the vocabulary.
+END ITEM

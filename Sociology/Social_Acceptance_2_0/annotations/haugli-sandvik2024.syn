@@ -1,0 +1,42 @@
+SOURCE @haugli-sandvik2024
+    description: Examines deck officers' cyber risk perceptions towards IT and OT systems and what predicts them, to substantiate the role of human behaviour in maritime cyber security.
+    epistemic_model: Risk perception research; Maritime cyber security
+    method: Survey; Wilcoxon signed-rank test; Hierarchical regression analysis
+    technology: Not specified
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Deck officers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @haugli-sandvik2024
+    text: Perceived benefit positively predicts deck officers cyber risk perception for both IT and OT systems, while trust, which included measures of social trust and confidence, was not found to be significant.
+    zone: Result
+    chain: relative_advantage -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Perceived benefit positively predicts deck officers cyber risk perception"; reading: regression finding, predictive wording; insight: perceived benefit goes with higher perceived risk for both IT and OT systems.
+    chain: trust -> INFLUENCES -> risk_perception
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "trust ... was not found to be significant"; reading: non-significance, so Inconclusive; insight: trust did not significantly predict cyber risk perception.
+END ITEM
+
+ITEM @haugli-sandvik2024
+    text: Cyber security training and experience with cyber-attacks only influence deck officers' perception of cyber risks related to operational technology.
+    zone: Result
+    chain: education_training -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: operational technology systems only
+    note: evidence: "only influence deck officers' perception of cyber risks related to operational technology"; reading: effect found for OT only; insight: training effects on risk perception are system-specific.
+    chain: knowledge -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: operational technology systems only; experience with cyber-attacks
+    note: evidence: "experience with cyber-attacks only influence"; reading: effect for OT only; insight: past attack experience shapes risk perception only for OT.
+    observation: Experience with cyber-attacks is mapped to the existing concept knowledge as the closest fit.
+END ITEM

@@ -1,0 +1,48 @@
+SOURCE @moerkerken2023
+    description: The study examines the determinants of solar PV adoption among Dutch farmers and how their perceptions and responses evolved over time.
+    epistemic_model: Innovation adoption theory; Energy social science
+    method: Survey; Regression analysis
+    technology: Solar PV
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: Farmers
+    scale: Meso
+    period: 2015; 2018; 2020
+END SOURCE
+
+ITEM @moerkerken2023
+    text: Consistent with the literature, our results indicate that behavioural intentions, the perceived importance of renewable energy, and farmers' innovativeness are the most critical determinants for solar PV adop-tion.
+    zone: Result
+    chain: expectation -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "behavioural intentions ... most critical determinants for solar PV adop-tion"; reading: determinant wording from regression results; insight: adoption is driven by intentions and attitudes, not only by technical factors.
+    chain: interest -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "perceived importance of renewable energy"; reading: perceived importance is a critical determinant of adoption; insight: renewable energy salience motivates farmers to adopt solar PV.
+    observation: Behavioural intentions are mapped to the existing concept expectation and perceived importance to interest, as no closer concept exists.
+END ITEM
+
+ITEM @moerkerken2023
+    text: We argue that a stable long-term policy for renewable energy, as implemented in the Netherlands, creates attractive economic conditions for solar PV adoption.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: setting: stable long-term policy
+    note: evidence: "creates attractive economic conditions for solar PV adoption"; reading: author argument, so Affirmed; insight: policy stability supports adoption through favourable economics; mechanism: attractive economic conditions.
+END ITEM
+
+ITEM @moerkerken2023
+    text: At the same time, the payback time is a crit-ical factor in shaping farmers' intentions and behaviour.
+    zone: Conclusion
+    chain: economic_viability -> INFLUENCES -> expectation
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "payback time is a crit-ical factor in shaping farmers' intentions"; reading: payback time shapes intentions; insight: economic return shapes the intention to adopt; shorter payback is the motive stated in the abstract.
+    observation: Payback time is mapped to economic_viability.
+END ITEM

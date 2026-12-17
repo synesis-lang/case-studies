@@ -1,0 +1,63 @@
+SOURCE @veliz2023
+    description: Analyzes public perception of the energy transition and decarbonization in Chile and how preferences change with political ideology and distance between power plants and homes.
+    epistemic_model: Environmental psychology; Energy social science
+    method: Survey
+    technology: Solar; Wind; Hydroelectricity; Non-renewable power plants
+    location_type: Onshore
+    geographic_context: Chile
+    stakeholders: Students
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @veliz2023
+    text: Results show that the level of acceptance and preference changes with political ideology, with social liberals being more willing to change their lifestyle and increase their willingness to pay for a faster inclusion of clean technologies in the energy mix.
+    zone: Result
+    chain: political_identification -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "level of acceptance and preference changes with political ideology"; reading: finding of change without a stated direction; insight: political ideology differentiates acceptance of energy sources, with social liberals more open to change.
+END ITEM
+
+ITEM @veliz2023
+    text: Higher levels of education increase this willingness to pay.
+    zone: Result
+    chain: education_training -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Higher levels of education increase this willingness to pay"; reading: direct positive effect; insight: education raises willingness to pay for faster clean technology inclusion.
+    observation: Willingness to pay is coded as preference.
+END ITEM
+
+ITEM @veliz2023
+    text: The level of acceptance decreases up to 56% for solar and wind when the installation is located within a radius less than 5 km from the population's homes.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: solar and wind; setting: installations within 5 km of homes
+    note: evidence: "acceptance decreases up to 56% for solar and wind"; reading: closer installations lower acceptance, so more distance goes with more acceptance; insight: proximity erodes acceptance even for popular renewables.
+END ITEM
+
+ITEM @veliz2023
+    text: The level of rejection is 97% for hydroelectricity and 99% for non-renewable power plants if they are located at distances lower than 5 km.
+    zone: Result
+    chain: infrastructure_distance -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: hydroelectricity and non-renewable power plants; setting: within 5 km of homes
+    note: evidence: "level of rejection is 97% for hydroelectricity and 99% for non-renewable"; reading: near-universal rejection at short distances; insight: proximity almost eliminates acceptance of these plants.
+END ITEM
+
+ITEM @veliz2023
+    text: The decentralization of energy policy decisions and the consideration of local society would be relevant for an energy transition towards renewable sources.
+    zone: Conclusion
+    chain: policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "would be relevant for an energy transition"; reading: prescriptive, hedged as would; insight: decentralized decisions that consider local society are seen as relevant to the transition.
+    observation: Policy decentralization and local society consideration are merged into policy.
+END ITEM

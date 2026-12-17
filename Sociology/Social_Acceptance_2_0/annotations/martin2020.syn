@@ -1,0 +1,32 @@
+SOURCE @martin2020
+    description: Systematic review of how end users are taken into account in hydrogen energy systems research, identifying the approaches implemented to consider users.
+    epistemic_model: User-centred design; Socio-technical transitions
+    method: Systematic review; Content analysis
+    technology: Hydrogen energy systems
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @martin2020
+    text: Indeed, users play an important role in the success of energy systems: they may not accept it, they may not use it as intended.
+    zone: Background
+    chain: citizens -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "they may not accept it, they may not use it as intended"; reading: users' possible non-acceptance is a potential effect on system success, hedged with may; insight: user acceptance is framed as a condition for the success of energy systems.
+    observation: The referent 'users' is coded with the existing concept citizens.
+END ITEM
+
+ITEM @martin2020
+    text: Our results indicate that final users are mostly perceived as a barrier to the deployment of Hydrogen Energy Systems, or as a parameter to be assessed rather than as a resource for the design.
+    zone: Result
+    chain: citizens -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "final users are mostly perceived as a barrier to the deployment"; reading: the reviewed literature treats users as a limiter of deployment; insight: research mostly frames users as obstacles rather than design resources.
+END ITEM

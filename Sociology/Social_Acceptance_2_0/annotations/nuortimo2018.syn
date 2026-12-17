@@ -1,0 +1,63 @@
+SOURCE @nuortimo2018
+    description: The study compares and analyses the media image of various power production technologies in editorial and social media, and how media image may relate to public acceptance and market deployment.
+    epistemic_model: Media studies; Sentiment analysis
+    method: Content analysis; Sentiment analysis
+    technology: Power production technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @nuortimo2018
+    text: The nature of media image, through either traditional or social media, may have an influence on public acceptance of energy technologies.
+    zone: Background
+    chain: media_narrative -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "may have an influence on public acceptance"; reading: hedged claim of influence, direction unspecified; insight: media image is positioned as a possible shaper of acceptance.
+    observation: Media image is coded as media_narrative, the closest existing concept.
+END ITEM
+
+ITEM @nuortimo2018
+    text: The potential impact on decision-making can make media image a factor for technology market deployment, similar to technical, legal, and economic factors.
+    zone: Background
+    chain: media_narrative -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "can make media image a factor for technology market deployment"; reading: potential impact, hedged; insight: media image is treated like technical, legal and economic factors in deployment.
+END ITEM
+
+ITEM @nuortimo2018
+    text: Public acceptance tends to be shaped by how technologies are presented in the media.
+    zone: Background
+    chain: media_narrative -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Public acceptance tends to be shaped by how technologies are presented in the media"; reading: asserted as established tendency; insight: media presentation frames acceptance.
+END ITEM
+
+ITEM @nuortimo2018
+    text: A potential chain from media image to energy technology market deployment is suggested.
+    zone: Conclusion
+    chain: media_narrative -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "A potential chain from media image to energy technology market deployment is suggested"; reading: proposed pathway, not tested; insight: media image is proposed as upstream of market deployment.
+END ITEM
+
+ITEM @nuortimo2018
+    text: The findings support the notion of social media having an increasing role in shaping public opinion, which may need to be acknowledged to a larger extent.
+    zone: Conclusion
+    chain: media_narrative -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: social media
+    note: evidence: "social media having an increasing role in shaping public opinion"; reading: findings said to support the notion; insight: social media is an increasingly important shaper of opinion.
+    observation: Public opinion is coded as attitude.
+END ITEM

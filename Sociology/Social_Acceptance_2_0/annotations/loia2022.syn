@@ -1,0 +1,22 @@
+SOURCE @loia2022
+    description: The study investigates the collective perception of the future and decommissioning of offshore platforms and frames the main categories of meanings the community associates with it.
+    epistemic_model: Social perception research; Circular economy
+    method: Sentiment analysis; Cluster analysis; Text mining
+    technology: Offshore platforms
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @loia2022
+    text: The alternative use of the offshore platforms, including tourism initiatives, aquaculture, alternative energy generation, hydrogen storage and environmental research, could improve the resilience of communities by offering the development of new jobs and the growth of local and innovative green businesses.
+    zone: Conclusion
+    chain: deployment -> INFLUENCES -> economic_advantage
+    status: Hypothetical
+    sign: Positive
+    condition: setting: alternative use of decommissioned platforms
+    note: evidence: "could improve the resilience of communities"; reading: hedged 'could' makes this a prediction, causal wording; insight: repurposing platforms is framed as a source of local economic benefit; mechanism: new jobs and growth of local green businesses.
+    observation: Concept 'deployment' stands in for alternative platform use; 'economic_advantage' for community resilience via jobs and businesses.
+END ITEM

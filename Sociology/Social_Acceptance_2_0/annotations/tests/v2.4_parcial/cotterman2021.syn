@@ -1,0 +1,66 @@
+SOURCE @cotterman2021
+    description: The study integrates social acceptance of nuclear power, via an empirically grounded risk tolerance model, into an energy systems model to show how sociotechnical constraints alter deep decarbonization pathways in the United States.
+    epistemic_model: Not specified
+    method: Modelling
+    technology: Nuclear power
+    location_type: Not_specified
+    geographic_context: United States
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @cotterman2021
+    text: Many energy systems models have sought to develop pathways for deep decarbonization of the global energy system.
+    zone: Background
+END ITEM
+
+ITEM @cotterman2021
+    text: Most often, these pathways minimize system costs or greenhouse gas emissions; with few exceptions, they ignore the constraints imposed by political, social, and economic factors that slow transition processes, making them prone to producing implausible decarbonization pathways.
+    zone: Gap
+    chain: social_criteria -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "constraints imposed by political, social, and economic factors that slow transition processes"; reading: social factors restrict the pace of transition and are ignored by most models, so CONSTRAINS.
+END ITEM
+
+ITEM @cotterman2021
+    text: This paper integrates a key sociotechnical factor?social acceptance of low-carbon nuclear power?into an energy systems model to illustrate how it alters the optimal energy generation mix.
+    zone: Aim
+END ITEM
+
+ITEM @cotterman2021
+    text: An empirically grounded risk tolerance model is developed to characterize acceptance of nuclear power and estimate an upper-bound deployment limit for the technology.
+    zone: Method
+END ITEM
+
+ITEM @cotterman2021
+    text: The cost-optimal generation portfolio to achieve net zero CO2 emissions by 2050 primarily relies on nuclear power.
+    zone: Result
+END ITEM
+
+ITEM @cotterman2021
+    text: If risk tolerance concerns constrain nuclear deployment to socially acceptable levels, deep decarbonization scenarios are up to 11% more expensive than the reference scenario and require low-carbon options to be available and replace the reduced nuclear share.
+    zone: Result
+    chain: risk_perception -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: scenario: nuclear deployment limited to socially acceptable levels
+    note: evidence: "risk tolerance concerns constrain nuclear deployment to socially acceptable levels"; reading: risk tolerance concerns cap nuclear deployment in the scenario, raising decarbonization cost; mechanism: lower nuclear share must be replaced by other low-carbon options.
+END ITEM
+
+ITEM @cotterman2021
+    text: Results from this novel framework improve our representation of the effect of social acceptance on the adoption and diffusion of energy technologies.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "effect of social acceptance on the adoption and diffusion of energy technologies"; reading: framework better represents an effect of social acceptance on adoption; direction not stated in this sentence.
+END ITEM
+
+ITEM @cotterman2021
+    text: They also contribute to a growing literature that seeks to firmly embed the social sciences in climate and energy policy.
+    zone: Conclusion
+END ITEM

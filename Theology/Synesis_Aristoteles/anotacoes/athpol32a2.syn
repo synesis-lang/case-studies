@@ -1,0 +1,62 @@
+SOURCE @athpol32a2
+END SOURCE
+
+ITEM @athpol32a2
+    bekker: 32a2
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: ability
+    polaridade: afirmada
+    trecho_en: with high reputations for ability and judgement
+    trecho_gr: συνέσει καὶ γνώμῃ δοκούντων διαφέρειν
+    evidencia: entendimento (συνέσει) e juízo (γνώμῃ) coordenados por καί, em série de dativos que qualificam os homens
+    chain: synesis -> ASSOCIA_SE_A -> gnome
+END ITEM
+
+ITEM @athpol32a2
+    bekker: 32a2
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: ability
+    polaridade: afirmada
+    trecho_en: men of good birth and with high reputations for ability and judgement
+    trecho_gr: ἀνδρῶν καὶ γεγενημένων εὖ καὶ συνέσει καὶ γνώμῃ δοκούντων διαφέρειν
+    evidencia: entendimento (συνέσει) em dativo, ligado a homens (ἀνδρῶν) que se distinguem por ele
+    chain: aner -> EXERCE -> synesis
+END ITEM
+
+ITEM @athpol32a2
+    bekker: 32a2
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: ability
+    polaridade: afirmada
+    trecho_en: men of good birth and with high reputations for ability and judgement
+    trecho_gr: ἀνδρῶν καὶ γεγενημένων εὖ καὶ συνέσει καὶ γνώμῃ δοκούντων διαφέρειν
+    evidencia: advérbio εὖ qualifica o entendimento (συνέσει) como bem nascido ou bem constituído, em paralelo com γεγενημένων εὖ
+    chain: eu -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @athpol32a2
+    bekker: 32a2
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: ability
+    polaridade: afirmada
+    trecho_en: with high reputations for ability and judgement
+    trecho_gr: συνέσει καὶ γνώμῃ δοκούντων διαφέρειν
+    evidencia: entendimento (συνέσει) é aquilo em que os homens se distinguem (διαφέρειν), dativo de relação com o verbo
+    chain: synesis -> ASSOCIA_SE_A -> diaphero
+END ITEM
+
+ITEM @athpol32a2
+    bekker: 32a2
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: ability
+    polaridade: afirmada
+    trecho_en: with high reputations for ability and judgement
+    trecho_gr: συνέσει καὶ γνώμῃ δοκούντων διαφέρειν
+    evidencia: entendimento (συνέσει) é objeto da reputação (δοκούντων), os homens parecem distinguir-se por ele
+    chain: synesis -> ASSOCIA_SE_A -> dokeo
+END ITEM

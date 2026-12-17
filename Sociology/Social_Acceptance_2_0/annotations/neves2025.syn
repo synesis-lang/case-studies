@@ -1,0 +1,53 @@
+SOURCE @neves2025
+    description: The study explains the determinants of citizen participation in local energy communities by testing how technological factors as stimuli shape social outcomes in an S-O-R research model.
+    epistemic_model: Stimulus-organism-response (S-O-R) framework
+    method: Mixed-methods design
+    technology: Local energy communities
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Citizens
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @neves2025
+    text: Instead, it is strongly dependent on citizen participation.
+    zone: Background
+    chain: participation -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "strongly dependent on citizen participation"; reading: dependency wording makes participation the prerequisite; insight: community success hinges on citizen participation, not only on technology acquisition.
+    observation: The referent of 'it' is the success of local energy communities; mapped to the existing concept deployment.
+END ITEM
+
+ITEM @neves2025
+    text: Our results highlight the strong impact of sustainable technologies and gamification in citizens' attitudes.
+    zone: Result
+    chain: technology_performance -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: setting: sustainable technologies as stimulus
+    note: evidence: "strong impact of sustainable technologies and gamification in citizens' attitudes"; reading: asserted finding of an effect; direction assumed positive from 'strong impact'; insight: technological stimuli shape citizens' attitudes, the organism stage of the S-O-R model.
+    chain: social_engagement -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: setting: gamification as stimulus
+    note: evidence: "gamification in citizens' attitudes"; reading: parallel effect of gamification on attitudes; insight: gamification, a design feature, can shape citizens' attitudes toward energy communities.
+    observation: Gamification is mapped to social_engagement as the nearest existing concept; sustainable technologies to technology_performance.
+END ITEM
+
+ITEM @neves2025
+    text: Moreover, the research model reveals a strong influence of empowerment and pro-environmental behaviour in the citizen intention to participate in local energy communities.
+    zone: Result
+    chain: energy_citizenship -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "strong influence of empowerment"; reading: empowerment is mapped to energy_citizenship; direction assumed positive from 'strong influence'; insight: empowered citizens are more inclined to participate.
+    chain: behavioural_change -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "pro-environmental behaviour in the citizen intention to participate"; reading: parallel effect on participation intention; insight: pro-environmental behaviour fosters intention to take part in energy communities.
+END ITEM

@@ -1,0 +1,33 @@
+SOURCE @musango2024
+    description: The study explores the state and forms of technology assessment and proposes an action-oriented energy technology assessment framework for just clean energy transitions in Africa.
+    epistemic_model: Technology assessment; Sustainability transitions
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Africa
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @musango2024
+    text: There is recognition that technology assessment plays a critical role in the choice of specific pathways to just clean energy transitions.
+    zone: Background
+    chain: technology_assessment -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "technology assessment plays a critical role in the choice of specific pathways"; reading: role in pathway choice is influence without stated direction; insight: technology assessment is seen as shaping which transition pathways are chosen.
+    observation: Concept technology_assessment is new, as no existing concept covers it.
+END ITEM
+
+ITEM @musango2024
+    text: This, in part, is due to the absence of Africa context tailored technology assessment frameworks.
+    zone: Gap
+    chain: policy_framework -> ENABLES -> technology_assessment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "absence of Africa context tailored technology assessment frameworks"; reading: framework absence is stated as a cause of poor institutionalisation; insight: missing context-specific frameworks hinder technology assessment practice.
+    observation: Policy_framework stands for technology assessment frameworks; the referent is the preceding sentence on poor understanding and institutionalisation of technology assessment.
+END ITEM

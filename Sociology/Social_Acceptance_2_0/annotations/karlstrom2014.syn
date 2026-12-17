@@ -1,0 +1,41 @@
+SOURCE @karlstrom2014
+    description: The study examines how Norwegian citizens view renewable energy technologies, focusing on the influence of party political preference on attitudes toward energy technologies.
+    epistemic_model: Political sociology; Environmental psychology
+    method: Survey
+    technology: Hydroelectric dams; Onshore wind; Offshore wind; Bioenergy plants; Gas plants with carbon capture and storage; Gas plants without carbon capture and storage
+    location_type: Mixed
+    geographic_context: Norway
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @karlstrom2014
+    text: This presupposes public support for new technologies, which means the public must deal with challenges in terms of placement, area requirements, ecological degradation and price developments.
+    zone: Background
+    chain: public_support -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "presupposes public support for new technologies"; reading: presupposition wording marks public support as a prerequisite, so ENABLES; insight: public support is framed as a precondition for the renewable transition, not a by-product.
+    observation: The transition to a sustainable society, named in the preceding sentence, is coded as energy_transition.
+END ITEM
+
+ITEM @karlstrom2014
+    text: Our main focus is on the influence of party political preference on views of renewable energy.
+    zone: Aim
+    chain: political_partisanship -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influence of party political preference on views of renewable energy"; reading: the aim examines the effect without stating its direction; insight: party political preference is the central explanatory factor examined for attitudes to renewables.
+END ITEM
+
+ITEM @karlstrom2014
+    text: We find that the sometimes lukewarm enthusiasm for renewable energy technologies cannot be fully explained by existing theories and that political party preference has a larger impact on energy technology attitudes than previously believed.
+    zone: Result
+    chain: political_partisanship -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "political party preference has a larger impact on energy technology attitudes than previously believed"; reading: the finding asserts a larger impact without giving a direction; insight: partisanship matters more for technology attitudes than earlier research assumed, and existing theories leave part of the lukewarm enthusiasm unexplained.
+END ITEM

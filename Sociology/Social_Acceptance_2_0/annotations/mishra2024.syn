@@ -1,0 +1,31 @@
+SOURCE @mishra2024
+    description: Systematic review and bibliometric synthesis of research on consumer acceptance and adoption intention of renewable energy technologies (RETs).
+    epistemic_model: Technology acceptance research; Consumer behaviour
+    method: Systematic review; Literature review; Bibliometric analysis
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Consumers
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @mishra2024
+    text: The findings suggest that it is crucial to comprehend these factors since users' opinions significantly affect the acceptance and use of renewable technologies.
+    zone: Conclusion
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "users' opinions significantly affect the acceptance and use"; reading: opinions mapped to attitude, INFLUENCES with unspecified direction; insight: user opinions are a central driver of renewable technology acceptance, so understanding them is essential.
+END ITEM
+
+ITEM @mishra2024
+    text: The study further endorses that technology like digitalization can promote the acceptability of renewable energy sources and, inadvertently, assist managers and policymakers in managing business models and making better decisions for sustainable investments.
+    zone: Conclusion
+    chain: technological_advancement -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: digitalization
+    note: evidence: "digitalization can promote the acceptability of renewable energy sources"; reading: modal 'can' signals a proposed possibility, positive effect; insight: digital technology is framed as a possible lever for increasing acceptance of renewables.
+END ITEM

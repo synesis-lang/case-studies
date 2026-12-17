@@ -1,0 +1,43 @@
+SOURCE @bade2024
+    description: Review of Green Hydrogen research in the United States, examining economic viability, social acceptance, and policies and regulations as three crucial research areas.
+    epistemic_model: Energy policy; Techno-economic analysis; Socio-technical transitions
+    method: Literature review
+    technology: Green hydrogen
+    location_type: Not_specified
+    geographic_context: United States
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bade2024
+    text: The literature shows that the relationship between economics, social sciences, and policies and regulations are intrinsic.
+    zone: Result
+    chain: economic_viability -> RELATES-TO -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "relationship between economics, social sciences, and policies and regulations are intrinsic"; reading: explicit association without direction; insight: economic, social and regulatory dimensions of hydrogen are interdependent and cannot be treated separately.
+    observation: Economics is coded as economic_viability, matching the review's research areas.
+END ITEM
+
+ITEM @bade2024
+    text: The success of GH in the US will require massive investments, public and private collaboration, research on social sciences, and regulatory support.
+    zone: Conclusion
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will require massive investments"; reading: a prerequisite stated as requirement for future success; insight: hydrogen rollout depends on large capital commitments.
+    chain: public_private_cooperation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public and private collaboration"; reading: prerequisite for success; insight: cooperation across sectors is seen as necessary for rollout.
+    chain: regulatory_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "and regulatory support"; reading: prerequisite for success; insight: regulatory backing is framed as necessary for hydrogen deployment.
+    observation: Success of GH is coded as deployment.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @haslett2018
+    description: Explores the potential impacts of the SeaGen underwater tidal turbine in Strangford Lough as points of concern and argumentation in decision-making, using stakeholder perceptions.
+    epistemic_model: Social-ecological systems; Environmental impact assessment
+    method: Case study; Interviews; Content analysis
+    technology: Underwater tidal turbine
+    location_type: Offshore
+    geographic_context: Strangford Lough
+    stakeholders: Experts; Policymakers; Developers; Civil society organisations
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @haslett2018
+    text: Technological advances in these directions have not been matched by a clear understanding of the environmental impacts of the new devices, with most existing research concentrated on the impacts of offshore wind farms.
+    zone: Gap
+    chain: technological_advancement -> RELATES-TO -> environmental_impact
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "have not been matched by a clear understanding of the environmental impacts"; reading: technological progress is not matched by knowledge of impacts; insight: technology development outpaces understanding of its environmental consequences.
+END ITEM
+
+ITEM @haslett2018
+    text: The overall consensus of views was refined and evolved under an adaptive management approach over the 10 years of the discussions and decision-making processes.
+    zone: Result
+    chain: monitoring_optimization -> INFLUENCES -> stakeholder_perspective
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "refined and evolved under an adaptive management approach"; reading: adaptive management shaped how stakeholder consensus evolved; insight: stakeholder views change over time within adaptive decision-making.
+    observation: Adaptive management is mapped to the closest existing concept, monitoring_optimization.
+END ITEM

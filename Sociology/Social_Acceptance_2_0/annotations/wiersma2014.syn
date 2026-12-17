@@ -1,0 +1,33 @@
+SOURCE @wiersma2014
+    description: Literature review of social science studies on public engagement with and determinants of public acceptance of offshore renewable energy (offshore wind, tidal and wave), comparing it with onshore energy infrastructure.
+    epistemic_model: Social acceptance of renewable energy; Environmental social science
+    method: Literature review
+    technology: Offshore wind; Tidal energy; Wave energy
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @wiersma2014
+    text: These include the generally lower levels of public knowledge about the technologies, a changing role for visual impacts, a fundamentally different, marine, spatial context, and different sets of stakeholders in different decision-making arenas.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: offshore renewable energy compared with onshore
+    note: evidence: "a changing role for visual impacts"; reading: the review identifies the role of visual impacts as different offshore, with no direction given; insight: offshore acceptance cannot simply inherit onshore findings on visual impact, since its role shifts.
+    observation: The sentence lists differences between offshore and onshore public engagement; the acceptance link is implied by the preceding sentence's framing of public acceptance determinants.
+END ITEM
+
+ITEM @wiersma2014
+    text: There is a need to explore as yet unasked and unanswered questions-going beyond `established' variables identified in the onshore wind-based `beyond NIMBY' literature-especially regarding the role of the marine location of these technologies, and the cross-technology and cross-disciplinary applicability of findings.
+    zone: Gap
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: marine location
+    note: evidence: "the role of the marine location of these technologies"; reading: the role of marine location is an open research question, so the relation is unresolved; insight: location is an under-explored determinant of offshore acceptance beyond onshore-derived variables.
+    observation: Public acceptance is the implied outcome of the review's focus on determinants of public acceptance.
+END ITEM

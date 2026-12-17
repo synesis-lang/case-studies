@@ -1,0 +1,27 @@
+SOURCE @schumacher2019
+    description: The study examines public acceptance of a set of renewable energy technologies across the three sub-regions of the Upper Rhine region, testing hypotheses from the acceptance literature and exploring links with community energy and energy autonomy.
+    epistemic_model: Social acceptance of renewable energy; Energy social science
+    method: Survey; Regression analysis
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Upper Rhine region
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @schumacher2019
+    text: Our main findings are that public acceptance is, inter alia, highly dependent on the technology in question, the dimension of social acceptance (community versus socio-political dimension) and previous experiences with RE technologies.
+    zone: Result
+    chain: technology_choice -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "highly dependent on the technology in question"; reading: dependence stated without direction, so INFLUENCES Unspecified; insight: acceptance varies by technology rather than being uniform across renewable energy.
+    chain: knowledge -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "previous experiences with RE technologies"; reading: experience is mapped to the existing concept knowledge, direction not given; insight: prior experience with technologies shapes acceptance.
+    observation: Previous experience is coded as knowledge, the closest existing concept.
+END ITEM

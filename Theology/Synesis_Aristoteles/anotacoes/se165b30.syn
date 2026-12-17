@@ -1,0 +1,38 @@
+SOURCE @se165b30
+END SOURCE
+
+ITEM @se165b30
+    bekker: 165b33
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: For to 'learn' is ambiguous; it signifies both 'to understand' by the use of knowledge, and also 'to acquire knowledge'
+    trecho_gr: τὸ γὰρ μανθάνειν ὁμώνυμον, τό τε ξυνιέναι χρώμενον τῇ ἐπιστήμῃ καὶ τὸ λαμβάνειν ἐπιστήμην
+    evidencia: entender (ξυνιέναι) e aprender (μανθάνειν) são os dois sentidos do termo ambíguo aprender (τὸ γὰρ μανθάνειν ὁμώνυμον), coordenados por τό τε... καὶ τό
+    chain: syniemi -> ASSOCIA_SE_A -> manthano
+END ITEM
+
+ITEM @se165b30
+    bekker: 165b33
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: it signifies both 'to understand' by the use of knowledge, and also 'to acquire knowledge'
+    trecho_gr: τό τε ξυνιέναι χρώμενον τῇ ἐπιστήμῃ καὶ τὸ λαμβάνειν ἐπιστήμην
+    evidencia: entender (ξυνιέναι) ocorre pelo uso do conhecimento (χρώμενον τῇ ἐπιστήμῃ), particípio com dativo instrumental
+    chain: episteme -> MEIO_DE -> syniemi
+END ITEM
+
+ITEM @se165b30
+    bekker: 165b33
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: it signifies both 'to understand' by the use of knowledge, and also 'to acquire knowledge'
+    trecho_gr: τό τε ξυνιέναι χρώμενον τῇ ἐπιστήμῃ καὶ τὸ λαμβάνειν ἐπιστήμην
+    evidencia: entender (ξυνιέναι) e adquirir conhecimento (λαμβάνειν ἐπιστήμην) são os dois sentidos distintos do termo ambíguo aprender, em antítese por τό τε... καὶ τό
+    chain: syniemi -> OPOE_SE_A -> lambano
+END ITEM

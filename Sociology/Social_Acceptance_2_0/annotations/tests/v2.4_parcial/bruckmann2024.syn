@@ -1,0 +1,109 @@
+SOURCE @bruckmann2024
+    description: The study experimentally examines the social acceptance, both socio-political and market acceptance, of citizen-financed solar PV projects among tenants, focusing on project design, framing and individual predispositions.
+    epistemic_model: Not specified
+    method: Survey experiment
+    technology: Citizen-financed solar PV
+    location_type: Not_specified
+    geographic_context: Switzerland
+    studied_population: Tenants
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bruckmann2024
+    text: Solar photovoltaics (PV) on rooftops and existing infrastructure is a cost-effective and widely accepted technology that plays a crucial role in the energy transition.
+    zone: Background
+END ITEM
+
+ITEM @bruckmann2024
+    text: However, individual installations of PV systems are limited to property owners, excluding most tenants.
+    zone: Gap
+END ITEM
+
+ITEM @bruckmann2024
+    text: This study focuses on amore inclusive type of PV, citizen- financed PV (CiFi PV) projects, and experimentally examines their social acceptance, distinguishing between socio-political and market acceptance.
+    zone: Aim
+END ITEM
+
+ITEM @bruckmann2024
+    text: We studied design and framing of CiFi PV to make them appealing to tenants, while also considering the moderating role of individual predispositions.
+    zone: Aim
+END ITEM
+
+ITEM @bruckmann2024
+    text: Empirically, we therefore relied on data from a survey experiment of 1674 tenants in Switzerland.
+    zone: Method
+END ITEM
+
+ITEM @bruckmann2024
+    text: The results show that projects with material reimbursement, a public or community provider, and proximity to local infrastructure are most likely to berated positively and chosen in a choice task.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: joint with: public or community provider, proximity to local infrastructure
+    note: evidence: "projects with material reimbursement, a public or community provider, and proximity to local infrastructure are most likely to be rated positively and chosen"; reading: design features of CiFi PV go with higher socio-political acceptance; positive direction stated.
+    chain: shared_infrastructure -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: joint with: material reimbursement, public or community provider
+    note: evidence: "proximity to local infrastructure are most likely to be rated positively and chosen"; reading: proximity to local infrastructure is a design feature that favours positive ratings and choice.
+    observation: Provider type (public or community) is a design feature not coded as a separate chain because no suitable preferred concept exists.
+END ITEM
+
+ITEM @bruckmann2024
+    text: Ideological predispositions are strongly correlated with these indicators of socio-political acceptance.
+    zone: Result
+    chain: values -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: socio-political acceptance indicators
+    note: evidence: "Ideological predispositions are strongly correlated with these indicators of socio-political acceptance"; reading: correlational wording, no direction stated.
+    observation: Ideological predispositions mapped to the concept values.
+END ITEM
+
+ITEM @bruckmann2024
+    text: Conversely, the analyses also reveal that project design cannot explain concrete investment intentions.
+    zone: Result
+    chain: design -> RELATES-TO -> investment
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: concrete investment intentions
+    note: evidence: "project design cannot explain concrete investment intentions"; reading: tested relation between project design and investment intentions finds no explanatory power, treated as non-supported rather than proven absence.
+END ITEM
+
+ITEM @bruckmann2024
+    text: However, targeted communication can enhance the willingness to invest in CiFi PV among those with lower propensities to invest.
+    zone: Result
+    chain: communication -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those with lower propensities to invest
+    note: evidence: "targeted communication can enhance the willingness to invest in CiFi PV among those with lower propensities to invest"; reading: communication raises investment willingness for the low-propensity subgroup.
+    observation: Investment willingness mapped to the concept investment.
+END ITEM
+
+ITEM @bruckmann2024
+    text: Most importantly, a promising way to promote individual tenants' investment in renewable energy is to communicate about CiFi PV while emphasizing the collective dimension of the energy transition.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> investment
+    status: Hypothetical
+    sign: Positive
+    condition: moderator: emphasis on the collective dimension of the energy transition
+    note: evidence: "a promising way to promote individual tenants' investment ... is to communicate about CiFi PV while emphasizing the collective dimension"; reading: practical recommendation expressing a promising approach, so the effect is proposed rather than established.
+END ITEM
+
+ITEM @bruckmann2024
+    text: This approach has the potential to increase investment intentions among politically right-leaning individuals, while it does not appear to significantly deter left-leaning and centrist individuals.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> investment
+    status: Hypothetical
+    sign: Positive
+    condition: subgroup: politically right-leaning individuals; moderator: collective framing
+    note: evidence: "has the potential to increase investment intentions among politically right-leaning individuals"; reading: potential effect of collective framing in this subgroup, hedged.
+    chain: communication -> INFLUENCES -> investment
+    status: Inconclusive
+    sign: Negative
+    condition: subgroup: left-leaning and centrist individuals; moderator: collective framing
+    note: evidence: "does not appear to significantly deter left-leaning and centrist individuals"; reading: no significant deterrent effect found, so inconclusive rather than a proven absence.
+END ITEM

@@ -1,0 +1,37 @@
+SOURCE @tsuji2021
+    description: Evaluates geological storage of low-purity CO2 captured by advanced membrane-based direct air capture in terms of environmental acceptability and economic viability.
+    epistemic_model: Techno-economic assessment; Geoscience of carbon storage
+    method: Molecular dynamics simulation; Modelling
+    technology: Direct air capture; Carbon capture and storage
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @tsuji2021
+    text: However, the cost of capturing high-purity CO2 typically used for geological storage (e.g., 98%) is high.
+    zone: Gap
+    chain: cost -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: capture of high-purity CO2
+    note: evidence: "the cost of capturing high-purity CO2 typically used for geological storage (e.g., 98%) is high"; reading: high cost treated as a barrier to CCS; insight: capture cost is a barrier that motivates lower-purity alternatives; mechanism: not stated.
+    observation: Deployment is implied by the CCS context; the excerpt names only the cost of capture.
+END ITEM
+
+ITEM @tsuji2021
+    text: The ubiquity of ambient air is important in reducing transport costs and ensuring social acceptance as the CO2 product can be both produced and stored at sites in remote areas, such as deserts and offshore platforms.
+    zone: Conclusion
+    chain: site_location -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: remote sites such as deserts and offshore platforms
+    note: evidence: "ensuring social acceptance as the CO2 product can be both produced and stored at sites in remote areas"; reading: asserted argument, not tested; insight: siting flexibility from ubiquitous air is expected to ease social acceptance.; mechanism: production and storage in remote areas.
+    chain: site_location -> INFLUENCES -> cost
+    status: Hypothetical
+    sign: Negative
+    condition: setting: remote sites such as deserts and offshore platforms
+    note: evidence: "important in reducing transport costs"; reading: ubiquity of air allows co-location, reducing transport cost; insight: siting flexibility lowers costs as well as supporting acceptance.
+END ITEM

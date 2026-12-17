@@ -1,0 +1,76 @@
+SOURCE @ali2024
+    description: This systematic review assesses the key criteria for identifying suitable sites for co-locating offshore wind farms and floating solar photovoltaic farms.
+    epistemic_model: Not specified
+    method: Systematic review
+    technology: Offshore wind farms; Floating solar PV
+    location_type: Offshore
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @ali2024
+    text: Offshore wind farms (OWF) and floating solar photovoltaic farms (FPV) are becoming crucial parts of global renewable energy plans.
+    zone: Background
+END ITEM
+
+ITEM @ali2024
+    text: Combining OWF and FPV offers a promising approach to improving energy generation efficiency and cutting costs through shared infrastructure and operational synergies.
+    zone: Background
+    chain: shared_infrastructure -> INFLUENCES -> cost
+    status: Hypothetical
+    sign: Negative
+    condition: setting: combined offshore wind and floating solar co-location
+    note: evidence: "cutting costs through shared infrastructure and operational synergies"; reading: co-location is presented as a promising approach, not a tested result; mechanism: shared infrastructure and operational synergies.
+END ITEM
+
+ITEM @ali2024
+    text: This systematic review assesses key criteria for identifying suitable co-location sites; focusing on environmental regulations, resource availability, economic viability, social acceptance, and technological readiness.
+    zone: Aim
+END ITEM
+
+ITEM @ali2024
+    text: The study highlights that environmental protection laws and legal limitations are the primary factors affecting site feasibility, in addition to factors such as distance from existing infrastructure and economic considerations.
+    zone: Result
+    chain: environmental_regulation -> INFLUENCES -> site_feasibility
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: legal_limitation, distance_from_infrastructure, economic_consideration
+    note: evidence: "environmental protection laws and legal limitations are the primary factors affecting site feasibility"; reading: regulation is reported as a primary factor affecting feasibility, with no direction stated.
+    chain: distance_from_infrastructure -> INFLUENCES -> site_feasibility
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: environmental_regulation, legal_limitation, economic_consideration
+    note: evidence: "in addition to factors such as distance from existing infrastructure"; reading: secondary factor affecting feasibility, no direction stated.
+END ITEM
+
+ITEM @ali2024
+    text: Despite potential benefits, the existing challenges are the early stage of FPV technology and its low resilience in offshore environments.
+    zone: Gap
+    chain: technological_immaturity -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: floating solar PV in offshore environments
+    note: evidence: "the early stage of FPV technology and its low resilience in offshore environments"; reading: immaturity and low resilience are named as challenges limiting co-location; mechanism: not stated.
+END ITEM
+
+ITEM @ali2024
+    text: The findings underline the potential of co-located OWF-FPV projects to reduce the costs associated with offshore renewables, particularly in densely populated coastal areas with limited land availability.
+    zone: Conclusion
+    chain: co_location -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: densely populated coastal areas with limited land availability
+    note: evidence: "potential of co-located OWF-FPV projects to reduce the costs"; reading: findings are said to underline a potential cost reduction, so the claim is hedged as potential.
+END ITEM
+
+ITEM @ali2024
+    text: Strategic resource allocation and policy support are essential for overcoming these obstacles and promoting the development of sustainable offshore energy solutions.
+    zone: Conclusion
+    chain: policy_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: strategic_resource_allocation
+    note: evidence: "policy support are essential for overcoming these obstacles and promoting the development"; reading: stated as a prerequisite, a prescriptive claim; mechanism: not stated.
+END ITEM

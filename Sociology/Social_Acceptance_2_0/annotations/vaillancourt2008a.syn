@@ -1,0 +1,37 @@
+SOURCE @vaillancourt2008a
+    description: The study analyzes the role of nuclear energy in long-term climate scenarios using the World-TIMES global bottom-up model.
+    epistemic_model: Energy systems modelling; Climate policy analysis
+    method: Modelling
+    technology: Nuclear energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: 2000-2100
+END SOURCE
+
+ITEM @vaillancourt2008a
+    text: Several analyses have shown that nuclear technologies may represent very attractive options for greenhouse gas (GHG) emission reductions, especially in countries with high growth projections for energy demand.
+    zone: Background
+    chain: technology_choice -> INFLUENCES -> emissions
+    status: Affirmed
+    sign: Negative
+    condition: setting: countries with high growth projections for energy demand
+    note: evidence: "nuclear technologies may represent very attractive options for greenhouse gas (GHG) emission reductions"; reading: prior analyses claim nuclear lowers emissions, hedged with may; insight: nuclear is framed as a climate mitigation option, strongest where energy demand grows.
+    observation: Nuclear technologies are mapped to technology_choice because no nuclear concept exists in the project vocabulary.
+END ITEM
+
+ITEM @vaillancourt2008a
+    text: Other renewable technologies might play a more important role but need further cost reductions or new regulations to penetrate the market in substantial proportions.
+    zone: Result
+    chain: cost -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: other renewable technologies
+    note: evidence: "need further cost reductions"; reading: cost reduction stated as a prerequisite for market penetration, speculative; insight: renewables' market uptake depends on cost reductions.
+    chain: regulation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: other renewable technologies
+    note: evidence: "or new regulations"; reading: regulation is an alternative prerequisite for penetration; insight: regulatory change can substitute for cost reductions in enabling renewables.
+END ITEM

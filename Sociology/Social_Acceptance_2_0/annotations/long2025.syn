@@ -1,0 +1,42 @@
+SOURCE @long2025
+    description: The study asks how energy citizenship can be stimulated by Bourdieu's forms of capital to promote the use and acceptance of renewable energy.
+    epistemic_model: Bourdieu's theory of capital; Energy citizenship
+    method: Content analysis; Interviews
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @long2025
+    text: Understanding how various forms of capital relate to different manifestations of energy citizenship can shed light on factors that obstruct the transition to renewable energy.
+    zone: Background
+    chain: capital -> RELATES-TO -> energy_citizenship
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how various forms of capital relate to different manifestations of energy citizenship"; reading: association stated without direction, framed as a prospective benefit; insight: capital-citizenship links are presented as key to understanding transition obstacles.
+    observation: Concepts capital and energy_citizenship are new, not in the existing list.
+END ITEM
+
+ITEM @long2025
+    text: Therefore, to mitigate these obstacles, we ask how energy citizenship can be stimulated by the forms of capital, which are introduced by Pierre Bourdieu to promote the use and acceptance of renewable energy.
+    zone: Aim
+    chain: capital -> INFLUENCES -> energy_citizenship
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "how energy citizenship can be stimulated by the forms of capital"; reading: research question about stimulation, so an investigated positive influence; insight: capital is treated as a possible lever for citizenship behaviour.
+END ITEM
+
+ITEM @long2025
+    text: We examine how people's economic, cultural, and social capital may encourage them to move from more passive participation in energy systems to more active forms.
+    zone: Aim
+    chain: capital -> INFLUENCES -> participation
+    status: Investigated
+    sign: Positive
+    condition: subgroup: economic, cultural and social capital; moving from passive to active participation
+    note: evidence: "may encourage them to move from more passive participation"; reading: examined encouragement effect, not yet a finding; insight: capital may shift people from passive to active engagement.
+END ITEM

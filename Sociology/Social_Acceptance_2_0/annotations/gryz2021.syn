@@ -1,0 +1,22 @@
+SOURCE @gryz2021
+    description: The study investigates environmental and energy awareness, knowledge of renewable energy sources, and opinions of young Poles on their use at home and at work, within the EU's low-carbon transition.
+    epistemic_model: Energy transition studies; Environmental sociology
+    method: Literature review; Survey; Interviews
+    technology: Renewable energy sources
+    location_type: Not_specified
+    geographic_context: Poland
+    stakeholders: Students; Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @gryz2021
+    text: The Union strives to accelerate the transition process to a regenerative growth model using technologies for obtaining and distributing energy for individual and collective needs;
+    zone: Background
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "accelerate the transition process to a regenerative growth model using technologies"; reading: technologies presented as the means enabling the transition, stated as an assumption of the article; insight: the transition is framed as technology-dependent, treated as a premise rather than a tested claim.
+    observation: Listed as one of the article's cognitive assumptions (theses), so status is Hypothetical.
+END ITEM

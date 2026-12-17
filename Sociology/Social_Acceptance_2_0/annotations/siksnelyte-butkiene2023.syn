@@ -1,0 +1,33 @@
+SOURCE @siksnelyte-butkiene2023
+    description: Systematic review of studies on energy-scape elements to build a framework for analysing and assessing the installation of new renewable energy technologies and infrastructure in urban and regional settings.
+    epistemic_model: Landscape studies; Energy transition studies
+    method: Systematic review
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @siksnelyte-butkiene2023
+    text: Although renewable energy devices generate clean energy, they also change landscape.
+    zone: Background
+    chain: deployment -> INFLUENCES -> landscape_value
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "they also change landscape"; reading: renewable devices are stated to alter landscape, direction of change unspecified; insight: clean energy generation comes with landscape trade-offs that bear on local acceptance.
+    observation: Landscape change is mapped to the existing concept landscape_value.
+END ITEM
+
+ITEM @siksnelyte-butkiene2023
+    text: The presented framework can be applied for all renewable energy technologies and infrastructure in both urban and rural areas and allows to attain a decision acceptable to the local community.
+    zone: Conclusion
+    chain: design_adaptation -> ENABLES -> community_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: urban and rural areas
+    note: evidence: "allows to attain a decision acceptable to the local community"; reading: the framework is claimed to make community-acceptable decisions possible, not tested; insight: assessment frameworks are positioned as a route to locally acceptable siting decisions.
+    observation: The framework is mapped to the generic concept design_adaptation.
+END ITEM

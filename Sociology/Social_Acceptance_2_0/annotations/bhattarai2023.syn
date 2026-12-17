@@ -1,0 +1,32 @@
+SOURCE @bhattarai2023
+    description: The study examines why donor-supported and subsidized solar and wind technologies have failed in Nepal over three decades and derives recommendations for donation and subsidy use in the renewable energy sector.
+    epistemic_model: Development studies; Energy policy
+    method: Literature review; Interviews
+    technology: Off-grid solar; Wind energy
+    location_type: Not_specified
+    geographic_context: Nepal
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bhattarai2023
+    text: Almost all past internationally funded and government-subsidized off-grid solar and wind energy projects failed upon discontinuation of funds.
+    zone: Result
+    chain: funding -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "failed upon discontinuation of funds"; reading: project continuation depended on continued funding, so funding is a prerequisite; insight: donor and subsidy support sustains projects only while it lasts, leaving no durable deployment.
+END ITEM
+
+ITEM @bhattarai2023
+    text: The suitability, convenient availability of other feasible alternatives and social acceptance decides the fate of technologies.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social acceptance decides the fate of technologies"; reading: authors' conclusion from their review and interviews, direction not specified; insight: acceptance is one of several co-determinants of whether a technology survives.
+    observation: Fate of technologies is read as their deployment outcome.
+END ITEM

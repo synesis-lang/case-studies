@@ -1,0 +1,32 @@
+SOURCE @roberts2021a
+    description: The study examines the psychological factors that influence corporate decision-makers in the offshore oil and gas industry when adopting new technology.
+    epistemic_model: Psychological Technology Adoption Framework; Organizational psychology
+    method: Interviews; Thematic analysis
+    technology: Not specified
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Corporate decision-makers; Innovation technology stakeholders
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @roberts2021a
+    text: This question underscores the critical interaction between people and the technology, highlighting the importance of understanding the underlying psychological factors that influence technology uptake.
+    zone: Background
+    chain: personal_and_social_factors -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "psychological factors that influence technology uptake"; reading: stated as established background with an unsigned influence; insight: technology uptake depends on human psychological factors, not on the technology alone.
+    observation: Psychological factors are mapped to the existing concept personal_and_social_factors.
+END ITEM
+
+ITEM @roberts2021a
+    text: Our thematic analysis of an interview study with 37 innovation technology stakeholders from this sector identified a set of six categories encompassing 15 psychological factors that influence the organizational decision-maker.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> technology_choice
+    status: Affirmed
+    sign: Unspecified
+    condition: population: organizational decision-makers
+    note: evidence: "15 psychological factors that influence the organizational decision-maker"; reading: the study's own finding, with no direction given; insight: decision-makers' technology choices are shaped by multiple psychological categories, from personality to organizational factors.
+END ITEM

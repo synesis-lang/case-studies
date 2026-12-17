@@ -1,0 +1,42 @@
+SOURCE @biresselioglu2022
+    description: The study assesses levels of awareness, mindset and action regarding smart energy initiatives across European countries in relation to demographic and socioeconomic variables.
+    epistemic_model: Energy social science; Consumer behaviour
+    method: Survey; Statistical analysis
+    technology: Smart energy systems
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Citizens
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @biresselioglu2022
+    text: Overall, women have higher levels of awareness, readiness for action, and action.
+    zone: Result
+    chain: gender -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: women
+    note: evidence: "women have higher levels of awareness"; reading: gender is associated with higher awareness; insight: gender differences shape engagement with smart energy initiatives.
+    chain: gender -> INFLUENCES -> action
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: women
+    note: evidence: "higher levels of ... action"; reading: women show higher action levels; insight: gender differences extend from awareness to behaviour.
+END ITEM
+
+ITEM @biresselioglu2022
+    text: For both Western and Eastern European countries, education level and income level are important factors for smart energy adoption, with education levels proving to be more significant for East European countries.
+    zone: Result
+    chain: education_training -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: more significant in East European countries
+    note: evidence: "education level ... important factors for smart energy adoption"; reading: importance asserted without direction; insight: education matters more in Eastern Europe.
+    chain: economic_incentive -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: income level
+    note: evidence: "income level ... important factors"; reading: income is treated as an important factor; insight: socioeconomic position shapes smart energy adoption.
+    observation: Income level is mapped to the closest existing concept, economic_incentive.
+END ITEM

@@ -1,0 +1,46 @@
+SOURCE @andreadou2019
+    description: The paper examines how blue energy plants can be successfully incorporated into existing Mediterranean cityscapes and landscapes, focusing mainly on Greece, within the MAESTRALE project.
+    epistemic_model: Social acceptance of renewable energy; Landscape and visual impact studies
+    method: Not specified
+    technology: Blue energy
+    location_type: Mixed
+    geographic_context: Greece
+    stakeholders: Citizens; Local authorities; Policymakers; Experts; Developers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @andreadou2019
+    text: Even if RES are highly acceptable by community members in a certain region, the construction of such a plant may rise conflicts.
+    zone: Background
+    chain: plant_construction -> INFLUENCES -> conflict
+    status: Hypothetical
+    sign: Positive
+    condition: setting: even where renewable energy sources are highly acceptable to community members
+    note: evidence: "the construction of such a plant may rise conflicts"; reading: hedged with 'may', so framed as a possibility; insight: general acceptance of renewables does not guarantee acceptance of a specific plant.
+END ITEM
+
+ITEM @andreadou2019
+    text: Citizens and local public authorities are usually skeptical about its consequences in local economies, environment, and cityscape.
+    zone: Background
+    chain: blue_energy_plant -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "usually skeptical about its consequences"; reading: skepticism is stated as an established pattern; insight: concern about local economic, environmental and cityscape consequences drives skepticism toward plants.
+    chain: blue_energy_plant -> CONTESTED-BY -> local_authorities
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "local public authorities are usually skeptical"; reading: authorities share the skepticism; insight: skepticism extends to institutional actors, not only residents.
+END ITEM
+
+ITEM @andreadou2019
+    text: Tourism, in other words, is one of the main pillars of the MED economy and it has to be as less affected as possible in the creation and operation of blue energy plants.
+    zone: Conclusion
+    chain: blue_energy_plant -> INFLUENCES -> tourism
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "has to be as less affected as possible"; reading: prescriptive requirement, so hypothetical; insight: protecting tourism is a precondition for acceptable blue energy deployment in the Mediterranean.
+END ITEM

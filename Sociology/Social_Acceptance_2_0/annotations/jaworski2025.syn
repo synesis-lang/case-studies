@@ -1,0 +1,47 @@
+SOURCE @jaworski2025
+    description: Investigates the dynamics and projected growth of renewable energy sources in West Pomerania, Poland, to 2033.
+    epistemic_model: Energy transitions; Regional sustainability
+    method: Time series analysis; Forecasting model
+    technology: Wind; Solar; Biomass; Biogas
+    location_type: Not_specified
+    geographic_context: West Pomerania
+    stakeholders: Not specified
+    scale: Meso
+    period: 2010-2023
+END SOURCE
+
+ITEM @jaworski2025
+    text: The results indicate significant anticipated increases in RES capacity, highlighting West Pomerania's potential to reduce its reliance on fossil fuels.
+    zone: Result
+    chain: deployment -> INFLUENCES -> fossil_based_economy
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "potential to reduce its reliance on fossil fuels"; reading: projected capacity growth is presented as reducing fossil reliance, hedged as potential; insight: projected renewable growth is framed as a route away from fossil dependence.
+    observation: RES capacity growth is represented as deployment.
+END ITEM
+
+ITEM @jaworski2025
+    text: This growth supports increased energy security and environmental sustainability.
+    zone: Conclusion
+    chain: deployment -> INFLUENCES -> energy_security
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "This growth supports increased energy security"; reading: asserted positive effect; insight: renewable growth is linked to security benefits at regional level.
+END ITEM
+
+ITEM @jaworski2025
+    text: These findings highlight the importance of sustained investment and policy support to scale renewable infrastructure while aligning regional initiatives with international sustainability goals.
+    zone: Conclusion
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of sustained investment and policy support to scale renewable infrastructure"; reading: prescriptive requirement, so hypothetical; insight: scaling renewables is presented as dependent on continued investment and policy backing.
+    chain: policy_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of sustained investment and policy support to scale renewable infrastructure"; reading: prescriptive requirement, so hypothetical; insight: scaling renewables is presented as dependent on continued investment and policy backing.
+END ITEM

@@ -1,0 +1,52 @@
+SOURCE @bouramdane2024
+    description: The study evaluates hydrogen production technologies in Morocco against technical, economic, environmental and social acceptance criteria using a multi-criteria decision-making approach.
+    epistemic_model: Not specified
+    method: Multi-criteria decision-making; Analytic hierarchy process
+    technology: Hydrogen production technologies; Autothermal reforming with carbon capture and storage; Solar PV; Concentrated solar power; Onshore wind-driven hydrogen; Offshore wind-driven hydrogen; Offshore floating PV; Hydrogen from marine energies; Hydrogen from hydro; Biomass gasification; Geothermal-driven hydrogen; Nuclear-driven hydrogen
+    location_type: Mixed
+    geographic_context: Morocco
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bouramdane2024
+    text: This research is driven by the imperative for a comprehensive evaluation of hydrogen production technologies in Morocco, in response to the country's commitment to the Paris Climate Agreement and the need for sustainable energy solutions.
+    zone: Aim
+END ITEM
+
+ITEM @bouramdane2024
+    text: Morocco possesses abundant renewable resources and relies on fossil fuel imports, making it essential to explore locally produced energy sources.
+    zone: Background
+END ITEM
+
+ITEM @bouramdane2024
+    text: The study addresses knowledge gaps by evaluating various hydrogen production technologies based on a range of criteria and sub-criteria specific to Morocco using the Multi-Criteria Decision-Making Analytic Hierarchy Process (MCDM-AHP).
+    zone: Method
+END ITEM
+
+ITEM @bouramdane2024
+    text: Technology feasibility, economic viability, environmental impact, and social acceptance are identified as crucial criteria, with efficiency, greenhouse gas emissions, and community engagement being particularly critical.
+    zone: Result
+    observation: The excerpt identifies criteria as crucial for technology evaluation but does not state a directional relation between specific concepts, so no chain is coded.
+END ITEM
+
+ITEM @bouramdane2024
+    text: Stakeholder perspectives significantly influence technology performance and suitability, with the study underscoring the importance of renewable penetration scenarios, climate change adaptation, and regional suitability.
+    zone: Result
+    chain: stakeholders -> INFLUENCES -> viability
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Stakeholder perspectives significantly influence technology performance and suitability"; reading: asserted as a finding with no direction given; suitability mapped to viability.
+END ITEM
+
+ITEM @bouramdane2024
+    text: The practical implications of this research include guiding decision-makers, enhancing energy independence, aligning with climate goals, and promoting efficient resource allocation.
+    zone: Conclusion
+END ITEM
+
+ITEM @bouramdane2024
+    text: However, the study acknowledges limitations related to data accuracy, evolving technologies, and contextual factors.
+    zone: Gap
+END ITEM

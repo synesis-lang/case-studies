@@ -1,0 +1,42 @@
+SOURCE @petrova2016a
+    description: The study examines the factors that lead to community support and opposition to local wind energy installations, rejects NIMBY as an explanation, and proposes the VESPA framework for organizing community concerns.
+    epistemic_model: Environmental sociology; Social acceptance of renewable energy
+    method: Literature review; Survey
+    technology: Wind energy turbines
+    location_type: Onshore
+    geographic_context: Massachusetts
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @petrova2016a
+    text: Despite the prevailing national support for renewable energy development, the installation of wind energy turbines at the local level is often met with resistance.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> residents
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: local level installation of wind turbines
+    note: evidence: "installation of wind energy turbines at the local level is often met with resistance"; reading: resistance by local actors is stated as established context; insight: national support for renewables does not translate into local acceptance of turbine installations.
+    observation: The chain uses 'residents' as the opposing actor; the sentence refers to resistance at the local level without naming the actors.
+END ITEM
+
+ITEM @petrova2016a
+    text: Based on an in-depth literature review and surveys conducted in three Massachusetts towns, the author discards NIMBY as a valid explanation and proposes a novel framework (VESPA) for organizing community concerns into four categories visual/landscape, environmental, socioeconomic, and procedural.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "organizing community concerns into four categories visual/landscape, environmental, socioeconomic, and procedural"; reading: concerns are proposed as explaining support and opposition, with direction unstated; insight: local concerns, not NIMBY selfishness, structure community responses to wind projects.
+    chain: environmental_impact -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "organizing community concerns into four categories visual/landscape, environmental, socioeconomic, and procedural"; reading: concerns are proposed as explaining support and opposition, with direction unstated; insight: local concerns, not NIMBY selfishness, structure community responses to wind projects.
+    chain: procedural_justice -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "organizing community concerns into four categories visual/landscape, environmental, socioeconomic, and procedural"; reading: concerns are proposed as explaining support and opposition, with direction unstated; insight: local concerns, not NIMBY selfishness, structure community responses to wind projects.
+END ITEM

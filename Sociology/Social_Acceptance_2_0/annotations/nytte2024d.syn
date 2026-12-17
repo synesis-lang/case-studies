@@ -1,0 +1,56 @@
+SOURCE @nytte2024d
+    description: The study investigates whether Norwegians' attitudes towards existing offshore industries affect their acceptance, measured as willingness to pay, of new floating offshore wind.
+    epistemic_model: Environmental economics; Social acceptance of energy technologies
+    method: Discrete choice experiment; Survey
+    technology: Floating offshore wind
+    location_type: Offshore
+    geographic_context: Norway
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @nytte2024d
+    text: Inaugurating offshore wind projects will intensify the use of ocean space, heightening competition for resources that could exacerbate conflicts with traditional offshore industries.
+    zone: Background
+    chain: deployment -> INFLUENCES -> conflict
+    status: Hypothetical
+    sign: Positive
+    condition: setting: conflicts with traditional offshore industries
+    note: evidence: "could exacerbate conflicts with traditional offshore industries"; reading: predicted effect, hedged with could; insight: expansion of offshore wind is expected to raise resource competition and conflict with incumbent ocean users.
+END ITEM
+
+ITEM @nytte2024d
+    text: Explicitly, we investigate whether Norwegians' attitudes towards existing offshore industries affect their acceptance of this new technology.
+    zone: Aim
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "investigate whether Norwegians' attitudes towards existing offshore industries affect their acceptance"; reading: research question without answer; insight: acceptance of new offshore wind may depend on attitudes towards incumbent ocean industries.
+END ITEM
+
+ITEM @nytte2024d
+    text: The analyses reveal that Norwegians' attitudes towards expanding oil and gas extraction, and aquaculture as well as their sociodemographic characteristics are robust indicators for their acceptance of floating offshore wind.
+    zone: Result
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: attitudes towards oil and gas extraction and aquaculture
+    note: evidence: "robust indicators for their acceptance"; reading: predictive wording, so direction unspecified; insight: attitudes to other ocean industries predict acceptance of floating wind.
+    chain: personal_and_social_factors -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: sociodemographic characteristics
+    note: evidence: "sociodemographic characteristics are robust indicators"; reading: predictive association; insight: acceptance varies with sociodemographic profile.
+END ITEM
+
+ITEM @nytte2024d
+    text: Additionally, positive attitudes towards colocating ocean aquaculture and shipping with floating offshore wind increase acceptance for the latter.
+    zone: Result
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: positive attitudes towards colocating aquaculture and shipping with wind
+    note: evidence: "increase acceptance for the latter"; reading: direct positive effect; insight: favourable views of co-location raise acceptance of floating wind.
+END ITEM

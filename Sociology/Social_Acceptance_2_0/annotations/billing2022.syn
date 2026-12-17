@@ -1,0 +1,32 @@
+SOURCE @billing2022
+    description: The study examines the local context for Social Licence to Operate for Multifunctional Offshore Installations combining fish farming with marine renewable energy at two potential deployment sites.
+    epistemic_model: Social Licence to Operate theory; Action Situations theory
+    method: Survey; Workshop
+    technology: Multifunctional offshore installations combining fish farming with marine renewable energy (wind and waves)
+    location_type: Offshore
+    geographic_context: Reggio Calabria; Islay
+    stakeholders: Residents
+    scale: Macro
+    period: 2019
+END SOURCE
+
+ITEM @billing2022
+    text: The majority distrusted regulators to control environmental impacts of the technology.
+    zone: Result
+    chain: environmental_impact -> CONTESTED-BY -> local_authorities
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "distrusted regulators to control environmental impacts"; reading: weak fit, distrust of regulators coded as contested control of impacts; insight: low trust in regulators may undermine social licence for offshore multi-use installations.
+    observation: Regulators are mapped to local_authorities as the closest existing concept.
+END ITEM
+
+ITEM @billing2022
+    text: We interpreted the findings in a conceptual framework that combines theory for SLO with theory for Action Situations, hypothesising that a community's diffuse and perhaps heterogenous opinions might `crystalise' around an issue during an Action Situation.
+    zone: Aim
+    chain: action -> INFLUENCES -> attitude
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "opinions might `crystalise' around an issue during an Action Situation"; reading: hypothesised effect of an Action Situation on community opinion formation; insight: community opinions may be diffuse until a concrete deployment event focuses them.
+END ITEM

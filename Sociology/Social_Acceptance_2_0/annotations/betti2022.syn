@@ -1,0 +1,48 @@
+SOURCE @betti2022
+    description: Describes the BLUE DEAL project survey of citizens' perceptions and attitudes toward blue (marine renewable) energy in the Mediterranean area to support deployment and policymaking.
+    epistemic_model: Social acceptance of renewable energy; Participatory governance
+    method: Survey
+    technology: Blue energy; Marine renewable energies
+    location_type: Offshore
+    geographic_context: Mediterranean area
+    stakeholders: Citizens
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @betti2022
+    text: Marine renewable energies are still under-deployed in the Mediterranean area for many reasons, including legislative constraints, lower energy availability, and technological readiness.
+    zone: Background
+    chain: regulatory_framework -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "under-deployed in the Mediterranean area for many reasons, including legislative constraints"; reading: legislative constraints are stated as a limiter of deployment; insight: regulation is framed as a barrier to marine renewable deployment, alongside technical factors.
+    chain: technological_maturity -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technological readiness"; reading: lack of readiness is noted as a reason for under-deployment, so readiness is coded as a prerequisite; insight: technological immaturity is a precondition gap for deployment.
+END ITEM
+
+ITEM @betti2022
+    text: An appropriate participatory process including all actors (e.g., policymakers, firms, citizens, and researchers) is necessary for a correct path toward decarbonization.
+    zone: Background
+    chain: participation -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "is necessary for a correct path toward decarbonization"; reading: participation is stated as a necessary prerequisite; insight: inclusive participation is positioned as a precondition for a decarbonization pathway.
+    observation: Decarbonization is mapped to energy_transition.
+END ITEM
+
+ITEM @betti2022
+    text: The results showed that although blue energy is still relatively unknown to the general public (only 42% of respondents were aware of these technologies), there was a general willingness (70%) to host one or more such installations in their areas.
+    zone: Result
+    chain: public_awareness -> INFLUENCES -> acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "although blue energy is still relatively unknown... there was a general willingness (70%)"; reading: low awareness coexists with willingness, so no clear link; insight: acceptance can be high despite limited awareness.
+    observation: Willingness to host installations is treated as acceptance.
+END ITEM

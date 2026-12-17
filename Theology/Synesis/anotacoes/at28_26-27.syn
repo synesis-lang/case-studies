@@ -1,0 +1,132 @@
+SOURCE @at28_26-27
+END SOURCE
+
+ITEM @at28_26-27
+    verso: At 28.26
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: Dê ouvido ouvireis, e não entendereis
+    trecho_gr: ακοη ακουσετε και ου μη συνητε
+    evidencia: entendereis (συνητε) e ouvireis (ακουσετε) estão em paralelo antitético, coordenados por και, sob a mesma estrutura de futuro com negação enfática (ου μη)
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo "entendereis"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.26
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: ouvireis, e não entendereis; e vendo vereis
+    trecho_gr: ακουσετε και ου μη συνητε και βλεποντες βλεψετε
+    evidencia: entendereis (συνητε) e vereis (βλεψετε) estão em paralelo antitético, coordenados por και, sob a mesma estrutura de futuro com negação enfática (ου μη)
+    chain: syniemi -> ASSOCIA_SE_A -> blepo
+    nota: a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo "entendereis"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.26
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: Dê ouvido ouvireis, e não entendereis [...] engrossado está deste povo o coração
+    trecho_gr: ακοη ακουσετε και ου μη συνητε [...] επαχυνθη γαρ η καρδια του λαου τουτου
+    evidencia: não entendereis (ου μη συνητε) é consequência do coração (καρδια) engrossado (επαχυνθη) do povo, introduzido por γαρ (porque) no v. 27
+    chain: syniemi -> IMPEDIDO_POR -> pachyno
+    nota: a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo "entendereis"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: de coração entendam
+    trecho_gr: τη καρδια συνωσιν
+    evidencia: entendam (συνωσιν) de coração (τη καρδια): dativo instrumental ou de esfera, indicando o coração como sede do entendimento
+    chain: syniemi -> RESIDE_EM -> kardia
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que dos olhos não vejam, nem dos ouvidos ouçam, nem de coração entendam
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: entendam (συνωσιν), ouçam (ακουσωσιν) e vejam (ιδωσιν) estão em série de ações coordenadas por και, sob a mesma oração final negativa (μηποτε)
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que dos olhos não vejam, nem dos ouvidos ouçam, nem de coração entendam
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: entendam (συνωσιν), vejam (ιδωσιν) e ouçam (ακουσωσιν) estão em série de ações coordenadas por και, sob a mesma oração final negativa (μηποτε)
+    chain: syniemi -> ASSOCIA_SE_A -> horao
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que dos olhos não vejam, nem dos ouvidos ouçam, nem de coração entendam, e se convertam
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν και επιστρεψωσιν
+    evidencia: entendam (συνωσιν) e se convertam (επιστρεψωσιν): sequência de ações dependentes ligadas por και, sob a oração final negativa (μηποτε); o entendimento é condição para a conversão
+    chain: syniemi -> RESULTA_EM -> epistrepho
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que dos olhos não vejam, nem dos ouvidos ouçam, nem de coração entendam, e se convertam, e eu assim os sare
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν και επιστρεψωσιν και ιασωμαι αυτους
+    evidencia: entendam (συνωσιν), se convertam (επιστρεψωσιν) e eu os sare (ιασωμαι): sequência de ações dependentes ligadas por και; o entendimento inicia a cadeia que resulta na cura divina
+    chain: syniemi -> RESULTA_EM -> iaomai
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que dos olhos não vejam, nem dos ouvidos ouçam, nem de coração entendam
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: entendam (συνωσιν) é impedido porque os olhos (οφθαλμους) toscanejaram (εκαμμυσαν): a ação de fechar os olhos bloqueia o entendimento, na oração final negativa (μηποτε)
+    chain: syniemi -> IMPEDIDO_POR -> kammyo
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM
+
+ITEM @at28_26-27
+    verso: At 28.27
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: Porque engrossado está deste povo o coração [...] nem de coração entendam
+    trecho_gr: επαχυνθη γαρ η καρδια του λαου τουτου [...] και τη καρδια συνωσιν
+    evidencia: entendam (συνωσιν) é impedido porque o coração (καρδια) está engrossado (επαχυνθη): γαρ (porque) introduz a causa do bloqueio do entendimento
+    chain: syniemi -> IMPEDIDO_POR -> pachyno
+    nota: a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente "entendam"
+END ITEM

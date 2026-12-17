@@ -1,0 +1,42 @@
+SOURCE @rinaldi2022
+    description: Compares flexibility options supporting renewable energy integration in Switzerland's electricity and residential heating supply using an open-source sector coupling energy system model.
+    epistemic_model: Energy systems analysis; Techno-economic modelling
+    method: Modelling
+    technology: Electricity storage; Heat pumps; Demand-side response; Electric boilers; Distribution grid expansion; Building retrofitting; Solar PV
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @rinaldi2022
+    text: Firstly, electric boilers have a larger flexibility potential than demand-side response with wet appliances since they reduce storage investments by more than 26% by 2050 (only 12% for demand-side response).
+    zone: Result
+    chain: electric_boilers -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Negative
+    condition: setting: storage investments by 2050
+    note: evidence: "they reduce storage investments by more than 26% by 2050"; reading: modelled result, asserted effect with a negative direction; insight: flexibility options differ in how much they displace storage investment.
+    observation: Concepts electric_boilers is new; modelling output, not acceptance.
+END ITEM
+
+ITEM @rinaldi2022
+    text: Secondly, 34% more electricity storage is needed if heat pumps replace all fossil -based heating and 80% to replace all heating systems entirely.
+    zone: Result
+    chain: heat_pumps -> INFLUENCES -> energy_storage
+    status: Affirmed
+    sign: Positive
+    condition: setting: heat pumps replacing fossil-based or all heating systems
+    note: evidence: "34% more electricity storage is needed if heat pumps replace all fossil -based heating"; reading: heat pump deployment increases storage need; insight: electrifying heating raises storage requirements, scaling with replacement extent.
+END ITEM
+
+ITEM @rinaldi2022
+    text: Finally, electricity storage capacity induced by heat pump deployment is highly dependent on the retrofitting rate.
+    zone: Result
+    chain: building_retrofitting -> INFLUENCES -> energy_storage
+    status: Affirmed
+    sign: Negative
+    condition: moderator: retrofitting rate; setting: heat pump deployment
+    note: evidence: "highly dependent on the retrofitting rate"; reading: higher retrofitting reduces storage induced by heat pumps, per the following sentence; insight: building efficiency measures can offset the storage burden of heating electrification.
+END ITEM

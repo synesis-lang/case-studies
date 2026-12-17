@@ -1,0 +1,28 @@
+SOURCE @2tm2_7
+END SOURCE
+
+ITEM @2tm2_7
+    verso: 2Tm 2.7
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: dê-te, pois, o Senhor entendimento em tudo
+    trecho_gr: δωη γαρ σοι ο κυριος συνεσιν εν πασιν
+    evidencia: o Senhor (κυριος) é o sujeito do verbo δωη (dê), que tem συνεσιν (entendimento) como objeto direto, com o alcance em tudo (εν πασιν); a conjunção γαρ (pois) liga a concessão ao imperativo anterior
+    chain: kyrios -> CONCEDE -> synesis
+    nota: a Almeida traduz δωη por 'dê-te', explicitando o beneficiário σοι (a ti) que o grego traz como dativo
+END ITEM
+
+ITEM @2tm2_7
+    verso: 2Tm 2.7
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: Considera o que digo; dê-te, pois, o Senhor entendimento
+    trecho_gr: νοει α λεγω δωη γαρ σοι ο κυριος συνεσιν
+    evidencia: considera (νοει) é seguido por γαρ (pois), que apresenta o entendimento (συνεσιν) dado pelo Senhor como fundamento do considerar
+    chain: noeo -> PROCEDE_DE -> synesis
+END ITEM
+

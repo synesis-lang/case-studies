@@ -1,0 +1,66 @@
+SOURCE @blecic2024
+    description: The study proposes an engagement method and planning tools to support policy-making for establishing Renewable Energy Communities in Italy, exemplified by an ongoing Solar Energy Community project in Cagliari.
+    epistemic_model: Not specified
+    method: Case study
+    technology: Renewable energy communities; Solar energy community
+    location_type: Not_specified
+    geographic_context: Cagliari
+    studied_population: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @blecic2024
+    text: In Italy, Energy Communities struggle to spread as they should, very few are active.
+    zone: Background
+END ITEM
+
+ITEM @blecic2024
+    text: Such communities can assume a central role in the development of sustainable energy systems because they are able to include and involve many people and have the potential to provide answers to problems of social and economic inequality and the energy crisis.
+    zone: Background
+    chain: energy_communities -> ENABLES -> sustainable_energy_systems
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "can assume a central role in the development of sustainable energy systems"; reading: energy communities presented as facilitating sustainable systems, facilitation not strict necessity; mechanism: they include and involve many people.
+END ITEM
+
+ITEM @blecic2024
+    text: A major problem identified is that traditional governance tools for establishing Renewable Energy Communities (RECs) often prioritize the technical aspect rather than encouraging active stakeholder involvement.
+    zone: Gap
+    chain: governance -> CONSTRAINS -> engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: traditional governance tools for establishing RECs
+    note: evidence: "prioritize the technical aspect rather than encouraging active stakeholder involvement"; reading: technical-oriented governance tools limit stakeholder involvement.
+END ITEM
+
+ITEM @blecic2024
+    text: The overall goal of this study is to improve the environmental impact of individuals and the community by proposing a method, engagement projects and activities, and operational planning tools to support policy-making processes to build conditions in which participation in the energy system can trigger virtuous behaviour, developing a certain amount of self-sufficiency in terms of management.
+    zone: Aim
+    chain: participation -> INFLUENCES -> environment
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "participation in the energy system can trigger virtuous behaviour"; reading: proposed, untested effect of participation on environmental impact of individuals and community.
+END ITEM
+
+ITEM @blecic2024
+    text: We will argue that this method of engagement influences the extent to which parties can or cannot engage in the whole framework of collective management of Energy Communities.
+    zone: Aim
+    chain: engagement -> INFLUENCES -> participation
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "influences the extent to which parties can or cannot engage"; reading: argued relation, direction of effect not specified.
+END ITEM
+
+ITEM @blecic2024
+    text: To exemplify this approach, we present an experience still in progress in establishing the first Solar Energy Community in the city of Cagliari, to demonstrate how the dynamics of inclusion and exclusion in renewable energy projects can help produce a spatial, social, cultural and economic context that can adapt to changing circumstances, capacity demands, technological innovations, demographic, economic and social trends.
+    zone: Method
+END ITEM
+
+ITEM @blecic2024
+    text: Such actions will be useful for the development of programmatic, participatory and democratic strategic planning in which the lines of development and management of an energy community are gathered.
+    zone: Conclusion
+END ITEM

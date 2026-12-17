@@ -1,0 +1,52 @@
+SOURCE @alkemade2024
+    description: Review of evidence on how fast growth of renewable energy technologies can trigger social tipping dynamics that may accelerate a system-wide energy transition, including effects on household energy demand.
+    epistemic_model: Socio-technical transitions; Social tipping dynamics
+    method: Literature review
+    technology: Wind power; Solar PV; Household batteries; Heat pumps
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @alkemade2024
+    text: The tipping dynamics in wind and solar power create potential for cascading effects to energy demand sectors, including household energy demand.
+    zone: Result
+    chain: tipping_dynamics -> INFLUENCES -> energy_demand
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "create potential for cascading effects to energy demand sectors"; reading: potential cascading effect, direction unspecified; insight: tipping in supply technologies may spill over into demand-side change.
+END ITEM
+
+ITEM @alkemade2024
+    text: Key enablers are strong regulations incentivising reductions in demand and setting minimum efficiency levels for buildings and appliances.
+    zone: Result
+    chain: regulation -> ENABLES -> demand_reduction
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Key enablers are strong regulations"; reading: regulations stated as key enablers; insight: strong regulation is needed for demand-side tipping to occur.
+END ITEM
+
+ITEM @alkemade2024
+    text: Moreover, these behavioural feedback loops require strong additional policy support to ``make them stick''.
+    zone: Result
+    chain: policy_support -> ENABLES -> behavioural_feedback
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "require strong additional policy support"; reading: requirement implies necessity; insight: behavioural spillovers are not self-sustaining without policy backing.
+END ITEM
+
+ITEM @alkemade2024
+    text: Ultimately, bridging the gap between these tipping dynamics and institutional reforms is crucial for unlocking the full potential of sustainable energy systems.
+    zone: Conclusion
+    chain: institutional_reform -> ENABLES -> tipping_dynamics
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for unlocking the full potential"; reading: prescriptive claim, so hypothetical; insight: tipping dynamics need institutional reform to realise their potential.
+    observation: Concept names reflect the sentence's tipping dynamics and institutional reforms as prerequisites for the full potential of sustainable energy systems.
+END ITEM

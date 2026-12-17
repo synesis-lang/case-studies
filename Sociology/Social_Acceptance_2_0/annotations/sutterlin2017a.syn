@@ -1,0 +1,42 @@
+SOURCE @sutterlin2017a
+    description: The study examines people's imagery of solar power and whether assessing public acceptance of renewables on a concrete level, by addressing drawbacks, yields a different and more reliable acceptance rating than abstract assessment.
+    epistemic_model: Environmental psychology; Social psychology of risk perception
+    method: Not specified
+    technology: Solar power
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @sutterlin2017a
+    text: Public acceptance and perception of renewable energy sources are key factors for successfully accomplishing an energy transition.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "key factors for successfully accomplishing an energy transition"; reading: key factor wording treated as prerequisite; insight: acceptance and perception are framed as necessary conditions for transition success.
+END ITEM
+
+ITEM @sutterlin2017a
+    text: Results showed that people do not think about drawbacks related to renewables when they consider it from a general, more abstract, perspective. However, when downsides are specifically addressed, people integrate these into their evaluation, thus diminishing acceptance.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: downsides specifically addressed (concrete level) rather than abstract level
+    note: evidence: "when downsides are specifically addressed, people integrate these into their evaluation, thus diminishing acceptance"; reading: explicit drawbacks lower acceptance; insight: abstract opinion polls may overestimate acceptance because drawbacks are not spontaneously considered.
+    observation: Drawbacks are coded as risk_perception, the closest existing concept.
+END ITEM
+
+ITEM @sutterlin2017a
+    text: Even the highly positive imagery of solar power is relativized and acceptance decreases.
+    zone: Result
+    chain: perception -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: after drawbacks are addressed
+    note: evidence: "positive imagery of solar power is relativized and acceptance decreases"; reading: positive imagery is weakened once drawbacks are raised, and acceptance falls; insight: positive imagery does not protect acceptance from concrete downsides.
+END ITEM

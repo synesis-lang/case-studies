@@ -1,0 +1,32 @@
+SOURCE @schmidt2017a
+    description: The study explores the quality of energy-related risk reporting in German print and TV media discourse on energy options and topics in the context of the Energiewende.
+    epistemic_model: Risk communication; Media studies
+    method: Content analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: 2013
+END SOURCE
+
+ITEM @schmidt2017a
+    text: Thereby, the public's assessment of energy-related issues may greatly rely on perceived risks.
+    zone: Background
+    chain: risk_perception -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "may greatly rely on perceived risks"; reading: hedged claim that public assessment depends on perceived risk, coded as INFLUENCES with unspecified sign; insight: public evaluation of energy issues is framed as dependent on risk perception rather than on technology alone.
+    observation: Public assessment of energy issues is mapped to public_acceptance as the closest existing concept.
+END ITEM
+
+ITEM @schmidt2017a
+    text: If this critique holds true, accurate public risk assessment is partly hampered because media coverage implies uncertainty rather than providing all information available.
+    zone: Background
+    chain: media_narrative -> CONSTRAINS -> risk_perception
+    status: Hypothetical
+    sign: Not_applicable
+    condition: if the critique of media risk reporting holds true
+    note: evidence: "accurate public risk assessment is partly hampered"; reading: conditional claim that media coverage limits accurate risk assessment; insight: media reporting that conveys uncertainty rather than full information could limit accurate public risk perception.
+END ITEM

@@ -1,0 +1,78 @@
+SOURCE @aghlimoghadam2023
+    description: The study examines the supply side of market acceptance of solar PV in Iran by investigating what drives solar businesses, which practical barriers they face, and what roles they play in solar PV development.
+    epistemic_model: Not specified
+    method: Interviews; Grounded Theory
+    technology: Solar PV
+    location_type: Not_specified
+    geographic_context: Iran
+    studied_population: Solar businesspeople
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aghlimoghadam2023
+    text: Market acceptance of renewable energy technologies involves both the demand and supply sides, though the main empirical literature has focused on the demand side under the titles like public, communities, users', market or even social acceptance.
+    zone: Gap
+    observation: Gap in the literature: the supply side of market acceptance is understudied relative to the demand side.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: In this study, I focus on solar businesses (niche actors) as the suppliers of solar PV services in Iran.
+    zone: Object
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: My main research questions are: (i) which factors drive solar businesses to establish and do business in the solar PV field despite the fossil-based economy and energy policies in Iran?
+    zone: Aim
+    chain: driver -> INFLUENCES -> solar_business_establishment
+    status: Investigated
+    sign: Unspecified
+    condition: setting: fossil-based economy and energy policies
+    note: evidence: "which factors drive solar businesses to establish and do business in the solar PV field"; reading: research question about drivers of business establishment, no answer proposed, so Investigated; direction of effect unspecified.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: (ii) what are the practical barriers to solar business in Iran?
+    zone: Aim
+    chain: barrier -> CONSTRAINS -> solar_business
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "what are the practical barriers to solar business in Iran"; reading: open research question about barriers, which limit solar business, so CONSTRAINS with status Investigated.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: and (iii) which roles do Iranian solar businesses play in bringing solar PV development forward?
+    zone: Aim
+    chain: solar_business -> INFLUENCES -> solar_pv_deployment
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "which roles do Iranian solar businesses play in bringing solar PV development forward"; reading: research question about businesses' contribution to development, no answer given, so Investigated with unspecified direction.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: I collected the data via 20 semi-structured interviews with solar businesspeople in diverse Provinces in Iran.
+    zone: Method
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: Taking an inductive approach (Grounded Theory) toward the data, my results lead to significant insights: the dominance of intrinsic behavioural drivers over the major extrinsic barriers among Iranian solar businesspeople, moreover to their key roles in educating people and driving the innovative deployment of solar PV.
+    zone: Result
+    chain: intrinsic_behavioural_driver -> INFLUENCES -> solar_business_establishment
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: solar businesspeople
+    note: evidence: "dominance of intrinsic behavioural drivers over the major extrinsic barriers"; reading: intrinsic drivers found to dominate over extrinsic barriers in sustaining solar business, positive driving effect.
+    chain: solar_business -> INFLUENCES -> solar_pv_deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "their key roles in educating people and driving the innovative deployment of solar PV"; reading: businesses are reported to drive innovative deployment of solar PV, positive influence.
+    observation: The dominance of intrinsic drivers over extrinsic barriers is a comparative result and is represented only through the driver relation.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: This research helps to inform first, policymakers about the existing potential among solar businesses, and second the solar businesses themselves about adopting better business strategies.
+    zone: Conclusion
+END ITEM

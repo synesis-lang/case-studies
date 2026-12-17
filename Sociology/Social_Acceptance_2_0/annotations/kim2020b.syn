@@ -1,0 +1,42 @@
+SOURCE @kim2020b
+    description: The study analyzes why people change opinion between opposing and supporting nuclear reactor construction, examining demographic factors and knowledge gained during deliberative polling in South Korea.
+    epistemic_model: Political psychology; Public opinion research
+    method: Deliberative polling; Regression analysis
+    technology: Nuclear power
+    location_type: Onshore
+    geographic_context: South Korea
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @kim2020b
+    text: We specifically examined why certain people change from the ``oppose'' to ``support'' and vice versa by considering the nonlinearity effects of the demographic factors and knowledge acquired during the deliberation.
+    zone: Aim
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "why certain people change from the ``oppose'' to ``support'' and vice versa"; reading: examines knowledge acquired during deliberation as a factor in opinion change; insight: opinion change is tied to knowledge gained in deliberation.
+END ITEM
+
+ITEM @kim2020b
+    text: In addition, we find that the role of learning depends on political ideology: knowledge gain intensified the political divides on the issue.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: political ideology
+    note: evidence: "knowledge gain intensified the political divides"; reading: the effect of learning depends on ideology; insight: knowledge gain amplifies rather than reduces ideological polarization.
+END ITEM
+
+ITEM @kim2020b
+    text: We also show that the significance of those demographic factors, especially political ideology, may come from the difference in risk perception and economic/stability assessment of the Shin-Kori nuclear power plants.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> political_partisanship
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "may come from the difference in risk perception"; reading: speculative explanation of ideology's significance, direction reversed to cause first; insight: ideological divides in opinion change may reflect differing risk perceptions.
+    observation: The excerpt is interpreted as risk perception differences underlying the significance of ideology.
+END ITEM

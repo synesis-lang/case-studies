@@ -1,0 +1,77 @@
+SOURCE @akerboom2021
+    description: The study reviews the status and possibilities of carbon capture and sequestration (CCS) in the Netherlands, covering technology, government support, investment risk and the conditions that enhance public acceptance.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Carbon capture and sequestration
+    location_type: Mixed
+    geographic_context: Netherlands
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @akerboom2021
+    text: In Netherlands, the option of CCS has been the subject of debate for a long time, as three unsuccessful projects - two onshore in Barendrecht and the Northern regions, and one offshore near the Port of Rotterdam - demonstrate.
+    zone: Background
+END ITEM
+
+ITEM @akerboom2021
+    text: In this article we review the status and possibilities of CCS in Netherlands based on an analysis of existing literature in the relevant disciplines.
+    zone: Aim
+END ITEM
+
+ITEM @akerboom2021
+    text: Technical, legal and policy uncertainties translates into factors inhibiting CCS investment and so the paper then presents a CCS investment project to illustrate how such risks affect the business case for CCS.
+    zone: Method
+    chain: technical_legal_policy_uncertainty -> CONSTRAINS -> ccs_investment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Technical, legal and policy uncertainties translates into factors inhibiting CCS investment"; reading: uncertainties are stated to inhibit investment, so a limiting relation.
+END ITEM
+
+ITEM @akerboom2021
+    text: Finally, bearing in mind that societal acceptance has proved to be a major barrier for CCS, both in Netherlands and elsewhere, the conditions that enhance public acceptance of CCS are examined.
+    zone: Aim
+    chain: societal_acceptance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "societal acceptance has proved to be a major barrier for CCS"; reading: the lack of acceptance is presented as a barrier to CCS deployment, a limiting relation.
+    observation: The abstract states acceptance is a barrier; the relation is coded as acceptance limiting deployment.
+END ITEM
+
+ITEM @akerboom2021
+    text: Our work shows that while CCS is technically a straightforward proposition, its deployment has historically been hindered by the lack of a sound business case and a compelling and stable socio-technical narrative.
+    zone: Result
+    chain: business_case -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "hindered by the lack of a sound business case"; reading: absence of a sound business case is said to hinder deployment, implying it is a prerequisite.
+    chain: socio_technical_narrative -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: business_case
+    note: evidence: "lack of ... a compelling and stable socio-technical narrative"; reading: lack of a stable narrative is said to hinder deployment, implying it is a prerequisite.
+END ITEM
+
+ITEM @akerboom2021
+    text: The introduction of new financial instruments, increased government support and an improvement in social engagement appear to have enhanced the prospects of CCS in Netherlands, but we feel it is premature to assume that this time everything is different.
+    zone: Conclusion
+    chain: financial_instruments -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: joint with: government_support, social_engagement
+    note: evidence: "appear to have enhanced the prospects of CCS"; reading: hedged ('appear to') interpretation of own findings, so Affirmed with hedge.
+    chain: government_support -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: joint with: financial_instruments, social_engagement
+    note: evidence: "increased government support ... appear to have enhanced the prospects"; reading: hedged positive effect on prospects.
+    chain: social_engagement -> INFLUENCES -> ccs_prospects
+    status: Affirmed
+    sign: Positive
+    condition: joint with: financial_instruments, government_support
+    note: evidence: "an improvement in social engagement appear to have enhanced the prospects"; reading: hedged positive effect on prospects.
+END ITEM

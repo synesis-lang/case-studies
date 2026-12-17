@@ -1,0 +1,61 @@
+SOURCE @bidwell2022
+    description: The study examines how distributive fairness and subnational regionalism shape coastal residents' support for offshore wind electricity being used in their own state and in other states.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Offshore wind energy
+    location_type: Offshore
+    geographic_context: Northeast United States
+    studied_population: Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2022
+    text: Distributive fairness influences public acceptance of renewable energy technologies.
+    zone: Background
+    chain: distributive_justice -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: renewable energy technologies
+    note: evidence: "Distributive fairness influences public acceptance of renewable energy technologies"; reading: asserted as established context with no direction given, so INFLUENCES with Unspecified sign.
+    observation: Distributive fairness is mapped to the existing concept distributive_justice.
+END ITEM
+
+ITEM @bidwell2022
+    text: Concerns about distributive fairness contribute to opposition to export of electricity and public preferences for electricity to be consumed near its production.
+    zone: Background
+    chain: distributive_justice -> INFLUENCES -> opposition
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: export of electricity
+    note: evidence: "Concerns about distributive fairness contribute to opposition to export of electricity"; reading: concerns about fairness are said to contribute to opposition, direction not specified.
+    observation: The second relation, to preferences for local consumption, is not coded because no suitable concept node exists.
+END ITEM
+
+ITEM @bidwell2022
+    text: Distributional issues are relevant to offshore wind energy development, where the coastal communities nearest to the developments may see none of the jobs, economic development, or profits associated with development, with undersea cables often delivering the electricity to faraway places.
+    zone: Background
+END ITEM
+
+ITEM @bidwell2022
+    text: In a survey of coastal residents in the northeast United States, we find differences in support for use of offshore wind energy in their own state.
+    zone: Result
+    observation: Reports differences in support without naming a factor that explains them, so no relation is coded.
+END ITEM
+
+ITEM @bidwell2022
+    text: Support for electricity use by other states, however, reveals the effects of subnational regionalism.
+    zone: Result
+    observation: Subnational regionalism has no corresponding concept node; the effect is not coded as a chain.
+END ITEM
+
+ITEM @bidwell2022
+    text: Residents of Rhode Island prefer the use of electricity produced off their shores by the state of Massachusetts over New York; residents of New Hampshire prefer for Maine to consume energy over Massachusetts.
+    zone: Result
+    observation: Describes regional preference patterns among states rather than a relation between concepts.
+END ITEM
+
+ITEM @bidwell2022
+    text: These findings portend conflicts over the transmission of electricity as offshore wind energy development expands in U.S. and has implications for all renewable energy transmission that crosses regional boundaries.
+    zone: Conclusion
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @henni2023
+    description: The study introduces a bottom-up modeling framework for central and decentral planning of an integrated energy system with high renewable shares, examining trade-offs between cost-optimal design and equitable spatial distribution of renewable generation and battery storage.
+    epistemic_model: Energy systems modelling; Energy justice
+    method: Modelling
+    technology: Renewable generation; Lithium-ion batteries; Redox flow batteries
+    location_type: Not_specified
+    geographic_context: Baden-Wuerttemberg
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @henni2023
+    text: Our results for the case of Baden-Wuerttemberg, a state in southern Germany, show that a central planning of renewable generation and storage capacity requirements results in lower levelized costs of electricity than a decentral design, as expected.
+    zone: Result
+    chain: policy -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: central planning compared with decentral design
+    note: evidence: "central planning of renewable generation and storage capacity requirements results in lower levelized costs of electricity"; reading: planning paradigm affects cost, with central planning lowering it; insight: centralised planning is cheaper, which creates tension with local equity and acceptance.; mechanism: none stated
+    observation: Planning paradigm is mapped to the existing concept policy.
+END ITEM
+
+ITEM @henni2023
+    text: However, pathways in between the two planning paradigms can lead to a more equitable inclusion of communities in the energy transition at reasonable cost increases, which might increase acceptance.
+    zone: Result
+    chain: social_equity -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: intermediate planning pathways between central and decentral design
+    note: evidence: "more equitable inclusion of communities in the energy transition at reasonable cost increases, which might increase acceptance"; reading: hedged with 'might', so a speculative link beyond what was modelled; insight: equitable spatial distribution may raise acceptance at modest cost, easing the cost-equity trade-off.
+END ITEM
+
+ITEM @henni2023
+    text: The results of this study are of significance for policy-makers and local stakeholders, as they must address the conflicts that arise on a local level when expansion targets are planned centrally.
+    zone: Conclusion
+    chain: top_down_decision_making -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: setting: local level, expansion targets planned centrally
+    note: evidence: "conflicts that arise on a local level when expansion targets are planned centrally"; reading: stated as an established premise that central planning generates local conflicts; insight: centralised target-setting produces local conflict that stakeholders must address.
+END ITEM

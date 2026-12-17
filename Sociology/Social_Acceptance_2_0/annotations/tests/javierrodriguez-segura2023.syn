@@ -1,0 +1,61 @@
+SOURCE @javierrodriguez-segura2023
+    description: Identifies the factors that most influence local acceptance or rejection of photovoltaic, wind and biomass electricity generation technologies in the province of Jaén, Spain.
+    epistemic_model: Social acceptance of renewable energy
+    method: Survey
+    technology: Photovoltaic; Wind; Biomass
+    location_type: Mixed
+    geographic_context: Jaén, Spain
+    stakeholders: General public; Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: Although, in general, there is a high level of public acceptance of renewable energies (RE) in Spain, at a local scale, protests and campaigns against RE projects are becoming increasingly frequent.
+    zone: Gap
+    chain: local_protest -> CONTESTED-BY -> renewable_energy_projects
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "protests and campaigns against RE projects are becoming increasingly frequent"; reading: local opposition to RE projects is described as rising despite high general acceptance; insight: general support does not guarantee local acceptance.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: plant_location -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the social acceptance of RE plants is influenced by their location and size"; reading: asserted influence of location on acceptance; direction not stated; insight: siting shapes local acceptance of RE plants.
+    chain: plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the social acceptance of RE plants is influenced by their location and size"; reading: asserted influence of plant size on acceptance; direction not stated; insight: scale of RE plants shapes local acceptance.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: Although the results suggest that all RE technologies are widely accepted, they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value.
+    zone: Result
+    chain: photovoltaic_technology -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: preference for photovoltaic energy
+    note: evidence: "they also highlight a preference for photovoltaic energy"; reading: preference for photovoltaic energy signals higher acceptance of this technology; insight: technology type shapes preference within general RE acceptance.
+    chain: medium_plant_size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: joint with: low_natural_value_site
+    note: evidence: "a preference for ... medium-sized plants in sites with low natural value"; reading: preference for medium-sized plants at low natural value sites; insight: acceptance depends jointly on plant size and site natural value.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: This article provides information and recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition that is required in order for agreed climate targets to be met.
+    zone: Conclusion
+    chain: social_barriers -> CONSTRAINS -> re_implementation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social barriers to the implementation of RE technologies to be reduced"; reading: the article's recommendations are intended to reduce social barriers that constrain implementation; insight: reducing social barriers is framed as necessary for the energy transition.
+END ITEM

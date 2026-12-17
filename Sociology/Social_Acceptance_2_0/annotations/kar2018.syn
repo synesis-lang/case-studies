@@ -1,0 +1,32 @@
+SOURCE @kar2018
+    description: The study proposes the CI-CHANGE integrated framework to study the clean cooking energy transition and identifies gaps in current approaches to this transition.
+    epistemic_model: Technology adoption theory; Behaviour change psychology; Transtheoretical Model; Theory of Planned Behaviour
+    method: Not specified
+    technology: Clean cooking
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kar2018
+    text: A clean cooking energy transition necessitates effortful behaviour changes by cooks, financial decision makers, and other family members.
+    zone: Background
+    chain: behavioural_change -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessitates effortful behaviour changes"; reading: transition requires behaviour change, so prerequisite -> outcome; insight: clean cooking transition depends on household members actually changing behaviour, not only on technology availability.
+    observation: Concept behavioural_change is new; no existing concept covers it.
+END ITEM
+
+ITEM @kar2018
+    text: First, based on process factor conditions of target audience, differential intervention strategies are necessary; second, post-sales interventions are required to support complex and effortful endeavor of accepting a new technology while fighting the old habit of traditional cooking; and third, entire transition process is fragile due to seasonal changes and no-cost reversal to solid fuels.
+    zone: Gap
+    chain: post_sales_intervention -> ENABLES -> technology_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "post-sales interventions are required to support"; reading: stated requirement, so Hypothetical; insight: acceptance of a new cooking technology continues after purchase and must contend with old habits.
+END ITEM

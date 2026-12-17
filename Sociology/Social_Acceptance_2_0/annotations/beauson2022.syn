@@ -1,0 +1,22 @@
+SOURCE @beauson2022
+    description: Review of the challenges in the end-of-life value chain of wind turbine blades, including recycling, legislation and the role of social acceptance in sustainable solutions.
+    epistemic_model: Circular economy; Life cycle engineering
+    method: Literature review
+    technology: Wind turbine blades
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @beauson2022
+    text: The review highlights the need of solutions addressing the entire value chain and ends with discussing the potentials of circular economy and life cycle engineering to facilitate the implementation of sustainable solutions.
+    zone: Conclusion
+    chain: sociotechnical_approach -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "potentials of circular economy and life cycle engineering to facilitate the implementation of sustainable solutions"; reading: potential facilitation is stated as a possibility, so Hypothetical; insight: approaches addressing the whole value chain are framed as possible enablers of implementing sustainable solutions.
+    observation: The chain uses existing concepts as approximations for circular economy and life cycle engineering as approaches and for implementation of sustainable solutions as deployment.
+END ITEM

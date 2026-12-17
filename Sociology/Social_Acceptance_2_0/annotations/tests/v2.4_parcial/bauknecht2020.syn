@@ -1,0 +1,77 @@
+SOURCE @bauknecht2020
+    description: The article proposes a framework to assess the decentralisation of the German electricity infrastructure from an economic efficiency perspective and a social participation perspective.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: Decentralised electricity infrastructure
+    location_type: Not_specified
+    geographic_context: Germany
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bauknecht2020
+    text: The German Energiewende (energy transition) has increased the degree of decentralisation in the electricity infrastructure.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> decentralisation
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "has increased the degree of decentralisation"; reading: the energy transition is stated to increase decentralisation, so INFLUENCES with a positive sign.
+END ITEM
+
+ITEM @bauknecht2020
+    text: This article proposes a framework for assessing this technological development from an economic perspective as well as a social one.
+    zone: Aim
+END ITEM
+
+ITEM @bauknecht2020
+    text: Four infrastructure dimensions are addressed: the grid level, infrastructure location, flexibility, and balancing generation and supply.
+    zone: Method
+END ITEM
+
+ITEM @bauknecht2020
+    text: Firstly, the impact of decentralisation on these dimensions is assessed concerning economic efficiency.
+    zone: Method
+END ITEM
+
+ITEM @bauknecht2020
+    text: The analysis shows that depending on the technological dimension assessed a decentralised electricity infrastructure has the potential to increase or decrease overall system costs.
+    zone: Result
+    chain: decentralisation -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: technological dimension assessed
+    note: evidence: "has the potential to increase or decrease overall system costs"; reading: direction varies by dimension, so the sign is unspecified; the effect is framed as potential.
+    observation: The effect on system cost can be positive or negative depending on the infrastructure dimension, so no single sign applies.
+END ITEM
+
+ITEM @bauknecht2020
+    text: Secondly, the social perspective is operationalised through three forms of participation, namely procedural, democratic representative and financial participation.
+    zone: Method
+END ITEM
+
+ITEM @bauknecht2020
+    text: The analysis highlights the chances to increase participation through increasing technological decentralisation and points towards the important role of the project-initiating actors on the local level who decide whether options for participation are realised and in what manner.
+    zone: Result
+    chain: decentralisation -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: moderator: local project-initiating actors
+    note: evidence: "chances to increase participation through increasing technological decentralisation"; reading: decentralisation is presented as an opportunity to raise participation, framed as a chance rather than a certainty.
+    chain: decentralisation -> ENABLES -> participation
+    status: Affirmed
+    sign: Not_applicable
+    condition: moderator: local project-initiating actors
+    note: evidence: "project-initiating actors on the local level who decide whether options for participation are realised"; reading: realisation of participation options depends on local actors, so decentralisation facilitates rather than guarantees participation.
+END ITEM
+
+ITEM @bauknecht2020
+    text: The article does not provide a final answer about whether centralised or decentralised electricity systems are preferable.
+    zone: Conclusion
+END ITEM
+
+ITEM @bauknecht2020
+    text: It highlights the range of dimensions that need to be considered when discussing future decentralised electricity scenarios or making policy decisions.
+    zone: Conclusion
+END ITEM

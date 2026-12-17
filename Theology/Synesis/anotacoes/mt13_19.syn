@@ -1,0 +1,42 @@
+SOURCE @mt13_19
+END SOURCE
+
+ITEM @mt13_19
+    verso: Mt 13.19
+    forma_gr: συνιεντος
+    lema: syniemi
+    termo_pt: entendendo
+    polaridade: negada
+    trecho_pt: Ouvindo alguém a palavra do reino, e não a entendendo
+    trecho_gr: ακουοντος τον λογον της βασιλειας και μη συνιεντος
+    evidencia: entendendo (συνιεντος) tem como objeto a palavra (τον λογον), no acusativo
+    chain: syniemi -> APREENDE -> logos
+    nota: a Almeida traduz o particípio συνιεντος pela oração "e não a entendendo"
+END ITEM
+
+ITEM @mt13_19
+    verso: Mt 13.19
+    forma_gr: συνιεντος
+    lema: syniemi
+    termo_pt: entendendo
+    polaridade: negada
+    trecho_pt: Ouvindo alguém a palavra do reino, e não a entendendo
+    trecho_gr: ακουοντος τον λογον της βασιλειας και μη συνιεντος
+    evidencia: ouvindo (ακουοντος) e entendendo (συνιεντος) são particípios coordenados por και, descrevendo ações paralelas do mesmo sujeito
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+    nota: a negação μη recai sobre συνιεντος, mas a coordenação com ακουοντος permanece
+END ITEM
+
+ITEM @mt13_19
+    verso: Mt 13.19
+    forma_gr: συνιεντος
+    lema: syniemi
+    termo_pt: entendendo
+    polaridade: negada
+    trecho_pt: não a entendendo, vem o maligno e arrebata
+    trecho_gr: μη συνιεντος ερχεται ο πονηρος και αρπαζει
+    evidencia: a falta de entendimento (μη συνιεντος) é a condição que permite ao maligno vir e arrebatar (αρπαζει) o que foi semeado; a oração principal ερχεται ο πονηρος και αρπαζει decorre da oração participial negada
+    chain: syniemi -> RESULTA_EM -> harpazo
+    nota: a relação é de condição-consequência: por não entender, o maligno arrebata
+END ITEM
+

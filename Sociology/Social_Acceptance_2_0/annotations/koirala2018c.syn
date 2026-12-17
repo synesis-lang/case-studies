@@ -1,0 +1,47 @@
+SOURCE @koirala2018c
+    description: The study develops and discusses configurations of community energy storage, conceptualised as a complex socio-technical system, and explores its dynamics within the energy system.
+    epistemic_model: Socio-technical transitions; System innovation; Responsible research and innovation
+    method: Not specified
+    technology: Community energy storage
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @koirala2018c
+    text: Community energy storage (CES) is expected to contribute positively towards energy transition while accommodating the needs and expectations of citizens and local communities.
+    zone: Background
+    chain: energy_storage -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "expected to contribute positively towards energy transition"; reading: expectation, so Hypothetical; insight: community storage is framed as aiding transition while meeting local needs.
+END ITEM
+
+ITEM @koirala2018c
+    text: Yet, the technological and societal challenges of integrating CES in the largely centralized present energy system demand for socio-technical innovation.
+    zone: Gap
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: integration into centralized energy system
+    note: evidence: "technological and societal challenges of integrating CES"; reading: challenges limit integration; insight: integration of storage is hindered by both technical and societal barriers, requiring socio-technical innovation.
+    chain: social_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: integration into centralized energy system
+    note: evidence: "technological and societal challenges of integrating CES"; reading: challenges limit integration; insight: integration of storage is hindered by both technical and societal barriers, requiring socio-technical innovation.
+END ITEM
+
+ITEM @koirala2018c
+    text: The responsible research and innovation (RRI) framework can provide a new discourse in design and implementation of CES, facilitating the transition to a sustainable, reliable, inclusive and affordable future energy system.
+    zone: Conclusion
+    chain: sociotechnical_approach -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "can provide a new discourse ... facilitating the transition"; reading: RRI framework is proposed to facilitate transition, hedged with can; insight: responsible innovation is proposed as a route to inclusive transition.
+    observation: The RRI framework is mapped to the existing concept sociotechnical_approach.
+END ITEM

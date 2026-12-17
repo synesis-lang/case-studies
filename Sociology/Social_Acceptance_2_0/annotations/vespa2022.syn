@@ -1,0 +1,32 @@
+SOURCE @vespa2022
+    description: Investigates the relationship between place scales mentioned in Instagram posts and the sentiments expressed about renewable energy technologies and infrastructures, to increase understanding of people-place relations in the energy transition.
+    epistemic_model: Environmental psychology; Sociocognitive approach
+    method: Content analysis
+    technology: Solar; Wind; Biomass; Geothermal; Powerlines; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @vespa2022
+    text: The research on people-place relations makes an important contribution to the understanding of the public responses to renewable energy technologies (RETs).
+    zone: Background
+    chain: place_attachment -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "people-place relations makes an important contribution to the understanding of the public responses"; reading: people-place relations are presented as informative for public responses, mapped to place_attachment and public_acceptance; insight: place relations are treated as relevant for understanding responses to renewables, not as a proven effect.
+    observation: People-place relations are mapped to place_attachment, the closest existing concept.
+END ITEM
+
+ITEM @vespa2022
+    text: Our analysis of 1500 Instagram posts shows that the place scales that are mentioned in the Instagram posts are related to some differences in the post emotionality, and that these effects differ across the different hashtags that are related to RETs.
+    zone: Result
+    chain: place_scale -> RELATES-TO -> emotionality
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: energy infrastructure hashtag
+    note: evidence: "related to some differences in the post emotionality"; reading: association without stated direction, varying by hashtag; insight: the link between place scale and emotional expression is not uniform but depends on the energy technology discussed.
+END ITEM

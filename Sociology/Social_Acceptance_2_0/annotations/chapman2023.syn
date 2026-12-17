@@ -1,0 +1,53 @@
+SOURCE @chapman2023
+    description: Investigates whether awareness of the Just Transition concept affects the Japanese public's desired outcomes, personal behaviors and preferences toward energy transition policies.
+    epistemic_model: Energy justice; Environmental psychology
+    method: Survey
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Japan
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chapman2023
+    text: This research investigates the relationship between these factors, i.e., uncovering whether or not awareness of the Just Transition concept affects peoples desired outcomes, personal behaviors or pref-erences toward energy policies which engender a transition.
+    zone: Aim
+    chain: public_awareness -> INFLUENCES -> behavioural_feedback
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "whether or not awareness of the Just Transition concept affects peoples desired outcomes, personal behaviors"; reading: question posed without an answer; insight: awareness of the Just Transition is tested as a driver of behaviour and policy preferences.
+    chain: public_awareness -> INFLUENCES -> policy_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "preferences toward energy policies"; reading: awareness tested as affecting policy preferences; insight: awareness may shape policy support.
+    observation: Behaviours are mapped to behavioural_feedback as the closest existing concept.
+END ITEM
+
+ITEM @chapman2023
+    text: Our results show that demographics impact upon Just Transition knowledge levels, and that these knowledge levels themselves then impact upon propensity to undertake desirable behaviors, or to allow for the deployment of conducive tech-nologies at the local or regional level.
+    zone: Result
+    chain: gender -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: demographic groups
+    note: evidence: "demographics impact upon Just Transition knowledge levels"; reading: demographics affect knowledge, no direction; insight: knowledge of the Just Transition is unevenly distributed across demographic groups.
+    chain: knowledge -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: local or regional level
+    note: evidence: "knowledge levels themselves then impact upon propensity ... to allow for the deployment of conducive tech-nologies"; reading: knowledge affects willingness to allow deployment; insight: knowledge shapes openness to local technology deployment.
+    observation: Demographics mapped to gender, the closest existing concept.
+END ITEM
+
+ITEM @chapman2023
+    text: A greater level of understanding of the concept of a Just Transition, perhaps via targeted education may help to align people's behavior, desires and expectations toward the development of a fairer future energy system in Japan and more broadly for other advanced economies.
+    zone: Conclusion
+    chain: public_education -> INFLUENCES -> expectation
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "targeted education may help to align people's behavior, desires and expectations"; reading: hedged recommendation, hypothetical; insight: education is proposed as a way to align public expectations with a fairer energy system.
+END ITEM

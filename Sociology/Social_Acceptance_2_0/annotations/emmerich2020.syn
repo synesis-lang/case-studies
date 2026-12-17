@@ -1,0 +1,42 @@
+SOURCE @emmerich2020
+    description: The study develops and tests a socio-psychological factor model of general and local acceptance across three energy technologies relevant to the German energy transition.
+    epistemic_model: Social psychology; Technology acceptance research
+    method: Not specified
+    technology: Hydrogen fuel stations; Biofuel production plants; Stationary battery storage
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @emmerich2020
+    text: Technology acceptance represents a challenge for the successful implementation of emerging energy technologies.
+    zone: Background
+    chain: technology_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Technology acceptance represents a challenge for the successful implementation"; reading: acceptance is framed as a prerequisite for implementation; insight: lack of acceptance is treated as an obstacle to deploying emerging energy technologies.
+END ITEM
+
+ITEM @emmerich2020
+    text: Our model analyses factors such as trust in industry, trust in municipalities, perceived problems of the current energy system and environmental self-identity with regard to acceptance both in general (general acceptance) and in the context of a scenario featuring a nearby implementation (local acceptance).
+    zone: Method
+    chain: trust -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: moderator: general versus local acceptance; trust in industry and trust in municipalities
+    note: evidence: "trust in industry, trust in municipalities ... with regard to acceptance"; reading: model tests the effect of trust on acceptance; insight: trust is examined at both general and local levels of acceptance.
+END ITEM
+
+ITEM @emmerich2020
+    text: These factors are mediated by affect and perceived effects, including perceived benefits, costs and risks.
+    zone: Method
+    chain: trust -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Unspecified
+    condition: mediator: affect and perceived effects
+    note: evidence: "mediated by affect and perceived effects"; reading: model specifies mediation of the factors' effect on acceptance through perceived effects; insight: acceptance factors act indirectly via perceived benefits, costs and risks.
+    observation: The referent 'these factors' are the socio-psychological factors named in the previous sentence.
+END ITEM

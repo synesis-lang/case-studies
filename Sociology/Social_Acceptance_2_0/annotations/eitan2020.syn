@@ -1,0 +1,22 @@
+SOURCE @eitan2020
+    description: The study identifies and categorizes the characteristics of renewable energy entrepreneurs and develops an integrated classification method to address their treatment as a homogeneous group.
+    epistemic_model: Entrepreneurship studies; Socio-technical transitions
+    method: Case study; Typology development
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: China; Denmark; Germany; India
+    stakeholders: Developers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @eitan2020
+    text: Entrepreneurs are key agents in facilitating their promotion, as they improve the mix of the means of production and thus transform renewable energy technologies into viable energy systems.
+    zone: Background
+    chain: public_private_cooperation -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Entrepreneurs are key agents in facilitating their promotion"; reading: entrepreneurs are framed as enablers of renewable energy promotion; insight: entrepreneurial agency is positioned as a precondition for turning technologies into viable systems.
+    observation: Concept public_private_cooperation is a loose proxy for entrepreneurs, who are not an existing concept; the entrepreneurial role is mapped to deployment.
+END ITEM

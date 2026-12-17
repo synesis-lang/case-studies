@@ -1,0 +1,33 @@
+SOURCE @desing2024
+    description: The paper presents a framework to explore joint energy-material transformations, considering how material mobilization shapes the pace of the renewable energy transition.
+    epistemic_model: Industrial ecology; Socio-technical transitions
+    method: Not specified
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @desing2024
+    text: Limiting climate heating while meeting basic needs for all necessitates large-scale deployment of renewable energy.
+    zone: Background
+    chain: deployment -> ENABLES -> climate_change_belief
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessitates large-scale deployment of renewable energy"; reading: deployment is stated as a prerequisite for limiting climate heating; the target concept is only an approximate fit; insight: renewable deployment at scale is framed as a precondition for climate goals.
+    observation: Weak concept fit: climate heating limitation is mapped imperfectly to an existing concept.
+END ITEM
+
+ITEM @desing2024
+    text: The interplay of these enabling factors, material efficiency in design, and substitution with materials that are easier to mobilize determines the maximum possible rate of material mobilization and consequently the energy transition itself.
+    zone: Conclusion
+    chain: design_adaptation -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: availability, accessibility, processability, operability, material substitution
+    note: evidence: "determines the maximum possible rate of material mobilization and consequently the energy transition itself"; reading: the interplay of factors sets the transition rate; insight: material constraints set an upper bound on the pace of the energy transition.
+    observation: Design_adaptation is used for material efficiency in design.
+END ITEM

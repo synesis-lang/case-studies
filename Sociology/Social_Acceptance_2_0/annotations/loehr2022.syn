@@ -1,0 +1,53 @@
+SOURCE @loehr2022
+    description: The study draws on a historical analysis of past energy projects to identify conflict factors that can influence the outcome of hydrogen energy transition projects in Nigeria and Mali, in support of a more just transition to a hydrogen economy.
+    epistemic_model: Energy justice; Energy policy
+    method: Systematic review
+    technology: Hydrogen
+    location_type: Not_specified
+    geographic_context: Nigeria; Mali
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @loehr2022
+    text: Hydrogen is often considered a ``missing link'' in guaranteeing the energy transition, providing storage, and covering the volatility and intermittency of renewable energy generation.
+    zone: Background
+    chain: hydrogen_production -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "missing link" in guaranteeing the energy transition; reading: hydrogen is framed as a prerequisite for the transition, so ENABLES; insight: hydrogen is seen as essential to the transition, which raises the stakes of its social acceptability.
+    observation: Hydrogen is mapped to the existing concept hydrogen_production, the closest available concept.
+END ITEM
+
+ITEM @loehr2022
+    text: However, due to potential injustice with regard to the distribution of risks, benefits, and costs (i.e., in regard to competing for land use), the large-scale deployment of hydrogen is a contested policy issue.
+    zone: Gap
+    chain: benefit_distribution -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "potential injustice with regard to the distribution of risks, benefits, and costs"; reading: the claim is that distributional injustice makes deployment contested, so the effect is negative; insight: perceived distributional injustice, including competition for land use, turns hydrogen deployment into a contested issue."
+END ITEM
+
+ITEM @loehr2022
+    text: We perform a systematic literature review to identify relevant conflict factors that can influence the outcome of hydrogen energy transition projects in selected Economic Community of West African States countries, namely Nigeria and Mali.
+    zone: Aim
+    chain: conflict -> INFLUENCES -> deployment
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "conflict factors that can influence the outcome of hydrogen energy transition projects"; reading: the study examines whether conflict affects project outcomes, with no direction stated; insight: conflict is treated as a determinant of whether hydrogen projects succeed.
+END ITEM
+
+ITEM @loehr2022
+    text: To better address potential challenges, policymakers must not only facilitate technology development, access, and market structures for hydrogen energy policies but also focus on energy access to affected communities.
+    zone: Conclusion
+    chain: electricity_access -> ENABLES -> policy_success
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "must not only facilitate ... but also focus on energy access to affected communities"; reading: a prescription stating what is needed, so Hypothetical; insight: addressing hydrogen challenges is presented as requiring energy access for affected communities, not only technology and markets.
+    observation: The excerpt does not name policy_success. The target is approximated as the success of hydrogen energy policies.
+END ITEM

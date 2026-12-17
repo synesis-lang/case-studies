@@ -1,0 +1,37 @@
+SOURCE @harmes2024
+    description: Examines how five 1960s-80s Doctor Who stories represent energy production, class and access, and what this implies for public understanding of energy justice and just energy transitions.
+    epistemic_model: Energy humanities; Energy justice; Cultural studies
+    method: Content analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: United Kingdom
+    stakeholders: Not specified
+    scale: Not_specified
+    period: 1960-1989
+END SOURCE
+
+ITEM @harmes2024
+    text: Achieving and implementing sustainable socio-technical transitions requires high levels of public understanding and acceptance across multiple sectors including energy, transport, heating, and other domains.
+    zone: Background
+    chain: public_awareness -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires high levels of public understanding and acceptance"; reading: requirement wording gives ENABLES, with public understanding and acceptance as prerequisites; insight: transitions depend on public understanding and acceptance as preconditions.
+    chain: public_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires high levels of public understanding and acceptance"; reading: requirement wording gives ENABLES, with public understanding and acceptance as prerequisites; insight: transitions depend on public understanding and acceptance as preconditions.
+    observation: Public_awareness stands in for public understanding. Both hops are in one bundle because the sentence states them as joint prerequisites.
+END ITEM
+
+ITEM @harmes2024
+    text: Yet we also contend the energy justice critique apparent in Doctor Who is limited by several interlocking characteristics: the paternalistic rescue of victims of oppression matched by the uncritical validation of other and newer energy sources; therefore, the need for technological progress is endorsed.
+    zone: Result
+    chain: media_narrative -> INFLUENCES -> energy_justice
+    status: Affirmed
+    sign: Negative
+    condition: setting: Doctor Who stories
+    note: evidence: "energy justice critique apparent in Doctor Who is limited by"; reading: the authors' contention that the narrative limits the justice critique; insight: popular narratives can carry energy justice critique while weakening it through paternalism and uncritical endorsement of new energy sources.
+END ITEM

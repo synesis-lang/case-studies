@@ -1,0 +1,37 @@
+SOURCE @biresselioglu2020
+    description: The study identifies barriers and motivators affecting Europe's energy transition across three decision-making levels and technological foci of the EU Energy Efficiency Directive.
+    epistemic_model: Socio-technical transitions; Energy policy
+    method: Literature review; Interviews; Focus groups; Content analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households; Consumers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @biresselioglu2020
+    text: A successful energy transition relies on multi-faceted dynamics.
+    zone: Background
+    chain: multi-faceted_dynamics -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "A successful energy transition relies on multi-faceted dynamics"; reading: 'relies on' signals a prerequisite, so ENABLES with dependency first; insight: transition success is framed as depending on broad dynamics rather than goals and policies alone.
+    observation: The concept multi_faceted_dynamics is new; no existing concept fits.
+END ITEM
+
+ITEM @biresselioglu2020
+    text: Therefore, in addition to communication, a significant role in enabling energy transition is played by personal and social factors, which should be considered in policy-making.
+    zone: Conclusion
+    chain: personal_and_social_factors -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "a significant role in enabling energy transition is played by personal and social factors"; reading: the authors assert an enabling role based on their findings; insight: beyond communication, personal and social factors are needed for the transition.
+    chain: communication -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "in addition to communication"; reading: communication is implied as an enabler alongside the other factors; insight: communication alone is not sufficient to enable the transition.
+END ITEM

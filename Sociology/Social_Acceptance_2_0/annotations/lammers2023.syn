@@ -1,0 +1,43 @@
+SOURCE @lammers2023
+    description: The study examines public sentiment towards various green-energy technologies on Twitter during the Dutch 2021 general elections, and how users with different self-proclaimed identities perceive them.
+    epistemic_model: Computational social science; Social identity theory
+    method: Sentiment analysis; Text classification; Frequency analysis; Co-occurrence analysis
+    technology: Green-energy technologies
+    location_type: Not_specified
+    geographic_context: Netherlands
+    stakeholders: General public
+    scale: Meso
+    period: 2021
+END SOURCE
+
+ITEM @lammers2023
+    text: It further showed that perceptions may differ depending on a technology's development stage, with emerging technologies generally receiving more favorable views compared to established ones.
+    zone: Result
+    chain: technological_maturity -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: emerging versus established technologies
+    note: evidence: "perceptions may differ depending on a technology's development stage"; reading: hedged finding of the study's own analysis, so Affirmed; direction given by emerging being more favorable; insight: perceived favorability varies with technology maturity, with newer technologies viewed more positively than established ones.
+    observation: Attitude is operationalised as Twitter sentiment.
+END ITEM
+
+ITEM @lammers2023
+    text: This discrepancy can likely be attributed to varying implementation effects and contextual situations associated with the technologies.
+    zone: Conclusion
+    chain: environmental_impact -> INFLUENCES -> attitude
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: specific energy technologies
+    note: evidence: "likely be attributed to varying implementation effects and contextual situations"; reading: speculative explanation beyond what was measured, so Hypothetical; insight: identity-based sentiment trends break down for specific technologies, possibly because of implementation and context.
+    observation: Implementation effects are coded loosely as environmental_impact, since no closer existing concept applies.
+END ITEM
+
+ITEM @lammers2023
+    text: The findings suggest that personalized communication strategies for specific social groups may be beneficial for understanding and addressing public opinions, needs, and concerns within the energy transition.
+    zone: Conclusion
+    chain: communication -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: specific social groups
+    note: evidence: "personalized communication strategies for specific social groups may be beneficial"; reading: recommendation, not tested efficacy, so Hypothetical; insight: tailoring communication to social groups is proposed as a route to addressing public opinion in the transition.
+END ITEM

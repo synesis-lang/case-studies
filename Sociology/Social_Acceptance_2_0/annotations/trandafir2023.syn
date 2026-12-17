@@ -1,0 +1,48 @@
+SOURCE @trandafir2023
+    description: Examines community preferences regarding Community Benefit Agreements (mandated vs voluntary, private vs collective benefit distribution) for large-scale solar farms and how individual values shape attitudes toward solar technology.
+    epistemic_model: Environmental psychology; Environmental economics
+    method: Survey; Latent class analysis
+    technology: Large-scale solar farms
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Residents
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @trandafir2023
+    text: Community Benefit Agreements (CBAs) have emerged as a strategy to mitigate these adverse effects.
+    zone: Background
+    chain: benefit_distribution -> CONSTRAINS -> social_consequence
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "strategy to mitigate these adverse effects"; reading: CBAs are framed as limiting negative impacts; insight: benefit agreements are positioned as a remedy for host-community burdens of solar development.
+    observation: CBAs are mapped to the existing concept benefit_distribution.
+END ITEM
+
+ITEM @trandafir2023
+    text: Moreover, values play a significant role in shaping preferences within each group, with biospherism correlating with greater support for mandated, private benefits among respondents in the reluctant and receptive groups.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: reluctant and receptive groups
+    note: evidence: "values play a significant role in shaping preferences"; reading: values affect preferences, direction unspecified; insight: value orientations differentiate preferences within latent classes.
+    chain: personal_and_social_factors -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: reluctant and receptive groups; setting: biospheric values and mandated, private benefits
+    note: evidence: "biospherism correlating with greater support for mandated, private benefits"; reading: correlational wording; insight: biospheric values go with support for mandated private benefits.
+    observation: Biospherism is a value type, mapped to personal_and_social_factors.
+END ITEM
+
+ITEM @trandafir2023
+    text: Conversely, hedonistic values predict a greater inclination among the reluctant group to live further away from solar developments.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> infrastructure_distance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: reluctant group; setting: hedonistic values
+    note: evidence: "hedonistic values predict a greater inclination"; reading: predictive wording; insight: hedonistic values among reluctant residents go with preferring distance from solar sites.
+END ITEM

@@ -1,0 +1,43 @@
+SOURCE @bidwell2022
+    description: The study examines how distributive fairness and subnational regionalism shape coastal residents' support for offshore wind energy use in their own and other states.
+    epistemic_model: Environmental justice; Social acceptance of energy
+    method: Survey
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Northeast United States
+    stakeholders: Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2022
+    text: Distributive fairness influences public acceptance of renewable energy technologies.
+    zone: Background
+    chain: energy_justice -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Distributive fairness influences public acceptance"; reading: stated as established context, no direction given; insight: fairness in distribution is treated as a basis of acceptance.
+    observation: Distributive fairness is mapped to the existing concept energy_justice.
+END ITEM
+
+ITEM @bidwell2022
+    text: Concerns about distributive fairness contribute to opposition to export of electricity and public preferences for electricity to be consumed near its production.
+    zone: Background
+    chain: energy_justice -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: export of electricity to other places
+    note: evidence: "contribute to opposition to export of electricity"; reading: fairness concerns drive opposition; insight: acceptance depends on where the electricity is used, not only on its production.
+END ITEM
+
+ITEM @bidwell2022
+    text: Residents of Rhode Island prefer the use of electricity produced off their shores by the state of Massachusetts over New York; residents of New Hampshire prefer for Maine to consume energy over Massachusetts.
+    zone: Result
+    chain: social_norm -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: residents of Rhode Island; New Hampshire
+    note: evidence: "prefer the use of electricity produced off their shores by the state of Massachusetts over New York"; reading: regional preferences shape support for electricity use by other states; insight: subnational regionalism shapes which destinations for offshore wind power are accepted.
+    observation: Regionalism is loosely mapped to social_norm because no closer existing concept applies.
+END ITEM

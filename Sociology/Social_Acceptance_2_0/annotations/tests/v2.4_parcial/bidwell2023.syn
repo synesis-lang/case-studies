@@ -1,0 +1,64 @@
+SOURCE @bidwell2023
+    description: The study tracks how tourists' and seasonal residents' acceptance of a nearshore five-turbine offshore wind project on Block Island changed over time, and what values and beliefs explain it.
+    epistemic_model: Values-beliefs-norms (VBN) theory
+    method: Survey; Regression analysis; Path analysis
+    technology: Nearshore offshore wind
+    location_type: Offshore
+    geographic_context: Block Island
+    studied_population: Tourists; Seasonal residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2023
+    text: Decision makers frequently voice concerns regarding potential impacts of offshore wind development to coastal tourism; yet, little research has tracked tourists' attitudes towards an offshore wind project over time.
+    zone: Gap
+    chain: deployment -> INFLUENCES -> tourism_protection
+    status: Hypothetical
+    sign: Unspecified
+    condition: population: decision makers
+    note: evidence: "Decision makers frequently voice concerns regarding potential impacts of offshore wind development to coastal tourism"; reading: voiced concern about a potential effect, so hypothetical with unspecified direction.
+    observation: The concern is attributed to decision makers; the gap is the lack of longitudinal research on tourists' attitudes.
+END ITEM
+
+ITEM @bidwell2023
+    text: In this study, an intercept survey captured viewpoints of visitors to and seasonal residents of Block Island (U.S.A.) prior to, during, and after construction of a nearshore, five-turbine development.
+    zone: Method
+END ITEM
+
+ITEM @bidwell2023
+    text: A novel two-item measure reveals increased levels of acceptance over time and positive correlations between acceptance and having seen construction activities or the completed project.
+    zone: Result
+    chain: familiarity -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those who saw construction activities or the completed project
+    note: evidence: "positive correlations between acceptance and having seen construction activities or the completed project"; reading: correlational wording, so RELATES-TO with positive sign; having seen the project is treated as exposure/familiarity.
+    observation: Acceptance also increased over the study period; temporal change is described here, not coded as a cause.
+END ITEM
+
+ITEM @bidwell2023
+    text: Regression and path analyses are consistent with values-beliefsnorms (VBN) theory, with underlying values (particularly altruism) and beliefs about the ocean and effects of the wind energy development explaining a substantial share of tourists' acceptance of the project.
+    zone: Result
+    chain: values -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: beliefs; moderator: altruism is the particularly important value
+    note: evidence: "underlying values (particularly altruism) ... explaining a substantial share of tourists' acceptance"; reading: explanatory-share wording from regression, so RELATES-TO with no stated direction.
+    chain: beliefs -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: values; subgroup: beliefs about the ocean and effects of the wind energy development
+    note: evidence: "beliefs about the ocean and effects of the wind energy development explaining a substantial share of tourists' acceptance"; reading: explanatory-share wording, so RELATES-TO with no stated direction.
+END ITEM
+
+ITEM @bidwell2023
+    text: These findings suggest that rather than following narrow desires for an uninterrupted seascape, tourists' responses to offshore wind energy developments are influenced by deeper beliefs and guiding principles.
+    zone: Conclusion
+    chain: beliefs -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "tourists' responses to offshore wind energy developments are influenced by deeper beliefs and guiding principles"; reading: interpretation of the study's own findings, hedged with suggest, so Affirmed; direction not stated.
+    observation: Guiding principles correspond to underlying values; the claim is contrasted with narrow seascape preferences.
+END ITEM

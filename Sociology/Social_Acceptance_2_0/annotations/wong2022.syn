@@ -1,0 +1,31 @@
+SOURCE @wong2022
+    description: The study examines the perceptions of employees of Malaysia's national oil and gas company towards a net-zero carbon future and the technologies and policies needed for the energy transition.
+    epistemic_model: Energy transition studies; Climate policy
+    method: Delphi study; Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Malaysia
+    stakeholders: Oil and gas industry employees
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @wong2022
+    text: This net zero energy transition will require a fair and just transition for all in society, and to implement this, it is crucial for those working in the oil and gas industry to understand the technologies needed, the importance of carbon policies and their roles.
+    zone: Background
+    chain: knowledge -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: population: workers in the oil and gas industry
+    note: evidence: "it is crucial for those working in the oil and gas industry to understand the technologies needed"; reading: understanding is stated as a prerequisite, a requirement and not a finding; insight: workforce understanding of technologies and policies is framed as a precondition for a just net zero transition.
+END ITEM
+
+ITEM @wong2022
+    text: Implementation of activities towards this energy transition will require significant social commitment, and hence, gauging their perception towards this journey is key objective of this paper.
+    zone: Aim
+    chain: social_engagement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will require significant social commitment"; reading: a prerequisite stated as a future requirement; insight: social commitment is treated as necessary for implementing the transition, which motivates measuring perceptions.
+END ITEM

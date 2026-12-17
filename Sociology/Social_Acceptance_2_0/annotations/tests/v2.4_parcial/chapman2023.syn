@@ -1,0 +1,68 @@
+SOURCE @chapman2023
+    description: The study investigates whether awareness of the Just Transition concept affects the desired outcomes, personal behaviours and energy policy preferences of the Japanese public.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Japan
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chapman2023
+    text: As with many advanced economies, Japan is currently undergoing an energy transition, aiming to deploy the maximum amount of renewable energy in order to reduce reliance on energy imports from abroad.
+    zone: Background
+END ITEM
+
+ITEM @chapman2023
+    text: In order to determine the nature of the Japanese energy transition, it is important to recognize the awareness of concepts such as the Just Transition, and to understand people's desires for the future.
+    zone: Gap
+END ITEM
+
+ITEM @chapman2023
+    text: This research investigates the relationship between these factors, i.e., uncovering whether or not awareness of the Just Transition concept affects peoples desired outcomes, personal behaviors or pref-erences toward energy policies which engender a transition.
+    zone: Aim
+    chain: awareness -> INFLUENCES -> energy_policy
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "whether or not awareness of the Just Transition concept affects peoples desired outcomes, personal behaviors or preferences toward energy policies"; reading: the study asks whether awareness affects policy preferences, with no answer proposed, so Investigated; direction not specified.
+    observation: The excerpt also names desired outcomes and personal behaviours as outcomes; only policy preferences are coded as a chain because they map to an existing concept.
+END ITEM
+
+ITEM @chapman2023
+    text: Here we analyze a large sample survey (n = 6000) of the Japanese public to understand desires, behaviors and preferences, to attempt to extract policy implications and effective strategies to promote desirable behaviors which promote a Just Transition.
+    zone: Method
+END ITEM
+
+ITEM @chapman2023
+    text: Our results show that demographics impact upon Just Transition knowledge levels, and that these knowledge levels themselves then impact upon propensity to undertake desirable behaviors, or to allow for the deployment of conducive tech-nologies at the local or regional level.
+    zone: Result
+    chain: demographics -> INFLUENCES -> knowledge
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "demographics impact upon Just Transition knowledge levels"; reading: reported as a finding, no direction stated, so sign Unspecified.
+    chain: knowledge -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: local or regional level
+    note: evidence: "knowledge levels themselves then impact upon propensity ... to allow for the deployment of conducive technologies at the local or regional level"; reading: knowledge affects propensity to allow deployment, direction unspecified.
+    observation: The sentence also reports that knowledge affects propensity to undertake desirable behaviours; this is not coded as a chain because no matching ontology concept for the target is available.
+END ITEM
+
+ITEM @chapman2023
+    text: A greater level of understanding of the concept of a Just Transition, perhaps via targeted education may help to align people's behavior, desires and expectations toward the development of a fairer future energy system in Japan and more broadly for other advanced economies.
+    zone: Conclusion
+    chain: education -> INFLUENCES -> understanding
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "A greater level of understanding of the concept of a Just Transition, perhaps via targeted education"; reading: targeted education is proposed (hedged with 'perhaps') as a route to greater understanding.
+    chain: understanding -> INFLUENCES -> expectations
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "may help to align people's behavior, desires and expectations toward the development of a fairer future energy system"; reading: hedged with 'may help'; alignment is not a simple increase or decrease, so sign Unspecified.
+END ITEM

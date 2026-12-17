@@ -1,0 +1,47 @@
+SOURCE @glanz2021
+    description: The study analyses stakeholder positions and conflicts on hydrogen and carbon capture and storage infrastructure for decarbonising the German energy system in order to understand conditions for social acceptance.
+    epistemic_model: Social acceptance research; Discourse and attitude theory
+    method: Interviews; Content analysis
+    technology: Hydrogen; Carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @glanz2021
+    text: Transformation concepts towards a low-carbon society often require new technology and infrastructure that evoke protests in the population.
+    zone: Background
+    chain: technology_acceptance -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "new technology and infrastructure that evoke protests in the population"; reading: protest is active resistance by an actor, so CONTESTED-BY; insight: low-carbon transformation infrastructure meets active public resistance.
+    observation: Technology and infrastructure are mapped to technology_acceptance as the contested object.
+END ITEM
+
+ITEM @glanz2021
+    text: Therefore, it is crucial to understand positions and conflicts in society to achieve social acceptance.
+    zone: Background
+    chain: stakeholder_perspective -> ENABLES -> social_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial to understand positions and conflicts in society to achieve social acceptance"; reading: understanding positions is stated as a prerequisite; insight: acceptance depends on grasping societal positions and conflicts.
+END ITEM
+
+ITEM @glanz2021
+    text: In further decisions, this balancing of arguments combined with openness of technology, transparency of information and citizen participation need to be considered to achieve broad acceptance.
+    zone: Conclusion
+    chain: communication -> ENABLES -> acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: balancing of arguments, openness of technology
+    note: evidence: "transparency of information"; reading: prescribed requirement for broad acceptance; insight: acceptance requires transparent information alongside balanced arguments.
+    chain: participation -> ENABLES -> acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: balancing of arguments, transparency of information
+    note: evidence: "citizen participation need to be considered to achieve broad acceptance"; reading: prescribed requirement; insight: citizen participation is framed as necessary for broad acceptance.
+END ITEM

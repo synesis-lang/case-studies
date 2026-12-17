@@ -1,0 +1,41 @@
+SOURCE @frank2018
+    description: Investigates, from a policy mix perspective, how municipalities' locational factors, stakeholder cooperation and local knowledge about renewable energy systems (RES) leverage local RES development.
+    epistemic_model: Policy mix theory; Innovation policy studies
+    method: Regression analysis
+    technology: Renewable energy systems
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Local authorities
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @frank2018
+    text: Our results indicate that policymakers should focus on building local knowledge related to RES for local actors and with enhancing public-private cooperation activities.
+    zone: Conclusion
+    chain: knowledge -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "building local knowledge related to RES"; reading: recommendation derived from results, prescriptive so Hypothetical; insight: local knowledge is framed as a lever for RES development.
+    chain: public_private_cooperation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "enhancing public-private cooperation activities"; reading: recommendation based on results, prescriptive; insight: cooperation across sectors is treated as a lever for RES development.
+END ITEM
+
+ITEM @frank2018
+    text: However, we did not find that locational factors such as direct incentives and energy and emissions reductions have a direct impact on RES.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> deployment
+    status: Inconclusive
+    sign: Unspecified
+    condition: direct effect
+    note: evidence: "did not find"; reading: non-significant direct effect, so Inconclusive; insight: incentives show no direct effect on local RES development.
+    chain: emissions -> INFLUENCES -> deployment
+    status: Inconclusive
+    sign: Unspecified
+    condition: direct effect
+    note: evidence: "energy and emissions reductions have a direct impact on RES"; reading: non-significant direct effect; insight: emissions reduction goals show no direct effect on local RES development.
+END ITEM

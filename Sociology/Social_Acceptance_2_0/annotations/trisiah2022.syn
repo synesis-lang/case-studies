@@ -1,0 +1,31 @@
+SOURCE @trisiah2022
+    description: The study examines how geothermal energy has been framed in two prominent national newspapers in Indonesia and how the media portray this technology.
+    epistemic_model: Media framing theory; Communication studies
+    method: Content analysis
+    technology: Geothermal energy
+    location_type: Not_specified
+    geographic_context: Indonesia
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @trisiah2022
+    text: Public perceptions of emergent low-carbon technologies, such as geothermal energy, impact the speed of energy transitions.
+    zone: Background
+    chain: perception -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "impact the speed of energy transitions"; reading: stated as established context with an unsigned impact, so INFLUENCES Unspecified; insight: public perceptions of emergent technologies are treated as a pacing factor for energy transitions.
+END ITEM
+
+ITEM @trisiah2022
+    text: Such perceptions are largely shaped by how the media portray such technologies.
+    zone: Background
+    chain: media_narrative -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "largely shaped by how the media portray"; reading: media portrayal is the stated shaper of perceptions, direction not specified; insight: media framing is a key channel through which public perceptions of low-carbon technologies are formed.
+END ITEM

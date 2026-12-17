@@ -1,0 +1,60 @@
+SOURCE @linnerud2022
+    description: The study examines how the general public's acceptance of wind energy is affected by a political shift from onshore to nearshore or offshore locations, from local or national to international ownership, and from meeting national to international needs.
+    epistemic_model: Environmental economics; Energy social science
+    method: Discrete choice experiment; Regression analysis
+    technology: Onshore wind; Nearshore wind; Offshore wind
+    location_type: Mixed
+    geographic_context: Norway
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @linnerud2022
+    text: We examine how the general public's acceptance of wind energy will be affected by a political shift in focus from onshore to nearshore or offshore locations, from local or national dominance of ownership to international dominance, and from meeting local or national needs to meeting international ones.
+    zone: Aim
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: shift from onshore to nearshore or offshore
+    note: evidence: "how the general public's acceptance of wind energy will be affected"; reading: aim asks about effect of location shift; insight: siting is treated as a determinant of public acceptance.
+    chain: property_ownership -> INFLUENCES -> public_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: shift from local or national to international ownership
+    note: evidence: "from local or national dominance of ownership to international dominance"; reading: ownership shift examined as an influence; insight: who owns projects may shape acceptance.
+END ITEM
+
+ITEM @linnerud2022
+    text: We show that, although respondents prefer offshore and nearshore locations to onshore ones, they are even more concerned with maintaining local or national control both through ownership and intended use of the added electricity.
+    zone: Result
+    chain: site_location -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: offshore and nearshore preferred over onshore
+    note: evidence: "respondents prefer offshore and nearshore locations to onshore ones"; reading: stated preference result; insight: siting away from land is preferred, yet outweighed by control concerns.
+    chain: property_ownership -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: setting: local or national control through ownership
+    note: evidence: "even more concerned with maintaining local or national control"; reading: control concern stronger than location preference; insight: national control matters more than siting.
+END ITEM
+
+ITEM @linnerud2022
+    text: Although the preferences for national ownership are strong for both nearshore and offshore alternatives, the preference for meeting national needs becomes less important when wind energy developments are located farther off the coast.
+    zone: Result
+    chain: site_location -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Negative
+    condition: moderator: distance off the coast; setting: preference for meeting national needs
+    note: evidence: "becomes less important when wind energy developments are located farther off the coast"; reading: distance moderates the importance of national use; insight: national-use concerns weaken with offshore distance while ownership preference stays strong.
+END ITEM
+
+ITEM @linnerud2022
+    text: We also discuss how a shift to nearshore and offshore wind energy can be enabled by paying greater attention to people's concerns over national control of wind energy resources.
+    zone: Conclusion
+    chain: stakeholder_perspective -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: concerns over national control of wind energy resources
+    note: evidence: "can be enabled by paying greater attention to people's concerns"; reading: proposed prerequisite for shift to offshore; insight: addressing control concerns could make offshore deployment possible.
+END ITEM

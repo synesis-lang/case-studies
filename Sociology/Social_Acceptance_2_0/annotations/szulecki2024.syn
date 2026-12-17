@@ -1,0 +1,42 @@
+SOURCE @szulecki2024
+    description: Comparative empirical analysis of senior citizens' outlook on the energy transition and the impact of energy poverty, testing the applicability of energy ageism in Norway and Poland.
+    epistemic_model: Energy justice; Social gerontology
+    method: Interviews; Focus groups
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Norway; Poland
+    stakeholders: Senior citizens
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @szulecki2024
+    text: We find that socioeconomic conditions outweigh ageism, that is, the resilience of senior citizens in dealing with energy poverty during a transition is conditioned by their material standing and welfare state robustness rather than age based.
+    zone: Result
+    chain: local_economic_conditions -> INFLUENCES -> vulnerable_households
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "resilience of senior citizens in dealing with energy poverty during a transition is conditioned by their material standing and welfare state robustness"; reading: material standing conditions resilience to energy poverty, not age; insight: socioeconomic position rather than age shapes vulnerability in transitions.
+    observation: Concepts approximate socioeconomic conditions and vulnerability to energy poverty.
+END ITEM
+
+ITEM @szulecki2024
+    text: An important factor is household heating technology, combined with economic vulnerability can push some individuals into energy poverty, while others using alternative sources of heat can navigate through energy crises unscathed.
+    zone: Result
+    chain: technology_choice -> INFLUENCES -> vulnerable_households
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: economic vulnerability
+    note: evidence: "household heating technology, combined with economic vulnerability can push some individuals into energy poverty"; reading: heating technology acts jointly with economic vulnerability; insight: heating source differentiates who falls into energy poverty.
+END ITEM
+
+ITEM @szulecki2024
+    text: Lower levels of digital competences among senior citizens certainly play a role and need to be addressed with education programs to increase participation.
+    zone: Conclusion
+    chain: education_training -> ENABLES -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: senior citizens
+    note: evidence: "need to be addressed with education programs to increase participation"; reading: education programs are prescribed as needed for participation; insight: digital competence gaps limit seniors' participation in the transition.
+END ITEM

@@ -1,0 +1,37 @@
+SOURCE @codemo2023
+    description: The paper proposes a spatially explicit methodological procedure for local spatial plans to implement photovoltaic systems, accounting for feasibility, community acceptance and landscape integration.
+    epistemic_model: Landscape planning; Spatial planning
+    method: Spatial analysis; Case study
+    technology: Solar PV
+    location_type: Mixed
+    geographic_context: Arcos de la Frontera
+    stakeholders: Residents; Experts
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @codemo2023
+    text: Landscape transformations derived by renewable energy sources exploitation may induce public resistance and loss of quality of the existing environment.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "may induce public resistance"; reading: hedged claim that landscape transformation causes resistance, coded as a negative effect on acceptance; insight: landscape change from renewables can undermine public acceptance.
+    observation: Landscape transformation is coded with the closest existing concept, energy_transition; resistance is coded as negative effect on acceptance.
+END ITEM
+
+ITEM @codemo2023
+    text: Integrated approaches are needed to inform and guide transformation processes, relying on empirical evidence regarding spatio-technological feasibility, acceptance by the community, and integration in the landscape.
+    zone: Background
+    chain: feasibility -> ENABLES -> transition_planning
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Integrated approaches are needed to inform and guide transformation processes"; reading: prescriptive requirement, so Hypothetical; insight: planning needs evidence on feasibility and acceptance together.
+    chain: public_acceptance -> ENABLES -> transition_planning
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Integrated approaches are needed to inform and guide transformation processes"; reading: prescriptive requirement, so Hypothetical; insight: planning needs evidence on feasibility and acceptance together.
+END ITEM

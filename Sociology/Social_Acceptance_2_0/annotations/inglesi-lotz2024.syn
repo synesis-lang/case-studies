@@ -1,0 +1,53 @@
+SOURCE @inglesi-lotz2024
+    description: The study examines how institutional quality (corruption perception, regulatory quality, government efficiency) influences the share of renewable energy in South Africa.
+    epistemic_model: Political economy; Institutional economics; Energy transition studies
+    method: Not specified
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: South Africa
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @inglesi-lotz2024
+    text: The objective is to examine how institutional factors influence the share of renewable energy in the country, recognizing that energy transition hinges not only on socioeconomic and technological determinants but also on political economy and institutional variables.
+    zone: Aim
+    chain: policy_framework -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "examine how institutional factors influence the share of renewable energy"; reading: research aim posing an effect question without answer; insight: institutional variables are treated as determinants of renewable adoption alongside socioeconomic and technological ones.
+    observation: Institutional factors mapped to policy_framework, share of renewable energy to adoption.
+END ITEM
+
+ITEM @inglesi-lotz2024
+    text: We find that perceived institutional cleanliness, as measured by a higher CPI, positively affects the share of renewables.
+    zone: Result
+    chain: trust -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "positively affects the share of renewables"; reading: direct empirical finding; insight: lower perceived corruption is associated with higher renewable share.
+    observation: Perceived institutional cleanliness (CPI) is mapped to trust as the nearest existing concept.
+END ITEM
+
+ITEM @inglesi-lotz2024
+    text: Additionally, improved REGQUAL fosters a healthier energy market but paradoxically results in a lower share of renewable energy in the short term.
+    zone: Result
+    chain: regulatory_framework -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Negative
+    condition: setting: short term
+    note: evidence: "paradoxically results in a lower share of renewable energy in the short term"; reading: finding of negative short-term effect; insight: better regulatory quality can paradoxically slow renewable share in the short term.
+END ITEM
+
+ITEM @inglesi-lotz2024
+    text: While contributing to stability, government effectiveness can hinder renewables' growth due to established industry interests and short-term priorities.
+    zone: Result
+    chain: government_role -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "government effectiveness can hinder renewables' growth"; reading: hedged finding with attributed explanation; insight: effective government may entrench incumbent interests, limiting renewables growth."; mechanism: established industry interests and short-term priorities.
+END ITEM

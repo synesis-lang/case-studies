@@ -1,0 +1,68 @@
+SOURCE @hurlbert2023a
+    description: The study analyzes how media framed CCS technology in the successful Saskatchewan deployment case, addressing the knowledge gap on media framing of a successful CCS project.
+    epistemic_model: Socio-Political Evaluation of Energy Deployment (SPEED) framework; Media framing theory
+    method: Case study; Content analysis
+    technology: Carbon capture and sequestration
+    location_type: Not_specified
+    geographic_context: Saskatchewan
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @hurlbert2023a
+    text: Despite the recognition of carbon capture and sequestration (CCS) as a credible technology for reducing emis-sions, its implementation has been stalled, partly due to the public's perception of the technology.
+    zone: Background
+    chain: risk_perception -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "implementation has been stalled, partly due to the public's perception"; reading: perception is stated as a partial limiter of implementation; insight: public perception can stall deployment even of a technology credited as credible.
+    observation: Public perception is coded as risk_perception since it is later described as negative perception.
+END ITEM
+
+ITEM @hurlbert2023a
+    text: The literature on CCS technology diffusion points to negative public perception of the technology as a barrier to imple-mentation, and the role of media in that framing.
+    zone: Background
+    chain: risk_perception -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "negative public perception of the technology as a barrier"; reading: prior literature presents perception as barrier; insight: negative perception is the established obstacle to CCS implementation.
+    chain: media_narrative -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the role of media in that framing"; reading: media shape the framing of perception; insight: media framing is positioned as a channel shaping public perception.
+END ITEM
+
+ITEM @hurlbert2023a
+    text: Also, it notes certain conditions in Saskatchewan made it possible for some frames to be advanced while others were minimized, discounted, or absent altogether in the discussion.
+    zone: Result
+    chain: political_capital -> ENABLES -> media_narrative
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: Saskatchewan conditions
+    note: evidence: "conditions in Saskatchewan made it possible for some frames to be advanced"; reading: unspecified conditions enable certain frames; insight: local context determines which frames gain prominence.
+    observation: The conditions are not named; political_capital is a loose proxy for the Saskatchewan conditions, informed by the later sentence on political authoritative voices.
+END ITEM
+
+ITEM @hurlbert2023a
+    text: Applying the Socio-Political Evalu-ation of Energy Deployment (SPEED) framework, the study highlights the role of authoritative voices, mostly within Saskatchewan's political system in reframing CCS technology from uncertainty and risk into opportunity; minimizing and sometimes discounting or ignoring the negative frames that have been identified in previous studies as a barrier.
+    zone: Result
+    chain: government_role -> INFLUENCES -> media_narrative
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "role of authoritative voices... in reframing CCS technology from uncertainty and risk into opportunity"; reading: political voices reshaped framing; insight: political authority converted risk framing into opportunity framing, sidelining negative frames.
+END ITEM
+
+ITEM @hurlbert2023a
+    text: It concludes that in Saskatchewan there was a trade-off in framing, where opportunities to advance frames that emphasize how CCS technology can support long term low carbon energy transition and climate change mitigation were missed.
+    zone: Conclusion
+    chain: ccs -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "CCS technology can support long term low carbon energy transition"; reading: frame emphasizing this support was missed; insight: opportunity framing omitted the long-term transition and climate benefits.
+END ITEM

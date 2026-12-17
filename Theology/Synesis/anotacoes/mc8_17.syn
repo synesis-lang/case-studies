@@ -1,0 +1,66 @@
+SOURCE @mc8_17
+END SOURCE
+
+ITEM @mc8_17
+    verso: Mc 8.17
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendeis
+    polaridade: negada
+    trecho_pt: Não considerais, nem entendeis
+    trecho_gr: ουπω νοειτε ουδε συνιετε
+    evidencia: entendeis (συνιετε) e considerais (νοειτε) são negados juntos por ουδε, em série de perguntas retóricas que pressupõem a falta de ambas as ações
+    chain: syniemi -> ASSOCIA_SE_A -> noeo
+    nota: a Almeida traduz ουδε como "nem", coordenando os dois verbos negados
+END ITEM
+
+ITEM @mc8_17
+    verso: Mc 8.17
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendeis
+    polaridade: negada
+    trecho_pt: nem entendeis? Ainda tendes vosso coração endurecido
+    trecho_gr: ουδε συνιετε ετι πεπωρωμενην εχετε την καρδιαν υμων
+    evidencia: a pergunta retórica "não entendeis?" (ουδε συνιετε) é seguida de "ainda tendes vosso coração endurecido?" (πεπωρωμενην εχετε την καρδιαν υμων), ligando a falta de entendimento ao endurecimento (πωροω) do coração (καρδια) como sua causa
+    chain: syniemi -> IMPEDIDO_POR -> poroo
+    nota: a Almeida traduz πεπωρωμενην como "endurecido", particípio perfeito passivo de πωροω
+END ITEM
+
+ITEM @mc8_17
+    verso: Mc 8.17
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendeis
+    polaridade: negada
+    trecho_pt: nem entendeis? Ainda tendes vosso coração endurecido
+    trecho_gr: ουδε συνιετε ετι πεπωρωμενην εχετε την καρδιαν υμων
+    evidencia: a pergunta não entendeis? (ουδε συνιετε) é seguida de ainda tendes vosso coração endurecido? (ετι πεπωρωμενην εχετε την καρδιαν υμων): o endurecimento (πεπωρωμενην) é predicado do coração (καρδιαν)
+    chain: syniemi -> IMPEDIDO_POR -> poroo -> RESIDE_EM -> kardia
+END ITEM
+
+ITEM @mc8_17
+    verso: Mc 8.17
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendeis
+    polaridade: negada
+    trecho_pt: Não considerais, nem entendeis? Ainda tendes vosso coração endurecido?
+    trecho_gr: ουπω νοειτε ουδε συνιετε ετι πεπωρωμενην εχετε την καρδιαν υμων
+    evidencia: [implícito] os discípulos (μαθηται, mencionados no v.14 e referidos pelo pronome υμων no v.17) são o sujeito do verbo συνιετε (entendeis), exercendo ou não o entendimento
+    chain: mathetes -> EXERCE -> syniemi
+    nota: o sujeito está implícito na desinência verbal de segunda pessoa do plural; o referente são os discípulos
+END ITEM
+
+ITEM @mc8_17
+    verso: Mc 8.17
+    forma_gr: συνιετε
+    lema: syniemi
+    termo_pt: entendeis
+    polaridade: negada
+    trecho_pt: Que contendeis? [...] nem entendeis?
+    trecho_gr: τι διαλογιζεσθε [...] ουδε συνιετε
+    evidencia: Jesus pergunta "que contendeis?" (τι διαλογιζεσθε) e em seguida "não entendeis?" (ουδε συνιετε); o entender negado tem como objeto a discussão (διαλογιζομαι) que os discípulos travavam entre si sobre o pão
+    chain: syniemi -> APREENDE -> dialogizomai
+    nota: a Almeida traduz διαλογιζεσθε como "contendeis"; o verbo indica raciocinar ou discutir consigo mesmo ou com outros
+END ITEM

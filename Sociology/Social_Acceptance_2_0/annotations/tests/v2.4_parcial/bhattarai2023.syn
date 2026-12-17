@@ -1,0 +1,77 @@
+SOURCE @bhattarai2023
+    description: The study examines why donor-supported and subsidised solar and wind technologies have failed in Nepal over three decades and what this implies for the use of donations and subsidies in the Global South.
+    epistemic_model: Not specified
+    method: Literature review; Interviews
+    technology: Solar; Wind
+    location_type: Not_specified
+    geographic_context: Nepal
+    studied_population: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bhattarai2023
+    text: Donor-driven research and implementations in renewable energy (RE) might not necessarily resonate with the physical, social, economic and political settings of the developing world.
+    zone: Background
+END ITEM
+
+ITEM @bhattarai2023
+    text: We take a developing South Asian country - Nepal - to examine why solar and wind technologies have failed despite tremendous donor-support and subsidies during the last three decades.
+    zone: Aim
+END ITEM
+
+ITEM @bhattarai2023
+    text: We combine extensive literature review, expert interviews and own readings from our two decades-long professional career in the RE sector of Nepal to arrive at rational conclusions.
+    zone: Method
+END ITEM
+
+ITEM @bhattarai2023
+    text: Almost all past internationally funded and government-subsidized off-grid solar and wind energy projects failed upon discontinuation of funds.
+    zone: Result
+    chain: funding_scheme -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: off-grid solar and wind projects
+    note: evidence: "failed upon discontinuation of funds"; reading: project continuation depended on continued funding, so funding is read as a prerequisite for sustained deployment; the text reports failure after funding ended rather than testing necessity.
+END ITEM
+
+ITEM @bhattarai2023
+    text: Furthermore, the pristine Himalayan environment was forced to bear the burden of hazardous waste management.
+    zone: Result
+    chain: deployment -> INFLUENCES -> environmental_impact
+    status: Affirmed
+    sign: Negative
+    condition: setting: Himalayan environment
+    note: evidence: "forced to bear the burden of hazardous waste management"; reading: failed projects left hazardous waste, a negative environmental effect of deployment.
+END ITEM
+
+ITEM @bhattarai2023
+    text: Nepal, being one of the best countries for hydropower, should concentrate on this technology.
+    zone: Conclusion
+    observation: Hydropower is a recommended focus rather than a technology examined for acceptance.
+END ITEM
+
+ITEM @bhattarai2023
+    text: The suitability, convenient availability of other feasible alternatives and social acceptance decides the fate of technologies.
+    zone: Conclusion
+    chain: social_acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: suitability, availability of feasible alternatives
+    note: evidence: "social acceptance decides the fate of technologies"; reading: social acceptance is stated as one determinant of technology outcomes, mapped to adoption; direction is unspecified.
+END ITEM
+
+ITEM @bhattarai2023
+    text: Donations/subsidies need to be better utilized by developing a bottom-up ``ecosystem'' fostering new technologies to be a part of the energy mix sustainably.
+    zone: Conclusion
+    chain: economic_incentive -> ENABLES -> sustainable_energy_systems
+    status: Hypothetical
+    sign: Not_applicable
+    condition: moderator: bottom-up ecosystem
+    note: evidence: "need to be better utilized by developing a bottom-up ecosystem"; reading: a recommendation that better-used subsidies enable sustainable integration into the energy mix; prescriptive and untested.
+END ITEM
+
+ITEM @bhattarai2023
+    text: Through this paper, we provide specific recommendations for the use of donations and subsidies in the RE sector which have been drawn from the Nepal case but are applicable to the Global South in general.
+    zone: Conclusion
+END ITEM

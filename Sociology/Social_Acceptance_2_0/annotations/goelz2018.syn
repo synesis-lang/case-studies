@@ -1,0 +1,72 @@
+SOURCE @goelz2018
+    description: The study tests the hypothesis that acceptance of the energy transition, tested for onshore wind power, depends not only on technology acceptance but also on perceptions of socio-institutional stakeholders and fairness, and compares German regions.
+    epistemic_model: Environmental psychology; Social acceptance research
+    method: Survey; Structural equation modeling
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @goelz2018
+    text: In this paper we pursue the hypothesis that acceptance of the energy transition is not merely determined by technology acceptance but also by the perception of socio-institutional stakeholders and the perception of fairness.
+    zone: Aim
+    chain: technology_acceptance -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "not merely determined by technology acceptance"; reading: hypothesis; technology acceptance is a determinant but not the only one; insight: acceptance of the transition is not reducible to technology acceptance.
+    chain: stakeholder_perspective -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "also by the perception of socio-institutional stakeholders"; reading: hypothesised additional determinant; insight: perceptions of institutional actors shape acceptance beyond technology.
+    chain: energy_justice -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the perception of fairness"; reading: hypothesised determinant; insight: fairness perception is proposed as a distinct driver of acceptance.
+    observation: Fairness is mapped to energy_justice.
+END ITEM
+
+ITEM @goelz2018
+    text: Additional influences are assumed to arise from the perception of regional added values and the trust in various socio-institutional stakeholders.
+    zone: Aim
+    chain: economic_value -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: regional added value
+    note: evidence: "perception of regional added values"; reading: assumed influence; insight: local economic benefits are expected to matter for acceptance.
+    chain: trust -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: trust in socio-institutional stakeholders
+    note: evidence: "trust in various socio-institutional stakeholders"; reading: assumed influence; insight: trust in institutions is expected to shape acceptance.
+END ITEM
+
+ITEM @goelz2018
+    text: Furthermore, we expect fairness to be a mediating variable for acceptance.
+    zone: Aim
+    chain: energy_justice -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: moderator: mediating role of fairness
+    note: evidence: "fairness to be a mediating variable for acceptance"; reading: expected mediation; insight: fairness may be the channel through which other factors affect acceptance.
+END ITEM
+
+ITEM @goelz2018
+    text: Results show evidence that perception of stakeholders and fairness is important for the regional acceptance.
+    zone: Result
+    chain: stakeholder_perspective -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perception of stakeholders and fairness is important for the regional acceptance"; reading: importance reported without direction; insight: stakeholder perception matters for regional acceptance.
+    chain: energy_justice -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "perception of stakeholders and fairness is important"; reading: importance without stated direction; insight: fairness is relevant to regional acceptance.
+END ITEM

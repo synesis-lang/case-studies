@@ -1,0 +1,42 @@
+SOURCE @fraser2020
+    description: The study examines how the costs and benefits of renewable energy adoption, particularly for social equity, vary among communities at the national scale in Japan.
+    epistemic_model: Energy justice; Environmental economics
+    method: Survey; Modelling
+    technology: Renewable energy; Solar PV
+    location_type: Not_specified
+    geographic_context: Japan
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @fraser2020
+    text: On average, introducing renewable energy improves social equity, any financial burden on electricity prices is born most by wealthier residents, not the poor, and towns are predisposed to benefit from renewables no matter the amount introduced.
+    zone: Result
+    chain: deployment -> INFLUENCES -> social_equity
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "introducing renewable energy improves social equity"; reading: asserted average finding; insight: renewable deployment tends to improve equity on average, with price burdens falling more on wealthier residents.
+END ITEM
+
+ITEM @fraser2020
+    text: To improve these impacts, towns can increase the amount of solar they host, or they can adjust the amount of CO2 emissions, PM emissions, tax revenue, jobs gained, or unpopular renewable power plants in their town.
+    zone: Result
+    chain: deployment -> INFLUENCES -> social_equity
+    status: Affirmed
+    sign: Positive
+    condition: setting: increasing the amount of solar hosted
+    note: evidence: "increase the amount of solar they host"; reading: modeled lever improving impacts; insight: local solar capacity is a lever for equity outcomes.
+    observation: Impacts are interpreted as equity outcomes from the preceding sentence.
+END ITEM
+
+ITEM @fraser2020
+    text: Age, education, and local preferences in favor of employment and community development all significantly relate to equity potential outcomes.
+    zone: Result
+    chain: education_training -> RELATES-TO -> social_equity
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "significantly relate to equity potential outcomes"; reading: association without stated direction; insight: demographics and local preferences condition who benefits from the transition.
+END ITEM

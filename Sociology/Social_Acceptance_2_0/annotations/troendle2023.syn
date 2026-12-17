@@ -1,0 +1,48 @@
+SOURCE @troendle2023
+    description: Investigates public preferences in Germany for phase-out policy packages targeting fossil fuel-based heating systems and internal combustion engine vehicles.
+    epistemic_model: Environmental policy analysis; Public preference research
+    method: Conjoint experiment
+    technology: Fossil fuel-based heating systems; Internal combustion engine vehicles
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: 2022
+END SOURCE
+
+ITEM @troendle2023
+    text: However, implementing policy changes in these sectors can have an immediate and significant impact on people's day-to-day life, leading to a higher risk of political backlash, as exemplified by the yellow vest movement in France.
+    zone: Background
+    chain: policy -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "leading to a higher risk of political backlash"; reading: policy changes affecting daily life raise backlash risk; insight: policy changes touching daily life can provoke political backlash, threatening decarbonisation.
+    observation: Conflict is used as a proxy for political backlash.
+END ITEM
+
+ITEM @troendle2023
+    text: These preferences are even more pronounced in people most concerned about climate change.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: people most concerned about climate change
+    note: evidence: "even more pronounced in people most concerned about climate change"; reading: concern strengthens the policy preferences; insight: climate concern amplifies the policy preferences found.
+END ITEM
+
+ITEM @troendle2023
+    text: In addition, we find that people with higher knowledge about sector emissions tend to demonstrate higher acceptance of policy interventions and that supportive measures significantly enhance the attractiveness of policy packages.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: people with higher knowledge about sector emissions
+    note: evidence: "higher knowledge about sector emissions tend to demonstrate higher acceptance"; reading: association with a hedge 'tend'; insight: emissions knowledge goes with greater acceptance of policy interventions.
+    chain: policy -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Positive
+    condition: setting: supportive measures within policy packages
+    note: evidence: "supportive measures significantly enhance the attractiveness of policy packages"; reading: supportive measures raise package attractiveness; insight: pairing phase-outs with support makes packages more attractive.
+    observation: Policy stands for supportive measures; preference for attractiveness of packages.
+END ITEM

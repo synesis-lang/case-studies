@@ -1,0 +1,32 @@
+SOURCE @wang2024
+    description: The study builds a bus market evolution model to explore how subsidy policies in Hong Kong affect the transition to a zero-emission bus fleet, using an unsubsidized benchmark scenario.
+    epistemic_model: System dynamics; Transport policy analysis
+    method: System dynamics; Modelling
+    technology: Hydrogen buses; Battery electric buses; Diesel buses
+    location_type: Onshore
+    geographic_context: Hong Kong
+    stakeholders: Not specified
+    scale: Meso
+    period: 2050
+END SOURCE
+
+ITEM @wang2024
+    text: The results show that only 66% of the bus fleet would be ZEBs by 2050, and this underscores the necessity for governmental financial incentives to expedite the transition to a fully zero -emission fleet.
+    zone: Conclusion
+    chain: economic_incentive -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessity for governmental financial incentives to expedite the transition"; reading: incentives are framed as needed for full ZEB transition, a requirement inferred from the benchmark; insight: without subsidies, zero-emission bus uptake stalls well short of full transition.
+    observation: Hypothetical because the necessity is a prescription drawn from the model results; the unsubsidized benchmark projection itself is a result.
+END ITEM
+
+ITEM @wang2024
+    text: The analysis suggests that policies offering long-term and low -intensity subsidies are most beneficial, taking into account the cumulative effects and inherent delays associated with policy implementation.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: long-term, low-intensity subsidies
+    note: evidence: "long-term and low -intensity subsidies are most beneficial"; reading: hedged with 'suggests' but reports the model findings; insight: subsidy design matters, since timing and intensity interact with cumulative effects and implementation delays.
+END ITEM

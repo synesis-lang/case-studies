@@ -1,0 +1,33 @@
+SOURCE @lisiak-zielinska2023
+    description: The study examines public awareness and perception of agricultural biogas plants in a diverse landscape and assesses the visual impact of an existing biogas plant, based on investments from Poland.
+    epistemic_model: Environmental psychology; Landscape assessment
+    method: Survey; Visual assessment (JAR-WAK landscape evaluation method)
+    technology: Agricultural biogas plants
+    location_type: Onshore
+    geographic_context: Poland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lisiak-zielinska2023
+    text: The surveyed people also negatively perceived landscapes with biogas plants.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "negatively perceived landscapes with biogas plants"; reading: respondents' perception of landscapes with biogas plants is negative; insight: landscape presence of biogas plants is viewed unfavourably by the public.
+    observation: Landscape perception is mapped onto visual_impact and attitude.
+END ITEM
+
+ITEM @lisiak-zielinska2023
+    text: However, the visual assessment for operating a biogas plant indicated no negative impact on the landscape.
+    zone: Result
+    chain: blue_energy_plant -> INFLUENCES -> landscape_value
+    status: Negated
+    sign: Negative
+    condition: setting: operating biogas plant in rural landscape, expert visual assessment
+    note: evidence: "no negative impact on the landscape"; reading: the expert assessment found no negative landscape effect; insight: perceived landscape harm in surveys diverges from the assessed visual impact of an operating plant.
+    observation: The biogas plant is represented with the nearest existing concept, blue_energy_plant.
+END ITEM

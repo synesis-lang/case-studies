@@ -1,0 +1,66 @@
+SOURCE @andreadou2019
+    description: The paper examines how blue energy plants can be successfully incorporated into existing Mediterranean cityscapes and landscapes, focusing on Greek territory, within the MAESTRALE project's quadruple helix transfer model.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: Blue energy
+    location_type: Mixed
+    geographic_context: Greece
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @andreadou2019
+    text: Blue energy technology is one of the most promising and emergent RES sectors developed globally.
+    zone: Background
+END ITEM
+
+ITEM @andreadou2019
+    text: Blue energy plants may have onshore and offshore constructions.
+    zone: Object
+END ITEM
+
+ITEM @andreadou2019
+    text: Even if RES are highly acceptable by community members in a certain region, the construction of such a plant may rise conflicts.
+    zone: Background
+    chain: plant_construction -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: moderator: high community acceptance of RES
+    note: evidence: "the construction of such a plant may rise conflicts"; reading: construction can raise conflicts despite general RES acceptability; hedged with 'may'.
+END ITEM
+
+ITEM @andreadou2019
+    text: Citizens and local public authorities are usually skeptical about its consequences in local economies, environment, and cityscape.
+    zone: Background
+    chain: blue_energy_plant -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: skepticism about consequences for local economies, environment and cityscape
+    note: evidence: "Citizens and local public authorities are usually skeptical"; reading: skepticism about consequences is treated as a form of opposition.
+    chain: blue_energy_plant -> CONTESTED-BY -> local_authorities
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: skepticism about consequences for local economies, environment and cityscape
+    note: evidence: "Citizens and local public authorities are usually skeptical"; reading: skepticism by local public authorities is treated as opposition.
+END ITEM
+
+ITEM @andreadou2019
+    text: MAESTRALE project's main objective is to transfer available blue energy solutions in the Mediterranean basin by creating a quadruple helix model for their implementation, involving all the actors affected (citizens, scientists, policy makers, local authorities, entrepreneurs etc.).
+    zone: Object
+END ITEM
+
+ITEM @andreadou2019
+    text: Tourism, in other words, is one of the main pillars of the MED economy and it has to be as less affected as possible in the creation and operation of blue energy plants.
+    zone: Background
+    chain: tourism_protection -> CONSTRAINS -> blue_energy_plant_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: Mediterranean area
+    note: evidence: "it has to be as less affected as possible"; reading: tourism protection is stated as a requirement limiting how plants are created and operated; normative claim.
+END ITEM
+
+ITEM @andreadou2019
+    text: This paper aims to seek how BE plants would be successfully incorporated in the existing Mediterranean cityscapes and/or landscapes, focusing mainly in Greek territory.
+    zone: Aim
+END ITEM

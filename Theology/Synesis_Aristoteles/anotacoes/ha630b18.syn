@@ -1,0 +1,74 @@
+SOURCE @ha630b18
+END SOURCE
+
+ITEM @ha630b18
+    bekker: 630b19
+    forma_gr: ξυνίησιν
+    lema: syniemi
+    termo_en: understands
+    polaridade: afirmada
+    trecho_en: the drift and meaning of which it understands
+    trecho_gr: πολλὰ γὰρ καὶ παιδεύεται καὶ ξυνίησιν
+    evidencia: entender (ξυνίησιν) tem como sujeito o elefante (ὁ ἐλέφας), retomado da oração anterior; o verbo está na terceira pessoa do singular
+    chain: elephas -> EXERCE -> syniemi
+END ITEM
+
+ITEM @ha630b18
+    bekker: 630b19
+    forma_gr: ξυνίησιν
+    lema: syniemi
+    termo_en: understands
+    polaridade: afirmada
+    trecho_en: It can be taught a number of tricks, the drift and meaning of which it understands
+    trecho_gr: πολλὰ γὰρ καὶ παιδεύεται καὶ ξυνίησιν
+    evidencia: entender (ξυνίησιν) e ser ensinado (παιδεύεται) coordenados por καί, em série de capacidades do elefante
+    chain: syniemi -> ASSOCIA_SE_A -> paideuo
+END ITEM
+
+ITEM @ha630b18
+    bekker: 630b19
+    forma_gr: ξυνίησιν
+    lema: syniemi
+    termo_en: understands
+    polaridade: afirmada
+    trecho_en: the drift and meaning of which it understands; as, for instance, it can be taught to kneel in presence of the king
+    trecho_gr: πολλὰ γὰρ καὶ παιδεύεται καὶ ξυνίησιν, ἐπεὶ καὶ προσκυνεῖν διδάσκονται τὸν βασιλέα
+    evidencia: o entender (ξυνίησιν) tem por objeto o que é ensinado, exemplificado por ajoelhar-se diante do rei (προσκυνεῖν τὸν βασιλέα), introduzido por ἐπεί como prova do entendimento
+    chain: syniemi -> APREENDE -> proskyneo
+END ITEM
+
+ITEM @ha630b18
+    bekker: 630b21
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: It is very sensitive, and possessed of an intelligence superior to that of other animals
+    trecho_gr: Ἔστι δὲ καὶ εὐαίσθητον καὶ τῇ συνέσει τῇ ἄλλῃ ὑπερβάλλον
+    evidencia: a inteligência (τῇ συνέσει) é possuída pelo elefante, sujeito da oração retomado de ὁ ἐλέφας; o dativo τῇ συνέσει indica aquilo em que o elefante excede
+    chain: elephas -> EXERCE -> synesis
+END ITEM
+
+ITEM @ha630b18
+    bekker: 630b21
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: It is very sensitive, and possessed of an intelligence superior to that of other animals
+    trecho_gr: Ἔστι δὲ καὶ εὐαίσθητον καὶ τῇ συνέσει τῇ ἄλλῃ ὑπερβάλλον
+    evidencia: inteligência (τῇ συνέσει) e sensibilidade (εὐαίσθητον) coordenadas por καί, como qualidades do elefante
+    chain: synesis -> ASSOCIA_SE_A -> euaisthetos
+END ITEM
+
+ITEM @ha630b18
+    bekker: 630b21
+    forma_gr: συνέσει
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: possessed of an intelligence superior to that of other animals
+    trecho_gr: τῇ συνέσει τῇ ἄλλῃ ὑπερβάλλον
+    evidencia: [implícito] a inteligência do elefante (τῇ συνέσει) é posta em comparação de superioridade com os outros animais (τῇ ἄλλῃ, referente a θηρίων), marcada por ὑπερβάλλον com dativo
+    chain: synesis -> OPOE_SE_A -> therion
+END ITEM

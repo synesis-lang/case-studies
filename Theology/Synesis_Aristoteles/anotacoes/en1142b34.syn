@@ -1,0 +1,303 @@
+SOURCE @en1142b34
+END SOURCE
+
+ITEM @en1142b34
+    bekker: 1142b34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding, or Good Understanding, the quality in virtue of which we call men persons of understanding or of good understanding, is not the same thing as Scientific Knowledge in general
+    trecho_gr: Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ εὐσυνεσία, καθ' ἃς λέγομεν συνετοὺς καὶ εὐσυνέτους, οὔθ' ὅλως τὸ αὐτὸ ἐπιστήμῃ ἢ δόξῃ
+    evidencia: entendimento (σύνεσις) e ciência (ἐπιστήμῃ) em antítese por οὔθ' ὅλως τὸ αὐτὸ: não são a mesma coisa
+    chain: synesis -> OPOE_SE_A -> episteme
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1142b34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding, or Good Understanding, the quality in virtue of which we call men persons of understanding or of good understanding, is not the same thing as Scientific Knowledge in general (nor yet is it the same as Opinion, for in that case everybody would have understanding)
+    trecho_gr: Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ εὐσυνεσία, καθ' ἃς λέγομεν συνετοὺς καὶ εὐσυνέτους, οὔθ' ὅλως τὸ αὐτὸ ἐπιστήμῃ ἢ δόξῃ (πάντες γὰρ ἂν ἦσαν συνετοί)
+    evidencia: entendimento (σύνεσις) e opinião (δόξῃ) em antítese por οὔθ' ὅλως τὸ αὐτὸ: não são a mesma coisa
+    chain: synesis -> OPOE_SE_A -> doxa
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1142b34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding, or Good Understanding, the quality in virtue of which we call men persons of understanding or of good understanding
+    trecho_gr: Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ εὐσυνεσία, καθ' ἃς λέγομεν συνετοὺς καὶ εὐσυνέτους
+    evidencia: entendimento (σύνεσις) e bom entendimento (εὐσυνεσία) coordenados por καί, em série
+    chain: synesis -> ASSOCIA_SE_A -> eusynesia
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1142b34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: for in that case everybody would have understanding [...] nor is it any one of the particular sciences, as medicine is the science of what pertains to health
+    trecho_gr: Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ εὐσυνεσία [...] οὔτε τις μία τῶν κατὰ μέρος ἐπιστημῶν, οἷον ἡ ἰατρικὴ περὶ ὑγιεινῶν
+    evidencia: entendimento (σύνεσις) e medicina (ἰατρικὴ) em antítese por οὔτε τις μία τῶν κατὰ μέρος ἐπιστημῶν: o entendimento não é nenhuma ciência particular, como a medicina
+    chain: synesis -> OPOE_SE_A -> iatrikos
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1142b34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: for in that case everybody would have understanding [...] nor is it any one of the particular sciences, as medicine is the science of what pertains to health and geometry the science concerned with magnitudes
+    trecho_gr: Ἔστι δὲ καὶ ἡ σύνεσις καὶ ἡ εὐσυνεσία [...] οὔτε τις μία τῶν κατὰ μέρος ἐπιστημῶν, οἷον ἡ ἰατρικὴ περὶ ὑγιεινῶν, ἡ γεωμετρία περὶ μεγέθη
+    evidencia: entendimento (σύνεσις) e geometria (γεωμετρία) em antítese por οὔτε τις μία τῶν κατὰ μέρος ἐπιστημῶν: o entendimento não é nenhuma ciência particular, como a geometria
+    chain: synesis -> OPOE_SE_A -> geometria
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a1
+    forma_gr: συνετοὺς
+    lema: synetos
+    termo_en: persons of understanding
+    polaridade: afirmada
+    trecho_en: the quality in virtue of which we call men persons of understanding or of good understanding
+    trecho_gr: καθ' ἃς λέγομεν συνετοὺς καὶ εὐσυνέτους
+    evidencia: [implícito] homens (implícito no sujeito de λέγομεν) qualificados como entendidos (συνετοὺς), acusativo plural
+    chain: synetos -> QUALIFICA -> anthropos
+    nota: a tradução verte συνετοὺς por uma perífrase ("persons of understanding")
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a5
+    forma_gr: σύνεσίς
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: but with those about which one may be in doubt and may deliberate [...] Understanding is not however the same thing as Prudence
+    trecho_gr: οὔτε γὰρ περὶ τῶν ἀεὶ ὄντων καὶ ἀκινήτων ἡ σύνεσίς ἐστιν οὔτε περὶ τῶν γιγνομένων ὁτουοῦν [...] ἀλλὰ περὶ ὧν ἀπορήσειεν ἄν τις καὶ βουλεύσαιτο
+    evidencia: entendimento (σύνεσίς) tem por domínio aquilo sobre o que se pode duvidar (ἀπορήσειεν), construído com περὶ + genitivo
+    chain: synesis -> APREENDE -> aporeo
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a5
+    forma_gr: σύνεσίς
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: but with those about which one may be in doubt and may deliberate [...] Understanding is not however the same thing as Prudence
+    trecho_gr: οὔτε γὰρ περὶ τῶν ἀεὶ ὄντων καὶ ἀκινήτων ἡ σύνεσίς ἐστιν οὔτε περὶ τῶν γιγνομένων ὁτουοῦν [...] ἀλλὰ περὶ ὧν ἀπορήσειεν ἄν τις καὶ βουλεύσαιτο
+    evidencia: entendimento (σύνεσίς) tem por domínio aquilo sobre o que se pode deliberar (βουλεύσαιτο), construído com περὶ + genitivo
+    chain: synesis -> APREENDE -> bouleuo
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a5
+    forma_gr: σύνεσίς
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: For Understanding does not deal with the things that exist for ever and are immutable
+    trecho_gr: οὔτε γὰρ περὶ τῶν ἀεὶ ὄντων καὶ ἀκινήτων ἡ σύνεσίς ἐστιν
+    evidencia: entendimento (σύνεσίς) e coisas eternas (τῶν ἀεὶ ὄντων) em antítese por οὔτε: o entendimento não trata do que é eterno
+    chain: synesis -> OPOE_SE_A -> aei
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a5
+    forma_gr: σύνεσίς
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: For Understanding does not deal with the things that exist for ever and are immutable [...] nor yet with all of the things that come into existence
+    trecho_gr: οὔτε γὰρ περὶ τῶν ἀεὶ ὄντων καὶ ἀκινήτων ἡ σύνεσίς ἐστιν οὔτε περὶ τῶν γιγνομένων ὁτουοῦν [...] οὔτε περὶ τῶν γιγνομένων ὁτουοῦν
+    evidencia: entendimento (σύνεσίς) e coisas que vêm a ser (τῶν γιγνομένων) em antítese por οὔτε: o entendimento não trata de tudo o que vem a ser
+    chain: synesis -> OPOE_SE_A -> gignomai
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a7
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Hence it is concerned with the same objects as Prudence [...] Understanding is not however the same thing as Prudence
+    trecho_gr: διὸ περὶ τὰ αὐτὰ μὲν τῇ φρονήσει ἐστίν [...] οὐκ ἔστι δὲ τὸ αὐτὸ σύνεσις καὶ φρόνησις
+    evidencia: entendimento (σύνεσις) e prudência (φρονήσει) associados por περὶ τὰ αὐτὰ: tratam das mesmas coisas
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a7
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding is not however the same thing as Prudence
+    trecho_gr: οὐκ ἔστι δὲ τὸ αὐτὸ σύνεσις καὶ φρόνησις
+    evidencia: entendimento (σύνεσις) e prudência (φρόνησις) em antítese por οὐκ ἔστι δὲ τὸ αὐτὸ: não são a mesma coisa
+    chain: synesis -> OPOE_SE_A -> phronesis
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a9
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: whereas Understanding merely makes judgements
+    trecho_gr: ἡ δὲ σύνεσις κριτικὴ μόνον
+    evidencia: entendimento (σύνεσις) qualificado como judicativo (κριτικὴ) por predicado adjetivo com cópula
+    chain: kritikos -> QUALIFICA -> synesis
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a9
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: for Prudence issues commands, since its end is a statement of what we ought to do or not to do, whereas Understanding merely makes judgements
+    trecho_gr: ἡ μὲν γὰρ φρόνησις ἐπιτακτική ἐστιν· τί γὰρ δεῖ πράττειν ἢ μή, τὸ τέλος αὐτῆς ἐστίν· ἡ δὲ σύνεσις κριτικὴ μόνον
+    evidencia: entendimento (σύνεσις) e prudência (φρόνησις) em antítese por μέν/δέ: esta ordena (ἐπιτακτική), aquela só julga (κριτικὴ μόνον)
+    chain: synesis -> OPOE_SE_A -> phronesis
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a10
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: For Understanding is the same as Good Understanding
+    trecho_gr: ταὐτὸ γὰρ σύνεσις καὶ εὐσυνεσία
+    evidencia: entendimento (σύνεσις) e bom entendimento (εὐσυνεσία) equiparados por ταὐτὸ, em série
+    chain: synesis -> ASSOCIA_SE_A -> eusynesia
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a10
+    forma_gr: συνετοὶ
+    lema: synetos
+    termo_en: a man of understanding
+    polaridade: afirmada
+    trecho_en: a man of understanding means a man of good understanding
+    trecho_gr: καὶ συνετοὶ καὶ εὐσύνετοι
+    evidencia: entendidos (συνετοὶ) e bem entendidos (εὐσύνετοι) equiparados por ταὐτὸ, em série
+    chain: synetos -> ASSOCIA_SE_A -> eusynetos
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a12
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Thus Understanding does not mean either the possession or the acquisition of Prudence
+    trecho_gr: ἔστι δ' οὔτε τὸ ἔχειν τὴν φρόνησιν οὔτε τὸ λαμβάνειν ἡ σύνεσις
+    evidencia: entendimento (σύνεσις) e possuir (τὸ ἔχειν) em antítese por οὔτε: o entendimento não é possuir a prudência
+    chain: synesis -> OPOE_SE_A -> echo
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a12
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Thus Understanding does not mean either the possession or the acquisition of Prudence
+    trecho_gr: ἔστι δ' οὔτε τὸ ἔχειν τὴν φρόνησιν οὔτε τὸ λαμβάνειν ἡ σύνεσις
+    evidencia: entendimento (σύνεσις) e adquirir (τὸ λαμβάνειν) em antítese por οὔτε: o entendimento não é adquirir a prudência
+    chain: synesis -> OPOE_SE_A -> lambano
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a13
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: in the same way as learning a thing is termed understanding it when we are employing the faculty of Scientific Knowledge
+    trecho_gr: ἀλλ' ὥσπερ τὸ μανθάνειν λέγεται συνιέναι, ὅταν χρῆται τῇ ἐπιστήμῃ
+    evidencia: entender (συνιέναι) e aprender (μανθάνειν) associados por ὥσπερ: aprender é dito entender
+    chain: syniemi -> ASSOCIA_SE_A -> manthano
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a13
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: in the same way as learning a thing is termed understanding it when we are employing the faculty of Scientific Knowledge
+    trecho_gr: ἀλλ' ὥσπερ τὸ μανθάνειν λέγεται συνιέναι, ὅταν χρῆται τῇ ἐπιστήμῃ
+    evidencia: entender (συνιέναι) usa a ciência (ἐπιστήμῃ) como instrumento, dativo com χρῆται
+    chain: syniemi -> MEIO_DE -> episteme
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a13
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: but when we employ the faculty of Opinion to judge what another person says about matters that are in the sphere of Prudence, we are said to understand
+    trecho_gr: ἀλλ' ὥσπερ τὸ μανθάνειν λέγεται συνιέναι [...] οὕτως ἐν τῷ χρῆσθαι τῇ δόξῃ ἐπὶ τὸ κρίνειν περὶ τούτων περὶ ὧν ἡ φρόνησίς ἐστιν, ἄλλου λέγοντος, καὶ κρίνειν καλῶς
+    evidencia: entender (συνιέναι) usa a opinião (δόξῃ) como instrumento, dativo com χρῆσθαι
+    chain: syniemi -> MEIO_DE -> doxa
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a13
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: but when we employ the faculty of Opinion to judge what another person says about matters that are in the sphere of Prudence, we are said to understand
+    trecho_gr: ἀλλ' ὥσπερ τὸ μανθάνειν λέγεται συνιέναι [...] οὕτως ἐν τῷ χρῆσθαι τῇ δόξῃ ἐπὶ τὸ κρίνειν περὶ τούτων περὶ ὧν ἡ φρόνησίς ἐστιν, ἄλλου λέγοντος, καὶ κρίνειν καλῶς
+    evidencia: entender (συνιέναι) tem por fim julgar (κρίνειν), construído com ἐπὶ τὸ + infinitivo
+    chain: syniemi -> RESULTA_EM -> krino
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a17
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: the use of the term Understanding to denote the quality that makes men persons of good understanding is derived from understanding as shown in learning
+    trecho_gr: καὶ ἐντεῦθεν ἐλήλυθε τοὔνομα ἡ σύνεσις, καθ' ἣν εὐσύνετοι, ἐκ τῆς ἐν τῷ μανθάνειν
+    evidencia: entendimento (σύνεσις) tem origem no aprender (ἐν τῷ μανθάνειν), construído com ἐκ τῆς
+    chain: synesis -> PROCEDE_DE -> manthano
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a18
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: in fact we often use to learn in the sense of to understand
+    trecho_gr: λέγομεν γὰρ τὸ μανθάνειν συνιέναι πολλάκις
+    evidencia: entender (συνιέναι) e aprender (μανθάνειν) associados por λέγομεν: aprender é dito entender
+    chain: syniemi -> ASSOCIA_SE_A -> manthano
+END ITEM
+
+ITEM @en1142b34
+    bekker: 1143a2
+    forma_gr: συνετοί
+    lema: synetos
+    termo_en: would have understanding
+    polaridade: negada
+    trecho_en: nor yet is it the same as Opinion, for in that case everybody would have understanding
+    trecho_gr: οὔθ' ὅλως τὸ αὐτὸ ἐπιστήμῃ ἢ δόξῃ (πάντες γὰρ ἂν ἦσαν συνετοί)
+    evidencia: oração irreal (ἂν + imperfeito ἦσαν), explicativa por γάρ: se o entendimento fosse o mesmo que a opinião (δόξῃ), todos seriam entendidos (συνετοί). A relação vale só na hipótese que o texto rejeita; a oração pressupõe que nem todos são entendidos.
+    chain: synetos -> PROCEDE_DE -> doxa
+END ITEM

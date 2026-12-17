@@ -1,0 +1,117 @@
+SOURCE @alkemade2024
+    description: This paper reviews evidence on how fast growth in renewable energy technologies can trigger social tipping dynamics that may accelerate a system-wide energy transition, including cascading effects to household energy demand.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Wind power; Solar power; Household-scale batteries; Heat pumps
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @alkemade2024
+    text: This paper reviews evidence on how the fast growth in renewable energy technologies can trigger social tipping dynamics that potentially accelerate a system-wide energy transition.
+    zone: Aim
+    chain: renewable_energy_growth -> INFLUENCES -> social_tipping_dynamics
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how the fast growth in renewable energy technologies can trigger social tipping dynamics"; reading: the review asks whether growth triggers tipping dynamics, without asserting an answer here.
+    chain: social_tipping_dynamics -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "potentially accelerate a system-wide energy transition"; reading: acceleration is framed as a possibility under review, hence investigated and positive.
+END ITEM
+
+ITEM @alkemade2024
+    text: It does so by reviewing a variety of literature across several disciplines addressing socio-technical dimensions of energy transitions.
+    zone: Method
+END ITEM
+
+ITEM @alkemade2024
+    text: The tipping dynamics in wind and solar power create potential for cascading effects to energy demand sectors, including household energy demand.
+    zone: Result
+    chain: tipping_dynamics -> ENABLES -> cascading_effects
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: wind and solar power; energy demand sectors including households
+    note: evidence: "create potential for cascading effects to energy demand sectors"; reading: tipping dynamics make cascading possible (facilitation, not necessity).
+END ITEM
+
+ITEM @alkemade2024
+    text: These most likely start with shift actions and adoption of household-scale batteries and heat pumps.
+    zone: Result
+    chain: shift_actions -> ENABLES -> cascading_effects
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: household energy demand
+    note: evidence: "most likely start with shift actions"; reading: hedged ('most likely') claim about where cascading begins; facilitation rather than necessity.
+    chain: household_battery_adoption -> ENABLES -> cascading_effects
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: shift_actions, heat_pump_adoption; setting: household energy demand
+    note: evidence: "adoption of household-scale batteries"; reading: hedged starting point of cascading effects.
+    chain: heat_pump_adoption -> ENABLES -> cascading_effects
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: shift_actions, household_battery_adoption; setting: household energy demand
+    note: evidence: "adoption of household-scale batteries and heat pumps"; reading: hedged starting point of cascading effects.
+END ITEM
+
+ITEM @alkemade2024
+    text: Key enablers are strong regulations incentivising reductions in demand and setting minimum efficiency levels for buildings and appliances.
+    zone: Result
+    chain: regulation -> ENABLES -> cascading_effects
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: regulations on demand reduction and minimum efficiency levels for buildings and appliances
+    note: evidence: "Key enablers are strong regulations"; reading: regulations are named as key enablers, a facilitation claim; the abstract does not name the outcome explicitly, so the cascading dynamics are inferred as the outcome.
+    observation: The outcome enabled is not named in the sentence; cascading effects are inferred from the surrounding argument.
+END ITEM
+
+ITEM @alkemade2024
+    text: While there is evidence of spillovers to more environmentally friendly behaviour, the extent of these and the key leverage points to bring them about present a knowledge gap.
+    zone: Gap
+END ITEM
+
+ITEM @alkemade2024
+    text: Moreover, these behavioural feedback loops require strong additional policy support to ``make them stick''.
+    zone: Result
+    chain: policy_support -> ENABLES -> behavioural_feedback_loops
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: household behavioural spillovers
+    note: evidence: "require strong additional policy support"; reading: policy support is stated as a requirement (prerequisite) for the loops to persist.
+END ITEM
+
+ITEM @alkemade2024
+    text: Understanding the economic and social tipping dynamics in a system can empower decision-makers, fostering realistic energy transition policies.
+    zone: Conclusion
+    chain: understanding_tipping_dynamics -> ENABLES -> energy_transition_policy
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "can empower decision-makers, fostering realistic energy transition policies"; reading: understanding facilitates better policy; stated as a contribution of the review.
+END ITEM
+
+ITEM @alkemade2024
+    text: This paper highlights energy communities as a promising niche for leveraging tipping dynamics.
+    zone: Conclusion
+    chain: energy_communities -> ENABLES -> tipping_dynamics
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "energy communities as a promising niche for leveraging tipping dynamics"; reading: energy communities facilitate leveraging tipping dynamics; 'promising' is a hedge on potential.
+END ITEM
+
+ITEM @alkemade2024
+    text: Ultimately, bridging the gap between these tipping dynamics and institutional reforms is crucial for unlocking the full potential of sustainable energy systems.
+    zone: Conclusion
+    chain: institutional_reform -> ENABLES -> sustainable_energy_systems
+    status: Hypothetical
+    sign: Not_applicable
+    condition: moderator: bridging with tipping dynamics
+    note: evidence: "bridging the gap ... is crucial for unlocking the full potential"; reading: a prescriptive prerequisite claim about what is needed, hence hypothetical.
+END ITEM

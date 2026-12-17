@@ -1,0 +1,84 @@
+SOURCE @billing2022
+    description: The study aims to understand the local context for gaining Social Licence to Operate for Multifunctional Offshore Installations combining fish farming with marine renewable energy at two potential deployment sites.
+    epistemic_model: Social Licence to Operate; Action Situations
+    method: Survey; Workshop
+    technology: Multifunctional offshore installations combining fish farming with marine renewable energy (wind and wave)
+    location_type: Offshore
+    geographic_context: Reggio Calabria; Islay
+    studied_population: Residents
+    scale: Macro
+    period: 2019
+END SOURCE
+
+ITEM @billing2022
+    text: There is increasing competition for space in coastal seas as new industrial sectors, such as Marine Renewable Energy (MRE) and Aquaculture, seek to expand.
+    zone: Background
+END ITEM
+
+ITEM @billing2022
+    text: Multi-Use - involving sharing of space and, in some cases, facilities - can lessen competition and reduce industry costs if societal and economic challenges can be overcome.
+    zone: Background
+    chain: co_location -> CONSTRAINS -> competition
+    status: Affirmed
+    sign: Not_applicable
+    condition: condition: societal and economic challenges overcome
+    note: evidence: "can lessen competition and reduce industry costs"; reading: multi-use reduces competition, conditional on overcoming challenges.
+    chain: co_location -> CONSTRAINS -> cost
+    status: Affirmed
+    sign: Not_applicable
+    condition: condition: societal and economic challenges overcome
+    note: evidence: "reduce industry costs"; reading: multi-use is claimed to reduce industry costs.
+END ITEM
+
+ITEM @billing2022
+    text: An example societal challenge is that of gaining Social Licence to Operate (SLO) for `Multifunctional Offshore Installations' (MOI) combining fish farming with MRE (from wind and waves) in a large floating structure.
+    zone: Object
+END ITEM
+
+ITEM @billing2022
+    text: This article reports a mixed-methods study at two potential MOI deployment sites in 2019, aiming to understand the local context for SLO.
+    zone: Aim
+END ITEM
+
+ITEM @billing2022
+    text: A survey was carried out in Reggio Calabria, Italy, with 108 respondents, and in Islay, Scotland, with 127 respondents.
+    zone: Method
+END ITEM
+
+ITEM @billing2022
+    text: A facilitated workshop in Reggio Calabria provided additional qualitative data.
+    zone: Method
+END ITEM
+
+ITEM @billing2022
+    text: Respondents thought better of MRE than fish-farming but remained moderately likely to eat fish produced in MOI.
+    zone: Result
+    observation: Comparative attitudes toward MRE versus fish-farming; no relation between distinct concepts is stated.
+END ITEM
+
+ITEM @billing2022
+    text: The majority distrusted regulators to control environmental impacts of the technology.
+    zone: Result
+    chain: regulation -> CONSTRAINS -> environmental_impact
+    status: Negated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "distrusted regulators to control environmental impacts"; reading: respondents doubt that regulators can limit environmental impacts; expressed as a perception, so the relation is coded as negated.
+    observation: The distrust is a perception held by the majority of respondents, not an assessed regulatory failure.
+END ITEM
+
+ITEM @billing2022
+    text: The main differences were that respondents in Reggio Calabria anticipated local benefits from MOI industrial activity, and were more likely to accept development by non-local owners than were people on Islay.
+    zone: Result
+    observation: Between-site differences in anticipated benefits and acceptance of non-local ownership; no relation is stated between distinct concepts.
+END ITEM
+
+ITEM @billing2022
+    text: We interpreted the findings in a conceptual framework that combines theory for SLO with theory for Action Situations, hypothesising that a community's diffuse and perhaps heterogenous opinions might `crystalise' around an issue during an Action Situation.
+    zone: Aim
+END ITEM
+
+ITEM @billing2022
+    text: The hypothesis will be tested when a prototype MOI is deployed near Reggio Calabria in 2021.
+    zone: Gap
+END ITEM

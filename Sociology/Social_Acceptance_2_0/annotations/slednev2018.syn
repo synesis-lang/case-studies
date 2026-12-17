@@ -1,0 +1,36 @@
+SOURCE @slednev2018
+    description: The study develops a power system model that treats the assignment of decentralised renewable electricity (RES-E) potentials to grid nodes as variable, to assess where and which RES-E capacities are likely to be expanded, demonstrated for the Republic of Ireland.
+    epistemic_model: Energy systems modelling; Power system planning
+    method: Modelling; Case study
+    technology: Wind onshore; Wind offshore; Bioenergy; Solar PV; Rooftop solar PV
+    location_type: Mixed
+    geographic_context: Republic of Ireland
+    stakeholders: Policymakers
+    scale: Meso
+    period: Not_specified
+END SOURCE
+
+ITEM @slednev2018
+    text: Since spatial wind onshore potentials are highest in the West and North of the country, this leads to a high capacity concentration in these areas.
+    zone: Result
+    chain: site_location -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: onshore wind in the West and North
+    note: evidence: "spatial wind onshore potentials are highest in the West and North"; reading: spatial potential leads to capacity concentration, a model result; insight: spatial resource distribution drives geographically concentrated deployment, which matters for siting acceptance.
+END ITEM
+
+ITEM @slednev2018
+    text: Including solar photovoltaics into the portfolio, particularly rooftop installations, however, leads to a significant cost increase but also to a more scattered capacity installation over the country.
+    zone: Result
+    chain: technology_choice -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Positive
+    condition: setting: including solar PV, particularly rooftop
+    note: evidence: "leads to a significant cost increase"; reading: model result for portfolio choice; insight: diversifying toward solar PV raises system cost.
+    chain: technology_choice -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: including solar PV, particularly rooftop
+    note: evidence: "more scattered capacity installation over the country"; reading: technology choice changes spatial pattern of deployment; insight: solar inclusion spreads deployment geographically, trading off against cost.
+END ITEM

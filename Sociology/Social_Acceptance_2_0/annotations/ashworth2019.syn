@@ -1,0 +1,71 @@
+SOURCE @ashworth2019
+    description: Compares public attitudes to low carbon energy technologies, especially carbon capture and storage (CCS), across Australia and China to identify factors associated with CCS support.
+    epistemic_model: Environmental psychology; Risk perception research
+    method: Survey; Factor analysis
+    technology: Carbon capture and storage; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Australia; China
+    stakeholders: General public; Urban residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @ashworth2019
+    text: One key criticism directed towards CCS has been its inability to gain public support.
+    zone: Background
+    chain: ccs -> CONSTRAINS -> public_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "its inability to gain public support"; reading: criticism framed as CCS failing to attract support; insight: lack of public support is positioned as a core obstacle to CCS.
+END ITEM
+
+ITEM @ashworth2019
+    text: However, male respondents, those who perceived themselves to have higher knowledge of CCS, and those who valued economic outcomes over environmental protection were more likely to support CCS - as long as the risks were not perceived to outweigh the benefits.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: moderator: risks not perceived to outweigh benefits
+    note: evidence: "higher knowledge of CCS"; reading: self-perceived knowledge goes with more support; insight: support depends on risk-benefit balance.
+    chain: economic_value -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those valuing economic outcomes over environmental protection; moderator: risks not perceived to outweigh benefits
+    note: evidence: "valued economic outcomes over environmental protection"; reading: economic priority associated with support; insight: economic framing favours CCS support.
+    chain: gender -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: male respondents; moderator: risks not perceived to outweigh benefits
+    note: evidence: "male respondents"; reading: men more likely to support; insight: support differs by gender.
+END ITEM
+
+ITEM @ashworth2019
+    text: The results found that for Australians who believed in human-induced climate change they were likely to be unsupportive of CCS.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Negative
+    condition: population: Australians
+    note: evidence: "believed in human-induced climate change they were likely to be unsupportive of CCS"; reading: belief reduces support; insight: climate concern can reduce rather than raise CCS support.
+END ITEM
+
+ITEM @ashworth2019
+    text: This opposition appears to be linked to no tolerance for extending fossil fuels as in our factor analysis CCS was aligned to fossil fuels in Australia.
+    zone: Result
+    chain: fossil_fuel_association -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Negative
+    condition: population: Australians
+    note: evidence: "no tolerance for extending fossil fuels"; reading: hedged (appears) interpretation of own findings; insight: perceiving CCS as extending fossil fuels drives opposition.
+END ITEM
+
+ITEM @ashworth2019
+    text: While there have been some technological advances, without parallel improvements in public acceptance of CCS, it will be difficult to see any commercial projects going forward in the near future.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "without parallel improvements in public acceptance of CCS"; reading: acceptance stated as prerequisite for commercial projects; insight: technological progress alone is insufficient for CCS deployment.
+END ITEM

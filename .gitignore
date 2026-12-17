@@ -16,8 +16,55 @@
 /Theology/Synesis/_piloto/
 /Theology/Synesis/*.json
 /Theology/Synesis/*.html
+# painel: dados.json traz a Almeida integral dos recortes (relacoes.* não traz)
+/Theology/Synesis/web/dados.json
+/Theology/Synesis/web.bak-painel-antigo/
+/Theology/Synesis/anotacoes.bak-revisao5/
+/Theology/Synesis/*.bak-*
+# synesis_ar: traduções inglesas com direitos em algumas jurisdições; mesma regra do synesis_nt
+/Theology/Synesis_Aristoteles/recortes/
+/Theology/Synesis_Aristoteles/.cache_textos/
+/Theology/Synesis_Aristoteles/_piloto/
+/Theology/Synesis_Aristoteles/*.json
+/Theology/Synesis_Aristoteles/anotacoes.bak-*/
+# Dashboard comparado: os dados trazem o texto integral dos recortes (Almeida e traduções)
+/Theology/Synesis_Comparado/web/dados_*.json
 
 # Credenciais por projeto (synesis-coder lê o .env da pasta do projeto)
 .env
 .env.*
 !.env.example
+# Thompson: downloaded sources and compiled JSON (tools/source.py fetches them)
+/Theology/Thompson_Chain_Reference/.cache/
+# Nave: downloaded module and compiled JSON (tools/nave_source.py fetches it)
+/Theology/Nave_Topical_Concordance/.cache/
+
+# Only Basic, Education, Sociology and Theology are updated on GitHub (Tests keeps what is already tracked)
+/Bloco_MODEL_Testes/
+/CNA_Exemplo/
+/ESA_Exemplo/
+/Exemplo_Tipos_Relacionais/
+/Observatorio-academico/
+/Ontologies/
+/Tests/
+/_bateria_ficha_conceito/
+/UFG.zip
+
+# Working material: test runs, caches, backups, review captures, logs
+__pycache__/
+*.pyc
+.impeccable/
+*.bak
+*.bak-*
+*.bak-*/
+_backups*/
+debug.log
+debug.log/
+/Sociology/Social_Acceptance_2_0/_teste_coder_016/
+/Sociology/Social_Acceptance_2_0/tools/pipeline_staged/saida/
+# Internal studies of the OTIC/DGT7 project
+/Sociology/OTIC_2_0/
+# Deployment scripts name the server
+deploy/
+# synesis_nt: the OKF export carries the full Almeida text
+/Theology/Synesis/okf/

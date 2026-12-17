@@ -1,0 +1,22 @@
+SOURCE @biddau2022
+    description: Systematic review of psychosocial research on decarbonization, examining how socio-psychological processes affect decarbonization and vice versa, and identifying research gaps and biases.
+    epistemic_model: Social psychology; Environmental psychology
+    method: Systematic review; Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @biddau2022
+    text: Following the PRISMA protocol, we reviewed 404 articles informing how socio-psychological processes affect decarbonization, and vice versa, and highlighting research gaps and biases.
+    zone: Aim
+    chain: social_norm -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how socio-psychological processes affect decarbonization, and vice versa"; reading: the review examines the relation without giving an answer; insight: psychosocial processes are treated as reciprocally linked to decarbonization.
+    observation: Socio-psychological processes are mapped to social_norm and decarbonization to energy_transition, as no closer existing concepts were available.
+END ITEM

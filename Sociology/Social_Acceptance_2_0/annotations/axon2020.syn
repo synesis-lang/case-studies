@@ -1,0 +1,63 @@
+SOURCE @axon2020
+    description: The study investigates acceptance of, and impacts on, a socioeconomically deprived community from implementing a biomass energy system in residential buildings near Liverpool, UK.
+    epistemic_model: Socio-technical transitions; Energy justice
+    method: Mixed methods; Survey; Focus groups; Interviews; Case study
+    technology: Residential biomass energy system
+    location_type: Onshore
+    geographic_context: Liverpool
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @axon2020
+    text: Given the changes to how residents pay for their energy in the study community, from prepayment meters to pay -as -you -use methods, considerations of `efficiency' are debated and framed on the cost of energy rather than from an environmental performance perspective.
+    zone: Result
+    chain: payment_method -> INFLUENCES -> efficiency_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Given the changes to how residents pay for their energy"; reading: payment change shapes how efficiency is framed, as cost not environment; insight: payment arrangements shift efficiency toward cost framing rather than environmental performance.
+END ITEM
+
+ITEM @axon2020
+    text: Although the intention of low -carbon energy transitions in low-income communities is to deliver economic and environmental benefits, many unintended social consequences arose from top -down decision -making choices and implementation mechanisms.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> social_consequence
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "many unintended social consequences arose from top -down decision -making"; reading: top-down choices produced unintended adverse effects; insight: well-intended low-carbon interventions can generate unintended social harms when decisions are top-down.
+END ITEM
+
+ITEM @axon2020
+    text: These processes exacerbate economic inequalities and inequities.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> inequality
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "These processes exacerbate economic inequalities and inequities"; reading: 'processes' refers to top-down decisions and implementation; insight: implementation processes can deepen existing economic inequality in low-income communities.
+    observation: 'These processes' refers to top-down decision-making and implementation mechanisms in the preceding sentence.
+END ITEM
+
+ITEM @axon2020
+    text: The successful implementation of a decentralised energy system requires more than a technological approach.
+    zone: Conclusion
+    chain: community_engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires more than a technological approach"; reading: prerequisite beyond technology; insight: successful deployment depends on social factors, not just technical delivery.
+    observation: Non-technological requirement is made explicit in the next sentence as community engagement.
+END ITEM
+
+ITEM @axon2020
+    text: In particular, attention needs to be given to how vulnerable people are affected by pricing and given clear information on how to use the new system.
+    zone: Conclusion
+    chain: pricing -> INFLUENCES -> vulnerable_households
+    status: Hypothetical
+    sign: Unspecified
+    condition: subgroup: vulnerable people
+    note: evidence: "how vulnerable people are affected by pricing"; reading: prescriptive need to attend to price effects; insight: pricing effects on vulnerable groups are central to acceptance outcomes.
+END ITEM

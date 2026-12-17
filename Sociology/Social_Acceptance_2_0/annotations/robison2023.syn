@@ -1,0 +1,33 @@
+SOURCE @robison2023
+    description: The study analyses a forward-looking SSH-driven research agenda for smart consumption in European energy transitions, identifying key shifts relative to earlier technical agendas.
+    epistemic_model: Social sciences and humanities energy research; Interdisciplinary energy studies
+    method: Delphi method
+    technology: Smart consumption
+    location_type: Not_specified
+    geographic_context: Europe
+    stakeholders: Experts
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @robison2023
+    text: European energy transition policies identify `smart consumption' as a key element of these efforts, which have previously been explored from a predominantly technical perspective thus often failing to identify or address fundamental interlinkages with social systems and consequences.
+    zone: Gap
+    chain: technological_advancement -> CONSTRAINS -> social_consequence
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "predominantly technical perspective thus often failing to identify or address fundamental interlinkages with social systems and consequences"; reading: technical framing limits attention to social consequences; insight: technically framed smart consumption research overlooks social consequences.
+    observation: Concept technological_advancement stands for the technical perspective of prior research.
+END ITEM
+
+ITEM @robison2023
+    text: Social Sciences and Humanities scholarship is essential to address these shifts in meaningful (rather than tokenistic) ways.
+    zone: Conclusion
+    chain: social_engagement -> ENABLES -> social_innovation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "essential to address these shifts"; reading: SSH scholarship stated as a prerequisite; insight: meaningful social-science involvement is framed as necessary for smart consumption shifts.
+    observation: Concepts approximate SSH scholarship and the shifts addressed.
+END ITEM

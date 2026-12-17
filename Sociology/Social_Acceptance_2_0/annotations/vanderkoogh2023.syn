@@ -1,0 +1,27 @@
+SOURCE @vanderkoogh2023
+    description: The study investigates how Dutch decision-makers prioritize indicators related to public electric vehicle charging across three future time scenarios.
+    epistemic_model: Multi-criteria decision analysis; Socio-technical transitions
+    method: Best-worst method
+    technology: Public electric vehicle charging
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: Policymakers; Service providers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @vanderkoogh2023
+    text: This development also raises new potential issues such as increased electricity demand, a lack of social acceptance, and infrastructural challenges in the built environment.
+    zone: Background
+    chain: deployment -> INFLUENCES -> energy_demand
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "raises new potential issues such as increased electricity demand"; reading: EV penetration is said to potentially raise demand, a potential issue; insight: EV roll-out is framed as creating system pressures alongside acceptance problems.
+    chain: deployment -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "a lack of social acceptance"; reading: lack of acceptance is listed as a potential issue raised by EV development; insight: EV diffusion may itself erode social acceptance.
+    observation: Deployment stands for EV penetration of the market.
+END ITEM

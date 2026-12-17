@@ -1,0 +1,32 @@
+SOURCE @wang2021a
+    description: The study evaluates the renewable energy production capabilities of 42 countries with a hybrid DEA Window and fuzzy TOPSIS methodology, to help countries understand their potential for renewable energy production.
+    epistemic_model: Energy policy; Multi-criteria decision analysis
+    method: Data envelopment analysis; Fuzzy TOPSIS
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Norway; United Kingdom; Kuwait; Australia; Netherlands; United Arab Emirates; United States; Japan; Colombia; Italy
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @wang2021a
+    text: Climate change and air pollution are among the key drivers of energy transition worldwide.
+    zone: Background
+    chain: climate_change_belief -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Climate change and air pollution are among the key drivers of energy transition"; reading: stated as established context with driver wording, so INFLUENCES; insight: environmental pressures are framed as motivating the energy transition. Concept 'climate change' is mapped to the closest existing concept.
+    observation: Air pollution is also named as a driver but has no matching existing concept; only climate change is coded.
+END ITEM
+
+ITEM @wang2021a
+    text: Understanding the potential and capabilities to produce renewable energy resources is a crucial pre-requisite for countries to utilize them and to scale up clean and stable sources of electricity generation.
+    zone: Background
+    chain: knowledge -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial pre-requisite for countries to utilize them and to scale up"; reading: prerequisite wording gives ENABLES; insight: knowing national production capability is framed as necessary for scaling up renewables.
+END ITEM

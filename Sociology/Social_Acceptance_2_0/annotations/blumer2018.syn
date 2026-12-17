@@ -1,0 +1,60 @@
+SOURCE @blumer2018
+    description: Investigates how public support for the Swiss national energy transition strategy differs from support for specific technologies (hydropower expansion and deep geothermal energy) and what factors influence each.
+    epistemic_model: Political psychology; Social acceptance of energy technologies
+    method: Survey
+    technology: Hydropower; Deep geothermal energy
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @blumer2018
+    text: Energy system transitions in democracies require that national interests and central planning are reconciled with the public's preferences.
+    zone: Background
+    chain: public_support -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: democracies
+    note: evidence: "require that national interests and central planning are reconciled with the public's preferences"; reading: requirement wording gives ENABLES with public preferences as prerequisite; insight: transitions in democracies depend on aligning central planning with public preferences.
+    observation: Public preferences are mapped to public_support.
+END ITEM
+
+ITEM @blumer2018
+    text: We investigate these questions empirically with a survey (N = 640), focusing on understanding the role lay-people's expectations about the future energy system, political ideology, and future orientation play in generating support for these two levels of public support and for two technologies with different characteristics.
+    zone: Aim
+    chain: expectation -> INFLUENCES -> public_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "expectations about the future energy system"; reading: role in generating support is examined without a stated answer; insight: expectations are tested as a driver of support at both strategy and technology levels.
+    chain: political_partisanship -> INFLUENCES -> public_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "political ideology"; reading: ideology examined as a driver of support, direction unspecified; insight: ideology is treated as a candidate driver of support.
+    observation: Political ideology is mapped to political_partisanship; future orientation is not given a concept.
+END ITEM
+
+ITEM @blumer2018
+    text: We find that while support for an energy transition is well explained by above factors, this is true to a much lesser extent for technology support.
+    zone: Result
+    chain: expectation -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: support for energy transition (strong explanation) versus technology support (much weaker)
+    note: evidence: "well explained by above factors"; reading: the factors explain transition support well and technology support far less; insight: the same drivers explain strategy-level support far better than technology-level support.
+    observation: The factors are expectations, ideology and future orientation, referenced as 'above factors'.
+END ITEM
+
+ITEM @blumer2018
+    text: One conclusion is that support for an energy transition and for energy technologies is politicized to varying degrees, which is why their acceptability may be less shaped by their objective characteristics, but rather by subjective perceptions and beliefs the public holds towards them.
+    zone: Conclusion
+    chain: risk_perception -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "shaped by ... subjective perceptions and beliefs"; reading: hedged with 'may', presented as speculative explanation; insight: acceptability may rest on subjective beliefs more than on objective technology characteristics.
+    observation: Subjective perceptions are loosely mapped to risk_perception.
+END ITEM

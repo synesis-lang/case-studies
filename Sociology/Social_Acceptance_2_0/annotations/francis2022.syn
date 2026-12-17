@@ -1,0 +1,52 @@
+SOURCE @francis2022
+    description: The study re-examines the role and potential of network governance in Ghana's renewable energy transition toward low-carbon objectives.
+    epistemic_model: Network governance; Socio-technical transitions
+    method: Interviews
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Ghana
+    stakeholders: Experts; Policymakers; Developers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @francis2022
+    text: Lack of comprehensive consultations with relevant stakeholders leads to lower acceptance of the policy model and sometimes lack of policy awareness.
+    zone: Result
+    chain: community_engagement -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Lack of comprehensive consultations with relevant stakeholders leads to lower acceptance"; reading: lack of consultation is coded through consultation (community_engagement) with a positive effect on acceptance; insight: inadequate stakeholder consultation undermines acceptance of the policy model.
+    chain: community_engagement -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "sometimes lack of policy awareness"; reading: lack of consultation sometimes reduces policy awareness; insight: consultation also supports awareness of policy.
+END ITEM
+
+ITEM @francis2022
+    text: Again, the unavailability and affordability of renewable energy technologies and access to credit facilities is a significant hurdle to long-term renewable transition.
+    zone: Result
+    chain: financing -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "access to credit facilities is a significant hurdle to long-term renewable transition"; reading: limited credit access hinders the transition; insight: financing access is a barrier to the transition.
+    chain: cost -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "unavailability and affordability of renewable energy technologies"; reading: technology unaffordability hinders the transition; insight: affordability is a barrier.
+END ITEM
+
+ITEM @francis2022
+    text: The study participants believe that the involvement of relevant energy experts and stakeholders devoid of any political biases is instrumental in accelerating renewable energy transitions, as emphasized in the proposed framework.
+    zone: Result
+    chain: stakeholder_perspective -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: condition: stakeholders free of political bias
+    note: evidence: "instrumental in accelerating renewable energy transitions"; reading: participants' belief that unbiased expert and stakeholder involvement speeds the transition; insight: depoliticised stakeholder involvement is seen as an accelerator.
+    observation: Attributed to the study participants.
+END ITEM

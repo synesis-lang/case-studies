@@ -1,0 +1,36 @@
+SOURCE @hoedl2022
+    description: The paper examines the risk that a lack of public support (social license) undermines commercial fusion energy and describes methods to achieve such support.
+    epistemic_model: Responsible research and innovation; Science and technology studies
+    method: Case study
+    technology: Fusion energy
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @hoedl2022
+    text: Despite recent technical advances, there is a risk that commercial-scale fusion will not play a substantial role in mitigating climate change or alleviating energy poverty due to a lack of public or community support, often referred to as a lack of a social license.
+    zone: Background
+    chain: public_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "a lack of public or community support"; reading: lack of support is framed as a risk to fusion's role, so support is a prerequisite; insight: technical progress alone does not secure fusion's societal contribution without public support.
+END ITEM
+
+ITEM @hoedl2022
+    text: Conventional approaches to this challenge, such as risk-reducing technical solutions (e.g., replacing fission with fusion), or better ``communication'' or ``education,'' are unlikely, on their own, to be sufficient to mitigate this risk.
+    zone: Gap
+    chain: communication -> ENABLES -> social_acceptance
+    status: Negated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "unlikely, on their own, to be sufficient"; reading: conventional approaches are judged insufficient alone; insight: communication and education are not enough by themselves for acceptance.
+    chain: education_training -> ENABLES -> social_acceptance
+    status: Negated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "unlikely, on their own, to be sufficient"; reading: conventional approaches are judged insufficient alone; insight: communication and education are not enough by themselves for acceptance.
+END ITEM

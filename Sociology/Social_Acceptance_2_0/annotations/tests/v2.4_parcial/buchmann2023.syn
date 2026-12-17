@@ -1,0 +1,49 @@
+SOURCE @buchmann2023
+    description: The paper develops a Responsible Research and Innovation (RRI) based indicator system, with an application guideline, to steer the design of energy transition innovations and improve their social acceptance.
+    epistemic_model: Responsible Research and Innovation
+    method: Not specified
+    technology: Energy transition innovations
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @buchmann2023
+    text: Efforts to reduce global greenhouse gas emissions have had limited success.
+    zone: Background
+END ITEM
+
+ITEM @buchmann2023
+    text: For many, the hopes rest on new energy innovations to advance the energy transition process.
+    zone: Background
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the hopes rest on new energy innovations to advance the energy transition process"; reading: innovation is hoped to make the transition possible, an expectation held by many rather than a tested finding.
+    observation: Expectation attributed to unspecified actors ('for many').
+END ITEM
+
+ITEM @buchmann2023
+    text: In this paper, we develop a Responsible Research and Innovation (RRI) base indicator system to steer the design of innovations in the field of energy transition innovations and, thus, improve social acceptance of these innovations.
+    zone: Aim
+    chain: design -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: moderator: RRI-based indicator system guiding design
+    note: evidence: "to steer the design of innovations ... and, thus, improve social acceptance of these innovations"; reading: steering design via the indicator system is intended to improve acceptance, a proposed rather than tested effect.
+END ITEM
+
+ITEM @buchmann2023
+    text: We propose a guideline for its application to assist R&D performing organizations and funding organizations in the design, selection, and communication of research proposals.
+    zone: Conclusion
+    observation: Practical contribution proposed by the study; no relation between concepts is expressed.
+END ITEM
+
+ITEM @buchmann2023
+    text: The indicator system is intended to promote early integration of environmental and social aspects, support the formation of teams aware of the different responsibility aspects of innovation, and monitor progress in regard to relevant RRI dimensions.
+    zone: Conclusion
+    observation: States intended functions of the indicator system; the abstract does not express a defensible relation between substantive concepts.
+END ITEM

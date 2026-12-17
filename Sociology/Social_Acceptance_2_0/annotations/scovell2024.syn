@@ -1,0 +1,72 @@
+SOURCE @scovell2024
+    description: The study examines how support for energy transition narratives and other social licence factors influence local acceptance of large-scale solar farms.
+    epistemic_model: Social licence to operate; Environmental psychology
+    method: Survey; Network modelling
+    technology: Large-scale solar farms
+    location_type: Onshore
+    geographic_context: Australia
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @scovell2024
+    text: This research explores how a new concept, support for energy transition narratives, and other commonly applied social licence factors influence local acceptance of large-scale solar farms.
+    zone: Aim
+    chain: support -> INFLUENCES -> community_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "support for energy transition narratives, and other commonly applied social licence factors influence local acceptance"; reading: investigated influence on local acceptance; insight: broader narrative support is examined alongside social licence factors as a driver of local acceptance.
+    observation: Support refers to support for energy transition narratives.
+END ITEM
+
+ITEM @scovell2024
+    text: Producing renewable electricity re-quires deploying more large-scale renewable technology infrastructure and support of host communities will be paramount.
+    zone: Background
+    chain: community_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "support of host communities will be paramount"; reading: a prerequisite stated as a future requirement; insight: host community support is framed as necessary for infrastructure rollout.
+END ITEM
+
+ITEM @scovell2024
+    text: Moreover, there is a lack of research considering how broader environmental worldview and beliefs about the energy transition influence local level support for renewable energy infra-structure.
+    zone: Gap
+    chain: climate_change_belief -> INFLUENCES -> community_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how broader environmental worldview and beliefs about the energy transition influence local level support"; reading: unresolved relation identified as a gap; insight: effects of broader worldviews on local support remain understudied.
+END ITEM
+
+ITEM @scovell2024
+    text: Results reveal that general support for renewables in the energy transition had relatively strong direct and indirect associations with local acceptance in addition to social licence factors.
+    zone: Result
+    chain: support -> RELATES-TO -> community_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "relatively strong direct and indirect associations with local acceptance"; reading: association from network modelling, direction not stated explicitly but support and acceptance are aligned; insight: general support for renewables is strongly linked to local acceptance.
+END ITEM
+
+ITEM @scovell2024
+    text: Conversely, beliefs about the energy transition beyond the role for renewables (i.e., support for the role of natural gas, support for exporting fossil fuels and willingness to make trade-offs for a faster energy transition) had relatively weak effects on local acceptance and other social licence factors.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: beliefs beyond the role for renewables (natural gas, fossil fuel exports, trade-offs)
+    note: evidence: "had relatively weak effects on local acceptance"; reading: weak effect; insight: beliefs about fossil fuels and trade-offs matter little for local acceptance.
+END ITEM
+
+ITEM @scovell2024
+    text: The findings suggest that individual alignment with broader energy transition narratives explains local solar farm support beyond social licence factors.
+    zone: Conclusion
+    chain: socio-technical_narrative -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "individual alignment with broader energy transition narratives explains local solar farm support"; reading: hedged interpretation of findings; insight: narrative alignment adds explanatory power beyond social licence factors.
+END ITEM

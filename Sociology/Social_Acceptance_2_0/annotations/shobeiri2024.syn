@@ -1,0 +1,26 @@
+SOURCE @shobeiri2024
+    description: The study presents a modified DICE model with fuzzy logic to support Ontario's energy transition by replacing fossil fuel power plants with SMRs, solar, wind and hydro.
+    epistemic_model: Integrated assessment modelling; Energy transition planning
+    method: Modelling; Case study; Fuzzy logic optimization
+    technology: Small Modular Reactors; Solar; Wind; Hydro
+    location_type: Not_specified
+    geographic_context: Ontario
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @shobeiri2024
+    text: The optimization of construction rates using fuzzy logic shows that the pace of deployment is influenced by critical factors such as resource availability, policy support, and public acceptance.
+    zone: Result
+    chain: policy_support -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "pace of deployment is influenced by critical factors such as resource availability, policy support, and public acceptance"; reading: affirmed model finding, direction unspecified; insight: policy backing shapes how fast clean energy is built.
+    chain: public_acceptance -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "pace of deployment is influenced by critical factors such as ... public acceptance"; reading: acceptance is one of several parallel factors; insight: public acceptance is treated as a modelled determinant of deployment pace.
+END ITEM

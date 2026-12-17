@@ -1,0 +1,31 @@
+SOURCE @delbarrioalvarez2024
+    description: Comparative analysis of public preferences for renewable energy sources in eight major urban areas across seven Southeast Asian countries, to support a sustainable energy transition.
+    epistemic_model: Environmental psychology; Energy social science
+    method: Survey
+    technology: Solar PV; Wind; Hydro; Geothermal; Bioenergy
+    location_type: Not_specified
+    geographic_context: Southeast Asia
+    stakeholders: Citizens
+    scale: Macro
+END SOURCE
+
+ITEM @delbarrioalvarez2024
+    text: These similarities and differences in preferences for renewable energy sources appear to be associated with varying levels of knowledge or familiarity with each source, which is consistent with differing willingness to pay for each source.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "appear to be associated with varying levels of knowledge or familiarity"; reading: hedged association between knowledge and preferences, direction not stated; insight: preferences for renewables track how familiar people are with each source, not only their general attitudes.
+    observation: Preferences for renewable sources are mapped to the concept public_support.
+END ITEM
+
+ITEM @delbarrioalvarez2024
+    text: These findings highlight the necessity for policies that address this apparent lack of understanding of how the transition to a sustainable energy system and each renewable energy technology can help mitigate the impact of environmental problems highlighted in each society.
+    zone: Conclusion
+    chain: policy -> ENABLES -> knowledge
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessity for policies that address this apparent lack of understanding"; reading: prescriptive requirement, so hypothetical; insight: the knowledge gap about renewables' environmental benefits is framed as a policy-addressable barrier to the transition.
+END ITEM

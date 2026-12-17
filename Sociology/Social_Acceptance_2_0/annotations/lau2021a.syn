@@ -1,0 +1,62 @@
+SOURCE @lau2021a
+    description: Review of the salient features of the energy transition from a high to a low carbon economy, focusing on the role of carbon capture and storage (CCS) and ways to accelerate its implementation.
+    epistemic_model: Energy transition studies; Energy policy
+    method: Literature review
+    technology: Carbon capture and storage; Blue hydrogen
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @lau2021a
+    text: Carbon capture and storage (CCS) technologies will play a major role in this energy transition by decarbonizing existing and new fossil fuel power plants and the production of low-carbon fossil-fuel-based blue hydrogen.
+    zone: Result
+    chain: ccs -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "CCS technologies will play a major role in this energy transition"; reading: forward-looking claim about CCS enabling the transition, so Hypothetical; insight: CCS is positioned as a necessary component of decarbonisation pathways based on fossil assets.
+END ITEM
+
+ITEM @lau2021a
+    text: However, the slow pace of CCS implementation is concerning and is due, in part, to too low of an oil price to make CO2-enhanced oil recovery profitable, lack of financial incentives for CO2 geological storage, low public acceptance, lack of consistent government energy policy and CCS regulations, and high capital investment.
+    zone: Result
+    chain: economic_incentive -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: CO2 geological storage
+    note: evidence: "lack of financial incentives for CO2 geological storage"; reading: lack of incentives is coded as the incentive relation with the deficit noted; insight: absent incentives are a cause of slow CCS rollout.
+    chain: public_acceptance -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "low public acceptance"; reading: low acceptance given as partial cause of slow implementation; insight: public acceptance is one of several co-occurring barriers to CCS.
+    chain: policy -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of consistent government energy policy and CCS regulations"; reading: lack of consistent policy and regulation is a deficit of the policy relation; insight: policy inconsistency undermines CCS deployment.
+    chain: cost -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: high capital investment
+    note: evidence: "high capital investment"; reading: cost named as a barrier; insight: capital intensity limits CCS rollout.
+    observation: The 'in part' hedge indicates several co-occurring causes.
+END ITEM
+
+ITEM @lau2021a
+    text: Among others, they include establishing regional CCS corridors to make use of economy of scale, public CCS engagement, carbon pricing, and using public-private partnership for financing, technology transfer, and linking up different stakeholders.
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> ccs_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public CCS engagement"; reading: proposed way to accelerate implementation, so Hypothetical; insight: engagement is proposed as an acceleration lever.
+    chain: public_private_cooperation -> ENABLES -> financing
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public-private partnership for financing"; reading: proposal, untested; insight: cooperation is proposed to unlock finance for CCS.
+END ITEM

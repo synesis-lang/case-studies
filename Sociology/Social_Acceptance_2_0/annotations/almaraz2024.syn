@@ -1,0 +1,21 @@
+SOURCE @almaraz2024
+    description: The study identifies, ranks and discusses the social criteria related to the hydrogen economy to support the design of sustainable hydrogen networks.
+    epistemic_model: Sustainability assessment; Energy systems modelling
+    method: Systematic review; Literature review
+    technology: Hydrogen
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @almaraz2024
+    text: The inclusion of sustainability criteria is crucial for the adequate design/deployment of resilient hydrogen networks.
+    zone: Background
+    chain: sustainability_criteria -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for the adequate design/deployment of resilient hydrogen networks"; reading: crucial implies a prerequisite, so ENABLES; insight: sustainability criteria are framed as a precondition for adequate hydrogen network deployment.
+END ITEM

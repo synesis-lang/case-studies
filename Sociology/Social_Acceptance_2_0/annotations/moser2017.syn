@@ -1,0 +1,78 @@
+SOURCE @moser2017
+    description: The study analyses how control over appliance use and data security perceptions influence the social acceptance of household load-shifting programmes using smart appliances.
+    epistemic_model: Social psychology; Technology acceptance research
+    method: Online experiment
+    technology: Smart appliances for load-shifting; Smart grid; Smart metering
+    location_type: Onshore
+    geographic_context: Switzerland
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @moser2017
+    text: However, load-shifting requires the adoption of smart grid and smart metering technologies, which the public often views as a form of surrender to a lack of control and data security issues.
+    zone: Background
+    chain: adoption -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "load-shifting requires the adoption of smart grid and smart metering technologies"; reading: requirement wording gives prerequisite direction; insight: load-shifting depends on adopting technologies that the public may distrust.
+    observation: Deployment stands for load-shifting programme implementation.
+END ITEM
+
+ITEM @moser2017
+    text: This paper analyses how control over the use of appliances and data security perceptions influence the social acceptance of load-shifting programmes via a social psychological online experiment (N = 250) by taking the example of the dishwasher.
+    zone: Aim
+    chain: agency_approval -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how control over the use of appliances ... influence the social acceptance"; reading: investigated effect; insight: perceived control over appliances is posited as a driver of acceptance of load-shifting.
+    chain: risk_perception -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "data security perceptions influence the social acceptance"; reading: investigated effect; insight: data security concerns are treated as a potential driver of acceptance.
+    observation: Control over appliances is coded as agency_approval, the closest existing concept; data security perceptions as risk_perception.
+END ITEM
+
+ITEM @moser2017
+    text: Results suggest a significant causal influence of the level of control over appliance on the acceptance of a load-shifting programme.
+    zone: Result
+    chain: agency_approval -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "significant causal influence of the level of control over appliance"; reading: experimental finding, hedged with suggest; insight: control over appliances causally shapes acceptance of load-shifting.
+END ITEM
+
+ITEM @moser2017
+    text: In situations where participants perceived a lack of control over their appliance, acceptance levels dropped significantly.
+    zone: Result
+    chain: agency_approval -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: participants perceiving a lack of control
+    note: evidence: "perceived a lack of control ... acceptance levels dropped significantly"; reading: lack of control lowers acceptance, so more control goes with more acceptance; insight: loss of control sharply reduces acceptance.
+END ITEM
+
+ITEM @moser2017
+    text: Regarding data security, experimental manipulation has been unsuccessful; therefore, no valid conclusions can be drawn regarding this factor.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> social_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "no valid conclusions can be drawn regarding this factor"; reading: failed manipulation leaves effect untested; insight: the role of data security in acceptance remains unresolved.
+END ITEM
+
+ITEM @moser2017
+    text: These results indicate the presence of serious concerns regarding the control of appliances when people are asked to consider a load-shifting programme.
+    zone: Conclusion
+    chain: agency_approval -> CONSTRAINS -> acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "serious concerns regarding the control of appliances"; reading: concerns over control limit acceptance; insight: control concerns are a serious barrier to load-shifting acceptance.
+END ITEM

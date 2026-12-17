@@ -1,0 +1,54 @@
+SOURCE @pol1342b8
+END SOURCE
+
+ITEM @pol1342b8
+    bekker: 1342b8
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: connoisseurs
+    polaridade: afirmada
+    trecho_en: the connoisseurs of music offer many proofs
+    trecho_gr: οἱ περὶ τὴν σύνεσιν ταύτην
+    evidencia: [implícito] o sujeito de λέγουσιν é o artigo substantivado οἱ (os que), cujo referente são os conhecedores de música mencionados na tradução como "the connoisseurs of music"; o artigo rege o sintagma preposicionado περὶ τὴν σύνεσιν ταύτην (acerca deste entendimento), indicando que esses indivíduos possuem ou exercem a σύνεσις.
+    chain: hoi -> EXERCE -> synesis
+    nota: A tradução verte οἱ περὶ τὴν σύνεσιν ταύτην por "the connoisseurs of music", uma paráfrase que não traduz literalmente σύνεσιν.
+END ITEM
+
+ITEM @pol1342b8
+    bekker: 1342b8
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: connoisseurs
+    polaridade: afirmada
+    trecho_en: the connoisseurs of music offer many proofs, saying, among other things, that Philoxenus [...] fell back by the very nature of things into the more appropriate Phrygian
+    trecho_gr: οἱ περὶ τὴν σύνεσιν ταύτην [...] ὅτι Φιλόξενος [...] ἐξέπεσεν εἰς τὴν φρυγιστὶ τὴν προσήκουσαν ἁρμονίαν πάλιν
+    evidencia: A σύνεσις é delimitada pelo sintagma preposicionado περὶ τὴν σύνεσιν ταύτην (acerca deste entendimento), cujo referente ταύτην aponta para o domínio da discussão anterior: a adequação das harmonias (ἁρμονιῶν) aos estados emocionais, especificamente a identificação do ditirambo como frígio. O entendimento tem por objeto as harmonias.
+    chain: synesis -> APREENDE -> harmonia
+    nota: O referente ταύτην remete à discussão sobre a harmonia frígia e o ditirambo em 1342b6-7.
+END ITEM
+
+ITEM @pol1342b8
+    bekker: 1342b8
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: connoisseurs
+    polaridade: afirmada
+    trecho_en: the connoisseurs of music offer many proofs
+    trecho_gr: οἱ περὶ τὴν σύνεσιν ταύτην [...] λέγουσιν
+    evidencia: Os que têm a σύνεσις (οἱ περὶ τὴν σύνεσιν) são o sujeito do verbo λέγουσιν (oferecem provas, literalmente 'dizem'). A posse do entendimento está associada à capacidade de apresentar demonstrações (παραδείγματα λέγουσιν).
+    chain: synesis -> ASSOCIA_SE_A -> lego
+    nota: A tradução verte λέγουσιν por "offer many proofs", explicitando o conteúdo do dizer.
+END ITEM
+
+ITEM @pol1342b8
+    bekker: 1342b8
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: connoisseurs
+    polaridade: afirmada
+    trecho_en: the connoisseurs of music offer many proofs, saying [...] that Philoxenus [...] fell back by the very nature of things into the more appropriate Phrygian
+    trecho_gr: οἱ περὶ τὴν σύνεσιν ταύτην [...] λέγουσιν [...] ὅτι Φιλόξενος [...] ὑπὸ τῆς φύσεως αὐτῆς ἐξέπεσεν εἰς τὴν φρυγιστὶ τὴν προσήκουσαν ἁρμονίαν πάλιν
+    evidencia: O exemplo oferecido por quem tem a σύνεσις (οἱ περὶ τὴν σύνεσιν) menciona que Filóxeno foi compelido pela própria natureza (ὑπὸ τῆς φύσεως αὐτῆς) a retornar à harmonia frígia. O entendimento musical apreende a força da natureza (φύσις) que determina a adequação das harmonias.
+    chain: synesis -> APREENDE -> physis
+    nota: A relação é indireta: o conteúdo do que é dito por quem tem σύνεσις revela o objeto do entendimento.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @kunneke2015
+    description: The article addresses how to align offshore energy systems with moral and social values, not only technical and economic ones, by developing a framework relating embedded values to societal acceptability.
+    epistemic_model: Value sensitive design; Capabilities approach; Ethics of technology
+    method: Not specified
+    technology: Offshore energy systems
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kunneke2015
+    text: We elaborate a theoretical framework that allows us to make a systematic inventory of embedded values of offshore energy systems and relate them to their societal acceptability.
+    zone: Aim
+    chain: social_criteria -> RELATES-TO -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "relate them to their societal acceptability"; reading: the framework links embedded values of offshore energy systems to acceptability, no direction stated; insight: acceptability is framed as tied to the values embedded in technology design.
+    observation: Embedded values are mapped to the concept social_criteria.
+END ITEM
+
+ITEM @kunneke2015
+    text: By characterizing both objects and subjects of acceptability, we shed light on ways to identify areas of value conflicts that must be addressed in purposeful design.
+    zone: Result
+    chain: social_acceptance -> RELATES-TO -> conflict
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "identify areas of value conflicts"; reading: characterizing objects and subjects of acceptability helps locate value conflicts; insight: acceptability analysis can reveal where value conflicts arise that design must address.
+END ITEM

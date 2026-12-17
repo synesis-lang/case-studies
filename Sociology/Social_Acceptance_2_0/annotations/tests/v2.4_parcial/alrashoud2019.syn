@@ -1,0 +1,73 @@
+SOURCE @alrashoud2019
+    description: The study examines factors that motivate or impede individuals in Saudi Arabia from purchasing small-scale residential solar photovoltaic systems, based on the diffusion of innovations theory.
+    epistemic_model: Diffusion of innovations theory
+    method: Survey
+    technology: Residential solar photovoltaic systems
+    location_type: Onshore
+    geographic_context: Saudi Arabia
+    studied_population: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @alrashoud2019
+    text: However, the number of applications to install this technology in residences is significantly low.
+    zone: Gap
+END ITEM
+
+ITEM @alrashoud2019
+    text: Social acceptance of solar energy is essential for a successful energy transition.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Social acceptance of solar energy is essential for a successful energy transition"; reading: essential signals a prerequisite, so ENABLES with acceptance first.
+END ITEM
+
+ITEM @alrashoud2019
+    text: Hence, the present study aims to examine factors that may potentially motivate or impede individuals from purchasing RSPSs based on the diffusion of innovations theory.
+    zone: Aim
+    observation: Aim stated without a specific relation; factors are examined generally.
+END ITEM
+
+ITEM @alrashoud2019
+    text: A cross-sectional, web-based survey is conducted including 1498 participants from the five main regions of Saudi Arabia.
+    zone: Method
+END ITEM
+
+ITEM @alrashoud2019
+    text: Results revealed a good cognition level in relation to solar energy, where the majority (64-83%) of respondents are aware of the benefits.
+    zone: Result
+END ITEM
+
+ITEM @alrashoud2019
+    text: An overwhelming proportion of the respondents (97%) associate RSPSs with a significantly positive image, with no significant variation in the acceptance or rejection rates among the five areas covered by the survey (p = 0.1).
+    zone: Result
+    observation: No variation in acceptance across regions was found, but region is not a concept with a substantive relation here.
+END ITEM
+
+ITEM @alrashoud2019
+    text: The results also show high statistical significance for the differences between RSPS acceptors and rejecters in all innovation attributes (p ¡ 0.001). However, the perception of relative advantage has a higher correlation with acceptance RSPSs.
+    zone: Result
+    chain: perceived_relative_advantage -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: joint with: other innovation attributes
+    note: evidence: "the perception of relative advantage has a higher correlation with acceptance RSPSs"; reading: correlational wording gives RELATES-TO; sign Positive assumed from advantage associated with acceptance.
+END ITEM
+
+ITEM @alrashoud2019
+    text: These perceived advantages were of rather long-term nonfinancial benefits, such as environmental protection against global warming and provision of unlimited power, rather than the revenue related to direct costs benefits.
+    zone: Result
+END ITEM
+
+ITEM @alrashoud2019
+    text: The study also revealed that the installation cost was the most significant barrier to adopting the RSPS, which can be a focus for RSPS dissemination policies.
+    zone: Conclusion
+    chain: installation_cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "installation cost was the most significant barrier to adopting the RSPS"; reading: barrier wording maps to CONSTRAINS with cost as limiter.
+END ITEM

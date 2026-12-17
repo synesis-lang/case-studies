@@ -1,0 +1,54 @@
+SOURCE @rhetal1420b11
+END SOURCE
+
+ITEM @rhetal1420b11
+    bekker: 1420b12
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: wise
+    polaridade: afirmada
+    trecho_en: so is wise reason an object of contentment
+    trecho_gr: οὕτω λόγος συνετὸς ἀγαπητός
+    evidencia: συνετὸς (synetos) qualifica λόγος (logos) diretamente, em posição predicativa na estrutura comparativa ὥσπερ... οὕτω
+    chain: synetos -> QUALIFICA -> logos
+    nota: a tradução verte λόγος συνετὸς por "wise reason", usando o adjetivo "wise" para συνετὸς
+END ITEM
+
+ITEM @rhetal1420b11
+    bekker: 1420b12
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: wise
+    polaridade: afirmada
+    trecho_en: so is wise reason an object of contentment
+    trecho_gr: οὕτω λόγος συνετὸς ἀγαπητός
+    evidencia: συνετὸς (synetos) e ἀγαπητός (agapetos) são atributos coordenados do mesmo sujeito λόγος (logos), ligados pela cópula implícita na estrutura comparativa οὕτω
+    chain: synetos -> ASSOCIA_SE_A -> agapetos
+    nota: a tradução verte ἀγαπητός por "an object of contentment", usando uma perífrase
+END ITEM
+
+ITEM @rhetal1420b11
+    bekker: 1420b12
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: wise
+    polaridade: afirmada
+    trecho_en: Just as a life free from pain is an object of desire, so is wise reason an object of contentment
+    trecho_gr: ὥσπερ γὰρ βίος ἄλυπος αἱρετός, οὕτω λόγος συνετὸς ἀγαπητός
+    evidencia: a estrutura comparativa ὥσπερ... οὕτω (hosper... houto) coloca em paralelo βίος ἄλυπος αἱρετός (bios alypos hairetos) e λόγος συνετὸς ἀγαπητός (logos synetos agapetos), associando συνετὸς (synetos) a αἱρετός (hairetos) como qualidades desejáveis análogas
+    chain: synetos -> ASSOCIA_SE_A -> hairetos
+    nota: a tradução verte αἱρετός por "an object of desire", usando uma perífrase
+END ITEM
+
+ITEM @rhetal1420b11
+    bekker: 1420b12
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: wise
+    polaridade: afirmada
+    trecho_en: Just as a life free from pain is an object of desire, so is wise reason an object of contentment
+    trecho_gr: ὥσπερ γὰρ βίος ἄλυπος αἱρετός, οὕτω λόγος συνετὸς ἀγαπητός
+    evidencia: a estrutura comparativa ὥσπερ... οὕτω (hosper... houto) coloca em paralelo βίος ἄλυπος (bios alypos) e λόγος συνετὸς (logos synetos), associando συνετὸς (synetos) a ἄλυπος (alypo) como qualidades que tornam seus respectivos sujeitos desejáveis
+    chain: synetos -> ASSOCIA_SE_A -> alypos
+    nota: a tradução verte ἄλυπος por "free from pain", usando uma perífrase
+END ITEM

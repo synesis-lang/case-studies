@@ -1,0 +1,22 @@
+SOURCE @tsangas2018
+    description: The study gathers internal and external barriers of Cyprus energy resources and derives a SWOT analysis to increase the country's energy sustainability.
+    epistemic_model: Energy policy; Sustainability assessment
+    method: SWOT analysis
+    technology: Renewable energy; Offshore natural gas
+    location_type: Mixed
+    geographic_context: Cyprus
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @tsangas2018
+    text: With an energy system far from being sustainable, almost totally depended on imported fossil fuels with low contribution of renewable energy (less than 15%), without any cable or pipeline interconnections until now, the country has the possibility to exploit a high renewables potential and the recently found offshore natural gas reserves.
+    zone: Background
+    chain: energy_security -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "almost totally depended on imported fossil fuels with low contribution of renewable energy"; reading: dependence on imports is described as limiting a sustainable system; insight: import dependence and isolation shape the transition context; the concept mapping is loose.
+    observation: Concept mapping is approximate; the sentence describes context rather than an explicit tested relation.
+END ITEM

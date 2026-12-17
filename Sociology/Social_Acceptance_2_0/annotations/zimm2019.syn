@@ -1,0 +1,27 @@
+SOURCE @zimm2019
+    description: The paper discusses the feasibility and debates around an energy transition to 100% renewables and argues the focus should shift to enabling rapid upscaling of renewables.
+    epistemic_model: Socio-technical transitions; Energy systems analysis
+    method: Not specified
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @zimm2019
+    text: While many scenarios exist showing that this is technically feasible, the related costs, speed of technology diffusion and social and political acceptance of such an energy transition are fiercely debated, both in the scientific field as well as in politics.
+    zone: Gap
+    chain: cost -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the related costs, speed of technology diffusion and social and political acceptance of such an energy transition are fiercely debated"; reading: costs are debated as a factor of the transition, so the relation is contested and unresolved; insight: the transition's costs remain controversial and unresolved in both science and politics.
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social and political acceptance of such an energy transition are fiercely debated"; reading: acceptance is debated as a determinant of the transition, with no settled direction; insight: acceptance is an open question alongside technical feasibility.
+    observation: Acceptance is treated as a debated aspect of the transition, not tested.
+END ITEM

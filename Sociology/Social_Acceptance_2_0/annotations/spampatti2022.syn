@@ -1,0 +1,62 @@
+SOURCE @spampatti2022
+    description: Examines how information about positive or negative aspects of shallow geothermal systems changes citizens' affect and evaluations, whether changes persist over time, and how individual differences matter.
+    epistemic_model: Environmental psychology; Social psychology of risk perception
+    method: Longitudinal experiment; Online survey
+    technology: Shallow geothermal systems
+    location_type: Not_specified
+    geographic_context: Western Switzerland
+    stakeholders: Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @spampatti2022
+    text: Positive perception of renewable energy systems, including shallow geothermal systems, is essential for a sus-tainable energy transition.
+    zone: Background
+    chain: perception -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "is essential for a sus-tainable energy transition"; reading: essential wording signals a prerequisite, so ENABLES; insight: public perception is framed as a precondition for the energy transition.
+END ITEM
+
+ITEM @spampatti2022
+    text: Results of Time 1 (pre-information) indicate affect is positively associated with shallow geothermal systems' evaluations.
+    zone: Result
+    chain: attitude -> RELATES-TO -> perception
+    status: Affirmed
+    sign: Positive
+    condition: phase: Time 1, pre-information
+    note: evidence: "affect is positively associated with shallow geothermal systems' evaluations"; reading: association without a stated causal direction; insight: feelings and evaluations of the technology move together before any information is given.
+    observation: Affect is mapped to the existing concept attitude and evaluations to perception.
+END ITEM
+
+ITEM @spampatti2022
+    text: At Time 2 (post-information, three weeks later), citizens signif-icantly updated their affect and evaluations with the information provision.
+    zone: Result
+    chain: communication -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: phase: Time 2, three weeks after information
+    note: evidence: "significantly updated their affect and evaluations with the information provision"; reading: information changes affect and evaluations, direction depends on the valence of the information; insight: citizens' perceptions of geothermal are malleable by information.
+END ITEM
+
+ITEM @spampatti2022
+    text: The effect was double for negative over positive information, and enhanced by citizens' biospheric values.
+    zone: Result
+    chain: communication -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: negative versus positive information; moderator: biospheric values
+    note: evidence: "double for negative over positive information, and enhanced by citizens' biospheric values"; reading: the information effect is larger for negative information and moderated by values; insight: negativity bias dominates, while values amplify the effect.
+END ITEM
+
+ITEM @spampatti2022
+    text: At Time 3 (three months post-information) changes were partially retained only in the negative information condition.
+    zone: Result
+    chain: communication -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Unspecified
+    condition: phase: Time 3, three months after information; subgroup: negative information condition
+    note: evidence: "partially retained only in the negative information condition"; reading: persistence of the effect over time differs by information valence; insight: negative information leaves longer-lasting traces than positive information, whose effects decay.
+END ITEM

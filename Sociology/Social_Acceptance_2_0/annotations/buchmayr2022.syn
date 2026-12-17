@@ -1,0 +1,33 @@
+SOURCE @buchmayr2022
+    description: The study develops a social impact assessment framework for renewable energy technologies and applies it to a wind energy case study to assess global and local well-being impacts.
+    epistemic_model: Social impact assessment; Sustainability assessment
+    method: Case study; Social impact assessment
+    technology: Offshore wind; Onshore wind
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @buchmayr2022
+    text: This transition may come with potentially negative impacts on the well-being of the population, both globally and locally.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> social_consequence
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "may come with potentially negative impacts on the well-being"; reading: hedged possibility of negative effects; insight: the transition needed for decarbonisation may carry social costs both globally and locally.
+    observation: Well-being impacts are coded as social_consequence.
+END ITEM
+
+ITEM @buchmayr2022
+    text: The analysis showed that the life cycle material demand of offshore wind projects has larger impacts on global well-being than the onshore alternatives.
+    zone: Result
+    chain: energy_consumption -> INFLUENCES -> social_consequence
+    status: Affirmed
+    sign: Negative
+    condition: setting: offshore wind compared with onshore wind; global well-being
+    note: evidence: "larger impacts on global well-being than the onshore alternatives"; reading: material demand is the stated driver, reported as a finding; insight: offshore wind carries a heavier global social burden through its material demand.
+    observation: Life cycle material demand is approximated by energy_consumption because no existing concept fits it exactly.
+END ITEM

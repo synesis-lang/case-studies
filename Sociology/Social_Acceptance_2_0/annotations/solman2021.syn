@@ -1,0 +1,32 @@
+SOURCE @solman2021
+    description: Systematic review of the academic literature to identify and characterize modes of co-production in public engagement with wind energy.
+    epistemic_model: Co-production; Public engagement studies
+    method: Systematic review
+    technology: Wind energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: 2009-2019
+END SOURCE
+
+ITEM @solman2021
+    text: Public concerns surrounding landscape conservation, noise pollution and impacts on bird populations are commonly incorporated into the planning phase of wind energy projects.
+    zone: Background
+    chain: public_engagement -> INFLUENCES -> land_use_planning
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "commonly incorporated into the planning phase"; reading: concerns feed planning, stated as established context; insight: public concerns about landscape, noise and birds enter wind planning, shaping project design.
+    observation: Concerns are coded as public engagement input; no separate concept for the concerns was available.
+END ITEM
+
+ITEM @solman2021
+    text: However, public involvement tends to be highly localized and procedural, aimed at informing local stakeholders and gaining their acceptance for implementation.
+    zone: Gap
+    chain: public_engagement -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: localized, procedural involvement
+    note: evidence: "aimed at informing local stakeholders and gaining their acceptance"; reading: involvement is intended to win acceptance; insight: conventional engagement is framed as an instrument for securing acceptance rather than shared decision-making.
+END ITEM

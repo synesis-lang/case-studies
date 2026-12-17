@@ -1,0 +1,170 @@
+SOURCE @mt13_13-15
+END SOURCE
+
+ITEM @mt13_13-15
+    verso: Mt 13.13
+    forma_gr: συνιουσιν
+    lema: syniemi
+    termo_pt: entendem
+    polaridade: negada
+    trecho_pt: vendo, não vêem; e ouvindo, não ouvem, nem entendem
+    trecho_gr: βλεποντες ου βλεπουσιν και ακουοντες ουκ ακουουσιν ουδε συνιουσιν
+    evidencia: vendo (βλεποντες) e entendem (συνιουσιν) são ações paralelas na sequência de particípios e verbos finitos, ligadas por και e ουδε, descrevendo a falta de percepção do povo.
+    chain: syniemi -> ASSOCIA_SE_A -> blepo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.13
+    forma_gr: συνιουσιν
+    lema: syniemi
+    termo_pt: entendem
+    polaridade: negada
+    trecho_pt: ouvindo, não ouvem, nem entendem
+    trecho_gr: ακουοντες ουκ ακουουσιν ουδε συνιουσιν
+    evidencia: ouvindo (ακουοντες) e entendem (συνιουσιν) são ações paralelas na sequência de particípios e verbos finitos, ligadas por και e ουδε, descrevendo a falta de percepção do povo.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.13
+    forma_gr: συνιουσιν
+    lema: syniemi
+    termo_pt: entendem
+    polaridade: negada
+    trecho_pt: vendo, não vêem; e ouvindo, não ouvem, nem entendem
+    trecho_gr: βλεποντες ου βλεπουσιν και ακουοντες ουκ ακουουσιν ουδε συνιουσιν
+    evidencia: O povo (αυτοις, referente de λαου no v.15) é o sujeito implícito do verbo entendem (συνιουσιν), indicando que eles não exercem o entendimento.
+    chain: laos -> EXERCE -> syniemi
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.14
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: De ouvido ouvireis, e não entendereis
+    trecho_gr: ακοη ακουσετε και ου μη συνητε
+    evidencia: De ouvido ouvireis (ακοη ακουσετε) e não entendereis (ου μη συνητε) são ações coordenadas por και, apresentadas em paralelo na profecia de Isaías.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.14
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: e não entendereis; e vendo vereis
+    trecho_gr: και ου μη συνητε και βλεποντες βλεψετε
+    evidencia: Vendo vereis (βλεποντες βλεψετε) e não entendereis (ου μη συνητε) são ações coordenadas por και, apresentadas em paralelo na profecia de Isaías.
+    chain: syniemi -> ASSOCIA_SE_A -> blepo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.14
+    forma_gr: συνητε
+    lema: syniemi
+    termo_pt: entendereis
+    polaridade: negada
+    trecho_pt: De ouvido ouvireis, e não entendereis
+    trecho_gr: ακοη ακουσετε και ου μη συνητε
+    evidencia: O sujeito oculto do verbo entendereis (συνητε) é o povo (αυτοις no v.13, referente de λαου no v.15), a quem a profecia se aplica.
+    chain: laos -> EXERCE -> syniemi
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: entendam com o coração
+    trecho_gr: τη καρδια συνωσιν
+    evidencia: Entendam (συνωσιν) com o coração (τη καρδια): o dativo de esfera indica que o coração é a sede onde o entendimento deve ocorrer.
+    chain: syniemi -> RESIDE_EM -> kardia
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que não vejam com os olhos, e ouçam com os ouvidos, e entendam com o coração
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: Vejam (ιδωσιν) e entendam (συνωσιν) são ações paralelas na oração final com μηποτε, ligadas por και, descrevendo o propósito de evitar a percepção.
+    chain: syniemi -> ASSOCIA_SE_A -> blepo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: e ouçam com os ouvidos, e entendam com o coração
+    trecho_gr: και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: Ouçam (ακουσωσιν) e entendam (συνωσιν) são ações paralelas na oração final com μηποτε, ligadas por και, descrevendo o propósito de evitar a percepção.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: e entendam com o coração, e se convertam
+    trecho_gr: και τη καρδια συνωσιν και επιστρεψωσιν
+    evidencia: Entendam (συνωσιν) e se convertam (επιστρεψωσιν): as ações estão em sequência na oração final com μηποτε, ligadas por και, indicando que o entendimento leva à conversão.
+    chain: syniemi -> RESULTA_EM -> epistrepho
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: e entendam com o coração, e se convertam, e eu os sare
+    trecho_gr: και τη καρδια συνωσιν και επιστρεψωσιν και ιασωμαι αυτους
+    evidencia: entendam com o coração (τη καρδια συνωσιν), e se convertam (επιστρεψωσιν), e eu os sare (ιασωμαι): ações em sequência ligadas por και, cada uma dependente da anterior, na oração com μηποτε
+    chain: syniemi -> RESULTA_EM -> epistrepho -> RESULTA_EM -> iaomai
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: Porque o coração deste povo está engrossado [...] para que não vejam com os olhos, e ouçam com os ouvidos, e entendam com o coração
+    trecho_gr: επαχυνθη γαρ η καρδια του λαου τουτου [...] μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: O coração está engrossado (επαχυνθη) e eles fecharam os olhos (εκαμμυσαν) para que não entendam (μηποτε συνωσιν): o estado de endurecimento do coração impede o entendimento.
+    chain: syniemi -> IMPEDIDO_POR -> pachyno
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: toscanejam com os olhos; para que não vejam com os olhos, e ouçam com os ouvidos, e entendam com o coração
+    trecho_gr: εκαμμυσαν μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: Toscanejam com os olhos (εκαμμυσαν) para que não entendam (μηποτε συνωσιν): o ato de fechar os olhos impede o entendimento.
+    chain: syniemi -> IMPEDIDO_POR -> kammyo
+END ITEM
+
+ITEM @mt13_13-15
+    verso: Mt 13.15
+    forma_gr: συνωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: para que não vejam com os olhos, e ouçam com os ouvidos, e entendam com o coração
+    trecho_gr: μηποτε ιδωσιν τοις οφθαλμοις και τοις ωσιν ακουσωσιν και τη καρδια συνωσιν
+    evidencia: O povo (λαου) é o sujeito do verbo entendam (συνωσιν) na oração final, indicando que eles deveriam exercer o entendimento.
+    chain: laos -> EXERCE -> syniemi
+END ITEM

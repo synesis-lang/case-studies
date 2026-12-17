@@ -1,0 +1,58 @@
+SOURCE @lienert2015
+    description: The study investigates whether public perception and acceptance of high-voltage power lines (HVPLs) change when they are framed as a necessary measure for the successful energy transition.
+    epistemic_model: Environmental psychology; Technology acceptance research
+    method: Not specified
+    technology: High-voltage power lines
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @lienert2015
+    text: Drawing on the importance of benefit perception and affective responses for the acceptance of technologies, the present study investigated whether the perception of HVPLs changes when they are seen as a necessary measure for the successful energy transition.
+    zone: Aim
+    chain: energy_transition -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "whether the perception of HVPLs changes when they are seen as a necessary measure for the successful energy transition"; reading: framing HVPLs as necessary for the energy transition is tested for effects on perception; insight: acceptance of grid infrastructure may depend on how it is framed relative to broader goals.
+    observation: Perception of HVPLs is mapped to risk_perception as the closest existing concept.
+END ITEM
+
+ITEM @lienert2015
+    text: The results show that HVPLs are associated with more positive feelings, higher perceived benefit, lower perceived risk, and higher general and local acceptance when they are linked to the energy transition.
+    zone: Result
+    chain: energy_transition -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: HVPLs linked to the energy transition
+    note: evidence: "higher general and local acceptance when they are linked to the energy transition"; reading: linking HVPLs to the energy transition raises acceptance; insight: framing grid expansion as part of the energy transition increases acceptance.
+    chain: energy_transition -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Negative
+    condition: setting: HVPLs linked to the energy transition
+    note: evidence: "lower perceived risk"; reading: the energy transition link lowers perceived risk; insight: the transition framing reduces perceived risk of grid infrastructure.
+END ITEM
+
+ITEM @lienert2015
+    text: Furthermore, the results underline the effect of visual impacts on the acceptance of HVPLs.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "the effect of visual impacts on the acceptance of HVPLs"; reading: sign inferred from the following sentence, where less visually disruptive changes are more accepted; insight: visual disruption lowers acceptance of grid infrastructure.
+END ITEM
+
+ITEM @lienert2015
+    text: Finally, the findings emphasize the importance of affective response for the acceptance of HVPLs, especially for local acceptance.
+    zone: Result
+    chain: attitude -> INFLUENCES -> community_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: local acceptance
+    note: evidence: "importance of affective response for the acceptance of HVPLs, especially for local acceptance"; reading: affective response matters most for local acceptance; insight: emotions weigh more heavily in local acceptance of grid infrastructure.
+    observation: Affective response is coded as attitude, the closest existing concept.
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @martinez-gordon2022
+    description: The study develops the IESA-NS integrated energy system optimization model and uses it to analyse optimal North Sea region system configurations that meet net-zero emission targets in 2050.
+    epistemic_model: Energy systems modelling; Energy transition studies
+    method: Modelling
+    technology: Offshore wind; Onshore variable renewable energy; Hydrogen electrolysis; Natural gas reforming; Biomass; CCUS; Offshore interconnectors
+    location_type: Mixed
+    geographic_context: Belgium; Denmark; Germany; Netherlands; Norway; Sweden; United Kingdom
+    stakeholders: Not specified
+    scale: Macro
+    period: 2050
+END SOURCE
+
+ITEM @martinez-gordon2022
+    text: Allowing offshore interconnectors (e.g. meshed offshore grid between the Netherlands, Germany and the United Kingdom) permits to integrate larger amounts of offshore wind (122 GW to 191 GW of additional capacity compared to reference scenarios), while substantially increasing the cross-border interconnection capacities (up to 120 GW).
+    zone: Result
+    chain: infrastructure_distance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: offshore interconnectors and meshed offshore grid scenarios
+    note: evidence: "Allowing offshore interconnectors ... permits to integrate larger amounts of offshore wind"; reading: interconnectors make larger offshore wind integration possible in the model; insight: grid infrastructure choices determine how much offshore wind can be deployed; concept mapped loosely from interconnection.
+    observation: Modelling result, not an empirical acceptance finding; the concept infrastructure_distance is a loose proxy for offshore interconnection.
+END ITEM

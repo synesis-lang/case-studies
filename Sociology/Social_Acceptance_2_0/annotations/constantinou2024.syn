@@ -1,0 +1,37 @@
+SOURCE @constantinou2024
+    description: Review of building-integrated photovoltaic (BIPV) technologies, with emphasis on semitransparent PV, covering applications, challenges, performance optimization and prospects for the energy transition.
+    epistemic_model: Building physics and architectural design; Sustainability transitions
+    method: Literature review
+    technology: Building-integrated photovoltaics; Semitransparent photovoltaics
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @constantinou2024
+    text: This illustration presents a holistic view of the key challenges and barriers confronting the adoption of Building-Integrated Photovoltaic (BIPV) systems. It highlights technical limitations, economic considerations, policy and regulatory hurdles, and social acceptance issues, offering a comprehensive understanding of the multifaceted obstacles in the path of BIPV integration.
+    zone: Result
+    chain: technological_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technical limitations"; reading: barriers are stated as confronting BIPV adoption; insight: technical limits are one of several obstacle types to BIPV adoption.
+    chain: financial_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "economic considerations"; reading: economic considerations are listed as barriers; insight: economic factors hinder adoption alongside other barriers.
+    chain: institutional_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy and regulatory hurdles"; reading: hurdles are framed as obstacles to adoption; insight: policy and regulation act as barriers to BIPV integration.
+    chain: social_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social acceptance issues"; reading: acceptance issues are named as obstacles to adoption; insight: social acceptance problems are treated as a barrier to BIPV integration.
+    observation: The abstract describes an illustration; the barrier relations are drawn from the summary of that illustration.
+END ITEM

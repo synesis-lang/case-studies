@@ -1,0 +1,69 @@
+SOURCE @jobin2018
+    description: The study investigates which energy technology portfolio people prefer for Switzerland, and why, under constraints of limited domestic expansion potential and no dismantling of existing infrastructure.
+    epistemic_model: Affect heuristic; Environmental psychology
+    method: Regression analysis; Cluster analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jobin2018
+    text: Transitioning to electricity systems that are considered acceptable by the public requires that the public's preferences be taken into account.
+    zone: Background
+    chain: public_engagement -> ENABLES -> public_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires that the public's preferences be taken into account"; reading: requirement wording gives ENABLES, with preferences treated as public engagement; insight: acceptable electricity transitions depend on incorporating public preferences.
+END ITEM
+
+ITEM @jobin2018
+    text: We find that the affect evoked by particular energy technologies is consistently the most important driver of the proportion of those technologies included in an energy portfolio.
+    zone: Result
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "affect evoked by particular energy technologies is consistently the most important driver"; reading: affect drives the share of a technology in the portfolio, which is a preference form of acceptance; insight: affective reactions outweigh other factors in shaping technology preferences.
+    observation: Affect is coded as attitude and portfolio share as acceptance; the sign is inferred from the affect heuristic.
+END ITEM
+
+ITEM @jobin2018
+    text: We further find that concerns regarding environmental impacts, costs or climate change play an additional role for portfolio preferences.
+    zone: Result
+    chain: environmental_impact -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "concerns regarding environmental impacts, costs or climate change play an additional role"; reading: the direction is not stated; insight: environmental concerns shape portfolio preferences beyond affect.
+    chain: cost -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "concerns regarding environmental impacts, costs or climate change"; reading: cost concerns play an additional role; insight: cost concerns matter alongside affect.
+    chain: climate_change_belief -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "concerns regarding ... climate change play an additional role"; reading: no direction stated; insight: climate concern adds to the drivers of portfolio preferences.
+    observation: Portfolio preferences are coded as acceptance.
+END ITEM
+
+ITEM @jobin2018
+    text: For policymakers, our findings suggest that positive affective reactions towards energy technologies are necessary, although concerns must also be considered if the implementation is to be widely accepted.
+    zone: Conclusion
+    chain: attitude -> ENABLES -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "positive affective reactions towards energy technologies are necessary"; reading: necessity wording gives ENABLES; prescriptive, hence Hypothetical; insight: positive affect is a prerequisite for wide acceptance.
+    chain: risk_perception -> CONSTRAINS -> public_acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "concerns must also be considered if the implementation is to be widely accepted"; reading: concerns limit acceptance unless addressed; insight: unaddressed concerns can undermine acceptance even when affect is positive.
+    observation: Concerns are coded as risk_perception.
+END ITEM

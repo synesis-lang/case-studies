@@ -1,0 +1,63 @@
+SOURCE @donald2022
+    description: The study examines public support for three infrastructure-scale renewables (large hydropower, wind farms, and solar farms) across Canada and four provinces, and the factors that influence it.
+    epistemic_model: Social acceptance of renewable energy; Environmental psychology
+    method: Survey; Regression analysis
+    technology: Large hydropower; Wind farms; Solar farms
+    location_type: Onshore
+    geographic_context: Canada; Alberta; British Columbia; Ontario; Quebec
+    stakeholders: Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @donald2022
+    text: Lower levels of support for wind and hydro technologies were seen in provinces that recently experienced development.
+    zone: Result
+    chain: deployment -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: setting: wind and hydro technologies in provinces with recent development
+    note: evidence: "Lower levels of support for wind and hydro technologies were seen in provinces that recently experienced development"; reading: association between recent development and lower support, worded as an observed pattern; insight: recent local experience of development can coincide with lower support rather than higher.
+    observation: The direction of effect is read from the comparison across provinces; causality is not established.
+END ITEM
+
+ITEM @donald2022
+    text: Using regression analysis, we found support for each of the technologies was influenced by a different set of factors.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: factor sets differ by technology
+    note: evidence: "support for each of the technologies was influenced by a different set of factors"; reading: factors are unnamed in this sentence, so a generic concept is used; insight: drivers of support are technology-specific rather than uniform.
+END ITEM
+
+ITEM @donald2022
+    text: Important influencing factors included environmental and climate concern, familiarity with the technology, personal values, political affiliation, gender, age and education.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Important influencing factors included environmental and climate concern"; reading: named as an important factor, direction not given; insight: climate concern is a recurring driver of support.
+    chain: technology_knowledge -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "familiarity with the technology"; reading: listed as influencing factor, no direction; insight: familiarity shapes support.
+    chain: political_partisanship -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "political affiliation"; reading: listed as influencing factor, no direction; insight: political identity shapes support for renewables.
+    chain: gender -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "gender"; reading: listed as influencing factor, no direction; insight: sociodemographics matter for support.
+    chain: education_training -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "age and education"; reading: listed as influencing factor, no direction; insight: education is among the demographic influences on support.
+    observation: Personal values and age are also listed but are not mapped because no matching existing concepts were used.
+END ITEM

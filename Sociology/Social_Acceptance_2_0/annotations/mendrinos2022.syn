@@ -1,0 +1,32 @@
+SOURCE @mendrinos2022
+    description: The study applies a societal embeddedness level (SEL) assessment framework to CCS development in four countries to identify societal requirements for deploying the DigiMon digital monitoring system for subsurface CO2 storage.
+    epistemic_model: Socio-technical transitions; Technology assessment
+    method: Case study; Societal embeddedness level assessment
+    technology: Carbon capture and storage (CCS); Digital monitoring early warning system for subsurface CO2 storage
+    location_type: Not_specified
+    geographic_context: Norway; Netherlands; Greece; Germany
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @mendrinos2022
+    text: The outcomes of the SEL assessments show which societal requirements have been met in current CCS developments and which ones should be improved for CCS deployment.
+    zone: Result
+    chain: social_criteria -> ENABLES -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "which ones should be improved for CCS deployment"; reading: societal requirements are framed as prerequisites for deployment; insight: deployment depends on meeting societal requirements, which are only partly met in current developments.
+    observation: Societal requirements are mapped to the concept social_criteria.
+END ITEM
+
+ITEM @mendrinos2022
+    text: They also show that monitoring currently is a regulatory requirement as part of permitting procedures, while it may alleviate community concerns on safety, provided that it has certain attributes.
+    zone: Result
+    chain: environmental_monitoring -> INFLUENCES -> risk_perception
+    status: Hypothetical
+    sign: Negative
+    condition: moderator: monitoring has certain attributes
+    note: evidence: "it may alleviate community concerns on safety, provided that"; reading: hedged with may and conditional; insight: monitoring eases safety concerns only if it has suitable attributes, so design matters for acceptance.
+END ITEM

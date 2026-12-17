@@ -1,0 +1,32 @@
+SOURCE @johansen2019
+    description: The paper documents differing attitudes towards local renewable energy technology projects in Denmark between permanent residents and second home owners during a near-shore wind farm tender.
+    epistemic_model: Socio-technical energy transitions; Environmental psychology
+    method: Survey
+    technology: Nearshore wind
+    location_type: Offshore
+    geographic_context: Denmark
+    stakeholders: Residents; Second home owners
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @johansen2019
+    text: Judging by this data, local PRs are positive towards the planned local RETs, while SHOs are less so.
+    zone: Result
+    chain: property_ownership -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: permanent residents more positive than second home owners
+    note: evidence: "local PRs are positive towards the planned local RETs, while SHOs are less so"; reading: resident type is associated with differing attitudes, direction of effect unspecified; insight: local stakeholder groups differ in attitudes toward the same project.
+    observation: PRs are permanent residents and SHOs are second home owners; property_ownership is used as the nearest existing concept for resident type.
+END ITEM
+
+ITEM @johansen2019
+    text: Drawing upon research insights from the interdisciplinary socially focused energy transitions body of literature, the paper suggests that particular uses of and attachments to particular places may inform stakeholder perceptions of RET related local change.
+    zone: Conclusion
+    chain: place_attachment -> INFLUENCES -> stakeholder_perspective
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "attachments to particular places may inform stakeholder perceptions"; reading: hedged suggestion going beyond the measured data; insight: place attachment may explain divergent local perceptions of projects.
+END ITEM

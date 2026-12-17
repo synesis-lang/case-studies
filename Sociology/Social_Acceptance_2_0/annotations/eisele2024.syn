@@ -1,0 +1,32 @@
+SOURCE @eisele2024
+    description: The study applies the balanced readiness level assessment to review the social and techno-economic status of demand response technology for energy communities in Spain, highlighting key challenges and opportunities.
+    epistemic_model: Balanced readiness level assessment; Energy systems analysis
+    method: Literature review; Balanced readiness level assessment
+    technology: Demand response
+    location_type: Not_specified
+    geographic_context: Spain
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @eisele2024
+    text: Demand response (DR) and Energy Communities are highlighted as two key means to facilitate the energy transition in Europe by providing flexibility to the grid in a decentralized way.
+    zone: Background
+    chain: deployment -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "two key means to facilitate the energy transition"; reading: demand response and energy communities are presented as means that make the transition possible, ENABLES; insight: decentralized flexibility is framed as a prerequisite for the European energy transition.
+    observation: Deployment stands in for demand response and energy communities, which are not in the concept list.
+END ITEM
+
+ITEM @eisele2024
+    text: Focusing specifically on Energy Communities in Spain, issues such as the split-incentive problem in technology investments, market rules favouring large generators, and the imperative for improved coordination in the electricity market and network operations are identified as significant hurdles to further DR development.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: Spanish energy communities
+    note: evidence: "identified as significant hurdles to further DR development"; reading: split incentives, market rules and weak coordination are named as hurdles, so CONSTRAINS; insight: market and institutional structures, not technology, hinder demand response growth in energy communities.
+END ITEM

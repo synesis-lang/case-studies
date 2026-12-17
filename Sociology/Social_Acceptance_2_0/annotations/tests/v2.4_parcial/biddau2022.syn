@@ -1,0 +1,49 @@
+SOURCE @biddau2022
+    description: A systematic review of how socio-psychological processes affect decarbonization and vice versa, identifying research gaps and biases in the psychosocial literature on decarbonization.
+    epistemic_model: Not specified
+    method: Systematic review; Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @biddau2022
+    text: This paper provides a systematic overview of the psychosocial contribution to decarbonization studies and critically discusses current trends.
+    zone: Aim
+END ITEM
+
+ITEM @biddau2022
+    text: Following the PRISMA protocol, we reviewed 404 articles informing how socio-psychological processes affect decarbonization, and vice versa, and highlighting research gaps and biases.
+    zone: Method
+    chain: social_perception -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how socio-psychological processes affect decarbonization, and vice versa"; reading: the review examines the effect of socio-psychological processes on decarbonization without asserting an answer; direction left unspecified.
+    chain: energy_transition -> INFLUENCES -> social_perception
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "and vice versa"; reading: the reciprocal effect of decarbonization on socio-psychological processes is examined as a separate relation.
+    observation: Decarbonization is mapped to the existing concept energy_transition; socio-psychological processes are mapped to social_perception as the closest existing concept.
+END ITEM
+
+ITEM @biddau2022
+    text: Contrary to criticisms about methodological individualism and reductionism of socio-psychological research on sustainability, the review illustrates that the field is equally attentive to psychosocial processes operating at different levels, including the individual (e.g., attitudes, stress, environmental concerns), community (e.g., collective identity, justice, sense of place), and socio-cultural levels (e.g., social norms, values, memory).
+    zone: Result
+    observation: Descriptive finding about the distribution of research attention across levels; no relation between two substantive concepts is expressed.
+END ITEM
+
+ITEM @biddau2022
+    text: However, evidence shows some problematic trends in the literature: (i) A bias toward specific agents and geographies, which overlooks mesoscale actors (e.g., media, unions, NGOs) and developing and eastern countries; (ii) instrumental and normative views of transitions, which coincide with a prevailing focus on cognitive processes and a selective bias toward technologies, policies, places, and natural resources conceived as instrumental to decarbonization.
+    zone: Result
+    observation: Findings concern biases in the literature itself, not relations among concepts representable by the allowed relations.
+END ITEM
+
+ITEM @biddau2022
+    text: This also emphasizes how biophysical processes, people-nature relationships, and the role of emotions in understanding the psychology of agents and decarbonization processes are almost absent; (iii) a research gaze normatively oriented toward the future, which risks neglecting continuity-discontinuity dynamics and the timing and pace of transitions.
+    zone: Gap
+END ITEM

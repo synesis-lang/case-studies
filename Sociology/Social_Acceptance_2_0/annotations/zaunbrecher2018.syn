@@ -1,0 +1,41 @@
+SOURCE @zaunbrecher2018
+    description: The study examines the emotional evaluation of wind power, solar PV and biomass for electricity and how far affective responses are correlated with acceptance of these technologies.
+    epistemic_model: Environmental psychology; Social acceptance research
+    method: Semantic differential; Survey; Content analysis
+    technology: Wind power; Solar PV; Biomass for electricity
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @zaunbrecher2018
+    text: The study aims to shed light on the emotional evaluation of renewable energy technologies and in how far the affective responses are correlated with the acceptance of those technologies.
+    zone: Aim
+    chain: emotionality -> RELATES-TO -> technology_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "in how far the affective responses are correlated with the acceptance"; reading: aim asks about a correlation without direction; insight: affective responses are treated as a potential correlate of technology acceptance.
+END ITEM
+
+ITEM @zaunbrecher2018
+    text: It was found that not only did the technologies differ in terms of emotional responses they evoked, but that those responses also varied significantly between groups of high and low levels of acceptance concerning the respective energy technology.
+    zone: Result
+    chain: emotionality -> RELATES-TO -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: high versus low acceptance groups
+    note: evidence: "responses also varied significantly between groups of high and low levels of acceptance"; reading: association between emotional responses and acceptance level, no direction stated; insight: emotional evaluation differs systematically with acceptance level.
+END ITEM
+
+ITEM @zaunbrecher2018
+    text: Overall, the three renewable energy technologies revealed different emotional evaluations which might considerably impact the overall acceptance.
+    zone: Conclusion
+    chain: emotionality -> INFLUENCES -> technology_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "might considerably impact the overall acceptance"; reading: hedged claim of impact with unspecified direction; insight: technology-specific emotional evaluations are proposed as a driver of overall acceptance.
+END ITEM

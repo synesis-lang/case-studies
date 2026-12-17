@@ -1,0 +1,41 @@
+SOURCE @apo71b29
+END SOURCE
+
+ITEM @apo71b29
+    bekker: 71b32
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: understanding of the meaning
+    polaridade: afirmada
+    trecho_en: this antecedent knowledge being not our mere understanding of the meaning, but knowledge of the fact as well
+    trecho_gr: οὐ μόνον τὸν ἕτερον τρόπον τῷ ξυνιέναι, ἀλλὰ καὶ τῷ εἰδέναι ὅτι ἔστιν
+    evidencia: entender (τῷ ξυνιέναι) e saber (τῷ εἰδέναι) são apresentados como dois modos (τρόπον) distintos de conhecimento prévio, contrastados por οὐ μόνον... ἀλλὰ καί
+    chain: syniemi -> OPOE_SE_A -> oida
+    nota: a tradução verte τῷ ξυνιέναι por "our mere understanding of the meaning", explicitando o contraste com o conhecimento do fato
+END ITEM
+
+ITEM @apo71b29
+    bekker: 71b32
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: understanding of the meaning
+    polaridade: afirmada
+    trecho_en: this antecedent knowledge being not our mere understanding of the meaning, but knowledge of the fact as well
+    trecho_gr: οὐ μόνον τὸν ἕτερον τρόπον τῷ ξυνιέναι, ἀλλὰ καὶ τῷ εἰδέναι ὅτι ἔστιν
+    evidencia: o entender (τῷ ξυνιέναι) é qualificado como um modo (τρόπον) de conhecimento, especificamente o outro modo (τὸν ἕτερον τρόπον)
+    chain: heteros -> QUALIFICA -> syniemi
+    nota: a tradução verte τῷ ξυνιέναι por "our mere understanding of the meaning", explicitando o contraste com o conhecimento do fato
+END ITEM
+
+ITEM @apo71b29
+    bekker: 71b32
+    forma_gr: ξυνιέναι
+    lema: syniemi
+    termo_en: understanding of the meaning
+    polaridade: afirmada
+    trecho_en: antecedently known, this antecedent knowledge being not our mere understanding of the meaning, but knowledge of the fact as well
+    trecho_gr: προγινωσκόμενα οὐ μόνον τὸν ἕτερον τρόπον τῷ ξυνιέναι, ἀλλὰ καὶ τῷ εἰδέναι ὅτι ἔστιν
+    evidencia: o entender (τῷ ξυνιέναι) é um dos modos pelos quais as premissas são conhecidas previamente (προγινωσκόμενα), ligado pelo dativo instrumental τῷ
+    chain: syniemi -> ASSOCIA_SE_A -> progignosko
+    nota: a tradução verte τῷ ξυνιέναι por "our mere understanding of the meaning", explicitando o contraste com o conhecimento do fato
+END ITEM

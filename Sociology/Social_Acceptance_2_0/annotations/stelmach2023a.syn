@@ -1,0 +1,68 @@
+SOURCE @stelmach2023a
+    description: Examines public perceptions of wave energy on the west coast of North America and the factors associated with attitudes and risk/benefit perceptions, drawing on social representations theory.
+    epistemic_model: Social representations theory; Environmental psychology
+    method: Survey; Regression analysis
+    technology: Wave energy
+    location_type: Offshore
+    geographic_context: California; Oregon; Washington; British Columbia
+    stakeholders: General public
+    scale: Macro
+    period: 2020
+END SOURCE
+
+ITEM @stelmach2023a
+    text: Yet, the broad deployment of marine energy technologies like wave energy will depend on public support, making it critical to identify the relevant factors associated with public attitudes and risk/benefit perceptions.
+    zone: Gap
+    chain: public_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will depend on public support"; reading: deployment is stated as dependent on support, so support is a prerequisite and the claim is a prediction; insight: public support is framed as a precondition for marine energy scale-up.
+END ITEM
+
+ITEM @stelmach2023a
+    text: We used logistic regression to identify factors correlated with wave energy attitudes, finding that respondents who were more supportive of wind and solar energy, more optimistic about new technology, and reported more familiarity with wave energy were significantly more likely to have a positive impression of wave energy.
+    zone: Result
+    chain: support -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: respondents supportive of wind and solar energy
+    note: evidence: "more supportive of wind and solar energy"; reading: correlational finding from regression; insight: support for established renewables spills over to attitudes toward emerging wave energy.
+    chain: optimism -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: respondents optimistic about new technology
+    note: evidence: "more optimistic about new technology"; reading: correlational finding; insight: general technology optimism predicts favourable wave energy impressions.
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: respondents more familiar with wave energy
+    note: evidence: "reported more familiarity with wave energy"; reading: correlational finding; insight: familiarity goes with positive impressions despite generally low familiarity.
+    observation: Familiarity is coded as knowledge.
+END ITEM
+
+ITEM @stelmach2023a
+    text: Respondents with higher levels of place attachment to coastal areas were more split, as they perceived higher benefits of wave energy - but also higher risks.
+    zone: Result
+    chain: place_attachment -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Positive
+    condition: setting: attachment to coastal areas
+    note: evidence: "but also higher risks"; reading: higher attachment goes with higher perceived risks; insight: place attachment polarizes views by raising both perceived benefits and risks.
+    chain: place_attachment -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Positive
+    condition: setting: perceived benefits of wave energy
+    note: evidence: "perceived higher benefits of wave energy"; reading: attachment goes with higher perceived benefits; insight: attachment is ambivalent, not simply oppositional.
+    observation: Benefit perception is coded generically as perception.
+END ITEM
+
+ITEM @stelmach2023a
+    text: The role of place attachment to coastal areas must be taken seriously or risk alienating local communities.
+    zone: Conclusion
+    chain: place_attachment -> INFLUENCES -> community_acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "risk alienating local communities"; reading: a prescriptive warning, not a measured result; insight: neglecting place attachment may undermine local acceptance despite broad appeal.
+END ITEM

@@ -1,0 +1,47 @@
+SOURCE @jikiun2023
+    description: Evaluates, for the case of Norway where opposition to onshore wind has grown, how different production, financial and end-use schemes (including hydrogen) can mitigate opposition to onshore wind.
+    epistemic_model: Energy social science; Political science
+    method: Not specified
+    technology: Onshore wind; Hydrogen
+    location_type: Onshore
+    geographic_context: Norway
+    stakeholders: Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jikiun2023
+    text: Taking the case of Norway where opposition to onshore wind has grown, this article evaluates how different production, financial, and end-use schemes can mitigate opposition.
+    zone: Aim
+    chain: financial_instrument -> INFLUENCES -> conflict
+    status: Investigated
+    sign: Negative
+    condition: study scope
+    note: evidence: "how different production, financial, and end-use schemes can mitigate opposition"; reading: examined whether schemes reduce opposition, so Investigated; insight: acceptance of onshore wind is treated as shaped by project design and benefit schemes, not only by siting.
+    observation: Financial schemes are mapped to financial_instrument and opposition to conflict; production and end-use schemes are not coded separately.
+END ITEM
+
+ITEM @jikiun2023
+    text: In other words, hydrogen on its own will not ``save'' onshore wind from contestation, but hydrogen with a local purpose will render citizens more supportive of these projects, even when situated in their own municipality.
+    zone: Result
+    chain: hydrogen_production -> INFLUENCES -> public_support
+    status: Negated
+    sign: Positive
+    condition: setting: hydrogen without a local purpose
+    note: evidence: "hydrogen on its own will not 'save' onshore wind from contestation"; reading: hydrogen alone is stated not to raise support; insight: hydrogen alone does not secure acceptance.
+    chain: hydrogen_production -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: setting: hydrogen sold locally to decarbonize sectors such as transport and industry; including projects in citizens' own municipality
+    note: evidence: "hydrogen with a local purpose will render citizens more supportive"; reading: a finding on a local end-use scheme; insight: local purpose of hydrogen turns a neutral add-on into a source of support, even with local siting.
+END ITEM
+
+ITEM @jikiun2023
+    text: This effect is particularly strong among younger and more educated citizens.
+    zone: Result
+    chain: hydrogen_production -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: younger and more educated citizens; setting: hydrogen with a local purpose
+    note: evidence: "particularly strong among younger and more educated citizens"; reading: the effect of locally used hydrogen is stronger in these subgroups; insight: the benefit of local hydrogen is unevenly distributed across demographic groups.
+END ITEM

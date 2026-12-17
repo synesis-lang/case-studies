@@ -1,0 +1,73 @@
+SOURCE @lilley2015
+    description: Examines O'ahu residents' attitudes toward seawater air conditioning (SWAC) and opinions on installing a system in Waikiki, including factors affecting support.
+    epistemic_model: Environmental social science; Public attitudes research
+    method: Survey; Regression analysis
+    technology: Seawater air conditioning
+    location_type: Offshore
+    geographic_context: O'ahu
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lilley2015
+    text: Concern exists about the potential environmental impacts of SWAC, particularly with regard to reef damage and algae production.
+    zone: Result
+    chain: blue_energy_plant -> INFLUENCES -> environmental_impact
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: reef damage and algae production
+    note: evidence: "Concern exists about the potential environmental impacts of SWAC"; reading: residents voice concern about a potential effect, so hypothetical; insight: acceptance coexists with worry about ecological side effects.
+    observation: Concern is attributed to survey respondents. SWAC is mapped to blue_energy_plant.
+END ITEM
+
+ITEM @lilley2015
+    text: Logistic regression analysis shows no significant difference in the likelihood of a person supporting SWAC due to their sex or level of education; although age, political affiliation, and locality do affect the likelihood of support.
+    zone: Result
+    chain: gender -> INFLUENCES -> support
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "no significant difference ... due to their sex"; reading: non-significance, so inconclusive; insight: gender does not differentiate support for SWAC.
+    chain: education_training -> INFLUENCES -> support
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "no significant difference ... level of education"; reading: non-significance; insight: education does not differentiate support.
+    chain: political_partisanship -> INFLUENCES -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "political affiliation ... do affect the likelihood of support"; reading: effect found without direction; insight: political identity shapes support.
+END ITEM
+
+ITEM @lilley2015
+    text: Those who see tourism as very important to Hawai'i and think SWAC will benefit the tourism industry are more likely to support, along with those who have a very positive opinion of renewable energy, and those who are familiar with the technology.
+    zone: Result
+    chain: tourism -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: those seeing tourism as very important and expecting SWAC to benefit it
+    note: evidence: "are more likely to support"; reading: positive association; insight: perceived economic benefit to tourism drives support.
+    chain: attitude -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: very positive opinion of renewable energy
+    note: evidence: "very positive opinion of renewable energy"; reading: positive attitude raises support; insight: general pro-renewable attitudes transfer to SWAC.
+    chain: technology_knowledge -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "familiar with the technology"; reading: familiarity raises support; insight: familiarity goes with greater support.
+END ITEM
+
+ITEM @lilley2015
+    text: In contrast, high-income O'ahu residents are less likely to support SWAC.
+    zone: Result
+    chain: economic_value -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: high-income residents
+    note: evidence: "high-income O'ahu residents are less likely to support"; reading: income is the factor, mapped loosely; insight: wealthier residents are less supportive.
+    observation: Income has no exact existing concept; economic_value is an approximation.
+END ITEM

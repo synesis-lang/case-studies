@@ -1,0 +1,42 @@
+SOURCE @isogai2022
+    description: Estimates the full-chain CCS cost in Japan, a case where offshore storage is favoured, and examines how capture technology choices and implementation affect cost reduction.
+    epistemic_model: Techno-economic analysis; Energy systems engineering
+    method: Process simulation; Bottom-up cost analysis; Case study
+    technology: Carbon capture and storage
+    location_type: Mixed
+    geographic_context: Japan
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @isogai2022
+    text: Full chain CCS cost depends on multiple technological, market, and societal factors.
+    zone: Background
+    chain: technological_advancement -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "cost depends on multiple technological, market, and societal factors"; reading: cost dependence stated generally, direction not given; insight: CCS cost is shaped by technological and non-technical conditions, so case-specific analysis is needed.
+    observation: Only the technological factor is a named concept; market and societal factors are generic.
+END ITEM
+
+ITEM @isogai2022
+    text: To accelerate large-scale CCS deployment, further reduction of the cost to implement the full technology chain is necessary.
+    zone: Background
+    chain: cost -> CONSTRAINS -> ccs_deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "further reduction of the cost ... is necessary"; reading: cost is framed as a barrier whose reduction is needed for deployment; insight: cost is treated as a key barrier to scaling CCS.
+END ITEM
+
+ITEM @isogai2022
+    text: Since transport and storage costs were roughly equivalent to capture costs, full chain CCS implementation is likely necessary to reduce costs through learning-by-doing, scale-out, and market effects.
+    zone: Conclusion
+    chain: ccs_deployment -> ENABLES -> cost
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "full chain CCS implementation is likely necessary to reduce costs"; reading: deployment framed as a prerequisite for cost reduction, hedged with likely; insight: cost reduction may come from deployment experience rather than capture technology improvements alone.
+END ITEM

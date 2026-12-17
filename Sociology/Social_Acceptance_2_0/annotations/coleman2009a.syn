@@ -1,0 +1,22 @@
+SOURCE @coleman2009a
+    description: The paper examines how a CO2 transportation infrastructure for Carbon Capture and Storage can be devised across the European Union, linking capture sites to storage locations.
+    epistemic_model: Energy systems engineering; Infrastructure planning
+    method: Not specified
+    technology: Carbon Capture and Storage
+    location_type: Mixed
+    geographic_context: European Union
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @coleman2009a
+    text: Transporting CO2 from capture locations to storage sites will play an integral part in the implementation of this strategy, as geography, urbanism, regulation, regionalism and currently installed transport systems challenge the ability of the EU and its member states to store billions of tonnes of CO2 before the middle of this century.
+    zone: Background
+    chain: regulation -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "regulation, regionalism and currently installed transport systems challenge the ability of the EU"; reading: regulation and other factors limit CO2 storage capacity, so CONSTRAINS; insight: regulatory and geographic conditions limit CCS deployment alongside technical needs.
+    observation: Deployment stands for the EU's ability to store CO2 at scale; geography, urbanism and installed systems are further constraints that are not coded separately.
+END ITEM

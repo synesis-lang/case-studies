@@ -1,0 +1,91 @@
+SOURCE @ashworth2019
+    description: Compares public attitudes toward carbon capture and storage and other low-carbon energy technologies in Australia and China to identify factors associated with CCS support.
+    epistemic_model: Public acceptance research; Environmental psychology; Energy transition
+    method: Survey
+    technology: Carbon capture and storage; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Australia; China
+    stakeholders: General public; Urban residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @ashworth2019
+    text: One key criticism directed towards CCS has been its inability to gain public support.
+    zone: Gap
+    chain: carbon_capture_and_storage -> CONSTRAINS -> public_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "its inability to gain public support"; reading: criticism framed as CCS failing to achieve public support; insight: public support is a recognized barrier to CCS deployment.
+END ITEM
+
+ITEM @ashworth2019
+    text: male respondents, those who perceived themselves to have higher knowledge of CCS, and those who valued economic outcomes over environmental protection were more likely to support CCS - as long as the risks were not perceived to outweigh the benefits.
+    zone: Result
+    chain: gender -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: male respondents
+    note: evidence: "male respondents ... were more likely to support CCS"; reading: direct directional association reported; insight: demographic differences shape CCS support.
+    chain: perceived_knowledge -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: respondents perceiving higher knowledge of CCS
+    note: evidence: "those who perceived themselves to have higher knowledge of CCS ... were more likely to support CCS"; reading: positive association; insight: self-perceived knowledge tracks support.
+    chain: economic_outcomes -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Positive
+    condition: moderator: perceived risks do not outweigh benefits
+    note: evidence: "as long as the risks were not perceived to outweigh the benefits"; reading: conditional support; insight: economic valuation supports CCS only when risks are seen as secondary.
+END ITEM
+
+ITEM @ashworth2019
+    text: The results found that for Australians who believed in human-induced climate change they were likely to be unsupportive of CCS.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> ccs_support
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: Australian respondents who believe in human-induced climate change
+    note: evidence: "believed in human-induced climate change they were likely to be unsupportive of CCS"; reading: negative association in Australia; insight: climate belief paradoxically aligns with opposition to CCS.
+END ITEM
+
+ITEM @ashworth2019
+    text: This opposition appears to be linked to no tolerance for extending fossil fuels as in our factor analysis CCS was aligned to fossil fuels in Australia.
+    zone: Result
+    chain: fossil_fuel_association -> CONSTRAINS -> ccs_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: Australia
+    note: evidence: "CCS was aligned to fossil fuels in Australia"; reading: factor analysis links CCS to fossil fuels, which drives opposition; insight: association with fossil fuels undermines CCS legitimacy.
+END ITEM
+
+ITEM @ashworth2019
+    text: In both countries, support for renewable energy technologies remains strong.
+    zone: Result
+    chain: renewable_energy -> SUPPORTED-BY -> public_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: population: Australian and Chinese publics
+    note: evidence: "support for renewable energy technologies remains strong"; reading: strong public backing for renewables in both countries; insight: renewables enjoy broader acceptance than CCS.
+END ITEM
+
+ITEM @ashworth2019
+    text: While there have been some technological advances, without parallel improvements in public acceptance of CCS, it will be difficult to see any commercial projects going forward in the near future.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> ccs_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "without parallel improvements in public acceptance of CCS, it will be difficult to see any commercial projects"; reading: prediction that acceptance is a prerequisite for commercial projects; insight: technical progress alone is insufficient for CCS commercialization.
+END ITEM
+
+ITEM @ashworth2019
+    text: Although, the Chinese government's success in educating on climate science, as evidenced in these results, suggests that they may be more effective at informing the public of the benefits of CCS and take the lead on its deployment for climate change mitigation.
+    zone: Conclusion
+    chain: climate_science_education -> INFLUENCES -> ccs_support
+    status: Hypothetical
+    sign: Positive
+    condition: setting: China
+    note: evidence: "may be more effective at informing the public of the benefits of CCS"; reading: hedged suggestion linking education to CCS support; insight: education may be a lever for public acceptance of CCS in China.
+END ITEM

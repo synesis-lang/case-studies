@@ -1,0 +1,37 @@
+SOURCE @raad2022
+    description: Review of the potential and requirements of aquifers for large-scale geological hydrogen storage, covering site selection, subsurface transport, regulation and participation.
+    epistemic_model: Geoscience; Energy systems engineering
+    method: Not specified
+    technology: Aquifer hydrogen storage
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @raad2022
+    text: Storage sites should be selected based on sustainability, considering accessibility to the distribution system, the construction cost, environmental limitations, and legal and social requirements.
+    zone: Conclusion
+    chain: sustainability_criteria -> ENABLES -> site_location
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Storage sites should be selected based on sustainability"; reading: prescriptive requirement, so hypothetical and prerequisite wording; insight: site selection is framed as depending on sustainability, cost, environmental and social criteria together.
+    observation: Site selection criteria are mapped to the closest existing concepts.
+END ITEM
+
+ITEM @raad2022
+    text: There is a crucial need for a dynamic regulatory framework and participation strategy facilitating large-scale aquifer storage.
+    zone: Conclusion
+    chain: regulatory_framework -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: large-scale aquifer storage
+    note: evidence: "crucial need for a dynamic regulatory framework and participation strategy"; reading: stated need, so prerequisite and hypothetical; insight: large-scale storage deployment is presented as dependent on both regulatory and participatory arrangements.
+    chain: participation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: large-scale aquifer storage
+    note: evidence: "crucial need for a dynamic regulatory framework and participation strategy"; reading: stated need, so prerequisite and hypothetical; insight: large-scale storage deployment is presented as dependent on both regulatory and participatory arrangements.
+END ITEM

@@ -1,0 +1,67 @@
+SOURCE @chawla2025
+    description: The study assesses the financial feasibility of processing selective kitchen and garden waste in closed biogas plants through wet and dry fermentation, comparing combined heat and power and compressed natural gas energy recovery options.
+    epistemic_model: Not specified
+    method: Cost-benefit analysis; Survey
+    technology: Biogas plants; Wet fermentation; Dry fermentation; Combined heat and power; Compressed natural gas
+    location_type: Onshore
+    geographic_context: Poland
+    studied_population: Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chawla2025
+    text: The widespread adoption of selective kitchen and garden waste processing in closed biogas plants is often hindered by financial feasibility and social acceptance.
+    zone: Background
+    chain: financial_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "often hindered by financial feasibility and social acceptance"; reading: financial feasibility is presented as a barrier limiting adoption, stated as established background.
+    chain: social_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: financial_barrier
+    note: evidence: "often hindered by financial feasibility and social acceptance"; reading: lack of social acceptance is presented as a barrier limiting adoption, stated as established background.
+END ITEM
+
+ITEM @chawla2025
+    text: This study presents a comprehensive cost-benefit analysis of waste processing through wet and dry fermentation, evaluating energy recovery options from combined heat and power and compressed natural gas installations.
+    zone: Aim
+END ITEM
+
+ITEM @chawla2025
+    text: Drawing on data from a Polish investment project and a novel concept in waste management research - a survey of professional energy forecasters, we provide financial projections until 2035 to guide sustainable decision-making.
+    zone: Method
+END ITEM
+
+ITEM @chawla2025
+    text: Our results emphasize the economic viability of biobased energy recovery technologies, while also highlighting the potential social and environmental benefits.
+    zone: Result
+    observation: Viability and benefits are asserted as outcomes without a relation between two distinct concepts that can be faithfully charted.
+END ITEM
+
+ITEM @chawla2025
+    text: By diverting waste from landfills and recovering energy, biogas plants contribute to both energy transition goals and the broader objectives of sustainable waste management, including improved resource efficiency and reduced reliance on fossil fuels.
+    zone: Conclusion
+    chain: biogas_plants -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "biogas plants contribute to both energy transition goals"; reading: plants are said to contribute positively to energy transition goals; mechanism: diverting waste from landfills and recovering energy.
+    chain: biogas_plants -> INFLUENCES -> fossil_fuel_dependence
+    status: Affirmed
+    sign: Negative
+    condition: joint with: energy_transition
+    note: evidence: "reduced reliance on fossil fuels"; reading: biogas plants are said to reduce reliance on fossil fuels as part of sustainable waste management objectives.
+END ITEM
+
+ITEM @chawla2025
+    text: This study offers practical insights for municipalities and businesses, promoting policies that support public-private partnerships and the long-term viability of renewable energy projects within the circular economy framework.
+    zone: Conclusion
+    chain: policy -> ENABLES -> viability
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: public-private partnerships; setting: circular economy framework
+    note: evidence: "policies that support public-private partnerships and the long-term viability of renewable energy projects"; reading: supportive policies are promoted as facilitating long-term viability, a recommendation rather than a tested result.
+END ITEM

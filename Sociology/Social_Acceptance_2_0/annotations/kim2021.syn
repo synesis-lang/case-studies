@@ -1,0 +1,67 @@
+SOURCE @kim2021
+    description: Examines public sentiment toward solar energy across United States states using Twitter data and a RoBERTa-based sentiment classification.
+    epistemic_model: Computational social science; Energy policy studies
+    method: Content analysis; Machine learning sentiment classification; Regression analysis
+    technology: Solar energy
+    location_type: Not_specified
+    geographic_context: United States
+    stakeholders: General public
+    scale: Meso
+    period: 2020
+END SOURCE
+
+ITEM @kim2021
+    text: Public acceptance and support for renewable energy are important determinants of the low-carbon energy transition.
+    zone: Background
+    chain: public_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "important determinants of the low-carbon energy transition"; reading: stated as established context; insight: acceptance and support are framed as drivers of the transition.
+    chain: public_support -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "important determinants of the low-carbon energy transition"; reading: stated as established context; insight: acceptance and support are framed as drivers of the transition.
+END ITEM
+
+ITEM @kim2021
+    text: Public opinion on solar energy is more positive in states with a larger share of Democratic voters in the 2020 presidential election.
+    zone: Result
+    chain: political_partisanship -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: setting: states with a larger share of Democratic voters
+    note: evidence: "more positive in states with a larger share of Democratic voters"; reading: state-level association reported as a finding; insight: political partisanship is linked with the geography of solar sentiment.
+    observation: Public opinion is treated as public_support.
+END ITEM
+
+ITEM @kim2021
+    text: Public sentiment toward solar energy is more positive in states with consumer-friendly net metering policies and a more mature solar market.
+    zone: Result
+    chain: policy -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: setting: consumer-friendly net metering policies
+    note: evidence: "more positive in states with consumer-friendly net metering policies"; reading: state-level association; insight: favourable policy design coincides with more positive public sentiment.
+    chain: technological_maturity -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: setting: more mature solar market
+    note: evidence: "a more mature solar market"; reading: parallel association reported as a finding; insight: market maturity coincides with more positive sentiment.
+END ITEM
+
+ITEM @kim2021
+    text: States that wish to gain public support for solar energy might want to consider implementing consumer-friendly net metering policies and support the growth of solar businesses.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> public_support
+    status: Hypothetical
+    sign: Positive
+    condition: setting: consumer-friendly net metering policies
+    note: evidence: "might want to consider implementing consumer-friendly net metering policies"; reading: recommendation, so the effect is hypothetical; insight: policy design is proposed as a lever for public support.
+    chain: solar_business -> INFLUENCES -> public_support
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "support the growth of solar businesses"; reading: recommendation; insight: solar business growth is proposed as a route to support.
+END ITEM

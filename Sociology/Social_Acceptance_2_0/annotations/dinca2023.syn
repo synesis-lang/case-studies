@@ -1,0 +1,57 @@
+SOURCE @dinca2023
+    description: The study investigates how market, technological, administrative, community and organisational obstacles affect the acceptance and implementation of renewable energy among Romanian companies in energy-intensive industries.
+    epistemic_model: Energy transition studies; Innovation adoption barriers
+    method: Survey; Structural equation modeling
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Romania
+    stakeholders: Managers of companies in energy-intensive industries
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @dinca2023
+    text: This research examined the obstacles/challenges that have an impact on the adoption of renewable energy from the point of view of Romanian companies.
+    zone: Aim
+    chain: institutional_barrier -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "obstacles/challenges that have an impact on the adoption of renewable energy"; reading: unsigned impact of obstacles, so INFLUENCES Unspecified, framed as an investigation; insight: obstacles are treated as the central factors shaping corporate adoption of renewables.
+    observation: Obstacles are represented by the existing concept institutional_barrier as a general barrier term.
+END ITEM
+
+ITEM @dinca2023
+    text: The data was processed with the structural equation modelling (SEM) and the results revealed that market (economic), technological and administrative obstacles affect with a major impact the implementation of renewable energy technologies in Romania.
+    zone: Result
+    chain: financial_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: market (economic) obstacles; major impact
+    note: evidence: "market (economic), technological and administrative obstacles affect with a major impact"; reading: obstacles are read as limiting implementation; insight: economic obstacles are among the strongest impediments to corporate renewable implementation.
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: technological obstacles; major impact
+    note: evidence: "technological ... obstacles affect with a major impact"; reading: obstacle wording implies constraint; insight: technological barriers strongly shape implementation.
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: administrative obstacles; major impact
+    note: evidence: "administrative obstacles affect with a major impact"; reading: administrative obstacles limit implementation; insight: administrative hurdles are as consequential as economic and technological ones.
+END ITEM
+
+ITEM @dinca2023
+    text: Community (social) and organisational obstacles have been determined to influence with a medium effect on the deployment of renewable energy technologies in Romania.
+    zone: Result
+    chain: social_consequence -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: community (social) obstacles; medium effect
+    note: evidence: "Community (social) ... obstacles ... influence with a medium effect"; reading: obstacles are read as constraints; insight: social obstacles matter less than market, technological and administrative ones.
+    chain: sector_challenge -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: organisational obstacles; medium effect
+    note: evidence: "organisational obstacles ... influence with a medium effect"; reading: organisational obstacles limit deployment; insight: internal organisational factors have a moderate effect on deployment.
+END ITEM

@@ -1,0 +1,29 @@
+SOURCE @rm10_19
+END SOURCE
+
+ITEM @rm10_19
+    verso: Rm 10.19
+    forma_gr: ασυνετω
+    lema: asynetos
+    termo_pt: ignorante
+    polaridade: afirmada
+    trecho_pt: com gente ignorante
+    trecho_gr: επι εθνει ασυνετω
+    evidencia: gente (εθνει) qualificada por ignorante (ασυνετω): adjetivo atributivo no dativo singular neutro, concordando com εθνει.
+    chain: asynetos -> QUALIFICA -> ethnos
+    nota: a Almeida traduz o adjetivo ασυνετω por "ignorante", substantivando a qualidade.
+END ITEM
+
+ITEM @rm10_19
+    verso: Rm 10.19
+    forma_gr: ασυνετω
+    lema: asynetos
+    termo_pt: ignorante
+    polaridade: afirmada
+    trecho_pt: Eu vos provocarei a ciúmes com aquele que não é povo; com gente ignorante, vos provocarei à ira.
+    trecho_gr: εγω παραζηλωσω υμας επ ουκ εθνει επι εθνει ασυνετω παροργιω υμας
+    evidencia: a gente ignorante (επι εθνει ασυνετω) é o instrumento pelo qual Deus (εγω) provoca Israel à ira (παροργιω): preposição επι com dativo indicando base ou motivo da provocação.
+    chain: asynetos -> MEIO_DE -> parorgizo
+    nota: a Almeida traduz επι εθνει ασυνετω como "com gente ignorante".
+END ITEM
+

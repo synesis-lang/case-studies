@@ -1,0 +1,74 @@
+SOURCE @bidwell2017
+    description: The study explores how underlying values and beliefs about the ocean influence public support for offshore wind energy, using Block Island, site of the first US offshore wind farm, as the case.
+    epistemic_model: Values-beliefs-norm framework
+    method: Survey
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Block Island
+    studied_population: Residents; Tourists
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2017
+    text: Wind turbines located in the ocean contribute to the ongoing global transition to renewable sources of electricity, but further expansion of this technology will depend as much on social acceptance as on technological know-how.
+    zone: Background
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "further expansion of this technology will depend as much on social acceptance as on technological know-how"; reading: acceptance is presented as a prerequisite for expansion, ENABLES with the prerequisite first; claim is asserted as established context.
+END ITEM
+
+ITEM @bidwell2017
+    text: This article explores how underlying values and beliefs about the ocean influence public support for offshore wind energy.
+    zone: Aim
+    chain: knowledge -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how underlying values and beliefs about the ocean influence public support"; reading: the study asks whether and how beliefs about the ocean affect support, without proposing an answer; direction is not given. Concept 'knowledge' is used as the closest existing node for beliefs/ocean beliefs.
+    observation: Underlying values and ocean beliefs are separate constructs; the existing concept list offers no exact node, so beliefs are coded via the nearest concept.
+END ITEM
+
+ITEM @bidwell2017
+    text: An intercept survey was conducted with more than 600 individuals on Block Island, site of the first offshore wind farm in the United States.
+    zone: Method
+END ITEM
+
+ITEM @bidwell2017
+    text: Following a values beliefs-norm framework, this survey measured respondents' underlying values, anticipated impacts of the proposed wind energy project, attachment to the island, and beliefs about the ocean.
+    zone: Method
+END ITEM
+
+ITEM @bidwell2017
+    text: The results indicate that ocean beliefs and underlying values have direct and indirect associations with expectations and support for an offshore wind energy project development.
+    zone: Result
+    chain: knowledge -> RELATES-TO -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: underlying_values; pathway: direct and indirect
+    note: evidence: "ocean beliefs and underlying values have direct and indirect associations with expectations and support"; reading: associational wording, so RELATES-TO; no direction is stated. Concept 'knowledge' is used as the closest existing node for ocean beliefs.
+    observation: The associations also run through expectations of project impacts (indirect pathway); no direction is stated, so only the association with support is coded.
+END ITEM
+
+ITEM @bidwell2017
+    text: These findings provide insights into objections that arise over offshore wind farms, by acknowledging that the probability of conflict increases when one interpretation of the marine environment is imposed on people holding different beliefs about the ocean.
+    zone: Conclusion
+    chain: top_down_decision_making -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: moderator: people holding different beliefs about the ocean
+    note: evidence: "the probability of conflict increases when one interpretation of the marine environment is imposed on people holding different beliefs"; reading: imposing a single interpretation raises conflict probability, hedged as an interpretation of the findings; 'top_down_decision_making' is the closest existing node for imposed interpretation.
+END ITEM
+
+ITEM @bidwell2017
+    text: Understanding these dynamics and integrating them into planning dialogues may be critical for successfully navigating the broader energy transition.
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "may be critical for successfully navigating the broader energy transition"; reading: integrating these dynamics into planning dialogues is proposed as a prerequisite, hedged with 'may'; prescription, not tested.
+    observation: 'Planning dialogues' is mapped to public_engagement as the nearest existing concept.
+END ITEM

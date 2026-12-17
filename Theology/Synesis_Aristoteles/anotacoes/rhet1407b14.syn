@@ -1,0 +1,38 @@
+SOURCE @rhet1407b14
+END SOURCE
+
+ITEM @rhet1407b14
+    bekker: 1407b17
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: are ignorant
+    polaridade: afirmada
+    trecho_en: Of this reason which exists always men are ignorant
+    trecho_gr: τοῦ λόγου τοῦδ' ἐόντος ἀεὶ ἀξύνετοι ἄνθρωποι γίγνονται
+    evidencia: ἀξύνετοι (asynetos) concorda em gênero, número e caso com ἄνθρωποι (anthropos), qualificando os homens como sem entendimento
+    chain: asynetos -> QUALIFICA -> anthropos
+END ITEM
+
+ITEM @rhet1407b14
+    bekker: 1407b17
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: are ignorant
+    polaridade: afirmada
+    trecho_en: Of this reason which exists always men are ignorant
+    trecho_gr: τοῦ λόγου τοῦδ' ἐόντος ἀεὶ ἀξύνετοι ἄνθρωποι γίγνονται
+    evidencia: ἀξύνετοι (asynetos) tem como objeto o λόγος (logos) no genitivo: os homens são sem entendimento do λόγος
+    chain: asynetos -> APREENDE -> logos
+END ITEM
+
+ITEM @rhet1407b14
+    bekker: 1407b17
+    forma_gr: ἀξύνετοι
+    lema: asynetos
+    termo_en: are ignorant
+    polaridade: afirmada
+    trecho_en: Of this reason which exists always men are ignorant
+    trecho_gr: τοῦ λόγου τοῦδ' ἐόντος ἀεὶ ἀξύνετοι ἄνθρωποι γίγνονται
+    evidencia: ἀξύνετοι (asynetos) é predicativo do verbo γίγνονται (gignomai): os homens tornam-se sem entendimento
+    chain: asynetos -> ASSOCIA_SE_A -> gignomai
+END ITEM

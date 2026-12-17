@@ -1,0 +1,36 @@
+SOURCE @schnuelle2019
+    description: The study examines technical, monetary, societal and resource-related scale-up limitations of Power-to-X technologies for a large-scale implementation in the German energy system.
+    epistemic_model: Energy systems analysis; Techno-economic assessment
+    method: Modelling
+    technology: Power-to-X
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: Not specified
+    scale: Meso
+    period: 2050
+END SOURCE
+
+ITEM @schnuelle2019
+    text: Slow electricity grid extensions, restrictions in public perception as well as limited transformation progress in other sectors beside electricity cause major drawbacks in greenhouse gas mitigation.
+    zone: Background
+    chain: infrastructure_lock_in -> CONSTRAINS -> emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "cause major drawbacks in greenhouse gas mitigation"; reading: grid extension delays, public perception limits and slow sector transformation are stated as limiting mitigation; insight: acceptance-related restrictions are one of several barriers to decarbonisation. Concept approximates slow grid extension.
+    chain: perception -> CONSTRAINS -> emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "restrictions in public perception"; reading: public perception restrictions are named as causing drawbacks in mitigation; insight: public perception is framed as a limiting factor for decarbonisation.
+END ITEM
+
+ITEM @schnuelle2019
+    text: However, economics are still the bottleneck for an extensive diffusion: in two scenarios for 2050 PtX may cause additional national annual energy costs between approx. 10 and 100 billion euros compared to an ongoing fossil fuel supply at current price conditions.
+    zone: Result
+    chain: economic_viability -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: two scenarios for 2050
+    note: evidence: "economics are still the bottleneck for an extensive diffusion"; reading: economics block extensive diffusion; insight: high additional energy costs, not technical feasibility, are the main barrier to PtX scale-up.
+END ITEM

@@ -1,0 +1,48 @@
+SOURCE @ugarte-lucas2024
+    description: The study gauges Danes' willingness to pay for biomass with carbon capture and storage (BECCS) and examines the factors influencing it.
+    epistemic_model: Environmental economics; Risk and technology perception
+    method: Survey; Regression analysis
+    technology: Bioenergy with carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Denmark
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ugarte-lucas2024
+    text: This paper gauges Danes' willingness to pay (WTP) for biomass with carbon capture and storage and examines factors influencing it.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> public_support
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "examines factors influencing it"; reading: factors are unnamed in this sentence and the outcome is willingness to pay, mapped to public_support; insight: acceptance of BECCS is framed through payment willingness and its drivers.
+    observation: Willingness to pay is coded as public_support; the factors are named only later in the abstract.
+END ITEM
+
+ITEM @ugarte-lucas2024
+    text: Results show that being younger, being concerned about climate change and believing that it is mainly caused by human activity, and believing in the mitigation potential of biomass and that sustainability is a precondition of its use have a significant effect on WTP.
+    zone: Result
+    chain: climate_change_belief -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "being concerned about climate change and believing that it is mainly caused by human activity"; reading: significant effect on WTP, with a positive direction implied by the WTP context; insight: climate beliefs and concern drive willingness to pay for BECCS.
+    chain: perception -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: respondents believing in the mitigation potential of biomass and that sustainability is a precondition of its use
+    note: evidence: "believing in the mitigation potential of biomass and that sustainability is a precondition of its use"; reading: significant effect on WTP; insight: beliefs about biomass mitigation potential and sustainability shape support for BECCS.
+END ITEM
+
+ITEM @ugarte-lucas2024
+    text: Public views on BECCS are complex but must be acknowledged if discussion of the role of BECCS in the decarbonisation agenda is to move forward.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "must be acknowledged if discussion ... is to move forward"; reading: acknowledging public views is stated as a prerequisite; insight: progress on BECCS in decarbonisation depends on recognising complex public views.
+    observation: Public views are coded as public_acceptance and the decarbonisation discussion as deployment.
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @stalker2022
+    description: The paper examines potential societal risk perception issues for geological hydrogen storage, drawing on CO2 and natural gas storage analogues, and argues for communication and engagement strategies to foster support.
+    epistemic_model: Risk perception research; Science and technology studies
+    method: Not specified
+    technology: Geological hydrogen storage
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @stalker2022
+    text: However, previous research finds that risk perception issues are particularly challenging for emerging and potentially unfamiliar technologies.
+    zone: Background
+    chain: risk_perception -> CONSTRAINS -> technology_acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: emerging and unfamiliar technologies
+    note: evidence: "risk perception issues are particularly challenging for emerging and potentially unfamiliar technologies"; reading: risk perception framed as a challenge, coded as a constraint on acceptance; insight: unfamiliarity makes risk perception a particular obstacle for new technologies.
+    observation: Technology_acceptance is implied by the challenge framing; the excerpt does not name acceptance explicitly.
+END ITEM
+
+ITEM @stalker2022
+    text: Communication and engagement are critical to ensure 1) communities and stakeholders are able to come to informed decisions on hydrogen and 2) developers, operators and regulators are able to respond to societal concerns and adapt practices appropriately.
+    zone: Background
+    chain: communication -> ENABLES -> public_engagement
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Communication and engagement are critical to ensure"; reading: stated as a prerequisite; insight: communication and engagement are needed for informed community decisions and for developers to adapt to concerns.
+END ITEM
+
+ITEM @stalker2022
+    text: We argue that site-specific communication and engagement strategies, underpinned by broad-based principles covering the entire span of the project and a clear rationale for how hydrogen benefits the climate and the most vulnerable members of society under an energy crisis, will be critical to fostering societal support for geological hydrogen storage.
+    zone: Conclusion
+    chain: communication -> ENABLES -> public_support
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: site-specific strategies covering the entire project span
+    note: evidence: "will be critical to fostering societal support"; reading: prescriptive requirement, so Hypothetical; insight: support depends on site-specific communication with clear climate and vulnerable-group benefit rationale.
+END ITEM

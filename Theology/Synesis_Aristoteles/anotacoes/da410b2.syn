@@ -1,0 +1,50 @@
+SOURCE @da410b2
+END SOURCE
+
+ITEM @da410b2
+    bekker: 410b3
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: knowledge
+    polaridade: afirmada
+    trecho_en: each of the principles will have far more ignorance than knowledge
+    trecho_gr: ἑκάστῃ τῶν ἀρχῶν ἄγνοια πλείων ἢ σύνεσις ὑπάρξει
+    evidencia: entendimento (σύνεσις) e ignorância (ἄγνοια) em antítese explícita por ἤ, com πλείων marcando a comparação: a ignorância será maior que o entendimento
+    chain: synesis -> OPOE_SE_A -> agnoia
+END ITEM
+
+ITEM @da410b2
+    bekker: 410b3
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: knowledge
+    polaridade: afirmada
+    trecho_en: each of the principles will have far more ignorance than knowledge
+    trecho_gr: ἑκάστῃ τῶν ἀρχῶν ἄγνοια πλείων ἢ σύνεσις ὑπάρξει
+    evidencia: o entendimento (σύνεσις) é atribuído a cada princípio (ἑκάστῃ τῶν ἀρχῶν) pelo dativo de posse com o verbo ὑπάρξει
+    chain: arche -> EXERCE -> synesis
+END ITEM
+
+ITEM @da410b2
+    bekker: 410b3
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: knowledge
+    polaridade: afirmada
+    trecho_en: each of the principles will have far more ignorance than knowledge, for though each of them will know one thing
+    trecho_gr: ἑκάστῃ τῶν ἀρχῶν ἄγνοια πλείων ἢ σύνεσις ὑπάρξει· γνώσεται μὲν γὰρ ἓν ἑκάστη
+    evidencia: o entendimento (σύνεσις) é retomado na oração seguinte pelo verbo conhecer (γνώσεται), que explica o que cada princípio conhece, em paralelismo com ἀγνοήσει
+    chain: synesis -> ASSOCIA_SE_A -> gignosko
+END ITEM
+
+ITEM @da410b2
+    bekker: 410b3
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: knowledge
+    polaridade: afirmada
+    trecho_en: each of the principles will have far more ignorance than knowledge [...] for though each of them will know one thing, there will be many of which it will be ignorant
+    trecho_gr: ἔτι δ' ἑκάστῃ τῶν ἀρχῶν ἄγνοια πλείων ἢ σύνεσις ὑπάρξει [...] γνώσεται μὲν γὰρ ἓν ἑκάστη, πολλὰ δ' ἀγνοήσει
+    evidencia: o entendimento (σύνεσις) é retomado por conhecer (γνώσεται) e contraposto a ignorar (ἀγνοήσει) por μέν/δέ: cada princípio conhecerá uma coisa, mas ignorará muitas
+    chain: synesis -> OPOE_SE_A -> agnoeo
+END ITEM

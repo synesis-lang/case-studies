@@ -1,0 +1,47 @@
+SOURCE @komendantova2021
+    description: The paper examines how people make choices about energy transition alternatives and which factors influence these choices, going beyond social acceptance to willingness to participate and support.
+    epistemic_model: Behavioral economics; Social sciences of energy
+    method: Survey; Discrete choice experiment; Interviews
+    technology: Renewable energy sources
+    location_type: Not_specified
+    geographic_context: Germany; Austria; Finland; Morocco; Jordan; Iran
+    stakeholders: General public
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @komendantova2021
+    text: However, moving from awareness to action is a complex process and requires understanding of social factors.
+    zone: Gap
+    chain: public_awareness -> INFLUENCES -> action
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "moving from awareness to action is a complex process"; reading: awareness-to-action link is stated as complex, direction unspecified; insight: awareness does not translate straightforwardly into action; understanding social factors is needed.
+END ITEM
+
+ITEM @komendantova2021
+    text: The results show high level of awareness about the need of climate change mitigation across countries, which is decreasing with the level of details about the projects or the energy transition processes.
+    zone: Result
+    chain: information_attention -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "decreasing with the level of details about the projects"; reading: awareness falls as project detail increases; insight: awareness of climate mitigation is general and erodes when concrete project details are introduced.
+    observation: Level of project detail is mapped to information_attention as the closest existing concept.
+END ITEM
+
+ITEM @komendantova2021
+    text: Also, such factors as maintenance and reparation of technology and possibility to participate in decision-making processes have impact on willingness to support energy transition which goes beyond social acceptance.
+    zone: Result
+    chain: maintenance_practice -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "maintenance and reparation of technology ... have impact on willingness to support"; reading: impact stated without direction; insight: practical technology upkeep matters for support beyond passive acceptance.
+    chain: participation -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "possibility to participate in decision-making processes have impact"; reading: impact without stated direction; insight: participation opportunities shape willingness to support, extending beyond acceptance.
+END ITEM

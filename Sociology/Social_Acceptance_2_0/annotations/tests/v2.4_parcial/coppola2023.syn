@@ -1,0 +1,17 @@
+SOURCE @coppola2023
+    description: The study simulates a sorption-enhanced methanation process in a dual interconnected fluidized bed system using CaO sorbent to produce synthetic methane suitable for natural gas grid injection.
+    epistemic_model: Not specified
+    method: Modelling
+    technology: Sorption-enhanced methanation; Catalytic methanation
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @coppola2023
+    text: This fuel has the main advantage to be already largely used in the current society, with the existence of an extensive transportation and storage infrastructure and a good social acceptance.
+    zone: Background
+    observation: Synthetic methane is described as having good social acceptance because of existing infrastructure and wide use; the acceptance claim is background and not tested.
+END ITEM

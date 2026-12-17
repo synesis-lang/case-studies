@@ -1,0 +1,38 @@
+SOURCE @virah-sawmy2025
+    description: A review of 369 studies synthesising the social, economic and environmental aspects, barriers and drivers of renewable energy technology deployment.
+    epistemic_model: Sustainability transitions; Energy social science
+    method: Literature review
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @virah-sawmy2025
+    text: Amongst social issues, trust and quality of institutional governance were found to be increasingly prominent themes of research and key drivers for RE deployment.
+    zone: Result
+    chain: trust -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "key drivers for RE deployment"; reading: driver wording implies a positive effect; insight: trust is a prominent and recurring driver of renewable deployment in the reviewed literature.
+    chain: institutional_reform -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "quality of institutional governance ... key drivers"; reading: governance quality is treated as a driver; insight: institutional governance quality is a key driver of deployment.
+    observation: Quality of institutional governance is mapped to the closest existing concept, institutional_reform.
+END ITEM
+
+ITEM @virah-sawmy2025
+    text: The review also reveals a growing interest in attachment to place, but with contradicting findings for its negative or positive impacts.
+    zone: Result
+    chain: place_attachment -> INFLUENCES -> deployment
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "contradicting findings for its negative or positive impacts"; reading: mixed evidence on direction; insight: place attachment can either help or hinder deployment, so its effect depends on context.
+    observation: The impacts are taken to concern RE deployment.
+END ITEM

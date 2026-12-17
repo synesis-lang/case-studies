@@ -1,0 +1,31 @@
+SOURCE @ciriminna2018
+    description: The essay identifies technology solutions and policy and educational initiatives to achieve widespread uptake of decentralized solar energy systems in the built environment, using Rome as an emblematic case.
+    epistemic_model: Energy policy; Sustainability transitions
+    method: Not specified
+    technology: Decentralized solar energy systems; Building-integrated solar
+    location_type: Onshore
+    geographic_context: Rome
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @ciriminna2018
+    text: This essay identifies selected technology solutions and critical policy and educational initiatives to effectively achieve within the next decade (2018-2027) the widespread uptake of decentralized solar energy systems in the built environment on a global scale.
+    zone: Aim
+    chain: policy -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "critical policy and educational initiatives to effectively achieve ... widespread uptake"; reading: initiatives framed as needed to achieve uptake, a prescription so Hypothetical; insight: policy is positioned as a prerequisite for widespread distributed solar uptake.
+    chain: public_education -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "policy and educational initiatives to effectively achieve ... uptake"; reading: educational initiatives presented as required for uptake; insight: education is treated as a necessary complement to technology and policy for adoption.
+    chain: technological_advancement -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "technology solutions ... to effectively achieve ... uptake"; reading: technology solutions framed as means to uptake; insight: technological solutions are seen as one enabling pillar of adoption.
+END ITEM

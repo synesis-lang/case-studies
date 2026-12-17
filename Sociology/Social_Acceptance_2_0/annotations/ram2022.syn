@@ -1,0 +1,32 @@
+SOURCE @ram2022
+    description: The study examines how amplification stations use attributes of information to amplify or attenuate risk signals in the social amplification of risk framework, applied to offshore wind turbine siting.
+    epistemic_model: Social amplification of risk framework; Risk governance
+    method: Case study; Literature review
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Maryland; Delaware
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ram2022
+    text: The framework proposed that risks are amplified or attenuated by interested parties employing different rhetorical strategies to give information about risk a certain ``spin.''
+    zone: Background
+    chain: communication -> INFLUENCES -> risk_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "risks are amplified or attenuated by interested parties employing different rhetorical strategies"; reading: framework's claim presented as established, direction can be amplifying or attenuating; insight: risk perception is shaped by how interested parties frame information, not only by the hazard itself.
+    observation: Rhetorical strategies are mapped to the existing concept communication.
+END ITEM
+
+ITEM @ram2022
+    text: Here we add depth and clarity by examining how amplification stations send risk signals that amplify or attenuate risk by emphasizing these different attributes of information.
+    zone: Aim
+    chain: communication -> INFLUENCES -> risk_perception
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "risk signals that amplify or attenuate risk by emphasizing these different attributes of information"; reading: the study examines how emphasis of information attributes changes risk; insight: the emphasis chosen in risk signals can raise or lower perceived risk.
+END ITEM

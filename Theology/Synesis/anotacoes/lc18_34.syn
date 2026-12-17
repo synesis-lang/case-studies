@@ -1,0 +1,54 @@
+SOURCE @lc18_34
+END SOURCE
+
+ITEM @lc18_34
+    verso: Lc 18.34
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: negada
+    trecho_pt: nada destas coisas entendiam [...] esta palavra
+    trecho_gr: ουδεν τουτων συνηκαν [...] το ρημα τουτο
+    evidencia: nada destas coisas (ουδεν τουτων) entendiam (συνηκαν): o demonstrativo retoma esta palavra (το ρημα τουτο), nomeada no mesmo versículo
+    chain: syniemi -> APREENDE -> rhema
+    nota: a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'
+END ITEM
+
+ITEM @lc18_34
+    verso: Lc 18.34
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: negada
+    trecho_pt: nada destas coisas entendiam, e esta palavra lhes era encoberta; e não entendiam
+    trecho_gr: ουδεν τουτων συνηκαν και ην το ρημα τουτο κεκρυμμενον απ αυτων και ουκ εγινωσκον
+    evidencia: [implícito] Deus é o agente do passivo divino ην κεκρυμμενον (era encoberta); a palavra (το ρημα τουτο) lhes era encoberta, impedindo o entendimento
+    chain: theos -> REMOVE -> syniemi
+    nota: a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'
+END ITEM
+
+ITEM @lc18_34
+    verso: Lc 18.34
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: negada
+    trecho_pt: nada destas coisas entendiam, e esta palavra lhes era encoberta
+    trecho_gr: ουδεν τουτων συνηκαν και ην το ρημα τουτο κεκρυμμενον απ αυτων
+    evidencia: a palavra (το ρημα τουτο) era encoberta (κεκρυμμενον) deles (απ αυτων); o encobrimento bloqueia o entendimento
+    chain: syniemi -> IMPEDIDO_POR -> krypto
+    nota: a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'
+END ITEM
+
+ITEM @lc18_34
+    verso: Lc 18.34
+    forma_gr: συνηκαν
+    lema: syniemi
+    termo_pt: entendiam
+    polaridade: negada
+    trecho_pt: nada destas coisas entendiam, e esta palavra lhes era encoberta; e não entendiam
+    trecho_gr: ουδεν τουτων συνηκαν και ην το ρημα τουτο κεκρυμμενον απ αυτων και ουκ εγινωσκον
+    evidencia: nada destas coisas entendiam (συνηκαν) e não entendiam (ουκ εγινωσκον) o que lhes dizia; os dois verbos estão coordenados por και, em paralelismo sinônimo
+    chain: syniemi -> ASSOCIA_SE_A -> ginosko
+    nota: a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'
+END ITEM

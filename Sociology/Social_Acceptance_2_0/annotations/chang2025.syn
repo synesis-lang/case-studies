@@ -1,0 +1,32 @@
+SOURCE @chang2025
+    description: Review of Taiwan's production of solid recovered fuel from textile water sludge, covering technological processes, challenges, solutions and international comparisons.
+    epistemic_model: Circular economy; Waste-to-energy systems
+    method: Literature review
+    technology: Solid recovered fuel from textile water sludge
+    location_type: Not_specified
+    geographic_context: Taiwan
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chang2025
+    text: The study examines the key technological processes involved, including sorting, drying, and torrefaction, which enhance fuel properties such as calorific value and combustion efficiency.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Positive
+    condition: setting: sorting, drying and torrefaction processes
+    note: evidence: "enhance fuel properties such as calorific value and combustion efficiency"; reading: processes stated to improve fuel properties, so INFLUENCES positive; insight: technical processing upgrades fuel quality, underpinning the viability of waste-derived fuel.
+    observation: Technology performance stands for fuel properties such as calorific value and combustion efficiency.
+END ITEM
+
+ITEM @chang2025
+    text: Challenges related to raw material availability, quality control, economic viability, and public perception are analyzed alongside potential solutions such as advanced processing technologies, government incentives, and industry collaboration.
+    zone: Aim
+    chain: government_support -> INFLUENCES -> economic_viability
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "government incentives"; reading: incentives analysed as a potential solution to economic viability challenges; insight: policy incentives are considered a route to overcoming economic barriers to deployment.
+END ITEM

@@ -1,0 +1,58 @@
+SOURCE @enserink2024
+    description: The study examines participatory design processes in three Dutch solar power plant cases to explore their benefits, limitations and implications for future policy.
+    epistemic_model: Energy justice; Participatory design
+    method: Case study
+    technology: Solar power plants
+    location_type: Onshore
+    geographic_context: The Netherlands
+    stakeholders: Residents; Local authorities
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @enserink2024
+    text: Public participation in renewable energy projects is required in The Netherlands, as it is key to a socially just energy transition which embraces local and societal concerns.
+    zone: Background
+    chain: participation -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "it is key to a socially just energy transition"; reading: participation is framed as key to a just transition, so a prerequisite relation; insight: participation is treated as a precondition for a just transition rather than an optional add-on.
+END ITEM
+
+ITEM @enserink2024
+    text: However, todays permit procedures of local authorities focus on technical and economic factors, while other societal concerns seem to disappear in the development process of solar power plants (SPPs).
+    zone: Gap
+    chain: regulation -> CONSTRAINS -> social_criteria
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "other societal concerns seem to disappear"; reading: the technical and economic focus of permit procedures crowds out societal concerns; the hedge 'seem' is kept; insight: procedural focus on technical and economic criteria marginalises societal concerns in solar development.
+    observation: Societal concerns are coded as social_criteria; permit procedures are coded as regulation.
+END ITEM
+
+ITEM @enserink2024
+    text: This is mainly due to economic factors and a conventional approach to SPP development as monofunctional landuse.
+    zone: Result
+    chain: economic_viability -> CONSTRAINS -> design_adaptation
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: measures addressing societal concerns
+    note: evidence: "mainly due to economic factors"; reading: economic factors are named as the main reason that measures are altered or removed; insight: economic logic limits whether participatory proposals survive into the final design.
+    chain: land_use_system -> CONSTRAINS -> design_adaptation
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: measures addressing societal concerns
+    note: evidence: "conventional approach to SPP development as monofunctional landuse"; reading: the monofunctional land-use approach is a second cause; insight: conventional land-use thinking blocks multifunctional measures from materializing.
+    observation: 'This' refers to the finding that measures addressing societal concerns are more frequently altered or removed.
+END ITEM
+
+ITEM @enserink2024
+    text: We recommend improving policy, or directly changing subsidy requirements, to ensure a better balance of involved stakeholder groups and their possibilities to participate and affect the decision -making in SPP design processes.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> participation
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "improving policy, or directly changing subsidy requirements"; reading: a recommendation proposing an effect, so hypothetical; insight: policy and subsidy design are proposed levers for balancing stakeholder influence.
+END ITEM

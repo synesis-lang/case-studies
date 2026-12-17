@@ -1,0 +1,58 @@
+SOURCE @brunsting2013
+    description: The study tests the assumption that more public knowledge improves attitudes towards CO2 capture and storage (CCS) by examining how knowledge and perceptions of CCS influence attitude.
+    epistemic_model: Environmental psychology; Science communication
+    method: Not specified
+    technology: CCS
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @brunsting2013
+    text: Lack of societal acceptance of energy (transition) technologies is often attributed to a lack of knowledge among the public.
+    zone: Background
+    chain: knowledge -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Lack of societal acceptance of energy (transition) technologies is often attributed to a lack of knowledge"; reading: established attribution in the literature, coded with the lack noted under knowledge's own relation; insight: knowledge deficit is a common explanation of low acceptance.
+    observation: The attribution is made by others, not tested here.
+END ITEM
+
+ITEM @brunsting2013
+    text: The underlying assumption is that more knowledge improves attitudes about a technology.
+    zone: Background
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "more knowledge improves attitudes about a technology"; reading: an assumption presented as the premise to be tested; insight: the knowledge deficit model assumes a positive knowledge-attitude link.
+END ITEM
+
+ITEM @brunsting2013
+    text: This assumption will be tested in this paper by examining the influence of the scores on a CCS Knowledge Test on attitudes towards CO2 capture and storage (CCS).
+    zone: Aim
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "examining the influence of the scores on a CCS Knowledge Test on attitudes towards CO2 capture and storage"; reading: tested relation with no answer given; insight: the knowledge deficit assumption is empirically tested for CCS.
+END ITEM
+
+ITEM @brunsting2013
+    text: Furthermore the paper will examine the influence of perceptions of CCS (ideas that cannot be deemed `true' or `false') on attitude towards CCS and will analyse how knowledge and perceptions jointly influence attitude as well as in interaction.
+    zone: Aim
+    chain: risk_perception -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: knowledge
+    note: evidence: "influence of perceptions of CCS ... on attitude towards CCS"; reading: perceptions examined as a separate predictor; insight: perceptions are non-factual ideas that may shape attitude beyond knowledge.
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: perceptions; moderator: perceptions
+    note: evidence: "how knowledge and perceptions jointly influence attitude as well as in interaction"; reading: joint and interaction effects examined; insight: knowledge effects may depend on perceptions.
+    observation: Perceptions are mapped to the existing concept risk_perception as the closest match.
+END ITEM

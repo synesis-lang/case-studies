@@ -1,419 +1,1281 @@
 ITEM @thompson1934
     passage: Col 1:1
-    topic: APOSTLESHIP_OF_PAUL, TIMOTHY_OR_TIMOTHEUS
+    topic: APOSTLESHIP_OF_PAUL
+    position: 9
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:1
+    topic: TIMOTHY_OR_TIMOTHEUS
+    section: 1 General References to
+    position: 13
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:3
     topic: PRAYER
+    section: 23 For the Church
+    position: 204
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:4
     topic: CHURCH_THE
+    part: A MISCELLANEOUS TOPICS relating to
+    section: 5 Love for
+    position: 27
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:5
-    topic: FUTURE_THE, HOPE-DESPAIR
+    topic: FUTURE_THE
+    part: D HEAVENLY HOME the final dwelling place of the Saints
+    heading: Built by the Hand of God
+    position: 104
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:5
+    topic: HOPE-DESPAIR
+    part: B ETERNAL HOPE
+    heading: A Heavenly Treasure
+    position: 12
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:7
-    topic: EPAPHRAS, FAITHFULNESS-UNFAITHFULNESS
+    topic: EPAPHRAS
+    position: 1
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:7
+    topic: FAITHFULNESS-UNFAITHFULNESS
+    part: B FIDELITY
+    section: 2 To God, examples of
+    position: 22
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:8
     topic: LOVE-HATRED
+    part: C LOVE, SPIRITUAL
+    section: 7 The Pre-eminence of Love
+    position: 82
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:9
-    topic: EMPTINESS-FULNESS, WISDOM-FOLLY
+    topic: EMPTINESS-FULNESS
+    part: D SPIRITUAL FULNESS, Satisfies the Deepest Needs
+    heading: Fulness of Wisdom
+    position: 28
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:9
+    topic: WISDOM-FOLLY
+    part: A WISDOM
+    section: 4 Prayer for
+    position: 34
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:10
-    topic: DETERIORATION-DEVELOPMENT, FRUITFULNESS-UNFRUITFULNESS, WORK_AND_WORKERS_RELIGIOUS
+    topic: DETERIORATION-DEVELOPMENT
+    part: E SPIRITUAL GROWTH, Enjoined
+    heading: Into Christ
+    position: 44
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:10
+    topic: FRUITFULNESS-UNFRUITFULNESS
+    part: A FRUITFULNESS, Spiritual, enjoined
+    position: 7
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:10
+    topic: WORK_AND_WORKERS_RELIGIOUS
+    part: G WORKS, GOOD
+    section: 1 Enjoined
+    heading: Glorify God
+    position: 93
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:11
-    topic: MEEKNESS-RETALIATION, WEAKNESS-POWER
+    topic: MEEKNESS-RETALIATION
+    part: E LONGSUFFERING
+    section: 2 Enjoined
+    position: 54
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:11
+    topic: WEAKNESS-POWER
+    part: G STRENGTH, moral and spiritual promised
+    position: 63
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:12
-    topic: GRATITUDE-INGRATITUDE, INHERITANCE, PARTAKERS_BELIEVERS_AS
+    topic: GRATITUDE-INGRATITUDE
+    part: C THANKFULNESS
+    section: 1 Exhortations to
+    position: 49
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:12
+    topic: INHERITANCE
+    part: B HERITAGE OF THE RIGHTEOUS
+    section: 2 Spiritual
+    position: 27
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:12
+    topic: PARTAKERS_BELIEVERS_AS
+    position: 2
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:13
     topic: CHRIST_S_DIVINITY-HUMANITY
+    part: B DIVINE NAMES ascribed to Christ
+    section: 1 Beloved Son
+    position: 42
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:14
     topic: REDEMPTION
+    section: 2 Through Christ
+    position: 11
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:15
-    topic: CHRIST_S_DIVINITY-HUMANITY, IMAGE_OF_GOD_CHRIST_THE, MYSTERIES-REVELATIONS
+    topic: CHRIST_S_DIVINITY-HUMANITY
+    part: A SCRIPTURAL TESTIMONY concerning his divinity
+    section: 2 Testimony of the Apostles
+    position: 14
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:15
+    topic: IMAGE_OF_GOD_CHRIST_THE
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:15
+    topic: MYSTERIES-REVELATIONS
+    part: E GOD INVISIBLE to man
+    position: 35
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:16
-    topic: CHRIST_JESUS, PRINCIPALITIES_CHRIST_THE_HEAD_OF_ALL
+    topic: CHRIST_JESUS
+    part: D CREATOR, Christ as
+    position: 34
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:16
+    topic: PRINCIPALITIES_CHRIST_THE_HEAD_OF_ALL
+    position: 2
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:17
     topic: CHRIST_S_DIVINITY-HUMANITY
+    part: C SPECIAL MARKS OF DIVINITY
+    section: 1 His Pre-existence
+    position: 68
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:18
-    topic: CHRIST_S_DIVINITY-HUMANITY, CHURCH_THE
+    topic: CHRIST_S_DIVINITY-HUMANITY
+    part: C SPECIAL MARKS OF DIVINITY
+    section: 5 His Pre-eminence
+    position: 109
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:18
+    topic: CHURCH_THE
+    part: B CHRIST, THE HEAD OF
+    section: 1 General References to
+    position: 64
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:19
     topic: EMPTINESS-FULNESS
+    part: E FULNESS OF CHRIST
+    position: 33
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:20
-    topic: CHRIST_JESUS, CROSS_OF_CHRIST, RECONCILIATION, REST-UNREST
+    topic: CHRIST_JESUS
+    part: C BLOOD OF, the Atoning
+    position: 22
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:20
+    topic: CROSS_OF_CHRIST
+    section: 2 The Doctrine of
+    heading: Peace made by
+    position: 9
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:20
+    topic: RECONCILIATION
+    section: 1 With God through Christ
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:20
+    topic: REST-UNREST
+    part: B PEACE
+    section: 3 Bestowed through Christ
+    position: 43
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:21
     topic: MIND_CARNAL-SPIRITUAL
+    part: A CARNAL MIND, general references to
+    position: 4
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:22
-    topic: CONDUCT_CHRISTIAN, SIN-SAVIOUR
+    topic: CONDUCT_CHRISTIAN
+    section: 3 Blamelessness
+    position: 13
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:22
+    topic: SIN-SAVIOUR
+    part: D SAVIOUR, Christ our
+    section: 8 Suffered and Died to Redeem the Race
+    position: 223
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:23
-    topic: FAITH-UNBELIEF, GOSPEL, HOPE-DESPAIR, LEADERS_RELIGIOUS
+    topic: FAITH-UNBELIEF
+    part: A FAITH
+    section: 8 Special Promises to those who Exercise
+    heading: Power
+    position: 79
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:23
+    topic: GOSPEL
+    section: 3 UNIVERSAL, to be Preached throughout the World
+    position: 20
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:23
+    topic: HOPE-DESPAIR
+    part: A SPIRITUAL HOPE
+    heading: Abides Forever
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:23
+    topic: LEADERS_RELIGIOUS
+    part: H MINISTERS
+    section: 1 Divinely Appointed
+    position: 229
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:24
-    topic: CHURCH_THE, JOY-SORROW
+    topic: CHURCH_THE
+    part: A MISCELLANEOUS TOPICS relating to
+    section: 1 Called the Body of Christ
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:24
+    topic: CHURCH_THE
+    part: A MISCELLANEOUS TOPICS relating to
+    section: 4 Preciousness of
+    position: 24
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:24
+    topic: JOY-SORROW
+    part: G REJOICING
+    section: 3 In Tribulation, examples of
+    heading: Poverty
+    position: 76
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:25
-    topic: STEWARDSHIP_OF_THE_GOSPEL, TITLES_AND_NAMES
+    topic: STEWARDSHIP_OF_THE_GOSPEL
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:25
+    topic: TITLES_AND_NAMES
+    section: 5 OF MINISTERS
+    heading: Ministers of the Church
+    position: 183
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:26
-    topic: MYSTERIES-REVELATIONS, PRIVILEGES_SPECIAL_OF_BELIEVERS
+    topic: MYSTERIES-REVELATIONS
+    part: G REVELATIONS, DIVINE General References to
+    position: 71
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:26
+    topic: PRIVILEGES_SPECIAL_OF_BELIEVERS
+    position: 5
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:27
-    topic: MYSTERIES-REVELATIONS, PRIVILEGES_SPECIAL_OF_BELIEVERS, TEMPLES_SPIRITUAL_BELIEVERS_AS
+    topic: MYSTERIES-REVELATIONS
+    part: B MYSTERY OF CHRIST and Redemption
+    position: 12
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:27
+    topic: PRIVILEGES_SPECIAL_OF_BELIEVERS
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 1:27
+    topic: TEMPLES_SPIRITUAL_BELIEVERS_AS
+    section: 2 Christ Dwelling in
+    heading: A Glorious Mystery
+    position: 12
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:28
     topic: PERFECTION-IMPERFECTION
+    part: A PERFECTION
+    section: 2 The Duty of Striving after
+    position: 14
 END ITEM
 
 ITEM @thompson1934
     passage: Col 1:29
     topic: EARNESTNESS-INDIFFERENCE
+    part: K SPIRITUAL STRIVING
+    position: 116
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:1
-    topic: EARNESTNESS-INDIFFERENCE, LAODICEA
+    topic: EARNESTNESS-INDIFFERENCE
+    part: I SOLICITUDE
+    section: 2 For the Welfare of the Church
+    position: 90
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:1
+    topic: LAODICEA
+    position: 1
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:2
-    topic: ASSURANCE, MYSTERIES-REVELATIONS, UNITY-STRIFE
+    topic: ASSURANCE
+    position: 1
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:2
+    topic: MYSTERIES-REVELATIONS
+    part: B MYSTERY OF CHRIST and Redemption
+    position: 13
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:2
+    topic: UNITY-STRIFE
+    part: A UNITY of Believers
+    section: 2 Exhortations to
+    position: 11
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:3
     topic: WISDOM-FOLLY
+    part: A WISDOM
+    section: 1 Of Christ
+    position: 8
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:4
     topic: SILENCE-SPEECH
+    part: C WORDS OF MEN
+    section: 1 Evil
+    heading: Enticing
+    position: 57
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:6
     topic: WALK_OF_BELIEVERS
+    section: 1 Characteristics of
+    heading: Caution
+    position: 8
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:7
-    topic: GRATITUDE-INGRATITUDE, SECURITY-INSECURITY
+    topic: GRATITUDE-INGRATITUDE
+    part: C THANKFULNESS
+    section: 1 Exhortations to
+    position: 50
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:7
+    topic: SECURITY-INSECURITY
+    part: A SECURITY of the saints
+    section: 2 They are Firmly Established
+    position: 17
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:8
-    topic: DOCTRINE, INVITATIONS-WARNINGS, PHILOSOPHY_VANITY_OF_HUMAN, TRADITIONS
+    topic: DOCTRINE
+    section: 1 False
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:8
+    topic: INVITATIONS-WARNINGS
+    part: F BEWARE of Evil
+    position: 86
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:8
+    topic: PHILOSOPHY_VANITY_OF_HUMAN
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:8
+    topic: TRADITIONS
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:9
-    topic: CHRIST_S_DIVINITY-HUMANITY, EMPTINESS-FULNESS
+    topic: CHRIST_S_DIVINITY-HUMANITY
+    part: A SCRIPTURAL TESTIMONY concerning his divinity
+    section: 2 Testimony of the Apostles
+    position: 15
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:9
+    topic: EMPTINESS-FULNESS
+    part: E FULNESS OF CHRIST
+    position: 34
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:10
     topic: PRINCIPALITIES_CHRIST_THE_HEAD_OF_ALL
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:11
-    topic: CIRCUMCISION, SIN-SAVIOUR, SPIRITUAL_SURGERY_THE_DUTY_OF
+    topic: CIRCUMCISION
+    section: 2 Spiritual
+    position: 14
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:11
+    topic: SIN-SAVIOUR
+    part: A SIN
+    section: 9 To be Forsaken
+    position: 62
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:11
+    topic: SPIRITUAL_SURGERY_THE_DUTY_OF
+    position: 6
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:12
     topic: CHURCH_THE
+    part: H SACRAMENTS OF, BAPTISM
+    section: 2 Significance of Baptism
+    position: 198
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:13
-    topic: LIFE-DEATH, NEW_MAN, SIN-SAVIOUR
+    topic: LIFE-DEATH
+    part: L DEAD IN SIN, the state of the sinner
+    position: 158
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:13
+    topic: NEW_MAN
+    section: 2 Raised from Spiritual Death
+    position: 16
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:13
+    topic: SIN-SAVIOUR
+    part: A SIN
+    section: 8 Forgiven
+    position: 57
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:14
-    topic: BIBLE_THE_THE_WORD_OF_GOD, CROSS_OF_CHRIST
+    topic: BIBLE_THE_THE_WORD_OF_GOD
+    part: B THE LAW part of
+    section: 1 Ceremonial Abolished in Christ
+    position: 133
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:14
+    topic: CROSS_OF_CHRIST
+    section: 2 The Doctrine of
+    heading: Old Testament ordinances abolished by
+    position: 10
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:16
     topic: JUDAISM
+    section: 1 Superseded by Christianity
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:18
     topic: MIND_CARNAL-SPIRITUAL
+    part: A CARNAL MIND, general references to
+    position: 5
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:19
     topic: CHURCH_THE
+    part: A MISCELLANEOUS TOPICS relating to
+    section: 1 Called the Body of Christ
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:19
+    topic: CHURCH_THE
+    part: B CHRIST, THE HEAD OF
+    section: 1 General References to
+    position: 65
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:20
-    topic: RELIGION_TRUE-FALSE, SURRENDERED_LIFE_THE
+    topic: RELIGION_TRUE-FALSE
+    part: B FALSE RELIGION, characteristics of
+    section: 1 Ceremonialism
+    position: 33
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:20
+    topic: RELIGION_TRUE-FALSE
+    part: C FORMALISM
+    section: 1 Warnings Against
+    position: 68
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:20
+    topic: SURRENDERED_LIFE_THE
+    part: A CHARACTERISTICS OF
+    section: 1 Death to Sin
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:20
+    topic: SURRENDERED_LIFE_THE
+    part: A CHARACTERISTICS OF
+    section: 2 Fellowship with Christ's Death
+    position: 14
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:21
     topic: ASSOCIATION-SEPARATION
+    part: E CONTACT WITH IMPURITY
+    section: 2 Forbidden
+    position: 70
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:22
     topic: PRECEPTS_HUMAN
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 2:23
-    topic: SELF-INDULGENCE-SELF-DENIAL, WISDOM-FOLLY
+    topic: SELF-INDULGENCE-SELF-DENIAL
+    part: G ASCETICISM
+    section: 1 General References to
+    position: 87
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 2:23
+    topic: WISDOM-FOLLY
+    part: D WORLDLY WISDOM, General References to
+    position: 97
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:1
     topic: NEW_MAN
+    section: 2 Raised from Spiritual Death
+    position: 17
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:2
+    topic: WORLDLINESS-UNWORLDLINESS
+    part: A WORLDLINESS
+    section: 1 Warnings against
+    position: 4
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:3
-    topic: DEEPER_LIFE_THE, LIFE_OUT_OF_DEATH, SURRENDERED_LIFE_THE
+    topic: DEEPER_LIFE_THE
+    position: 9
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:3
+    topic: LIFE_OUT_OF_DEATH
+    position: 8
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:3
+    topic: SURRENDERED_LIFE_THE
+    part: A CHARACTERISTICS OF
+    section: 1 Death to Sin
+    position: 7
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:4
-    topic: BODY_SPIRITUAL, FUTURE_THE, LIFE_OUT_OF_DEATH
+    topic: BODY_SPIRITUAL
+    position: 5
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:4
+    topic: FUTURE_THE
+    part: A THE SECOND COMING of Christ
+    section: 6 Rewards at, Bestowed upon Believers
+    heading: Glory with the King
+    position: 38
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:4
+    topic: FUTURE_THE
+    part: F THE JOYS OF THE FUTURE LIFE, sources of
+    section: 3 Saints Glorified
+    position: 144
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:4
+    topic: LIFE_OUT_OF_DEATH
+    position: 9
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:5
-    topic: CHASTITY-IMPURITY, EXPRESSION_OF_GOOD-REPRESSION_OF_EVIL, LIBERALITY-PARSIMONY-COVETOUSNESS, SELF-INDULGENCE-SELF-DENIAL, SPIRITUAL_SURGERY_THE_DUTY_OF
+    topic: CHASTITY-IMPURITY
+    part: B IMPURITY, sexual
+    section: 1 General References to
+    position: 14
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:5
+    topic: CHASTITY-IMPURITY
+    part: C LUST
+    position: 37
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:5
+    topic: EXPRESSION_OF_GOOD-REPRESSION_OF_EVIL
+    part: B REPRESSION OF EVIL
+    heading: Evil Desires and Passions
+    position: 23
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:5
+    topic: LIBERALITY-PARSIMONY-COVETOUSNESS
+    part: M COVETOUSNESS
+    section: 1 Condemned
+    position: 151
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:5
+    topic: SELF-INDULGENCE-SELF-DENIAL
+    part: F SELF-DENIAL
+    section: 4 By Subduing Fleshly Lusts
+    position: 82
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:5
+    topic: SPIRITUAL_SURGERY_THE_DUTY_OF
+    position: 7
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:6
     topic: RIGHTEOUS-WICKED
+    part: C THE UNGODLY
+    section: 3 Names Given to
+    heading: (b) Children of the World
+    position: 78
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:8
-    topic: KINDNESS-CRUELTY, WRATH-ANGER
+    topic: KINDNESS-CRUELTY
+    part: C MALICE
+    section: 1 Condemned
+    position: 37
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:8
+    topic: WRATH-ANGER
+    part: B ANGER
+    section: 2 Of Man, forbidden
+    position: 52
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:9
-    topic: OLD_LIFE, TRUTH-FALSEHOOD
+    topic: OLD_LIFE
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:9
+    topic: TRUTH-FALSEHOOD
+    part: E FALSEHOOD
+    section: 1 Warnings Against
+    position: 37
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:10
-    topic: BEAUTY-DISFIGUREMENT, NEW_MAN
+    topic: BEAUTY-DISFIGUREMENT
+    part: B SPIRITUAL BEAUTY
+    section: 2 Christlikeness, the Ultimate Aim of the Christian Life
+    position: 35
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:10
+    topic: NEW_MAN
+    section: 1 The Believer as a
+    position: 9
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:10
+    topic: NEW_MAN
+    section: 3 Strengthened and Renewed by the Holy Spirit
+    position: 24
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:11
     topic: BARBARIANS
+    position: 4
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:12
-    topic: KINDNESS-CRUELTY, SYMPATHY-PITILESSNESS
+    topic: KINDNESS-CRUELTY
+    part: A KINDNESS
+    section: 1 Enjoined
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:12
+    topic: SYMPATHY-PITILESSNESS
+    part: B SYMPATHY, HUMAN
+    section: 1 The Marks of True
+    heading: Burden-bearing
+    position: 13
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:13
-    topic: EXAMPLE, FORGIVENESS, MEEKNESS-RETALIATION
+    topic: EXAMPLE
+    section: 1 Christ's Example to be followed
+    position: 7
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:13
+    topic: FORGIVENESS
+    section: 2 Human, Enjoined
+    position: 17
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:13
+    topic: MEEKNESS-RETALIATION
+    part: C FORBEARANCE
+    section: 2 Enjoined
+    position: 39
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:14
-    topic: ALL_THINGS, LOVE-HATRED, PERFECTION-IMPERFECTION
+    topic: ALL_THINGS
+    section: 1 Commanded
+    position: 8
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:14
+    topic: LOVE-HATRED
+    part: C LOVE, SPIRITUAL
+    section: 7 The Pre-eminence of Love
+    position: 83
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:14
+    topic: PERFECTION-IMPERFECTION
+    part: A PERFECTION
+    section: 1 Some Essential Elements of
+    heading: Love
+    position: 2
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:15
     topic: REST-UNREST
+    part: B PEACE
+    section: 4 Duty of Seeking
+    position: 47
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:16
-    topic: BIBLE_THE_THE_WORD_OF_GOD, COMMENDATION-REPROOF, INSTRUCTION, MUSIC, TITLES_AND_NAMES
+    topic: BIBLE_THE_THE_WORD_OF_GOD
+    section: 6 Precepts Written in the Heart
+    position: 40
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:16
+    topic: COMMENDATION-REPROOF
+    part: D ADMONITION, the duty of
+    position: 63
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:16
+    topic: INSTRUCTION
+    section: 6 Enjoined
+    position: 35
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:16
+    topic: MUSIC
+    part: C SINGING
+    section: 1 A Religious Duty
+    position: 117
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:16
+    topic: TITLES_AND_NAMES
+    section: 10 OF THE WORD OF GOD
+    heading: Word SEE 414-434, 414|
+    position: 277
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:17
     topic: GRATITUDE-INGRATITUDE
+    part: D THANKSGIVING, enjoined
+    position: 65
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:18
     topic: HOME
+    part: G HUSBANDS AND WIVES
+    section: 2 Duties of Wives
+    position: 85
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:19
     topic: HOME
+    part: F LOVE, FAMILY
+    section: 1 Conjugal
+    position: 51
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:20
-    topic: HOME, YOUNG_PEOPLE
+    topic: HOME
+    part: L CHILDREN
+    section: 3 Exhortations to
+    position: 198
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:20
+    topic: YOUNG_PEOPLE
+    part: E FILIAL HONOUR AND OBEDIENCE
+    section: 3 Filial Obedience Enjoined
+    position: 90
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:21
     topic: HOME
+    part: H PARENTAL DUTIES
+    section: 1 Special Duties Incumbent upon Parents
+    heading: To Nurture
+    position: 102
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:22
-    topic: BUSINESS_LIFE, POPULARITY, SIMPLICITY-DUPLICITY
+    topic: BUSINESS_LIFE
+    part: J EMPLOYEES (servants)
+    section: 2 Duties of
+    heading: Faithfulness
+    position: 246
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:22
+    topic: POPULARITY
+    part: B POPULARITY SOUGHT BY MEN
+    position: 22
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:22
+    topic: SIMPLICITY-DUPLICITY
+    part: A SIMPLICITY
+    section: 2 Singleness of Heart
+    position: 11
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:24
-    topic: FUTURE_THE, INHERITANCE, WORK_AND_WORKERS_RELIGIOUS
+    topic: FUTURE_THE
+    part: G THE REWARDS OF THE FAITHFUL
+    section: 1 For Spiritual Service
+    heading: All Ranks and Stations
+    position: 170
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:24
+    topic: INHERITANCE
+    part: B HERITAGE OF THE RIGHTEOUS
+    section: 2 Spiritual
+    position: 28
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 3:24
+    topic: WORK_AND_WORKERS_RELIGIOUS
+    part: B SERVICE, SPIRITUAL
+    section: 2 To be Rendered to Christ
+    position: 54
 END ITEM
 
 ITEM @thompson1934
     passage: Col 3:25
     topic: JUSTICE-INJUSTICE
+    part: C IMPARTIALITY, divine
+    section: 2 In Judgment
+    position: 40
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:1
-    topic: BUSINESS_LIFE, JUSTICE-INJUSTICE
+    topic: BUSINESS_LIFE
+    part: I EMPLOYERS (Masters)
+    section: 1 Duties of
+    heading: Just Dealing
+    position: 217
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:1
+    topic: JUSTICE-INJUSTICE
+    part: A JUSTICE
+    section: 2 Enjoined
+    position: 14
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:2
-    topic: PRAYER, WATCHFULNESS
+    topic: PRAYER
+    section: 2 Enjoined
+    position: 26
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:2
+    topic: WATCHFULNESS
+    section: 2 Against Sin and Temptation
+    position: 14
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:3
-    topic: MYSTERIES-REVELATIONS, SUFFERING_FOR_RIGHTEOUSNESS_SAKE, TESTIMONY_RELIGIOUS
+    topic: MYSTERIES-REVELATIONS
+    part: B MYSTERY OF CHRIST and Redemption
+    position: 14
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:3
+    topic: SUFFERING_FOR_RIGHTEOUSNESS_SAKE
+    part: E IMPRISONMENT OF SAINTS
+    section: 2 Of Paul
+    position: 57
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:3
+    topic: TESTIMONY_RELIGIOUS
+    part: C SPIRITUAL UTTERANCE given in aid in
+    position: 40
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:5
-    topic: EXHORTATIONS_SPECIAL, TIME_THE_RIGHT_USE_OF
+    topic: EXHORTATIONS_SPECIAL
+    heading: (e) To Redeem the Time
+    position: 28
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:5
+    topic: TIME_THE_RIGHT_USE_OF
+    section: 1 How Secured
+    heading: By a Consistent Example before the World
+    position: 7
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:6
-    topic: COURTESY-DISCOURTESY, SILENCE-SPEECH
+    topic: COURTESY-DISCOURTESY
+    part: A COURTESY, general references to
+    position: 3
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:6
+    topic: SILENCE-SPEECH
+    part: B SPEECH, admonitions concerning
+    position: 49
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:7
     topic: TYCHICUS
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:9
-    topic: FAITHFULNESS-UNFAITHFULNESS, ONESIMUS
+    topic: FAITHFULNESS-UNFAITHFULNESS
+    part: B FIDELITY
+    section: 2 To God, examples of
+    position: 23
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:9
+    topic: ONESIMUS
+    position: 1
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:10
-    topic: ARISTARCHUS, BARNABAS, MARK_JOHN, MARY
+    topic: ARISTARCHUS
+    position: 4
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:10
+    topic: BARNABAS
+    section: 1 General References to
+    position: 15
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:10
+    topic: MARK_JOHN
+    position: 6
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:10
+    topic: MARK_JOHN
+    heading: Related to Barnabas
+    position: 11
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:10
+    topic: MARK_JOHN
+    heading: Later years became a faithful co-worker with Paul
+    position: 15
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:10
+    topic: MARY
+    heading: (e) Mother of Mark
+    position: 53
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:11
     topic: CIRCUMCISION
+    section: 3 The Name sometimes given to the Jews
+    position: 20
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:12
-    topic: EPAPHRAS, PRAYER
+    topic: EPAPHRAS
+    position: 2
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:12
+    topic: PRAYER
+    section: 23 For the Church
+    position: 205
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:13
-    topic: EARNESTNESS-INDIFFERENCE, LAODICEA
+    topic: EARNESTNESS-INDIFFERENCE
+    part: F ZEALOUSNESS, examples of
+    position: 57
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:13
+    topic: LAODICEA
+    position: 2
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:14
-    topic: DEMAS, HEALTH-DISEASE, LUKE
+    topic: DEMAS
+    position: 1
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:14
+    topic: HEALTH-DISEASE
+    part: G PREVENTION AND CURE of disease. Miscellaneous Topics relating to
+    section: 1 Physicians
+    position: 100
+END ITEM
+
+ITEM @thompson1934
+    passage: Col 4:14
+    topic: LUKE
+    position: 3
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:16
     topic: BIBLE_THE_THE_WORD_OF_GOD
+    section: 13 Read in the Great Congregation
+    position: 80
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:17
     topic: INVITATIONS-WARNINGS
+    part: H TAKE HEED to conduct
+    position: 110
 END ITEM
 
 ITEM @thompson1934
     passage: Col 4:18
     topic: SUFFERING_FOR_RIGHTEOUSNESS_SAKE
+    part: E IMPRISONMENT OF SAINTS
+    section: 2 Of Paul
+    position: 58
 END ITEM

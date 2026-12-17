@@ -1,0 +1,16 @@
+SOURCE @rm3_11
+END SOURCE
+
+ITEM @rm3_11
+    verso: Rm 3.11
+    forma_gr: συνιων
+    lema: syniemi
+    termo_pt: entenda
+    polaridade: negada
+    trecho_pt: Não há ninguém que entenda, não há ninguém que busque a Deus.
+    trecho_gr: ουκ εστιν ο συνιων ουκ εστιν ο εκζητων τον θεον
+    evidencia: Não há ninguém que entenda (ο συνιων) e não há ninguém que busque (ο εκζητων) a Deus: as duas orações são paralelas, coordenadas por justaposição, ambas negadas por ουκ εστιν.
+    chain: syniemi -> ASSOCIA_SE_A -> ekzeteo
+    nota: A Almeida traduz o particípio συνιων por uma oração relativa ("que entenda").
+END ITEM
+

@@ -1,0 +1,32 @@
+SOURCE @martin2019
+    description: The study reviews works on the acceptance of Hydrogen Energy Technologies, highlights limits of acceptance-based approaches and proposes a Needs' anticipation approach for human-technology relationships.
+    epistemic_model: Human-technology relationship; Innovation studies
+    method: Literature review
+    technology: Hydrogen Energy Technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @martin2019
+    text: Whereas public acceptance is recognized to be of great importance - and even equal to the technology - in the success of energy projects [9], HET' acceptance is questionable.
+    zone: Background
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public acceptance is recognized to be of great importance"; reading: acceptance treated as prerequisite for the success of energy projects, mapped to deployment; insight: acceptance is seen as decisive for project success, yet its status for hydrogen is uncertain.
+    observation: Success of energy projects mapped to the existing concept deployment; claim attributed to prior literature [9].
+END ITEM
+
+ITEM @martin2019
+    text: While the first is techno-centered and aim to push for the use of a technology by modulating deployment conditions, the second is human-centered and has the ambition to shape the technology to the user's future needs and requirements.
+    zone: Result
+    chain: deployment -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: acceptance-based (techno-centered) approach
+    note: evidence: "push for the use of a technology by modulating deployment conditions"; reading: the acceptance-based approach modulates deployment conditions to drive technology use; insight: acceptance approaches adapt conditions around the technology rather than the technology to users.
+END ITEM

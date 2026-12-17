@@ -1,0 +1,106 @@
+SOURCE @ha588a18
+END SOURCE
+
+ITEM @ha588a18
+    bekker: 588a23
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: with regard to intelligence, something equivalent to sagacity
+    trecho_gr: τῆς περὶ τὴν διάνοιαν συνέσεως
+    evidencia: συνέσεως no genitivo, ligada a διάνοιαν pela preposição περί com acusativo (τῆς περὶ τὴν διάνοιαν συνέσεως), indicando que a σύνεσις é uma qualidade que reside na inteligência.
+    chain: synesis -> RESIDE_EM -> dianoia
+    nota: A tradução verte συνέσεως por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a23
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: high spirit or low cunning, and, with regard to intelligence, something equivalent to sagacity
+    trecho_gr: θυμοὶ καὶ πανουργίαι καὶ τῆς περὶ τὴν διάνοιαν συνέσεως
+    evidencia: συνέσεως em série com θυμοὶ e πανουργίαι, coordenados por καί (θυμοὶ καὶ πανουργίαι καὶ τῆς περὶ τὴν διάνοιαν συνέσεως), todos como traços de qualidades psíquicas (ἴχνη τῶν περὶ τὴν ψυχὴν τρόπων) presentes nos animais.
+    chain: synesis -> ASSOCIA_SE_A -> thymos
+    nota: A tradução verte συνέσεως por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a23
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: high spirit or low cunning, and, with regard to intelligence, something equivalent to sagacity
+    trecho_gr: θυμοὶ καὶ πανουργίαι καὶ τῆς περὶ τὴν διάνοιαν συνέσεως
+    evidencia: συνέσεως em série com θυμοὶ e πανουργίαι, coordenados por καί (θυμοὶ καὶ πανουργίαι καὶ τῆς περὶ τὴν διάνοιαν συνέσεως), todos como traços de qualidades psíquicas (ἴχνη τῶν περὶ τὴν ψυχὴν τρόπων) presentes nos animais.
+    chain: synesis -> ASSOCIA_SE_A -> panourgia
+    nota: A tradução verte συνέσεως por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a23
+    forma_gr: συνέσεως
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: in a number of animals we observe [...] with regard to intelligence, something equivalent to sagacity
+    trecho_gr: τῆς περὶ τὴν διάνοιαν συνέσεως ἔνεισιν ἐν πολλοῖς αὐτῶν
+    evidencia: συνέσεως é um dos traços (ἴχνη) que estão presentes (ἔνεισιν) em muitos animais (ἐν πολλοῖς αὐτῶν), indicando que os animais possuem algo equivalente à σύνεσις.
+    chain: zoon -> EXERCE -> synesis
+    nota: A tradução verte συνέσεως por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a29
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: just as in man we find knowledge, wisdom, and sagacity
+    trecho_gr: ὡς γὰρ ἐν ἀνθρώπῳ τέχνη καὶ σοφία καὶ σύνεσις
+    evidencia: σύνεσις em série com τέχνη e σοφία, coordenados por καί (τέχνη καὶ σοφία καὶ σύνεσις), como exemplos de qualidades presentes no homem (ἐν ἀνθρώπῳ).
+    chain: synesis -> ASSOCIA_SE_A -> techne
+    nota: A tradução verte σύνεσις por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a29
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: just as in man we find knowledge, wisdom, and sagacity
+    trecho_gr: ὡς γὰρ ἐν ἀνθρώπῳ τέχνη καὶ σοφία καὶ σύνεσις
+    evidencia: σύνεσις em série com τέχνη e σοφία, coordenados por καί (τέχνη καὶ σοφία καὶ σύνεσις), como exemplos de qualidades presentes no homem (ἐν ἀνθρώπῳ).
+    chain: synesis -> ASSOCIA_SE_A -> sophia
+    nota: A tradução verte σύνεσις por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a29
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: just as in man we find knowledge, wisdom, and sagacity
+    trecho_gr: ὡς γὰρ ἐν ἀνθρώπῳ τέχνη καὶ σοφία καὶ σύνεσις
+    evidencia: σύνεσις é uma das qualidades que estão no homem (ἐν ἀνθρώπῳ), indicando que o homem possui σύνεσις.
+    chain: anthropos -> EXERCE -> synesis
+    nota: A tradução verte σύνεσις por 'sagacity'.
+END ITEM
+
+ITEM @ha588a18
+    bekker: 588a29
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: sagacity
+    polaridade: afirmada
+    trecho_en: just as in man we find knowledge, wisdom, and sagacity, so in certain animals there exists some other natural potentiality akin to these
+    trecho_gr: ὡς γὰρ ἐν ἀνθρώπῳ τέχνη καὶ σοφία καὶ σύνεσις, οὕτως ἐνίοις τῶν ζῴων ἐστί τις ἑτέρα τοιαύτη φυσικὴ δύναμις
+    evidencia: σύνεσις no homem é contraposta a uma δύναμις natural (φυσικὴ δύναμις) nos animais pela estrutura ὡς... οὕτως (ὡς γὰρ ἐν ἀνθρώπῳ τέχνη καὶ σοφία καὶ σύνεσις, οὕτως ἐνίοις τῶν ζῴων ἐστί τις ἑτέρα τοιαύτη φυσικὴ δύναμις), estabelecendo uma analogia entre qualidades humanas e uma potência animal.
+    chain: synesis -> OPOE_SE_A -> dynamis
+    nota: A tradução verte σύνεσις por 'sagacity'.
+END ITEM

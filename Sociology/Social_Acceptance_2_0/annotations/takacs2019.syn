@@ -1,0 +1,42 @@
+SOURCE @takacs2019
+    description: The study explores the perceived accuracy of images representing the visual impacts of onshore and offshore wind farms, and the effect of camera lens focal length on perception of turbine scale.
+    epistemic_model: Visual impact assessment; Environmental psychology
+    method: Mixed methods; Field visits; Survey
+    technology: Onshore wind; Offshore wind
+    location_type: Mixed
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @takacs2019
+    text: However, the visual impacts of wind farms are still one of the most controversial effects of wind energy development.
+    zone: Background
+    chain: visual_impact -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "one of the most controversial effects of wind energy development"; reading: controversy of visual impact is framed as an obstacle to development, a loose reading; insight: visual impact is a persistent source of controversy in wind development.
+END ITEM
+
+ITEM @takacs2019
+    text: Field visits and data from a public survey are used to assess the accuracy of visualisations and to examine the effect of camera lens focal length on perception of scale of wind turbines.
+    zone: Method
+    chain: design_adaptation -> INFLUENCES -> perception
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "effect of camera lens focal length on perception of scale"; reading: tested effect of focal length on perceived scale; insight: visualisation technique choices may shape how turbine scale is perceived.
+    observation: Camera focal length is mapped to design_adaptation as the closest existing concept.
+END ITEM
+
+ITEM @takacs2019
+    text: These findings imply that the panoramic visualisation technique, which has been used for decades to predict the scale of wind turbines in VIAs, is ineffective in predicting accurately the visual impact of wind farms, and an alternative predictive technique is needed.
+    zone: Conclusion
+    chain: design_adaptation -> INFLUENCES -> visual_impact
+    status: Affirmed
+    sign: Negative
+    condition: setting: panoramic photomontage
+    note: evidence: "is ineffective in predicting accurately the visual impact"; reading: the technique fails to represent visual impact accurately; insight: a long-standing visualisation practice misrepresents visual impact, which undermines assessment.
+END ITEM

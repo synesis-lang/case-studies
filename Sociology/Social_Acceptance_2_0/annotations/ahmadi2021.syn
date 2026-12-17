@@ -1,0 +1,31 @@
+SOURCE @ahmadi2021
+    description: The study assesses the impacts of interconnected energy and water (desalination) transition plans on social equity in a case study of the southern coast of Iran.
+    epistemic_model: Distributive justice theory; Energy-water nexus
+    method: Case study; Modelling
+    technology: Renewable energy-powered desalination; Variable renewable energy
+    location_type: Not_specified
+    geographic_context: Southern coast of Iran
+    stakeholders: Rural households; Urban households
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @ahmadi2021
+    text: The main contribution of this research is to consider social equity as a key factor in the nexus evaluation of energy-water transition plans.
+    zone: Conclusion
+    chain: social_equity -> INFLUENCES -> transition_planning
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "consider social equity as a key factor in the nexus evaluation"; reading: social equity is presented as a key evaluation factor, a conceptual contribution rather than a tested effect; insight: equity is proposed as a core criterion for judging energy-water transition plans.
+END ITEM
+
+ITEM @ahmadi2021
+    text: In the proposed scenarios with decentralized desalination, shifting a portion of job creation and subsidies for desalination and their renewable energy supply from urban areas and reallocating them to rural areas led to a balance in the distribution of benefits and burdens between rural and urban households, while addressing the issue of excluding rural households from the benefits and opportunities provided by renewable-powered desalination projects.
+    zone: Result
+    chain: benefit_distribution -> INFLUENCES -> social_equity
+    status: Affirmed
+    sign: Positive
+    condition: setting: scenarios with decentralized desalination; subsidies and jobs reallocated from urban to rural areas
+    note: evidence: "led to a balance in the distribution of benefits and burdens between rural and urban households"; reading: reallocation produced a more balanced distribution, a finding of the scenarios; insight: decentralized designs can reduce rural exclusion when benefits are deliberately redistributed.
+END ITEM

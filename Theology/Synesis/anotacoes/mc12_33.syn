@@ -1,0 +1,55 @@
+SOURCE @mc12_33
+END SOURCE
+
+ITEM @mc12_33
+    verso: Mc 12.33
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: de todo entendimento
+    trecho_gr: εξ ολης της συνεσεως
+    evidencia: inteligência (συνεσεως) é um dos quatro elementos coordenados por και, regidos pela preposição εξ (de todo), que qualificam o modo de amar (αγαπαν) a Deus.
+    chain: synesis -> MEIO_DE -> agapao
+    nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+END ITEM
+
+ITEM @mc12_33
+    verso: Mc 12.33
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: de todo coração, e de todo entendimento
+    trecho_gr: εξ ολης της καρδιας και εξ ολης της συνεσεως
+    evidencia: inteligência (συνεσεως) e coração (καρδιας) aparecem em série, coordenados por και, sob a mesma preposição εξ.
+    chain: synesis -> ASSOCIA_SE_A -> kardia
+    nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+END ITEM
+
+ITEM @mc12_33
+    verso: Mc 12.33
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: de todo entendimento, e de toda a alma
+    trecho_gr: εξ ολης της συνεσεως και εξ ολης της ψυχης
+    evidencia: inteligência (συνεσεως) e alma (ψυχης) aparecem em série, coordenados por και, sob a mesma preposição εξ.
+    chain: synesis -> ASSOCIA_SE_A -> psyche
+    nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+END ITEM
+
+ITEM @mc12_33
+    verso: Mc 12.33
+    forma_gr: συνεσεως
+    lema: synesis
+    termo_pt: entendimento
+    polaridade: afirmada
+    trecho_pt: de todo entendimento, e de toda a alma, e de todas as forças
+    trecho_gr: εξ ολης της συνεσεως και εξ ολης της ψυχης και εξ ολης της ισχυος
+    evidencia: inteligência (συνεσεως) e forças (ισχυος) aparecem em série, coordenados por και, sob a mesma preposição εξ.
+    chain: synesis -> ASSOCIA_SE_A -> ischys
+    nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+END ITEM
+

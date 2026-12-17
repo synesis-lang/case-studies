@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Pesquisa em andamento: fora dos buscadores. O nginx repete em X-Robots-Tag. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Synesis — Bíblia e Aristóteles</title>
+<meta name="description" content="A família σύνεσις no Novo Testamento e no corpus aristotélico: ocorrências, relações gramaticais, definições pelo uso e a comparação entre os dois corpora.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<!-- Gentium Book Plus: desenhada para o grego politônico; Source Sans 3 para a interface. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <a class="marca" id="marca" href="#/nt/panorama">
+      <span class="marca-grego" lang="grc">σύνεσις</span>
+      <span class="marca-texto" id="marca-texto">Synesis <small>Bíblia e Aristóteles</small></span>
+    </a>
+    <div class="seletor-perfil" role="group" aria-label="Corpus">
+      <span>Corpus</span>
+      <button type="button" data-perfil="nt" aria-pressed="true">Bíblia</button>
+      <button type="button" data-perfil="ar" aria-pressed="false">Aristóteles</button>
+    </div>
+    <div class="estado" id="estado" role="note"></div>
+  </div>
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <a role="tab" href="#/nt/panorama" data-tela="panorama">Panorama</a>
+    <a role="tab" href="#/nt/mapa" data-tela="mapa">Mapa</a>
+    <a role="tab" href="#/nt/perfil" data-tela="perfil">Perfil do entendimento</a>
+    <a role="tab" href="#/nt/lemas" data-tela="lemas">Lemas</a>
+    <a role="tab" href="#/nt/passagens" data-tela="passagens">Passagens</a>
+    <a role="tab" href="#/nt/metodo" data-tela="metodo">Método</a>
+    <a role="tab" href="#/comparacao" data-tela="comparacao">Comparação</a>
+  </nav>
+</header>
+
+<main id="principal">
+
+  <!-- ===================================================== PANORAMA -->
+  <section class="tela" id="tela-panorama" hidden>
+    <div class="hero">
+      <h1 id="hero-titulo"></h1>
+      <p class="sub" id="hero-texto"></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+
+    <div class="colunas">
+      <div class="painel">
+        <h2 class="rotulo">Ocorrências por lema e polaridade</h2>
+        <div id="graf-polaridade"></div>
+        <div class="legenda" id="legenda-polaridade"></div>
+        <p class="dica">A polaridade é gramatical: se a oração afirma, nega, pergunta ou ordena
+          o entender. Clique num lema para ver o seu perfil.</p>
+      </div>
+      <div class="painel">
+        <h2 class="rotulo" id="traducoes-titulo"></h2>
+        <div id="traducoes"></div>
+        <p class="dica" id="traducoes-dica"></p>
+      </div>
+    </div>
+
+    <div class="colunas">
+      <div class="painel">
+        <h2 class="rotulo">Relações por tipo</h2>
+        <div id="graf-relacoes"></div>
+        <p class="dica">Cada relação tem um marcador gramatical no texto. Passe o mouse para ver a
+          definição do template.</p>
+      </div>
+      <div class="painel">
+        <h2 class="rotulo" id="grupos-titulo"></h2>
+        <div id="graf-livros"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================== MAPA -->
+  <section class="tela" id="tela-mapa" hidden>
+    <h1>Mapa das relações</h1>
+    <p class="sub">Cada nó é um lema grego do próprio texto; cada aresta, uma relação construída
+      pela gramática. Os quatro lemas da família estão em destaque. Toque ou clique num nó para
+      destacar a sua vizinhança e ver o resumo; toque de novo, ou no fundo, para desfazer. O
+      toque duplo abre o lema.</p>
+    <div class="filtros" id="filtros-mapa"></div>
+    <div class="mapa-area">
+      <div class="grafo grafo-grande" id="grafo-mapa" aria-label="Grafo das relações entre lemas"></div>
+      <aside class="mapa-lado" id="mapa-lado" aria-live="polite">
+        <p class="vazio">Selecione um nó.</p>
+      </aside>
+    </div>
+    <div class="legenda" id="legenda-mapa"></div>
+  </section>
+
+  <!-- ===================================================== PERFIL -->
+  <section class="tela" id="tela-perfil" hidden>
+    <h1>Perfil do entendimento</h1>
+    <p class="sub">Tudo o que o texto diz sobre o entendimento, organizado pelo tipo de relação:
+      quem o concede e quem o remove, quem o exerce, o que ele apreende, onde reside, o que o
+      impede e o que produz. Cada linha remete aos trechos que a fundamentam.</p>
+    <div class="filtros" id="filtros-perfil"></div>
+    <div id="perfil"></div>
+  </section>
+
+  <!-- ===================================================== LEMAS -->
+  <section class="tela" id="tela-lemas" hidden>
+    <div class="lista-detalhe">
+      <div class="lista">
+        <label class="busca"><span class="sr">Buscar lema</span>
+          <input type="search" id="busca-lemas" placeholder="Buscar lema, grego ou tradução…"></label>
+        <ul id="lista-lemas"></ul>
+      </div>
+      <div class="detalhe" id="detalhe-lema"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================== PASSAGENS -->
+  <section class="tela" id="tela-passagens" hidden>
+    <div class="lista-detalhe">
+      <div class="lista">
+        <ul id="lista-passagens"></ul>
+      </div>
+      <div class="detalhe" id="detalhe-passagem"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================== MÉTODO -->
+  <section class="tela texto-corrido" id="tela-metodo" hidden>
+    <h1>Método</h1>
+    <div id="metodo"></div>
+  </section>
+
+  <!-- ===================================================== COMPARAÇÃO -->
+  <section class="tela" id="tela-comparacao" hidden>
+    <h1>Bíblia e Aristóteles</h1>
+    <p class="sub">Os mesmos quatro lemas, anotados nos dois corpora com o mesmo conjunto de
+      relações gramaticais e de polaridades, em dois projetos independentes. Cada corpus definiu
+      os seus lemas só pelo próprio uso. Aqui eles aparecem lado a lado: as definições, os tipos
+      de relação, as palavras ligadas ao entendimento e as duas redes sobrepostas.</p>
+    <div id="comparacao"></div>
+  </section>
+
+</main>
+
+<div class="dica-flutuante" id="dica" role="tooltip" hidden></div>
+
+<footer>
+  <p id="rodape-fontes"></p>
+  <p id="rodape-versao"></p>
+</footer>
+
+<noscript><p class="aviso">Este painel precisa de JavaScript.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,27 @@
+PROJECT synesis_ar
+
+TEMPLATE "synesis_ar.synt"
+INCLUDE DATASET "recortes/*.toml"
+INCLUDE ANNOTATIONS "anotacoes/*.syn"
+INCLUDE ONTOLOGY "synesis_ar.syno"
+
+METADATA
+    version: 0.1
+    author: Christian De Britto
+    dataset: Família synesis no corpus aristotélico — grego e tradução inglesa do leitor de John H. Boyer
+END METADATA
+
+DESCRIPTION
+Estudo exaustivo da família σύνεσις no corpus aristotélico, espelhado do
+projeto synesis_nt: σύνεσις (synesis), συνίημι (syniemi), συνετός (synetos) e
+ἀσύνετος (asynetos), 71 ocorrências em 43 recortes. Cada recorte traz o texto
+grego da edição crítica e a tradução inglesa padrão do leitor; o inglês é a
+referência de leitura e o grego, a âncora. Cada ITEM é uma relação de uma
+ocorrência: liga o termo a uma palavra do recorte segundo a gramática do
+texto, com o trecho que a fundamenta. Os nós são lemas gregos do próprio
+texto, definidos apenas pelo uso no corpus aristotélico, sem ontologia
+compartilhada com o projeto bíblico. A comparação entre os dois mapas mostra
+como o mesmo léxico é definido e relacionado em cada corpus.
+END DESCRIPTION
+
+END PROJECT

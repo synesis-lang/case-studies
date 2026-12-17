@@ -1,0 +1,68 @@
+SOURCE @baur2022
+    description: The study assesses public general and local social acceptance of three energy technologies relevant to the German energy transition, along with concerns, stakeholder trust and attitudes towards financial support.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Stationary battery storage; Biofuel production plants; Hydrogen fuel station
+    location_type: Onshore
+    geographic_context: Germany
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @baur2022
+    text: The widespread use of sustainable energy technologies is a key element in the transformation of the energy system from fossil-based to zero-carbon.
+    zone: Background
+END ITEM
+
+ITEM @baur2022
+    text: In line with this, technology acceptance is of great importance as resistance from the public can slow down or hinder the construction of energy technology projects.
+    zone: Background
+    chain: resistance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "resistance from the public can slow down or hinder the construction of energy technology projects"; reading: public resistance restricts project construction, stated as established background.
+END ITEM
+
+ITEM @baur2022
+    text: The current study assesses the social acceptance of three energy technologies relevant for the German energy transition: stationary battery storage, biofuel production plants and hydrogen fuel station.
+    zone: Aim
+END ITEM
+
+ITEM @baur2022
+    text: An online survey was conducted to examine the public's general and local acceptance of energy technologies.
+    zone: Method
+END ITEM
+
+ITEM @baur2022
+    text: The results indicate that general acceptance for all technologies is slightly higher than local acceptance.
+    zone: Result
+    observation: Comparison of two acceptance levels; no relation between distinct concepts to code.
+END ITEM
+
+ITEM @baur2022
+    text: In addition, we discuss which public concerns exist with regard to the respective technologies and how they are more strongly associated with local than general acceptance.
+    zone: Result
+    chain: risk_perception -> RELATES-TO -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: local acceptance more strongly associated than general acceptance
+    note: evidence: "more strongly associated with local than general acceptance"; reading: public concerns are associated with acceptance, stronger for local acceptance; direction not stated.
+    observation: Concerns are mapped to risk_perception; the finding concerns the difference in association strength between local and general acceptance.
+END ITEM
+
+ITEM @baur2022
+    text: Further, we show that trust in stakeholders and attitudes towards financial support is relatively high across the technologies discussed.
+    zone: Result
+END ITEM
+
+ITEM @baur2022
+    text: Taken together, the study provides evidence for the existence of a ``general-local'' gap, despite measuring general and local acceptance at the same level of specificity using a public sample.
+    zone: Conclusion
+END ITEM
+
+ITEM @baur2022
+    text: In addition, the collected data can provide stakeholders with an overview of worries that might need to be addressed when planning to implement a certain energy project.
+    zone: Conclusion
+END ITEM

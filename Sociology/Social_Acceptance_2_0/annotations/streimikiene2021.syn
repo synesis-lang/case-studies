@@ -1,0 +1,38 @@
+SOURCE @streimikiene2021
+    description: The paper analyses the main barriers and drivers of renewable energy initiatives and prosumption in rural communities and draws policy implications for the low-carbon energy transition.
+    epistemic_model: Energy transition studies; Energy policy
+    method: Not specified
+    technology: Renewable energy microgeneration technologies; Smart grid; Energy cooperatives
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @streimikiene2021
+    text: Renewable energy generation that is allowing for deeper involvement of the citizens may render higher social acceptance, which, in turn, fuels the low-carbon energy transition.
+    zone: Background
+    chain: citizens -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "may render higher social acceptance"; reading: hedged claim that deeper citizen involvement raises acceptance, so INFLUENCES positive and Hypothetical; insight: citizen involvement is presented as a route to higher acceptance, which then feeds the transition; mechanism: involvement through renewable generation.
+    chain: social_acceptance -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "which, in turn, fuels the low-carbon energy transition"; reading: acceptance is stated to drive the transition; insight: acceptance acts as a driver of the low-carbon transition, not merely an outcome.
+    observation: The citizens concept is used for the involvement of citizens in renewable energy generation.
+END ITEM
+
+ITEM @streimikiene2021
+    text: Even though renewable energy consumption provides a lot of benefits and opportunities for rural communities, the fast penetration of renewables and energy prosumption encounter several important barriers in the rural areas.
+    zone: Gap
+    chain: social_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: rural areas
+    note: evidence: "encounter several important barriers in the rural areas"; reading: barriers are stated to hinder fast penetration of renewables and prosumption; insight: despite benefits for rural communities, unspecified barriers slow renewable uptake.
+    observation: The barrier type is not specified in the excerpt; social_barrier is the closest existing concept.
+END ITEM

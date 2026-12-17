@@ -1,0 +1,77 @@
+SOURCE @blumer2018
+    description: The study investigates how public support for the Swiss national energy transition strategy differs from support for two specific technologies within it (hydropower expansion and deep geothermal energy), and whether the factors influencing support differ.
+    epistemic_model: Not specified
+    method: Survey
+    technology: Hydropower; Deep geothermal energy
+    location_type: Not_specified
+    geographic_context: Switzerland
+    studied_population: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @blumer2018
+    text: Energy system transitions in democracies require that national interests and central planning are reconciled with the public's preferences.
+    zone: Background
+END ITEM
+
+ITEM @blumer2018
+    text: This pilot study investigates public support for the Swiss national energy strategy and two specific technologies that are part of it: expansion of hydropower and deep geothermal energy.
+    zone: Aim
+END ITEM
+
+ITEM @blumer2018
+    text: First, how does public support for a national energy transition differ from public support for specific technologies endorsed in an energy transition strategy?
+    zone: Aim
+END ITEM
+
+ITEM @blumer2018
+    text: Second, are there differences in the factors influencing public support for these technologies?
+    zone: Aim
+END ITEM
+
+ITEM @blumer2018
+    text: We investigate these questions empirically with a survey (N = 640), focusing on understanding the role lay-people's expectations about the future energy system, political ideology, and future orientation play in generating support for these two levels of public support and for two technologies with different characteristics.
+    zone: Method
+    chain: expectations -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: political_ideology, future_orientation
+    note: evidence: "the role lay-people's expectations about the future energy system ... play in generating support"; reading: examines whether expectations influence support, with no answer proposed.
+    chain: political_ideology -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: expectations, future_orientation
+    note: evidence: "political ideology ... play in generating support"; reading: examined as a factor of support; direction not stated.
+    chain: future_orientation -> INFLUENCES -> support
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: expectations, political_ideology
+    note: evidence: "future orientation play in generating support"; reading: examined as a factor of support; direction not stated.
+END ITEM
+
+ITEM @blumer2018
+    text: We find that while support for an energy transition is well explained by above factors, this is true to a much lesser extent for technology support.
+    zone: Result
+    chain: expectations -> RELATES-TO -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: support for the energy transition; joint with: political_ideology, future_orientation
+    note: evidence: "support for an energy transition is well explained by above factors"; reading: explanatory (predictive) wording, so RELATES-TO; direction not stated.
+    chain: expectations -> RELATES-TO -> support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: technology support (hydropower, deep geothermal); joint with: political_ideology, future_orientation
+    note: evidence: "this is true to a much lesser extent for technology support"; reading: the same factors explain technology support only weakly; weak but present explanation.
+    observation: The sentence contrasts explanatory power for transition support versus technology support; the factors are the three named in the preceding Method sentence (expectations, political ideology, future orientation).
+END ITEM
+
+ITEM @blumer2018
+    text: One conclusion is that support for an energy transition and for energy technologies is politicized to varying degrees, which is why their acceptability may be less shaped by their objective characteristics, but rather by subjective perceptions and beliefs the public holds towards them.
+    zone: Conclusion
+    chain: perception -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: energy technologies
+    note: evidence: "acceptability may be less shaped by their objective characteristics, but rather by subjective perceptions and beliefs"; reading: hedged with 'may', proposed interpretation; direction not stated.
+END ITEM

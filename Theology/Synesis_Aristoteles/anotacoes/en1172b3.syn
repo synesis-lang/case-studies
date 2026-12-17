@@ -1,0 +1,50 @@
+SOURCE @en1172b3
+END SOURCE
+
+ITEM @en1172b3
+    bekker: 1172b6
+    forma_gr: συνιέντας
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: encourage those who understand them to guide their lives by them
+    trecho_gr: προτρέπονται τοὺς συνιέντας ζῆν κατ' αὐτούς
+    evidencia: [implícito] entendem (συνιέντας) é particípio presente ativo no acusativo plural, referido a [implícito] os homens (τοὺς συνιέντας), sujeito implícito do infinitivo ζῆν; o referente é exigido pela gramática do particípio
+    chain: syniemi -> EXERCE -> anthropos
+END ITEM
+
+ITEM @en1172b3
+    bekker: 1172b6
+    forma_gr: συνιέντας
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: encourage those who understand them to guide their lives by them
+    trecho_gr: προτρέπονται τοὺς συνιέντας ζῆν κατ' αὐτούς
+    evidencia: entendem (συνιέντας) tem como objeto [implícito] as teorias (λόγων), referente do pronome αὐτούς (κατ' αὐτούς); o particípio rege o acusativo do objeto entendido
+    chain: syniemi -> APREENDE -> logos
+END ITEM
+
+ITEM @en1172b3
+    bekker: 1172b6
+    forma_gr: συνιέντας
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: encourage those who understand them to guide their lives by them
+    trecho_gr: προτρέπονται τοὺς συνιέντας ζῆν κατ' αὐτούς
+    evidencia: entendem (συνιέντας) e vivem (ζῆν) em sequência: o infinitivo ζῆν exprime a ação que os que entendem são encorajados a praticar; προτρέπονται (encorajam) liga o entender ao viver como consequência
+    chain: syniemi -> RESULTA_EM -> zao
+END ITEM
+
+ITEM @en1172b3
+    bekker: 1172b6
+    forma_gr: συνιέντας
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: they carry conviction, and so encourage those who understand them
+    trecho_gr: πιστεύονται, διὸ προτρέπονται τοὺς συνιέντας
+    evidencia: entendem (συνιέντας) é condição prévia para serem encorajados: as teorias são acreditadas (πιστεύονται) e por isso (διὸ) encorajam (προτρέπονται) os que entendem; o entender precede o encorajamento
+    chain: syniemi -> PROCEDE_DE -> pisteuo
+END ITEM

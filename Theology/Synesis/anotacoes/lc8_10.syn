@@ -1,0 +1,50 @@
+SOURCE @lc8_10
+END SOURCE
+
+ITEM @lc8_10
+    verso: Lc 8.10
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: vendo, não vejam, e ouvindo, não entendam
+    trecho_gr: βλεποντες μη βλεπωσιν και ακουοντες μη συνιωσιν
+    evidencia: Vendo (βλεποντες) e ouvindo (ακουοντες) são particípios coordenados por και, em paralelo com a oração final negativa (ινα μη) que rege ambos os verbos.
+    chain: syniemi -> ASSOCIA_SE_A -> blepo
+END ITEM
+
+ITEM @lc8_10
+    verso: Lc 8.10
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: ouvindo, não entendam
+    trecho_gr: ακουοντες μη συνιωσιν
+    evidencia: Ouvindo (ακουοντες) e entendam (συνιωσιν) são ações paralelas na oração final negativa (ινα μη), ligadas por και.
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @lc8_10
+    verso: Lc 8.10
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: aos outros, falo por parábolas, para que vendo, não vejam, e ouvindo, não entendam
+    trecho_gr: τοις δε λοιποις εν παραβολαις ινα βλεποντες μη βλεπωσιν και ακουοντες μη συνιωσιν
+    evidencia: os outros (τοις λοιποις) são o sujeito de não entendam (μη συνιωσιν) na oração final com ινα
+    chain: loipos -> EXERCE -> syniemi
+END ITEM
+
+ITEM @lc8_10
+    verso: Lc 8.10
+    forma_gr: συνιωσιν
+    lema: syniemi
+    termo_pt: entendam
+    polaridade: negada
+    trecho_pt: falo por parábolas, para que vendo, não vejam, e ouvindo, não entendam
+    trecho_gr: εν παραβολαις ινα βλεποντες μη βλεπωσιν και ακουοντες μη συνιωσιν
+    evidencia: o falar por parábolas (εν παραβολαις) tem como finalidade, pela oração com ινα μη, que não entendam (μη συνιωσιν); a relação vale para a falta de entendimento
+    chain: parabole -> RESULTA_EM -> syniemi
+END ITEM

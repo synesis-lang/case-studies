@@ -1,0 +1,48 @@
+SOURCE @klain2018
+    description: The study investigates perceived risks and benefits of an offshore wind farm and why risks to some ecosystem services provoke greater public concern than others.
+    epistemic_model: Risk perception theory; Ecosystem services assessment
+    method: Interviews; Mixed-methods design
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @klain2018
+    text: Proposals to develop renewable energy technologies may threaten local values, which can generate opposition.
+    zone: Background
+    chain: deployment -> INFLUENCES -> conflict
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "may threaten local values, which can generate opposition"; reading: INFLUENCES with hedged wording; insight: perceived threat to local values is a pathway from development proposals to opposition.
+    observation: Threat to local values is the intermediate step; opposition is coded as conflict.
+END ITEM
+
+ITEM @klain2018
+    text: Efforts to explain this opposition have focused on perceived negative aesthetic and environmental impact.
+    zone: Background
+    chain: visual_impact -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "focused on perceived negative aesthetic and environmental impact"; reading: prior explanations of opposition; insight: existing research explains opposition mainly through aesthetic and environmental impacts.
+    chain: environmental_impact -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "focused on perceived negative aesthetic and environmental impact"; reading: prior explanations of opposition; insight: existing research explains opposition mainly through aesthetic and environmental impacts.
+END ITEM
+
+ITEM @klain2018
+    text: We find that this difference can be attributed to the affective and intuitive ways in which people perceive risk.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "attributed to the affective and intuitive ways in which people perceive risk"; reading: the way risk is perceived explains differing concern; insight: public concern depends on affective risk perception rather than quantifiable impacts.
+    observation: Concern about some ecosystem service risks over others is attributed to affective risk perception.
+END ITEM

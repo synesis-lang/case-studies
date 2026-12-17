@@ -1,0 +1,32 @@
+SOURCE @goers2021
+    description: The study identifies the strengths, weaknesses, opportunities and threats of renewable energy deployment in the regional energy transitions of seven regions in the Regional Leaders' Summit network.
+    epistemic_model: Energy transition studies; Strategic planning (SWOT)
+    method: SWOT analysis
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Bavaria; Georgia; Quebec; Sao Paulo; Shandong; Upper Austria; Western Cape
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @goers2021
+    text: Associated threats are demographic developments, lack of social acceptance and renewable energy resource volatility.
+    zone: Result
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of social acceptance" as a threat; reading: the lack of acceptance is coded as the deficit of the enabling factor, with a threat to deployment implied by the SWOT framing; insight: social acceptance is treated as a prerequisite whose absence threatens regional renewable deployment.
+    observation: The threat is identified in the SWOT of renewable energy deployment.
+END ITEM
+
+ITEM @goers2021
+    text: Furthermore, we discover that the role of governments in guiding and managing regional energy transitions is highly important.
+    zone: Conclusion
+    chain: government_role -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "role of governments in guiding and managing regional energy transitions is highly important"; reading: governments are said to guide and manage transitions, with no direction of effect given; insight: government steering is seen as central to regional transition outcomes.
+END ITEM

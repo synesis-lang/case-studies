@@ -1,0 +1,47 @@
+SOURCE @lyytimaki2018
+    description: Examines the long-term development of Finnish newspaper coverage of biogas as a case of media framing in energy transitions, focusing on phases, discursive actors and key framings.
+    epistemic_model: Socio-technical transitions; Media framing studies
+    method: Content analysis
+    technology: Biogas
+    location_type: Not_specified
+    geographic_context: Finland
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lyytimaki2018
+    text: On a niche level, it can spread or screen out information and motivate or discourage actors to adopt new technologies and practices.
+    zone: Background
+    chain: communication -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: niche level
+    note: evidence: "motivate or discourage actors to adopt new technologies and practices"; reading: media can both promote and discourage adoption, so direction unspecified; insight: media coverage can push adoption either way depending on what information it spreads or screens out.
+    observation: Media coverage is represented by the concept communication.
+END ITEM
+
+ITEM @lyytimaki2018
+    text: The future of niche-level energy technologies such as biogas can be strongly shaped by information flows, public perceptions and expectations created in part by media coverage.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> expectation
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "expectations created in part by media coverage"; reading: media coverage creates expectations; insight: media shape the expectations on which niche technology futures depend.
+    chain: expectation -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "future of niche-level energy technologies ... can be strongly shaped by"; reading: hedged with can; insight: technology futures depend on perceptions and expectations.
+END ITEM
+
+ITEM @lyytimaki2018
+    text: On the other hand, by emphasising the economic unviability of biogas technologies, the analysed newspaper coverage did not promote the adoption of biogas.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Negative
+    condition: setting: Finnish newspaper coverage of biogas
+    note: evidence: "did not promote the adoption of biogas"; reading: emphasis on unviability works against adoption; insight: coverage stressing poor profitability undermines uptake despite positive framings.
+END ITEM

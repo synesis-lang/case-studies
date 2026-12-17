@@ -1,0 +1,80 @@
+SOURCE @ef3_4
+END SOURCE
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: minha inteligência no mistério
+    trecho_gr: την συνεσιν μου εν τω μυστηριω
+    evidencia: inteligência (συνεσιν) tem como objeto o mistério (μυστηριω), ligados pela preposição εν (no mistério)
+    chain: synesis -> APREENDE -> mysterion
+    nota: a Almeida traduz εν τω μυστηριω como 'no mistério', indicando a esfera onde a inteligência opera
+END ITEM
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: minha inteligência
+    trecho_gr: την συνεσιν μου
+    evidencia: [implícito] minha (μου) inteligência (συνεσιν): pronome possessivo μου refere-se a Paulo, o autor que escreve
+    chain: paulos -> EXERCE -> synesis
+    nota: o pronome μου indica que a inteligência pertence a Paulo
+END ITEM
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: entender qual seja minha inteligência
+    trecho_gr: νοησαι την συνεσιν μου
+    evidencia: entender (νοησαι) tem como objeto direto inteligência (συνεσιν), no acusativo
+    chain: noeo -> APREENDE -> synesis
+    nota: a inteligência de Paulo é o conteúdo que os leitores podem entender
+END ITEM
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: lendo, podeis entender qual seja minha inteligência
+    trecho_gr: αναγινωσκοντες νοησαι την συνεσιν μου
+    evidencia: lendo (αναγινωσκοντες) é o meio pelo qual podeis entender (νοησαι); o objeto de νοησαι é minha inteligência (την συνεσιν μου)
+    chain: anaginosko -> MEIO_DE -> noeo -> APREENDE -> synesis
+    nota: a cadeia liga a leitura ao entendimento, que por sua vez apreende a inteligência; o termo synesis está no terceiro nó
+END ITEM
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: minha inteligência no mistério de Cristo
+    trecho_gr: την συνεσιν μου εν τω μυστηριω του χριστου
+    evidencia: inteligência (συνεσιν) está no mistério de Cristo (του χριστου): o genitivo του χριστου qualifica o mistério, e a inteligência está εν (em) esse mistério, associando-se indiretamente a Cristo
+    chain: synesis -> ASSOCIA_SE_A -> christos
+    nota: Cristo é o conteúdo último do mistério no qual a inteligência de Paulo opera
+END ITEM
+
+ITEM @ef3_4
+    verso: Ef 3.4
+    forma_gr: συνεσιν
+    lema: synesis
+    termo_pt: inteligência
+    polaridade: afirmada
+    trecho_pt: podeis [...] entender [...] minha inteligência
+    trecho_gr: δυνασθε αναγινωσκοντες νοησαι την συνεσιν μου
+    evidencia: [implícito] vós, sujeito de podeis (δυνασθε) entender (νοησαι), são os gentios (υπερ υμων των εθνων, Ef 3.1); o objeto de νοησαι é minha inteligência (την συνεσιν μου)
+    chain: ethnos -> EXERCE -> noeo -> APREENDE -> synesis
+    nota: os leitores exercem o entendimento (νοησαι) que apreende a inteligência de Paulo
+END ITEM

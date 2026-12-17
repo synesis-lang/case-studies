@@ -1,0 +1,62 @@
+SOURCE @aquino2022
+    description: The study analyses financing structures for green hydrogen in Germany, Australia and Brazil and examines the role of government in making green hydrogen viable.
+    epistemic_model: Energy economics; Project finance
+    method: Modelling; Case study
+    technology: Green hydrogen; Hydrogen electrolysis
+    location_type: Not_specified
+    geographic_context: Germany; Australia; Brazil
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @aquino2022
+    text: The main challenge of hydrogen electrolysis is the high costs of the hydrogen production.
+    zone: Background
+    chain: cost -> CONSTRAINS -> hydrogen_production
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "main challenge of hydrogen electrolysis is the high costs"; reading: cost framed as a barrier to production, so CONSTRAINS; insight: economic cost is the primary barrier to hydrogen deployment.
+END ITEM
+
+ITEM @aquino2022
+    text: This will require an appropriate funding schemes, mostly led by public sector and in some cases private sector as well.
+    zone: Conclusion
+    chain: funding_scheme -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "This will require an appropriate funding schemes"; reading: requirement stated for future cost reduction and deployment, so prerequisite and Hypothetical; insight: appropriate funding, mainly public, is framed as a precondition for scaling.
+    chain: funding_scheme -> SUPPORTED-BY -> public_sector
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "mostly led by public sector"; reading: public sector is expected to back funding; insight: public actors are expected to lead financing of nascent technologies.
+    observation: "This" refers to deployment and learning-by-doing to reduce electrolyser costs and supply chain logistics.
+END ITEM
+
+ITEM @aquino2022
+    text: The analysis of the financing structure in Germany, Australia and Brazil shows that the role of the government in this nascent industry is fundamental for its viability.
+    zone: Result
+    chain: government_role -> ENABLES -> viability
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "role of the government in this nascent industry is fundamental for its viability"; reading: fundamental means prerequisite, so ENABLES; insight: government involvement is a necessary condition for nascent green hydrogen viability.
+END ITEM
+
+ITEM @aquino2022
+    text: The results of our model ratifies this perception, where the governmental arm acts in an indispensable route for the feasibility of green hydrogen and consequently reduction of the carbon footprint so as to meet the Paris Agreement and the transition to a neutral economy.
+    zone: Result
+    chain: government_role -> ENABLES -> feasibility
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "governmental arm acts in an indispensable route for the feasibility of green hydrogen"; reading: indispensable means necessary, so ENABLES; insight: modelling confirms government as a necessary condition for feasibility.
+    chain: feasibility -> INFLUENCES -> carbon_footprint
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "feasibility of green hydrogen and consequently reduction of the carbon footprint"; reading: feasibility leads to lower footprint; insight: viability is linked to decarbonisation goals.
+END ITEM

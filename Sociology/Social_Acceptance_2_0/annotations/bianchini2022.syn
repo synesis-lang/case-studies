@@ -1,0 +1,27 @@
+SOURCE @bianchini2022
+    description: The study reviews the status of small wind turbine technology in terms of technical maturity, diffusion and cost, and proposes five grand challenges and key enabling actions for its development.
+    epistemic_model: Wind energy engineering; Socio-technical transitions
+    method: Literature review
+    technology: Small wind turbines
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bianchini2022
+    text: Small machines have traditionally not received the same level of aerodynamic refinement as their larger counterparts, resulting in lower efficiency, lower capacity factors, and therefore a higher cost of energy.
+    zone: Background
+    chain: technological_maturity -> INFLUENCES -> energy_efficiency
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "not received the same level of aerodynamic refinement"; reading: limited refinement results in lower efficiency; insight: lower technical refinement of small turbines lowers efficiency, which feeds into higher cost.
+    chain: energy_efficiency -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "lower efficiency, lower capacity factors, and therefore a higher cost of energy"; reading: lower efficiency leads to higher energy cost; insight: technical performance gaps translate into economic disadvantage for small wind.
+    observation: Aerodynamic refinement is mapped to technological_maturity.
+END ITEM

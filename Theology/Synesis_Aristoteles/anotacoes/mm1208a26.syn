@@ -1,0 +1,38 @@
+SOURCE @mm1208a26
+END SOURCE
+
+ITEM @mm1208a26
+    bekker: 1208a26
+    forma_gr: συνιέτω
+    lema: syniemi
+    termo_en: loses patience with you
+    polaridade: ordenada
+    trecho_en: There the doctor loses patience with you
+    trecho_gr: ἐνταῦθα δὴ συνιέτω ὁ ἰατρός
+    evidencia: entenda (συνιέτω) está no imperativo de terceira pessoa, tendo como sujeito o médico (ὁ ἰατρός), que exerce o entender
+    chain: iatros -> EXERCE -> syniemi
+END ITEM
+
+ITEM @mm1208a26
+    bekker: 1208a26
+    forma_gr: συνιέτω
+    lema: syniemi
+    termo_en: loses patience with you
+    polaridade: ordenada
+    trecho_en: There the doctor loses patience with you, ‘Well, if you can’t perceive that much yourself, it’s no good talking to you any more.’
+    trecho_gr: ἐνταῦθα δὴ συνιέτω ὁ ἰατρός· εἰ γὰρ μὴ ἔχεις παρὰ σαυτῷ, φησί, τῶν γε τοιούτων αἴσθησιν, * * οὐκ ἔτι.
+    evidencia: o entender (συνιέτω) é ordenado ao médico, mas a condição para entender é ter percepção (αἴσθησιν) das coisas tais; a falta de percepção impede o entender, indicando que o entender procede da percepção
+    chain: syniemi -> PROCEDE_DE -> aisthesis
+END ITEM
+
+ITEM @mm1208a26
+    bekker: 1208a26
+    forma_gr: συνιέτω
+    lema: syniemi
+    termo_en: loses patience with you
+    polaridade: ordenada
+    trecho_en: There the doctor loses patience with you, ‘Well, if you can’t perceive that much yourself, it’s no good talking to you any more.’
+    trecho_gr: ἐνταῦθα δὴ συνιέτω ὁ ἰατρός· εἰ γὰρ μὴ ἔχεις παρὰ σαυτῷ, φησί, τῶν γε τοιούτων αἴσθησιν, * * οὐκ ἔτι.
+    evidencia: a falta de percepção (μὴ ἔχεις ... αἴσθησιν) é apresentada como condição que impede o entender; a negação recai sobre a percepção, e o entender fica bloqueado por essa ausência
+    chain: syniemi -> IMPEDIDO_POR -> aisthesis
+END ITEM

@@ -1,0 +1,38 @@
+SOURCE @meta1062a11
+END SOURCE
+
+ITEM @meta1062a11
+    bekker: 1062a12
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: must to some extent understand one another
+    trecho_gr: δεῖ τι συνιέναι αὑτῶν
+    evidencia: [implícito] entender (συνιέναι) tem como objeto o pronome recíproco αὑτῶν, que remete aos que vão compartilhar argumento (τοὺς μέλλοντας ἀλλήλοις λόγου κοινωνήσειν); o referente é [implícito] os interlocutores
+    chain: syniemi -> APREENDE -> koinoneo
+END ITEM
+
+ITEM @meta1062a11
+    bekker: 1062a12
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: must to some extent understand one another; for if this does not happen how are they to join in argument with one another?
+    trecho_gr: δεῖ τι συνιέναι αὑτῶν· μὴ γιγνομένου γὰρ τούτου πῶς ἔσται κοινωνία τούτοις πρὸς ἀλλήλους λόγου;
+    evidencia: [implícito] o entender (συνιέναι) é condição para a comunhão de argumento (λόγου κοινωνήσειν): a oração final implícita em δεῖ liga o entender ao compartilhar argumento; a pergunta retórica seguinte (πῶς ἔσται κοινωνία) confirma que sem entender não há comunhão
+    chain: syniemi -> RESULTA_EM -> koinoneo
+END ITEM
+
+ITEM @meta1062a11
+    bekker: 1062a12
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: who are to join in argument with one another must to some extent understand one another [...] for if this does not happen how are they to join in argument with one another?
+    trecho_gr: τοὺς δὴ μέλλοντας ἀλλήλοις λόγου κοινωνήσειν δεῖ τι συνιέναι αὑτῶν [...] μὴ γιγνομένου γὰρ τούτου πῶς ἔσται κοινωνία τούτοις πρὸς ἀλλήλους λόγου;
+    evidencia: [implícito] a falta de entendimento (μὴ γιγνομένου τούτου, referindo-se ao συνιέναι) impede a comunhão de argumento (κοινωνία λόγου): o genitivo absoluto negativo expressa a condição sem a qual a comunhão não ocorre
+    chain: syniemi -> IMPEDIDO_POR -> koinoneo
+END ITEM

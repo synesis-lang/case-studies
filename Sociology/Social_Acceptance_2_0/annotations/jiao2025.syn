@@ -1,0 +1,22 @@
+SOURCE @jiao2025
+    description: The paper explores trends in the application of artificial intelligence in energy economics research over 2014-2024 through a systematic literature review, bibliometrics and network analysis.
+    epistemic_model: Energy economics; Bibliometrics
+    method: Systematic review; Bibliometric analysis; Network analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: 2014-2024
+END SOURCE
+
+ITEM @jiao2025
+    text: Artificial intelligence (AI) is gaining attention in energy economics due to its ability to process large-scale data as well as to make non-linear predictions and is providing new development opportunities and research subjects for energy economics research.
+    zone: Background
+    chain: technological_advancement -> ENABLES -> economic_value
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "due to its ability to process large-scale data as well as to make non-linear predictions"; reading: weak fit, AI capabilities presented as making new research opportunities possible; insight: AI capabilities are framed as opening new opportunities in energy economics rather than directly addressing acceptance.
+    observation: Concepts are approximated from existing project concepts; AI is not an energy technology whose acceptance is examined.
+END ITEM

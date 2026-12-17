@@ -1,0 +1,22 @@
+SOURCE @hanssen2014
+    description: Assesses the possible roles of biosolar energy systems in the Netherlands in the coming years, using scenarios to inform societal debate within the Dutch BioSolar Cells research programme.
+    epistemic_model: Socio-technical transitions; Scenario studies
+    method: Desk study; Interviews; Scenario development; Workshop
+    technology: Biosolar energy systems
+    location_type: Not_specified
+    geographic_context: Netherlands
+    stakeholders: Experts; Policymakers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @hanssen2014
+    text: Both represent fundamentally different types of innovation and are useful in assessing the effect of policies on future energy systems.
+    zone: Conclusion
+    chain: policy -> INFLUENCES -> energy_scenario
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "assessing the effect of policies on future energy systems"; reading: scenarios are described as useful tools for assessing policy effects, so the effect is a proposed use rather than a tested finding; insight: scenarios serve as a means to explore how policy shapes future energy systems.
+    observation: Concept energy_scenario stands in for future energy systems; the two scenarios (energy port, energy farm) are the 'both' referred to.
+END ITEM

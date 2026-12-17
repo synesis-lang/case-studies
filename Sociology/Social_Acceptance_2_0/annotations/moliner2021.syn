@@ -1,0 +1,37 @@
+SOURCE @moliner2021
+    description: Analysis of thermochemical plants fed with solid biomass in Southern Italy, considering biomass availability and potential together with cost-benefit analysis based on LCOE.
+    epistemic_model: Energy economics; Bioenergy systems analysis
+    method: Cost-benefit analysis; Spatial analysis
+    technology: Solid biomass thermochemical plants
+    location_type: Onshore
+    geographic_context: Southern Italy
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @moliner2021
+    text: Bioenergy can be remarkably competitive, provided that capital costs are relatively low and low-cost biomass is available, as it is the case of Italy.
+    zone: Conclusion
+    chain: capital -> ENABLES -> economic_viability
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: relatively low capital costs
+    note: evidence: "provided that capital costs are relatively low"; reading: capital cost level is stated as a prerequisite for competitiveness; insight: bioenergy viability depends on low capital and feedstock costs, which hold in Italy.
+    chain: cost -> ENABLES -> economic_viability
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: low-cost biomass availability
+    note: evidence: "low-cost biomass is available"; reading: feedstock cost is a second prerequisite; insight: competitiveness requires both cheap capital and cheap biomass.
+END ITEM
+
+ITEM @moliner2021
+    text: New applications and markets for sub-products (i.e., char, ash) would help in lowering the still not competitive economic indicators (LCOE).
+    zone: Conclusion
+    chain: economic_value -> INFLUENCES -> economic_viability
+    status: Hypothetical
+    sign: Positive
+    condition: setting: new markets for sub-products such as char and ash
+    note: evidence: "would help in lowering the still not competitive economic indicators"; reading: a prediction, so hypothetical; insight: valorising by-products is proposed as a route to improve economic competitiveness.
+    observation: Concept economic_value stands for the value of sub-products; economic_viability for the LCOE indicators.
+END ITEM

@@ -1,0 +1,31 @@
+SOURCE @addassi1998
+    description: The paper outlines California's OSPR efforts to develop an in-situ burning policy for open-water oil spill response, including stakeholder coordination and the implications of negative public perception.
+    epistemic_model: Environmental policy analysis; Emergency response management
+    method: Not specified
+    technology: In-situ burning for oil spill response
+    location_type: Offshore
+    geographic_context: California
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @addassi1998
+    text: The use of burning as an available oil spill response method can play an important role in reducing the possible widespread impact of oil spills to marine resources.
+    zone: Background
+    chain: in_situ_burning -> INFLUENCES -> environmental_impact
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "can play an important role in reducing the possible widespread impact of oil spills"; reading: burning is said to reduce impact, so influence with negative sign; insight: response technology is framed as a mitigator of environmental harm, which underpins its policy relevance.
+END ITEM
+
+ITEM @addassi1998
+    text: The use of this technology, however, often requires the approval of many different oversight agencies and its use has often been very controversial.
+    zone: Gap
+    chain: agency_approval -> ENABLES -> in_situ_burning
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "often requires the approval of many different oversight agencies"; reading: approval is a prerequisite for use; insight: multi-agency approval requirements are a hurdle that makes early coordination important.
+END ITEM

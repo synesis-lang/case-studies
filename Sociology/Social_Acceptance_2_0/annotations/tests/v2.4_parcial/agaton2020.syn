@@ -1,0 +1,102 @@
+SOURCE @agaton2020
+    description: The study assesses the economic, environmental and social impact of adopting electric vehicles for public transportation, using the Philippines as a case study.
+    epistemic_model: Not specified
+    method: Case study
+    technology: Electric vehicles
+    location_type: Not_specified
+    geographic_context: Philippines
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @agaton2020
+    text: Electric vehicles are regarded as energy transition technology towards more sustainable and environment-friendly transportation systems.
+    zone: Background
+END ITEM
+
+ITEM @agaton2020
+    text: Despite the benefits of reducing the dependence on fossil fuels and greenhouse gas emissions, the adoption of electric vehicles faces several obstacles ranging from financing issues, government policies, and public acceptance.
+    zone: Gap
+    chain: financing_issue -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "adoption of electric vehicles faces several obstacles ranging from financing issues"; reading: financing named as an obstacle, so a constraint on adoption.
+    chain: government_policy -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: financing_issue, public_acceptance
+    note: evidence: "obstacles ranging from ... government policies"; reading: policy named among the obstacles to adoption.
+    chain: public_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: financing_issue, government_policy
+    note: evidence: "obstacles ranging from ... public acceptance"; reading: public acceptance listed as an obstacle to adoption.
+END ITEM
+
+ITEM @agaton2020
+    text: This study aims to identify the economic, environmental, and social impact of the adoption of electric vehicles for public transportation.
+    zone: Aim
+    chain: adoption -> INFLUENCES -> economic_impact
+    status: Investigated
+    sign: Unspecified
+    condition: public transportation
+    note: evidence: "identify the economic, environmental, and social impact of the adoption"; reading: the study investigates impacts of adoption without proposing an answer.
+    chain: adoption -> INFLUENCES -> environmental_impact
+    status: Investigated
+    sign: Unspecified
+    condition: public transportation
+    note: evidence: "identify the economic, environmental, and social impact"; reading: environmental impact of adoption is investigated.
+    chain: adoption -> INFLUENCES -> social_impact
+    status: Investigated
+    sign: Unspecified
+    condition: public transportation
+    note: evidence: "identify the economic, environmental, and social impact"; reading: social impact of adoption is investigated.
+END ITEM
+
+ITEM @agaton2020
+    text: Using the Philippines as a case study, the findings highlight the economic advantage of investing in electric public transportation with high public acceptance.
+    zone: Result
+    chain: investment -> INFLUENCES -> economic_advantage
+    status: Affirmed
+    sign: Positive
+    condition: public transportation; moderator: high public acceptance
+    note: evidence: "economic advantage of investing in electric public transportation with high public acceptance"; reading: investing yields an economic advantage, stated as a finding under high acceptance.
+END ITEM
+
+ITEM @agaton2020
+    text: The results further identify significant decrease in air pollution, reduction of greenhouse gas emissions and encourage lowering the reliance on imported fossil fuels by shifting the public transport from conventional to electric transport system.
+    zone: Result
+    chain: adoption -> INFLUENCES -> air_pollution
+    status: Affirmed
+    sign: Negative
+    condition: public transport shift from conventional to electric; joint with: greenhouse_gas_emissions, fossil_fuel_dependence
+    note: evidence: "significant decrease in air pollution"; reading: shift to electric transport reduces air pollution.
+    chain: adoption -> INFLUENCES -> greenhouse_gas_emissions
+    status: Affirmed
+    sign: Negative
+    condition: public transport shift from conventional to electric; joint with: air_pollution, fossil_fuel_dependence
+    note: evidence: "reduction of greenhouse gas emissions"; reading: shift reduces emissions.
+    chain: adoption -> INFLUENCES -> fossil_fuel_dependence
+    status: Affirmed
+    sign: Negative
+    condition: public transport shift from conventional to electric; joint with: air_pollution, greenhouse_gas_emissions
+    note: evidence: "lowering the reliance on imported fossil fuels"; reading: shift lowers reliance on imported fossil fuels.
+END ITEM
+
+ITEM @agaton2020
+    text: This study recommends stricter implementation of government policies on modernized public transportation, stronger government support on financing mechanisms, establishment of charging stations in public and private terminals, and boosting programs for developing local-made electric vehicles.
+    zone: Conclusion
+    observation: Practical policy recommendations; no relation between concepts is asserted.
+END ITEM
+
+ITEM @agaton2020
+    text: To make electric vehicle more environment-friendly, the government must accelerate the energy transition by increasing the electricity share from renewable sources and investing in more sustainable sources of energy.
+    zone: Conclusion
+    chain: renewable_electricity_share -> INFLUENCES -> environmental_performance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "To make electric vehicle more environment-friendly, ... increasing the electricity share from renewable sources"; reading: prescriptive recommendation, not a tested effect.
+END ITEM

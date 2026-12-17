@@ -1,0 +1,62 @@
+SOURCE @buchmayr2022
+    description: The study develops a social impact assessment framework for renewable energy technologies and applies it to a wind energy case study to compare onshore and offshore alternatives on global and local well-being impacts.
+    epistemic_model: Not specified
+    method: Case study; Modelling
+    technology: Wind energy; Offshore wind; Onshore wind
+    location_type: Mixed
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @buchmayr2022
+    text: A transition to renewable energy sources is needed in the EU countries to achieve their goal of a low-carbon economy.
+    zone: Background
+    chain: energy_transition -> ENABLES -> low_emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: EU countries
+    note: evidence: "A transition to renewable energy sources is needed"; reading: the transition is presented as a prerequisite for the low-carbon economy goal, a prerequisite claim.
+END ITEM
+
+ITEM @buchmayr2022
+    text: This transition may come with potentially negative impacts on the well-being of the population, both globally and locally.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> social_impact
+    status: Hypothetical
+    sign: Negative
+    condition: study scope
+    note: evidence: "may come with potentially negative impacts on the well-being of the population"; reading: hedged ('may', 'potentially') negative effect on well-being, modelled as social_impact.
+END ITEM
+
+ITEM @buchmayr2022
+    text: Such social impacts are not yet systematically assessed for renewable energy technologies.
+    zone: Gap
+END ITEM
+
+ITEM @buchmayr2022
+    text: In this paper, a social impact assessment framework for renewable energy technologies is developed and applied for a wind energy case study.
+    zone: Aim
+END ITEM
+
+ITEM @buchmayr2022
+    text: In order to cover this broad field of social impacts, four distinct social impact assessment methods were combined in a common social impact assessment framework.
+    zone: Method
+END ITEM
+
+ITEM @buchmayr2022
+    text: The analysis showed that the life cycle material demand of offshore wind projects has larger impacts on global well-being than the onshore alternatives.
+    zone: Result
+    observation: The relation is a comparative result between offshore and onshore options on global well-being; no faithful chain between acceptance-related ontology concepts is defensible.
+END ITEM
+
+ITEM @buchmayr2022
+    text: For the local dimension, the offshore case was found to be less intrusive for the local population.
+    zone: Result
+    chain: offshore_siting -> CONSTRAINS -> social_impact
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: local population; setting: wind energy case study
+    note: evidence: "the offshore case was found to be less intrusive for the local population"; reading: offshore siting reduces local social impacts relative to onshore, read as restriction of impact.
+END ITEM

@@ -1,0 +1,21 @@
+SOURCE @alqallaf2022
+    description: Review of the literature on extended reality (XR) for training students about the implications of climate change and how these can be addressed effectively.
+    epistemic_model: Environmental education; Educational technology
+    method: Literature review
+    technology: Extended reality (XR)
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Students
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @alqallaf2022
+    text: Therefore, tackling some of the world's toughest environmental challenges requires widening the scope of education and training to accelerate our energy transition to zero carbon emissions by 2050.
+    zone: Background
+    chain: education_training -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires widening the scope of education and training to accelerate our energy transition"; reading: 'requires' signals a prerequisite, so ENABLES; presented as established context; insight: education and training are framed as preconditions for accelerating the energy transition.
+END ITEM

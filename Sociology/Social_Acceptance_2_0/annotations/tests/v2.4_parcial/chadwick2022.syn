@@ -1,0 +1,89 @@
+SOURCE @chadwick2022
+    description: A systematised review that synthesises research on influences on household adoption and rejection of energy technologies into a psycho-social framework to improve the behavioural realism of energy transitions work.
+    epistemic_model: Not specified
+    method: Systematic review; Thematic analysis; Meta-regression
+    technology: Energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Households; Early adopters; Mainstream consumers
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @chadwick2022
+    text: This review advances energy sector understanding of consumer behaviour by synthesising existing research findings into a simple and accessible framework of influences on household adoption and rejection of energy technology.
+    zone: Aim
+END ITEM
+
+ITEM @chadwick2022
+    text: This understanding is crucial for energy transitions dependent on households using technology to support the energy system.
+    zone: Background
+    chain: household_energy_preference -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "crucial for energy transitions dependent on households using technology"; reading: understanding of household behaviour is presented as a prerequisite for transitions that depend on household technology use.
+    observation: The concept household_energy_preference is used as the closest available node for understanding of household technology decisions.
+END ITEM
+
+ITEM @chadwick2022
+    text: A sample of energy research studies conducted in OECD countries and sourced using a systematised literature search identifies a broad range of influences on household adoption and rejection of energy technologies.
+    zone: Method
+END ITEM
+
+ITEM @chadwick2022
+    text: Thematic analysis organises these influences into a simple and accessible framework comprising five psycho social categories: cognitive; social; affective; behavioural; and contextual.
+    zone: Result
+END ITEM
+
+ITEM @chadwick2022
+    text: This contrasts starkly with the onedimensional consumer archetypes found to dominate energy sector thinking on household energy transitions, which lack any behavioural realism.
+    zone: Result
+END ITEM
+
+ITEM @chadwick2022
+    text: Applying this framework identifies affective influences - uncertainty, control, trust - as a key difference between findings for rejection rather than adoption, and innovative rather than established technologies.
+    zone: Result
+    chain: trust -> RELATES-TO -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: rejection versus adoption; innovative versus established technologies; joint with: uncertainty, control
+    note: evidence: "affective influences - uncertainty, control, trust - as a key difference between findings for rejection rather than adoption"; reading: affective influences distinguish rejection from adoption findings, without a stated direction.
+    observation: The excerpt names three affective influences (uncertainty, control, trust); only trust is coded because uncertainty and control have no matching concepts. Each would receive its own bundle if added.
+END ITEM
+
+ITEM @chadwick2022
+    text: Key differences are also observed in studies comparing early adopters and mainstream consumers, whose participation in the future energy system is crucial.
+    zone: Result
+END ITEM
+
+ITEM @chadwick2022
+    text: A novel meta-regression application demonstrates the potential for this new framework to improve the behavioural realism of future energy transitions work by energy researchers, practitioners and policymakers.
+    zone: Result
+END ITEM
+
+ITEM @chadwick2022
+    text: 1. Using the framework to broaden the range of influences on household decisions will improve energy sector's ability to engage households in energy transitions.
+    zone: Conclusion
+    chain: energy_scenarios -> ENABLES -> engagement
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will improve energy sector's ability to engage households"; reading: forward-looking implication that using the framework facilitates household engagement; facilitation rather than necessity.
+    observation: The framework is approximated by the existing concept energy_scenarios; no dedicated framework concept exists in the ontology.
+END ITEM
+
+ITEM @chadwick2022
+    text: 2. Understanding mainstream consumer rejection of innovative technologies is key to accelerating household participation in energy systems.
+    zone: Conclusion
+    chain: understanding -> ENABLES -> participation
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: mainstream consumers; innovative technologies
+    note: evidence: "key to accelerating household participation in energy systems"; reading: understanding rejection is presented as an enabler of faster participation; a requirement stated as a conclusion.
+END ITEM
+
+ITEM @chadwick2022
+    text: 3. A concerted effort is needed to engage households excluded from energy transition benefits by market-based approaches.
+    zone: Conclusion
+END ITEM

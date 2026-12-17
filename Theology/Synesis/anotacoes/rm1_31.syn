@@ -1,0 +1,55 @@
+SOURCE @rm1_31
+END SOURCE
+
+ITEM @rm1_31
+    verso: Rm 1.31
+    forma_gr: ασυνετους
+    lema: asynetos
+    termo_pt: Sem entendimento
+    polaridade: afirmada
+    trecho_pt: Sem entendimento, quebrantadores de concertos
+    trecho_gr: ασυνετους ασυνθετους
+    evidencia: sem entendimento (ασυνετους) e quebrantadores de concertos (ασυνθετους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
+    chain: asynetos -> ASSOCIA_SE_A -> asynthetos
+    nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+END ITEM
+
+ITEM @rm1_31
+    verso: Rm 1.31
+    forma_gr: ασυνετους
+    lema: asynetos
+    termo_pt: Sem entendimento
+    polaridade: afirmada
+    trecho_pt: Sem entendimento, quebrantadores de concertos, sem afeto natural
+    trecho_gr: ασυνετους ασυνθετους αστοργους
+    evidencia: sem entendimento (ασυνετους) e sem afeto natural (αστοργους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
+    chain: asynetos -> ASSOCIA_SE_A -> astorgos
+    nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+END ITEM
+
+ITEM @rm1_31
+    verso: Rm 1.31
+    forma_gr: ασυνετους
+    lema: asynetos
+    termo_pt: Sem entendimento
+    polaridade: afirmada
+    trecho_pt: Sem entendimento [...] irreconciliáveis
+    trecho_gr: ασυνετους [...] ασπονδους
+    evidencia: sem entendimento (ασυνετους) e irreconciliáveis (ασπονδους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
+    chain: asynetos -> ASSOCIA_SE_A -> aspondos
+    nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+END ITEM
+
+ITEM @rm1_31
+    verso: Rm 1.31
+    forma_gr: ασυνετους
+    lema: asynetos
+    termo_pt: Sem entendimento
+    polaridade: afirmada
+    trecho_pt: Sem entendimento [...] sem misericórdia
+    trecho_gr: ασυνετους [...] ανελεημονας
+    evidencia: sem entendimento (ασυνετους) e sem misericórdia (ανελεημονας) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
+    chain: asynetos -> ASSOCIA_SE_A -> aneleemon
+    nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+END ITEM
+

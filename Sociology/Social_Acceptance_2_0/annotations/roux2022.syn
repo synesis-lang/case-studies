@@ -1,0 +1,32 @@
+SOURCE @roux2022
+    description: Case study of the Republic of Ireland explaining why decades of political ambition to support offshore wind energy have not translated into commercial deployment.
+    epistemic_model: Multiple Streams Framework; Policy studies
+    method: Case study; Interviews; Documentary analysis
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Republic of Ireland
+    stakeholders: Policymakers; Experts
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @roux2022
+    text: Realising these ambitions requires concerted, often innovative, political action across several policy domains.
+    zone: Background
+    chain: policy -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires concerted, often innovative, political action"; reading: dependency wording gives ENABLES with political action as prerequisite; insight: offshore wind ambitions depend on coordinated action across policy domains rather than market ambition alone.
+    observation: Policy stands in for political action in the abstract.
+END ITEM
+
+ITEM @roux2022
+    text: In Ireland, two key drivers restrained political support for offshore wind for over a decade: competition with onshore wind for limited grid connection capacity and resilience, and calibration of policy instruments to attain decadal renewable energy target at least cost.
+    zone: Result
+    chain: cost -> CONSTRAINS -> policy_support
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: calibration of policy instruments to attain renewable energy targets at least cost
+    note: evidence: "calibration of policy instruments to attain decadal renewable energy target at least cost"; reading: least-cost calibration restrained political support; insight: cost-minimising policy design can hold back support for a newer technology.
+END ITEM

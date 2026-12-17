@@ -1,0 +1,61 @@
+SOURCE @perros2024
+    description: Examines the state of the clean cooking market in sub-Saharan Africa and the role of pay-as-you-go LPG in scaling clean cooking adoption.
+    epistemic_model: Energy transitions; Development studies
+    method: Interviews
+    technology: Pay-as-you-go LPG
+    location_type: Not_specified
+    geographic_context: Sub-Saharan Africa
+    stakeholders: Experts; Donors; Practitioners
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @perros2024
+    text: Numerous clean cooking fuels are available but remain inaccessible to lowincome consumers due to affordability limitations.
+    zone: Background
+    chain: financial_barrier -> CONSTRAINS -> equitable_access
+    status: Affirmed
+    sign: Not_applicable
+    condition: population: low-income consumers
+    note: evidence: "remain inaccessible to lowincome consumers due to affordability limitations"; reading: affordability limits access, stated as established context; insight: availability of clean fuels does not ensure access when affordability is a barrier.
+END ITEM
+
+ITEM @perros2024
+    text: However, little is known about whether this technology can scale and foster widespread adoption of clean cooking.
+    zone: Gap
+    chain: deployment -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "whether this technology can scale and foster widespread adoption"; reading: unresolved whether scaling PAYG LPG drives adoption; insight: the scaling-adoption link of PAYG LPG remains unevidenced.
+END ITEM
+
+ITEM @perros2024
+    text: Respondents also revealed the multitude of challenges faced by PAYG LPG providers attempting to scale this technology at a time of increasing controversy about the role of fossil fuels in Africa `s energy transition.
+    zone: Result
+    chain: sector_challenge -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "multitude of challenges faced by PAYG LPG providers attempting to scale"; reading: challenges hinder scaling; insight: scaling is hindered by provider challenges amid fossil fuel controversy.
+END ITEM
+
+ITEM @perros2024
+    text: Nevertheless, participants described how PAYG LPG is an effective demand -side technology that makes clean cooking accessible to new consumers.
+    zone: Result
+    chain: technology_performance -> ENABLES -> equitable_access
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "makes clean cooking accessible to new consumers"; reading: PAYG LPG makes access possible, per participants; insight: micropayment technology can widen access to clean cooking for new consumers.
+END ITEM
+
+ITEM @perros2024
+    text: However, the unit economics are challenging and are compounded by a paucity of investment.
+    zone: Result
+    chain: investment -> ENABLES -> economic_viability
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "unit economics are challenging and are compounded by a paucity of investment"; reading: lack of investment worsens viability, coded via investment's own relation; insight: weak investment compounds poor unit economics of PAYG LPG.
+END ITEM

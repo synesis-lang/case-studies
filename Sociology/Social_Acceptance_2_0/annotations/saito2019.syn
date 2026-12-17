@@ -1,0 +1,42 @@
+SOURCE @saito2019
+    description: Assesses the Japanese general public's awareness of and opinion on Carbon Capture and Storage (CCS) and analyzes attributes of groups holding different opinions.
+    epistemic_model: Risk communication; Public perception research
+    method: Survey
+    technology: Carbon Capture and Storage (CCS)
+    location_type: Not_specified
+    geographic_context: Japan
+    stakeholders: General public
+    scale: Meso
+    period: 2015
+END SOURCE
+
+ITEM @saito2019
+    text: In terms of implementation of CCS, the Not in My Backyard (NIMBY) perception on CCS influenced opinions, while about half of the respondents did not have clear opinions on a hypothetical plan of implementing offshore CCS near their home.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "NIMBY perception on CCS influenced opinions"; reading: NIMBY perception is mapped to risk_perception, direction unspecified; insight: local-siting concerns shape opinions, yet many respondents remain undecided about nearby offshore CCS.
+    observation: NIMBY perception is mapped to the existing concept risk_perception as the closest fit.
+END ITEM
+
+ITEM @saito2019
+    text: The survey found that some of the characteristics of indifferent people toward CCS had a low level of consciousness regarding concerns on climate change issues and politically passive on national political issues.
+    zone: Result
+    chain: climate_change_belief -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: indifferent people
+    note: evidence: "low level of consciousness regarding concerns on climate change issues"; reading: indifference is associated with low climate concern; insight: indifference toward CCS is tied to weak climate concern rather than active opposition.
+END ITEM
+
+ITEM @saito2019
+    text: The results of our analysis highlighted the importance of informing the Japanese general public about the technological maturity, positive and negative impacts or risks of CCS, and the necessity of climate change mitigation action in communicating the issues surrounding CCS implementation.
+    zone: Conclusion
+    chain: communication -> ENABLES -> ccs_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "importance of informing the Japanese general public"; reading: informing the public is presented as needed for CCS implementation, a prescription; insight: public acceptance of CCS depends on communicating maturity, risks and the need for mitigation.
+END ITEM

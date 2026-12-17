@@ -1,0 +1,32 @@
+SOURCE @wilkinson2021
+    description: Review of the technical, economic, socio-political and regulatory/institutional aspects of a rooftop PV-led electricity system transition, assessing transitions theories (notably the multi-level perspective) to understand their interaction.
+    epistemic_model: Socio-technical transitions; Multi-level perspective
+    method: Literature review
+    technology: Rooftop solar PV
+    location_type: Onshore
+    geographic_context: Australia
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @wilkinson2021
+    text: Rooftop solar photovoltaics (PV) are accelerating the transition towards low carbon electricity systems in many countries, particularly in Australia.
+    zone: Background
+    chain: pv_adoption -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Rooftop solar photovoltaics (PV) are accelerating the transition"; reading: causal wording 'accelerating' gives a positive influence, asserted as established context; insight: distributed rooftop PV uptake is framed as a driver of the low carbon transition.
+    observation: Rooftop PV uptake is mapped to the pv_adoption concept.
+END ITEM
+
+ITEM @wilkinson2021
+    text: The multi-level perspective (MLP) of transitions theory is considered best suited for this task as it addresses fundamental shifts in the socio-technical systems, rather than being weighted towards technological and/or economic solutions.
+    zone: Conclusion
+    chain: sociotechnical_approach -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "best suited for this task as it addresses fundamental shifts in the socio-technical systems"; reading: the MLP is judged to make the transition understandable, a framework-suitability claim rather than a tested effect; insight: socio-technical framing is preferred over technology- or economics-weighted framings for transitions.
+END ITEM

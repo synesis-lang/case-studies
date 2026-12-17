@@ -1,0 +1,52 @@
+SOURCE @lam2025
+    description: Investigates barriers to and drivers of rooftop solar PV adoption in existing houses in Malaysia using UTAUT2, examining economic, environmental, social, technological and regulatory factors.
+    epistemic_model: Unified theory of acceptance and use of technology (UTAUT2)
+    method: Survey; Interviews; Structural equation modeling
+    technology: Rooftop solar PV
+    location_type: Onshore
+    geographic_context: Malaysia
+    stakeholders: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lam2025
+    text: Findings from SEM indicate that Performance Expectancy (PE, beta = 0.311, p ¡ 0.001), Price Value (PV, beta = 0.245, p = 0.006), Facilitating Conditions (FC, beta = 0.311, p ¡ 0.001) and Environmental Concern (EC, beta = 0.253, p ¡ 0.001) significantly predict Behavioral Intention (BI) to adopt rooftop solar PV systems.
+    zone: Result
+    chain: efficiency_perception -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Performance Expectancy ... significantly predict Behavioral Intention"; reading: predictive wording from SEM, so INFLUENCES; insight: perceived performance drives adoption intention.
+    chain: economic_value -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Price Value ... significantly predict Behavioral Intention"; reading: SEM predictive effect; insight: perceived value for money supports adoption intention.
+    chain: regulatory_support -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "Facilitating Conditions ... significantly predict Behavioral Intention"; reading: SEM predictive effect; insight: enabling conditions raise adoption intention.
+    observation: Facilitating Conditions mapped to regulatory_support as closest existing concept; Environmental Concern not separately chained.
+END ITEM
+
+ITEM @lam2025
+    text: Social Influence (SI, beta = -0.111, p = 0.165), Effort Expectancy (EE, beta = -0.098, p = 0.266) and Hedonic Motivation (HM, beta = 0.082, p = 0.167) were statistically insignificant.
+    zone: Result
+    chain: social_norm -> INFLUENCES -> adoption
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Social Influence ... statistically insignificant"; reading: non-significance in SEM; insight: social influence not supported quantitatively, contrasting with interviews.
+END ITEM
+
+ITEM @lam2025
+    text: However, qualitative findings reveal that Social Influence plays a significant role in shaping BI, highlighting the importance of peer recommendations and community perceptions.
+    zone: Result
+    chain: social_norm -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: population: interview participants
+    note: evidence: "Social Influence plays a significant role in shaping BI"; reading: qualitative finding contradicts survey non-significance; insight: peer and community views matter qualitatively though not statistically.
+END ITEM

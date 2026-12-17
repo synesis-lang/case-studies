@@ -1,0 +1,22 @@
+SOURCE @spijkerboer2022
+    description: Perspective article arguing for social science and humanities approaches to geothermal energy, to explore its promises and pitfalls as a decarbonization strategy.
+    epistemic_model: Socio-technical transitions; Social science and humanities energy research
+    method: Literature review
+    technology: Geothermal energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @spijkerboer2022
+    text: Whether geothermal energy is a sustainable source of heat and/or electricity depends on how it is deployed in specific contexts.
+    zone: Background
+    chain: deployment -> INFLUENCES -> sustainability_criteria
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: specific contexts
+    note: evidence: "depends on how it is deployed in specific contexts"; reading: dependency wording, but the direction is unsigned so INFLUENCES with Unspecified; insight: the sustainability of geothermal energy is context-dependent and shaped by how it is deployed.
+    observation: Sustainability is mapped to the existing concept sustainability_criteria.
+END ITEM

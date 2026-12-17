@@ -1,0 +1,59 @@
+SOURCE @troise2024
+    description: The study examines US public preferences for a 100% low-carbon electricity mix in 2035 and how demographics affect preferences across seven low-carbon technologies.
+    epistemic_model: Energy policy; Social acceptance of energy technologies
+    method: Survey; Regression analysis
+    technology: Low-carbon energy technologies; CCS; Offshore wind
+    location_type: Not_specified
+    geographic_context: United States
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @troise2024
+    text: Varying levels of public acceptance of different low-carbon energy technologies can pose a barrier to progress on decarbonizing the electricity grid in the U.S.
+    zone: Background
+    chain: public_acceptance -> CONSTRAINS -> progress
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: varying acceptance levels across low-carbon technologies
+    note: evidence: "can pose a barrier to progress on decarbonizing"; reading: barrier wording maps to CONSTRAINS; hedged with can; insight: uneven acceptance across technologies, not acceptance in general, is framed as the obstacle to decarbonization.
+    observation: Progress refers to grid decarbonization.
+END ITEM
+
+ITEM @troise2024
+    text: Regression analysis found that demographic factors affect the amount of a technology that a respondent chose to deploy in their portfolio.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "demographic factors affect the amount of a technology"; reading: effect asserted without direction; insight: technology preferences differ systematically by demographic group, so acceptance is not uniform across the public.
+    observation: Demographic factors mapped to personal_and_social_factors; amount allocated to a technology treated as preference.
+END ITEM
+
+ITEM @troise2024
+    text: Additionally, demographic factors that affect technology preferences create a new layer of consideration for project siting to increase the likelihood of acceptance.
+    zone: Conclusion
+    chain: personal_and_social_factors -> INFLUENCES -> preference
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "demographic factors that affect technology preferences"; reading: restates the demographic effect as an implication; insight: demographic variation in preferences should inform siting decisions.
+    chain: site_location -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: moderator: demographic considerations
+    note: evidence: "consideration for project siting to increase the likelihood of acceptance"; reading: recommendation, not tested; insight: siting that accounts for demographics is expected to raise acceptance.
+END ITEM
+
+ITEM @troise2024
+    text: Engaging with the public and considering public preferences will be integral to achieving the U.S.'s decarbonization goals.
+    zone: Conclusion
+    chain: public_engagement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will be integral to achieving"; reading: prerequisite wording, a prescription so Hypothetical; insight: public engagement is framed as a necessary condition for decarbonization.
+    observation: Decarbonization goals mapped to energy_transition.
+END ITEM

@@ -1,0 +1,37 @@
+SOURCE @doran2023
+    description: The study examines how people perceive possible pathways of a societal transition towards less carbon intensive energy production and use, and which motives they associate with them.
+    epistemic_model: Environmental psychology; Social psychology
+    method: Survey
+    technology: Solar panels; Wind farms; Hydropower; Nuclear power
+    location_type: Not_specified
+    geographic_context: Norway; Germany
+    stakeholders: Students
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @doran2023
+    text: Results indicate that the various pathways were associated with specific motives; for example, individual actions such as taking public transportation were closely associated with a self-restraint motive, pathways such as nuclear power and market strategies such as carbon offsets were closely associated with motives supporting free market and progress, and technological solutions such as solar panels and hydro power were associated with the motive for sufficient energy supply.
+    zone: Result
+    chain: technology_acceptance -> RELATES-TO -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "pathways were associated with specific motives"; reading: explicit association without direction; insight: perceived motives differ by pathway type, so perceptions of energy options are shaped by distinct value orientations.
+    observation: Concepts approximate pathways and motives using existing project concepts.
+END ITEM
+
+ITEM @doran2023
+    text: Solar panels, wind farms, and hydropower were on average regarded as having a mitigating impact on climate change, whereas nuclear power was on average considered to have no mitigating impact.
+    zone: Result
+    chain: technology_performance -> INFLUENCES -> climate_change_belief
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: solar panels, wind farms, hydropower
+    note: evidence: "regarded as having a mitigating impact on climate change"; reading: perceived effectiveness; insight: renewables are seen as effective for climate mitigation.
+    chain: technology_performance -> INFLUENCES -> climate_change_belief
+    status: Negated
+    sign: Positive
+    condition: subgroup: nuclear power
+    note: evidence: "nuclear power was on average considered to have no mitigating impact"; reading: perceived absence of mitigating effect; insight: nuclear is not seen as a climate solution despite association with progress motives.
+END ITEM

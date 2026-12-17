@@ -1,0 +1,22 @@
+SOURCE @lee2019
+    description: The study performs an economic feasibility analysis and examines policy implications of residential photovoltaic systems for cohousing in Korea.
+    epistemic_model: Energy economics; Energy policy
+    method: Economic feasibility analysis
+    technology: Residential solar PV
+    location_type: Onshore
+    geographic_context: Korea
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @lee2019
+    text: The result shows that the current price of residential photovoltaic system for cohousing is economically feasible without subsidy and it will increase positively acceptability of renewable energy.
+    zone: Result
+    chain: economic_viability -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: without subsidy
+    note: evidence: "it will increase positively acceptability of renewable energy"; reading: the economic feasibility is stated to increase acceptability, a predictive claim; insight: economic feasibility without subsidy is presented as a route to wider acceptability of renewables.
+    observation: The acceptability claim is a forward-looking statement, not a measured result.
+END ITEM

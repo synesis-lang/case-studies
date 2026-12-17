@@ -1,0 +1,82 @@
+SOURCE @schinko2019
+    description: Assesses the techno-economic feasibility of different electricity generation portfolios for Morocco, and how de-risking renewable electricity investments and low-cost financing affect system costs, using stakeholder co-developed scenarios.
+    epistemic_model: Energy systems analysis; Energy economics; Participatory scenario planning
+    method: Workshop; Modelling
+    technology: Renewable energy sources for electricity generation (RES-E)
+    location_type: Not_specified
+    geographic_context: Morocco
+    stakeholders: Experts
+    scale: Meso
+    period: 2050
+END SOURCE
+
+ITEM @schinko2019
+    text: Specifically, the country is confronted with rising electricity demand, which in turn will lead to higher fossil fuel import dependency and carbon emissions.
+    zone: Background
+    chain: energy_demand -> INFLUENCES -> economic_dependence
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "will lead to higher fossil fuel import dependency and carbon emissions"; reading: causal wording, presented as established context; insight: demand growth without low-carbon supply deepens import dependence and emissions.
+    chain: energy_demand -> INFLUENCES -> carbon_emissions
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "will lead to higher fossil fuel import dependency and carbon emissions"; reading: causal wording, presented as established context; insight: demand growth without low-carbon supply deepens import dependence and emissions.
+END ITEM
+
+ITEM @schinko2019
+    text: However, different risks constitute barriers for private RES-E investments and lead to high financing costs, which may eventually discourage capital-intensive RES-E projects.
+    zone: Background
+    chain: risk -> CONSTRAINS -> investment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "risks constitute barriers for private RES-E investments"; reading: risks restrict private investment; insight: perceived risk is a main barrier to renewable investment.
+    chain: risk -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Positive
+    condition: setting: financing costs
+    note: evidence: "lead to high financing costs"; reading: risks raise financing costs; insight: risk is priced into the cost of capital.
+    chain: financing -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: capital-intensive RES-E projects
+    note: evidence: "may eventually discourage capital-intensive RES-E projects"; reading: hedged with may; insight: high financing costs could stall capital-intensive projects.
+END ITEM
+
+ITEM @schinko2019
+    text: Employing the downscaled renpassG!S model, we find that total system costs, as well as average levelized costs of electricity (LCOE) can be reduced substantially with low-cost financing.
+    zone: Result
+    chain: financing -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: low-cost financing
+    note: evidence: "can be reduced substantially with low-cost financing"; reading: modelling result; insight: cheaper capital substantially lowers system and electricity generation costs.
+END ITEM
+
+ITEM @schinko2019
+    text: Our results indicate that de-risking RES-E investments can lead to cost competitiveness of a 100% RES-E-based electricity system with mixed-technology scenarios at marked financing costs.
+    zone: Conclusion
+    chain: risk -> INFLUENCES -> economic_viability
+    status: Affirmed
+    sign: Negative
+    condition: setting: de-risking of RES-E investments
+    note: evidence: "de-risking RES-E investments can lead to cost competitiveness"; reading: reducing risk improves competitiveness; hedge 'indicate' kept; insight: risk reduction can make a fully renewable system cost competitive.
+END ITEM
+
+ITEM @schinko2019
+    text: In addition, we argue that participatory scenario modeling enables a better understanding of the risk perceptions of stakeholders, and can eventually contribute to increasing the political feasibility of sustainable energy transition pathways.
+    zone: Conclusion
+    chain: stakeholder_perspective -> ENABLES -> risk_perception
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "enables a better understanding of the risk perceptions of stakeholders"; reading: argued contribution; insight: participatory modelling surfaces stakeholder risk perceptions.
+    chain: risk_perception -> INFLUENCES -> feasibility
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "can eventually contribute to increasing the political feasibility"; reading: understanding risk perceptions may raise feasibility; insight: participation is linked to political feasibility of transitions.
+    observation: Participatory scenario modelling is mapped to stakeholder_perspective.
+END ITEM

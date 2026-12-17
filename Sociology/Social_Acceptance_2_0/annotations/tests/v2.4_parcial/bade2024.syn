@@ -1,0 +1,77 @@
+SOURCE @bade2024
+    description: This review examines three research areas concerning green hydrogen in the United States: economic viability, social acceptance, and policies and regulations.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Green hydrogen
+    location_type: Not_specified
+    geographic_context: United States; Europe; Asia
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bade2024
+    text: Green Hydrogen (GH) is increasingly recognized as a viable solution in the United States (US) for meeting energy demands, achieving net zero emissions by 2050, and mitigating the intermittent nature of renewable sources such as wind and solar.
+    zone: Background
+END ITEM
+
+ITEM @bade2024
+    text: This review paper identifies and examines three crucial research areas concerning GH.
+    zone: Aim
+END ITEM
+
+ITEM @bade2024
+    text: Despite significant federal, state, and business investment in the development of hydrogen technology, numerous questions have remained unanswered including economic viability, social acceptance, and policies and regulations.
+    zone: Gap
+END ITEM
+
+ITEM @bade2024
+    text: In comparison to the US, Europe, and Asia have taken a lead role in studying the social and regulatory aspects of GH.
+    zone: Result
+END ITEM
+
+ITEM @bade2024
+    text: The study shows limited focus on social acceptance, and the absence of dedicated policies and regulations for hydrogen.
+    zone: Result
+END ITEM
+
+ITEM @bade2024
+    text: The literature shows that the relationship between economics, social sciences, and policies and regulations are intrinsic.
+    zone: Result
+    chain: cost -> RELATES-TO -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the relationship between economics, social sciences, and policies and regulations are intrinsic"; reading: association asserted without direction; economics approximated by cost and regulation by policy.
+    observation: The relationship also covers social sciences; only the economics-policy link is coded as a chain.
+END ITEM
+
+ITEM @bade2024
+    text: The success of GH in the US will require massive investments, public and private collaboration, research on social sciences, and regulatory support.
+    zone: Conclusion
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: public and private collaboration, research on social sciences, regulatory support
+    note: evidence: "will require massive investments"; reading: prerequisite for success of GH, stated as future requirement.
+    chain: government_private_cooperation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: investment, research on social sciences, regulatory support
+    note: evidence: "public and private collaboration"; reading: prerequisite for success of GH, stated as future requirement.
+    chain: regulation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: investment, public and private collaboration, research on social sciences
+    note: evidence: "regulatory support"; reading: prerequisite for success of GH, stated as future requirement.
+END ITEM
+
+ITEM @bade2024
+    text: Hence, the GH rollout will bridge the energy transition, and climate and development targets which guide future industrial, government and public decisions.
+    zone: Conclusion
+    chain: deployment -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the GH rollout will bridge the energy transition"; reading: future-oriented claim that rollout facilitates the transition.
+END ITEM

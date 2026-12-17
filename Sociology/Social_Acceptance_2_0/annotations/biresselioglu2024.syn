@@ -1,0 +1,22 @@
+SOURCE @biresselioglu2024
+    description: Systematic analysis of literature on resistance and opposition to the low-carbon energy transition, examining factors driving resistance across micro, meso and macro levels for consumer technologies, renewable energy and smart energy systems.
+    epistemic_model: Socio-technical transitions; Energy social science
+    method: Systematic review
+    technology: Consumer technologies; Renewable energy; Smart energy systems
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @biresselioglu2024
+    text: It extensively investigates the factors driving resistance across micro, meso, and macro levels, specifically focusing on three technology categories: consumer technologies, renewable energy, and smart energy systems.
+    zone: Aim
+    chain: energy_transition -> CONTESTED-BY -> citizens
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "investigates the factors driving resistance"; reading: weak fit, factors unnamed; insight: resistance to the transition is examined across levels.
+    observation: Weak item: the factors are unnamed, kept because it states resistance to the transition.
+END ITEM

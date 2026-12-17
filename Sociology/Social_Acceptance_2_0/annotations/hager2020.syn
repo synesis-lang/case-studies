@@ -1,0 +1,48 @@
+SOURCE @hager2020
+    description: The study explores how local initiatives contribute to path dependencies for energy transition in Germany and Japan despite resistance from entrenched national incumbents.
+    epistemic_model: Historical institutionalism; Political economy of energy transitions
+    method: Process tracing; Interviews
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Germany; Japan
+    stakeholders: Local initiatives participants; Energy activists
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @hager2020
+    text: Our article explores the contribution of local initiatives to the creation of path dependencies for energy transition in Germany and Japan in the face of resistance from entrenched incumbents at the national level.
+    zone: Aim
+    chain: community_engagement -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "contribution of local initiatives to the creation of path dependencies for energy transition"; reading: examined contribution, so investigated; insight: local initiatives are treated as potential drivers of transition lock-in despite national incumbent resistance.
+    chain: energy_transition -> CONTESTED-BY -> local_authorities
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: national-level entrenched incumbents
+    note: evidence: "resistance from entrenched incumbents at the national level"; reading: transition is actively resisted by incumbents; insight: national incumbents oppose transition even as local initiatives advance it.
+    observation: The actor coded as local_authorities stands in for national entrenched incumbents, as no closer existing concept was available.
+END ITEM
+
+ITEM @hager2020
+    text: German energy activists were more successful than their Japanese counterparts in expanding this space and creating positive feedback in part because they were able to build horizontal networks that anchored the energy transition firmly in local communities.
+    zone: Result
+    chain: networking -> ENABLES -> behavioural_feedback
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: German activists, horizontal networks
+    note: evidence: "able to build horizontal networks"; reading: networks stated as part of the reason for success; insight: horizontal networks help embed transition locally and generate positive feedback.
+END ITEM
+
+ITEM @hager2020
+    text: Although problems with grid technology have led to retrenchment in both cases, Japanese activists' reliance on vertical networks has limited their ability to weather a backlash from national government and utility actors.
+    zone: Result
+    chain: networking -> CONSTRAINS -> agency_approval
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: Japanese activists, vertical networks
+    note: evidence: "reliance on vertical networks has limited their ability to weather a backlash"; reading: vertical networks limit resilience; insight: vertical network dependence leaves activists vulnerable to national backlash.
+    observation: agency_approval approximates activists' capacity to withstand backlash.
+END ITEM

@@ -1,0 +1,50 @@
+SOURCE @en1179b26
+END SOURCE
+
+ITEM @en1179b26
+    bekker: 1179b27
+    forma_gr: συνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: will not hear nor understand the reasoning
+    trecho_gr: οὐ γὰρ ἂν ἀκούσειε λόγου ἀποτρέποντος οὐδ' αὖ συνείη
+    evidencia: entender (συνείη) e ouvir (ἀκούσειε) coordenados por οὐδέ, sob a mesma negação
+    chain: syniemi -> ASSOCIA_SE_A -> akouo
+END ITEM
+
+ITEM @en1179b26
+    bekker: 1179b27
+    forma_gr: συνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: will not hear nor understand the reasoning
+    trecho_gr: οὐ γὰρ ἂν ἀκούσειε λόγου ἀποτρέποντος οὐδ' αὖ συνείη
+    evidencia: entender (συνείη) tem como objeto o argumento (λόγου), no genitivo
+    chain: syniemi -> APREENDE -> logos
+END ITEM
+
+ITEM @en1179b26
+    bekker: 1179b27
+    forma_gr: συνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: he that lives at the dictates of passion will not hear nor understand
+    trecho_gr: οὐ γὰρ ἂν ἀκούσειε λόγου ἀποτρέποντος οὐδ' αὖ συνείη ὁ κατὰ πάθος ζῶν
+    evidencia: o sujeito de entender (συνείη) é aquele que vive (ζῶν) segundo a paixão, expresso pelo particípio substantivado
+    chain: zao -> EXERCE -> syniemi
+END ITEM
+
+ITEM @en1179b26
+    bekker: 1179b27
+    forma_gr: συνείη
+    lema: syniemi
+    termo_en: understand
+    polaridade: negada
+    trecho_en: he that lives at the dictates of passion will not hear nor understand
+    trecho_gr: οὐ γὰρ ἂν ἀκούσειε λόγου ἀποτρέποντος οὐδ' αὖ συνείη ὁ κατὰ πάθος ζῶν
+    evidencia: a falta de entendimento é atribuída a viver segundo a paixão (κατὰ πάθος), que impede o entender
+    chain: syniemi -> IMPEDIDO_POR -> pathos
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @plazas-nino2025
+    description: Systematic review of applications, developments and research trends of the open-source energy modelling system OSeMOSYS over the last 10 years.
+    epistemic_model: Energy systems modelling; Energy planning
+    method: Systematic review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @plazas-nino2025
+    text: Open-source frameworks have been instrumental in this progress, enhancing stakeholder engagement, transparency, and public acceptance.
+    zone: Background
+    chain: sociotechnical_approach -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: open-source energy modelling frameworks
+    note: evidence: "enhancing stakeholder engagement, transparency, and public acceptance"; reading: stated as established background, favours acceptance so INFLUENCES positive; insight: open-source modelling is credited with improving public acceptance of energy planning.; mechanism: via transparency and stakeholder engagement
+    observation: Open-source frameworks are represented by the closest existing concept; no dedicated concept exists.
+END ITEM

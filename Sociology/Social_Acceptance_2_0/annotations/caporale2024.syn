@@ -1,0 +1,43 @@
+SOURCE @caporale2024
+    description: The study proposes an extended-reality-based choice experiment methodology and applies it to assess public attitudes and preferences, especially visual impact perception, towards offshore wind turbines in Manfredonia.
+    epistemic_model: Environmental economics; Visual impact assessment
+    method: Discrete choice experiment; Extended reality
+    technology: Offshore wind turbines
+    location_type: Offshore
+    geographic_context: Manfredonia
+    stakeholders: General public
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @caporale2024
+    text: Our findings underscore the importance of continuously monitoring public perceptions to maintain and promote support for sustainable energy solutions, particularly in relation to the perception of wind energy's visual impact.
+    zone: Conclusion
+    chain: public_awareness -> ENABLES -> public_support
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "continuously monitoring public perceptions to maintain and promote support"; reading: monitoring is framed as needed to sustain support, a prescription; insight: sustaining support requires tracking perceptions, notably of visual impact.
+    observation: Concept public_awareness is used as the closest existing concept for monitoring public perceptions.
+END ITEM
+
+ITEM @caporale2024
+    text: Moreover, the positive coefficient of the visual impact (0.011) suggests a positive utility of respondents from a higher off-shore turbines' density and a marginal willingness to accept a compensation of about 13euro for the visual impact and of about 33euro for the distance from the shore.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: higher turbine density
+    note: evidence: "positive coefficient of the visual impact (0.011) suggests a positive utility"; reading: the coefficient indicates positive utility, hedged with suggests; insight: visual impact does not uniformly reduce acceptance; respondents accept some compensation for it.
+END ITEM
+
+ITEM @caporale2024
+    text: In this context the use of extended reality technology in choice experiment scenarios significantly improves the results and enhances the understanding of the landscape impact of offshore wind farms.
+    zone: Conclusion
+    chain: technological_advancement -> INFLUENCES -> visual_impact
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "enhances the understanding of the landscape impact"; reading: extended reality improves understanding of landscape impact; insight: immersive visualisation improves the assessment of visual impact.
+    observation: technological_advancement stands for extended reality technology.
+END ITEM

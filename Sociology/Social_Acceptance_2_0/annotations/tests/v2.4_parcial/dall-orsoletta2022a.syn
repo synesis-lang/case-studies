@@ -1,0 +1,53 @@
+SOURCE @dall-orsoletta2022a
+    description: Systematic literature review of system dynamics energy systems models to identify whether and how they incorporate social aspects and whether these metrics can capture the contribution of renewable and low-carbon technologies to a just energy transition.
+    epistemic_model: Not specified
+    method: Systematic review
+    technology: Renewable energy and low-carbon technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @dall-orsoletta2022a
+    text: Energy systems modeling is a complex task that aims at capturing the impacts of energy transition pathways.
+    zone: Background
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Considering that socio-economic gaps and inequalities may be widened by the energy transition, the ability to capture social impacts into models becomes crucial for decision-making aid.
+    zone: Background
+    chain: energy_transition -> INFLUENCES -> inequity
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "socio-economic gaps and inequalities may be widened by the energy transition"; reading: modal 'may' marks a possible, untested widening of inequalities, so Hypothetical with positive direction.
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Because system dynamics (SD) models and feedback loops contrast the linearity of traditional models, they may capture non-linear effects of energy transitions on market dynamics, social, and environmental spheres.
+    zone: Background
+    observation: The claim concerns the modelling capability of SD models, not a relation among acceptance-related concepts, so no chain is coded.
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: From this background, this work consists of a systematic literature review on SD energy systems models to identify: (1) if and how SD energy models incorporate social aspects and (2) if these metrics are suited to identify how renewable energy and low-carbon technologies contribute to a just energy transition.
+    zone: Aim
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Papers included in the review were classified according to models' focus, geographical context, time horizon, and social aspects considered.
+    zone: Method
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Among the main findings, SD energy systems models have incorporated social dynamics into their structure, but it a limited way.
+    zone: Result
+END ITEM
+
+ITEM @dall-orsoletta2022a
+    text: Models mainly incorporate social aspects through population growth, GDP per capita, employment, social acceptability and perception, and energy access aspects.
+    zone: Result
+    observation: Describes which social aspects are represented in the reviewed models, not a relation between concepts, so no chain is coded.
+END ITEM

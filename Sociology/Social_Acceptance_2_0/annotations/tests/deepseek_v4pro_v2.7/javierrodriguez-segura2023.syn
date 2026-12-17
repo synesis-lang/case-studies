@@ -1,0 +1,59 @@
+SOURCE @javierrodriguez-segura2023
+    description: The study identifies the factors that most influence local acceptance or rejection of renewable electricity generation technologies (photovoltaic, wind, and biomass) in the province of Jaén, southern Spain.
+    epistemic_model: Social acceptance of renewable energy
+    method: Survey
+    technology: Photovoltaic energy; Wind; Biomass
+    location_type: Onshore
+    geographic_context: Jaén
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @javierrodriguez-segura2023
+    text: The analysis of the results of the questionnaire reveals that the social acceptance of RE plants is influenced by their location and size, and identifies the main criteria and situations that people take into consideration when deciding whether to support or reject RE projects.
+    zone: Result
+    chain: location -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the social acceptance of RE plants is influenced by their location and size"; reading: the verb 'is influenced by' states a direct effect of location on social acceptance, with the direction unspecified in this clause; insight: siting emerges as a core determinant of local acceptance, not merely a contextual detail; mechanism: none stated
+    chain: size -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the social acceptance of RE plants is influenced by their location and size"; reading: the verb 'is influenced by' states a direct effect of size on social acceptance, with the direction unspecified in this clause; insight: project scale is a distinct acceptance factor alongside siting; mechanism: none stated
+    observation: The sentence reports the study's central finding on factors influencing acceptance.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: Although the results suggest that all RE technologies are widely accepted, they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value.
+    zone: Result
+    chain: photovoltaic_energy -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value"; reading: 'preference for' indicates that photovoltaic energy increases support relative to other technologies; insight: technology type differentiates support even within a broadly accepted renewable portfolio; mechanism: none stated
+    chain: medium_sized_plants -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value"; reading: 'preference for' indicates that medium-sized plants increase support relative to other sizes; insight: moderate scale is preferred over larger installations, suggesting scale thresholds in acceptance; mechanism: none stated
+    chain: low_natural_value_sites -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "they also highlight a preference for photovoltaic energy and for medium-sized plants in sites with low natural value"; reading: 'preference for' indicates that siting on low-natural-value land increases support relative to other sites; insight: minimizing ecological impact is a condition for public support; mechanism: none stated
+    observation: The sentence reports the study's findings on technology, size, and siting preferences.
+END ITEM
+
+ITEM @javierrodriguez-segura2023
+    text: This article provides information and recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced, so helping accelerate the energy transition that is required in order for agreed climate targets to be met.
+    zone: Conclusion
+    chain: government_decision -> ENABLES -> commercial_deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "recommendations to facilitate the drafting of policies, plans and future studies that will enable social barriers to the implementation of RE technologies to be reduced"; reading: the text states that policies and plans will enable the reduction of social barriers, which in turn enables implementation; the relation is framed as a future requirement, hence Hypothetical; insight: policy is positioned as a lever for overcoming social barriers to deployment; mechanism: none stated
+    observation: The sentence presents the study's contribution and implications for policy and future research.
+END ITEM

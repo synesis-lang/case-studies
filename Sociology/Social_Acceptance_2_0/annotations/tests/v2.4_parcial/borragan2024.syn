@@ -1,0 +1,77 @@
+SOURCE @borragan2024
+    description: Systematic review of the intrinsic (user-dependent) and extrinsic (contextual) factors influencing residential and small SME adoption of distributed energy resources, to understand consumer decision-making.
+    epistemic_model: Unified Theory of Acceptance and Use of Technology; Theory of Planned Behaviour
+    method: Systematic review
+    technology: Electric vehicles; Photovoltaics; Heat pumps; Home batteries; Smart appliances
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Households; Small and medium-sized enterprises
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @borragan2024
+    text: This study systematically reviews the intrinsic (user-dependent) and extrinsic (contextual) factors influencing the residential and small SMEs adoption of distributed energy resources (DERs), named electric vehicles, photovoltaics, heat pumps, home batteries, and smart appliances.
+    zone: Aim
+    chain: intrinsic_behavioural_driver -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "intrinsic (user-dependent) and extrinsic (contextual) factors influencing the residential and small SMEs adoption"; reading: review aim examines whether and how factors influence adoption, no answer proposed in this sentence.
+    observation: Extrinsic factors are not coded as a separate concept in this bundle because no extrinsic concept is named in the sentence.
+END ITEM
+
+ITEM @borragan2024
+    text: Addressing the uneven uptake of DERs across households and their underperformance in meeting energy targets, the review emphasizes understanding consumer decision-making processes.
+    zone: Gap
+END ITEM
+
+ITEM @borragan2024
+    text: Prioritizing high-quality evidence from 47 reviews and 8 studies across academic databases, a combined Unified Theory of Acceptance and Use of Technology (UTAUT) and Theory of Planned Behaviour (TPB) framework is employed.
+    zone: Method
+END ITEM
+
+ITEM @borragan2024
+    text: Intrinsic psycho-behavioural drivers like norms, hedonic motivation, social influence, and technology awareness emerge as pivotal for DER adoption.
+    zone: Result
+    chain: intrinsic_behavioural_driver -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: social_norm, hedonic_motivation, social_influence, technology_awareness
+    note: evidence: "emerge as pivotal for DER adoption"; reading: review finds intrinsic drivers pivotal for adoption, read as positive influence; direction is implied by the text, not explicitly measured.
+END ITEM
+
+ITEM @borragan2024
+    text: While extrinsic factors like financial incentives, ownership models, and comfort consistently motivate uptake, certain DERs face barriers from technology attributes and costs.
+    zone: Result
+    chain: economic_incentive -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: joint with: ownership_models, comfort
+    note: evidence: "extrinsic factors like financial incentives, ownership models, and comfort consistently motivate uptake"; reading: motivating uptake read as positive influence on adoption.
+    chain: cost -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: certain DERs; joint with: technology_attributes
+    note: evidence: "certain DERs face barriers from technology attributes and costs"; reading: costs and technology attributes act as barriers for some DERs.
+END ITEM
+
+ITEM @borragan2024
+    text: Analogous adoption strategies are identified for technology pairs exhibiting similar intrinsic factors, like photovoltaics with electric vehicles or home batteries.
+    zone: Result
+END ITEM
+
+ITEM @borragan2024
+    text: The findings guide formulating targeted policies and interventions, particularly for DERs sharing intrinsic adoption factors.
+    zone: Conclusion
+END ITEM
+
+ITEM @borragan2024
+    text: Acknowledging these interdependent factors' roles, the study underscores developing equitable policies and regulations to promote DER adoption, ensure fair access, and foster societal acceptance for an effective energy transition.
+    zone: Conclusion
+    chain: policy -> ENABLES -> adoption
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "developing equitable policies and regulations to promote DER adoption"; reading: a recommendation proposing that equitable policy promotes adoption; not tested, so Hypothetical, facilitation rather than necessity.
+END ITEM

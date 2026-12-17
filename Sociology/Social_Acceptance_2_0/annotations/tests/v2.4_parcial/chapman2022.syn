@@ -1,0 +1,67 @@
+SOURCE @chapman2022
+    description: The study investigates the potential role of flying vehicles in progressing the energy transition, considering their ethical, legal and social issues (ELSI) alongside energy and environmental impacts.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Flying vehicles
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @chapman2022
+    text: An energy transition is in progress around the globe, notably led by an increase in the deployment of renewable energy and a shift toward less emissions-intense options, notably in the transportation sector.
+    zone: Background
+    chain: deployment -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "led by an increase in the deployment of renewable energy"; reading: renewable energy deployment is presented as leading the energy transition, an established background claim.
+END ITEM
+
+ITEM @chapman2022
+    text: This research investigates the potential role that new transportation options, namely flying vehicles, may play toward progressing the energy transition.
+    zone: Aim
+    chain: adoption -> INFLUENCES -> energy_transition
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the potential role that new transportation options, namely flying vehicles, may play"; reading: the study asks whether flying vehicles affect the energy transition, no answer proposed here.
+    observation: The node adoption stands for the introduction of flying vehicles as a transportation option.
+END ITEM
+
+ITEM @chapman2022
+    text: As flying vehicles are a relatively new technology yet to penetrate the market, it is also prudent to consider the ethical, legal, and social issues (ELSI) associated with their implementation, alongside the potential energy and environmental impacts.
+    zone: Aim
+END ITEM
+
+ITEM @chapman2022
+    text: Through a review of ELSI and energy and environmental literature, we identify research gaps and identify how flying vehicles may impact upon the energy transition over time.
+    zone: Method
+END ITEM
+
+ITEM @chapman2022
+    text: We find that flying vehicles could drive the energy transition and the hydrogen economy and that their widespread adoption could engender shared socio-environmental benefits.
+    zone: Result
+    chain: adoption -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "flying vehicles could drive the energy transition"; reading: finding from the review, hedged with 'could', kept as an affirmed finding of the study.
+    chain: adoption -> INFLUENCES -> hydrogen_economy
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "drive ... the hydrogen economy"; reading: flying vehicles are said to drive the hydrogen economy; hedged with 'could'.
+    chain: adoption -> INFLUENCES -> socio_environmental_benefits
+    status: Affirmed
+    sign: Positive
+    condition: condition: widespread adoption
+    note: evidence: "their widespread adoption could engender shared socio-environmental benefits"; reading: widespread adoption is claimed to generate benefits; hedged with 'could'.
+END ITEM
+
+ITEM @chapman2022
+    text: Our findings are relevant to transportation and environmental policymakers and identify critical considerations for the planned introduction of new, shared transportation options to the market, conducive to a sustainable energy transition.
+    zone: Conclusion
+END ITEM

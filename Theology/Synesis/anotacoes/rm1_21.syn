@@ -1,0 +1,81 @@
+SOURCE @rm1_21
+END SOURCE
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: seu néscio coração
+    trecho_gr: η ασυνετος αυτων καρδια
+    evidencia: néscio (ασυνετος) qualifica coração (καρδια) diretamente, em posição atributiva (η ασυνετος αυτων καρδια)
+    chain: asynetos -> QUALIFICA -> kardia
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: e seu néscio coração ficou entenebrecido
+    trecho_gr: εσκοτισθη η ασυνετος αυτων καρδια
+    evidencia: o coração néscio (η ασυνετος καρδια) ficou entenebrecido (εσκοτισθη); o entenebrecimento é a causa ou manifestação da falta de entendimento, ligados por και
+    chain: asynetos -> IMPEDIDO_POR -> skotizo
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: se esvaeceram em seus próprios discursos, e seu néscio coração ficou entenebrecido
+    trecho_gr: εματαιωθησαν εν τοις διαλογισμοις αυτων και εσκοτισθη η ασυνετος αυτων καρδια
+    evidencia: se esvaeceram em seus discursos (εματαιωθησαν εν τοις διαλογισμοις) e o coração néscio ficou entenebrecido (εσκοτισθη η ασυνετος καρδια) são ações paralelas coordenadas por και, descrevendo a condição resultante da recusa em glorificar a Deus
+    chain: asynetos -> ASSOCIA_SE_A -> mataioo
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: seu néscio coração
+    trecho_gr: η ασυνετος αυτων καρδια
+    evidencia: o coração (καρδια) é a sede do entendimento néscio (ασυνετος), em construção atributiva (η ασυνετος αυτων καρδια)
+    chain: asynetos -> RESIDE_EM -> kardia
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: não o glorificaram como a Deus [...] seu néscio coração
+    trecho_gr: ουχ ως θεον εδοξασαν [...] η ασυνετος αυτων καρδια
+    evidencia: conhecendo a Deus (γνοντες τον θεον), não o glorificaram (ουχ εδοξασαν); a recusa em glorificar se opõe ao entendimento que deveriam ter, e o coração néscio (ασυνετος) é a condição oposta à glorificação
+    chain: asynetos -> OPOE_SE_A -> doxazo
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+
+ITEM @rm1_21
+    verso: Rm 1.21
+    forma_gr: ασυνετος
+    lema: asynetos
+    termo_pt: néscio
+    polaridade: afirmada
+    trecho_pt: nem lhe deram graças [...] seu néscio coração
+    trecho_gr: η ευχαριστησαν [...] η ασυνετος αυτων καρδια
+    evidencia: nem lhe deram graças (η ευχαριστησαν); a ingratidão se opõe ao entendimento, e o coração néscio (ασυνετος) é a condição oposta à ação de graças
+    chain: asynetos -> OPOE_SE_A -> eucharisteo
+    nota: a Almeida traduz o adjetivo ασυνετος por 'néscio'
+END ITEM
+

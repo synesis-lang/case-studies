@@ -1,0 +1,50 @@
+SOURCE @en1161b24
+END SOURCE
+
+ITEM @en1161b24
+    bekker: 1161b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: children their parents only when time has elapsed and they have acquired understanding
+    trecho_gr: τὰ δὲ προελθόντος χρόνου τοὺς γονεῖς, σύνεσιν ἢ αἴσθησιν λαβόντα
+    evidencia: entendimento (σύνεσιν) é objeto do verbo adquirir (λαβόντα), cujo sujeito implícito são os filhos (τὰ), referidos aos pais (τοὺς γονεῖς) como objeto do amar
+    chain: synesis -> APREENDE -> goneus
+END ITEM
+
+ITEM @en1161b24
+    bekker: 1161b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: they have acquired understanding, or at least perception
+    trecho_gr: σύνεσιν ἢ αἴσθησιν λαβόντα
+    evidencia: entendimento (σύνεσιν) e percepção (αἴσθησιν) coordenados pela disjuntiva ἢ, como alternativas do que os filhos adquirem
+    chain: synesis -> ASSOCIA_SE_A -> aisthesis
+END ITEM
+
+ITEM @en1161b24
+    bekker: 1161b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: children their parents only when time has elapsed and they have acquired understanding
+    trecho_gr: τὰ δὲ προελθόντος χρόνου τοὺς γονεῖς, σύνεσιν ἢ αἴσθησιν λαβόντα
+    evidencia: o adquirir entendimento (σύνεσιν λαβόντα) é condição temporal para os filhos amarem (στέργουσιν) os pais, marcada por προελθόντος χρόνου
+    chain: synesis -> RESULTA_EM -> stergo
+END ITEM
+
+ITEM @en1161b24
+    bekker: 1161b26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: understanding
+    polaridade: afirmada
+    trecho_en: only when time has elapsed and they have acquired understanding
+    trecho_gr: προελθόντος χρόνου τοὺς γονεῖς, σύνεσιν ἢ αἴσθησιν λαβόντα
+    evidencia: o entendimento (σύνεσιν) é adquirido depois que o tempo (χρόνου) avançou, marcado pelo genitivo absoluto προελθόντος χρόνου
+    chain: synesis -> PROCEDE_DE -> chronos
+END ITEM

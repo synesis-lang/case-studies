@@ -1,0 +1,62 @@
+SOURCE @top102b10
+END SOURCE
+
+ITEM @top102b10
+    bekker: 102b11
+    forma_gr: συνήσειν
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: if he is to understand it, to know already what 'definition' and 'genus' and 'property' are
+    trecho_gr: εἰ μέλλει τις συνήσειν, προειδέναι τί ἐστιν ὅρος καὶ ἴδιον καὶ γένος
+    evidencia: entender (συνήσειν) exige saber de antemão (προειδέναι), marcado pela construção condicional-final εἰ μέλλει τις συνήσειν, προειδέναι: o saber prévio é condição para o entender
+    chain: syniemi -> PROCEDE_DE -> prooida
+END ITEM
+
+ITEM @top102b10
+    bekker: 102b11
+    forma_gr: συνήσειν
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: if he is to understand it, to know already what 'definition' and 'genus' and 'property' are
+    trecho_gr: εἰ μέλλει τις συνήσειν, προειδέναι τί ἐστιν ὅρος καὶ ἴδιον καὶ γένος
+    evidencia: entender (συνήσειν) tem por objeto saber o que é definição (ὅρος), na oração completiva τί ἐστιν ὅρος introduzida por προειδέναι
+    chain: syniemi -> APREENDE -> horos
+END ITEM
+
+ITEM @top102b10
+    bekker: 102b11
+    forma_gr: συνήσειν
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: if he is to understand it, to know already what 'definition' and 'genus' and 'property' are
+    trecho_gr: εἰ μέλλει τις συνήσειν, προειδέναι τί ἐστιν ὅρος καὶ ἴδιον καὶ γένος
+    evidencia: entender (συνήσειν) tem por objeto saber o que é próprio (ἴδιον), coordenado com ὅρος e γένος por καί na oração completiva τί ἐστιν
+    chain: syniemi -> APREENDE -> idios
+END ITEM
+
+ITEM @top102b10
+    bekker: 102b11
+    forma_gr: συνήσειν
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: if he is to understand it, to know already what 'definition' and 'genus' and 'property' are
+    trecho_gr: εἰ μέλλει τις συνήσειν, προειδέναι τί ἐστιν ὅρος καὶ ἴδιον καὶ γένος
+    evidencia: entender (συνήσειν) tem por objeto saber o que é gênero (γένος), coordenado com ὅρος e ἴδιον por καί na oração completiva τί ἐστιν
+    chain: syniemi -> APREENDE -> genos
+END ITEM
+
+ITEM @top102b10
+    bekker: 102b11
+    forma_gr: συνήσειν
+    lema: syniemi
+    termo_en: to understand
+    polaridade: afirmada
+    trecho_en: any one is bound, if he is to understand it, to know already what 'definition' and 'genus' and 'property' are
+    trecho_gr: ἀναγκαῖον, εἰ μέλλει τις συνήσειν, προειδέναι τί ἐστιν ὅρος καὶ ἴδιον καὶ γένος
+    evidencia: [implícito] o sujeito de entender (συνήσειν) é o pronome indefinido τις, que designa qualquer pessoa que adote a primeira definição
+    chain: anthropos -> EXERCE -> syniemi
+END ITEM

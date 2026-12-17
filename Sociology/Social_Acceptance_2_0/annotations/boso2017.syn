@@ -1,0 +1,27 @@
+SOURCE @boso2017
+    description: Case study of a stove replacement policy in Temuco, Chile, using the Multilevel perspective and Theory of Social Practices to describe lock-in mechanisms in sustainable energy transitions.
+    epistemic_model: Multilevel perspective; Theory of Social Practices
+    method: Case study; Interviews; Participant observation
+    technology: Residential heating stoves
+    location_type: Onshore
+    geographic_context: Temuco
+    stakeholders: Households; Policymakers
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @boso2017
+    text: The article uses two complementary theoretical approaches, the Multilevel perspective (MLP) and the Theory of Social Practices (TPS) to describe the existence of lock-in mechanisms for sustainable transition processes, both at institutional level and at the level of social practices through which heating is organized.
+    zone: Aim
+    chain: institutional_barrier -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: institutional level lock-in mechanisms
+    note: evidence: "lock-in mechanisms for sustainable transition processes"; reading: lock-in is read as a barrier limiting the transition, described at the institutional level; insight: institutional lock-in hinders pro-environmental energy transitions, alongside practice-level lock-in.
+    chain: heating_ecology -> CONSTRAINS -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: social practices through which heating is organized
+    note: evidence: "lock-in mechanisms ... at the level of social practices through which heating is organized"; reading: practice-level lock-in is a barrier to transition; insight: household heating practices can entrench existing systems and impede change.
+    observation: The concept heating_ecology is used as the closest existing concept for heating practices.
+END ITEM

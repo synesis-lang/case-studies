@@ -1,0 +1,32 @@
+SOURCE @johnson2015
+    description: The study identifies and characterizes salient stakeholders in tidal power development in Maine and documents their perceptions of developer engagement strategies.
+    epistemic_model: Stakeholder theory; Social sciences of energy
+    method: Interviews; Ethnography
+    technology: Tidal power
+    location_type: Offshore
+    geographic_context: Maine
+    stakeholders: Fishers; Residents; Experts; Developers; Policymakers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @johnson2015
+    text: Understanding who the stakeholders are and how they are engaged in the process is necessary for improving the responsible development of renewable energy technologies.
+    zone: Background
+    chain: stakeholder_perspective -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "is necessary for improving the responsible development"; reading: necessity wording gives ENABLES; insight: knowing and engaging stakeholders is framed as a prerequisite for responsible development.
+    observation: Stakeholder understanding and engagement are mapped to the closest existing concepts.
+END ITEM
+
+ITEM @johnson2015
+    text: Given the dynamic nature of stakeholder salience, our findings highlight the importance of engaging dominant stakeholders so that future conflict can be more easily avoided as new information develops.
+    zone: Conclusion
+    chain: community_engagement -> CONSTRAINS -> conflict
+    status: Hypothetical
+    sign: Not_applicable
+    condition: subgroup: dominant stakeholders
+    note: evidence: "engaging dominant stakeholders so that future conflict can be more easily avoided"; reading: forward-looking implication, so Hypothetical; insight: early engagement of powerful stakeholders is expected to reduce conflict as circumstances change.
+END ITEM

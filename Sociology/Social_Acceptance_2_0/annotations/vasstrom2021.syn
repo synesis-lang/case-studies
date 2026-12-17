@@ -1,0 +1,32 @@
+SOURCE @vasstrom2021
+    description: Analyses how Norwegian land-based wind power policies are constructed over time and which forces dominate and resist wind power policy development.
+    epistemic_model: Assemblage theory; Energy justice
+    method: Not specified
+    technology: Onshore wind
+    location_type: Onshore
+    geographic_context: Norway
+    stakeholders: Policymakers; Developers; Local authorities; Civil society organisations; Citizens
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @vasstrom2021
+    text: We find that wind power policies are primarily influenced by energy authorities, developers and interest organizations, furthering arguments of climate concerns, energy security and economic opportunity.
+    zone: Result
+    chain: agency -> INFLUENCES -> policy
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "wind power policies are primarily influenced by energy authorities, developers and interest organizations"; reading: stated finding of influence without direction; insight: policy construction is dominated by established institutional and industry actors, framing wind through security and economy.
+    observation: Concept agency stands for energy authorities, developers and interest organizations.
+END ITEM
+
+ITEM @vasstrom2021
+    text: The increase in conflicts and public debates has challenged national politicians to play a more active role in wind power policy making, which entails the reconsideration of wind power as an energy policy and critically judging what, for whom and how wind power should contribute to local, national and global energy transitions.
+    zone: Result
+    chain: conflict -> INFLUENCES -> policy
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "increase in conflicts and public debates has challenged national politicians to play a more active role"; reading: conflicts push politicians toward more active policy making; insight: local conflict drives national-level reconsideration of wind policy.
+END ITEM

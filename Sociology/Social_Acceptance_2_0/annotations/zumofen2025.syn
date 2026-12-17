@@ -1,0 +1,83 @@
+SOURCE @zumofen2025
+    description: The study examines how information framings and formats influence individual opinion formation and social acceptance of seasonal thermal energy storage technologies.
+    epistemic_model: Public opinion formation theory; Social acceptance research
+    method: Experiment; Survey; Independent sample t-tests; Kruskal-Wallis tests; Structural equation modeling
+    technology: Seasonal thermal energy storage
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @zumofen2025
+    text: However, obstacles to social acceptance, often linked to limited understanding and awareness, impede their integration.
+    zone: Gap
+    chain: social_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "obstacles to social acceptance ... impede their integration"; reading: barriers stated as hindering integration; insight: acceptance obstacles are framed as a bottleneck for new energy technologies.
+    chain: public_awareness -> RELATES-TO -> social_barrier
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "often linked to limited understanding and awareness"; reading: explicit association without direction; insight: limited awareness is associated with acceptance obstacles; the lack of awareness is noted.
+    observation: Integration is coded as deployment.
+END ITEM
+
+ITEM @zumofen2025
+    text: Combining theoretical insights from research on public opinion formation and social acceptance, this article constructs a model to explore how different information framings and formats influence individual opinion formation and the social acceptance of these technologies.
+    zone: Aim
+    chain: communication -> INFLUENCES -> social_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "how different information framings and formats influence ... social acceptance"; reading: research question without answer; insight: information presentation is treated as a lever of acceptance.
+END ITEM
+
+ITEM @zumofen2025
+    text: Based on independent sample t-tests, Kruskal-Wallis tests, and generalized structural equation models, the findings reveal that providing identical information in a video rather than as text increases general technology acceptance directly, as well as indirectly through reduced information complexity.
+    zone: Result
+    chain: communication -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: video format rather than text
+    note: evidence: "video rather than as text increases general technology acceptance directly"; reading: direct effect; insight: format alone raises acceptance of an unfamiliar technology.
+    chain: communication -> INFLUENCES -> message_complexity -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: setting: video format rather than text
+    note: evidence: "indirectly through reduced information complexity"; reading: mediation; insight: video lowers complexity, which raises acceptance; mechanism: reduced information complexity.
+END ITEM
+
+ITEM @zumofen2025
+    text: Emphasizing technological readiness also positively affects general technology acceptance.
+    zone: Result
+    chain: technological_maturity -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: framing emphasizing readiness
+    note: evidence: "Emphasizing technological readiness also positively affects general technology acceptance"; insight: readiness framing increases general acceptance.
+END ITEM
+
+ITEM @zumofen2025
+    text: However, these effects do not extend to more concrete market and community acceptance.
+    zone: Result
+    chain: communication -> INFLUENCES -> community_acceptance
+    status: Negated
+    sign: Positive
+    condition: setting: market and community acceptance
+    note: evidence: "these effects do not extend to more concrete market and community acceptance"; reading: explicit absence of effect; insight: information effects do not carry from general to concrete acceptance.
+    observation: Market acceptance has no existing concept; only community acceptance is coded.
+END ITEM
+
+ITEM @zumofen2025
+    text: The research highlights the significance of tailored and accessible information in facilitating information processing for unknown (energy) technologies in enhancing their social acceptance.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: tailored and accessible information; unknown technologies
+    note: evidence: "tailored and accessible information ... enhancing their social acceptance"; insight: accessible information eases processing of unfamiliar technologies, supporting acceptance.
+END ITEM

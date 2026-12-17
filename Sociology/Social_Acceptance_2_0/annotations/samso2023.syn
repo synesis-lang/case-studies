@@ -1,0 +1,31 @@
+SOURCE @samso2023
+    description: Literature review estimating the global gross, technical, economic and sustainable potentials and EROI of marine renewable energy sources to derive their net energy potential.
+    epistemic_model: Energy systems analysis; Net energy analysis
+    method: Literature review; Modelling
+    technology: Tidal energy; Ocean currents; Wave energy; Offshore wind; Salinity gradient energy; Ocean thermal energy
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @samso2023
+    text: Due to its high upfront costs and environmental impacts and low social acceptance, no additional tidal range capacity expansion is envisioned.
+    zone: Result
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: tidal range capacity expansion
+    note: evidence: "high upfront costs"; reading: cost listed as a reason why no expansion is envisioned, so a limiting relation; insight: economic burdens combine with social and environmental barriers to halt tidal range expansion.
+    chain: environmental_impact -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: tidal range capacity expansion
+    note: evidence: "environmental impacts"; reading: impacts cited as a reason against expansion; insight: environmental harm limits the prospects of tidal range capacity.
+    chain: social_acceptance -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: tidal range capacity expansion
+    note: evidence: "low social acceptance"; reading: lack of acceptance is noted as a deficit; coded as acceptance enabling deployment; insight: low acceptance helps stall tidal range expansion.
+END ITEM

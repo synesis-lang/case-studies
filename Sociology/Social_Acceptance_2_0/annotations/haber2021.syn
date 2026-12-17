@@ -1,0 +1,21 @@
+SOURCE @haber2021
+    description: The study examines public acceptance and awareness of advanced renewable energy technologies such as smart grids, energy storage and photovoltaic inverters, and public opinions about their manufacturers.
+    epistemic_model: Social acceptance of energy technologies; Computational social science
+    method: Survey; Natural language processing; Content analysis
+    technology: Smart grids; Energy storage; Photovoltaic inverters
+    location_type: Not_specified
+    geographic_context: Hungary
+    stakeholders: General public
+    scale: Meso
+END SOURCE
+
+ITEM @haber2021
+    text: There is an apparent need to study its public acceptance and the general public's knowledge about it, especially in the context of more advanced inventions, such as smart grids, energy storage, or photovoltaic inverters.
+    zone: Gap
+    chain: knowledge -> RELATES-TO -> public_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: setting: advanced technologies such as smart grids, energy storage, PV inverters
+    note: evidence: "need to study its public acceptance and the general public's knowledge about it"; reading: both concepts named as needing study, linked only by joint study need, weak association; insight: acceptance and knowledge of advanced technologies are treated as linked but unexplored.
+    observation: Pronoun 'its' refers to renewable energy.
+END ITEM

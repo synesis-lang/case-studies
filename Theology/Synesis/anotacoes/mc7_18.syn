@@ -1,0 +1,29 @@
+SOURCE @mc7_18
+END SOURCE
+
+ITEM @mc7_18
+    verso: Mc 7.18
+    forma_gr: ασυνετοι
+    lema: asynetos
+    termo_pt: sem entendimento
+    polaridade: afirmada
+    trecho_pt: vós outros estais sem entendimento
+    trecho_gr: υμεις ασυνετοι εστε
+    evidencia: [implícito] vós outros (υμεις), sujeito de estais (εστε) sem entendimento (ασυνετοι), são os discípulos (οι μαθηται, Mc 7.17)
+    chain: mathetes -> EXERCE -> asynetos
+    nota: A pergunta retórica de Jesus pressupõe que os discípulos estão, de fato, sem entendimento.
+END ITEM
+
+ITEM @mc7_18
+    verso: Mc 7.18
+    forma_gr: ασυνετοι
+    lema: asynetos
+    termo_pt: sem entendimento
+    polaridade: afirmada
+    trecho_pt: sem entendimento? Não entendeis
+    trecho_gr: ασυνετοι εστε ου νοειτε
+    evidencia: sem entendimento (ασυνετοι) e não entendeis (ου νοειτε) estão em paralelismo explicativo, reforçado pela conjunção και (também) e pela repetição da ideia de falta de compreensão.
+    chain: asynetos -> ASSOCIA_SE_A -> noeo
+    nota: A pergunta retórica de Jesus pressupõe que os discípulos estão, de fato, sem entendimento.
+END ITEM
+

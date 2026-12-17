@@ -1,0 +1,27 @@
+SOURCE @bai2023
+    description: Provides a holistic view of energy security in Southeast Asia and identifies the critical factors affecting sustainable energy transition in the region.
+    epistemic_model: Energy security studies; Multi-criteria decision analysis
+    method: PESTEL analysis; Fuzzy multi-criteria decision making
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Southeast Asia
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @bai2023
+    text: (3) Important factors influencing sustainable energy transition in Southeast Asia include political instability, backward economy, uncertain social acceptance, insufficient energy infrastructure, restrictions of geographical conditions, and limited government efforts.
+    zone: Result
+    chain: social_acceptance -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "uncertain social acceptance"; reading: listed as an important factor influencing the transition, direction unspecified; insight: uncertain social acceptance is identified as one of several critical factors shaping the regional energy transition.
+    chain: government_support -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "limited government efforts"; reading: listed as an important factor influencing the transition, direction unspecified; insight: weak government effort is one of the factors shaping the transition.
+    observation: The sentence lists several factors; only those matching existing concepts are coded.
+END ITEM

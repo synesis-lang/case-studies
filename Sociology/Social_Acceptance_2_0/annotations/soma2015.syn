@@ -1,0 +1,36 @@
+SOURCE @soma2015
+    description: The article addresses social acceptance in marine governance, articulating it as a goal in marine policy implementation in European waters and illustrating its implications for offshore wind.
+    epistemic_model: Marine governance; Social acceptance of renewable energy
+    method: Case study
+    technology: Offshore wind; Wave energy; Tidal energy
+    location_type: Offshore
+    geographic_context: Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @soma2015
+    text: Public support and opposition are critical to any future developments of marine areas, and are often neglected aspects.
+    zone: Background
+    chain: public_support -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: marine areas
+    note: evidence: "Public support and opposition are critical to any future developments of marine areas"; reading: critical wording treated as a prerequisite; insight: public support is a neglected prerequisite for marine development.
+END ITEM
+
+ITEM @soma2015
+    text: People are protesting against offshore wind, and doing so very effectively, preventing and delaying the development of projects.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "People are protesting against offshore wind"; reading: active resistance by an actor group; insight: protest is effective in blocking and delaying offshore wind projects.
+    chain: public_support -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "preventing and delaying the development of projects"; reading: opposition obstructs projects; insight: absence of public support prevents or delays development.
+END ITEM

@@ -1,0 +1,48 @@
+SOURCE @khatiwada2022
+    description: The study investigates techno-economic aspects, barriers and constraints in EU policies and frameworks affecting natural gas decarbonization through renewable hydrogen injection.
+    epistemic_model: Techno-economic analysis; Energy policy analysis
+    method: Techno-economic analysis; SWOT analysis; PEST analysis; Case study; Sensitivity analysis
+    technology: Green hydrogen; Blue hydrogen; Grey hydrogen
+    location_type: Not_specified
+    geographic_context: European Union; Portugal
+    stakeholders: Not specified
+    scale: Macro
+    period: 2020; 2030; 2050
+END SOURCE
+
+ITEM @khatiwada2022
+    text: A sensitivity analysis shows that investments costs, electricity price, the efficiency of electrolyzers, and carbon tax (for SMR) could play a key role in reducing LCOH, thereby making the economic competitiveness of hydrogen production.
+    zone: Result
+    chain: installation_cost -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "investments costs ... could play a key role in reducing LCOH"; reading: sensitivity analysis finding, hedged with could; insight: investment cost is a lever on hydrogen production cost and hence competitiveness.
+    chain: energy_efficiency -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: electrolyzer efficiency
+    note: evidence: "the efficiency of electrolyzers ... key role in reducing LCOH"; reading: higher efficiency lowers cost; insight: technical performance underpins economic competitiveness.
+    observation: LCOH is mapped to energy_cost.
+END ITEM
+
+ITEM @khatiwada2022
+    text: The key barriers are costs, amendments in rules/regulations, institutions and market creation, public perception, provisions of incentives, and constraints in creating market demand.
+    zone: Result
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "The key barriers are costs"; reading: costs named as barrier to hydrogen deployment; insight: economic barriers sit alongside regulatory, institutional and social ones.
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "institutions and market creation"; reading: institutional barrier listed; insight: institutional readiness matters for deployment.
+    chain: risk_perception -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public perception"; reading: public perception listed as barrier; insight: social perception is among key barriers to hydrogen deployment.
+    observation: Deployment is the implied outcome of barriers to hydrogen and gas decarbonization.
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @sovacool2023
+    description: Review of the sociotechnical dynamics of carbon removal options and net-zero energy technologies, covering modeling, social acceptance, innovation and scaling, and policy and governance.
+    epistemic_model: Sociotechnical systems approach; Energy justice
+    method: Literature review
+    technology: Afforestation and reforestation; Soil carbon sequestration; Marine biomass and blue carbon; Direct air capture with carbon storage; Bioenergy with carbon capture and storage; Enhanced weathering; Biochar
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @sovacool2023
+    text: How, where, and when to use these options effectively are, how-ever, polemic, and research examining the social or justice dimen-sions of deployment-actual or prospective-remains uncommon.
+    zone: Gap
+    chain: energy_justice -> INFLUENCES -> deployment
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "research examining the social or justice dimen-sions of deployment ... remains uncommon"; reading: the gap concerns scarce research on how justice and social dimensions relate to deployment, so the evidence is unresolved; insight: social and justice dimensions of carbon removal deployment are under-researched, leaving their effects unresolved.
+    observation: Zone is Gap because the sentence points to a lack of research on the social dimensions of deployment.
+END ITEM

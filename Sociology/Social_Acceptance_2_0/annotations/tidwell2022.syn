@@ -1,0 +1,42 @@
+SOURCE @tidwell2022
+    description: Examines how engineering students learning about renewable energy systems perceive the kinds of people in the United States who would or would not adopt alternative energy.
+    epistemic_model: Engineering studies; Dialectology
+    method: Not specified
+    technology: Renewable energy systems
+    location_type: Not_specified
+    geographic_context: United States
+    stakeholders: Students
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @tidwell2022
+    text: These value systems and how they shape the perception of who and where alternative energy belongs will shape who does or does not have the opportunity to participate in these alternative visions of energy.
+    zone: Background
+    chain: perception -> INFLUENCES -> participation
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "will shape who does or does not have the opportunity to participate"; reading: predictive claim about value-shaped perceptions affecting participation, so Hypothetical; insight: perceptions of who and where alternative energy belongs can determine who gets to participate.
+END ITEM
+
+ITEM @tidwell2022
+    text: Rather than see adoption/non-adoption as a purely ``technical'' matter, students brought their own perceptions of regional, social, and political differences to characterize the potential acceptability of each technology.
+    zone: Result
+    chain: perception -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: engineering students
+    note: evidence: "students brought their own perceptions of regional, social, and political differences to characterize the potential acceptability"; reading: finding that perceptions shape judged acceptability rather than technical factors alone; insight: acceptability is framed through social and regional stereotypes, not only technical considerations.
+END ITEM
+
+ITEM @tidwell2022
+    text: These insights elucidate the importance of `engineers' value systems as they continue to play a significant role in shaping the development of alternative energy technologies and markets.
+    zone: Conclusion
+    chain: perception -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: engineers
+    note: evidence: "play a significant role in shaping the development of alternative energy technologies and markets"; reading: engineers' value systems (coded as perception) shape development; insight: engineers' values act as a hidden influence on how alternative energy develops.
+    observation: Value systems are coded as perception, and development of technologies and markets as deployment.
+END ITEM

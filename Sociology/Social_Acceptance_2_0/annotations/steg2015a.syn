@@ -1,0 +1,42 @@
+SOURCE @steg2015a
+    description: The paper proposes a general psychological framework to understand and encourage sustainable household energy behaviors and the acceptability of energy policies, and sets out a research agenda.
+    epistemic_model: Environmental psychology; Behavioural science
+    method: Literature review
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Households
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @steg2015a
+    text: We discuss three main factors that influence sustainable energy behaviors: knowledge, motivations, and contextual factors.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> behavioural_change
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "three main factors that influence sustainable energy behaviors"; reading: knowledge named as an influencing factor, no direction given; insight: sustainable energy behaviour rests partly on what people know.; mechanism: not stated
+    chain: intrinsic_driver -> INFLUENCES -> behavioural_change
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "motivations"; reading: motivations are listed as an influencing factor, direction unspecified; insight: motivation is a distinct driver alongside knowledge and context.; mechanism: not stated
+    observation: Concept intrinsic_driver stands for motivations; contextual factors are not coded separately because they are not specified.
+END ITEM
+
+ITEM @steg2015a
+    text: Interventions can be aimed at changing the actual costs and benefits of behavior, or at changing people's perceptions and evaluations of different costs and benefits of behavioral options.
+    zone: Background
+    chain: cost -> INFLUENCES -> behavioural_change
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: interventions changing actual costs and benefits
+    note: evidence: "changing the actual costs and benefits of behavior"; reading: interventions are described as possible routes to change; insight: interventions may work by altering real costs and benefits.; mechanism: not stated
+    chain: perception -> INFLUENCES -> behavioural_change
+    status: Hypothetical
+    sign: Unspecified
+    condition: setting: interventions changing perceptions and evaluations of costs and benefits
+    note: evidence: "changing people's perceptions and evaluations"; reading: an alternative intervention route, framed as possible; insight: behaviour may be shifted through perceived rather than actual costs and benefits.; mechanism: not stated
+END ITEM

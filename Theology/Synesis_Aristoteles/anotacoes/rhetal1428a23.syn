@@ -1,0 +1,50 @@
+SOURCE @rhetal1428a23
+END SOURCE
+
+ITEM @rhetal1428a23
+    bekker: 1428a23
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: We must understand the nature of each of these kinds of proof
+    trecho_gr: δεῖ δὲ τούτων ἑκάστην αὐτήν τε συνιέναι, ποία τίς ἐστι
+    evidencia: [implícito] entender (συνιέναι) tem como objeto cada uma das provas (τούτων ἑκάστην), retomadas do período anterior como πίστεις; o genitivo τούτων e o acusativo ἑκάστην marcam o domínio do entender.
+    chain: syniemi -> APREENDE -> pistis
+END ITEM
+
+ITEM @rhetal1428a23
+    bekker: 1428a23
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: We must understand the nature of each of these kinds of proof, and whence we are to derive material for them
+    trecho_gr: δεῖ δὲ τούτων ἑκάστην αὐτήν τε συνιέναι, ποία τίς ἐστι, καὶ πόθεν τῶν εἰς αὐτὴν λόγων εὐπορήσομεν
+    evidencia: entender (συνιέναι) coordena-se por καί com a pergunta sobre de onde obter material (πόθεν τῶν εἰς αὐτὴν λόγων εὐπορήσομεν); a interrogativa indireta é o segundo objeto do entender.
+    chain: syniemi -> APREENDE -> euporeo
+END ITEM
+
+ITEM @rhetal1428a23
+    bekker: 1428a23
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: We must understand the nature of each of these kinds of proof, and whence we are to derive material for them, and how they differ from one another
+    trecho_gr: δεῖ δὲ τούτων ἑκάστην αὐτήν τε συνιέναι, ποία τίς ἐστι, καὶ πόθεν τῶν εἰς αὐτὴν λόγων εὐπορήσομεν, καὶ τί ἀλλήλων διαφέρουσιν
+    evidencia: entender (συνιέναι) coordena-se por καί com a pergunta sobre em que as provas diferem umas das outras (τί ἀλλήλων διαφέρουσιν); a interrogativa indireta é o terceiro objeto do entender.
+    chain: syniemi -> APREENDE -> diaphero
+END ITEM
+
+ITEM @rhetal1428a23
+    bekker: 1428a23
+    forma_gr: συνιέναι
+    lema: syniemi
+    termo_en: understand
+    polaridade: afirmada
+    trecho_en: We must understand the nature of each of these kinds of proof
+    trecho_gr: δεῖ δὲ τούτων ἑκάστην αὐτήν τε συνιέναι, ποία τίς ἐστι
+    evidencia: [implícito] o sujeito de συνιέναι é o orador, referente do destinatário do tratado, marcado pela construção impessoal δεῖ com infinitivo; o orador é quem deve entender.
+    chain: rhetor -> EXERCE -> syniemi
+END ITEM

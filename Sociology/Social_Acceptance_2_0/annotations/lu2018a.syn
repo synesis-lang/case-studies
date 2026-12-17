@@ -1,0 +1,43 @@
+SOURCE @lu2018a
+    description: The paper develops a PEST-based analytical framework to identify the optimal level of prefabrication adoption in construction, substantiated with Hong Kong as a case.
+    epistemic_model: PEST analysis; Construction management
+    method: Case study; Analytical framework development
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Hong Kong
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @lu2018a
+    text: This framework contains thirteen PEST factors affecting the prefabrication adoption, including policy, supply, labor, social attitude, user acceptance, and so on.
+    zone: Result
+    chain: policy -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "PEST factors affecting the prefabrication adoption, including policy"; reading: factor affects adoption, direction unstated; insight: adoption of prefabrication depends on a bundle of political, economic, social and technological factors.
+    chain: attitude -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "social attitude"; reading: listed as a factor affecting adoption; insight: social attitude is among the determinants of adoption.
+    chain: acceptance -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "user acceptance"; reading: listed as a factor affecting adoption; insight: user acceptance is treated as one determinant of the adoption level.
+    observation: Prefabrication adoption is the outcome; the study is on construction rather than an energy technology.
+END ITEM
+
+ITEM @lu2018a
+    text: These factors in combination will determine the optimal prefabrication adoption level from 0 to 4, which was defined by Gibb 2001 to represent the range from entire cast-in-situ construction to complete prefabricated building, respectively.
+    zone: Result
+    chain: multi-faceted_dynamics -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: joint with: PEST factors acting in combination
+    note: evidence: "These factors in combination will determine the optimal prefabrication adoption level"; reading: combined factors determine the optimal level; insight: the optimal adoption level emerges from combined PEST conditions, not from any single factor.
+    observation: Concept multi-faceted_dynamics stands for the combined PEST factors.
+END ITEM

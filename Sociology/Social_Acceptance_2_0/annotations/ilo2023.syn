@@ -1,0 +1,43 @@
+SOURCE @ilo2023
+    description: The study examines energy communities in their entirety, covering actor roles, organisation, regulation, technical solutions, markets and business cases, to support their integration in the EU energy system.
+    epistemic_model: Socio-technical transitions; Energy systems engineering
+    method: Waterfall methodology
+    technology: Energy communities
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @ilo2023
+    text: The results show that energy communities can be viable by becoming reliable players so DSOs can better integrate the acquired flexibility and other services into their processes without compromising power supply.
+    zone: Result
+    chain: viability -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "energy communities can be viable by becoming reliable players"; reading: placeholder, see below; insight: viability depends on communities acting as reliable players for DSOs.
+END ITEM
+
+ITEM @ilo2023
+    text: Their technical integration requires a coordinated operation and control of the entire power grid, including transmission and distribution, and the end-users, as proposed by the LINK holistic solution.
+    zone: Result
+    chain: coordination -> ENABLES -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires a coordinated operation and control of the entire power grid"; reading: requirement wording gives ENABLES with coordination as prerequisite; insight: integrating energy communities depends on system-wide coordination, not isolated community action.
+    observation: Deployment stands for the technical integration of energy communities.
+END ITEM
+
+ITEM @ilo2023
+    text: The suggested fractal-based market structure, with the national, regional and local markets harmonised with the grid, facilitates the direct participation of small customers and distributed resources to the energy market.
+    zone: Result
+    chain: regulatory_framework -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: setting: fractal-based market structure
+    note: evidence: "facilitates the direct participation of small customers"; reading: facilitation is a positive effect, so INFLUENCES; insight: market design determines whether small customers can take part directly.
+    observation: Market structure is mapped to regulatory_framework, the closest existing concept.
+END ITEM

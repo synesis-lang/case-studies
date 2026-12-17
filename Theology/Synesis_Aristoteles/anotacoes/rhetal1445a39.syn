@@ -1,0 +1,28 @@
+SOURCE @rhetal1445a39
+END SOURCE
+
+ITEM @rhetal1445a39
+    bekker: 1445b4
+    forma_gr: συνέντες
+    lema: syniemi
+    termo_en: making them realize
+    polaridade: afirmada
+    trecho_en: the object of making them realize what they are doing and not do it again
+    trecho_gr: ὅπως συνέντες, ἃ πράττουσι, μηκέτι ταῦτα ποιήσωσιν
+    evidencia: entender (συνέντες) é a condição para que eles não façam mais essas coisas (μηκέτι ταῦτα ποιήσωσιν), ligados pela conjunção final ὅπως
+    chain: syniemi -> RESULTA_EM -> poieo
+    nota: a tradução verte συνέντες por 'making them realize', uma perífrase
+END ITEM
+
+ITEM @rhetal1445a39
+    bekker: 1445b4
+    forma_gr: συνέντες
+    lema: syniemi
+    termo_en: making them realize
+    polaridade: afirmada
+    trecho_en: making them realize what they are doing
+    trecho_gr: συνέντες, ἃ πράττουσι
+    evidencia: o que eles fazem (ἃ πράττουσι) é o objeto direto de entender (συνέντες)
+    chain: syniemi -> APREENDE -> prasso
+    nota: a tradução verte συνέντες por 'making them realize', uma perífrase
+END ITEM

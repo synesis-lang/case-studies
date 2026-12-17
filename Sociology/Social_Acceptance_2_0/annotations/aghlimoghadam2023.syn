@@ -1,0 +1,42 @@
+SOURCE @aghlimoghadam2023
+    description: The study examines the supply side of market acceptance of solar PV in Iran by investigating the drivers, practical barriers and roles of solar businesses.
+    epistemic_model: Socio-technical transitions; Strategic niche management
+    method: Interviews; Grounded Theory
+    technology: Solar PV
+    location_type: Not_specified
+    geographic_context: Iran
+    stakeholders: Solar businesspeople
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aghlimoghadam2023
+    text: My main research questions are: (i) which factors drive solar businesses to establish and do business in the solar PV field despite the fossil-based economy and energy policies in Iran?
+    zone: Aim
+    chain: fossil_based_economy -> CONSTRAINS -> solar_business
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "despite the fossil-based economy and energy policies in Iran"; reading: the fossil-based economy is framed as an obstacle to solar business establishment; insight: solar businesses emerge despite unfavourable fossil-based structural conditions, so drivers must be sought elsewhere.
+END ITEM
+
+ITEM @aghlimoghadam2023
+    text: Taking an inductive approach (Grounded Theory) toward the data, my results lead to significant insights: the dominance of intrinsic behavioural drivers over the major extrinsic barriers among Iranian solar businesspeople, moreover to their key roles in educating people and driving the innovative deployment of solar PV.
+    zone: Result
+    chain: intrinsic_driver -> ENABLES -> solar_business
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "dominance of intrinsic behavioural drivers over the major extrinsic barriers"; reading: intrinsic drivers outweigh barriers in sustaining solar businesses; insight: intrinsic motivation outweighs extrinsic barriers in sustaining supply-side solar actors.
+    chain: solar_business -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "key roles in educating people and driving the innovative deployment of solar PV"; reading: businesses drive deployment; insight: supply-side niche actors actively advance solar PV deployment.
+    chain: solar_business -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "educating people"; reading: businesses educate people, so they raise awareness; insight: solar businesses act as educators, building demand-side understanding.
+    observation: Public_Awareness is inferred from 'educating people'.
+END ITEM

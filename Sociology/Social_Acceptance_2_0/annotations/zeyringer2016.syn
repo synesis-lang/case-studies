@@ -1,0 +1,32 @@
+SOURCE @zeyringer2016
+    description: The study asks what role ocean (tidal) and wind energy play in a cost-effective, technically feasible long-term low-carbon UK energy system.
+    epistemic_model: Energy systems analysis; Energy economics
+    method: Modelling
+    technology: Tidal energy; Wind energy
+    location_type: Not_specified
+    geographic_context: United Kingdom
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @zeyringer2016
+    text: The costs of wind energy are cost-competitive but there are issues with intermittency and public acceptance of onshore wind.
+    zone: Background
+    chain: public_acceptance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: onshore wind
+    note: evidence: "issues with intermittency and public acceptance of onshore wind"; reading: public acceptance is presented as an issue for onshore wind, read as a limit on deployment; insight: even cost-competitive wind faces social acceptance constraints that limit its role.
+    observation: Deployment is implied as the affected outcome; the sentence names acceptance as an issue without naming deployment.
+END ITEM
+
+ITEM @zeyringer2016
+    text: We find that while tidal energy reduces the need for investment into flexible generation, it does so less than the spatial diversification of already existing renewable energy sources.
+    zone: Result
+    chain: energy_storage -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "tidal energy reduces the need for investment into flexible generation"; reading: tidal energy lowers the need for flexible generation investment; insight: tidal contributes to system flexibility, but less than spatial diversification of existing renewables.
+END ITEM

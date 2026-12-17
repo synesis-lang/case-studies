@@ -1,0 +1,43 @@
+SOURCE @knayer2022
+    description: Literature review of smart meter technology to determine its current status in companies and which factors influence its acceptance and use.
+    epistemic_model: Technology acceptance research; Energy transition studies
+    method: Literature review; SWOT analysis
+    technology: Smart meter technology
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: Households
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @knayer2022
+    text: Digitization of the energy industry is the key to a successful energy transition.
+    zone: Background
+    chain: technological_advancement -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Digitization of the energy industry is the key to a successful energy transition"; reading: key wording implies a prerequisite, so ENABLES; insight: digitization is framed as a precondition for the energy transition, which motivates smart meter acceptance.
+    observation: Digitization is mapped to the existing concept technological_advancement.
+END ITEM
+
+ITEM @knayer2022
+    text: The objective of this paper is therefore to determine the current status of this technology in companies and to pursue the research question of which factors influence acceptance and use.
+    zone: Aim
+    chain: personal_and_social_factors -> INFLUENCES -> technology_acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "which factors influence acceptance and use"; reading: research question without a proposed answer, so Investigated; insight: acceptance of smart meters is treated as shaped by factors that remain to be identified.
+    observation: Factors are unnamed in the excerpt; personal_and_social_factors is used as the closest existing placeholder concept.
+END ITEM
+
+ITEM @knayer2022
+    text: Further research should investigate company acceptance criteria, as this can increase implementation and make better predictions about the technology.
+    zone: Gap
+    chain: social_criteria -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Positive
+    condition: population: companies
+    note: evidence: "company acceptance criteria, as this can increase implementation"; reading: prescriptive recommendation, so Hypothetical; insight: understanding company acceptance criteria is expected to raise implementation, and none are studied yet.
+END ITEM

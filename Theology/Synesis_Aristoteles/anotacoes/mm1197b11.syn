@@ -1,0 +1,170 @@
+SOURCE @mm1197b11
+END SOURCE
+
+ITEM @mm1197b11
+    bekker: 1197b11
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: The sphere of intelligence is the same as that of wisdom
+    trecho_gr: ἔστιν δ' ἡ σύνεσις ἐν οἷσπερ καὶ ἡ φρόνησις
+    evidencia: A esfera da inteligência (σύνεσις) é a mesma da sabedoria (φρόνησις), marcada por ἐν οἷσπερ καὶ, indicando identidade de domínio.
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b11
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: and with what is it concerned? The sphere of intelligence is the same as that of wisdom [...] having to do with matters of action
+    trecho_gr: ἔστιν δ' ἡ σύνεσις ἐν οἷσπερ καὶ ἡ φρόνησις [...] περὶ τὰ πρακτά
+    evidencia: A inteligência (σύνεσις) tem como domínio as coisas práticas (περὶ τὰ πρακτά), marcado pela preposição περὶ com acusativo.
+    chain: synesis -> APREENDE -> praktos
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b12
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: The sphere of intelligence is the same as that of wisdom
+    trecho_gr: ἔστιν δ' ἡ σύνεσις ἐν οἷσπερ καὶ ἡ φρόνησις
+    evidencia: A inteligência (σύνεσις) está nas mesmas coisas que a sabedoria (φρόνησις), marcada por ἐν οἷσπερ καὶ, indicando identidade de domínio.
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b12
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: intelligence
+    polaridade: afirmada
+    trecho_en: and with what is it concerned? The sphere of intelligence is the same as that of wisdom [...] having to do with matters of action
+    trecho_gr: ἔστιν δ' ἡ σύνεσις ἐν οἷσπερ καὶ ἡ φρόνησις [...] περὶ τὰ πρακτά
+    evidencia: A inteligência (σύνεσις) tem como domínio as coisas práticas (περὶ τὰ πρακτά), marcado pela preposição περὶ com acusativo.
+    chain: synesis -> APREENDE -> praktos
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b13
+    forma_gr: συνετός
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: afirmada
+    trecho_en: the intelligent man is doubtless so called from his capacity for deliberation
+    trecho_gr: ὁ γὰρ συνετός που λέγεται τῷ δυνατὸς βουλεύεσθαι <εἶναι>
+    evidencia: O homem inteligente (συνετός) é assim chamado por sua capacidade de deliberar (τῷ δυνατὸς βουλεύεσθαι), marcado pelo dativo τῷ com infinitivo, indicando origem ou condição prévia.
+    chain: synetos -> PROCEDE_DE -> bouleuo
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b13
+    forma_gr: συνετός
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: afirmada
+    trecho_en: For the intelligent man is doubtless so called from his capacity for deliberation [...] in that he judges and sees a thing rightly
+    trecho_gr: ὁ γὰρ συνετός που λέγεται τῷ δυνατὸς βουλεύεσθαι <εἶναι> καὶ ἐν τῷ ὀρθῶς τι κρῖναι καὶ ἰδεῖν [...] ἐν τῷ ὀρθῶς τι κρῖναι καὶ ἰδεῖν
+    evidencia: O homem inteligente (συνετός) julga (κρῖναι) e vê (ἰδεῖν) corretamente, coordenados por καὶ, indicando ações associadas.
+    chain: synetos -> ASSOCIA_SE_A -> krino
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b13
+    forma_gr: συνετός
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: afirmada
+    trecho_en: For the intelligent man is doubtless so called from his capacity for deliberation [...] in that he judges and sees a thing rightly
+    trecho_gr: ὁ γὰρ συνετός που λέγεται τῷ δυνατὸς βουλεύεσθαι <εἶναι> καὶ ἐν τῷ ὀρθῶς τι κρῖναι καὶ ἰδεῖν [...] ἐν τῷ ὀρθῶς τι κρῖναι καὶ ἰδεῖν
+    evidencia: O homem inteligente (συνετός) julga (κρῖναι) e vê (ἰδεῖν) corretamente, coordenados por καὶ, indicando ações associadas.
+    chain: synetos -> ASSOCIA_SE_A -> horao
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Intelligence
+    polaridade: afirmada
+    trecho_en: Intelligence, then, and the intelligent man are a part of wisdom and the wise man
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου
+    evidencia: A inteligência (σύνεσις) é parte da sabedoria (φρόνησις), marcada por μέρος τι φρονήσεως, genitivo de parte, indicando associação por inclusão.
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Intelligence
+    polaridade: afirmada
+    trecho_en: Intelligence, then, and the intelligent man are a part of wisdom and the wise man
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου
+    evidencia: A inteligência (σύνεσις) é parte do homem sábio (τοῦ φρονίμου), marcada por μέρος τι φρονήσεως καὶ τοῦ φρονίμου, genitivo de parte, indicando associação por inclusão.
+    chain: synesis -> ASSOCIA_SE_A -> phronimos
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: afirmada
+    trecho_en: Intelligence, then, and the intelligent man are a part of wisdom and the wise man
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου
+    evidencia: O homem inteligente (συνετός) é parte da sabedoria (φρόνησις), marcada por μέρος τι φρονήσεως, genitivo de parte, indicando associação por inclusão.
+    chain: synetos -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: afirmada
+    trecho_en: Intelligence, then, and the intelligent man are a part of wisdom and the wise man
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου
+    evidencia: O homem inteligente (συνετός) é parte do homem sábio (τοῦ φρονίμου), marcada por μέρος τι φρονήσεως καὶ τοῦ φρονίμου, genitivo de parte, indicando associação por inclusão.
+    chain: synetos -> ASSOCIA_SE_A -> phronimos
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Intelligence
+    polaridade: negada
+    trecho_en: Intelligence [...] cannot be found apart from these
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου [...] καὶ οὐκ ἄνευ τούτων
+    evidencia: A inteligência (σύνεσις) não existe sem a sabedoria (οὐκ ἄνευ τούτων), marcada pela negação οὐκ com a preposição ἄνευ, indicando que a ausência da sabedoria impede a inteligência.
+    chain: synesis -> IMPEDIDO_POR -> phronesis
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b15
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: the intelligent man
+    polaridade: negada
+    trecho_en: and the intelligent man are a part of wisdom and the wise man [...] cannot be found apart from these
+    trecho_gr: ἔστιν οὖν ἡ σύνεσις καὶ ὁ συνετὸς μέρος τι φρονήσεως καὶ τοῦ φρονίμου [...] καὶ οὐκ ἄνευ τούτων
+    evidencia: O homem inteligente (συνετός) não existe sem o homem sábio (οὐκ ἄνευ τούτων), marcada pela negação οὐκ com a preposição ἄνευ, indicando que a ausência do sábio impede o inteligente.
+    chain: synetos -> IMPEDIDO_POR -> phronimos
+END ITEM
+
+ITEM @mm1197b11
+    bekker: 1197b17
+    forma_gr: συνετὸν
+    lema: synetos
+    termo_en: the intelligent
+    polaridade: negada
+    trecho_en: for you cannot separate the intelligent from the wise man
+    trecho_gr: οὐ γὰρ ἂν χωρίσαις τὸν συνετὸν τοῦ φρονίμου
+    evidencia: O homem inteligente (συνετός) não pode ser separado do homem sábio (τοῦ φρονίμου), marcada pela negação οὐ γὰρ ἂν χωρίσαις, indicando oposição à separação entre os dois.
+    chain: synetos -> OPOE_SE_A -> phronimos
+END ITEM

@@ -1,0 +1,57 @@
+SOURCE @agyekum2024
+    description: Review of the marine renewable energy industry using traditional and bibliometric approaches, assessing opportunities and challenges beyond technology through PESTEL analysis.
+    epistemic_model: PESTEL analysis; Energy policy
+    method: Literature review; Bibliometric analysis; PESTEL analysis
+    technology: Marine renewable energy; Tidal power
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Macro
+    period: 2013-2023
+END SOURCE
+
+ITEM @agyekum2024
+    text: Marine renewable energy is regarded as a nascent renewable energy resource that is less utilized due to a number of challenges in the sector.
+    zone: Background
+    chain: sector_challenge -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "less utilized due to a number of challenges"; reading: challenges limit utilisation, stated as established context; insight: marine energy's low uptake is attributed to sector challenges rather than resource scarcity.
+    observation: Challenges are unspecified here; they are detailed in later sentences.
+END ITEM
+
+ITEM @agyekum2024
+    text: The challenges in the sector include the lack of commonality in device designs, high initial capital costs, lack of appropriate legal and regulatory frameworks, lack of funding, fragmentations in regulatory institutions, bad macro -economic indicators in some countries, environmental challenges, the survivability of the various technologies in the harsh oceanic environment, and strong competition from other renewable energy sources.
+    zone: Result
+    chain: cost -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "high initial capital costs"; reading: cost is listed as a challenge, so it limits deployment; insight: high upfront capital is a core barrier for marine energy.
+    chain: regulatory_framework -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of appropriate legal and regulatory frameworks"; reading: absence of a suitable framework limits deployment; insight: weak regulation hinders sector development.
+    chain: funding -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of funding"; reading: the funding deficit is coded under Funding; insight: insufficient funding limits sector growth.
+END ITEM
+
+ITEM @agyekum2024
+    text: Recommendations such as strong cooperation between the government and private sector, increased public education, collaboration with existing players in the marine sector, and increased research and development, among others, were proposed for the development of the sector.
+    zone: Conclusion
+    chain: public_private_cooperation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "strong cooperation between the government and private sector"; reading: a recommendation, so untested; insight: sector development is framed as depending on government-private cooperation.
+    chain: public_education -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "increased public education"; reading: a recommendation proposed for development; insight: public education is positioned as a prerequisite for sector development.
+END ITEM

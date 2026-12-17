@@ -1,0 +1,35 @@
+SOURCE @plaga2024
+    description: The study examines how public acceptance constraints, parameterised from stated preference surveys, affect outcomes of a European power system investment and operation model.
+    epistemic_model: Energy systems modelling; Environmental economics
+    method: Survey; Modelling
+    technology: Renewable energy
+    location_type: Not_specified
+    geographic_context: Ireland; Germany
+    stakeholders: General public
+    scale: Macro
+END SOURCE
+
+ITEM @plaga2024
+    text: Community acceptance of renewable energy investments can limit the potential renewable power installation at regional and national level.
+    zone: Background
+    chain: community_acceptance -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "can limit the potential renewable power installation"; reading: acceptance is stated as a limiter of installation, so CONSTRAINS; insight: community acceptance can cap renewable deployment potential at regional and national scales.
+END ITEM
+
+ITEM @plaga2024
+    text: The consideration of public acceptance leads to small changes in total costs but large changes in regional results of investment decisions.
+    zone: Result
+    chain: public_acceptance -> INFLUENCES -> cost
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: total system costs
+    note: evidence: "leads to small changes in total costs"; reading: direction not given; insight: acceptance constraints barely change system cost.
+    chain: public_acceptance -> INFLUENCES -> investment
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: regional investment decisions
+    note: evidence: "large changes in regional results of investment decisions"; reading: direction not given; insight: acceptance reshapes where investment occurs rather than total cost.
+END ITEM

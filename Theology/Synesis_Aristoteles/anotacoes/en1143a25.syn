@@ -1,0 +1,134 @@
+SOURCE @en1143a25
+END SOURCE
+
+ITEM @en1143a25
+    bekker: 1143a26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: we attribute Considerateness, Understanding, Prudence, and Intelligence to the same persons
+    trecho_gr: λέγομεν γὰρ γνώμην καὶ σύνεσιν καὶ φρόνησιν καὶ νοῦν ἐπὶ τοὺς αὐτοὺς
+    evidencia: entendimento (σύνεσιν) e consideração (γνώμην) coordenados por καί em série com prudência (φρόνησιν) e inteligência (νοῦν)
+    chain: synesis -> ASSOCIA_SE_A -> gnome
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: we attribute Considerateness, Understanding, Prudence, and Intelligence to the same persons
+    trecho_gr: λέγομεν γὰρ γνώμην καὶ σύνεσιν καὶ φρόνησιν καὶ νοῦν ἐπὶ τοὺς αὐτοὺς
+    evidencia: entendimento (σύνεσιν) e prudência (φρόνησιν) coordenados por καί na mesma série de qualidades atribuídas às mesmas pessoas
+    chain: synesis -> ASSOCIA_SE_A -> phronesis
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a26
+    forma_gr: σύνεσιν
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: we attribute Considerateness, Understanding, Prudence, and Intelligence to the same persons
+    trecho_gr: λέγομεν γὰρ γνώμην καὶ σύνεσιν καὶ φρόνησιν καὶ νοῦν ἐπὶ τοὺς αὐτοὺς
+    evidencia: entendimento (σύνεσιν) e inteligência (νοῦν) coordenados por καί na mesma série de qualidades atribuídas às mesmas pessoas
+    chain: synesis -> ASSOCIA_SE_A -> nous
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a28
+    forma_gr: συνετούς
+    lema: synetos
+    termo_en: understanding persons
+    polaridade: afirmada
+    trecho_en: they are old enough to show consideration and intelligence, and are prudent and understanding persons
+    trecho_gr: γνώμην ἔχειν καὶ νοῦν ἤδη καὶ φρονίμους καὶ συνετούς
+    evidencia: [implícito] entendidos (συνετούς) é predicativo do objeto de λέγομεν, referindo-se às pessoas (τοὺς αὐτοὺς) a quem as qualidades são atribuídas
+    chain: synetos -> QUALIFICA -> anthropos
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a28
+    forma_gr: συνετούς
+    lema: synetos
+    termo_en: understanding persons
+    polaridade: afirmada
+    trecho_en: are prudent and understanding persons
+    trecho_gr: καὶ φρονίμους καὶ συνετούς
+    evidencia: entendidos (συνετούς) e prudentes (φρονίμους) coordenados por καί como predicativos das mesmas pessoas
+    chain: synetos -> ASSOCIA_SE_A -> phronimos
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a30
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: has understanding
+    polaridade: afirmada
+    trecho_en: a man has understanding and is considerate, or considerate for others
+    trecho_gr: συνετὸς καὶ εὐγνώμων ἢ συγγνώμων
+    evidencia: entendido (συνετὸς) e de bom julgamento (εὐγνώμων) coordenados por καί na condição de ser bom juiz das matérias do prudente
+    chain: synetos -> ASSOCIA_SE_A -> eugnomon
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a30
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: has understanding
+    polaridade: afirmada
+    trecho_en: a man has understanding and is considerate, or considerate for others
+    trecho_gr: συνετὸς καὶ εὐγνώμων ἢ συγγνώμων
+    evidencia: entendido (συνετὸς) e indulgente (συγγνώμων) ligados por ἢ como alternativas na condição de bom juiz
+    chain: synetos -> ASSOCIA_SE_A -> syngnomon
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a30
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: has understanding
+    polaridade: afirmada
+    trecho_en: a man has understanding and is considerate, or considerate for others, when he is a good judge
+    trecho_gr: ἐν μὲν τῷ κριτικὸς εἶναι περὶ ὧν ὁ φρόνιμος, συνετὸς καὶ εὐγνώμων ἢ συγγνώμων
+    evidencia: ser bom juiz (κριτικὸς εἶναι) é a condição expressa por ἐν τῷ + infinitivo que define o entendido (συνετὸς)
+    chain: kritikos -> QUALIFICA -> synetos
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a30
+    forma_gr: συνετὸς
+    lema: synetos
+    termo_en: has understanding
+    polaridade: afirmada
+    trecho_en: and a man has understanding and is considerate [...] when he is a good judge of the matters in regard to which Prudence is displayed
+    trecho_gr: ἐν μὲν τῷ κριτικὸς εἶναι περὶ ὧν ὁ φρόνιμος, συνετὸς
+    evidencia: o entendido (συνετὸς) é bom juiz das matérias sobre as quais (περὶ ὧν) o prudente (ὁ φρόνιμος) se pronuncia
+    chain: synetos -> APREENDE -> phronimos
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding and Consideration deal with matters of conduct
+    trecho_gr: καὶ ἡ σύνεσις καὶ ἡ γνώμη περὶ τὰ πρακτά
+    evidencia: entendimento (ἡ σύνεσις) tem por domínio as coisas praticáveis (περὶ τὰ πρακτά), expresso por περὶ + acusativo
+    chain: synesis -> APREENDE -> praktos
+END ITEM
+
+ITEM @en1143a25
+    bekker: 1143a34
+    forma_gr: σύνεσις
+    lema: synesis
+    termo_en: Understanding
+    polaridade: afirmada
+    trecho_en: Understanding and Consideration deal with matters of conduct
+    trecho_gr: καὶ ἡ σύνεσις καὶ ἡ γνώμη περὶ τὰ πρακτά
+    evidencia: entendimento (ἡ σύνεσις) e consideração (ἡ γνώμη) coordenados por καί como sujeitos que tratam das coisas praticáveis
+    chain: synesis -> ASSOCIA_SE_A -> gnome
+END ITEM

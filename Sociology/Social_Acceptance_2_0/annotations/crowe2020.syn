@@ -1,0 +1,37 @@
+SOURCE @crowe2020
+    description: The study examines public perceptions of coal and solar energy and support for policies enabling a transition from coal to solar, and how place shapes these attitudes.
+    epistemic_model: Environmental sociology; Place attachment theory
+    method: Survey
+    technology: Coal; Solar energy
+    location_type: Onshore
+    geographic_context: Saline County; Houston; Burlington
+    stakeholders: Residents
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @crowe2020
+    text: Our results suggest that one's place has an important effect in differentiating the public perceptions of renewable and nonrenewable energy and for support in an energy transition from fossil fuels to renewable energy.
+    zone: Result
+    chain: place_attachment -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "one's place has an important effect in differentiating the public perceptions"; reading: place affects perceptions, hedged with suggest, direction unspecified; insight: place of residence differentiates how people view renewable versus fossil energy and transition support.
+    chain: place_attachment -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "for support in an energy transition"; reading: place affects support for transition, direction unspecified; insight: transition support varies with place.
+    observation: Place is coded as place_attachment, the closest existing concept.
+END ITEM
+
+ITEM @crowe2020
+    text: If federal or state governments seek to reduce greenhouse gas emissions (and consequently energy from coal, a major source of greenhouse gases), solar and other sustainable energy policies need to be targeted at places with historical ties to coal and other fossil fuels to ensure a procedurally just energy transition.
+    zone: Conclusion
+    chain: policy -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: policies targeted at places with historical ties to coal
+    note: evidence: "need to be targeted at places with historical ties to coal"; reading: targeted policy is prescribed as a prerequisite for a just transition; insight: just transitions depend on targeting policy to coal-dependent places.
+END ITEM

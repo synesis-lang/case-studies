@@ -1,0 +1,53 @@
+SOURCE @smith2025a
+    description: Investigates public attitudes towards decarbonised domestic heating technologies (heat pumps, hydrogen heating, district heating) in Great Britain, including factors underlying willingness to adopt.
+    epistemic_model: Environmental psychology; Social acceptance of energy technologies
+    method: Survey; Network modelling
+    technology: Heat pumps; Hydrogen heating; District heating networks
+    location_type: Onshore
+    geographic_context: Great Britain
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @smith2025a
+    text: The decarbonisation of domestic heating is essential for the UK to achieve net zero carbon emissions, but requires significant changes in domestic infrastructure.
+    zone: Background
+    chain: heating_ecology -> ENABLES -> carbon_emissions
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "essential for the UK to achieve net zero carbon emissions"; reading: decarbonised heating is a stated prerequisite for net zero; insight: heating transition is framed as a necessary step, tied to infrastructure change.
+    observation: Concept heating_ecology stands for decarbonisation of domestic heating; the outcome is net zero emissions.
+END ITEM
+
+ITEM @smith2025a
+    text: Public participation plays a pivotal role in this transition, yet public attitudes towards decarbonised heating remain under-researched and poorly understood.
+    zone: Gap
+    chain: participation -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Public participation plays a pivotal role in this transition"; reading: participation is presented as key to the transition; insight: public engagement is central yet attitudes remain poorly understood.
+END ITEM
+
+ITEM @smith2025a
+    text: However, network modelling estimated normative social forces ('social circle' effect) were highly influential in shaping attitudes to decarbonised heating.
+    zone: Result
+    chain: social_norm -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "normative social forces ('social circle' effect) were highly influential in shaping attitudes"; reading: model-estimated influence; insight: social circle norms shape heating attitudes more than individual factors.
+END ITEM
+
+ITEM @smith2025a
+    text: When informed, respondent's willingness to adopt decarbonised heating technologies appeared resistant to change, and not strongly influenced any key factors.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> adoption
+    status: Inconclusive
+    sign: Unspecified
+    condition: population: informed respondents
+    note: evidence: "not strongly influenced any key factors"; reading: no strong effect of key factors found, so inconclusive; insight: willingness to adopt appears stable even after information is provided.
+    observation: Key factors are unnamed; information provision is the informed-choice step, so knowledge is used as the concept.
+END ITEM

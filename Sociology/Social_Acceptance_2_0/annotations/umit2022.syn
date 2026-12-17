@@ -1,0 +1,52 @@
+SOURCE @umit2022
+    description: The study examines the potential causes of public opposition to wind turbine proposals and its electoral effects in Switzerland.
+    epistemic_model: Political science; Environmental psychology
+    method: Survey experiment
+    technology: Wind turbines
+    location_type: Not_specified
+    geographic_context: Switzerland
+    stakeholders: General public; Voters
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @umit2022
+    text: We find that exposure to wind turbines increases public acceptance, but this affect does not translate into electoral turnout or vote choice.
+    zone: Result
+    chain: exposure -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "exposure to wind turbines increases public acceptance"; reading: direct effect finding, so INFLUENCES with positive sign; insight: exposure to turbines raises rather than lowers acceptance, contrary to the opposition expected at proposal stage.
+    chain: public_acceptance -> INFLUENCES -> electoral_behaviour
+    status: Negated
+    sign: Positive
+    condition: outcome: electoral turnout or vote choice
+    note: evidence: "does not translate into electoral turnout or vote choice"; reading: explicit claim of no translation, so Negated; insight: higher acceptance does not carry over into electoral behaviour.
+    observation: Concepts exposure and electoral_behaviour are new to the project vocabulary.
+END ITEM
+
+ITEM @umit2022
+    text: Moreover, locality or politicisation does not seem to have an effect at all-neither on acceptance nor on electoral outcomes.
+    zone: Result
+    chain: locality -> INFLUENCES -> public_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "does not seem to have an effect at all"; reading: hedged no-effect statement treated as non-significance, so Inconclusive; insight: local proximity does not shape acceptance in this setting.
+    chain: politicisation -> INFLUENCES -> public_acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "politicisation does not seem to have an effect"; reading: non-significance, so Inconclusive; insight: politicisation of wind energy does not alter acceptance.
+    chain: locality -> INFLUENCES -> electoral_behaviour
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "neither on acceptance nor on electoral outcomes"; reading: no effect found on electoral outcomes; insight: local proximity does not drive voting.
+    chain: politicisation -> INFLUENCES -> electoral_behaviour
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "politicisation does not seem to have an effect"; reading: non-significance on electoral outcomes; insight: politicising wind energy does not shift voting.
+END ITEM

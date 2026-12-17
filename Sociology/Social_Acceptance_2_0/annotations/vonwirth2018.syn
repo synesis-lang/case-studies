@@ -1,0 +1,52 @@
+SOURCE @vonwirth2018
+    description: Study of the adoption and social acceptance of distributed energy systems in neighborhood contexts, focusing on the role of local actors, ownership and spatial scale in accelerating adoption.
+    epistemic_model: Socio-technical transitions; Social acceptance of energy technologies
+    method: Systematic review; Interviews
+    technology: Distributed energy systems; Micro-cogeneration; Multi-energy hubs
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @vonwirth2018
+    text: Research on adopting these systems within existing neighborhood contexts remains scarce, however, particularly on the role of local actors such as local energy utilities, ownership, and the spatial scale of implementation for accelerating the adoption of DESs.
+    zone: Gap
+    chain: local_authorities -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "the role of local actors such as local energy utilities"; reading: research need about local actors' role in accelerating adoption, so unresolved; insight: local actors' influence on adoption is identified as an under-researched factor.
+    chain: property_ownership -> INFLUENCES -> adoption
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "ownership"; reading: ownership's role in accelerating adoption is named as under-researched; insight: ownership is an unresolved lever of adoption.
+    observation: Local energy utilities are mapped to the existing concept local_authorities as the closest local actor.
+END ITEM
+
+ITEM @vonwirth2018
+    text: Our findings indicate that local coownership and awareness of local benefits tend to improve the acceptance of distributed energy infrastructures.
+    zone: Result
+    chain: property_ownership -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: local coownership
+    note: evidence: "local coownership ... tend to improve the acceptance"; reading: hedged finding (tend to), so Affirmed; insight: shared local ownership is associated with greater acceptance of distributed infrastructure.
+    chain: public_awareness -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: awareness of local benefits
+    note: evidence: "awareness of local benefits tend to improve the acceptance"; reading: parallel factor with a hedged finding; insight: visible local benefits support acceptance.
+END ITEM
+
+ITEM @vonwirth2018
+    text: The study also identified major regulatory and structural barriers to DES market adoption that must be overcome to accelerate the current rate of niche development; the study thus contributes to developing DES adoption strategies.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: DES market adoption
+    note: evidence: "regulatory and structural barriers to DES market adoption"; reading: barriers limit adoption; insight: regulatory and structural barriers hold back niche development of distributed energy systems.
+END ITEM

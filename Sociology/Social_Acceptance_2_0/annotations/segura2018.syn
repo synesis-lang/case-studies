@@ -1,0 +1,22 @@
+SOURCE @segura2018
+    description: Review of the political, economic, social, technological, environmental and legal aspects affecting the marketability of tidal (ocean current) energy technologies, aiming to fill the gap left by engineering-focused reviews.
+    epistemic_model: PESTEL analysis; Strategic analysis
+    method: Literature review; PESTEL analysis
+    technology: Tidal energy
+    location_type: Offshore
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @segura2018
+    text: Most of the review papers concerning tidal energy systems are focused on engineering topics. However, there continues to be limited information as regards other aspects, such as those of an economical, social, political, legislative and environmental nature which, together with their interrelationships, need to be dealt with as a whole in order to detect the key drivers that could affect the success or failure of making tidal energy technologies marketable.
+    zone: Gap
+    chain: regulatory_framework -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "key drivers that could affect the success or failure of making tidal energy technologies marketable"; reading: economic, social, political, legislative and environmental aspects are presented as possible drivers of marketability, not tested; insight: non-engineering factors are seen as potentially decisive for tidal technology market success yet remain under-researched.
+    observation: Deployment stands for marketability of tidal technologies; regulatory_framework stands for the legislative aspect among the non-engineering factors.
+END ITEM

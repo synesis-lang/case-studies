@@ -1,0 +1,42 @@
+SOURCE @chang2025
+    description: Review of Taiwan's production of solid recovered fuel from textile water sludge, examining the technological processes, challenges including public perception, and global relevance of the approach.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Solid recovered fuel from textile water sludge
+    location_type: Onshore
+    geographic_context: Taiwan
+    studied_population: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chang2025
+    text: The conversion of textile water sludge (TWS) into solid recovered fuel (SRF) represents a promising approach to addressing environmental challenges, advancing waste-to-energy strategies, and promoting circular economy principles.
+    zone: Background
+END ITEM
+
+ITEM @chang2025
+    text: This manuscript explores Taiwan's innovative efforts in SRF production from textile industry waste, highlighting its integration into industrial processes, regulatory frameworks, and global relevance.
+    zone: Aim
+END ITEM
+
+ITEM @chang2025
+    text: Challenges related to raw material availability, quality control, economic viability, and public perception are analyzed alongside potential solutions such as advanced processing technologies, government incentives, and industry collaboration.
+    zone: Method
+    chain: public_perception -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Challenges related to raw material availability, quality control, economic viability, and public perception are analyzed"; reading: public perception is named as one of several challenges to SRF production, a limiting relation that is analysed rather than shown empirically.
+    observation: The challenges are framed as limits to SRF deployment, but the abstract only says they are analysed, so the constraining relation is not tested.
+END ITEM
+
+ITEM @chang2025
+    text: The environmental benefits of SRF, including waste reduction and greenhouse gas mitigation, are juxtaposed with risks like emissions control and high production costs.
+    zone: Result
+END ITEM
+
+ITEM @chang2025
+    text: This comprehensive review underscores the potential of SRF production from textile water sludge as a sustainable solution for waste management and energy generation, contributing to Taiwan's net-zero emissions goals and offering valuable insights for global adoption.
+    zone: Conclusion
+END ITEM

@@ -1,0 +1,102 @@
+SOURCE @aly2019
+    description: The study investigates the institutional, financial and technological barriers to the deployment of large-scale solar power in Tanzania from the perspective of electricity sector stakeholders.
+    epistemic_model: Not specified
+    method: Interviews; Stakeholder analysis
+    technology: Large-scale solar power
+    location_type: Not_specified
+    geographic_context: Tanzania
+    studied_population: Experts; Policymakers; Investors; Civil society organisations; Financial institutions
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aly2019
+    text: The Tanzanian official power system expansion plan shows a dominant dependence on fossil fuel-fired power plants till 2040.
+    zone: Background
+END ITEM
+
+ITEM @aly2019
+    text: Hence identifying and analysing the underlying barriers for the deployment of large-scale renewables are essential.
+    zone: Gap
+END ITEM
+
+ITEM @aly2019
+    text: This study investigates the barriers to large-scale solar power in Tanzania.
+    zone: Aim
+    chain: barrier -> CONSTRAINS -> deployment
+    status: Investigated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "investigates the barriers to large-scale solar power"; reading: barriers are examined as restrictions on large-scale solar deployment without a finding yet.
+END ITEM
+
+ITEM @aly2019
+    text: Key institutional, financial, and technological barriers are identified at different levels.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: financial_barrier, technological_barrier
+    note: evidence: "Key institutional, financial, and technological barriers are identified"; reading: institutional barriers are identified as restricting solar deployment.
+    chain: financial_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: institutional_barrier, technological_barrier
+    note: evidence: "Key institutional, financial, and technological barriers are identified"; reading: financial barriers are identified as restricting solar deployment.
+    chain: technological_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: institutional_barrier, financial_barrier
+    note: evidence: "Key institutional, financial, and technological barriers are identified"; reading: technological barriers are identified as restricting solar deployment.
+END ITEM
+
+ITEM @aly2019
+    text: The study uses a qualitative methodology where primary data is collected through 30 semi-structured interviews with experts representing the main electricity sector's stakeholders from public institutions, research institutions, private investors, civil society organizations, development partners, and financial institutions.
+    zone: Method
+END ITEM
+
+ITEM @aly2019
+    text: A stakeholder-based approach which emphasizes the different perceptions of the stakeholder's groups is used to identify the barriers.
+    zone: Method
+END ITEM
+
+ITEM @aly2019
+    text: Institutional barriers for the diffusion of large-scale solar power technologies are found to be predominant, and they often trigger financial and technological barriers.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> diffusion
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Institutional barriers for the diffusion of large-scale solar power technologies are found to be predominant"; reading: institutional barriers are found to be the predominant restriction on diffusion.
+    chain: institutional_barrier -> INFLUENCES -> financial_barrier
+    status: Affirmed
+    sign: Positive
+    condition: joint with: technological_barrier
+    note: evidence: "they often trigger financial and technological barriers"; reading: institutional barriers give rise to financial barriers; 'often' signals a frequent not universal link.
+    chain: institutional_barrier -> INFLUENCES -> technological_barrier
+    status: Affirmed
+    sign: Positive
+    condition: joint with: financial_barrier
+    note: evidence: "they often trigger financial and technological barriers"; reading: institutional barriers give rise to technological barriers; 'often' signals a frequent not universal link.
+END ITEM
+
+ITEM @aly2019
+    text: The study consolidates the view that foreign investment and aid directed to expand electrification in Sub-Saharan Africa need to be reshaped in order to be a driving force towards sustainable energy transition in the region.
+    zone: Conclusion
+    chain: foreign_investment -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: joint with: foreign_aid; condition: after being reshaped
+    note: evidence: "need to be reshaped in order to be a driving force towards sustainable energy transition"; reading: prescriptive claim that reshaped investment could facilitate the transition, not tested.
+    observation: Foreign aid is treated jointly with foreign investment as one directed flow.
+END ITEM
+
+ITEM @aly2019
+    text: The study argues for the possibility to work on the compatible interests between the pro-renewables development partners and the Tanzanian government (which considers expanding electrification as a political priority) through introducing large-scale solar power projects that help in expanding electrification while being technically and financially supported by the development partners.
+    zone: Conclusion
+    chain: large_scale_solar_project -> SUPPORTED-BY -> development_partners
+    status: Hypothetical
+    sign: Not_applicable
+    condition: population: development partners
+    note: evidence: "technically and financially supported by the development partners"; reading: proposed arrangement in which partners back solar projects, argued as a possibility.
+END ITEM

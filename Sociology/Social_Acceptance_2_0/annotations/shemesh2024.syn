@@ -1,0 +1,52 @@
+SOURCE @shemesh2024
+    description: The study explores public perception and acceptance of shared car services in multi-unit residential buildings in Israel, including motivations and barriers to adoption and a link to rooftop PV installation.
+    epistemic_model: Product Service System approach; Transport and mobility studies
+    method: Focus groups; Product Service System analysis
+    technology: Shared electric vehicle services; Rooftop photovoltaic
+    location_type: Onshore
+    geographic_context: Israel
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @shemesh2024
+    text: The findings from three focus groups comprising Israeli dwellers in multi-unit buildings in densely populated areas suggest that the acceptance and adoption of such services are influenced by the availability of on- and offstreet parking, cost of private car ownership, service quality, and trust among users and toward the service provider.
+    zone: Result
+    chain: site_feasibility -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: availability of on- and offstreet parking
+    note: evidence: "influenced by the availability of on- and offstreet parking"; reading: unsigned influence; insight: parking availability shapes uptake of shared car services.
+    chain: cost -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: cost of private car ownership
+    note: evidence: "cost of private car ownership"; reading: unsigned influence; insight: private ownership cost is a driver of shared service adoption.
+    chain: trust -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: trust among users and toward the service provider
+    note: evidence: "trust among users and toward the service provider"; reading: unsigned influence; insight: trust is a social condition for adoption.
+    observation: Service quality is also named but has no matching concept in the existing list, so it is not chained.
+END ITEM
+
+ITEM @shemesh2024
+    text: Additionally, the study investigates whether the adoption of shared electric vehicle services in residential buildings encourages the installation of rooftop photovoltaic technology.
+    zone: Aim
+    chain: adoption -> INFLUENCES -> pv_adoption
+    status: Investigated
+    sign: Positive
+    condition: setting: adoption of shared electric vehicle services
+    note: evidence: "encourages the installation of rooftop photovoltaic technology"; reading: question posed without an answer; insight: tests spillover from shared EV adoption to rooftop PV.
+END ITEM
+
+ITEM @shemesh2024
+    text: However, the study reveals no significant association between adopting shared electric vehicle services and rooftop solar panel installation among participants.
+    zone: Result
+    chain: adoption -> RELATES-TO -> pv_adoption
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: adoption of shared electric vehicle services
+    note: evidence: "no significant association"; reading: non-significance, so inconclusive rather than negated; insight: shared EV adoption did not go with rooftop PV uptake among participants.
+END ITEM

@@ -1,0 +1,38 @@
+SOURCE @kreuz2019
+    description: The study examines how the German energy transition (Energiewende) can be communicated to the general public given the diverse goals that stakeholders attach to it.
+    epistemic_model: Science communication; Energy transition studies
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @kreuz2019
+    text: Rather, a positive attitude and an understanding by the general public are critical to its success.
+    zone: Background
+    chain: attitude -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "a positive attitude and an understanding by the general public are critical to its success"; reading: critical implies prerequisite, so ENABLES; insight: public attitude and understanding are treated as necessary conditions for transition success, beyond technology or economics.
+    chain: knowledge -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "a positive attitude and an understanding by the general public are critical to its success"; reading: critical implies prerequisite, so ENABLES; insight: public attitude and understanding are treated as necessary conditions for transition success, beyond technology or economics.
+    observation: Understanding is mapped to the existing concept knowledge; 'its' refers to the energy transition.
+END ITEM
+
+ITEM @kreuz2019
+    text: This diversity is at the heart of the communication challenges.
+    zone: Result
+    chain: stakeholder_perspective -> CONSTRAINS -> communication
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "This diversity is at the heart of the communication challenges"; reading: diverse reasons for support make communication difficult; insight: diverse motives for supporting the transition complicate communicating it, so apparent goal consensus is deceptive.
+    observation: 'This diversity' refers to the diverse reasons stakeholders give for supporting the energy transition.
+END ITEM

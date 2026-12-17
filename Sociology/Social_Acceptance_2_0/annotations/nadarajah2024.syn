@@ -1,0 +1,37 @@
+SOURCE @nadarajah2024
+    description: The article presents a combination of methods based on psychosocial engineering principles to structure debate among stakeholders and encourage openness in controversial subsurface engineering projects.
+    epistemic_model: Psychosocial engineering; Participatory governance
+    method: Not specified
+    technology: Subsurface engineering
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @nadarajah2024
+    text: These controversies originate from a loss of public confidence in the decision-making process, lack of information about new technologies, and the desire of some promoters to avoid conflict.
+    zone: Background
+    chain: trust -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "loss of public confidence in the decision-making process"; reading: loss of confidence is stated as an origin of controversy; insight: eroded public trust in decision-making drives controversy around subsurface projects.
+    chain: knowledge -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "lack of information about new technologies"; reading: lack of information is coded as knowledge with a negative effect on controversy; insight: information deficits fuel controversy.
+END ITEM
+
+ITEM @nadarajah2024
+    text: The lack of methodologies to structure each stage of the debate can, in this context, lead to the crystallization of the stakeholders' positions and to the failure of the project.
+    zone: Gap
+    chain: participation -> INFLUENCES -> deployment
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "lack of methodologies to structure each stage of the debate can ... lead to ... the failure of the project"; reading: structured debate is coded as participation; the lack leads to failure, hedged with 'can'; insight: unstructured debate hardens positions and can sink projects.
+    observation: Participation stands for structured debate methodologies.
+END ITEM

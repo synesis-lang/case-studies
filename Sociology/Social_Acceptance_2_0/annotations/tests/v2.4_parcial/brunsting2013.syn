@@ -1,0 +1,53 @@
+SOURCE @brunsting2013
+    description: The study tests whether greater public knowledge improves attitudes towards CO2 capture and storage (CCS) and examines how knowledge and perceptions of CCS jointly and interactively influence attitude.
+    epistemic_model: Not specified
+    method: Not specified
+    technology: CO2 capture and storage
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @brunsting2013
+    text: Lack of societal acceptance of energy (transition) technologies is often attributed to a lack of knowledge among the public.
+    zone: Background
+    chain: knowledge -> INFLUENCES -> societal_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "often attributed to a lack of knowledge among the public"; reading: an attributed explanation presented as common belief, not tested here, so Hypothetical; lack of knowledge implies lower acceptance, so positive sign for knowledge.
+    observation: The claim is attributed to common attribution in the literature and public debate, not established by this study.
+END ITEM
+
+ITEM @brunsting2013
+    text: The underlying assumption is that more knowledge improves attitudes about a technology. This assumption will be tested in this paper by examining the influence of the scores on a CCS Knowledge Test on attitudes towards CO2 capture and storage (CCS).
+    zone: Aim
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "more knowledge improves attitudes about a technology"; reading: an assumption that the study sets out to test, so Hypothetical; direction stated as improvement.
+END ITEM
+
+ITEM @brunsting2013
+    text: Furthermore the paper will examine the influence of perceptions of CCS (ideas that cannot be deemed `true' or `false') on attitude towards CCS and will analyse how knowledge and perceptions jointly influence attitude as well as in interaction.
+    zone: Aim
+    chain: perception -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: knowledge
+    note: evidence: "examine the influence of perceptions of CCS ... on attitude towards CCS"; reading: stated research question without a proposed answer or direction.
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Investigated
+    sign: Unspecified
+    condition: joint with: perception; moderator: perception
+    note: evidence: "how knowledge and perceptions jointly influence attitude as well as in interaction"; reading: joint and interactive influence of knowledge is examined; no direction given.
+    observation: Interaction between knowledge and perception is analysed; the interaction is recorded as a moderator in the knowledge-attitude bundle rather than as a separate relation.
+END ITEM
+
+ITEM @brunsting2013
+    text: Implications of the results for communication about CCS are discussed.
+    zone: Conclusion
+END ITEM

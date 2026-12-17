@@ -1,0 +1,62 @@
+SOURCE @cheng2024
+    description: Assesses whether Norway can become an important hydrogen exporter to the EU by 2030 under three scenarios, examining techno-economic viability, spatial and socio-economic considerations of blue and green hydrogen exports.
+    epistemic_model: Energy systems analysis; Techno-economic assessment
+    method: Modelling; Scenario analysis
+    technology: Blue hydrogen; Green hydrogen; Carbon capture and storage; Offshore wind
+    location_type: Mixed
+    geographic_context: Norway
+    stakeholders: Not specified
+    scale: Meso
+    period: 2030
+END SOURCE
+
+ITEM @cheng2024
+    text: While Norway may be cost-competitive in blue hydrogen exports to the EU, its sustainability is limited by the reliance on natural gas and the nascent infrastructure for carbon transport and storage.
+    zone: Result
+    chain: fossil_based_economy -> CONSTRAINS -> sustainability_criteria
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: blue hydrogen exports
+    note: evidence: "sustainability is limited by the reliance on natural gas"; reading: limitation wording gives CONSTRAINS; insight: blue hydrogen's cost competitiveness is offset by sustainability limits from fossil dependence.
+    chain: infrastructure_lock_in -> CONSTRAINS -> sustainability_criteria
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: blue hydrogen exports
+    note: evidence: "nascent infrastructure for carbon transport and storage"; reading: immature CCS infrastructure limits sustainability; insight: infrastructure immaturity restricts the viability of low-carbon claims.
+    observation: Concept infrastructure_lock_in approximates nascent carbon transport and storage infrastructure.
+END ITEM
+
+ITEM @cheng2024
+    text: Developing a green hydrogen-based export market requires policy support and strategic investments in technology, infrastructure and stakeholder engagement, ensuring a more equitable distribution of renewable installations across Norway and national security in the north.
+    zone: Conclusion
+    chain: policy_support -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: green hydrogen export market
+    note: evidence: "requires policy support"; reading: requirement wording gives ENABLES, prescriptive so Hypothetical; insight: export market development depends on policy backing.
+    chain: investment -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: green hydrogen export market
+    note: evidence: "requires ... strategic investments"; reading: prerequisite; insight: investment is a precondition for the export market.
+    chain: community_engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: green hydrogen export market
+    note: evidence: "stakeholder engagement"; reading: required alongside policy and investment; insight: engagement is framed as a prerequisite for equitable deployment.
+END ITEM
+
+ITEM @cheng2024
+    text: Finally, for Norway to become a key hydrogen exporter to the EU will require a balanced approach that emphasises public acceptance and careful land use management to avoid costly consequences.
+    zone: Conclusion
+    chain: public_acceptance -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: Norway becoming a key hydrogen exporter
+    note: evidence: "will require a balanced approach that emphasises public acceptance"; reading: future requirement, so Hypothetical; insight: public acceptance is treated as a prerequisite for export scale-up.
+    chain: land_use_planning -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: setting: Norway becoming a key hydrogen exporter
+    note: evidence: "careful land use management"; reading: required to avoid costly consequences; insight: land use management is a precondition for export development.
+END ITEM

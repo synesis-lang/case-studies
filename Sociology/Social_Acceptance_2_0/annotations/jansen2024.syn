@@ -1,0 +1,33 @@
+SOURCE @jansen2024
+    description: Argues that governance of Dutch deep subsurface activities (geothermal energy, CO2 and H2 storage) should adopt a Tolerability of Risk approach with the ALARP principle instead of a precautionary acceptable/unacceptable risk dichotomy.
+    epistemic_model: Risk governance; Science and technology studies
+    method: Not specified
+    technology: Geothermal energy; Subsurface CO2 storage; Subsurface H2 storage
+    location_type: Onshore
+    geographic_context: Netherlands
+    stakeholders: General public; Local authorities
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jansen2024
+    text: A broad mistrust by the general public, and many local governments, of any deep-subsurfacerelated activity leads to an increasing tendency to block any development that might potentially cause harm to humans or the environment.
+    zone: Background
+    chain: trust -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "mistrust ... leads to an increasing tendency to block any development"; reading: mistrust drives blocking of development, so lack of trust reduces deployment; insight: public and local-government mistrust translates into blocking of deep subsurface projects, restricting deployment.
+    observation: Trust is coded as the factor; its lack (mistrust) is the stated cause.
+END ITEM
+
+ITEM @jansen2024
+    text: A complicating factor in this respect is the uncertainty surrounding new technology and the lack of related historical data (notably seismic records).
+    zone: Background
+    chain: uncertainty -> CONSTRAINS -> acceptance
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "complicating factor ... uncertainty surrounding new technology"; reading: uncertainty complicates addressing the mistrust-driven blocking, interpreted as limiting acceptance; insight: lacking historical seismic data fuels uncertainty that complicates acceptance of new subsurface technologies.
+    observation: Acceptance is inferred from the preceding sentence on blocking and mistrust.
+END ITEM

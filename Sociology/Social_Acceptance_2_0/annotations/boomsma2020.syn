@@ -1,0 +1,43 @@
+SOURCE @boomsma2020
+    description: Reviews the community compensation literature across low carbon technologies and European practices to draw lessons for compensation provision in future CCS projects.
+    epistemic_model: Environmental social science; Energy justice
+    method: Literature review; Case study
+    technology: Carbon Capture and Storage; Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @boomsma2020
+    text: Societal opposition has the potential to slow down the implementation of Carbon Capture and Storage (CCS).
+    zone: Background
+    chain: ccs_deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Societal opposition has the potential to slow down the implementation"; reading: opposition by society is an actor-based resistance to CCS; insight: societal opposition is framed as a risk to CCS rollout.
+    observation: Societal opposition is mapped to the existing concept citizens as the opposing actor.
+END ITEM
+
+ITEM @boomsma2020
+    text: One of the difficulties is that the perceived benefits associated with a CCS facility for local communities tend to be low compared to its perceived burdens.
+    zone: Background
+    chain: benefit_distribution -> INFLUENCES -> acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: setting: local communities near a CCS facility
+    note: evidence: "perceived benefits ... tend to be low compared to its perceived burdens"; reading: the imbalance is presented as a difficulty for acceptance, implicitly; insight: acceptance depends on perceived balance of benefits and burdens.
+END ITEM
+
+ITEM @boomsma2020
+    text: As is the case for other low carbon technologies, community compensation (or community benefits) has been suggested as a way to restore this perceived imbalance.
+    zone: Background
+    chain: economic_incentive -> INFLUENCES -> benefit_distribution
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "has been suggested as a way to restore this perceived imbalance"; reading: compensation is proposed as a remedy, not shown; insight: compensation is framed as rebalancing perceived benefits and burdens.
+    observation: Community compensation is mapped to economic_incentive.
+END ITEM

@@ -1,0 +1,37 @@
+SOURCE @shamon2019
+    description: The study assesses how pro and counter arguments about different electricity generation technologies shape public attitudes in Germany, including how arguments are evaluated and whether attitudes polarize.
+    epistemic_model: Social psychology; Attitude change theory
+    method: Survey; Regression analysis
+    technology: Coal power stations; Gas power stations; Onshore wind; Offshore wind; Open space photovoltaics; Biomass power plants
+    location_type: Mixed
+    geographic_context: Germany
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @shamon2019
+    text: We found that persuasiveness ratings are driven by arguments' compatibility with respondents' initial attitudes, arguments' quality (i.e., strong, moderate, or weak), and respondents' perceived familiarity with the arguments.
+    zone: Result
+    chain: attitude -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "driven by arguments' compatibility with respondents' initial attitudes"; reading: initial attitudes drive how persuasive arguments are rated; insight: prior attitudes shape evaluation of new arguments, favouring attitude-congruent information.
+    chain: knowledge -> INFLUENCES -> perception
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "respondents' perceived familiarity with the arguments"; reading: perceived familiarity is a driver of persuasiveness ratings; insight: familiarity with an argument affects how strong it is judged to be.
+    observation: Persuasiveness ratings are mapped to the existing concept perception.
+END ITEM
+
+ITEM @shamon2019
+    text: This allowed for more nuanced (re)examination of the issue and showed, among other results, that attitude polarization is the exception rather than the rule.
+    zone: Result
+    chain: communication -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "attitude polarization is the exception rather than the rule"; reading: exposure to conflicting arguments rarely polarizes attitudes; insight: balanced argument exposure seldom produces polarization.
+END ITEM

@@ -1,0 +1,48 @@
+SOURCE @siksnelyte-butkiene2023a
+    description: The paper systematically analyzes new business models for energy prosumption and their SWOT from the prosumers' perspective, identifying enablers, barriers and policy directions for prosumerism.
+    epistemic_model: Energy transition studies; Business model analysis
+    method: Systematic review; SWOT analysis
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @siksnelyte-butkiene2023a
+    text: It was revealed that the main enablers encouraging energy prosumption are environmental concern, energy independence, control over energy (micro)generation, new and user-friendly technologies, energy saving and monetization of surplus energy, and stable and clear regulatory framework.
+    zone: Result
+    chain: energy_security -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "main enablers encouraging energy prosumption are ... energy independence"; reading: enablers wording but only encouragement, so INFLUENCES positive; insight: prosumption is driven by autonomy and control motives as well as economic ones. Prosumption mapped to adoption.
+    chain: regulatory_framework -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "stable and clear regulatory framework"; reading: listed as an enabler encouraging prosumption; insight: regulatory stability and clarity are conditions supporting prosumer uptake.
+    chain: economic_incentive -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Positive
+    condition: setting: monetization of surplus energy and energy saving
+    note: evidence: "energy saving and monetization of surplus energy"; reading: economic benefits listed as enablers; insight: financial returns from surplus energy encourage prosumption.
+    observation: Prosumption is mapped to the concept adoption.
+END ITEM
+
+ITEM @siksnelyte-butkiene2023a
+    text: The main barriers include lack of effective support initiatives, quite slow market pene- tration of innovative technologies, and low level of public awareness and acceptance.
+    zone: Result
+    chain: government_support -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "lack of effective support initiatives"; reading: lack of support is coded as the support's own relation, noted as a deficit; insight: absent support initiatives hold back prosumption.
+    chain: public_awareness -> ENABLES -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "low level of public awareness and acceptance"; reading: deficit of awareness listed as barrier; insight: limited public awareness constrains prosumer uptake.
+    observation: Prosumption is mapped to the concept adoption.
+END ITEM

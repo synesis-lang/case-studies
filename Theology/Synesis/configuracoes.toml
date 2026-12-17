@@ -1,0 +1,124 @@
+# Configurações: padrões de relações que o pesquisador quer examinar juntos.
+#
+# Uma configuração é uma hipótese de leitura, não um resultado. Ela declara
+# elementos (cada um, um padrão de relação) e o painel mostra, para cada
+# passagem, quais elementos o texto anotado sustenta, com os trechos.
+# A definição fica visível no painel, para que se veja o que o texto diz e o
+# que a leitura constrói.
+#
+# Campos de cada elemento:
+#   rotulo      nome curto do elemento
+#   rel         relação do template (CONCEDE, IMPEDIDO_POR...)
+#   de, para    lista de lemas, ou "familia" para os quatro lemas da família;
+#               omitido = qualquer lema
+#   polaridade  lista de polaridades; omitido = qualquer
+#   nucleo      true nos elementos que definem a configuração: só entram as
+#               passagens com ao menos um elemento do núcleo; os outros
+#               elementos são procurados dentro delas. Sem núcleo, todos são.
+#
+# Elementos de segunda ordem (por exemplo, o endurecimento reside no coração)
+# são casados também dentro das cadeias de três nós.
+
+[[configuracao]]
+id = "endurecimento"
+nome = "Endurecimento e entendimento"
+pergunta = "Quando o texto diz que não se entende, liga isso ao endurecimento do coração ou dos olhos? Onde esse endurecimento está, e o que deixa de acontecer?"
+status = "proposta na revisão assistida (Claude, 2026-12-13); a confirmar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "o entender é impedido por endurecimento"
+  nucleo = true
+  rel = "IMPEDIDO_POR"
+  de = "familia"
+  para = ["poroo", "pachyno", "kammyo"]
+
+  [[configuracao.elemento]]
+  rotulo = "sede no coração"
+  rel = "RESIDE_EM"
+  para = ["kardia"]
+
+  [[configuracao.elemento]]
+  rotulo = "o que deixa de acontecer (conversão, cura, perdão)"
+  rel = "RESULTA_EM"
+  de = "familia"
+  para = ["epistrepho", "iaomai", "aphiemi"]
+
+[[configuracao]]
+id = "dom"
+nome = "O entender como dom"
+pergunta = "Quando o texto apresenta o entender como dado ou retirado, quem é o agente, o que se entende e onde o entender se dá?"
+status = "proposta na revisão assistida (Claude, 2026-12-13); a confirmar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "alguém concede"
+  nucleo = true
+  rel = "CONCEDE"
+  para = "familia"
+
+  [[configuracao.elemento]]
+  rotulo = "alguém remove ou oculta"
+  nucleo = true
+  rel = "REMOVE"
+  para = "familia"
+
+  [[configuracao.elemento]]
+  rotulo = "o que se entende"
+  rel = "APREENDE"
+  de = "familia"
+
+  [[configuracao.elemento]]
+  rotulo = "onde o entender se dá"
+  rel = "RESIDE_EM"
+  de = "familia"
+
+[[configuracao]]
+id = "ouvir_sem_entender"
+nome = "Ouvir e ver sem entender"
+pergunta = "Em que passagens ouvir e ver aparecem junto do entender negado, e o que o texto diz que se segue?"
+status = "proposta na revisão assistida (Claude, 2026-12-13); a confirmar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "ouvir ou ver junto do entender negado"
+  nucleo = true
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["akouo", "blepo", "horao"]
+  polaridade = ["negada"]
+
+  [[configuracao.elemento]]
+  rotulo = "ouvir ou ver junto do entender afirmado ou ordenado"
+  nucleo = true
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["akouo", "blepo", "horao"]
+  polaridade = ["afirmada", "ordenada", "interrogada"]
+
+  [[configuracao.elemento]]
+  rotulo = "o que se segue ao entender"
+  rel = "RESULTA_EM"
+  de = "familia"
+
+[[configuracao]]
+id = "sabios_e_pequeninos"
+nome = "Os entendidos, os sábios e os pequeninos"
+pergunta = "Como o texto trata os que são chamados entendidos: a que se associam, a que se opõem e o que lhes acontece?"
+status = "proposta na revisão assistida (Claude, 2026-12-13); a confirmar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "associados aos sábios ou à sabedoria"
+  nucleo = true
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["sophos", "sophia"]
+
+  [[configuracao.elemento]]
+  rotulo = "opostos aos pequeninos"
+  nucleo = true
+  rel = "OPOE_SE_A"
+  de = "familia"
+  para = ["nepios"]
+
+  [[configuracao.elemento]]
+  rotulo = "Deus oculta ou anula"
+  rel = "REMOVE"
+  para = "familia"

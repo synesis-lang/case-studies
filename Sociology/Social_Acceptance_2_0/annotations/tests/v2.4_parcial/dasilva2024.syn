@@ -1,0 +1,46 @@
+SOURCE @dasilva2024
+    description: Reviews the literature on hydrogen energy production and energy policy to identify themes, trends and gaps, comparing renewable energy and hydrogen approaches in Brazil, Austria and Germany.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Hydrogen energy; Wind energy; Solar energy; Biomethane
+    location_type: Not_specified
+    geographic_context: Brazil; Austria; Germany
+    studied_population: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @dasilva2024
+    text: The emerging energy transition is particularly described as a move towards a cleaner, lower-carbon system.
+    zone: Background
+END ITEM
+
+ITEM @dasilva2024
+    text: The primary objective is to present a comprehensive literature overview, illuminating key themes, trends, and research gaps in the scientific discourse concerning hydrogen production and energy policy.
+    zone: Aim
+END ITEM
+
+ITEM @dasilva2024
+    text: This review focuses particularly on specified geographic contexts, with an emphasis on understanding the unique energy policies related to renewable energy in Brazil, Austria, and Germany.
+    zone: Object
+END ITEM
+
+ITEM @dasilva2024
+    text: Brazil exhibits vast renewable energy potential, particularly in wind and solar energy sectors, positioning itself for substantial growth in the coming years.
+    zone: Result
+END ITEM
+
+ITEM @dasilva2024
+    text: Germany showcases a regulatory framework that promotes innovation and technological expansion, reflecting its highly developed social system and commitment to transitioning away from fossil fuels.
+    zone: Result
+    chain: regulation -> ENABLES -> technological_advancement
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: Germany
+    note: evidence: "a regulatory framework that promotes innovation and technological expansion"; reading: promotion wording read as facilitation rather than prerequisite, so ENABLES.
+END ITEM
+
+ITEM @dasilva2024
+    text: Austria demonstrates dedication to decarbonization, particularly through the exploration of biomethane for residential heating and cooling.
+    zone: Result
+END ITEM

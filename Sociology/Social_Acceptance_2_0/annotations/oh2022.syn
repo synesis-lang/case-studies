@@ -1,0 +1,37 @@
+SOURCE @oh2022
+    description: Compares factors shaping the public's attitude toward policy support and intention to pay for the energy transition from nuclear to renewable energy, focusing on attitude-intention inconsistency.
+    epistemic_model: Environmental psychology; Risk perception research
+    method: Survey; Regression analysis
+    technology: Nuclear energy; Renewable energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @oh2022
+    text: Based on a survey, the analysis showed that at the variable level, the perceived benefits and trust in renewable energy and perceived risks and benefits in nuclear energy influenced the attitude toward policy support and the intention to pay for energy transition.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: perceived risk in nuclear energy
+    note: evidence: "perceived risks and benefits in nuclear energy influenced the attitude toward policy support"; reading: asserted finding, direction not given; insight: perceptions of the incumbent technology shape support for transition policy.
+    chain: trust -> INFLUENCES -> policy_support
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: trust in renewable energy
+    note: evidence: "trust in renewable energy ... influenced the attitude toward policy support"; reading: direction unstated; insight: trust in renewables matters for both attitude and payment.
+END ITEM
+
+ITEM @oh2022
+    text: Third, variables such as environmentalism, perceived benefit/risk/trust in renewable energy, and perceived benefit/risk in nuclear energy affected inconsistency between attitude toward policy support and intention to pay for energy transition.
+    zone: Result
+    chain: risk_perception -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Unspecified
+    condition: setting: perceived benefit/risk in nuclear and renewable energy
+    note: evidence: "affected inconsistency between attitude toward policy support and intention to pay"; reading: inconsistency is mapped to conflict; insight: perception factors help explain the attitude-intention gap.
+    observation: Inconsistency is mapped to the existing concept conflict.
+END ITEM

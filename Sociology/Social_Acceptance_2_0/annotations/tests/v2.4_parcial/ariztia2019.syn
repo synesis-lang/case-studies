@@ -1,0 +1,67 @@
+SOURCE @ariztia2019
+    description: The study describes the domestic and non-domestic practices and infrastructures through which household heating is organized, using the concept of heating ecologies to examine how a heater replacement policy program redefines firewood heating arrangements in Chile.
+    epistemic_model: Heating ecologies
+    method: Ethnography; Participant observation; Interviews
+    technology: Less polluting heaters; Firewood heating
+    location_type: Onshore
+    geographic_context: Central Chile; Southern Chile
+    studied_population: Households
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @ariztia2019
+    text: This article focuses on describing the different domestic and non-domestic practices and infrastructures through which heating is organized in domestic settings.
+    zone: Aim
+END ITEM
+
+ITEM @ariztia2019
+    text: Based on recent scholarly work interested in researching the interlinks between domestic heating use and non-domestic energy practices and infrastructures, it proposes to understand domestic heating as the practical outcome of existing heating ecologies, which are defined as the dynamic interrelations of in-home and out-home heating infrastructures and practices.
+    zone: Aim
+    chain: heating_ecologies -> INFLUENCES -> domestic_heating
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "understand domestic heating as the practical outcome of existing heating ecologies"; reading: heating ecologies are proposed as the lens producing domestic heating, an untested conceptual proposal; direction unstated.
+END ITEM
+
+ITEM @ariztia2019
+    text: The argument empirically unfolds using material from six months of ethnographic fieldwork that focused on a heater replacement policy program in central and southern Chile.
+    zone: Method
+END ITEM
+
+ITEM @ariztia2019
+    text: Using the data we collected from participant observation and follow-up interviews, we describe the installation phase and establishment of new less polluting heaters, as well as how the installation of those new heaters problematizes and redefines preexisting heating ecologies that constitute domestic and non-domestic practices and infrastructures linked to firewood heating.
+    zone: Result
+    chain: heater_installation -> INFLUENCES -> heating_ecologies
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "installation of those new heaters problematizes and redefines preexisting heating ecologies"; reading: affirmed effect of installation on pre-existing firewood heating ecologies, direction of change not signed.
+END ITEM
+
+ITEM @ariztia2019
+    text: We focus on two specific aspects of this change which proved to be particularly relevant in terms of the adoption of the new heaters: first, the change in the infrastructures and practices of fuel provision and, second, the change in the infrastructures and practices of maintenance and repair.
+    zone: Result
+    chain: fuel_provision_change -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "proved to be particularly relevant in terms of the adoption of the new heaters"; reading: change in fuel provision infrastructures and practices is found relevant to adoption; direction not stated.
+    chain: maintenance_and_repair_change -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "change in the infrastructures and practices of maintenance and repair"; reading: change in maintenance and repair arrangements found relevant to adoption; direction not stated.
+    observation: Concepts renamed in snake_case; fuel provision and maintenance/repair are treated as two separate aspects of change.
+END ITEM
+
+ITEM @ariztia2019
+    text: The article ends by suggesting that further understanding of heating ecologies - their dynamics and changes - could be a critical element for explaining the success or failure of low carbon domestic technological transitions and policy intervention.
+    zone: Conclusion
+    chain: heating_ecologies -> INFLUENCES -> policy_success
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "could be a critical element for explaining the success or failure"; reading: hedged suggestion that heating ecologies explain policy and transition outcomes; direction unspecified.
+END ITEM

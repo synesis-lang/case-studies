@@ -1,0 +1,68 @@
+SOURCE @bates2023
+    description: The study investigates the adoption of direct air carbon capture and storage (DACCS) in Iceland and the conditions for its diffusion into other contexts as a global decarbonization solution.
+    epistemic_model: Not specified
+    method: Interviews; Thematic analysis
+    technology: Direct air carbon capture and storage
+    location_type: Not_specified
+    geographic_context: Iceland
+    studied_population: Experts
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @bates2023
+    text: As the urgency to limit global warming has intensified, negative emissions technology such as direct air capture and carbon sequestration are increasingly considered in climate mitigation scenarios.
+    zone: Background
+END ITEM
+
+ITEM @bates2023
+    text: When Iceland opened the commercial-grade direct air carbon capture and storage (DACCS) facility in 2021, this marked a breakthrough for DACCS technology as a scalable climate mitigation solution.
+    zone: Background
+END ITEM
+
+ITEM @bates2023
+    text: This study investigates the adoption of DACCS in Iceland and the potential for diffusion into other contexts as a global decarbonization solution.
+    zone: Aim
+END ITEM
+
+ITEM @bates2023
+    text: We implement expert interviews to analyze the adoption of technology, and to identify the various requirements of scaling DACCS into local and global contexts.
+    zone: Method
+END ITEM
+
+ITEM @bates2023
+    text: Despite the successful technology demonstration of DACCS, we find that experts hold different mental models of climate mitigation generally, characterized as ``nature vs. technology.''
+    zone: Result
+    observation: Divergent expert mental models are reported, but no relation between two substantive concepts is stated.
+END ITEM
+
+ITEM @bates2023
+    text: We also find that experts clearly articulate the necessary conditions for the diffusion of DACCS more broadly, including explicit regulatory measures as guardrails against a ``license to pollute'' as well as bilateral governance structures that include financial investment.
+    zone: Result
+    chain: regulation -> ENABLES -> diffusion
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: experts
+    note: evidence: "necessary conditions for the diffusion of DACCS more broadly, including explicit regulatory measures"; reading: regulation is articulated by experts as a necessary condition, so a prerequisite claim.
+    chain: governance -> ENABLES -> diffusion
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: regulation; setting: bilateral governance structures
+    note: evidence: "bilateral governance structures that include financial investment"; reading: governance structures are named, alongside regulation, as a necessary condition for diffusion.
+    chain: investment -> ENABLES -> diffusion
+    status: Affirmed
+    sign: Not_applicable
+    condition: joint with: regulation, governance
+    note: evidence: "bilateral governance structures that include financial investment"; reading: financial investment is part of the governance conditions experts consider necessary for diffusion.
+END ITEM
+
+ITEM @bates2023
+    text: Finally, we find that the importance of public acceptance of the technology was noted among all expert groups.
+    zone: Result
+    observation: Experts note that public acceptance is important, but no explicit relation between concepts is stated.
+END ITEM
+
+ITEM @bates2023
+    text: Limited data exist on the acceptance of DACCS paired with renewable energy and this is a future research recommendation.
+    zone: Gap
+END ITEM

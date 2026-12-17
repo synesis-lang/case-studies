@@ -1,0 +1,83 @@
+SOURCE @cerchione2025
+    description: The study reviews literature at the intersection of the circular economy, the energy transition and justice to advocate circular justice as a framework for mitigating disparities arising from the renewable energy transition.
+    epistemic_model: Not specified
+    method: Literature review
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Not specified
+    studied_population: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @cerchione2025
+    text: The shift to renewable energy is no longer an option but a critical need for addressing climate change.
+    zone: Background
+END ITEM
+
+ITEM @cerchione2025
+    text: Nevertheless, it frequently culminates in exacerbating existing socioeconomic disparities, disproportionately affecting already vulnerable communities.
+    zone: Gap
+    chain: energy_transition -> INFLUENCES -> inequity
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "frequently culminates in exacerbating existing socioeconomic disparities"; reading: the transition is stated to worsen disparities, so INFLUENCES with a positive sign (more transition, more inequity).
+END ITEM
+
+ITEM @cerchione2025
+    text: This study examines the intersection of the circular economy (CE), the energy transition, and justice concerns through a literature review of 169 publications.
+    zone: Aim
+END ITEM
+
+ITEM @cerchione2025
+    text: By employing a comprehensive approach to analyse the environmental and social implications of renewable energy generation, distribution, and waste treatment, it advocates for circular justice as a framework to mitigate the disparities that arise from such a shift.
+    zone: Aim
+    observation: Advocacy of a framework is stated as the study's intent; no empirically supported relation is reported.
+END ITEM
+
+ITEM @cerchione2025
+    text: The findings emphasise the necessity of an inclusive strategy that incorporates distributive, procedural, and recognitional justice into circular energy practices.
+    zone: Result
+    chain: distributive_justice -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessity of an inclusive strategy that incorporates distributive, procedural, and recognitional justice"; reading: justice incorporation is presented as a necessary component (prerequisite) of an inclusive transition; mechanism not stated.
+    chain: procedural_justice -> ENABLES -> energy_transition
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "necessity of an inclusive strategy that incorporates distributive, procedural, and recognitional justice"; reading: procedural justice is presented as a necessary component of an inclusive transition; mechanism not stated.
+    observation: Recognitional justice is also named in the sentence but has no existing concept; it is not coded as a separate bundle.
+END ITEM
+
+ITEM @cerchione2025
+    text: Additionally, the study highlights the importance of developing evaluation tools that balance sustainability with social equity, thereby promoting a decarbonised future that is equitable for all, globally inclusive, and resilient.
+    zone: Conclusion
+END ITEM
+
+ITEM @cerchione2025
+    text: Policymakers and industry leaders should advocate for social frameworks that guarantee equitable participation and outcomes, moving beyond an exclusive focus on resource efficiency.
+    zone: Conclusion
+    chain: policy -> ENABLES -> equity
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social frameworks that guarantee equitable participation and outcomes"; reading: a recommendation proposing that social frameworks secure equitable outcomes, not an empirically tested effect.
+END ITEM
+
+ITEM @cerchione2025
+    text: Looking ahead, future research should concentrate on advancing technologies that support sustainable, inclusive energy transitions on a global scale.
+    zone: Gap
+END ITEM
+
+ITEM @cerchione2025
+    text: Aligning technological innovation with justice is essential to ensure that the transition to a carbon-free future benefits all, particularly those who have been historically marginalised.
+    zone: Conclusion
+    chain: technological_advancement -> ENABLES -> energy_justice
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Aligning technological innovation with justice is essential to ensure that the transition ... benefits all"; reading: alignment is presented as a prerequisite for a just transition, a prescriptive claim.
+END ITEM

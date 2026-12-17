@@ -1,0 +1,22 @@
+SOURCE @buchmann2023
+    description: The paper develops a Responsible Research and Innovation indicator system to steer the design of energy transition innovations and thereby improve their social acceptance.
+    epistemic_model: Responsible Research and Innovation; Innovation studies
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @buchmann2023
+    text: In this paper, we develop a Responsible Research and Innovation (RRI) base indicator system to steer the design of innovations in the field of energy transition innovations and, thus, improve social acceptance of these innovations.
+    zone: Aim
+    chain: sociotechnical_approach -> INFLUENCES -> social_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "steer the design of innovations ... and, thus, improve social acceptance"; reading: the RRI indicator system is proposed as a means to improve acceptance, an untested expectation; insight: responsible design of innovations is framed as a route to social acceptance.
+    observation: The RRI indicator system is mapped to the existing concept sociotechnical_approach.
+END ITEM

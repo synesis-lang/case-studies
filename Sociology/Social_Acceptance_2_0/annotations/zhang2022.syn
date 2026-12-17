@@ -1,0 +1,32 @@
+SOURCE @zhang2022
+    description: The study examines Chinese public attitudes toward EU-China energy cooperation on social media and the role of agenda-setting and opinion leaders in shaping public discussion.
+    epistemic_model: Agenda-setting theory; Political communication
+    method: Not specified
+    technology: Not specified
+    location_type: Not_specified
+    geographic_context: China
+    stakeholders: General public; Opinion leaders
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @zhang2022
+    text: While verified media accounts are key opinion leaders setting the agenda in EU energy politics and trade issues, in energy technology and service issues, verified individual accounts lead opinions.
+    zone: Result
+    chain: media_narrative -> INFLUENCES -> public_awareness
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: verified media accounts on EU energy politics and trade issues
+    note: evidence: "verified media accounts are key opinion leaders setting the agenda"; reading: agenda-setting by media accounts is framed as an effect on public discussion, direction unspecified; insight: opinion leadership differs by issue, with media leading on politics and trade while individuals lead on technology.
+    observation: Concepts approximate the agenda-setting relation; 'public_awareness' stands in for public discussion agenda.
+END ITEM
+
+ITEM @zhang2022
+    text: The study helps understand the role of online opinion leaders in EU-China energy relations and argues that key opinion leaders need to play more active roles in communicating the issues and guiding public discussions.
+    zone: Conclusion
+    chain: communication -> INFLUENCES -> public_engagement
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "need to play more active roles in communicating the issues and guiding public discussions"; reading: a prescription, so hypothetical; insight: opinion leaders' more active communication is expected to shape public discussion of energy cooperation.
+END ITEM

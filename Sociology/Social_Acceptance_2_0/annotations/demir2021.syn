@@ -1,0 +1,53 @@
+SOURCE @demir2021
+    description: The study examines social sensitivity areas and public opposition to wind energy production in Izmir, Turkey's leading city for wind farms.
+    epistemic_model: Environmental sociology; Social acceptance of renewable energy
+    method: Not specified
+    technology: Wind energy
+    location_type: Onshore
+    geographic_context: Izmir
+    stakeholders: Not specified
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @demir2021
+    text: However, several public oppositions are encountered during such transition processes.
+    zone: Background
+    chain: energy_transition -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "several public oppositions are encountered during such transition processes"; reading: opposition by the public is stated as an established context of the transition; insight: the energy transition meets active public resistance.
+END ITEM
+
+ITEM @demir2021
+    text: According to the findings of the study, increasing number of wind farms within the context of Izmir creates a ``saturation'' among the society about wind energy.
+    zone: Result
+    chain: deployment -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "increasing number of wind farms ... creates a saturation among the society"; reading: more wind farms produce societal saturation, read as a negative attitude; insight: concentration of deployment can erode societal tolerance toward wind energy.
+    observation: Saturation is interpreted as a negative attitude toward further wind energy.
+END ITEM
+
+ITEM @demir2021
+    text: In this respect, ``minimum distance'' criteria should be determined for the wind farm site selection to the areas where nature and human activities take place.
+    zone: Conclusion
+    chain: infrastructure_distance -> ENABLES -> site_location
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "minimum distance criteria should be determined for the wind farm site selection"; reading: a prescription that distance criteria are needed for siting, hence Hypothetical; insight: siting decisions are expected to require distance rules to address sensitivity.
+END ITEM
+
+ITEM @demir2021
+    text: Finally, public participation during these processes and being informed is urgent.
+    zone: Conclusion
+    chain: participation -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public participation during these processes and being informed is urgent"; reading: a requirement stated for wind farm processes, hence Hypothetical; insight: participation and information are presented as needed for the wind development process.
+    observation: Being informed is not coded separately; the referent is the wind farm development processes.
+END ITEM

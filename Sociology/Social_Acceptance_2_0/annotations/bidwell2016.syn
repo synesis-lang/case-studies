@@ -1,0 +1,48 @@
+SOURCE @bidwell2016
+    description: Examines whether providing in-depth information about wind energy changes coastal residents' support for wind energy and the strength of their attitudes, testing the information-deficit model.
+    epistemic_model: Information-deficit model; Social psychology of attitudes
+    method: Not specified
+    technology: Wind energy
+    location_type: Not_specified
+    geographic_context: Michigan
+    stakeholders: Coastal residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bidwell2016
+    text: This model assumes that public opposition to technology is based on a lack of quality information.
+    zone: Background
+    chain: knowledge -> INFLUENCES -> public_acceptance
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "public opposition to technology is based on a lack of quality information"; reading: the deficit is coded with the knowledge relation, and the model's assumption is untested here; insight: the deficit model treats opposition as an information problem rather than a values problem.
+    observation: Assumption attributed to the information-deficit model.
+END ITEM
+
+ITEM @bidwell2016
+    text: Although social science has been critical of the information-deficit model, providing information to the public can influence both the substance and quality of attitudes.
+    zone: Background
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "providing information to the public can influence both the substance and quality of attitudes"; reading: asserted as established despite criticism of the model; insight: information can matter for attitudes even where the deficit model is criticised.
+END ITEM
+
+ITEM @bidwell2016
+    text: Compared with a control group, participants who attended information sessions exhibited greater change in both their general support for wind energy and the strength of those attitudes.
+    zone: Result
+    chain: knowledge -> INFLUENCES -> public_support
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants attending information sessions versus control group
+    note: evidence: "greater change in both their general support for wind energy"; reading: the change direction is not stated; insight: information sessions shifted support and attitude strength relative to a control group.
+    chain: knowledge -> INFLUENCES -> attitude
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: participants attending information sessions versus control group
+    note: evidence: "the strength of those attitudes"; reading: attitude strength changed more with information; insight: information strengthens attitudes beyond shifting support.
+    observation: Information is operationalised as the in-depth information sessions.
+END ITEM

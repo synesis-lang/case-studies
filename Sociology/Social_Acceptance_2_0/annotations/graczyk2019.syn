@@ -1,0 +1,38 @@
+SOURCE @graczyk2019
+    description: The study evaluates whether offshore wind power generation in Poland can develop into a backstop technology for the mainstream coal-based electricity system.
+    epistemic_model: Resource economics; Backstop technology theory
+    method: Comparative analysis; LCOE-based financial comparison
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Poland
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @graczyk2019
+    text: The method used was a comparative analysis of the most important factors influencing the costs of developing offshore wind farms.
+    zone: Method
+    chain: regulatory_framework -> INFLUENCES -> cost
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "factors influencing the costs of developing offshore wind farms"; reading: the sentence names cost-influencing factors, listed in the following sentence, including legal regulations and social acceptance; insight: social acceptance is treated as one of several cost drivers of offshore wind development.
+    chain: social_acceptance -> INFLUENCES -> cost
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "factors influencing the costs of developing offshore wind farms"; reading: the sentence names cost-influencing factors, listed in the following sentence, including legal regulations and social acceptance; insight: social acceptance is treated as one of several cost drivers of offshore wind development.
+    observation: The factors are listed in the following sentence of the abstract; only those matching existing concepts are coded.
+END ITEM
+
+ITEM @graczyk2019
+    text: The results show that offshore wind energy technology may allow for cheaper energy production, compared to the dominating coal-based technology, as early as the year 2030.
+    zone: Result
+    chain: technological_advancement -> INFLUENCES -> energy_cost
+    status: Affirmed
+    sign: Negative
+    condition: setting: from 2030 onward, compared with coal-based technology
+    note: evidence: "may allow for cheaper energy production"; reading: results hedged with may but reported as findings; insight: offshore wind becomes cost-competitive with coal within about a decade.
+    observation: Offshore wind technology is mapped to technological_advancement as the closest existing concept.
+END ITEM

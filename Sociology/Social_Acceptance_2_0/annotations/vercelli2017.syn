@@ -1,0 +1,27 @@
+SOURCE @vercelli2017
+    description: The study presents the development of a short introductory film on CCS, designed around emotional needs related to the technology, to improve CCS communication and raise public interest, and tests it with high school students.
+    epistemic_model: Science communication; Environmental psychology
+    method: Not specified
+    technology: CCS
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Students
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @vercelli2017
+    text: CCS communication has proven a tough challenge, particularly for the difficulty in raising interest for the technology, which is still unknown to the majority of the population, and for the complexity of conveying information about its potential for reducing emissions.
+    zone: Background
+    chain: technology_knowledge -> CONSTRAINS -> interest
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "difficulty in raising interest for the technology, which is still unknown to the majority of the population"; reading: lack of knowledge is presented as hindering interest; insight: low public familiarity with CCS limits engagement, which makes communication difficult.
+    chain: message_complexity -> CONSTRAINS -> communication
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the complexity of conveying information about its potential for reducing emissions"; reading: complexity of the message is a stated difficulty for communication; insight: the technical complexity of emissions-reduction information hinders effective CCS communication.
+    observation: The unnamed 'lack of knowledge' is coded as technology_knowledge; the abstract says the technology is unknown to most people.
+END ITEM

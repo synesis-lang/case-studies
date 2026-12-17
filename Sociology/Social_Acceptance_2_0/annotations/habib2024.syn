@@ -1,0 +1,21 @@
+SOURCE @habib2024
+    description: The study assesses the economic advantages and sustainability of household transition from LPG to biogas in Mauritania through a case study.
+    epistemic_model: Energy economics; Sustainability studies
+    method: Case study
+    technology: Biogas
+    location_type: Onshore
+    geographic_context: Mauritania
+    stakeholders: Households; Policymakers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @habib2024
+    text: Biogas production is a clean and economically viable option for Mauritania, which can also be beneficial for reducing the methane emissions footprints of the livestock sector.
+    zone: Conclusion
+    chain: ccs -> INFLUENCES -> emissions
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "beneficial for reducing the methane emissions footprints"; reading: placeholder.
+END ITEM

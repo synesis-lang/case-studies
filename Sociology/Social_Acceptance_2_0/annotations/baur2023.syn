@@ -1,0 +1,53 @@
+SOURCE @baur2023
+    description: Examines how the visual impact (location and design) of large stationary battery storage affects its social acceptability.
+    epistemic_model: Environmental psychology; Visual impact assessment
+    method: Survey
+    technology: Stationary battery storage
+    location_type: Onshore
+    geographic_context: Not specified
+    stakeholders: General public
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @baur2023
+    text: An online survey is conducted by examining the visual impact (location and design) of BS on acceptability.
+    zone: Aim
+    chain: visual_impact -> INFLUENCES -> acceptance
+    status: Investigated
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "examining the visual impact (location and design) of BS on acceptability"; reading: the study tests the effect of visual impact on acceptability; insight: acceptability is treated as dependent on visual siting and design characteristics.
+    observation: Visual_impact is a new concept not in the existing list.
+END ITEM
+
+ITEM @baur2023
+    text: Adapting the design of BS to its surroundings can help to increase acceptability in residential areas, whereas battery storage design does not significantly influence acceptability in locations further away from homes.
+    zone: Result
+    chain: design_adaptation -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: setting: residential areas
+    note: evidence: "Adapting the design of BS to its surroundings can help to increase acceptability in residential areas"; reading: positive effect of design adaptation; insight: design matters only near homes.
+    chain: design_adaptation -> INFLUENCES -> acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: setting: locations further away from homes
+    note: evidence: "does not significantly influence acceptability in locations further away from homes"; reading: non-significant effect; insight: design effect is location dependent.
+    observation: Design_adaptation is a new concept.
+END ITEM
+
+ITEM @baur2023
+    text: The findings support the notion that the location and design of BS affect technology acceptability.
+    zone: Conclusion
+    chain: site_location -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "location and design of BS affect technology acceptability"; reading: findings support an effect; insight: siting is a key lever for acceptance.
+    chain: design_adaptation -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "location and design of BS affect technology acceptability"; reading: design is stated to affect acceptability; insight: design shapes acceptance alongside location.
+END ITEM

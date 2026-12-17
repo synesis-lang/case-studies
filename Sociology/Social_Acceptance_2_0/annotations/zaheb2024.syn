@@ -1,0 +1,26 @@
+SOURCE @zaheb2024
+    description: The study uses the Analytical Hierarchy Process to evaluate and prioritize renewable energy resources for a developing country that depends heavily on imported electricity.
+    epistemic_model: Multi-criteria decision analysis; Energy planning
+    method: Analytical Hierarchy Process; Multi-criteria decision-making
+    technology: Solar energy; Wind energy; Hydro energy
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @zaheb2024
+    text: These results underscore the significant potential for solar energy development, considering its current technological advancements, economic affordability, social acceptance, and environmental friendliness.
+    zone: Conclusion
+    chain: technological_advancement -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: solar energy
+    note: evidence: "considering its current technological advancements"; reading: advancement is presented as a reason for solar's potential, and the wording is not causal; insight: solar's development potential rests on technical, economic and social grounds together.
+    chain: social_acceptance -> INFLUENCES -> deployment
+    status: Affirmed
+    sign: Positive
+    condition: setting: solar energy
+    note: evidence: "social acceptance"; reading: acceptance is named as one consideration behind solar potential; insight: social acceptance is treated as a supporting criterion for solar prioritisation.
+END ITEM

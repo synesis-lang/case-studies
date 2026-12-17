@@ -1,0 +1,22 @@
+SOURCE @coppola2023
+    description: Simulation of sorption-enhanced catalytic methanation in a dual interconnected fluidized bed system to produce synthetic methane for energy storage and grid injection.
+    epistemic_model: Chemical engineering; Process engineering
+    method: Modelling; Thermodynamic analysis
+    technology: Synthetic methane; Sorption-enhanced methanation
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @coppola2023
+    text: This fuel has the main advantage to be already largely used in the current society, with the existence of an extensive transportation and storage infrastructure and a good social acceptance.
+    zone: Background
+    chain: technological_maturity -> INFLUENCES -> social_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "already largely used in the current society"; reading: wording lists existing use and infrastructure alongside good acceptance; the link is loosely stated; insight: established use of a fuel is presented as an advantage coinciding with social acceptance.
+    observation: Referent of 'this fuel' is synthetic methane; the relation is weakly implied, mapped to existing concepts.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @roberts2021
+    description: The study examines psychological factors influencing organisational technology adoption decision making among corporate decision makers in the UK offshore oil and gas sector.
+    epistemic_model: Organisational psychology; Technology adoption
+    method: Case study; Interviews
+    technology: Not specified
+    location_type: Offshore
+    geographic_context: United Kingdom
+    stakeholders: Corporate decision makers; Technology developers
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @roberts2021
+    text: Psychological factors clearly have an impact on their decisions and acceptance behaviours, but these have not been fully explored.
+    zone: Gap
+    chain: personal_and_social_factors -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Psychological factors clearly have an impact on their decisions and acceptance behaviours"; reading: asserted impact without direction; insight: psychological drivers shape acceptance by decision makers yet remain under-explored.
+    observation: Psychological factors mapped to the existing concept personal_and_social_factors.
+END ITEM
+
+ITEM @roberts2021
+    text: The analysis of three technology introduction case studies in the UK offshore O&G sector (including interviews with 22 personnel involved in developing and commercially buying new technology) confirmed the influence of 15 psychological factors on organisational technology adoption decision making.
+    zone: Result
+    chain: personal_and_social_factors -> INFLUENCES -> adoption
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "confirmed the influence of 15 psychological factors on organisational technology adoption decision making"; reading: finding confirms influence, direction not given; insight: organisational technology adoption is shaped by individual psychological factors.
+END ITEM

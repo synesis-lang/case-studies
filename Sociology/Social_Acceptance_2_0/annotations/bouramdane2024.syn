@@ -1,0 +1,22 @@
+SOURCE @bouramdane2024
+    description: Evaluates hydrogen production technologies in Morocco against technical, economic, environmental and social criteria to identify the most suitable options for the country.
+    epistemic_model: Multi-criteria decision analysis; Energy systems assessment
+    method: Multi-Criteria Decision-Making Analytic Hierarchy Process (MCDM-AHP)
+    technology: Hydrogen production technologies; Autothermal reforming with carbon capture and storage; Solar PV; Concentrated solar power; Offshore floating photovoltaic; Onshore wind; Offshore wind
+    location_type: Mixed
+    geographic_context: Morocco
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @bouramdane2024
+    text: Stakeholder perspectives significantly influence technology performance and suitability, with the study underscoring the importance of renewable penetration scenarios, climate change adaptation, and regional suitability.
+    zone: Result
+    chain: stakeholder_perspective -> INFLUENCES -> technology_performance
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "Stakeholder perspectives significantly influence technology performance and suitability"; reading: asserted finding with unsigned effect; insight: stakeholder views shape how technologies are ranked, so suitability is not purely technical.
+    observation: Concepts stakeholder_perspective and technology_performance are new concepts.
+END ITEM

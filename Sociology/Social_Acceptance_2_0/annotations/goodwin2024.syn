@@ -1,0 +1,42 @@
+SOURCE @goodwin2024
+    description: The study investigates desirable sustainability features for renewable hydrogen standards, certification and labelling schemes and the perceived advantages and disadvantages of sustainability certification.
+    epistemic_model: Sustainability governance; Energy policy
+    method: Survey; Mixed-method study
+    technology: Renewable hydrogen
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Experts
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @goodwin2024
+    text: However, being certified as low-carbon, clean, or green hydrogen does not guarantee broader sustainability across economic, environmental, social, or governance dimensions.
+    zone: Gap
+    chain: ccs -> ENABLES -> sustainability_criteria
+    status: Negated
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "does not guarantee broader sustainability"; reading: certification is not sufficient for sustainability; insight: certification labels may not capture wider sustainability dimensions.
+    observation: Concept ccs is used as the closest existing concept for certification; no exact concept exists.
+END ITEM
+
+ITEM @goodwin2024
+    text: Within the confines of the data, some differences in viewpoints emerged based on respondents' geographical and supply chain locations, which were associated with the sharing of costs and benefits.
+    zone: Result
+    chain: site_location -> RELATES-TO -> benefit_distribution
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: geographical and supply chain location of respondents
+    note: evidence: "associated with the sharing of costs and benefits"; reading: association without direction; insight: stakeholders' position shapes views on how costs and benefits are shared.
+END ITEM
+
+ITEM @goodwin2024
+    text: Qualitatively, respondents found the idea of SCL harmonisation attractive but weighed this against the risks of duplication, complicated administrative procedures, and contradictory regulation.
+    zone: Result
+    chain: regulation -> CONSTRAINS -> coordination
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "risks of duplication, complicated administrative procedures, and contradictory regulation"; reading: perceived risks weigh against harmonisation; insight: harmonisation appeal is tempered by administrative and regulatory complexity.
+END ITEM

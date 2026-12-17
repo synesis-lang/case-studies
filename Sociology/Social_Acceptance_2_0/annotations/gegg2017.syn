@@ -1,0 +1,21 @@
+SOURCE @gegg2017
+    description: The paper completes an initial macro-environmental scan of opportunities and threats to a seaweed biofuels industry, highlighting the importance of social acceptance beyond technological aspects.
+    epistemic_model: Strategic management; Socio-technical transitions
+    method: Not specified
+    technology: Seaweed biofuels
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @gegg2017
+    text: Further research is needed to ensure that a proactive approach is used to research and inform stakeholders who will affect the further technological development and commercialization of the industry.
+    zone: Gap
+    chain: stakeholder_perspective -> INFLUENCES -> technological_advancement
+    status: Hypothetical
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "stakeholders who will affect the further technological development and commercialization"; reading: stakeholders are expected to affect development, direction unspecified; insight: stakeholder views are treated as a factor shaping whether the industry develops, so early engagement is argued to matter.
+END ITEM

@@ -1,0 +1,32 @@
+SOURCE @chapman2018
+    description: Examines the reasoning behind Japanese energy users' choices to switch power providers and install rooftop photovoltaic systems, and tests hypothetical future energy scenarios.
+    epistemic_model: Energy social science; Consumer behaviour
+    method: Survey
+    technology: Rooftop solar PV
+    location_type: Onshore
+    geographic_context: Japan
+    stakeholders: General public; Households
+    scale: Meso
+    period: 2017
+END SOURCE
+
+ITEM @chapman2018
+    text: The results show that a significant portion of the public make participatory decisions to gain an economic benefit, while another group appears curious about new technology, seeking information before reaching a decision in order to satisfy their curiosity.
+    zone: Result
+    chain: economic_advantage -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: a significant portion of the public
+    note: evidence: "make participatory decisions to gain an economic benefit"; reading: economic benefit motivates participation, stated as a survey finding; insight: economic gain is a leading motivation for participating in the energy market.
+END ITEM
+
+ITEM @chapman2018
+    text: The results also show that a large portion of the public are relatively conservative in their energy choices, leading to a very passive approach, while a small portion of respondents demonstrated a more active stance.
+    zone: Result
+    chain: attitude -> INFLUENCES -> participation
+    status: Affirmed
+    sign: Negative
+    condition: subgroup: large portion of respondents with conservative energy choices
+    note: evidence: "conservative in their energy choices, leading to a very passive approach"; reading: conservative attitude leads to passive participation; insight: widespread conservatism limits active public participation in energy markets.
+    observation: Conservatism is treated as an attitude; passivity is mapped to reduced participation.
+END ITEM

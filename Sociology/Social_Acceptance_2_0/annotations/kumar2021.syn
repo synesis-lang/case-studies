@@ -1,0 +1,22 @@
+SOURCE @kumar2021
+    description: Review assessing the status and prospects of non-renewable and renewable energy sources, including their problematic aspects, CO2 emissions comparison and barriers to adopting renewables.
+    epistemic_model: Energy studies; Energy transition
+    method: Literature review
+    technology: Renewable energy sources; Fossil fuels
+    location_type: Not_specified
+    geographic_context: India
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @kumar2021
+    text: Problematic aspects of the non-renewable energy sources like adverse environmental impact, supply intemtption fear and energy transition pathways are prmentext A detailed summary of the RESs annual potential and a comparative analysis between fossil and RESs regarding carbon dioxide (CO2) emission are presented and the main barriers and remedial approaches in adaptation of RESs are portrayed.
+    zone: Object
+    chain: fossil_fuel_association -> INFLUENCES -> environmental_impact
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "adverse environmental impact"; reading: non-renewable sources are presented as problematic through adverse environmental impact; insight: environmental harm is framed as a core drawback of non-renewables motivating renewable adoption.
+    observation: Concept fossil_fuel_association is used to represent non-renewable energy sources.
+END ITEM

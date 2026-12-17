@@ -1,0 +1,41 @@
+SOURCE @aly2019
+    description: The study investigates institutional, financial and technological barriers to the deployment of large-scale solar power in Tanzania from a stakeholder-based perspective.
+    epistemic_model: Energy policy; Socio-technical transitions
+    method: Interviews
+    technology: Large-scale solar power
+    location_type: Onshore
+    geographic_context: Tanzania
+    stakeholders: Experts; Policymakers; Investors; Civil society organisations; Development partners; Financial institutions
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @aly2019
+    text: Institutional barriers for the diffusion of large-scale solar power technologies are found to be predominant, and they often trigger financial and technological barriers.
+    zone: Result
+    chain: institutional_barrier -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "Institutional barriers for the diffusion of large-scale solar power technologies are found to be predominant"; reading: barriers limit diffusion, so CONSTRAINS; insight: institutional barriers are the dominant constraint on large-scale solar diffusion.
+    chain: institutional_barrier -> INFLUENCES -> financial_barrier
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "they often trigger financial and technological barriers"; reading: institutional barriers trigger financial barriers; insight: institutional barriers cascade into financial barriers.
+    chain: institutional_barrier -> INFLUENCES -> technological_barrier
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "they often trigger financial and technological barriers"; reading: institutional barriers trigger technological barriers; insight: institutional barriers cascade into technological barriers.
+END ITEM
+
+ITEM @aly2019
+    text: The study consolidates the view that foreign investment and aid directed to expand electrification in Sub-Saharan Africa need to be reshaped in order to be a driving force towards sustainable energy transition in the region.
+    zone: Conclusion
+    chain: foreign_investment -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "need to be reshaped in order to be a driving force"; reading: a prescription, so Hypothetical; insight: foreign investment and aid can drive the transition only if reshaped.
+END ITEM

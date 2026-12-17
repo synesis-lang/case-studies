@@ -1,0 +1,97 @@
+SOURCE @axon2020
+    description: The study investigates the acceptance and community impacts of a biomass energy system implemented in residential buildings in a socioeconomically deprived community near Liverpool, UK.
+    epistemic_model: Not specified
+    method: Mixed methods; Survey; Focus groups; Interviews; Case study
+    technology: Biomass energy system
+    location_type: Onshore
+    geographic_context: Liverpool
+    studied_population: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @axon2020
+    text: The transitions literature has framed energy transitions as a process involving material and social consequences.
+    zone: Background
+END ITEM
+
+ITEM @axon2020
+    text: The implementation of a biomass energy system in residential buildings in a socioeconomically deprived community near Liverpool, UK, is investigated for its acceptance by, and impacts on, the community.
+    zone: Aim
+END ITEM
+
+ITEM @axon2020
+    text: A mixed -methods approach involving questionnaire, focus group and interview data reveal how practical, on -the -ground energy transitions are understood at the community level.
+    zone: Method
+END ITEM
+
+ITEM @axon2020
+    text: Given the changes to how residents pay for their energy in the study community, from prepayment meters to pay -as -you -use methods, considerations of `efficiency' are debated and framed on the cost of energy rather than from an environmental performance perspective.
+    zone: Result
+    chain: payment_method_change -> INFLUENCES -> efficiency_perception
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "considerations of `efficiency' are debated and framed on the cost of energy"; reading: the change in payment method is presented as shaping how efficiency is framed (cost rather than environmental performance); direction not stated.
+END ITEM
+
+ITEM @axon2020
+    text: Although the intention of low -carbon energy transitions in low-income communities is to deliver economic and environmental benefits, many unintended social consequences arose from top -down decision -making choices and implementation mechanisms.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> social_consequences
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "many unintended social consequences arose from top -down decision -making choices and implementation mechanisms"; reading: top-down choices are said to give rise to unintended social consequences; consequences are not signed.
+END ITEM
+
+ITEM @axon2020
+    text: These processes exacerbate economic inequalities and inequities.
+    zone: Result
+    chain: top_down_decision_making -> INFLUENCES -> inequity
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "These processes exacerbate economic inequalities and inequities"; reading: the processes (top-down decisions and implementation mechanisms) are said to worsen inequities, so more of the processes goes with more inequity.
+    observation: "These processes" refers to the top-down decision-making choices and implementation mechanisms of the preceding sentence.
+END ITEM
+
+ITEM @axon2020
+    text: Justice implications arising from this study have clear repercussions for future implementation of similar, and additional, sustainability interventions that attempt to address climate change in the built environment.
+    zone: Conclusion
+END ITEM
+
+ITEM @axon2020
+    text: The successful implementation of a decentralised energy system requires more than a technological approach.
+    zone: Conclusion
+    chain: community_engagement -> ENABLES -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "requires more than a technological approach"; reading: prerequisite claim (non-technological, notably engagement, factors needed for successful implementation); engagement is specified in the next sentence; stated as a requirement, hence hypothetical.
+END ITEM
+
+ITEM @axon2020
+    text: This case study emphasises the need for extensive community engagement when undertaking local energy transitions.
+    zone: Conclusion
+    chain: community_engagement -> ENABLES -> energy_transition
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "the need for extensive community engagement when undertaking local energy transitions"; reading: engagement is presented as a prerequisite for local transitions; a prescriptive requirement, not a tested effect.
+END ITEM
+
+ITEM @axon2020
+    text: In particular, attention needs to be given to how vulnerable people are affected by pricing and given clear information on how to use the new system.
+    zone: Conclusion
+END ITEM
+
+ITEM @axon2020
+    text: Policy recommendations include: the choice of energy technologies should not disrupt vulnerable residents' daily routines and ability to pay; the provision of substantial pre-, during and post -installation community engagement is needed to improve familiarity with new energy systems; and adequate opportunities for listening and responding to residents' concerns prior, during, and after the installation of low -carbon energy systems.
+    zone: Conclusion
+    chain: community_engagement -> INFLUENCES -> familiarity
+    status: Hypothetical
+    sign: Positive
+    condition: phase: pre-, during and post-installation
+    note: evidence: "community engagement is needed to improve familiarity with new energy systems"; reading: recommendation that engagement improves familiarity; proposed effect, not tested.
+END ITEM

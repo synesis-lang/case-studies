@@ -1,0 +1,42 @@
+SOURCE @agaton2020
+    description: The study identifies the economic, environmental and social impact of adopting electric vehicles for public transportation, using the Philippines as a case study.
+    epistemic_model: Energy transition studies; Sustainability assessment
+    method: Case study
+    technology: Electric vehicles
+    location_type: Not_specified
+    geographic_context: Philippines
+    stakeholders: Not specified
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @agaton2020
+    text: Despite the benefits of reducing the dependence on fossil fuels and greenhouse gas emissions, the adoption of electric vehicles faces several obstacles ranging from financing issues, government policies, and public acceptance.
+    zone: Background
+    chain: financing -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "faces several obstacles ranging from financing issues"; reading: financing named as obstacle, so CONSTRAINS; insight: adoption of electric vehicles is limited by financial barriers.
+    chain: policy -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "obstacles ranging from ... government policies"; reading: policy named as obstacle; insight: policy conditions can hinder adoption.
+    chain: public_acceptance -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "obstacles ranging from ... public acceptance"; reading: acceptance deficits listed as an obstacle; insight: public acceptance is treated as a precondition for adoption.
+END ITEM
+
+ITEM @agaton2020
+    text: Using the Philippines as a case study, the findings highlight the economic advantage of investing in electric public transportation with high public acceptance.
+    zone: Result
+    chain: public_acceptance -> ENABLES -> economic_advantage
+    status: Affirmed
+    sign: Not_applicable
+    condition: setting: electric public transportation
+    note: evidence: "economic advantage of investing in electric public transportation with high public acceptance"; reading: advantage is stated under high acceptance; insight: economic benefit is presented as holding when acceptance is high.
+    observation: The relation is implied by the wording 'with high public acceptance'.
+END ITEM

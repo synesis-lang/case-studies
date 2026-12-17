@@ -1,0 +1,47 @@
+SOURCE @chomac-pierzecka2024
+    description: The study analyses the importance of offshore wind farms in Poland's energy system and assesses public perception of their construction.
+    epistemic_model: Social acceptance of renewable energy; Energy economics
+    method: Literature review; Survey; Statistical analysis
+    technology: Offshore wind
+    location_type: Offshore
+    geographic_context: Poland
+    stakeholders: General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @chomac-pierzecka2024
+    text: The main motivation for majority support of the measure in question are economic reasons, which are connected with the expectation of a real price reduction per 1 kW of energy, as well as increased attractiveness of the region due to investments in this area.
+    zone: Result
+    chain: energy_cost -> INFLUENCES -> support
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "expectation of a real price reduction per 1 kW of energy"; reading: expected lower energy price motivates support; insight: economic expectations, not environmental benefits, drive majority support for offshore wind.
+    chain: economic_advantage -> INFLUENCES -> support
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "increased attractiveness of the region due to investments"; reading: regional economic benefit motivates support; insight: regional investment gains reinforce local backing.
+    observation: Regional attractiveness is coded as economic_advantage.
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: The main concern with the measure relates to environmental aspects, with concerns about the functioning of ecosystems in light of the construction and subsequent operation of wind farms.
+    zone: Result
+    chain: environmental_impact -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "concerns about the functioning of ecosystems"; reading: ecosystem concerns are the main worry about construction and operation; insight: environmental concern is the principal source of reservations about offshore wind.
+END ITEM
+
+ITEM @chomac-pierzecka2024
+    text: Negative public opinion is also signalled in relation to the potential risk of landscape change in a direction that is undesirable for the studied developed coastal tourist region in Poland.
+    zone: Result
+    chain: visual_impact -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Negative
+    condition: study scope
+    note: evidence: "potential risk of landscape change"; reading: perceived landscape change is linked to negative opinion; insight: landscape concerns weigh heavily in tourism-dependent coastal regions.
+END ITEM

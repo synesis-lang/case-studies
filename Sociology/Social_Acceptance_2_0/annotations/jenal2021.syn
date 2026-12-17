@@ -1,0 +1,21 @@
+SOURCE @jenal2021
+    description: The study examines how far social conflict over the 5G expansion in Germany has progressed and what significance socio-economic contexts have for regulating it, addressing a gap in acceptance and conflict research.
+    epistemic_model: Conflict theory (Dahrendorf); Bourdieu's socio-economic contextualization
+    method: Content analysis
+    technology: 5G wireless technology
+    location_type: Onshore
+    geographic_context: Germany
+    stakeholders: Citizens' initiatives
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @jenal2021
+    text: As with other large-scale infrastructure projects such as the expansion of renewable energies as part of the energy transition in Germany, the plans for implementation are meeting with great resistance from the population, sometimes resulting in arson attacks on 5G transmission masts.
+    zone: Background
+    chain: deployment -> CONTESTED-BY -> citizens
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "meeting with great resistance from the population"; reading: implementation plans are actively resisted by citizens, so CONTESTED-BY with the object first; insight: infrastructure rollouts such as 5G face resistance that can turn into violence, comparable to renewable energy expansion.
+END ITEM

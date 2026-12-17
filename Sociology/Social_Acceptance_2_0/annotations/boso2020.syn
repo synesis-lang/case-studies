@@ -1,0 +1,33 @@
+SOURCE @boso2020
+    description: The study explores residents' narratives of resistance to technological change in energy transitions away from firewood heating in two polluted southern Chilean cities.
+    epistemic_model: Innovation systems theory; Socio-technical transitions
+    method: Interviews; Content analysis
+    technology: Not specified
+    location_type: Onshore
+    geographic_context: Temuco; Padre Las Casas
+    stakeholders: Residents
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @boso2020
+    text: The narrative dichotomy between hero and horror stories emerges as a social mechanism capable of slowing the diffusion of emerging energy technologies.
+    zone: Result
+    chain: media_narrative -> CONSTRAINS -> adoption
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "social mechanism capable of slowing the diffusion of emerging energy technologies"; reading: narratives are said to slow diffusion, so a constraint; insight: hero and horror narratives can hinder uptake of new energy technologies as a social mechanism.
+    observation: Diffusion of emerging technologies is coded as adoption.
+END ITEM
+
+ITEM @boso2020
+    text: The results show the relevance of early events in energy transitions in the development of these transitions.
+    zone: Result
+    chain: action -> INFLUENCES -> energy_transition
+    status: Affirmed
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "relevance of early events in energy transitions in the development of these transitions"; reading: early events matter for later development, with no direction given; insight: early events shape how energy transitions later unfold.
+    observation: Early events are coded as action.
+END ITEM

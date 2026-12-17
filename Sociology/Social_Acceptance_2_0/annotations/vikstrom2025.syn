@@ -1,0 +1,52 @@
+SOURCE @vikstrom2025
+    description: The study seeks to understand how participatory design methods and the integration of renewable energy techniques such as photovoltaics can contribute to more democratic, sustainable and livable urban planning in the energy transition.
+    epistemic_model: Participatory design; Urban planning; Socio-technical transitions
+    method: Workshop
+    technology: Photovoltaics
+    location_type: Onshore
+    geographic_context: Northern Sweden
+    stakeholders: Residents; Local authorities; Developers
+    scale: Micro
+    period: Not specified
+END SOURCE
+
+ITEM @vikstrom2025
+    text: This paper seeks to understand how participatory design methods and the integration of renewable energy techniques like photovoltaics can contribute to more democratic, sustainable, and livable urban planning in the age of energy transition.
+    zone: Aim
+    chain: participation -> INFLUENCES -> land_use_planning
+    status: Investigated
+    sign: Positive
+    condition: study scope
+    note: evidence: "how participatory design methods and the integration of renewable energy techniques like photovoltaics can contribute to more democratic, sustainable, and livable urban planning"; reading: aim asks whether participation contributes to better planning; insight: participation is framed as a route to more democratic and sustainable urban planning.
+    observation: Planning is mapped to land_use_planning as the closest existing concept.
+END ITEM
+
+ITEM @vikstrom2025
+    text: The stakeholder workshop indicates that co-operations between multiple stakeholders and the development of participatory methods are essential for addressing the problematic issues associated with e.g., building regulations and community shared electricity.
+    zone: Result
+    chain: public_private_cooperation -> ENABLES -> institutional_reform
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: municipality and local energy company stakeholders
+    note: evidence: "co-operations between multiple stakeholders ... are essential for addressing the problematic issues"; reading: essential implies a prerequisite; hedged with 'indicates'; insight: cooperation among stakeholders is seen as a precondition for resolving regulatory and community electricity problems.
+    chain: participation -> ENABLES -> institutional_reform
+    status: Affirmed
+    sign: Not_applicable
+    condition: subgroup: municipality and local energy company stakeholders
+    note: evidence: "the development of participatory methods are essential for addressing the problematic issues"; reading: essential implies a prerequisite; insight: participatory methods are treated as necessary for tackling regulatory barriers.
+END ITEM
+
+ITEM @vikstrom2025
+    text: Fostering collaboration, and promoting inclusive decision-making, can lead to more effective and sustainable practices, better regulatory frameworks, and improved outcomes for communities.
+    zone: Conclusion
+    chain: public_private_cooperation -> INFLUENCES -> regulatory_framework
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "Fostering collaboration ... can lead to ... better regulatory frameworks"; reading: modal 'can lead to' is a prospective claim; insight: collaboration is expected to improve regulatory frameworks.
+    chain: participation -> INFLUENCES -> regulatory_framework
+    status: Hypothetical
+    sign: Positive
+    condition: study scope
+    note: evidence: "promoting inclusive decision-making, can lead to ... better regulatory frameworks"; reading: prospective claim; insight: inclusive decision-making is expected to improve regulatory outcomes.
+END ITEM

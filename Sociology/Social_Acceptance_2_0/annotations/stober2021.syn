@@ -1,0 +1,22 @@
+SOURCE @stober2021
+    description: The study assesses the quality of participatory processes in renewable energy projects across European regions, addressing the dominance of single case studies in research on participation and acceptance.
+    epistemic_model: Participatory planning; Energy social science
+    method: Comparative qualitative inventory
+    technology: Renewable energy technologies
+    location_type: Not_specified
+    geographic_context: Europe
+    stakeholders: Not specified
+    scale: Macro
+    period: Not specified
+END SOURCE
+
+ITEM @stober2021
+    text: Recent literature highlights that the quality of participatory planning is decisive for the acceptance of renewable energy technologies.
+    zone: Background
+    chain: participation -> INFLUENCES -> technology_acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "quality of participatory planning is decisive for the acceptance"; reading: causal wording of decisive influence, direction positive; insight: the quality of participation, not mere presence, is framed as the determinant of acceptance.
+    observation: Established claim from prior literature, not this study's finding.
+END ITEM

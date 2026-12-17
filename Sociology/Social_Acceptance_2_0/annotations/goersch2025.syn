@@ -1,0 +1,59 @@
+SOURCE @goersch2025
+    description: The study examines how stable public acceptability judgements towards novel and established energy technologies are over time and which factors influence this stability.
+    epistemic_model: Social psychology; Attitude theory
+    method: Survey experiments; Longitudinal design
+    technology: Geothermal energy; CCS; Onshore wind; Nuclear energy
+    location_type: Not_specified
+    geographic_context: Netherlands
+    stakeholders: Students; General public
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @goersch2025
+    text: As expected, acceptability judgements are less stable for novel (i.e., geothermal energy and CCS) than for established technologies (i.e., wind and nuclear energy).
+    zone: Result
+    chain: technological_maturity -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: subgroup: novel versus established technologies
+    note: evidence: "less stable for novel"; reading: technology novelty affects stability of acceptability judgements; maturity is the proxy concept; insight: acceptance of novel technologies is more volatile than that of established ones.
+    observation: Concept acceptance stands for stability of acceptability judgements.
+END ITEM
+
+ITEM @goersch2025
+    text: Moreover, the more ambivalent people felt towards a technology and the less an energy technology was personally important to them, the less stable their acceptability judgements.
+    zone: Result
+    chain: attitude -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Negative
+    condition: moderator: ambivalence
+    note: evidence: "the more ambivalent people felt"; reading: ambivalence lowers stability; insight: mixed feelings make acceptability judgements less stable.
+    chain: interest -> INFLUENCES -> acceptance
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "less ... personally important"; reading: personal importance raises stability; insight: personally important technologies yield more stable judgements.
+    observation: Acceptance denotes stability of acceptability judgements; interest approximates perceived personal importance.
+END ITEM
+
+ITEM @goersch2025
+    text: Yet, neither knowledge nor personal values were significantly related to stability of acceptability judgements.
+    zone: Result
+    chain: knowledge -> RELATES-TO -> acceptance
+    status: Inconclusive
+    sign: Unspecified
+    condition: study scope
+    note: evidence: "neither knowledge ... significantly related"; reading: non-significant association; insight: knowing more about a technology does not make judgements more stable.
+END ITEM
+
+ITEM @goersch2025
+    text: Interestingly, acceptability judgements were associated with citizenship behavior regardless of how stable acceptability judgements were.
+    zone: Result
+    chain: acceptance -> RELATES-TO -> action
+    status: Affirmed
+    sign: Unspecified
+    condition: moderator: stability of judgements does not alter it
+    note: evidence: "associated with citizenship behavior regardless"; reading: association holds irrespective of stability; insight: even unstable acceptability judgements go with citizenship behaviour.
+    observation: Action stands for citizenship behaviour.
+END ITEM

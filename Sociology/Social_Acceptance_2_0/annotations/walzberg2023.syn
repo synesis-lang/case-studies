@@ -1,0 +1,32 @@
+SOURCE @walzberg2023
+    description: The study presents a reinforcement learning methodology that minimizes contention risks and maximizes renewable energy production in wind turbine siting decisions, tested on a case study in Illinois.
+    epistemic_model: Operations research; Energy systems analysis
+    method: Modelling; Case study
+    technology: Onshore wind; Solar PV
+    location_type: Onshore
+    geographic_context: Illinois
+    stakeholders: Not specified
+    scale: Meso
+    period: 2022-2035
+END SOURCE
+
+ITEM @walzberg2023
+    text: Results show that using RL halves potential delays due to contention compared to a random decision process.
+    zone: Result
+    chain: design_adaptation -> INFLUENCES -> conflict
+    status: Affirmed
+    sign: Negative
+    condition: setting: reinforcement learning siting compared with random decision process
+    note: evidence: "using RL halves potential delays due to contention"; reading: RL-based siting reduces contention-related delays, so a negative influence; insight: optimized siting decisions can substantially reduce contention-driven deployment delays.; mechanism: RL minimizes contention risks during siting decisions.
+    observation: The concept design_adaptation stands in for the RL-based siting approach; no closer existing concept was available.
+END ITEM
+
+ITEM @walzberg2023
+    text: However, the fast pace at which they are projected to be deployed in the United States (US) and the world poses numerous technical and nontechnical challenges, such as in terms of their integration into the electricity grid, public opposition and competition for land use.
+    zone: Background
+    chain: public_support -> CONSTRAINS -> deployment
+    status: Affirmed
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "fast pace ... poses numerous technical and nontechnical challenges, such as ... public opposition"; reading: public opposition is named as a challenge to rapid deployment; insight: rapid deployment targets heighten exposure to public opposition as a barrier; the lack of public support is the deficit.
+END ITEM

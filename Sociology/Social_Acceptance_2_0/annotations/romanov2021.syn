@@ -1,0 +1,31 @@
+SOURCE @romanov2021
+    description: The study introduces a serious game about district heating and its transformation from fossil-based to renewable-based supply, aiming to build public awareness, understanding and acceptance of the technology.
+    epistemic_model: Serious games and gamification in education; Socio-technical transitions
+    method: Literature review; Modelling
+    technology: District heating
+    location_type: Not_specified
+    geographic_context: Not specified
+    stakeholders: Not specified
+    scale: Not_specified
+    period: Not specified
+END SOURCE
+
+ITEM @romanov2021
+    text: However, public awareness, understanding and acceptance of the technology are required.
+    zone: Background
+    chain: public_awareness -> ENABLES -> acceptance
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "public awareness, understanding and acceptance of the technology are required"; reading: stated as a requirement for DH to contribute to climate goals, so a prerequisite and Hypothetical; insight: awareness and understanding are framed as preconditions for DH acceptance.
+END ITEM
+
+ITEM @romanov2021
+    text: At the same time, gamification has been identified as a viable teaching and learning method in higher education, which might be also appealing to non-professionals and might bridge their knowledge gap in DH.
+    zone: Background
+    chain: education_training -> INFLUENCES -> knowledge
+    status: Hypothetical
+    sign: Positive
+    condition: setting: gamification as teaching method for non-professionals
+    note: evidence: "might bridge their knowledge gap in DH"; reading: hedged with might, so an untested possibility; insight: gamified learning is proposed as a route to close the DH knowledge gap among laypeople.
+END ITEM

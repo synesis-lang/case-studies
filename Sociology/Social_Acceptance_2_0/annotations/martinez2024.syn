@@ -1,0 +1,57 @@
+SOURCE @martinez2024
+    description: The study identifies sites in Mexico for efficient Marine Renewable Energy production while considering socioeconomic needs, environmental risks and societal acceptance, in the context of the SDGs.
+    epistemic_model: Sustainable development; Socio-technical transitions
+    method: Modelling; Spatial analysis
+    technology: Marine renewable energy; Nearshore wind; Wave energy; Marine currents; Ocean thermal energy
+    location_type: Offshore
+    geographic_context: Mexico
+    stakeholders: Residents
+    scale: Meso
+    period: Not specified
+END SOURCE
+
+ITEM @martinez2024
+    text: The results show that electricity needs are greater in the 11 states where levels of marginalization are highest.
+    zone: Result
+    chain: marginalization -> INFLUENCES -> energy_demand
+    status: Affirmed
+    sign: Positive
+    condition: study scope
+    note: evidence: "electricity needs are greater in the 11 states where levels of marginalization are highest"; reading: association reported as a finding, read as marginalization raising electricity needs; insight: energy needs are concentrated where marginalization is highest, linking deployment to equity.
+END ITEM
+
+ITEM @martinez2024
+    text: However, because Mexico is home to significant natural coastal ecosystems and protected species, care is necessary to produce electricity while protecting Mexico's megadiversity.
+    zone: Conclusion
+    chain: environmental_impact -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "care is necessary to produce electricity while protecting Mexico's megadiversity"; reading: a requirement, hence hypothetical; insight: ecological richness limits how freely marine energy can be produced.
+    observation: Environmental_impact stands for the concern about protecting ecosystems and species.
+END ITEM
+
+ITEM @martinez2024
+    text: Social perception of the use of MRE is variable: the inhabitants of some locations are willing to accept the new technologies, whereas those in others are not.
+    zone: Result
+    chain: site_location -> INFLUENCES -> public_acceptance
+    status: Affirmed
+    sign: Unspecified
+    condition: subgroup: inhabitants of different locations
+    note: evidence: "inhabitants of some locations are willing to accept the new technologies, whereas those in others are not"; reading: acceptance varies by location, direction unspecified; insight: acceptance is locally differentiated, so national feasibility does not imply uniform support.
+END ITEM
+
+ITEM @martinez2024
+    text: MRE production in Mexico is feasible but will face environmental and social issues that must be addressed before deploying new devices in the oceans.
+    zone: Conclusion
+    chain: environmental_impact -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will face environmental and social issues that must be addressed before deploying"; reading: a future requirement, hypothetical; insight: feasibility is conditional on resolving environmental and social issues before deployment.
+    chain: social_barrier -> CONSTRAINS -> deployment
+    status: Hypothetical
+    sign: Not_applicable
+    condition: study scope
+    note: evidence: "will face environmental and social issues that must be addressed before deploying"; reading: a future requirement, hypothetical; insight: feasibility is conditional on resolving environmental and social issues before deployment.
+END ITEM
