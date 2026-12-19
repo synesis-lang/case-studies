@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mc6_52
     verso: Mc 6.52
+    passage: Mrk 6:52
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entendido
@@ -12,10 +13,12 @@ ITEM @mc6_52
     evidencia: entendido (συνηκαν) tem como objeto a maravilha dos pães (επι τοις αρτοις), introduzido pela preposição επι
     chain: syniemi -> APREENDE -> artos
     nota: a Almeida traduz επι τοις αρτοις como "a maravilha dos pães", explicitando o que os discípulos não entenderam sobre os pães
+    estado: proposed
 END ITEM
 
 ITEM @mc6_52
     verso: Mc 6.52
+    passage: Mrk 6:52
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entendido
@@ -25,10 +28,12 @@ ITEM @mc6_52
     evidencia: não tinham entendido (ου συνηκαν) é explicado pela conjunção causal porque (γαρ): seus corações estavam endurecidos (ην η καρδια αυτων πεπωρωμενη). O endurecimento (πεπωρωμενη) bloqueia o entendimento
     chain: syniemi -> IMPEDIDO_POR -> poroo
     nota: a negação do entendimento é duplamente marcada, pelo advérbio ου e pela explicação causal do endurecimento
+    estado: proposed
 END ITEM
 
 ITEM @mc6_52
     verso: Mc 6.52
+    passage: Mrk 6:52
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entendido
@@ -37,10 +42,12 @@ ITEM @mc6_52
     trecho_gr: ου γαρ συνηκαν επι τοις αρτοις ην γαρ η καρδια αυτων πεπωρωμενη
     evidencia: o endurecimento (πεπωρωμενη) está nos corações (η καρδια) deles, o verbo πεπωρωμενη concorda com καρδια, que é o sujeito da oração
     chain: syniemi -> IMPEDIDO_POR -> poroo -> RESIDE_EM -> kardia
+    estado: proposed
 END ITEM
 
 ITEM @mc6_52
     verso: Mc 6.52
+    passage: Mrk 6:52
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entendido
@@ -50,4 +57,5 @@ ITEM @mc6_52
     evidencia: [implícito] os discípulos são o sujeito do verbo συνηκαν (3ª pessoa do plural), identificados no contexto como aqueles que estavam no barco com Jesus (Mc 6.49-51)
     chain: mathetes -> EXERCE -> syniemi
     nota: o sujeito não está explícito no versículo, mas é recuperado do contexto narrativo, os discípulos que viram Jesus andar sobre o mar e se maravilharam
+    estado: proposed
 END ITEM

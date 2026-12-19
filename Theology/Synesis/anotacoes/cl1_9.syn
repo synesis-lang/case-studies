@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @cl1_9
     verso: Cl 1.9
+    passage: Col 1:9
     forma_gr: συνεσει
     lema: synesis
     termo_pt: inteligência
@@ -11,10 +12,12 @@ ITEM @cl1_9
     trecho_gr: εν παση σοφια και συνεσει
     evidencia: sapiência (σοφια) e inteligência (συνεσει) coordenadas por και, sob o mesmo εν παση
     chain: synesis -> ASSOCIA_SE_A -> sophia
+    estado: proposed
 END ITEM
 
 ITEM @cl1_9
     verso: Cl 1.9
+    passage: Col 1:9
     forma_gr: συνεσει
     lema: synesis
     termo_pt: inteligência
@@ -23,10 +26,12 @@ ITEM @cl1_9
     trecho_gr: συνεσει πνευματικη
     evidencia: espiritual (πνευματικη) qualifica inteligência (συνεσει) por concordância de caso dativo
     chain: pneumatikos -> QUALIFICA -> synesis
+    estado: proposed
 END ITEM
 
 ITEM @cl1_9
     verso: Cl 1.9
+    passage: Col 1:9
     forma_gr: συνεσει
     lema: synesis
     termo_pt: inteligência
@@ -35,10 +40,12 @@ ITEM @cl1_9
     trecho_gr: την επιγνωσιν του θεληματος αυτου εν παση σοφια και συνεσει
     evidencia: o conhecimento (την επιγνωσιν) é recebido εν (em) toda sapiência e inteligência (συνεσει)
     chain: synesis -> MEIO_DE -> epignosis
+    estado: proposed
 END ITEM
 
 ITEM @cl1_9
     verso: Cl 1.9
+    passage: Col 1:9
     forma_gr: συνεσει
     lema: synesis
     termo_pt: inteligência
@@ -47,4 +54,5 @@ ITEM @cl1_9
     trecho_gr: πληρωθητε την επιγνωσιν του θεληματος αυτου εν παση σοφια και συνεσει
     evidencia: [implícito] Deus é o agente do passivo divino πληρωθητε (sejais cheios)
     chain: theos -> CONCEDE -> synesis
+    estado: proposed
 END ITEM

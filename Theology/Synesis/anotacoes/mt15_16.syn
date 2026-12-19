@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt15_16
     verso: Mt 15.16
+    passage: Mat 15:16
     forma_gr: ασυνετοι
     lema: asynetos
     termo_pt: sem entendimento
@@ -12,5 +13,7 @@ ITEM @mt15_16
     evidencia: [implícito] vós outros (υμεις), sujeito de estais (εστε) sem entendimento (ασυνετοι), são os discípulos, por quem Pedro pede a explicação (Mt 15.15)
     chain: mathetes -> EXERCE -> asynetos
     nota: A pergunta de Jesus pressupõe que os discípulos deveriam ter entendimento, mas ainda não o exercem.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome como nó: substituído pelo referente
 END ITEM
 

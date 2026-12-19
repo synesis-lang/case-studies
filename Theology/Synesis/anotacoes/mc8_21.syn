@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mc8_21
     verso: Mc 8.21
+    passage: Mrk 8:21
     forma_gr: συνιετε
     lema: syniemi
     termo_pt: entendeis
@@ -12,5 +13,6 @@ ITEM @mc8_21
     evidencia: [implícito] os discípulos (αυτοις) são o sujeito do verbo συνιετε (entendeis), que está na segunda pessoa do plural.
     chain: mathetes -> EXERCE -> syniemi
     nota: A pergunta retórica com πως ου pressupõe que eles não estão entendendo; a polaridade negada reflete a negação explícita ου.
+    estado: proposed
 END ITEM
 

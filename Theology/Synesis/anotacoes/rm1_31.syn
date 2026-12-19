@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @rm1_31
     verso: Rm 1.31
+    passage: Rom 1:31
     forma_gr: ασυνετους
     lema: asynetos
     termo_pt: Sem entendimento
@@ -12,10 +13,12 @@ ITEM @rm1_31
     evidencia: sem entendimento (ασυνετους) e quebrantadores de concertos (ασυνθετους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
     chain: asynetos -> ASSOCIA_SE_A -> asynthetos
     nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+    estado: proposed
 END ITEM
 
 ITEM @rm1_31
     verso: Rm 1.31
+    passage: Rom 1:31
     forma_gr: ασυνετους
     lema: asynetos
     termo_pt: Sem entendimento
@@ -25,10 +28,12 @@ ITEM @rm1_31
     evidencia: sem entendimento (ασυνετους) e sem afeto natural (αστοργους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
     chain: asynetos -> ASSOCIA_SE_A -> astorgos
     nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+    estado: proposed
 END ITEM
 
 ITEM @rm1_31
     verso: Rm 1.31
+    passage: Rom 1:31
     forma_gr: ασυνετους
     lema: asynetos
     termo_pt: Sem entendimento
@@ -38,10 +43,12 @@ ITEM @rm1_31
     evidencia: sem entendimento (ασυνετους) e irreconciliáveis (ασπονδους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
     chain: asynetos -> ASSOCIA_SE_A -> aspondos
     nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+    estado: proposed
 END ITEM
 
 ITEM @rm1_31
     verso: Rm 1.31
+    passage: Rom 1:31
     forma_gr: ασυνετους
     lema: asynetos
     termo_pt: Sem entendimento
@@ -51,5 +58,6 @@ ITEM @rm1_31
     evidencia: sem entendimento (ασυνετους) e sem misericórdia (ανελεημονας) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética
     chain: asynetos -> ASSOCIA_SE_A -> aneleemon
     nota: a Almeida traduz o adjetivo ασυνετους pela locução prepositiva "sem entendimento"
+    estado: proposed
 END ITEM
 

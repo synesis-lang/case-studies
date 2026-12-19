@@ -175,6 +175,7 @@ def montar(d: dict) -> dict:
             "polaridade": um(x["polaridade"]),
             "trecho_leitura": um(x.get("trecho_pt")), "trecho_gr": um(x.get("trecho_gr")),
             "evidencia": ev, "nota": um(x.get("nota")), "implicito": ev.startswith("[implícito]"),
+            "passage": um(x.get("passage")), "estado": um(x.get("estado")), "revisao": um(x.get("revisao")),
             "cadeia": cadeia, "historico": [h for h in historico.get((rid, cadeia_txt(cadeia)), [])
                                             if not h["verso"] or h["verso"] == um(x["verso"])],
         })
@@ -471,7 +472,7 @@ def exportar_relacoes(dados: dict) -> None:
             "id": it["id"], "recorte": it["recorte"], "verso": it["ref"], "forma_gr": it["forma_gr"],
             "lema": it["lema"], "polaridade": it["polaridade"], "trecho_gr": it["trecho_gr"],
             "cadeia": cadeia_txt(it["cadeia"]), "evidencia": it["evidencia"], "nota": it["nota"] or "",
-            "implicito": it["implicito"],
+            "implicito": it["implicito"], "passage": it["passage"], "estado": it["estado"], "revisao": it["revisao"] or "",
         })
     with (WEB / "relacoes.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(linhas[0]))

@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt11_25
     verso: Mt 11.25
+    passage: Mat 11:25
     forma_gr: συνετων
     lema: synetos
     termo_pt: entendidos
@@ -12,10 +13,12 @@ ITEM @mt11_25
     evidencia: entendidos (συνετων) e sábios (σοφων) coordenados por και, sob a mesma preposição απο
     chain: synetos -> ASSOCIA_SE_A -> sophos
     nota: a Almeida traduz o adjetivo plural συνετων pelo substantivo plural "entendidos"
+    estado: proposed
 END ITEM
 
 ITEM @mt11_25
     verso: Mt 11.25
+    passage: Mat 11:25
     forma_gr: συνετων
     lema: synetos
     termo_pt: entendidos
@@ -25,10 +28,13 @@ ITEM @mt11_25
     evidencia: [implícito] Deus (πατερ) é o sujeito do verbo απεκρυψας (escondeste), que oculta ταυτα (estas coisas) απο (de) entendidos (συνετων)
     chain: pater -> REMOVE -> synetos
     nota: a remoção recai sobre o objeto ταυτα, mas o alvo pessoal são os entendidos; a relação captura que Deus oculta algo dos entendidos
+    estado: revised
+    revisao: 2ª revisão (após a ontologia): o texto nomeia o agente: Pai (πατερ)
 END ITEM
 
 ITEM @mt11_25
     verso: Mt 11.25
+    passage: Mat 11:25
     forma_gr: συνετων
     lema: synetos
     termo_pt: entendidos
@@ -38,4 +44,5 @@ ITEM @mt11_25
     evidencia: entendidos (συνετων) e meninos (νηπιοις) em antítese explícita: Deus escondeu απο (de) entendidos e revelou (απεκαλυψας) a meninos
     chain: synetos -> OPOE_SE_A -> nepios
     nota: a antítese é marcada pela oposição entre απο σοφων και συνετων e νηπιοις, com verbos contrastantes (esconder vs. revelar)
+    estado: proposed
 END ITEM

@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @lc2_47
     verso: Lc 2.47
+    passage: Luk 2:47
     forma_gr: συνεσει
     lema: synesis
     termo_pt: entendimento
@@ -12,10 +13,12 @@ ITEM @lc2_47
     evidencia: entendimento (συνεσει) e respostas (αποκρισεσιν) coordenados por και, ambos regidos por επι
     chain: synesis -> ASSOCIA_SE_A -> apokrisis
     nota: a Almeida traduz επι τη συνεσει por "por seu entendimento", usando preposição causal
+    estado: proposed
 END ITEM
 
 ITEM @lc2_47
     verso: Lc 2.47
+    passage: Luk 2:47
     forma_gr: συνεσει
     lema: synesis
     termo_pt: entendimento
@@ -25,10 +28,12 @@ ITEM @lc2_47
     evidencia: todos os que o ouviam ficavam fora de si (εξισταντο) por causa de (επι) seu entendimento (συνεσει); επι com dativo indica causa
     chain: synesis -> RESULTA_EM -> existemi
     nota: a Almeida traduz επι τη συνεσει por "por seu entendimento", usando preposição causal
+    estado: proposed
 END ITEM
 
 ITEM @lc2_47
     verso: Lc 2.47
+    passage: Luk 2:47
     forma_gr: συνεσει
     lema: synesis
     termo_pt: entendimento
@@ -38,5 +43,7 @@ ITEM @lc2_47
     evidencia: [implícito] entendimento (συνεσει) é de Jesus (αυτου, genitivo de posse)
     chain: iesous -> EXERCE -> synesis
     nota: a Almeida traduz επι τη συνεσει por "por seu entendimento", usando preposição causal
+    estado: revised
+    revisao: 2ª revisão (após a ontologia): αυτου refere-se a Jesus, nomeado no contexto
 END ITEM
 

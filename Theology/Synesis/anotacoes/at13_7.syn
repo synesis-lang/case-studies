@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @at13_7
     verso: At 13.7
+    passage: Act 13:7
     forma_gr: συνετω
     lema: synetos
     termo_pt: prudente
@@ -12,10 +13,12 @@ ITEM @at13_7
     evidencia: prudente (συνετω) qualifica varão (ανδρι), com o adjetivo no dativo singular masculino concordando em caso, gênero e número com o substantivo.
     chain: synetos -> QUALIFICA -> aner
     nota: a Almeida traduz ανδρι συνετω como "varão prudente", preservando a função atributiva do adjetivo.
+    estado: proposed
 END ITEM
 
 ITEM @at13_7
     verso: At 13.7
+    passage: Act 13:7
     forma_gr: συνετω
     lema: synetos
     termo_pt: prudente
@@ -25,10 +28,12 @@ ITEM @at13_7
     evidencia: Sérgio Paulo (σεργιω παυλω) é o varão prudente (ανδρι συνετω); o adjetivo prudente está em aposição ao nome do procônsul, indicando que ele possui essa qualidade.
     chain: sergios_paulos -> EXERCE -> synetos
     nota: a Almeida traduz ανδρι συνετω como "varão prudente", preservando a função atributiva do adjetivo.
+    estado: proposed
 END ITEM
 
 ITEM @at13_7
     verso: At 13.7
+    passage: Act 13:7
     forma_gr: συνετω
     lema: synetos
     termo_pt: prudente
@@ -38,5 +43,6 @@ ITEM @at13_7
     evidencia: Sérgio Paulo é ao mesmo tempo procônsul (ανθυπατω) e varão prudente (ανδρι συνετω); os dois títulos estão coordenados pela aposição, associando a prudência ao ofício.
     chain: synetos -> ASSOCIA_SE_A -> anthypatos
     nota: a Almeida traduz ανδρι συνετω como "varão prudente", preservando a função atributiva do adjetivo.
+    estado: proposed
 END ITEM
 

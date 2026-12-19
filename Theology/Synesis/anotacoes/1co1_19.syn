@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @1co1_19
     verso: 1Co 1.19
+    passage: 1Co 1:19
     forma_gr: συνεσιν
     lema: synesis
     termo_pt: inteligência
@@ -12,10 +13,12 @@ ITEM @1co1_19
     evidencia: [implícito] Deus é o sujeito do verbo αθετησω (aniquilarei), que expressa a ação de anular a inteligência (συνεσιν).
     chain: theos -> REMOVE -> synesis
     nota: A Almeida traduz αθετησω por "aniquilarei".
+    estado: proposed
 END ITEM
 
 ITEM @1co1_19
     verso: 1Co 1.19
+    passage: 1Co 1:19
     forma_gr: συνεσιν
     lema: synesis
     termo_pt: inteligência
@@ -25,10 +28,12 @@ ITEM @1co1_19
     evidencia: inteligência (συνεσιν) dos entendidos (συνετων): genitivo de posse, indicando que os entendidos possuem a inteligência.
     chain: synetos -> EXERCE -> synesis
     nota: A Almeida verte o genitivo plural των συνετων por "dos entendidos".
+    estado: proposed
 END ITEM
 
 ITEM @1co1_19
     verso: 1Co 1.19
+    passage: 1Co 1:19
     forma_gr: συνεσιν
     lema: synesis
     termo_pt: inteligência
@@ -38,10 +43,12 @@ ITEM @1co1_19
     evidencia: sapiência (σοφιαν) e inteligência (συνεσιν) coordenadas por και, ambas como objetos dos verbos de destruição.
     chain: synesis -> ASSOCIA_SE_A -> sophia
     nota: A coordenação por και liga os dois objetos diretos dos verbos απολω e αθετησω.
+    estado: proposed
 END ITEM
 
 ITEM @1co1_19
     verso: 1Co 1.19
+    passage: 1Co 1:19
     forma_gr: συνετων
     lema: synetos
     termo_pt: entendidos
@@ -51,10 +58,12 @@ ITEM @1co1_19
     evidencia: inteligência (συνεσιν) dos entendidos (συνετων): genitivo de posse, indicando que os entendidos exercem a inteligência.
     chain: synetos -> EXERCE -> synesis
     nota: A Almeida traduz o adjetivo substantivado των συνετων por "dos entendidos".
+    estado: proposed
 END ITEM
 
 ITEM @1co1_19
     verso: 1Co 1.19
+    passage: 1Co 1:19
     forma_gr: συνετων
     lema: synetos
     termo_pt: entendidos
@@ -64,4 +73,5 @@ ITEM @1co1_19
     evidencia: sábios (σοφων) e entendidos (συνετων) coordenados por και, ambos como genitivos de posse dos objetos que Deus destruirá.
     chain: synetos -> ASSOCIA_SE_A -> sophos
     nota: A coordenação por και liga os dois grupos cuja possessão (sapiência e inteligência) será aniquilada.
+    estado: proposed
 END ITEM

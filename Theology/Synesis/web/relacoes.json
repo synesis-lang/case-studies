@@ -5,7 +5,7 @@
   "versao": "0.1",
   "autor": "Christian De Britto"
  },
- "gerado_em": "2026-12-13",
+ "gerado_em": "2026-12-19",
  "licenca_grego": "Textus Receptus, CrossWire TR 3.2, CC BY-NC-SA 4.0",
  "observacao": "Sem o texto da Almeida Original (não redistribuível). Evidências citam palavras portuguesas isoladas.",
  "relacoes": [
@@ -20,7 +20,10 @@
    "cadeia": "synetos -> ASSOCIA_SE_A -> sophos",
    "evidencia": "entendidos (συνετων) e sábios (σοφων) coordenados por και, sob a mesma preposição απο",
    "nota": "a Almeida traduz o adjetivo plural συνετων pelo substantivo plural \"entendidos\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 11:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt11_25_item0002",
@@ -33,7 +36,10 @@
    "cadeia": "pater -> REMOVE -> synetos",
    "evidencia": "[implícito] Deus (πατερ) é o sujeito do verbo απεκρυψας (escondeste), que oculta ταυτα (estas coisas) απο (de) entendidos (συνετων)",
    "nota": "a remoção recai sobre o objeto ταυτα, mas o alvo pessoal são os entendidos; a relação captura que Deus oculta algo dos entendidos",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 11:25",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): o texto nomeia o agente: Pai (πατερ)"
   },
   {
    "id": "mt11_25_item0003",
@@ -46,7 +52,10 @@
    "cadeia": "synetos -> OPOE_SE_A -> nepios",
    "evidencia": "entendidos (συνετων) e meninos (νηπιοις) em antítese explícita: Deus escondeu απο (de) entendidos e revelou (απεκαλυψας) a meninos",
    "nota": "a antítese é marcada pela oposição entre απο σοφων και συνετων e νηπιοις, com verbos contrastantes (esconder vs. revelar)",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 11:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0001",
@@ -59,7 +68,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> blepo",
    "evidencia": "vendo (βλεποντες) e entendem (συνιουσιν) são ações paralelas na sequência de particípios e verbos finitos, ligadas por και e ουδε, descrevendo a falta de percepção do povo.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:13",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0002",
@@ -72,7 +84,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "ouvindo (ακουοντες) e entendem (συνιουσιν) são ações paralelas na sequência de particípios e verbos finitos, ligadas por και e ουδε, descrevendo a falta de percepção do povo.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:13",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0003",
@@ -85,7 +100,10 @@
    "cadeia": "laos -> EXERCE -> syniemi",
    "evidencia": "O povo (αυτοις, referente de λαου no v.15) é o sujeito implícito do verbo entendem (συνιουσιν), indicando que eles não exercem o entendimento.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:13",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0004",
@@ -98,7 +116,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "De ouvido ouvireis (ακοη ακουσετε) e não entendereis (ου μη συνητε) são ações coordenadas por και, apresentadas em paralelo na profecia de Isaías.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:14",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0005",
@@ -111,7 +132,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> blepo",
    "evidencia": "Vendo vereis (βλεποντες βλεψετε) e não entendereis (ου μη συνητε) são ações coordenadas por και, apresentadas em paralelo na profecia de Isaías.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:14",
+   "estado": "revised",
+   "revisao": "4ª revisão (trechos do segmento analítico): o modelo inverteu as orações (\"e vendo vereis, e não entendereis\"); o texto diz \"e não entendereis; e vendo vereis\""
   },
   {
    "id": "mt13_13-15_item0006",
@@ -124,7 +148,10 @@
    "cadeia": "laos -> EXERCE -> syniemi",
    "evidencia": "O sujeito oculto do verbo entendereis (συνητε) é o povo (αυτοις no v.13, referente de λαου no v.15), a quem a profecia se aplica.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:14",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_13-15_item0007",
@@ -137,7 +164,10 @@
    "cadeia": "syniemi -> RESIDE_EM -> kardia",
    "evidencia": "Entendam (συνωσιν) com o coração (τη καρδια): o dativo de esfera indica que o coração é a sede onde o entendimento deve ocorrer.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0008",
@@ -150,7 +180,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> blepo",
    "evidencia": "Vejam (ιδωσιν) e entendam (συνωσιν) são ações paralelas na oração final com μηποτε, ligadas por και, descrevendo o propósito de evitar a percepção.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0009",
@@ -163,7 +196,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "Ouçam (ακουσωσιν) e entendam (συνωσιν) são ações paralelas na oração final com μηποτε, ligadas por και, descrevendo o propósito de evitar a percepção.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0010",
@@ -176,7 +212,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> epistrepho",
    "evidencia": "Entendam (συνωσιν) e se convertam (επιστρεψωσιν): as ações estão em sequência na oração final com μηποτε, ligadas por και, indicando que o entendimento leva à conversão.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0011",
@@ -189,7 +228,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> epistrepho -> RESULTA_EM -> iaomai",
    "evidencia": "entendam com o coração (τη καρδια συνωσιν), e se convertam (επιστρεψωσιν), e eu os sare (ιασωμαι): ações em sequência ligadas por και, cada uma dependente da anterior, na oração com μηποτε",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema (decisão do pesquisador: sequência dependente é RESULTA_EM) | 5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0012",
@@ -202,7 +244,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> pachyno",
    "evidencia": "O coração está engrossado (επαχυνθη) e eles fecharam os olhos (εκαμμυσαν) para que não entendam (μηποτε συνωσιν): o estado de endurecimento do coração impede o entendimento.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0013",
@@ -215,7 +260,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> kammyo",
    "evidencia": "Toscanejam com os olhos (εκαμμυσαν) para que não entendam (μηποτε συνωσιν): o ato de fechar os olhos impede o entendimento.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_13-15_item0014",
@@ -228,7 +276,10 @@
    "cadeia": "laos -> EXERCE -> syniemi",
    "evidencia": "O povo (λαου) é o sujeito do verbo entendam (συνωσιν) na oração final, indicando que eles deveriam exercer o entendimento.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:15",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): μηποτε é oração final negativa: negada pela regra do template; a mesma oração em At 28.27 já estava negada"
   },
   {
    "id": "mt13_19_item0001",
@@ -241,7 +292,10 @@
    "cadeia": "syniemi -> APREENDE -> logos",
    "evidencia": "entendendo (συνιεντος) tem como objeto a palavra (τον λογον), no acusativo",
    "nota": "a Almeida traduz o particípio συνιεντος pela oração \"e não a entendendo\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_19_item0002",
@@ -254,7 +308,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "ouvindo (ακουοντος) e entendendo (συνιεντος) são particípios coordenados por και, descrevendo ações paralelas do mesmo sujeito",
    "nota": "a negação μη recai sobre συνιεντος, mas a coordenação com ακουοντος permanece",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_19_item0003",
@@ -267,7 +324,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> harpazo",
    "evidencia": "a falta de entendimento (μη συνιεντος) é a condição que permite ao maligno vir e arrebatar (αρπαζει) o que foi semeado; a oração principal ερχεται ο πονηρος και αρπαζει decorre da oração participial negada",
    "nota": "a relação é de condição-consequência: por não entender, o maligno arrebata",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_23_item0001",
@@ -280,7 +340,10 @@
    "cadeia": "syniemi -> APREENDE -> logos",
    "evidencia": "O verbo συνιων (entende) tem como objeto τον λογον (a palavra), marcado pelo acusativo.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:23",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_23_item0002",
@@ -293,7 +356,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "Os particípios ακουων (ouve) e συνιων (entende) estão coordenados por και (e).",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:23",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_23_item0003",
@@ -306,7 +372,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> karpophoreo",
    "evidencia": "A oração relativa ος δη καρποφορει (o que dá fruto) refere-se àquele que ouve e entende, indicando que dar fruto é consequência de entender a palavra. A partícula δη reforça essa ligação.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 13:23",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_51_item0001",
@@ -319,7 +388,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] o sujeito da 2ª pessoa do plural de συνηκατε refere-se aos discípulos (μαθηταί), os destinatários da pergunta (αυτοις, cf. Mt 13.10).",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 13:51",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt13_51_item0002",
@@ -332,7 +404,10 @@
    "cadeia": "syniemi -> APREENDE -> parabole",
    "evidencia": "[implícito] 'todas estas coisas' (ταυτα παντα), objeto direto de συνηκατε, refere-se às parábolas do reino contadas por Jesus (Mt 13.3-50).",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 13:51",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt15_10_item0001",
@@ -345,7 +420,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "Ouvi (ακουετε) e entendei (συνιετε) coordenados por και, em sequência de imperativos.",
    "nota": "A Almeida traduz o imperativo συνιετε por 'entendei'.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 15:10",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt15_10_item0002",
@@ -358,7 +436,10 @@
    "cadeia": "ochlos -> EXERCE -> syniemi",
    "evidencia": "As multidões (τον οχλον) são o sujeito implícito dos imperativos ακουετε e συνιετε, a quem Jesus se dirige.",
    "nota": "O sujeito dos imperativos é o mesmo público chamado por Jesus.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 15:10",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt15_16_item0001",
@@ -371,7 +452,10 @@
    "cadeia": "mathetes -> EXERCE -> asynetos",
    "evidencia": "[implícito] vós outros (υμεις), sujeito de estais (εστε) sem entendimento (ασυνετοι), são os discípulos, por quem Pedro pede a explicação (Mt 15.15)",
    "nota": "A pergunta de Jesus pressupõe que os discípulos deveriam ter entendimento, mas ainda não o exercem.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 15:16",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente"
   },
   {
    "id": "mt16_12_item0001",
@@ -384,7 +468,10 @@
    "cadeia": "syniemi -> APREENDE -> didache",
    "evidencia": "entenderam (συνηκαν) que não lhes dissera que se guardassem do fermento do pão, mas da doutrina (διδαχης) dos fariseus e saduceus. A conjunção οτι introduz o conteúdo do entendimento, que é a doutrina.",
    "nota": "A Almeida traduz o aoristo συνηκαν por 'entenderam'.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 16:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt16_12_item0002",
@@ -397,7 +484,10 @@
    "cadeia": "syniemi -> APREENDE -> didache -> OPOE_SE_A -> zyme",
    "evidencia": "entenderam (συνηκαν) que deviam guardar-se não do fermento (ζυμης) do pão, mas (αλλ) da doutrina (διδαχης): a antítese é o conteúdo do entender",
    "nota": "A oposição entre fermento e doutrina é o conteúdo do entendimento expresso pelo verbo συνηκαν.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 16:12",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema"
   },
   {
    "id": "mt16_12_item0003",
@@ -410,7 +500,10 @@
    "cadeia": "syniemi -> APREENDE -> zyme",
    "evidencia": "entenderam (συνηκαν) que não lhes dissera que se guardassem do fermento (ζυμης) do pão. A conjunção οτι introduz o conteúdo do entendimento, que inclui o fermento como objeto da falsa interpretação.",
    "nota": "O entendimento correto implica reconhecer que o fermento não era literal, mas a doutrina.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 16:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt16_12_item0004",
@@ -423,7 +516,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] Os discípulos (μαθητας) são o sujeito do verbo entenderam (συνηκαν), conforme o contexto de Mt 16.13 e a pergunta de Jesus aos seus discípulos.",
    "nota": "O sujeito está implícito na desinência verbal de terceira pessoa do plural.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 16:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt16_12_item0005",
@@ -436,7 +532,10 @@
    "cadeia": "syniemi -> APREENDE -> didache -> PROCEDE_DE -> pharisaios -> ASSOCIA_SE_A -> saddoukaios",
    "evidencia": "entenderam (συνηκαν) que se tratava da doutrina (διδαχης) dos fariseus e (και) saduceus: genitivo de origem e coordenação dos dois grupos",
    "nota": "A coordenação dos dois grupos está dentro do conteúdo do entendimento expresso por συνηκαν.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 16:12",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema"
   },
   {
    "id": "mt17_13_item0001",
@@ -449,7 +548,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "os discípulos (οι μαθηται) são o sujeito do verbo entenderam (συνηκαν)",
    "nota": "a Almeida traduz o aoristo συνηκαν por 'entenderam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 17:13",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt17_13_item0002",
@@ -462,7 +564,10 @@
    "cadeia": "syniemi -> APREENDE -> ioannes",
    "evidencia": "o objeto do entender é introduzido por οτι: que lhes dizia isto a respeito de João Batista (περι ιωαννου του βαπτιστου)",
    "nota": "a Almeida traduz o aoristo συνηκαν por 'entenderam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mat 17:13",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mt17_13_item0003",
@@ -475,7 +580,10 @@
    "cadeia": "syniemi -> PROCEDE_DE -> iesous",
    "evidencia": "[implícito] o que os discípulos entendem é o que Jesus lhes dizia (ειπεν αυτοις); o entendimento procede da palavra de Jesus",
    "nota": "a Almeida traduz o aoristo συνηκαν por 'entenderam'",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mat 17:13",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): sujeito oculto de ειπεν; Jesus é nomeado no contexto"
   },
   {
    "id": "mc4_12_item0001",
@@ -488,7 +596,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> epistrepho",
    "evidencia": "A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não se converterem (επιστρεψωσιν). A relação vale para a falta de entendimento.",
    "nota": "A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 4:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc4_12_item0002",
@@ -501,7 +612,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> aphiemi",
    "evidencia": "A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não lhes serem perdoados (αφεθη) os pecados. A relação vale para a falta de entendimento.",
    "nota": "A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 4:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc4_12_item0003",
@@ -514,7 +628,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> horao",
    "evidencia": "O não entender (μη συνιωσιν) e o não atentar (μη ιδωσιν) estão coordenados por και, em paralelismo com o ouvir (ακουοντες ακουωσιν). A relação vale para a falta de entendimento.",
    "nota": "A Almeida traduz μη ιδωσιν por 'não atentem', captando o sentido de percepção além da visão física.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 4:12",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): ιδωσιν é G3708 no TR; uniformizado com os demais usos de horao"
   },
   {
    "id": "mc4_12_item0004",
@@ -527,7 +644,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "O não entender (μη συνιωσιν) e o ouvir (ακουοντες ακουωσιν) estão coordenados por και, em paralelismo com o ver e não atentar. A relação vale para a falta de entendimento.",
    "nota": "A Almeida traduz μη συνιωσιν por 'não entendam', mantendo o subjuntivo de finalidade.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 4:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc4_12_item0005",
@@ -540,7 +660,10 @@
    "cadeia": "exo -> EXERCE -> syniemi",
    "evidencia": "[implícito] o sujeito de não entendam (μη συνιωσιν) são os que estão de fora (εκεινοις δε τοις εξω, Mc 4.11)",
    "nota": "O sujeito de συνιωσιν é os de fora, identificado no versículo 11.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mrk 4:12",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no v.11"
   },
   {
    "id": "mc6_52_item0001",
@@ -553,7 +676,10 @@
    "cadeia": "syniemi -> APREENDE -> artos",
    "evidencia": "entendido (συνηκαν) tem como objeto a maravilha dos pães (επι τοις αρτοις), introduzido pela preposição επι",
    "nota": "a Almeida traduz επι τοις αρτοις como \"a maravilha dos pães\", explicitando o que os discípulos não entenderam sobre os pães",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 6:52",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc6_52_item0002",
@@ -566,7 +692,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> poroo",
    "evidencia": "não tinham entendido (ου συνηκαν) é explicado pela conjunção causal porque (γαρ): seus corações estavam endurecidos (ην η καρδια αυτων πεπωρωμενη). O endurecimento (πεπωρωμενη) bloqueia o entendimento",
    "nota": "a negação do entendimento é duplamente marcada, pelo advérbio ου e pela explicação causal do endurecimento",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 6:52",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc6_52_item0003",
@@ -579,7 +708,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> poroo -> RESIDE_EM -> kardia",
    "evidencia": "o endurecimento (πεπωρωμενη) está nos corações (η καρδια) deles, o verbo πεπωρωμενη concorda com καρδια, que é o sujeito da oração",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 6:52",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc6_52_item0004",
@@ -592,7 +724,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] os discípulos são o sujeito do verbo συνηκαν (3ª pessoa do plural), identificados no contexto como aqueles que estavam no barco com Jesus (Mc 6.49-51)",
    "nota": "o sujeito não está explícito no versículo, mas é recuperado do contexto narrativo, os discípulos que viram Jesus andar sobre o mar e se maravilharam",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mrk 6:52",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc7_14_item0001",
@@ -605,7 +740,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "ouvi (ακουετε) e entendei (συνιετε) são imperativos coordenados por και, em série, sem dependência entre si",
    "nota": "a Almeida traduz o imperativo συνιετε por 'entendei'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 7:14",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc7_14_item0002",
@@ -618,7 +756,10 @@
    "cadeia": "ochlos -> EXERCE -> syniemi",
    "evidencia": "todo o povo (παντα τον οχλον) é o sujeito a quem se dirige o imperativo συνιετε (entendei)",
    "nota": "a Almeida traduz o imperativo συνιετε por 'entendei'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 7:14",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc7_18_item0001",
@@ -631,7 +772,10 @@
    "cadeia": "mathetes -> EXERCE -> asynetos",
    "evidencia": "[implícito] vós outros (υμεις), sujeito de estais (εστε) sem entendimento (ασυνετοι), são os discípulos (οι μαθηται, Mc 7.17)",
    "nota": "A pergunta retórica de Jesus pressupõe que os discípulos estão, de fato, sem entendimento.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mrk 7:18",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no v.17"
   },
   {
    "id": "mc7_18_item0002",
@@ -644,7 +788,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> noeo",
    "evidencia": "sem entendimento (ασυνετοι) e não entendeis (ου νοειτε) estão em paralelismo explicativo, reforçado pela conjunção και (também) e pela repetição da ideia de falta de compreensão.",
    "nota": "A pergunta retórica de Jesus pressupõe que os discípulos estão, de fato, sem entendimento.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 7:18",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc8_17_item0001",
@@ -657,7 +804,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> noeo",
    "evidencia": "entendeis (συνιετε) e considerais (νοειτε) são negados juntos por ουδε, em série de perguntas retóricas que pressupõem a falta de ambas as ações",
    "nota": "a Almeida traduz ουδε como \"nem\", coordenando os dois verbos negados",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 8:17",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc8_17_item0002",
@@ -670,7 +820,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> poroo",
    "evidencia": "a pergunta retórica \"não entendeis?\" (ουδε συνιετε) é seguida de \"ainda tendes vosso coração endurecido?\" (πεπωρωμενην εχετε την καρδιαν υμων), ligando a falta de entendimento ao endurecimento (πωροω) do coração (καρδια) como sua causa",
    "nota": "a Almeida traduz πεπωρωμενην como \"endurecido\", particípio perfeito passivo de πωροω",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 8:17",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc8_17_item0003",
@@ -683,7 +836,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> poroo -> RESIDE_EM -> kardia",
    "evidencia": "a pergunta não entendeis? (ουδε συνιετε) é seguida de ainda tendes vosso coração endurecido? (ετι πεπωρωμενην εχετε την καρδιαν υμων): o endurecimento (πεπωρωμενην) é predicado do coração (καρδιαν)",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 8:17",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): o texto põe no coração o endurecimento, não o entender; cadeia de três nós como em Mc 6.52 (exemplo do template)"
   },
   {
    "id": "mc8_17_item0004",
@@ -696,7 +852,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] os discípulos (μαθηται, mencionados no v.14 e referidos pelo pronome υμων no v.17) são o sujeito do verbo συνιετε (entendeis), exercendo ou não o entendimento",
    "nota": "o sujeito está implícito na desinência verbal de segunda pessoa do plural; o referente são os discípulos",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mrk 8:17",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc8_17_item0005",
@@ -709,7 +868,10 @@
    "cadeia": "syniemi -> APREENDE -> dialogizomai",
    "evidencia": "Jesus pergunta \"que contendeis?\" (τι διαλογιζεσθε) e em seguida \"não entendeis?\" (ουδε συνιετε); o entender negado tem como objeto a discussão (διαλογιζομαι) que os discípulos travavam entre si sobre o pão",
    "nota": "a Almeida traduz διαλογιζεσθε como \"contendeis\"; o verbo indica raciocinar ou discutir consigo mesmo ou com outros",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 8:17",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): o texto tem διαλογιζεσθε (G1260)"
   },
   {
    "id": "mc8_21_item0001",
@@ -722,7 +884,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] os discípulos (αυτοις) são o sujeito do verbo συνιετε (entendeis), que está na segunda pessoa do plural.",
    "nota": "A pergunta retórica com πως ου pressupõe que eles não estão entendendo; a polaridade negada reflete a negação explícita ου.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Mrk 8:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc12_33_item0001",
@@ -735,7 +900,10 @@
    "cadeia": "synesis -> MEIO_DE -> agapao",
    "evidencia": "inteligência (συνεσεως) é um dos quatro elementos coordenados por και, regidos pela preposição εξ (de todo), que qualificam o modo de amar (αγαπαν) a Deus.",
    "nota": "A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 12:33",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc12_33_item0002",
@@ -748,7 +916,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> kardia",
    "evidencia": "inteligência (συνεσεως) e coração (καρδιας) aparecem em série, coordenados por και, sob a mesma preposição εξ.",
    "nota": "A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 12:33",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc12_33_item0003",
@@ -761,7 +932,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> psyche",
    "evidencia": "inteligência (συνεσεως) e alma (ψυχης) aparecem em série, coordenados por και, sob a mesma preposição εξ.",
    "nota": "A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 12:33",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "mc12_33_item0004",
@@ -774,7 +948,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> ischys",
    "evidencia": "inteligência (συνεσεως) e forças (ισχυος) aparecem em série, coordenados por και, sob a mesma preposição εξ.",
    "nota": "A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Mrk 12:33",
+   "estado": "revised",
+   "revisao": "4ª revisão (trechos do segmento analítico): o modelo escreveu \"de todo o entendimento\"; a Almeida diz \"de todo entendimento\""
   },
   {
    "id": "lc2_47_item0001",
@@ -787,7 +964,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> apokrisis",
    "evidencia": "entendimento (συνεσει) e respostas (αποκρισεσιν) coordenados por και, ambos regidos por επι",
    "nota": "a Almeida traduz επι τη συνεσει por \"por seu entendimento\", usando preposição causal",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 2:47",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc2_47_item0002",
@@ -800,7 +980,10 @@
    "cadeia": "synesis -> RESULTA_EM -> existemi",
    "evidencia": "todos os que o ouviam ficavam fora de si (εξισταντο) por causa de (επι) seu entendimento (συνεσει); επι com dativo indica causa",
    "nota": "a Almeida traduz επι τη συνεσει por \"por seu entendimento\", usando preposição causal",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 2:47",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc2_47_item0003",
@@ -813,7 +996,10 @@
    "cadeia": "iesous -> EXERCE -> synesis",
    "evidencia": "[implícito] entendimento (συνεσει) é de Jesus (αυτου, genitivo de posse)",
    "nota": "a Almeida traduz επι τη συνεσει por \"por seu entendimento\", usando preposição causal",
-   "implicito": true
+   "implicito": true,
+   "passage": "Luk 2:47",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): αυτου refere-se a Jesus, nomeado no contexto"
   },
   {
    "id": "lc2_50_item0001",
@@ -826,7 +1012,10 @@
    "cadeia": "syniemi -> APREENDE -> rhema",
    "evidencia": "as palavras (το ρημα) são o objeto direto do verbo entenderam (συνηκαν), negado por ου.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 2:50",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc2_50_item0002",
@@ -839,7 +1028,10 @@
    "cadeia": "syniemi -> APREENDE -> rhema -> PROCEDE_DE -> iesous",
    "evidencia": "[implícito] as palavras (το ρημα) são objeto direto de entenderam (συνηκαν); a oração relativa ‘que lhes dizia’ (ο ελαλησεν) indica que a palavra procede de Jesus, sujeito de ελαλησεν.",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Luk 2:50",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): a marca estava no meio da evidência"
   },
   {
    "id": "lc8_10_item0001",
@@ -852,7 +1044,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> blepo",
    "evidencia": "Vendo (βλεποντες) e ouvindo (ακουοντες) são particípios coordenados por και, em paralelo com a oração final negativa (ινα μη) que rege ambos os verbos.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 8:10",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): συνιωσιν está em oração final negativa (ινα μη): negada; o termo é 'entendam', não 'entender' (γνωναι)"
   },
   {
    "id": "lc8_10_item0002",
@@ -865,7 +1060,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "Ouvindo (ακουοντες) e entendam (συνιωσιν) são ações paralelas na oração final negativa (ινα μη), ligadas por και.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 8:10",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): συνιωσιν está em oração final negativa (ινα μη): negada; o termo é 'entendam', não 'entender' (γνωναι)"
   },
   {
    "id": "lc8_10_item0003",
@@ -878,7 +1076,10 @@
    "cadeia": "loipos -> EXERCE -> syniemi",
    "evidencia": "os outros (τοις λοιποις) são o sujeito de não entendam (μη συνιωσιν) na oração final com ινα",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 8:10",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): a antítese (υμιν δε … τοις δε λοιποις) é entre os destinatários; dos outros, o texto diz que não entendem | 5ª revisão (regras do template, 2026-12-13): συνιωσιν está em oração final negativa (ινα μη): negada; o termo é 'entendam', não 'entender' (γνωναι)"
   },
   {
    "id": "lc8_10_item0004",
@@ -891,7 +1092,10 @@
    "cadeia": "parabole -> RESULTA_EM -> syniemi",
    "evidencia": "o falar por parábolas (εν παραβολαις) tem como finalidade, pela oração com ινα μη, que não entendam (μη συνιωσιν); a relação vale para a falta de entendimento",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 8:10",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): relação exigida pela regra de exaustividade: parábola está no recorte e ligada ao termo por ινα"
   },
   {
    "id": "lc10_21_item0001",
@@ -904,7 +1108,10 @@
    "cadeia": "pater -> REMOVE -> synetos",
    "evidencia": "Pai (πατερ) escondeste (απεκρυψας) estas coisas dos entendidos (συνετων): o verbo esconder, com sujeito Pai e complemento com a preposição απο, indica que Deus removeu a revelação do grupo dos entendidos.",
    "nota": "a Almeida traduz o adjetivo plural συνετων pelo substantivo plural \"entendidos\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 10:21",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): o texto nomeia o agente: Pai (πατερ)"
   },
   {
    "id": "lc10_21_item0002",
@@ -917,7 +1124,10 @@
    "cadeia": "synetos -> ASSOCIA_SE_A -> sophos",
    "evidencia": "sábios (σοφων) e (και) entendidos (συνετων) coordenados por και, ambos regidos pela preposição απο",
    "nota": "a Almeida traduz o adjetivo plural συνετων pelo substantivo plural \"entendidos\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 10:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc10_21_item0003",
@@ -930,7 +1140,10 @@
    "cadeia": "synetos -> OPOE_SE_A -> nepios",
    "evidencia": "entendidos (συνετων) e crianças (νηπιοις) em contraste explícito: Deus escondeu dos primeiros e revelou aos segundos, marcado pela oposição απο...αποκαλυπτω",
    "nota": "a Almeida traduz o adjetivo plural συνετων pelo substantivo plural \"entendidos\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 10:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc18_34_item0001",
@@ -943,7 +1156,10 @@
    "cadeia": "syniemi -> APREENDE -> rhema",
    "evidencia": "nada destas coisas (ουδεν τουτων) entendiam (συνηκαν): o demonstrativo retoma esta palavra (το ρημα τουτο), nomeada no mesmo versículo",
    "nota": "a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 18:34",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome demonstrativo como nó: substituído pelo referente"
   },
   {
    "id": "lc18_34_item0002",
@@ -956,7 +1172,10 @@
    "cadeia": "theos -> REMOVE -> syniemi",
    "evidencia": "[implícito] Deus é o agente do passivo divino ην κεκρυμμενον (era encoberta); a palavra (το ρημα τουτο) lhes era encoberta, impedindo o entendimento",
    "nota": "a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'",
-   "implicito": true
+   "implicito": true,
+   "passage": "Luk 18:34",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc18_34_item0003",
@@ -969,7 +1188,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> krypto",
    "evidencia": "a palavra (το ρημα τουτο) era encoberta (κεκρυμμενον) deles (απ αυτων); o encobrimento bloqueia o entendimento",
    "nota": "a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 18:34",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc18_34_item0004",
@@ -982,7 +1204,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> ginosko",
    "evidencia": "nada destas coisas entendiam (συνηκαν) e não entendiam (ουκ εγινωσκον) o que lhes dizia; os dois verbos estão coordenados por και, em paralelismo sinônimo",
    "nota": "a Almeida traduz o aoristo συνηκαν pelo imperfeito 'entendiam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 18:34",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc24_45_item0001",
@@ -995,7 +1220,10 @@
    "cadeia": "iesous -> CONCEDE -> syniemi",
    "evidencia": "[implícito] Jesus (iesous) é o sujeito do verbo abriu (διηνοιξεν), agente que concede a capacidade de entender.",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Luk 24:45",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc24_45_item0002",
@@ -1008,7 +1236,10 @@
    "cadeia": "mathetes -> EXERCE -> syniemi",
    "evidencia": "[implícito] lhes (αυτων) e o sujeito de entendessem (συνιεναι) são os discípulos reunidos com Jesus; a gramática exige o sujeito e a narrativa o identifica",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Luk 24:45",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente"
   },
   {
    "id": "lc24_45_item0003",
@@ -1021,7 +1252,10 @@
    "cadeia": "syniemi -> RESIDE_EM -> nous",
    "evidencia": "sentido (νουν) é o objeto direto de abriu (διηνοιξεν), indicando a sede da faculdade de entender que é aberta.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 24:45",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "lc24_45_item0004",
@@ -1034,7 +1268,10 @@
    "cadeia": "syniemi -> APREENDE -> graphe",
    "evidencia": "Escrituras (τας γραφας) é o objeto direto do infinitivo entender (του συνιεναι), introduzido pela preposição de finalidade του.",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Luk 24:45",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at7_25_item0001",
@@ -1047,7 +1284,10 @@
    "cadeia": "adelphos -> EXERCE -> syniemi",
    "evidencia": "irmãos (αδελφους) é o sujeito acusativo da oração infinitiva συνιεναι (entendiam)",
    "nota": "a Almeida traduz o infinitivo συνιεναι por 'entendiam'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at7_25_item0002",
@@ -1060,7 +1300,10 @@
    "cadeia": "syniemi -> APREENDE -> soteria",
    "evidencia": "entendiam (συνιεναι) que Deus lhes havia de dar liberdade (σωτηριαν): o conteúdo do entendimento é introduzido por οτι",
    "nota": "a Almeida traduz σωτηριαν por 'liberdade'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at7_25_item0003",
@@ -1073,7 +1316,10 @@
    "cadeia": "adelphos -> EXERCE -> syniemi",
    "evidencia": "eles (οι) é o sujeito de συνηκαν (entendido), retomando τους αδελφους (irmãos)",
    "nota": "a Almeida traduz o aoristo συνηκαν por 'haviam entendido'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at7_25_item0004",
@@ -1086,7 +1332,10 @@
    "cadeia": "syniemi -> APREENDE -> soteria",
    "evidencia": "não o haviam entendido (ου συνηκαν): a negação ου recai sobre o verbo; o objeto não expresso 'o' retoma o conteúdo de οτι, a liberdade (σωτηριαν) que Deus daria",
    "nota": "a Almeida traduz σωτηριαν por 'liberdade'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at7_25_item0005",
@@ -1099,7 +1348,10 @@
    "cadeia": "syniemi -> APREENDE -> theos -> CONCEDE -> soteria",
    "evidencia": "a oração com οτι é o conteúdo de entendiam (συνιεναι): que Deus (ο θεος) lhes daria (διδωσιν) a liberdade (σωτηριαν)",
    "nota": "a Almeida traduz σωτηριαν por 'liberdade'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema: o dar de Deus é o conteúdo do entender"
   },
   {
    "id": "at7_25_item0006",
@@ -1112,7 +1364,10 @@
    "cadeia": "syniemi -> APREENDE -> cheir -> MEIO_DE -> soteria",
    "evidencia": "a oração com οτι, conteúdo de entendiam (συνιεναι), diz que a liberdade (σωτηριαν) viria por sua mão (δια χειρος αυτου): δια com genitivo indica o instrumento",
    "nota": "a Almeida traduz σωτηριαν por 'liberdade'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 7:25",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema: o instrumento (a mão de Moisés) faz parte do conteúdo do entender"
   },
   {
    "id": "at13_7_item0001",
@@ -1125,7 +1380,10 @@
    "cadeia": "synetos -> QUALIFICA -> aner",
    "evidencia": "prudente (συνετω) qualifica varão (ανδρι), com o adjetivo no dativo singular masculino concordando em caso, gênero e número com o substantivo.",
    "nota": "a Almeida traduz ανδρι συνετω como \"varão prudente\", preservando a função atributiva do adjetivo.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 13:7",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at13_7_item0002",
@@ -1138,7 +1396,10 @@
    "cadeia": "sergios_paulos -> EXERCE -> synetos",
    "evidencia": "Sérgio Paulo (σεργιω παυλω) é o varão prudente (ανδρι συνετω); o adjetivo prudente está em aposição ao nome do procônsul, indicando que ele possui essa qualidade.",
    "nota": "a Almeida traduz ανδρι συνετω como \"varão prudente\", preservando a função atributiva do adjetivo.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 13:7",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at13_7_item0003",
@@ -1151,7 +1412,10 @@
    "cadeia": "synetos -> ASSOCIA_SE_A -> anthypatos",
    "evidencia": "Sérgio Paulo é ao mesmo tempo procônsul (ανθυπατω) e varão prudente (ανδρι συνετω); os dois títulos estão coordenados pela aposição, associando a prudência ao ofício.",
    "nota": "a Almeida traduz ανδρι συνετω como \"varão prudente\", preservando a função atributiva do adjetivo.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 13:7",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0001",
@@ -1164,7 +1428,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "entendereis (συνητε) e ouvireis (ακουσετε) estão em paralelo antitético, coordenados por και, sob a mesma estrutura de futuro com negação enfática (ου μη)",
    "nota": "a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo \"entendereis\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:26",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0002",
@@ -1177,7 +1444,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> blepo",
    "evidencia": "entendereis (συνητε) e vereis (βλεψετε) estão em paralelo antitético, coordenados por και, sob a mesma estrutura de futuro com negação enfática (ου μη)",
    "nota": "a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo \"entendereis\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:26",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0003",
@@ -1190,7 +1460,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> pachyno",
    "evidencia": "não entendereis (ου μη συνητε) é consequência do coração (καρδια) engrossado (επαχυνθη) do povo, introduzido por γαρ (porque) no v. 27",
    "nota": "a Almeida traduz o subjuntivo aoristo συνητε por futuro do indicativo \"entendereis\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:26",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0004",
@@ -1203,7 +1476,10 @@
    "cadeia": "syniemi -> RESIDE_EM -> kardia",
    "evidencia": "entendam (συνωσιν) de coração (τη καρδια): dativo instrumental ou de esfera, indicando o coração como sede do entendimento",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0005",
@@ -1216,7 +1492,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "entendam (συνωσιν), ouçam (ακουσωσιν) e vejam (ιδωσιν) estão em série de ações coordenadas por και, sob a mesma oração final negativa (μηποτε)",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0006",
@@ -1229,7 +1508,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> horao",
    "evidencia": "entendam (συνωσιν), vejam (ιδωσιν) e ouçam (ακουσωσιν) estão em série de ações coordenadas por και, sob a mesma oração final negativa (μηποτε)",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0007",
@@ -1242,7 +1524,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> epistrepho",
    "evidencia": "entendam (συνωσιν) e se convertam (επιστρεψωσιν): sequência de ações dependentes ligadas por και, sob a oração final negativa (μηποτε); o entendimento é condição para a conversão",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0008",
@@ -1255,7 +1540,10 @@
    "cadeia": "syniemi -> RESULTA_EM -> iaomai",
    "evidencia": "entendam (συνωσιν), se convertam (επιστρεψωσιν) e eu os sare (ιασωμαι): sequência de ações dependentes ligadas por και; o entendimento inicia a cadeia que resulta na cura divina",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "at28_26-27_item0009",
@@ -1268,7 +1556,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> kammyo",
    "evidencia": "entendam (συνωσιν) é impedido porque os olhos (οφθαλμους) toscanejaram (εκαμμυσαν): a ação de fechar os olhos bloqueia o entendimento, na oração final negativa (μηποτε)",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): grafia: υ -> y, uniformizado com o outro uso de kammyo"
   },
   {
    "id": "at28_26-27_item0010",
@@ -1281,7 +1572,10 @@
    "cadeia": "syniemi -> IMPEDIDO_POR -> pachyno",
    "evidencia": "entendam (συνωσιν) é impedido porque o coração (καρδια) está engrossado (επαχυνθη): γαρ (porque) introduz a causa do bloqueio do entendimento",
    "nota": "a Almeida traduz o subjuntivo aoristo συνωσιν por subjuntivo presente \"entendam\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Act 28:27",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_21_item0001",
@@ -1294,7 +1588,10 @@
    "cadeia": "asynetos -> QUALIFICA -> kardia",
    "evidencia": "néscio (ασυνετος) qualifica coração (καρδια) diretamente, em posição atributiva (η ασυνετος αυτων καρδια)",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_21_item0002",
@@ -1307,7 +1604,10 @@
    "cadeia": "asynetos -> IMPEDIDO_POR -> skotizo",
    "evidencia": "o coração néscio (η ασυνετος καρδια) ficou entenebrecido (εσκοτισθη); o entenebrecimento é a causa ou manifestação da falta de entendimento, ligados por και",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "to_confirm",
+   "revisao": "2ª revisão (após a ontologia): εσκοτισθη é σκοτίζω (G4654), não σκοτόω | a confirmar qual das duas relações do par fica (5ª revisão)"
   },
   {
    "id": "rm1_21_item0003",
@@ -1320,7 +1620,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> mataioo",
    "evidencia": "se esvaeceram em seus discursos (εματαιωθησαν εν τοις διαλογισμοις) e o coração néscio ficou entenebrecido (εσκοτισθη η ασυνετος καρδια) são ações paralelas coordenadas por και, descrevendo a condição resultante da recusa em glorificar a Deus",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_21_item0004",
@@ -1333,7 +1636,10 @@
    "cadeia": "asynetos -> RESIDE_EM -> kardia",
    "evidencia": "o coração (καρδια) é a sede do entendimento néscio (ασυνετος), em construção atributiva (η ασυνετος αυτων καρδια)",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_21_item0005",
@@ -1346,7 +1652,10 @@
    "cadeia": "asynetos -> OPOE_SE_A -> doxazo",
    "evidencia": "conhecendo a Deus (γνοντες τον θεον), não o glorificaram (ουχ εδοξασαν); a recusa em glorificar se opõe ao entendimento que deveriam ter, e o coração néscio (ασυνετος) é a condição oposta à glorificação",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_21_item0006",
@@ -1359,7 +1668,10 @@
    "cadeia": "asynetos -> OPOE_SE_A -> eucharisteo",
    "evidencia": "nem lhe deram graças (η ευχαριστησαν); a ingratidão se opõe ao entendimento, e o coração néscio (ασυνετος) é a condição oposta à ação de graças",
    "nota": "a Almeida traduz o adjetivo ασυνετος por 'néscio'",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_31_item0001",
@@ -1372,7 +1684,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> asynthetos",
    "evidencia": "sem entendimento (ασυνετους) e quebrantadores de concertos (ασυνθετους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética",
    "nota": "a Almeida traduz o adjetivo ασυνετους pela locução prepositiva \"sem entendimento\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:31",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_31_item0002",
@@ -1385,7 +1700,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> astorgos",
    "evidencia": "sem entendimento (ασυνετους) e sem afeto natural (αστοργους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética",
    "nota": "a Almeida traduz o adjetivo ασυνετους pela locução prepositiva \"sem entendimento\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:31",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_31_item0003",
@@ -1398,7 +1716,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> aspondos",
    "evidencia": "sem entendimento (ασυνετους) e irreconciliáveis (ασπονδους) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética",
    "nota": "a Almeida traduz o adjetivo ασυνετους pela locução prepositiva \"sem entendimento\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:31",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm1_31_item0004",
@@ -1411,7 +1732,10 @@
    "cadeia": "asynetos -> ASSOCIA_SE_A -> aneleemon",
    "evidencia": "sem entendimento (ασυνετους) e sem misericórdia (ανελεημονας) aparecem em série de adjetivos acusativos, coordenados por justaposição assindética",
    "nota": "a Almeida traduz o adjetivo ασυνετους pela locução prepositiva \"sem entendimento\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 1:31",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm3_11_item0001",
@@ -1424,7 +1748,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> ekzeteo",
    "evidencia": "Não há ninguém que entenda (ο συνιων) e não há ninguém que busque (ο εκζητων) a Deus: as duas orações são paralelas, coordenadas por justaposição, ambas negadas por ουκ εστιν.",
    "nota": "A Almeida traduz o particípio συνιων por uma oração relativa (\"que entenda\").",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 3:11",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm10_19_item0001",
@@ -1437,7 +1764,10 @@
    "cadeia": "asynetos -> QUALIFICA -> ethnos",
    "evidencia": "gente (εθνει) qualificada por ignorante (ασυνετω): adjetivo atributivo no dativo singular neutro, concordando com εθνει.",
    "nota": "a Almeida traduz o adjetivo ασυνετω por \"ignorante\", substantivando a qualidade.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 10:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm10_19_item0002",
@@ -1450,7 +1780,10 @@
    "cadeia": "asynetos -> MEIO_DE -> parorgizo",
    "evidencia": "a gente ignorante (επι εθνει ασυνετω) é o instrumento pelo qual Deus (εγω) provoca Israel à ira (παροργιω): preposição επι com dativo indicando base ou motivo da provocação.",
    "nota": "a Almeida traduz επι εθνει ασυνετω como \"com gente ignorante\".",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 10:19",
+   "estado": "revised",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): επι εθνει ασυνετω rege παροργιω (G3949), não παραζηλωσω"
   },
   {
    "id": "rm15_21_item0001",
@@ -1463,7 +1796,10 @@
    "cadeia": "syniemi -> APREENDE -> christos",
    "evidencia": "[implícito] entenderão (συνησουσιν) tem por objeto aquele de quem se fala (περι αυτου), Cristo, nomeado em Rm 15.20 (οπου ωνομασθη χριστος)",
    "nota": "A Almeida traduz o futuro συνησουσιν por 'entenderão'.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Rom 15:21",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no v.20"
   },
   {
    "id": "rm15_21_item0002",
@@ -1476,7 +1812,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> horao",
    "evidencia": "entenderão (συνησουσιν) e verão (οψονται) estão coordenados por και, em paralelismo sintático entre as duas orações relativas.",
    "nota": "A Almeida traduz οψονται por 'verão'.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 15:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm15_21_item0003",
@@ -1489,7 +1828,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> akouo",
    "evidencia": "entenderão (συνησουσιν) está em paralelo antitético com 'nada ouviram' (ουκ ακηκοασιν); a negação do ouvir prepara o entender, e as duas ações são postas em correspondência pela estrutura das orações relativas.",
    "nota": "A Almeida traduz ακηκοασιν por 'ouviram'.",
-   "implicito": false
+   "implicito": false,
+   "passage": "Rom 15:21",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "rm15_21_item0004",
@@ -1502,7 +1844,10 @@
    "cadeia": "ethnos -> EXERCE -> syniemi",
    "evidencia": "[implícito] os que dele nada ouviram (οι ουκ ακηκοασιν), sujeito de entenderão (συνησουσιν), são as gentes (εθνων, Rm 15.18) a quem Paulo anuncia",
    "nota": "A Almeida traduz οι por 'aqueles que'.",
-   "implicito": true
+   "implicito": true,
+   "passage": "Rom 15:21",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome relativo como nó: substituído pelo referente"
   },
   {
    "id": "1co1_19_item0001",
@@ -1515,7 +1860,10 @@
    "cadeia": "theos -> REMOVE -> synesis",
    "evidencia": "[implícito] Deus é o sujeito do verbo αθετησω (aniquilarei), que expressa a ação de anular a inteligência (συνεσιν).",
    "nota": "A Almeida traduz αθετησω por \"aniquilarei\".",
-   "implicito": true
+   "implicito": true,
+   "passage": "1Co 1:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "1co1_19_item0002",
@@ -1528,7 +1876,10 @@
    "cadeia": "synetos -> EXERCE -> synesis",
    "evidencia": "inteligência (συνεσιν) dos entendidos (συνετων): genitivo de posse, indicando que os entendidos possuem a inteligência.",
    "nota": "A Almeida verte o genitivo plural των συνετων por \"dos entendidos\".",
-   "implicito": false
+   "implicito": false,
+   "passage": "1Co 1:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "1co1_19_item0003",
@@ -1541,7 +1892,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> sophia",
    "evidencia": "sapiência (σοφιαν) e inteligência (συνεσιν) coordenadas por και, ambas como objetos dos verbos de destruição.",
    "nota": "A coordenação por και liga os dois objetos diretos dos verbos απολω e αθετησω.",
-   "implicito": false
+   "implicito": false,
+   "passage": "1Co 1:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "1co1_19_item0004",
@@ -1554,7 +1908,10 @@
    "cadeia": "synetos -> EXERCE -> synesis",
    "evidencia": "inteligência (συνεσιν) dos entendidos (συνετων): genitivo de posse, indicando que os entendidos exercem a inteligência.",
    "nota": "A Almeida traduz o adjetivo substantivado των συνετων por \"dos entendidos\".",
-   "implicito": false
+   "implicito": false,
+   "passage": "1Co 1:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "1co1_19_item0005",
@@ -1567,7 +1924,10 @@
    "cadeia": "synetos -> ASSOCIA_SE_A -> sophos",
    "evidencia": "sábios (σοφων) e entendidos (συνετων) coordenados por και, ambos como genitivos de posse dos objetos que Deus destruirá.",
    "nota": "A coordenação por και liga os dois grupos cuja possessão (sapiência e inteligência) será aniquilada.",
-   "implicito": false
+   "implicito": false,
+   "passage": "1Co 1:19",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2co10_12_item0001",
@@ -1580,7 +1940,10 @@
    "cadeia": "syniemi -> APREENDE -> metreo",
    "evidencia": "não entendem (ου συνιουσιν) que consigo mesmos se medem (εαυτους μετρουντες): o verbo entender tem como objeto a ação de medir-se, expressa pelo particípio μετρουντες",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "2Co 10:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2co10_12_item0002",
@@ -1593,7 +1956,10 @@
    "cadeia": "syniemi -> APREENDE -> synkrino",
    "evidencia": "não entendem (ου συνιουσιν) que a si mesmos se comparam (εαυτους συγκρινοντες): o verbo entender tem como objeto a ação de comparar-se, expressa pelo particípio συγκρινοντες",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "2Co 10:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2co10_12_item0003",
@@ -1606,7 +1972,10 @@
    "cadeia": "syniemi -> ASSOCIA_SE_A -> tolmao",
    "evidencia": "não ousamos (ου τολμωμεν) e não entendem (ου συνιουσιν) aparecem em contraste coordenado pela conjunção αλλα (mas), opondo a conduta de Paulo à dos que se louvam",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "2Co 10:12",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2co10_12_item0004",
@@ -1619,7 +1988,10 @@
    "cadeia": "synistemi -> EXERCE -> syniemi",
    "evidencia": "[implícito] eles (αυτοι), sujeito de não entendem (ου συνιουσιν), retoma os que se louvam a si mesmos (των εαυτους συνιστανοντων)",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "2Co 10:12",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no próprio versículo"
   },
   {
    "id": "ef3_4_item0001",
@@ -1632,7 +2004,10 @@
    "cadeia": "synesis -> APREENDE -> mysterion",
    "evidencia": "inteligência (συνεσιν) tem como objeto o mistério (μυστηριω), ligados pela preposição εν (no mistério)",
    "nota": "a Almeida traduz εν τω μυστηριω como 'no mistério', indicando a esfera onde a inteligência opera",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 3:4",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "ef3_4_item0002",
@@ -1645,7 +2020,10 @@
    "cadeia": "paulos -> EXERCE -> synesis",
    "evidencia": "[implícito] minha (μου) inteligência (συνεσιν): pronome possessivo μου refere-se a Paulo, o autor que escreve",
    "nota": "o pronome μου indica que a inteligência pertence a Paulo",
-   "implicito": true
+   "implicito": true,
+   "passage": "Eph 3:4",
+   "estado": "revised",
+   "revisao": "2ª revisão (após a ontologia): μου refere-se a Paulo, que não é nomeado no recorte"
   },
   {
    "id": "ef3_4_item0003",
@@ -1658,7 +2036,10 @@
    "cadeia": "noeo -> APREENDE -> synesis",
    "evidencia": "entender (νοησαι) tem como objeto direto inteligência (συνεσιν), no acusativo",
    "nota": "a inteligência de Paulo é o conteúdo que os leitores podem entender",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 3:4",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "ef3_4_item0004",
@@ -1671,7 +2052,10 @@
    "cadeia": "anaginosko -> MEIO_DE -> noeo -> APREENDE -> synesis",
    "evidencia": "lendo (αναγινωσκοντες) é o meio pelo qual podeis entender (νοησαι); o objeto de νοησαι é minha inteligência (την συνεσιν μου)",
    "nota": "a cadeia liga a leitura ao entendimento, que por sua vez apreende a inteligência; o termo synesis está no terceiro nó",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 3:4",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema: synesis é o objeto do entender que a leitura possibilita"
   },
   {
    "id": "ef3_4_item0005",
@@ -1684,7 +2068,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> christos",
    "evidencia": "inteligência (συνεσιν) está no mistério de Cristo (του χριστου): o genitivo του χριστου qualifica o mistério, e a inteligência está εν (em) esse mistério, associando-se indiretamente a Cristo",
    "nota": "Cristo é o conteúdo último do mistério no qual a inteligência de Paulo opera",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 3:4",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "ef3_4_item0006",
@@ -1697,7 +2084,10 @@
    "cadeia": "ethnos -> EXERCE -> noeo -> APREENDE -> synesis",
    "evidencia": "[implícito] vós, sujeito de podeis (δυνασθε) entender (νοησαι), são os gentios (υπερ υμων των εθνων, Ef 3.1); o objeto de νοησαι é minha inteligência (την συνεσιν μου)",
    "nota": "os leitores exercem o entendimento (νοησαι) que apreende a inteligência de Paulo",
-   "implicito": true
+   "implicito": true,
+   "passage": "Eph 3:4",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): pronome como nó + reconexão pelo lema"
   },
   {
    "id": "ef5_17_item0001",
@@ -1710,7 +2100,10 @@
    "cadeia": "syniemi -> OPOE_SE_A -> aphron",
    "evidencia": "entendei (συνιεντες) e imprudentes (αφρονες) em antítese explícita por αλλα (mas)",
    "nota": "a Almeida traduz o particípio συνιεντες por imperativo (entendei)",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 5:17",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "ef5_17_item0002",
@@ -1723,7 +2116,10 @@
    "cadeia": "syniemi -> APREENDE -> thelema",
    "evidencia": "entendei (συνιεντες) qual seja a vontade (θελημα): o pronome interrogativo τι introduz o objeto do entender",
    "nota": "a Almeida traduz o particípio συνιεντες por imperativo (entendei)",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 5:17",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "ef5_17_item0003",
@@ -1736,7 +2132,10 @@
    "cadeia": "syniemi -> APREENDE -> thelema -> PROCEDE_DE -> kyrios",
    "evidencia": "entendei (συνιεντες) tem por objeto a vontade (το θελημα) do Senhor (του κυριου): genitivo que indica de quem procede a vontade",
    "nota": "a Almeida traduz o particípio συνιεντες por imperativo (entendei)",
-   "implicito": false
+   "implicito": false,
+   "passage": "Eph 5:17",
+   "estado": "revised",
+   "revisao": "1ª revisão (2026-10-11): reconexão pelo lema; QUALIFICA não se aplica ao possuidor"
   },
   {
    "id": "cl1_9_item0001",
@@ -1749,7 +2148,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> sophia",
    "evidencia": "sapiência (σοφια) e inteligência (συνεσει) coordenadas por και, sob o mesmo εν παση",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 1:9",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl1_9_item0002",
@@ -1762,7 +2164,10 @@
    "cadeia": "pneumatikos -> QUALIFICA -> synesis",
    "evidencia": "espiritual (πνευματικη) qualifica inteligência (συνεσει) por concordância de caso dativo",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 1:9",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl1_9_item0003",
@@ -1775,7 +2180,10 @@
    "cadeia": "synesis -> MEIO_DE -> epignosis",
    "evidencia": "o conhecimento (την επιγνωσιν) é recebido εν (em) toda sapiência e inteligência (συνεσει)",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 1:9",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl1_9_item0004",
@@ -1788,7 +2196,10 @@
    "cadeia": "theos -> CONCEDE -> synesis",
    "evidencia": "[implícito] Deus é o agente do passivo divino πληρωθητε (sejais cheios)",
    "nota": "",
-   "implicito": true
+   "implicito": true,
+   "passage": "Col 1:9",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0001",
@@ -1801,7 +2212,10 @@
    "cadeia": "plerophoria -> QUALIFICA -> synesis",
    "evidencia": "inteligência (συνεσεως) no genitivo qualifica a certeza (πληροφοριας): a certeza é da inteligência",
    "nota": "a Almeida traduz πληροφοριας της συνεσεως como \"inteira certeza da inteligência\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0002",
@@ -1814,7 +2228,10 @@
    "cadeia": "synesis -> RESULTA_EM -> epignosis",
    "evidencia": "a inteligência (συνεσεως) é o meio para o conhecimento (επιγνωσιν), marcado pela preposição εις",
    "nota": "a Almeida traduz εις επιγνωσιν como \"para conhecimento\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0003",
@@ -1827,7 +2244,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> ploutos",
    "evidencia": "a inteligência (συνεσεως) está ligada às riquezas (πλουτον) pela preposição εις, que indica a esfera para a qual se dirige a consolação",
    "nota": "a Almeida traduz εις παντα πλουτον como \"para todas as riquezas\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0004",
@@ -1840,7 +2260,10 @@
    "cadeia": "synesis -> RESIDE_EM -> kardia",
    "evidencia": "a consolação dos corações (καρδιαι) conduz à inteligência (συνεσεως), ligada pela oração final ινα",
    "nota": "a Almeida traduz ινα παρακληθωσιν αι καρδιαι como \"para que seus corações sejam consolados\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0005",
@@ -1853,7 +2276,10 @@
    "cadeia": "synesis -> ASSOCIA_SE_A -> agape",
    "evidencia": "a inteligência (συνεσεως) está ligada ao amor (αγαπη) pela sequência da oração final ινα, que coordena a consolação, a união em amor e a riqueza da inteligência",
    "nota": "a Almeida traduz εν αγαπη como \"em amor\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "cl2_2_item0006",
@@ -1866,7 +2292,10 @@
    "cadeia": "synesis -> APREENDE -> mysterion",
    "evidencia": "a inteligência (συνεσεως) conduz ao conhecimento do mistério (μυστηριου), ligado pela preposição εις e pelo genitivo του μυστηριου",
    "nota": "a Almeida traduz του μυστηριου como \"do mistério\"",
-   "implicito": false
+   "implicito": false,
+   "passage": "Col 2:2",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2tm2_7_item0001",
@@ -1879,7 +2308,10 @@
    "cadeia": "kyrios -> CONCEDE -> synesis",
    "evidencia": "o Senhor (κυριος) é o sujeito do verbo δωη (dê), que tem συνεσιν (entendimento) como objeto direto, com o alcance em tudo (εν πασιν); a conjunção γαρ (pois) liga a concessão ao imperativo anterior",
    "nota": "a Almeida traduz δωη por 'dê-te', explicitando o beneficiário σοι (a ti) que o grego traz como dativo",
-   "implicito": false
+   "implicito": false,
+   "passage": "2Ti 2:7",
+   "estado": "proposed",
+   "revisao": ""
   },
   {
    "id": "2tm2_7_item0002",
@@ -1892,7 +2324,10 @@
    "cadeia": "noeo -> PROCEDE_DE -> synesis",
    "evidencia": "considera (νοει) é seguido por γαρ (pois), que apresenta o entendimento (συνεσιν) dado pelo Senhor como fundamento do considerar",
    "nota": "",
-   "implicito": false
+   "implicito": false,
+   "passage": "2Ti 2:7",
+   "estado": "to_confirm",
+   "revisao": "5ª revisão (regras do template, 2026-12-13): os dois termos não estão coordenados; γάρ apresenta o dom como fundamento do imperativo (a confirmar)"
   }
  ]
 }

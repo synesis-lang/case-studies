@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt13_19
     verso: Mt 13.19
+    passage: Mat 13:19
     forma_gr: συνιεντος
     lema: syniemi
     termo_pt: entendendo
@@ -12,10 +13,12 @@ ITEM @mt13_19
     evidencia: entendendo (συνιεντος) tem como objeto a palavra (τον λογον), no acusativo
     chain: syniemi -> APREENDE -> logos
     nota: a Almeida traduz o particípio συνιεντος pela oração "e não a entendendo"
+    estado: proposed
 END ITEM
 
 ITEM @mt13_19
     verso: Mt 13.19
+    passage: Mat 13:19
     forma_gr: συνιεντος
     lema: syniemi
     termo_pt: entendendo
@@ -25,10 +28,12 @@ ITEM @mt13_19
     evidencia: ouvindo (ακουοντος) e entendendo (συνιεντος) são particípios coordenados por και, descrevendo ações paralelas do mesmo sujeito
     chain: syniemi -> ASSOCIA_SE_A -> akouo
     nota: a negação μη recai sobre συνιεντος, mas a coordenação com ακουοντος permanece
+    estado: proposed
 END ITEM
 
 ITEM @mt13_19
     verso: Mt 13.19
+    passage: Mat 13:19
     forma_gr: συνιεντος
     lema: syniemi
     termo_pt: entendendo
@@ -38,5 +43,6 @@ ITEM @mt13_19
     evidencia: a falta de entendimento (μη συνιεντος) é a condição que permite ao maligno vir e arrebatar (αρπαζει) o que foi semeado; a oração principal ερχεται ο πονηρος και αρπαζει decorre da oração participial negada
     chain: syniemi -> RESULTA_EM -> harpazo
     nota: a relação é de condição-consequência: por não entender, o maligno arrebata
+    estado: proposed
 END ITEM
 

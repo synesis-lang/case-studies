@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendiam
@@ -12,10 +13,12 @@ ITEM @at7_25
     evidencia: irmãos (αδελφους) é o sujeito acusativo da oração infinitiva συνιεναι (entendiam)
     chain: adelphos -> EXERCE -> syniemi
     nota: a Almeida traduz o infinitivo συνιεναι por 'entendiam'
+    estado: proposed
 END ITEM
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendiam
@@ -25,10 +28,12 @@ ITEM @at7_25
     evidencia: entendiam (συνιεναι) que Deus lhes havia de dar liberdade (σωτηριαν): o conteúdo do entendimento é introduzido por οτι
     chain: syniemi -> APREENDE -> soteria
     nota: a Almeida traduz σωτηριαν por 'liberdade'
+    estado: proposed
 END ITEM
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: haviam entendido
@@ -38,10 +43,12 @@ ITEM @at7_25
     evidencia: eles (οι) é o sujeito de συνηκαν (entendido), retomando τους αδελφους (irmãos)
     chain: adelphos -> EXERCE -> syniemi
     nota: a Almeida traduz o aoristo συνηκαν por 'haviam entendido'
+    estado: proposed
 END ITEM
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: haviam entendido
@@ -51,10 +58,12 @@ ITEM @at7_25
     evidencia: não o haviam entendido (ου συνηκαν): a negação ου recai sobre o verbo; o objeto não expresso 'o' retoma o conteúdo de οτι, a liberdade (σωτηριαν) que Deus daria
     chain: syniemi -> APREENDE -> soteria
     nota: a Almeida traduz σωτηριαν por 'liberdade'
+    estado: proposed
 END ITEM
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendiam
@@ -64,10 +73,13 @@ ITEM @at7_25
     evidencia: a oração com οτι é o conteúdo de entendiam (συνιεναι): que Deus (ο θεος) lhes daria (διδωσιν) a liberdade (σωτηριαν)
     chain: syniemi -> APREENDE -> theos -> CONCEDE -> soteria
     nota: a Almeida traduz σωτηριαν por 'liberdade'
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): reconexão pelo lema: o dar de Deus é o conteúdo do entender
 END ITEM
 
 ITEM @at7_25
     verso: At 7.25
+    passage: Act 7:25
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendiam
@@ -77,4 +89,6 @@ ITEM @at7_25
     evidencia: a oração com οτι, conteúdo de entendiam (συνιεναι), diz que a liberdade (σωτηριαν) viria por sua mão (δια χειρος αυτου): δια com genitivo indica o instrumento
     chain: syniemi -> APREENDE -> cheir -> MEIO_DE -> soteria
     nota: a Almeida traduz σωτηριαν por 'liberdade'
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): reconexão pelo lema: o instrumento (a mão de Moisés) faz parte do conteúdo do entender
 END ITEM

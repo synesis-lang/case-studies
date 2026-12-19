@@ -38,6 +38,7 @@ END FIELD
 
 ITEM FIELDS
     REQUIRED verso
+    REQUIRED passage
     REQUIRED forma_gr
     REQUIRED lema
     REQUIRED termo_pt
@@ -47,6 +48,8 @@ ITEM FIELDS
     REQUIRED evidencia
     REQUIRED chain
     OPTIONAL nota
+    REQUIRED estado
+    OPTIONAL revisao
 END ITEM FIELDS
 
 # Ocorrência
@@ -263,6 +266,48 @@ FIELD nota TYPE MEMO
         Use apenas para fatos do texto que as cadeias não registram.
         Correto: a Almeida traduz o particípio συνιων por uma oração relativa ("que entenda")
         Errado: resumo teológico da passagem
+    END GUIDELINES
+END FIELD
+
+FIELD passage TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Versículo da ocorrência no formato USX (ex.: Mat 13:15), o mesmo do Nave, do Thompson e do Treasury
+    GUIDELINES
+        É o `verso` reescrito por regra, sem interpretação: sigla USX de três caracteres, espaço, capítulo, dois-pontos, versículo.
+        Siglas: Mt Mat, Mc Mrk, Lc Luk, Jo Jhn, At Act, Rm Rom, 1Co 1Co, 2Co 2Co, Gl Gal, Ef Eph, Fp Php, Cl Col, 1Ts 1Th, 2Ts 2Th, 1Tm 1Ti, 2Tm 2Ti, Tt Tit, Fm Phm, Hb Heb, Tg Jas, 1Pe 1Pe, 2Pe 2Pe, 1Jo 1Jn, 2Jo 2Jn, 3Jo 3Jn, Jd Jud, Ap Rev.
+        Serve para ligar este projeto aos outros pelo versículo; não substitui `verso`, que segue a forma do português.
+        Correto: verso Mt 13.15 -> passage Mat 13:15
+        Correto: verso 2Tm 2.7 -> passage 2Ti 2:7
+        Errado: Mt 13:15 (a sigla é a do USX, não a do português)
+    END GUIDELINES
+END FIELD
+
+FIELD estado TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Quem já respondeu por esta relação: o estado de revisão do ITEM
+    VALUES
+        proposed:   a relação como o modelo a propôs; nenhuma alteração está registrada em revisoes.md
+        revised:    alterada depois da proposta; a alteração e o motivo estão em `revisao` e em revisoes.md
+        to_confirm: o registro a marca "a confirmar": a decisão é interpretativa e fica para o pesquisador
+        confirmed:  lida e aceita pelo pesquisador, item a item
+    END VALUES
+    GUIDELINES
+        O modelo escreve sempre proposed. Só o pesquisador muda o estado para confirmed; revised e to_confirm vêm do registro de revisões.
+        proposed não quer dizer que ninguém olhou: a 5ª revisão leu todas as relações (revisão assistida por IA) e só alterou as que registrou. Isso não é confirmação do pesquisador.
+        Limite conhecido: uma relação cuja evidência foi editada como efeito de excluir outra (ex.: 2Tm 2.7, kyrios -> CONCEDE -> synesis) pode constar como proposed, porque o registro não a nomeia.
+        Nenhum item está em confirmed hoje.
+        Correto: relação que o modelo propôs e nenhuma revisão alterou -> proposed
+        Correto: relação cuja cadeia ou evidência uma revisão alterou, com o motivo registrado -> revised
+    END GUIDELINES
+END FIELD
+
+FIELD revisao TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION O que as revisões registraram sobre esta relação: rodada e motivo
+    GUIDELINES
+        Copie de revisoes.md a rodada e o motivo, como estão. Mais de uma rodada se separa por barra vertical.
+        Deixe vazio quando o estado é proposed.
+        Correto: 5ª revisão (regras do template, 2026-12-13): os dois termos não estão coordenados; γάρ apresenta o dom como fundamento do imperativo (a confirmar)
     END GUIDELINES
 END FIELD
 

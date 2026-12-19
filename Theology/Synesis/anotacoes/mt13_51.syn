@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt13_51
     verso: Mt 13.51
+    passage: Mat 13:51
     forma_gr: συνηκατε
     lema: syniemi
     termo_pt: Entendestes
@@ -11,10 +12,12 @@ ITEM @mt13_51
     trecho_gr: συνηκατε ταυτα παντα
     evidencia: [implícito] o sujeito da 2ª pessoa do plural de συνηκατε refere-se aos discípulos (μαθηταί), os destinatários da pergunta (αυτοις, cf. Mt 13.10).
     chain: mathetes -> EXERCE -> syniemi
+    estado: proposed
 END ITEM
 
 ITEM @mt13_51
     verso: Mt 13.51
+    passage: Mat 13:51
     forma_gr: συνηκατε
     lema: syniemi
     termo_pt: Entendestes
@@ -23,5 +26,6 @@ ITEM @mt13_51
     trecho_gr: συνηκατε ταυτα παντα
     evidencia: [implícito] 'todas estas coisas' (ταυτα παντα), objeto direto de συνηκατε, refere-se às parábolas do reino contadas por Jesus (Mt 13.3-50).
     chain: syniemi -> APREENDE -> parabole
+    estado: proposed
 END ITEM
 

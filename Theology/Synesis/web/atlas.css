@@ -308,3 +308,5 @@ details .plain{display:inline-flex;margin-right:15px}
  .ficha-toolbar h2{font-size:15px}
  .ficha-toolbar .plain{font-size:13px}
 }
+
+.tags .state{cursor:help}.tags .state.to_confirm{color:#7a5a12;font-weight:600}.tags .state.revised{color:var(--ink)}.tags .state.confirmed{color:var(--ink);font-weight:600}

@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @rm15_21
     verso: Rm 15.21
+    passage: Rom 15:21
     forma_gr: συνησουσιν
     lema: syniemi
     termo_pt: entenderão
@@ -12,10 +13,13 @@ ITEM @rm15_21
     evidencia: [implícito] entenderão (συνησουσιν) tem por objeto aquele de quem se fala (περι αυτου), Cristo, nomeado em Rm 15.20 (οπου ωνομασθη χριστος)
     chain: syniemi -> APREENDE -> christos
     nota: A Almeida traduz o futuro συνησουσιν por 'entenderão'.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no v.20
 END ITEM
 
 ITEM @rm15_21
     verso: Rm 15.21
+    passage: Rom 15:21
     forma_gr: συνησουσιν
     lema: syniemi
     termo_pt: entenderão
@@ -25,10 +29,12 @@ ITEM @rm15_21
     evidencia: entenderão (συνησουσιν) e verão (οψονται) estão coordenados por και, em paralelismo sintático entre as duas orações relativas.
     chain: syniemi -> ASSOCIA_SE_A -> horao
     nota: A Almeida traduz οψονται por 'verão'.
+    estado: proposed
 END ITEM
 
 ITEM @rm15_21
     verso: Rm 15.21
+    passage: Rom 15:21
     forma_gr: συνησουσιν
     lema: syniemi
     termo_pt: entenderão
@@ -38,10 +44,12 @@ ITEM @rm15_21
     evidencia: entenderão (συνησουσιν) está em paralelo antitético com 'nada ouviram' (ουκ ακηκοασιν); a negação do ouvir prepara o entender, e as duas ações são postas em correspondência pela estrutura das orações relativas.
     chain: syniemi -> ASSOCIA_SE_A -> akouo
     nota: A Almeida traduz ακηκοασιν por 'ouviram'.
+    estado: proposed
 END ITEM
 
 ITEM @rm15_21
     verso: Rm 15.21
+    passage: Rom 15:21
     forma_gr: συνησουσιν
     lema: syniemi
     termo_pt: entenderão
@@ -51,5 +59,7 @@ ITEM @rm15_21
     evidencia: [implícito] os que dele nada ouviram (οι ουκ ακηκοασιν), sujeito de entenderão (συνησουσιν), são as gentes (εθνων, Rm 15.18) a quem Paulo anuncia
     chain: ethnos -> EXERCE -> syniemi
     nota: A Almeida traduz οι por 'aqueles que'.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome relativo como nó: substituído pelo referente
 END ITEM
 

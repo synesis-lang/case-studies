@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mc4_12
     verso: Mc 4.12
+    passage: Mrk 4:12
     forma_gr: συνιωσιν
     lema: syniemi
     termo_pt: entendam
@@ -12,10 +13,12 @@ ITEM @mc4_12
     evidencia: A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não se converterem (επιστρεψωσιν). A relação vale para a falta de entendimento.
     chain: syniemi -> RESULTA_EM -> epistrepho
     nota: A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.
+    estado: proposed
 END ITEM
 
 ITEM @mc4_12
     verso: Mc 4.12
+    passage: Mrk 4:12
     forma_gr: συνιωσιν
     lema: syniemi
     termo_pt: entendam
@@ -25,10 +28,12 @@ ITEM @mc4_12
     evidencia: A oração final negativa μηποτε (de modo que não) liga o não entender (μη συνιωσιν) à consequência de não lhes serem perdoados (αφεθη) os pecados. A relação vale para a falta de entendimento.
     chain: syniemi -> RESULTA_EM -> aphiemi
     nota: A Almeida traduz μηποτε por 'De modo que não', explicitando a finalidade negativa.
+    estado: proposed
 END ITEM
 
 ITEM @mc4_12
     verso: Mc 4.12
+    passage: Mrk 4:12
     forma_gr: συνιωσιν
     lema: syniemi
     termo_pt: entendam
@@ -38,10 +43,13 @@ ITEM @mc4_12
     evidencia: O não entender (μη συνιωσιν) e o não atentar (μη ιδωσιν) estão coordenados por και, em paralelismo com o ouvir (ακουοντες ακουωσιν). A relação vale para a falta de entendimento.
     chain: syniemi -> ASSOCIA_SE_A -> horao
     nota: A Almeida traduz μη ιδωσιν por 'não atentem', captando o sentido de percepção além da visão física.
+    estado: revised
+    revisao: 2ª revisão (após a ontologia): ιδωσιν é G3708 no TR; uniformizado com os demais usos de horao
 END ITEM
 
 ITEM @mc4_12
     verso: Mc 4.12
+    passage: Mrk 4:12
     forma_gr: συνιωσιν
     lema: syniemi
     termo_pt: entendam
@@ -51,10 +59,12 @@ ITEM @mc4_12
     evidencia: O não entender (μη συνιωσιν) e o ouvir (ακουοντες ακουωσιν) estão coordenados por και, em paralelismo com o ver e não atentar. A relação vale para a falta de entendimento.
     chain: syniemi -> ASSOCIA_SE_A -> akouo
     nota: A Almeida traduz μη συνιωσιν por 'não entendam', mantendo o subjuntivo de finalidade.
+    estado: proposed
 END ITEM
 
 ITEM @mc4_12
     verso: Mc 4.12
+    passage: Mrk 4:12
     forma_gr: συνιωσιν
     lema: syniemi
     termo_pt: entendam
@@ -64,5 +74,7 @@ ITEM @mc4_12
     evidencia: [implícito] o sujeito de não entendam (μη συνιωσιν) são os que estão de fora (εκεινοις δε τοις εξω, Mc 4.11)
     chain: exo -> EXERCE -> syniemi
     nota: O sujeito de συνιωσιν é os de fora, identificado no versículo 11.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no v.11
 END ITEM
 

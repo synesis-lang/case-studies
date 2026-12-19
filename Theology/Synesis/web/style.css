@@ -710,3 +710,9 @@ h2,h3{color:var(--lapis)}
 .colecao [aria-current] { color: var(--colecao-ativo); font-weight: 600; }
 @media (max-width: 640px) { .colecao { flex-wrap: wrap; white-space: normal; gap: .2rem 1.1rem; } }
 :root { --colecao-fundo:#101d3a; --colecao-tinta:#aab5d6; --colecao-ativo:#e8c786; --colecao-margem:calc((100% - min(94%,1550px)) / 2); }
+
+/* estado de revisão de cada relação */
+.estado { font-size: .72rem; color: var(--tinta-2); border: 1px solid var(--tinta-3); border-radius: 999px; padding: 0 .5em; cursor: help; white-space: nowrap; }
+.estado.revised { color: var(--tinta); border-color: var(--tinta-2); }
+.estado.to_confirm { color: var(--ouro-escuro, var(--tinta)); border-color: var(--ouro); background: color-mix(in srgb, var(--ouro) 14%, transparent); }
+.estado.confirmed { color: var(--tinta); border-color: var(--tinta); font-weight: 600; }

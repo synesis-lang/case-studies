@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @2co10_12
     verso: 2Co 10.12
+    passage: 2Co 10:12
     forma_gr: συνιουσιν
     lema: syniemi
     termo_pt: não entendem
@@ -11,10 +12,12 @@ ITEM @2co10_12
     trecho_gr: ου συνιουσιν [...] εαυτους μετρουντες
     evidencia: não entendem (ου συνιουσιν) que consigo mesmos se medem (εαυτους μετρουντες): o verbo entender tem como objeto a ação de medir-se, expressa pelo particípio μετρουντες
     chain: syniemi -> APREENDE -> metreo
+    estado: proposed
 END ITEM
 
 ITEM @2co10_12
     verso: 2Co 10.12
+    passage: 2Co 10:12
     forma_gr: συνιουσιν
     lema: syniemi
     termo_pt: não entendem
@@ -23,10 +26,12 @@ ITEM @2co10_12
     trecho_gr: ου συνιουσιν [...] συγκρινοντες
     evidencia: não entendem (ου συνιουσιν) que a si mesmos se comparam (εαυτους συγκρινοντες): o verbo entender tem como objeto a ação de comparar-se, expressa pelo particípio συγκρινοντες
     chain: syniemi -> APREENDE -> synkrino
+    estado: proposed
 END ITEM
 
 ITEM @2co10_12
     verso: 2Co 10.12
+    passage: 2Co 10:12
     forma_gr: συνιουσιν
     lema: syniemi
     termo_pt: não entendem
@@ -35,10 +40,12 @@ ITEM @2co10_12
     trecho_gr: ου γαρ τολμωμεν [...] αλλα [...] ου συνιουσιν
     evidencia: não ousamos (ου τολμωμεν) e não entendem (ου συνιουσιν) aparecem em contraste coordenado pela conjunção αλλα (mas), opondo a conduta de Paulo à dos que se louvam
     chain: syniemi -> ASSOCIA_SE_A -> tolmao
+    estado: proposed
 END ITEM
 
 ITEM @2co10_12
     verso: 2Co 10.12
+    passage: 2Co 10:12
     forma_gr: συνιουσιν
     lema: syniemi
     termo_pt: não entendem
@@ -47,5 +54,7 @@ ITEM @2co10_12
     trecho_gr: αυτοι εν εαυτοις εαυτους μετρουντες και συγκρινοντες εαυτους εαυτοις ου συνιουσιν
     evidencia: [implícito] eles (αυτοι), sujeito de não entendem (ου συνιουσιν), retoma os que se louvam a si mesmos (των εαυτους συνιστανοντων)
     chain: synistemi -> EXERCE -> syniemi
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome como nó: substituído pelo referente nomeado no próprio versículo
 END ITEM
 

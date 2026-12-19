@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt17_13
     verso: Mt 17.13
+    passage: Mat 17:13
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -12,10 +13,12 @@ ITEM @mt17_13
     evidencia: os discípulos (οι μαθηται) são o sujeito do verbo entenderam (συνηκαν)
     chain: mathetes -> EXERCE -> syniemi
     nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+    estado: proposed
 END ITEM
 
 ITEM @mt17_13
     verso: Mt 17.13
+    passage: Mat 17:13
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -25,10 +28,12 @@ ITEM @mt17_13
     evidencia: o objeto do entender é introduzido por οτι: que lhes dizia isto a respeito de João Batista (περι ιωαννου του βαπτιστου)
     chain: syniemi -> APREENDE -> ioannes
     nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+    estado: proposed
 END ITEM
 
 ITEM @mt17_13
     verso: Mt 17.13
+    passage: Mat 17:13
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -38,4 +43,6 @@ ITEM @mt17_13
     evidencia: [implícito] o que os discípulos entendem é o que Jesus lhes dizia (ειπεν αυτοις); o entendimento procede da palavra de Jesus
     chain: syniemi -> PROCEDE_DE -> iesous
     nota: a Almeida traduz o aoristo συνηκαν por 'entenderam'
+    estado: revised
+    revisao: 2ª revisão (após a ontologia): sujeito oculto de ειπεν; Jesus é nomeado no contexto
 END ITEM

@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @lc24_45
     verso: Lc 24.45
+    passage: Luk 24:45
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendessem
@@ -11,10 +12,12 @@ ITEM @lc24_45
     trecho_gr: διηνοιξεν αυτων τον νουν του συνιεναι
     evidencia: [implícito] Jesus (iesous) é o sujeito do verbo abriu (διηνοιξεν), agente que concede a capacidade de entender.
     chain: iesous -> CONCEDE -> syniemi
+    estado: proposed
 END ITEM
 
 ITEM @lc24_45
     verso: Lc 24.45
+    passage: Luk 24:45
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendessem
@@ -23,10 +26,13 @@ ITEM @lc24_45
     trecho_gr: αυτων τον νουν του συνιεναι
     evidencia: [implícito] lhes (αυτων) e o sujeito de entendessem (συνιεναι) são os discípulos reunidos com Jesus; a gramática exige o sujeito e a narrativa o identifica
     chain: mathetes -> EXERCE -> syniemi
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): pronome como nó: substituído pelo referente
 END ITEM
 
 ITEM @lc24_45
     verso: Lc 24.45
+    passage: Luk 24:45
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendessem
@@ -35,10 +41,12 @@ ITEM @lc24_45
     trecho_gr: διηνοιξεν αυτων τον νουν του συνιεναι
     evidencia: sentido (νουν) é o objeto direto de abriu (διηνοιξεν), indicando a sede da faculdade de entender que é aberta.
     chain: syniemi -> RESIDE_EM -> nous
+    estado: proposed
 END ITEM
 
 ITEM @lc24_45
     verso: Lc 24.45
+    passage: Luk 24:45
     forma_gr: συνιεναι
     lema: syniemi
     termo_pt: entendessem
@@ -47,5 +55,6 @@ ITEM @lc24_45
     trecho_gr: του συνιεναι τας γραφας
     evidencia: Escrituras (τας γραφας) é o objeto direto do infinitivo entender (του συνιεναι), introduzido pela preposição de finalidade του.
     chain: syniemi -> APREENDE -> graphe
+    estado: proposed
 END ITEM
 

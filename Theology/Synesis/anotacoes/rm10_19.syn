@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @rm10_19
     verso: Rm 10.19
+    passage: Rom 10:19
     forma_gr: ασυνετω
     lema: asynetos
     termo_pt: ignorante
@@ -12,10 +13,12 @@ ITEM @rm10_19
     evidencia: gente (εθνει) qualificada por ignorante (ασυνετω): adjetivo atributivo no dativo singular neutro, concordando com εθνει.
     chain: asynetos -> QUALIFICA -> ethnos
     nota: a Almeida traduz o adjetivo ασυνετω por "ignorante", substantivando a qualidade.
+    estado: proposed
 END ITEM
 
 ITEM @rm10_19
     verso: Rm 10.19
+    passage: Rom 10:19
     forma_gr: ασυνετω
     lema: asynetos
     termo_pt: ignorante
@@ -25,5 +28,7 @@ ITEM @rm10_19
     evidencia: a gente ignorante (επι εθνει ασυνετω) é o instrumento pelo qual Deus (εγω) provoca Israel à ira (παροργιω): preposição επι com dativo indicando base ou motivo da provocação.
     chain: asynetos -> MEIO_DE -> parorgizo
     nota: a Almeida traduz επι εθνει ασυνετω como "com gente ignorante".
+    estado: revised
+    revisao: 5ª revisão (regras do template, 2026-12-13): επι εθνει ασυνετω rege παροργιω (G3949), não παραζηλωσω
 END ITEM
 

@@ -254,11 +254,13 @@ function quote(item){
  const q=esc(item.trecho_gr),w=esc(item.forma_gr);
  return w?q.replace(w,'<mark>'+w+'</mark>'):q;
 }
+const STATE={proposed:['proposta do modelo','Nenhuma alteração está registrada. A 5ª revisão leu todas as relações com ajuda de IA; isso não é confirmação do pesquisador.'],revised:['revisada','Alterada depois da proposta do modelo. A alteração e o motivo estão em Revisão.'],to_confirm:['a confirmar','Decisão interpretativa que fica para o pesquisador confirmar.'],confirmed:['confirmada','Lida e aceita pelo pesquisador, relação por relação.']};
+function stateOf(h){const s=h.itens.map(i=>D.itens[i].estado);return s.includes('to_confirm')?'to_confirm':s.includes('revised')?'revised':s.length&&s.every(x=>x==='confirmed')?'confirmed':'proposed'}
 function evidenceText(h,full=false){
  const source=full?h.itens:h.itens.slice(0,1);
  return source.map(id=>{
   const item=D.itens[id];
-  return `<blockquote lang="grc">${quote(item)}</blockquote><h4>Justificativa</h4><p class="reason">${esc(item.evidencia)}</p>`;
+  return `<blockquote lang="grc">${quote(item)}</blockquote><h4>Justificativa</h4><p class="reason">${esc(item.evidencia)}</p>${item.revisao?`<h4>Revisão</h4><p class="reason">${esc(item.revisao)}</p>`:''}`;
  }).join('');
 }
 function activeGroup(){
@@ -274,7 +276,7 @@ function evidence(){
  const text=`<div class="evhead"><h2>${icon('book',20)} Evidência textual</h2><span>${list.length>1?pager(list.indexOf(h),list.length,'ev'):''}</span></div>
  <div class="reading"><div class="relation" style="--tone:${color(h.rel)}">${phrase(h)}</div>
  <h3>${ref(h)}</h3>
- <div class="tags"><span title="${esc(D.polaridades[h.polaridade])}">Ocorrência ${h.polaridade}</span><span>${h.implicito?'Relação implícita':'Relação explícita'}</span></div>
+ <div class="tags"><span title="${esc(D.polaridades[h.polaridade])}">Ocorrência ${h.polaridade}</span><span>${h.implicito?'Relação implícita':'Relação explícita'}</span><span class="state ${stateOf(h)}" title="${esc(STATE[stateOf(h)][1])}">Relação ${STATE[stateOf(h)][0]}</span></div>
  ${evidenceText(h)}${h.itens.length>1?`<button class="plain" data-rec="${h.recorte}">+ ${plural(h.itens.length-1,'justificativa','justificativas')} no recorte</button>`:''}
  <div class="pair">${gr(h.de)} <small>${D.relacoes[h.rel].rotulo}</small> ${gr(h.para)}</div>
  <div class="actions">${painel?`<a class="action" href="#/passagens/${encodeURIComponent(h.recorte)}">${icon('book')} Ler passagem bilíngue</a>`:''}<button class="${painel?'plain':'action'}" data-rec="${h.recorte}">Ver relações do recorte ${icon('arrow')}</button>

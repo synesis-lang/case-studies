@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -12,10 +13,12 @@ ITEM @cl2_2
     evidencia: inteligência (συνεσεως) no genitivo qualifica a certeza (πληροφοριας): a certeza é da inteligência
     chain: plerophoria -> QUALIFICA -> synesis
     nota: a Almeida traduz πληροφοριας της συνεσεως como "inteira certeza da inteligência"
+    estado: proposed
 END ITEM
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -25,10 +28,12 @@ ITEM @cl2_2
     evidencia: a inteligência (συνεσεως) é o meio para o conhecimento (επιγνωσιν), marcado pela preposição εις
     chain: synesis -> RESULTA_EM -> epignosis
     nota: a Almeida traduz εις επιγνωσιν como "para conhecimento"
+    estado: proposed
 END ITEM
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -38,10 +43,12 @@ ITEM @cl2_2
     evidencia: a inteligência (συνεσεως) está ligada às riquezas (πλουτον) pela preposição εις, que indica a esfera para a qual se dirige a consolação
     chain: synesis -> ASSOCIA_SE_A -> ploutos
     nota: a Almeida traduz εις παντα πλουτον como "para todas as riquezas"
+    estado: proposed
 END ITEM
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -51,10 +58,12 @@ ITEM @cl2_2
     evidencia: a consolação dos corações (καρδιαι) conduz à inteligência (συνεσεως), ligada pela oração final ινα
     chain: synesis -> RESIDE_EM -> kardia
     nota: a Almeida traduz ινα παρακληθωσιν αι καρδιαι como "para que seus corações sejam consolados"
+    estado: proposed
 END ITEM
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -64,10 +73,12 @@ ITEM @cl2_2
     evidencia: a inteligência (συνεσεως) está ligada ao amor (αγαπη) pela sequência da oração final ινα, que coordena a consolação, a união em amor e a riqueza da inteligência
     chain: synesis -> ASSOCIA_SE_A -> agape
     nota: a Almeida traduz εν αγαπη como "em amor"
+    estado: proposed
 END ITEM
 
 ITEM @cl2_2
     verso: Cl 2.2
+    passage: Col 2:2
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: inteligência
@@ -77,5 +88,6 @@ ITEM @cl2_2
     evidencia: a inteligência (συνεσεως) conduz ao conhecimento do mistério (μυστηριου), ligado pela preposição εις e pelo genitivo του μυστηριου
     chain: synesis -> APREENDE -> mysterion
     nota: a Almeida traduz του μυστηριου como "do mistério"
+    estado: proposed
 END ITEM
 

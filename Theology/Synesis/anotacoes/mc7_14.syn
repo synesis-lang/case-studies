@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mc7_14
     verso: Mc 7.14
+    passage: Mrk 7:14
     forma_gr: συνιετε
     lema: syniemi
     termo_pt: entendei
@@ -12,10 +13,12 @@ ITEM @mc7_14
     evidencia: ouvi (ακουετε) e entendei (συνιετε) são imperativos coordenados por και, em série, sem dependência entre si
     chain: syniemi -> ASSOCIA_SE_A -> akouo
     nota: a Almeida traduz o imperativo συνιετε por 'entendei'
+    estado: proposed
 END ITEM
 
 ITEM @mc7_14
     verso: Mc 7.14
+    passage: Mrk 7:14
     forma_gr: συνιετε
     lema: syniemi
     termo_pt: entendei
@@ -25,5 +28,6 @@ ITEM @mc7_14
     evidencia: todo o povo (παντα τον οχλον) é o sujeito a quem se dirige o imperativo συνιετε (entendei)
     chain: ochlos -> EXERCE -> syniemi
     nota: a Almeida traduz o imperativo συνιετε por 'entendei'
+    estado: proposed
 END ITEM
 

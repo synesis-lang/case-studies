@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mc12_33
     verso: Mc 12.33
+    passage: Mrk 12:33
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: entendimento
@@ -12,10 +13,12 @@ ITEM @mc12_33
     evidencia: inteligência (συνεσεως) é um dos quatro elementos coordenados por και, regidos pela preposição εξ (de todo), que qualificam o modo de amar (αγαπαν) a Deus.
     chain: synesis -> MEIO_DE -> agapao
     nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+    estado: proposed
 END ITEM
 
 ITEM @mc12_33
     verso: Mc 12.33
+    passage: Mrk 12:33
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: entendimento
@@ -25,10 +28,12 @@ ITEM @mc12_33
     evidencia: inteligência (συνεσεως) e coração (καρδιας) aparecem em série, coordenados por και, sob a mesma preposição εξ.
     chain: synesis -> ASSOCIA_SE_A -> kardia
     nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+    estado: proposed
 END ITEM
 
 ITEM @mc12_33
     verso: Mc 12.33
+    passage: Mrk 12:33
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: entendimento
@@ -38,10 +43,12 @@ ITEM @mc12_33
     evidencia: inteligência (συνεσεως) e alma (ψυχης) aparecem em série, coordenados por και, sob a mesma preposição εξ.
     chain: synesis -> ASSOCIA_SE_A -> psyche
     nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+    estado: proposed
 END ITEM
 
 ITEM @mc12_33
     verso: Mc 12.33
+    passage: Mrk 12:33
     forma_gr: συνεσεως
     lema: synesis
     termo_pt: entendimento
@@ -51,5 +58,7 @@ ITEM @mc12_33
     evidencia: inteligência (συνεσεως) e forças (ισχυος) aparecem em série, coordenados por και, sob a mesma preposição εξ.
     chain: synesis -> ASSOCIA_SE_A -> ischys
     nota: A Almeida traduz συνεσεως por 'entendimento', enquanto em Mc 12.30 verte διανοιας por 'pensamento'; o escriba substitui o termo da citação original.
+    estado: revised
+    revisao: 4ª revisão (trechos do segmento analítico): o modelo escreveu "de todo o entendimento"; a Almeida diz "de todo entendimento"
 END ITEM
 

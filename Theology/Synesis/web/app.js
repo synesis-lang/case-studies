@@ -89,6 +89,13 @@ function lemaLink(n, opts = {}) {
 
 const selo = (p, texto) => `<span class="selo ${esc(p)}" data-dica="${esc(polDef(p))}">${esc(texto || p)}</span>`;
 const linkPassagem = (it) => `<a href="#/passagens/${encodeURIComponent(it.recorte)}">${esc(it.ref)}</a>`;
+const ESTADO = {
+  proposed: ['proposta', 'A relação como o modelo a propôs. Nenhuma alteração está registrada; a 5ª revisão leu todas, com ajuda de IA, e isso não é confirmação do pesquisador.'],
+  revised: ['revisada', 'Alterada depois da proposta do modelo; a alteração e o motivo estão no histórico abaixo.'],
+  to_confirm: ['a confirmar', 'A decisão é interpretativa e fica para o pesquisador confirmar.'],
+  confirmed: ['confirmada', 'Lida e aceita pelo pesquisador, relação por relação.'],
+};
+const marcaEstado = (e) => ESTADO[e] ? `<span class="estado ${e}" tabindex="0" data-dica="${esc(ESTADO[e][1])}">${ESTADO[e][0]}</span>` : '';
 const marcaImpl = '<span class="marca-impl" tabindex="0" data-dica="Um dos termos não está escrito no trecho: vem do sujeito oculto, do agente do passivo divino ou do referente de um pronome.">termo implícito</span>';
 
 function cadeiaHtml(cadeia) {
@@ -111,7 +118,7 @@ function entrada(it) {
     ? `<p class="historico">Corrigida: ${it.historico.map((h) => `${esc(h.rodada)} (${esc(h.motivo)})`).join('; ')}.</p>` : '';
   return `<div class="glosa-entrada" data-item="${esc(it.id)}">
       <div class="glosa-ref">${linkPassagem(it)} ${selo(it.polaridade)} <span lang="grc" class="rubrica">${esc(it.forma_gr)}</span>
-        <span class="meta">“${esc(it.termo)}”</span> ${it.implicito ? marcaImpl : ''}</div>
+        <span class="meta">“${esc(it.termo)}”</span> ${it.implicito ? marcaImpl : ''} ${marcaEstado(it.estado)}</div>
       ${cadeiaHtml(it.cadeia)}
       <details><summary>Evidência gramatical</summary>
         <div>${esc(it.evidencia)}</div>

@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @ef5_17
     verso: Ef 5.17
+    passage: Eph 5:17
     forma_gr: συνιεντες
     lema: syniemi
     termo_pt: entendei
@@ -12,10 +13,12 @@ ITEM @ef5_17
     evidencia: entendei (συνιεντες) e imprudentes (αφρονες) em antítese explícita por αλλα (mas)
     chain: syniemi -> OPOE_SE_A -> aphron
     nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+    estado: proposed
 END ITEM
 
 ITEM @ef5_17
     verso: Ef 5.17
+    passage: Eph 5:17
     forma_gr: συνιεντες
     lema: syniemi
     termo_pt: entendei
@@ -25,10 +28,12 @@ ITEM @ef5_17
     evidencia: entendei (συνιεντες) qual seja a vontade (θελημα): o pronome interrogativo τι introduz o objeto do entender
     chain: syniemi -> APREENDE -> thelema
     nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+    estado: proposed
 END ITEM
 
 ITEM @ef5_17
     verso: Ef 5.17
+    passage: Eph 5:17
     forma_gr: συνιεντες
     lema: syniemi
     termo_pt: entendei
@@ -38,4 +43,6 @@ ITEM @ef5_17
     evidencia: entendei (συνιεντες) tem por objeto a vontade (το θελημα) do Senhor (του κυριου): genitivo que indica de quem procede a vontade
     chain: syniemi -> APREENDE -> thelema -> PROCEDE_DE -> kyrios
     nota: a Almeida traduz o particípio συνιεντες por imperativo (entendei)
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): reconexão pelo lema; QUALIFICA não se aplica ao possuidor
 END ITEM

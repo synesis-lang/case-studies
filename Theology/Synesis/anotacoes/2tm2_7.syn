@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @2tm2_7
     verso: 2Tm 2.7
+    passage: 2Ti 2:7
     forma_gr: συνεσιν
     lema: synesis
     termo_pt: entendimento
@@ -12,10 +13,12 @@ ITEM @2tm2_7
     evidencia: o Senhor (κυριος) é o sujeito do verbo δωη (dê), que tem συνεσιν (entendimento) como objeto direto, com o alcance em tudo (εν πασιν); a conjunção γαρ (pois) liga a concessão ao imperativo anterior
     chain: kyrios -> CONCEDE -> synesis
     nota: a Almeida traduz δωη por 'dê-te', explicitando o beneficiário σοι (a ti) que o grego traz como dativo
+    estado: proposed
 END ITEM
 
 ITEM @2tm2_7
     verso: 2Tm 2.7
+    passage: 2Ti 2:7
     forma_gr: συνεσιν
     lema: synesis
     termo_pt: entendimento
@@ -24,5 +27,7 @@ ITEM @2tm2_7
     trecho_gr: νοει α λεγω δωη γαρ σοι ο κυριος συνεσιν
     evidencia: considera (νοει) é seguido por γαρ (pois), que apresenta o entendimento (συνεσιν) dado pelo Senhor como fundamento do considerar
     chain: noeo -> PROCEDE_DE -> synesis
+    estado: to_confirm
+    revisao: 5ª revisão (regras do template, 2026-12-13): os dois termos não estão coordenados; γάρ apresenta o dom como fundamento do imperativo (a confirmar)
 END ITEM
 

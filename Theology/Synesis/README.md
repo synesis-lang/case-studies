@@ -256,3 +256,19 @@ Comandos executados na pasta do projeto.
     contextos (37 passagens, para estudo, com atribuição). A decisão é de
     2026-10-16 e se apoia no direito de citação da lei brasileira (Lei 9.610/98).
 - **Textus Receptus:** CrossWire TR 3.2, CC BY-NC-SA 4.0.
+
+## Estado de revisão e passagem (2026-12-19)
+
+Cada ITEM ganhou três campos (template `synesis_nt.synt`, anotações em `anotacoes/`):
+
+| Campo | O que registra |
+|---|---|
+| `passage` | o versículo no formato USX (`Mt 13.15` → `Mat 13:15`), o mesmo do Nave, do Thompson e do Treasury; permite ligar os projetos pelo versículo |
+| `estado` | `proposed` (como o modelo propôs, sem alteração registrada), `revised` (alterada depois; ver `revisao`), `to_confirm` (o registro diz "a confirmar"), `confirmed` (aceita pelo pesquisador, item a item) |
+| `revisao` | a rodada e o motivo, copiados de `revisoes.md` |
+
+Hoje: 103 `proposed`, 40 `revised`, 2 `to_confirm` (2Tm 2.7, `noeo -> PROCEDE_DE -> synesis`, e Rm 1.21, `asynetos -> IMPEDIDO_POR -> skotizo`) e **nenhum `confirmed`**: nada no registro diz que o pesquisador aceitou uma relação item a item.
+`proposed` não significa que ninguém olhou: a 5ª revisão leu as 186 relações com ajuda de IA e alterou só as que registrou, e isso não é confirmação do pesquisador. Um item cuja evidência foi editada como efeito de excluir outro (ex.: `kyrios -> CONCEDE -> synesis` em 2Tm 2.7) pode constar como `proposed`, porque o registro não o nomeia.
+
+`ferramentas/estado.py` deriva os três campos de `revisoes.md` (`--gravar` grava). O painel mostra o estado de cada relação no painel de evidência, e `relacoes.csv`/`relacoes.json` trazem as colunas novas. Para o pesquisador mudar uma relação para `confirmed`, basta editar o `estado` no `.syn` e recompilar.
+O modelo do `synesis-coder` passa a receber `passage` e `estado` (obrigatórios) no prompt: deve escrever `estado: proposed` e `passage` pela regra do template.

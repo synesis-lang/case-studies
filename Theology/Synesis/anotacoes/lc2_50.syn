@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @lc2_50
     verso: Lc 2.50
+    passage: Luk 2:50
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -11,10 +12,12 @@ ITEM @lc2_50
     trecho_gr: και αυτοι ου συνηκαν το ρημα
     evidencia: as palavras (το ρημα) são o objeto direto do verbo entenderam (συνηκαν), negado por ου.
     chain: syniemi -> APREENDE -> rhema
+    estado: proposed
 END ITEM
 
 ITEM @lc2_50
     verso: Lc 2.50
+    passage: Luk 2:50
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -23,4 +26,6 @@ ITEM @lc2_50
     trecho_gr: ου συνηκαν το ρημα ο ελαλησεν
     evidencia: [implícito] as palavras (το ρημα) são objeto direto de entenderam (συνηκαν); a oração relativa ‘que lhes dizia’ (ο ελαλησεν) indica que a palavra procede de Jesus, sujeito de ελαλησεν.
     chain: syniemi -> APREENDE -> rhema -> PROCEDE_DE -> iesous
+    estado: revised
+    revisao: 2ª revisão (após a ontologia): a marca estava no meio da evidência
 END ITEM

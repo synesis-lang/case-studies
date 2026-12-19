@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt13_23
     verso: Mt 13.23
+    passage: Mat 13:23
     forma_gr: συνιων
     lema: syniemi
     termo_pt: entende
@@ -11,10 +12,12 @@ ITEM @mt13_23
     trecho_gr: τον λογον [...] συνιων
     evidencia: O verbo συνιων (entende) tem como objeto τον λογον (a palavra), marcado pelo acusativo.
     chain: syniemi -> APREENDE -> logos
+    estado: proposed
 END ITEM
 
 ITEM @mt13_23
     verso: Mt 13.23
+    passage: Mat 13:23
     forma_gr: συνιων
     lema: syniemi
     termo_pt: entende
@@ -23,10 +26,12 @@ ITEM @mt13_23
     trecho_gr: ακουων και συνιων
     evidencia: Os particípios ακουων (ouve) e συνιων (entende) estão coordenados por και (e).
     chain: syniemi -> ASSOCIA_SE_A -> akouo
+    estado: proposed
 END ITEM
 
 ITEM @mt13_23
     verso: Mt 13.23
+    passage: Mat 13:23
     forma_gr: συνιων
     lema: syniemi
     termo_pt: entende
@@ -35,4 +40,5 @@ ITEM @mt13_23
     trecho_gr: ο τον λογον ακουων και συνιων [...] ος δη καρποφορει
     evidencia: A oração relativa ος δη καρποφορει (o que dá fruto) refere-se àquele que ouve e entende, indicando que dar fruto é consequência de entender a palavra. A partícula δη reforça essa ligação.
     chain: syniemi -> RESULTA_EM -> karpophoreo
+    estado: proposed
 END ITEM

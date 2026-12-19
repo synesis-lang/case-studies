@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @rm3_11
     verso: Rm 3.11
+    passage: Rom 3:11
     forma_gr: συνιων
     lema: syniemi
     termo_pt: entenda
@@ -12,5 +13,6 @@ ITEM @rm3_11
     evidencia: Não há ninguém que entenda (ο συνιων) e não há ninguém que busque (ο εκζητων) a Deus: as duas orações são paralelas, coordenadas por justaposição, ambas negadas por ουκ εστιν.
     chain: syniemi -> ASSOCIA_SE_A -> ekzeteo
     nota: A Almeida traduz o particípio συνιων por uma oração relativa ("que entenda").
+    estado: proposed
 END ITEM
 

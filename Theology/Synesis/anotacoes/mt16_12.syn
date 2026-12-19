@@ -3,6 +3,7 @@ END SOURCE
 
 ITEM @mt16_12
     verso: Mt 16.12
+    passage: Mat 16:12
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -12,10 +13,12 @@ ITEM @mt16_12
     evidencia: entenderam (συνηκαν) que não lhes dissera que se guardassem do fermento do pão, mas da doutrina (διδαχης) dos fariseus e saduceus. A conjunção οτι introduz o conteúdo do entendimento, que é a doutrina.
     chain: syniemi -> APREENDE -> didache
     nota: A Almeida traduz o aoristo συνηκαν por 'entenderam'.
+    estado: proposed
 END ITEM
 
 ITEM @mt16_12
     verso: Mt 16.12
+    passage: Mat 16:12
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -25,10 +28,13 @@ ITEM @mt16_12
     evidencia: entenderam (συνηκαν) que deviam guardar-se não do fermento (ζυμης) do pão, mas (αλλ) da doutrina (διδαχης): a antítese é o conteúdo do entender
     chain: syniemi -> APREENDE -> didache -> OPOE_SE_A -> zyme
     nota: A oposição entre fermento e doutrina é o conteúdo do entendimento expresso pelo verbo συνηκαν.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): reconexão pelo lema
 END ITEM
 
 ITEM @mt16_12
     verso: Mt 16.12
+    passage: Mat 16:12
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -38,10 +44,12 @@ ITEM @mt16_12
     evidencia: entenderam (συνηκαν) que não lhes dissera que se guardassem do fermento (ζυμης) do pão. A conjunção οτι introduz o conteúdo do entendimento, que inclui o fermento como objeto da falsa interpretação.
     chain: syniemi -> APREENDE -> zyme
     nota: O entendimento correto implica reconhecer que o fermento não era literal, mas a doutrina.
+    estado: proposed
 END ITEM
 
 ITEM @mt16_12
     verso: Mt 16.12
+    passage: Mat 16:12
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -51,10 +59,12 @@ ITEM @mt16_12
     evidencia: [implícito] Os discípulos (μαθητας) são o sujeito do verbo entenderam (συνηκαν), conforme o contexto de Mt 16.13 e a pergunta de Jesus aos seus discípulos.
     chain: mathetes -> EXERCE -> syniemi
     nota: O sujeito está implícito na desinência verbal de terceira pessoa do plural.
+    estado: proposed
 END ITEM
 
 ITEM @mt16_12
     verso: Mt 16.12
+    passage: Mat 16:12
     forma_gr: συνηκαν
     lema: syniemi
     termo_pt: entenderam
@@ -64,4 +74,6 @@ ITEM @mt16_12
     evidencia: entenderam (συνηκαν) que se tratava da doutrina (διδαχης) dos fariseus e (και) saduceus: genitivo de origem e coordenação dos dois grupos
     chain: syniemi -> APREENDE -> didache -> PROCEDE_DE -> pharisaios -> ASSOCIA_SE_A -> saddoukaios
     nota: A coordenação dos dois grupos está dentro do conteúdo do entendimento expresso por συνηκαν.
+    estado: revised
+    revisao: 1ª revisão (2026-10-11): reconexão pelo lema
 END ITEM
