@@ -52,36 +52,72 @@ def main() -> int:
             return f"{b} {c1}:{v1}"
         return f"{b} {c1}:{v1}-{v2}" if c1 == c2 else f"{b} {c1}:{v1}-{c2}:{v2}"
 
-    ANN.mkdir(exist_ok=True)
-    for old in ANN.glob("*.syn"):
-        old.unlink()
-    files, counts, problems = [], Counter(), Counter()
-    for n, (code, name, _) in enumerate(source.BOOKS, 1):
-        out = []
-        for c, size in enumerate(chapters[code], 1):
-            heads, body = [], []
-            for v in range(1, size + 1):
-                raw = entries.get((code, c, v))
-                if not raw:
-                    continue
+    cache, out_ranges, problems = {}, defaultdict(list), Counter()
+
+    def resolve(code, c, v):
+        """Parsed entry of a verse with its references already placed on KJV verses (first, last)."""
+        if (code, c, v) not in cache:
+            raw = entries.get((code, c, v))
+            if not raw:
+                cache[(code, c, v)] = None
+            else:
                 outline, groups, notes, bad = bd.split_entry(raw, code, c)
-                problems["reference that could not be read"] += len(bad)
-                if outline:
-                    heads = outline                      # the last verse that carries an outline wins, as on the site
-                k = 0
+                placed = []
                 for kw, refs in groups:
                     for b, c1, v1, c2, v2 in refs:
                         first, last = locate(b, c1, v1, "first"), locate(b, c2, v2, "last")
                         if first is None or last is None or first > last:
                             problems["reference outside the KJV"] += 1
                             continue
-                        k += 1
-                        item = ["ITEM @tsk1830", "    kind: reference", f"    book: {code}", f"    verse: {place(index[(code, c, v)])}"]
-                        if kw:
-                            item.append(f"    catchword: {kw}")
-                        item += [f"    target: {span(first, last)}", f"    position: {k}", "END ITEM", ""]
-                        body += item
-                        counts["reference"] += 1
+                        placed.append((kw, first, last))
+                        out_ranges[index[(code, c, v)]].append((first, last))
+                problems["reference that could not be read"] += len(bad)
+                cache[(code, c, v)] = (outline, placed, notes)
+        return cache[(code, c, v)]
+
+    for code, _, _ in source.BOOKS:
+        for c, size in enumerate(chapters[code], 1):
+            for v in range(1, size + 1):
+                resolve(code, c, v)
+
+    def back(s, first, last):
+        """Another verse of the target passage whose entry points to verse s, or None."""
+        for v in range(first, last + 1):
+            if v != s and any(a <= s <= z for a, z in out_ranges.get(v, ())):
+                return v
+        return None
+
+    ANN.mkdir(exist_ok=True)
+    for old in ANN.glob("*.syn"):
+        old.unlink()
+    files, counts = [], Counter()
+    for n, (code, name, _) in enumerate(source.BOOKS, 1):
+        out = []
+        for c, size in enumerate(chapters[code], 1):
+            heads, body = [], []
+            for v in range(1, size + 1):
+                got = resolve(code, c, v)
+                if not got:
+                    continue
+                outline, placed, notes = got
+                if outline:
+                    heads = outline                      # the last verse that carries an outline wins, as on the site
+                k = 0
+                for kw, first, last in placed:
+                    k += 1
+                    s_idx = index[(code, c, v)]
+                    item = ["ITEM @tsk1830", "    kind: reference", f"    book: {code}", f"    verse: {place(s_idx)}"]
+                    if kw:
+                        item.append(f"    catchword: {kw}")
+                    item.append(f"    target: {span(first, last)}")
+                    b = back(s_idx, first, last)
+                    item.append(f"    reciprocal: {'yes' if b is not None else 'no'}")
+                    if b is not None:
+                        item.append(f"    back: {place(b)}")
+                        counts["reciprocal"] += 1
+                    item += [f"    position: {k}", "END ITEM", ""]
+                    body += item
+                    counts["reference"] += 1
                 for kw, text in notes:
                     k += 1
                     item = ["ITEM @tsk1830", "    kind: note", f"    book: {code}", f"    verse: {place(index[(code, c, v)])}"]

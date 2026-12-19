@@ -54,7 +54,7 @@ def main() -> int:
         return number(code, c1, v1), number(code, c2, v2)
 
     verses, heads = defaultdict(lambda: defaultdict(dict)), defaultdict(lambda: defaultdict(list))
-    edges, kinds = [], defaultdict(int)
+    edges, kinds, recip = [], defaultdict(int), 0
     with open(CSV / "items.csv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             kind, book = r["kind"], r["book"]
@@ -68,8 +68,10 @@ def main() -> int:
             else:
                 entry = verses[book].setdefault((c, v), {"g": {}, "n": []})
                 first, last = place(r["target"])
-                entry["g"].setdefault(r["catchword"], []).append(first if first == last else [first, last])
+                ref = first if first == last else [first, last]
+                entry["g"].setdefault(r["catchword"], []).append((ref, r["reciprocal"] == "yes"))
                 edges.append((number(book, c, v), first, last))
+                recip += r["reciprocal"] == "yes"
 
     kjv = source.load_kjv()
     chapters = source.chapters(kjv)
@@ -84,18 +86,18 @@ def main() -> int:
             for v in range(1, n + 1):
                 e = verses[code].get((c, v))
                 if e:
-                    body[f"{c}:{v}"] = {"g": [[kw, refs] for kw, refs in e["g"].items()], "n": e["n"]}
+                    body[f"{c}:{v}"] = {"g": [[kw, [r for r, _ in refs], "".join("1" if y else "0" for _, y in refs)] for kw, refs in e["g"].items()], "n": e["n"]}
         dump(OUT / "tsk" / f"{code}.json", {"v": body, "o": {str(c): h for c, h in heads[code].items()}})
     (OUT / "edges.bin").write_bytes(b"".join(struct.pack("<HHH", *e) for e in edges))
     sections = list(dict.fromkeys(b["section"] for b in meta_books))
     names = {v: k for k, v in SECTION_ID.items()}
     meta = {"books": meta_books, "sections": [{"id": s, "name": names[s]} for s in sections], "verses": total_verses, "references": len(edges),
-            "items": sum(kinds.values()), "kinds": dict(kinds),
+            "items": sum(kinds.values()), "kinds": dict(kinds), "reciprocal": recip,
             "sources": {"tsk": "Treasury of Scripture Knowledge, Samuel Bagster, c. 1830; digitised in the CrossWire SWORD module TSK",
                         "kjv": "King James Version, 2006 text from eBible.org"},
             "compiled_from": "tsk.synp (Synesis)"}
     dump(OUT / "meta.json", meta)
-    print(f"{total_verses} verses, {len(edges)} references, {sum(kinds.values())} items compiled {dict(kinds)}")
+    print(f"{total_verses} verses, {len(edges)} references ({recip} reciprocal), {sum(kinds.values())} items compiled {dict(kinds)}")
     return 0
 
 

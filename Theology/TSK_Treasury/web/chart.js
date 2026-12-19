@@ -267,9 +267,9 @@ function roseSVG(r) {
 export function roseChart(host, { size, idx, groups, inbound, onHover, onPick }) {
   const g = geometry(size), C = colors();
   const lines = [];
-  groups.forEach(([kw, refs], gi) => refs.forEach((r, ri) => {
+  groups.forEach(([kw, refs, flags], gi) => refs.forEach((r, ri) => {
     const a = Array.isArray(r) ? r[0] : r, z = Array.isArray(r) ? r[1] : r;
-    lines.push({ key: `${gi}.${ri}`, a, z, th: S.angle[(a + z) >> 1], dir: "out" });
+    lines.push({ key: `${gi}.${ri}`, a, z, th: S.angle[(a + z) >> 1], dir: "out", back: (flags || "")[ri] === "1" });
   }));
   inbound.forEach(([s, a, z], i) => lines.push({ key: `in.${i}`, a: s, z: s, th: S.angle[s], dir: "in" }));
   lines.sort((p, q) => p.th - q.th);
@@ -277,7 +277,7 @@ export function roseChart(host, { size, idx, groups, inbound, onHover, onPick })
   let body = "";
   lines.forEach((l, i) => {
     const [x, y] = at(g, g.R0, l.th), b = S.bookOf[l.a];
-    const cls = l.dir === "in" ? "by" : b === home ? "same" : isOT(b) ? "ot" : "nt";
+    const cls = (l.dir === "in" ? "by" : b === home ? "same" : isOT(b) ? "ot" : "nt") + (l.back ? " recip" : "");
     const d = Math.round(i * (900 / Math.max(lines.length, 1)));
     body += `<g class="rl ${cls}" data-key="${l.key}" style="--len:${f(g.R0)};--d:${d}ms"><line x1="${g.cx}" y1="${g.cy}" x2="${f(x)}" y2="${f(y)}"/>`
       + `<circle cx="${f(x)}" cy="${f(y)}" r="${l.dir === "in" ? 2 : 2.6}"/>`

@@ -178,3 +178,11 @@ mark { background: none; color: inherit; border-bottom: 2px dotted var(--leaf-2)
   .rl:not(.by) line:not(.hit) { animation: none; stroke-dashoffset: 0; } .rl circle, .rl .span, .rl.by line:not(.hit) { animation: none; }
   .chapters a { transition: none; } .chapters a:hover { transform: none; }
 }
+
+/* references that point back (reciprocity) */
+span.back { color: var(--leaf); font-weight: 700; }
+.recip-line { font: .92rem/1.5 var(--ui); color: var(--ink-soft); margin: 0 0 .6rem; } .recip-line b { color: var(--ink); } .recip-line label { display: inline-flex; align-items: center; gap: .35rem; margin-left: .5rem; cursor: pointer; white-space: nowrap; } .recip-line input { accent-color: var(--leaf); margin: 0; }
+.refs-col.only-back li:not(.back) { display: none; } .refs-col.only-back .group:not(:has(li.back)) { display: none; }
+.rl.recip circle { stroke: var(--paper); stroke-width: 2; r: 3.6px; }
+.rose-host svg.only-back .rl:not(.recip):not(.by) { opacity: .1; }
+.refs-col li span.back { margin-left: .25rem; font-family: var(--ui); }

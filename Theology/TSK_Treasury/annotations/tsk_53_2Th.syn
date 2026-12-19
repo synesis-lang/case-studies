@@ -19,6 +19,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:1
     target: 2Co 1:19
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -27,6 +28,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:1
     target: 1Th 1:1-10
+    reciprocal: yes
+    back: 1Th 1:1
     position: 2
 END ITEM
 
@@ -35,6 +38,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:2
     target: Rom 1:7
+    reciprocal: yes
+    back: Rom 1:7
     position: 1
 END ITEM
 
@@ -43,6 +48,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:2
     target: 1Co 1:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -51,6 +57,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:2
     target: 1Co 1:8
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -60,6 +67,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 2Th 2:13
+    reciprocal: yes
+    back: 2Th 2:13
     position: 1
 END ITEM
 
@@ -69,6 +78,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: Rom 1:8
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -78,6 +88,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 1Co 1:4
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -87,6 +98,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 1Th 1:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -96,6 +108,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 1Th 1:3
+    reciprocal: yes
+    back: 1Th 1:3
     position: 5
 END ITEM
 
@@ -105,6 +119,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 1Th 3:6
+    reciprocal: yes
+    back: 1Th 3:6
     position: 6
 END ITEM
 
@@ -114,6 +130,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: are
     target: 1Th 3:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -123,6 +140,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: as is
     target: Luk 15:32
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -132,6 +150,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: as is
     target: Php 1:7
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -141,6 +160,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: as is
     target: 2Pe 1:13
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -150,6 +170,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Job 17:9
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -159,6 +180,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Psa 84:7
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -168,6 +190,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Psa 92:13
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -177,6 +200,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Pro 4:18
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -186,6 +210,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Isa 40:29-31
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -195,6 +220,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Luk 17:5
+    reciprocal: yes
+    back: Luk 17:5
     position: 16
 END ITEM
 
@@ -204,6 +231,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Jhn 15:2
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -213,6 +241,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: Php 1:9
+    reciprocal: yes
+    back: Php 1:9
     position: 18
 END ITEM
 
@@ -222,6 +252,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 1Th 4:1
+    reciprocal: yes
+    back: 1Th 4:1
     position: 19
 END ITEM
 
@@ -231,6 +263,7 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 1Th 4:9
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -240,6 +273,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 1Th 4:10
+    reciprocal: yes
+    back: 1Th 4:10
     position: 21
 END ITEM
 
@@ -249,6 +284,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 1Pe 1:22
+    reciprocal: yes
+    back: 1Pe 1:22
     position: 22
 END ITEM
 
@@ -258,6 +295,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 2Pe 1:5-10
+    reciprocal: yes
+    back: 2Pe 1:8
     position: 23
 END ITEM
 
@@ -267,6 +306,8 @@ ITEM @tsk1830
     verse: 2Th 1:3
     catchword: your
     target: 2Pe 3:18
+    reciprocal: yes
+    back: 2Pe 3:18
     position: 24
 END ITEM
 
@@ -276,6 +317,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: glory
     target: 2Co 7:14
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -285,6 +327,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: glory
     target: 2Co 9:2
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -294,6 +337,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: glory
     target: 2Co 9:4
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -303,6 +347,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: glory
     target: 1Th 2:19
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -312,6 +357,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: 2Th 3:5
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -321,6 +367,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Rom 2:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -330,6 +377,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Rom 5:3-5
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -339,6 +387,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Rom 8:25
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -348,6 +397,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Rom 12:12
+    reciprocal: yes
+    back: Rom 12:12
     position: 9
 END ITEM
 
@@ -357,6 +408,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: 1Th 1:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -366,6 +418,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: 1Th 3:2-8
+    reciprocal: yes
+    back: 1Th 3:3
     position: 11
 END ITEM
 
@@ -375,6 +429,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Heb 6:15
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -384,6 +439,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Heb 10:36
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -393,6 +449,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Heb 12:1-3
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -402,6 +459,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Jas 1:3
+    reciprocal: yes
+    back: Jas 1:3
     position: 15
 END ITEM
 
@@ -411,6 +470,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Jas 1:4
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -420,6 +480,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Jas 5:7
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -429,6 +490,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Jas 5:8
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -438,6 +500,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: 2Pe 1:6
+    reciprocal: yes
+    back: 2Pe 1:6
     position: 19
 END ITEM
 
@@ -447,6 +511,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your patience
     target: Rev 14:12
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -456,6 +521,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your persecutions
     target: 1Th 2:14
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -465,6 +531,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your persecutions
     target: 1Th 3:3
+    reciprocal: yes
+    back: 1Th 3:3
     position: 22
 END ITEM
 
@@ -474,6 +542,8 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your persecutions
     target: 1Th 3:4
+    reciprocal: yes
+    back: 1Th 3:4
     position: 23
 END ITEM
 
@@ -483,6 +553,7 @@ ITEM @tsk1830
     verse: 2Th 1:4
     catchword: your persecutions
     target: Jas 5:11
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -492,6 +563,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: manifest
     target: 2Th 1:6
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -501,6 +573,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: manifest
     target: Php 1:28
+    reciprocal: yes
+    back: Php 1:28
     position: 2
 END ITEM
 
@@ -510,6 +584,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: manifest
     target: 1Pe 4:14-18
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -519,6 +594,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Job 8:3
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -528,6 +604,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 9:7
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -537,6 +614,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 9:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -546,6 +624,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 33:5
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -555,6 +634,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 50:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -564,6 +644,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 72:2
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -573,6 +654,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 99:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -582,6 +664,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Psa 111:7
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -591,6 +674,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Jer 9:24
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -600,6 +684,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Dan 4:37
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -609,6 +694,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Rom 2:5
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -618,6 +704,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Rev 15:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -627,6 +714,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Rev 16:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -636,6 +724,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: righteous
     target: Rev 19:2
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -645,6 +734,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: 2Th 1:11
+    reciprocal: yes
+    back: 2Th 1:11
     position: 18
 END ITEM
 
@@ -654,6 +745,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Luk 20:35
+    reciprocal: yes
+    back: Luk 20:35
     position: 19
 END ITEM
 
@@ -663,6 +756,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Luk 21:36
+    reciprocal: yes
+    back: Luk 21:36
     position: 20
 END ITEM
 
@@ -672,6 +767,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Act 13:46
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -681,6 +777,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Eph 4:1
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -690,6 +787,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Col 1:12
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -699,6 +797,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: may
     target: Rev 3:4
+    reciprocal: yes
+    back: Rev 3:4
     position: 24
 END ITEM
 
@@ -708,6 +808,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: 2Th 1:7
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -717,6 +818,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: Act 14:22
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -726,6 +828,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: Rom 8:17
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -735,6 +838,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: 1Th 2:14
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -744,6 +848,8 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: 2Ti 2:12
+    reciprocal: yes
+    back: 2Ti 2:12
     position: 29
 END ITEM
 
@@ -753,6 +859,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: Heb 10:32
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -762,6 +869,7 @@ ITEM @tsk1830
     verse: 2Th 1:5
     catchword: for
     target: Heb 10:33
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -770,6 +878,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Deu 32:41-43
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -778,6 +887,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Psa 74:22
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -786,6 +896,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Psa 74:23
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -794,6 +905,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Psa 79:10-12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -802,6 +914,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Psa 94:20-23
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -810,6 +923,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Isa 49:26
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -818,6 +932,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Zec 2:8
+    reciprocal: yes
+    back: Zec 2:8
     position: 7
 END ITEM
 
@@ -826,6 +942,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 6:10
+    reciprocal: yes
+    back: Rev 6:10
     position: 8
 END ITEM
 
@@ -834,6 +952,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 11:18
+    reciprocal: yes
+    back: Rev 11:18
     position: 9
 END ITEM
 
@@ -842,6 +962,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 15:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -850,6 +971,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 16:5
+    reciprocal: yes
+    back: Rev 16:5
     position: 11
 END ITEM
 
@@ -858,6 +981,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 16:6
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -866,6 +990,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 18:20
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -874,6 +999,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 18:24
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -882,6 +1008,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 1:6
     target: Rev 19:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -891,6 +1018,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Isa 57:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -900,6 +1028,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Mat 5:10-12
+    reciprocal: yes
+    back: Mat 5:10
     position: 2
 END ITEM
 
@@ -909,6 +1039,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Luk 16:25
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -918,6 +1049,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Rom 8:17
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -927,6 +1059,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: 2Co 4:17
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -936,6 +1069,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: 2Ti 2:12
+    reciprocal: yes
+    back: 2Ti 2:12
     position: 6
 END ITEM
 
@@ -945,6 +1080,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Heb 4:1
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -954,6 +1090,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Heb 4:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -963,6 +1100,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Heb 4:11
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -972,6 +1110,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: 1Pe 4:1
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -981,6 +1120,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Rev 7:14-17
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -990,6 +1130,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Rev 14:13
+    reciprocal: yes
+    back: Rev 14:13
     position: 12
 END ITEM
 
@@ -999,6 +1141,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: who
     target: Rev 21:4
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1008,6 +1151,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mat 13:39-43
+    reciprocal: yes
+    back: Mat 13:39
     position: 14
 END ITEM
 
@@ -1017,6 +1162,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mat 16:27
+    reciprocal: yes
+    back: Mat 16:27
     position: 15
 END ITEM
 
@@ -1026,6 +1173,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mat 25:31
+    reciprocal: yes
+    back: Mat 25:31
     position: 16
 END ITEM
 
@@ -1035,6 +1184,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mat 26:64
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1044,6 +1194,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mrk 8:38
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -1053,6 +1204,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Mrk 14:62
+    reciprocal: yes
+    back: Mrk 14:62
     position: 19
 END ITEM
 
@@ -1062,6 +1215,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Jhn 1:51
+    reciprocal: yes
+    back: Jhn 1:51
     position: 20
 END ITEM
 
@@ -1071,6 +1226,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Act 1:11
+    reciprocal: yes
+    back: Act 1:11
     position: 21
 END ITEM
 
@@ -1080,6 +1237,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: 1Th 4:16
+    reciprocal: yes
+    back: 1Th 4:16
     position: 22
 END ITEM
 
@@ -1089,6 +1248,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: 1Th 4:17
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -1098,6 +1258,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Tit 2:13
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -1107,6 +1268,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Heb 9:28
+    reciprocal: yes
+    back: Heb 9:28
     position: 25
 END ITEM
 
@@ -1116,6 +1279,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Jud 1:14
+    reciprocal: yes
+    back: Jud 1:14
     position: 26
 END ITEM
 
@@ -1125,6 +1290,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Jud 1:15
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -1134,6 +1300,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Rev 1:7
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -1143,6 +1310,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Rev 20:11
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -1152,6 +1320,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Jhn 1:3
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -1161,6 +1330,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Eph 1:2
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -1170,6 +1340,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Col 1:16
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -1179,6 +1350,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: 1Pe 3:22
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -1188,6 +1360,8 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Rev 22:6
+    reciprocal: yes
+    back: Rev 22:6
     position: 34
 END ITEM
 
@@ -1197,6 +1371,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Rev 22:9
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -1206,6 +1381,7 @@ ITEM @tsk1830
     verse: 2Th 1:7
     catchword: when
     target: Rev 22:16
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -1224,6 +1400,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Gen 3:24
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1233,6 +1410,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Deu 4:11
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1242,6 +1420,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Deu 5:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1251,6 +1430,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Psa 21:8
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1260,6 +1440,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Psa 21:9
+    reciprocal: yes
+    back: Psa 21:9
     position: 5
 END ITEM
 
@@ -1269,6 +1451,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Psa 50:2-6
+    reciprocal: yes
+    back: Psa 50:3
     position: 6
 END ITEM
 
@@ -1278,6 +1462,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Dan 7:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1287,6 +1472,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Mat 25:41
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1296,6 +1482,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Mat 25:46
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1305,6 +1492,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Heb 10:27
+    reciprocal: yes
+    back: Heb 10:27
     position: 10
 END ITEM
 
@@ -1314,6 +1503,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Heb 12:29
+    reciprocal: yes
+    back: Heb 12:29
     position: 11
 END ITEM
 
@@ -1323,6 +1514,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: 2Pe 3:7
+    reciprocal: yes
+    back: 2Pe 3:7
     position: 12
 END ITEM
 
@@ -1332,6 +1525,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: 2Pe 3:10-12
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1341,6 +1535,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Rev 20:10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1350,6 +1545,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Rev 20:14
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -1359,6 +1555,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Rev 20:15
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -1368,6 +1565,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: flaming
     target: Rev 21:8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1377,6 +1575,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Deu 32:35
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -1386,6 +1585,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Deu 32:41
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -1395,6 +1595,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Deu 32:42
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -1404,6 +1605,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Psa 2:9-12
+    reciprocal: yes
+    back: Psa 2:12
     position: 21
 END ITEM
 
@@ -1413,6 +1616,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Psa 94:1
+    reciprocal: yes
+    back: Psa 94:1
     position: 22
 END ITEM
 
@@ -1422,6 +1627,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Isa 61:2
+    reciprocal: yes
+    back: Isa 61:2
     position: 23
 END ITEM
 
@@ -1431,6 +1638,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Isa 63:4-6
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -1440,6 +1648,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Heb 10:30
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -1449,6 +1658,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Rev 6:10
+    reciprocal: yes
+    back: Rev 6:10
     position: 26
 END ITEM
 
@@ -1458,6 +1669,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Rev 6:16
+    reciprocal: yes
+    back: Rev 6:16
     position: 27
 END ITEM
 
@@ -1467,6 +1680,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: or, yielding vengeance
     target: Rev 6:17
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -1476,6 +1690,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Exo 5:2
+    reciprocal: yes
+    back: Exo 5:2
     position: 29
 END ITEM
 
@@ -1485,6 +1701,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: 1Sa 2:12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -1494,6 +1711,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Psa 9:10
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -1503,6 +1721,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Psa 79:6
+    reciprocal: yes
+    back: Psa 79:6
     position: 32
 END ITEM
 
@@ -1512,6 +1732,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Isa 27:11
+    reciprocal: yes
+    back: Isa 27:11
     position: 33
 END ITEM
 
@@ -1521,6 +1743,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Jer 9:6
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -1530,6 +1753,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Zep 1:6
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -1539,6 +1763,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Jhn 3:19
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -1548,6 +1773,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Jhn 8:19
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -1557,6 +1783,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: Rom 1:28
+    reciprocal: yes
+    back: Rom 1:28
     position: 38
 END ITEM
 
@@ -1566,6 +1794,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: 1Co 15:34
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -1575,6 +1804,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: that know
     target: 1Th 4:5
+    reciprocal: yes
+    back: 1Th 4:5
     position: 40
 END ITEM
 
@@ -1584,6 +1815,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Deu 4:30
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -1593,6 +1825,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Psa 18:44
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -1602,6 +1835,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Isa 1:19
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -1611,6 +1845,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Act 6:7
+    reciprocal: yes
+    back: Act 6:7
     position: 44
 END ITEM
 
@@ -1620,6 +1856,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 1:5
+    reciprocal: no
     position: 45
 END ITEM
 
@@ -1629,6 +1866,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 2:7
+    reciprocal: no
     position: 46
 END ITEM
 
@@ -1638,6 +1876,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 2:8
+    reciprocal: yes
+    back: Rom 2:8
     position: 47
 END ITEM
 
@@ -1647,6 +1887,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 6:16
+    reciprocal: no
     position: 48
 END ITEM
 
@@ -1656,6 +1897,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 10:16
+    reciprocal: yes
+    back: Rom 10:16
     position: 49
 END ITEM
 
@@ -1665,6 +1908,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 15:18
+    reciprocal: no
     position: 50
 END ITEM
 
@@ -1674,6 +1918,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Rom 16:26
+    reciprocal: no
     position: 51
 END ITEM
 
@@ -1683,6 +1928,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: 2Co 10:5
+    reciprocal: no
     position: 52
 END ITEM
 
@@ -1692,6 +1938,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Gal 3:1
+    reciprocal: yes
+    back: Gal 3:1
     position: 53
 END ITEM
 
@@ -1701,6 +1949,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Heb 2:3
+    reciprocal: no
     position: 54
 END ITEM
 
@@ -1710,6 +1959,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Heb 5:9
+    reciprocal: yes
+    back: Heb 5:9
     position: 55
 END ITEM
 
@@ -1719,6 +1970,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: Heb 11:8
+    reciprocal: no
     position: 56
 END ITEM
 
@@ -1728,6 +1980,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: 1Pe 1:2
+    reciprocal: no
     position: 57
 END ITEM
 
@@ -1737,6 +1990,7 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: 1Pe 3:6
+    reciprocal: no
     position: 58
 END ITEM
 
@@ -1746,6 +2000,8 @@ ITEM @tsk1830
     verse: 2Th 1:8
     catchword: and that
     target: 1Pe 4:17
+    reciprocal: yes
+    back: 1Pe 4:17
     position: 59
 END ITEM
 
@@ -1755,6 +2011,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Isa 33:14
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1764,6 +2021,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Isa 66:24
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1773,6 +2031,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Dan 12:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1782,6 +2041,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Mat 25:41
+    reciprocal: yes
+    back: Mat 25:41
     position: 4
 END ITEM
 
@@ -1791,6 +2052,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Mat 25:46
+    reciprocal: yes
+    back: Mat 25:46
     position: 5
 END ITEM
 
@@ -1800,6 +2063,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Mat 26:24
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1809,6 +2073,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Mrk 9:43-49
+    reciprocal: yes
+    back: Mrk 9:44
     position: 7
 END ITEM
 
@@ -1818,6 +2084,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Luk 16:25
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1827,6 +2094,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Luk 16:26
+    reciprocal: yes
+    back: Luk 16:26
     position: 9
 END ITEM
 
@@ -1836,6 +2105,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Jhn 5:14
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1845,6 +2115,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Php 3:19
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1854,6 +2125,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Heb 10:29
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1863,6 +2135,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: 2Pe 2:17
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1872,6 +2145,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: 2Pe 3:7
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1881,6 +2155,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Jud 1:13
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -1890,6 +2165,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Rev 14:10
+    reciprocal: yes
+    back: Rev 14:10
     position: 16
 END ITEM
 
@@ -1899,6 +2176,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Rev 14:11
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1908,6 +2186,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Rev 20:14
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -1917,6 +2196,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Rev 21:8
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -1926,6 +2206,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: be
     target: Rev 22:15
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -1935,6 +2216,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Gen 3:8
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -1944,6 +2226,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Gen 4:16
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -1953,6 +2236,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Job 21:14
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -1962,6 +2246,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Job 22:17
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -1971,6 +2256,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Psa 16:11
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -1980,6 +2266,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Psa 51:11
+    reciprocal: yes
+    back: Psa 51:11
     position: 26
 END ITEM
 
@@ -1989,6 +2277,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Mat 7:23
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -1998,6 +2287,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Mat 22:13
+    reciprocal: yes
+    back: Mat 22:13
     position: 28
 END ITEM
 
@@ -2007,6 +2298,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Mat 25:41
+    reciprocal: yes
+    back: Mat 25:41
     position: 29
 END ITEM
 
@@ -2016,6 +2309,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: from the presence
     target: Luk 13:27
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -2025,6 +2319,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: 2Th 2:8
+    reciprocal: yes
+    back: 2Th 2:8
     position: 31
 END ITEM
 
@@ -2034,6 +2330,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Deu 33:2
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -2043,6 +2340,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Isa 2:10
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -2052,6 +2350,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Isa 2:19
+    reciprocal: yes
+    back: Isa 2:19
     position: 34
 END ITEM
 
@@ -2061,6 +2361,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Isa 2:21
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -2070,6 +2371,8 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Mat 16:27
+    reciprocal: yes
+    back: Mat 16:27
     position: 36
 END ITEM
 
@@ -2079,6 +2382,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Mat 24:30
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -2088,6 +2392,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Tit 2:13
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -2097,6 +2402,7 @@ ITEM @tsk1830
     verse: 2Th 1:9
     catchword: the glory
     target: Rev 20:11
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -2106,6 +2412,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: 2Th 1:12
+    reciprocal: yes
+    back: 2Th 1:12
     position: 1
 END ITEM
 
@@ -2115,6 +2423,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Num 23:23
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2124,6 +2433,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Psa 89:7
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2133,6 +2443,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Isa 43:21
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2142,6 +2453,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Isa 44:23
+    reciprocal: yes
+    back: Isa 44:23
     position: 5
 END ITEM
 
@@ -2151,6 +2464,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Isa 49:3
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2160,6 +2474,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Isa 60:21
+    reciprocal: yes
+    back: Isa 60:21
     position: 7
 END ITEM
 
@@ -2169,6 +2485,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Jer 33:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2178,6 +2495,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Mat 25:31
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2187,6 +2505,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Jhn 11:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2196,6 +2515,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Jhn 17:10
+    reciprocal: yes
+    back: Jhn 17:10
     position: 11
 END ITEM
 
@@ -2205,6 +2526,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Gal 1:24
+    reciprocal: yes
+    back: Gal 1:24
     position: 12
 END ITEM
 
@@ -2214,6 +2537,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 1:6
+    reciprocal: yes
+    back: Eph 1:6
     position: 13
 END ITEM
 
@@ -2223,6 +2548,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 1:12
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2232,6 +2558,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 1:14
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2241,6 +2568,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 1:18
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2250,6 +2578,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 2:7
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2259,6 +2588,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 3:10
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -2268,6 +2598,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Eph 3:16
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -2277,6 +2608,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: 1Pe 2:9
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -2286,6 +2618,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Rev 7:11
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -2295,6 +2628,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be glorified
     target: Rev 7:12
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -2304,6 +2638,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: to be admired
     target: Psa 68:35
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -2313,6 +2648,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: our
     target: 2Th 2:13
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2322,6 +2658,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: our
     target: 1Th 1:5
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -2331,6 +2668,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: our
     target: 1Th 2:13
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -2340,6 +2678,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: Mal 3:17
+    reciprocal: yes
+    back: Mal 3:17
     position: 27
 END ITEM
 
@@ -2349,6 +2689,8 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: Mat 7:22
+    reciprocal: yes
+    back: Mat 7:22
     position: 28
 END ITEM
 
@@ -2358,6 +2700,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: Mat 24:36
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -2367,6 +2710,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: Luk 10:12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -2376,6 +2720,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: 2Ti 1:12
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -2385,6 +2730,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: 2Ti 1:18
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -2394,6 +2740,7 @@ ITEM @tsk1830
     verse: 2Th 1:10
     catchword: in that
     target: 2Ti 4:8
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -2403,6 +2750,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: Rom 1:9
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -2412,6 +2760,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: Eph 1:16
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2421,6 +2770,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: Eph 3:14-21
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2430,6 +2780,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: Php 1:9-11
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2439,6 +2790,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: Col 1:9-13
+    reciprocal: yes
+    back: Col 1:9
     position: 5
 END ITEM
 
@@ -2448,6 +2801,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: we pray
     target: 1Th 3:9-13
+    reciprocal: yes
+    back: 1Th 3:10
     position: 6
 END ITEM
 
@@ -2457,6 +2812,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Psa 48:14
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2466,6 +2822,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Psa 68:20
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2475,6 +2832,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Isa 25:9
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2484,6 +2842,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Isa 55:7
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2493,6 +2852,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Dan 3:17
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2502,6 +2862,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: our God
     target: Rev 5:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2511,6 +2872,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: would
     target: 2Th 1:5
+    reciprocal: yes
+    back: 2Th 1:5
     position: 13
 END ITEM
 
@@ -2520,6 +2883,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: would
     target: Col 1:12
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2529,6 +2893,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: would
     target: Rev 3:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2538,6 +2903,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: 2Th 2:14
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2547,6 +2913,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: Rom 8:30
+    reciprocal: yes
+    back: Rom 8:30
     position: 17
 END ITEM
 
@@ -2556,6 +2924,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: Rom 9:23
+    reciprocal: yes
+    back: Rom 9:23
     position: 18
 END ITEM
 
@@ -2565,6 +2935,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: Rom 9:24
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -2574,6 +2945,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: Php 3:14
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -2583,6 +2955,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: 1Th 2:12
+    reciprocal: yes
+    back: 1Th 2:12
     position: 21
 END ITEM
 
@@ -2592,6 +2966,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: Heb 3:1
+    reciprocal: yes
+    back: Heb 3:1
     position: 22
 END ITEM
 
@@ -2601,6 +2977,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: calling
     target: 1Pe 5:10
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -2610,6 +2987,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Psa 138:8
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2619,6 +2997,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Pro 4:18
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -2628,6 +3007,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Isa 66:9
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -2637,6 +3017,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Hos 6:3
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -2646,6 +3027,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Zec 4:7
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -2655,6 +3037,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Mrk 4:28
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -2664,6 +3047,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: 1Co 1:8
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -2673,6 +3057,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: fulfil
     target: Php 1:6
+    reciprocal: yes
+    back: Php 1:6
     position: 31
 END ITEM
 
@@ -2682,6 +3068,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Psa 51:18
+    reciprocal: yes
+    back: Psa 51:18
     position: 32
 END ITEM
 
@@ -2691,6 +3079,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Luk 12:32
+    reciprocal: yes
+    back: Luk 12:32
     position: 33
 END ITEM
 
@@ -2700,6 +3090,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Eph 1:5
+    reciprocal: yes
+    back: Eph 1:5
     position: 34
 END ITEM
 
@@ -2709,6 +3101,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Eph 1:9
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -2718,6 +3111,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Php 2:13
+    reciprocal: yes
+    back: Php 2:13
     position: 36
 END ITEM
 
@@ -2727,6 +3122,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the good
     target: Tit 3:4-7
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -2736,6 +3132,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: Jhn 6:27-29
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -2745,6 +3142,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: Eph 1:19
+    reciprocal: yes
+    back: Eph 1:19
     position: 39
 END ITEM
 
@@ -2754,6 +3153,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: Eph 1:20
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -2763,6 +3163,8 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: 1Th 1:3
+    reciprocal: yes
+    back: 1Th 1:3
     position: 41
 END ITEM
 
@@ -2772,6 +3174,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: 1Th 2:13
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -2781,6 +3184,7 @@ ITEM @tsk1830
     verse: 2Th 1:11
     catchword: the work
     target: Heb 12:2
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -2790,6 +3194,8 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the name
     target: 2Th 1:10
+    reciprocal: yes
+    back: 2Th 1:10
     position: 1
 END ITEM
 
@@ -2799,6 +3205,8 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the name
     target: Jhn 17:10
+    reciprocal: yes
+    back: Jhn 17:10
     position: 2
 END ITEM
 
@@ -2808,6 +3216,8 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the name
     target: 1Pe 4:14
+    reciprocal: yes
+    back: 1Pe 4:14
     position: 3
 END ITEM
 
@@ -2817,6 +3227,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Gen 18:18
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2826,6 +3237,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Psa 72:17
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2835,6 +3247,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Isa 45:17
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2844,6 +3257,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Isa 45:25
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2853,6 +3267,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Jhn 17:21-26
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2862,6 +3277,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Php 3:9
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2871,6 +3287,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Col 2:9
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2880,6 +3297,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: Col 2:10
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2889,6 +3307,8 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: 1Pe 1:7
+    reciprocal: yes
+    back: 1Pe 1:7
     position: 12
 END ITEM
 
@@ -2898,6 +3318,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: and ye
     target: 1Pe 1:8
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2907,6 +3328,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: Rom 1:7
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2916,6 +3338,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: 1Co 1:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2925,6 +3348,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: 2Co 8:9
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2934,6 +3358,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: 2Co 13:4
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2943,6 +3368,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: Tit 2:11
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -2952,6 +3378,7 @@ ITEM @tsk1830
     verse: 2Th 1:12
     catchword: the grace
     target: Rev 1:4
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -2993,6 +3420,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: we
     target: Rom 12:1
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3002,6 +3430,8 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: by the
     target: 1Th 4:14-16
+    reciprocal: yes
+    back: 1Th 4:14
     position: 2
 END ITEM
 
@@ -3011,6 +3441,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: Gen 49:10
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3020,6 +3451,8 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: Mat 24:31
+    reciprocal: yes
+    back: Mat 24:31
     position: 4
 END ITEM
 
@@ -3029,6 +3462,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: Mat 25:32
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3038,6 +3472,8 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: Mrk 13:27
+    reciprocal: yes
+    back: Mrk 13:27
     position: 6
 END ITEM
 
@@ -3047,6 +3483,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: Eph 1:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3056,6 +3493,8 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: 1Th 3:13
+    reciprocal: yes
+    back: 1Th 3:13
     position: 8
 END ITEM
 
@@ -3065,6 +3504,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: 1Th 4:17
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3074,6 +3514,7 @@ ITEM @tsk1830
     verse: 2Th 2:1
     catchword: and by
     target: 2Ti 4:1
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3083,6 +3524,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Isa 7:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3092,6 +3534,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Isa 8:12
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3101,6 +3544,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Isa 8:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3110,6 +3554,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Isa 26:3
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3119,6 +3564,8 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Mat 24:6
+    reciprocal: yes
+    back: Mat 24:6
     position: 5
 END ITEM
 
@@ -3128,6 +3575,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Mrk 13:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3137,6 +3585,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Luk 21:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3146,6 +3595,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Luk 21:19
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3155,6 +3605,8 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Jhn 14:1
+    reciprocal: yes
+    back: Jhn 14:1
     position: 9
 END ITEM
 
@@ -3164,6 +3616,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Jhn 14:27
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3173,6 +3626,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Act 20:23
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3182,6 +3636,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Act 20:24
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3191,6 +3646,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: Eph 5:6
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3200,6 +3656,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: shaken
     target: 1Th 3:3
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3209,6 +3666,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Deu 13:1-5
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -3218,6 +3676,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Jer 23:25-27
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3227,6 +3686,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Mic 2:11
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3236,6 +3696,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Mat 24:4
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3245,6 +3706,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Mat 24:5
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3254,6 +3716,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Mat 24:24
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3263,6 +3726,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: 2Pe 2:1-3
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -3272,6 +3736,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: 1Jn 4:1
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -3281,6 +3746,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: 1Jn 4:2
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -3290,6 +3756,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: by spirit
     target: Rev 19:20
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -3299,6 +3766,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: nor by letter
     target: 1Th 4:15
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -3308,6 +3776,7 @@ ITEM @tsk1830
     verse: 2Th 2:2
     catchword: nor by letter
     target: 2Pe 3:4-8
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -3317,6 +3786,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: no man
     target: Mat 24:4-6
+    reciprocal: yes
+    back: Mat 24:4
     position: 1
 END ITEM
 
@@ -3326,6 +3797,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: no man
     target: 1Co 6:9
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3335,6 +3807,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: no man
     target: Eph 5:6
+    reciprocal: yes
+    back: Eph 5:6
     position: 3
 END ITEM
 
@@ -3344,6 +3818,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: except
     target: 1Ti 4:1-3
+    reciprocal: yes
+    back: 1Ti 4:1
     position: 4
 END ITEM
 
@@ -3353,6 +3829,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: except
     target: 2Ti 3:1-3
+    reciprocal: yes
+    back: 2Ti 3:1
     position: 5
 END ITEM
 
@@ -3362,6 +3840,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: except
     target: 2Ti 4:3
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3371,6 +3850,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: except
     target: 2Ti 4:4
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3380,6 +3860,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: man
     target: 2Th 2:8-10
+    reciprocal: yes
+    back: 2Th 2:8
     position: 8
 END ITEM
 
@@ -3389,6 +3871,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: man
     target: Dan 7:25
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3398,6 +3881,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: man
     target: 1Jn 2:18
+    reciprocal: yes
+    back: 1Jn 2:18
     position: 10
 END ITEM
 
@@ -3407,6 +3892,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: man
     target: Rev 13:11-18
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3416,6 +3902,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: the son
     target: Jhn 17:12
+    reciprocal: yes
+    back: Jhn 17:12
     position: 12
 END ITEM
 
@@ -3425,6 +3913,8 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: the son
     target: Rev 17:8
+    reciprocal: yes
+    back: Rev 17:8
     position: 13
 END ITEM
 
@@ -3434,6 +3924,7 @@ ITEM @tsk1830
     verse: 2Th 2:3
     catchword: the son
     target: Rev 17:11
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3443,6 +3934,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Isa 14:13
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3452,6 +3944,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Ezk 28:2
+    reciprocal: yes
+    back: Ezk 28:2
     position: 2
 END ITEM
 
@@ -3461,6 +3955,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Ezk 28:6
+    reciprocal: yes
+    back: Ezk 28:6
     position: 3
 END ITEM
 
@@ -3470,6 +3966,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Ezk 28:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3479,6 +3976,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Dan 7:8
+    reciprocal: yes
+    back: Dan 7:8
     position: 5
 END ITEM
 
@@ -3488,6 +3987,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Dan 7:25
+    reciprocal: yes
+    back: Dan 7:25
     position: 6
 END ITEM
 
@@ -3497,6 +3998,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Dan 8:9-11
+    reciprocal: yes
+    back: Dan 8:11
     position: 7
 END ITEM
 
@@ -3506,6 +4009,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Dan 11:36
+    reciprocal: yes
+    back: Dan 11:36
     position: 8
 END ITEM
 
@@ -3515,6 +4020,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: and exalteth
     target: Rev 13:6
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3524,6 +4030,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: called
     target: 1Co 8:5
+    reciprocal: yes
+    back: 1Co 8:5
     position: 10
 END ITEM
 
@@ -3533,6 +4041,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: sitteth
     target: Dan 8:12-14
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3542,6 +4051,8 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: sitteth
     target: Dan 11:45
+    reciprocal: yes
+    back: Dan 11:45
     position: 12
 END ITEM
 
@@ -3551,6 +4062,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: sitteth
     target: Rev 13:6
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3560,6 +4072,7 @@ ITEM @tsk1830
     verse: 2Th 2:4
     catchword: sitteth
     target: Rev 13:7
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3569,6 +4082,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: Remember
     target: Mat 16:9
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3578,6 +4092,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: Remember
     target: Mrk 8:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3587,6 +4102,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: Remember
     target: Luk 24:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3596,6 +4112,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: Remember
     target: Luk 24:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3605,6 +4122,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: Remember
     target: Act 20:31
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3614,6 +4132,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: when
     target: 2Th 3:10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3623,6 +4142,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: when
     target: Jhn 16:4
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3632,6 +4152,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: when
     target: Gal 5:21
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3641,6 +4162,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: when
     target: 1Th 2:11
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3650,6 +4172,7 @@ ITEM @tsk1830
     verse: 2Th 2:5
     catchword: when
     target: 2Pe 1:15
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3659,6 +4182,8 @@ ITEM @tsk1830
     verse: 2Th 2:6
     catchword: or, holdeth
     target: 2Th 2:7
+    reciprocal: yes
+    back: 2Th 2:7
     position: 1
 END ITEM
 
@@ -3668,6 +4193,7 @@ ITEM @tsk1830
     verse: 2Th 2:6
     catchword: revealed
     target: 2Th 2:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3677,6 +4203,7 @@ ITEM @tsk1830
     verse: 2Th 2:6
     catchword: revealed
     target: 2Th 2:8
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3686,6 +4213,8 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: the mystery
     target: 1Ti 3:16
+    reciprocal: yes
+    back: 1Ti 3:16
     position: 1
 END ITEM
 
@@ -3695,6 +4224,8 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: the mystery
     target: Rev 17:5
+    reciprocal: yes
+    back: Rev 17:5
     position: 2
 END ITEM
 
@@ -3704,6 +4235,7 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: the mystery
     target: Rev 17:7
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3713,6 +4245,7 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: Act 20:29
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3722,6 +4255,7 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: Col 2:18-23
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3731,6 +4265,7 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: 2Ti 2:17
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3740,6 +4275,7 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: 2Ti 2:18
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3749,6 +4285,8 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: 1Jn 2:18
+    reciprocal: yes
+    back: 1Jn 2:18
     position: 8
 END ITEM
 
@@ -3758,6 +4296,8 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: doth
     target: 1Jn 4:3
+    reciprocal: yes
+    back: 1Jn 4:3
     position: 9
 END ITEM
 
@@ -3767,6 +4307,8 @@ ITEM @tsk1830
     verse: 2Th 2:7
     catchword: he who
     target: 2Th 2:6
+    reciprocal: yes
+    back: 2Th 2:6
     position: 10
 END ITEM
 
@@ -3776,6 +4318,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: 2Th 2:3
+    reciprocal: yes
+    back: 2Th 2:3
     position: 1
 END ITEM
 
@@ -3785,6 +4329,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: Mat 13:19
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3794,6 +4339,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: Mat 13:38
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3803,6 +4349,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: 1Jn 2:13
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3812,6 +4359,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: 1Jn 3:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3821,6 +4369,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: that
     target: 1Jn 5:18
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3830,6 +4379,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Dan 7:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3839,6 +4389,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Dan 7:11
+    reciprocal: yes
+    back: Dan 7:11
     position: 8
 END ITEM
 
@@ -3848,6 +4400,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Dan 7:26
+    reciprocal: yes
+    back: Dan 7:26
     position: 9
 END ITEM
 
@@ -3857,6 +4411,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Rev 18:8-10
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3866,6 +4421,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Rev 19:20
+    reciprocal: yes
+    back: Rev 19:20
     position: 11
 END ITEM
 
@@ -3875,6 +4432,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: whom
     target: Rev 20:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3884,6 +4442,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Job 4:9
+    reciprocal: yes
+    back: Job 4:9
     position: 13
 END ITEM
 
@@ -3893,6 +4453,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Psa 18:15
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3902,6 +4463,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Isa 11:4
+    reciprocal: yes
+    back: Isa 11:4
     position: 15
 END ITEM
 
@@ -3911,6 +4474,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Hos 6:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3920,6 +4484,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Rev 1:16
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3929,6 +4494,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Rev 2:16
+    reciprocal: yes
+    back: Rev 2:16
     position: 18
 END ITEM
 
@@ -3938,6 +4505,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Rev 19:15
+    reciprocal: yes
+    back: Rev 19:15
     position: 19
 END ITEM
 
@@ -3947,6 +4516,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Rev 19:20
+    reciprocal: yes
+    back: Rev 19:20
     position: 20
 END ITEM
 
@@ -3956,6 +4527,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: the spirit
     target: Rev 19:21
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -3965,6 +4537,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: with the brightness
     target: 2Th 1:8
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -3974,6 +4547,8 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: with the brightness
     target: 2Th 1:9
+    reciprocal: yes
+    back: 2Th 1:9
     position: 23
 END ITEM
 
@@ -3983,6 +4558,7 @@ ITEM @tsk1830
     verse: 2Th 2:8
     catchword: with the brightness
     target: Heb 10:27
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -3992,6 +4568,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Jhn 8:41
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4001,6 +4578,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Jhn 8:44
+    reciprocal: yes
+    back: Jhn 8:44
     position: 2
 END ITEM
 
@@ -4010,6 +4589,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Act 8:9-11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4019,6 +4599,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Act 13:10
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4028,6 +4609,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: 2Co 4:4
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4037,6 +4619,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: 2Co 11:3
+    reciprocal: yes
+    back: 2Co 11:3
     position: 6
 END ITEM
 
@@ -4046,6 +4630,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: 2Co 11:14
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4055,6 +4640,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Eph 2:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4064,6 +4650,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 9:11
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4073,6 +4660,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 12:9
+    reciprocal: yes
+    back: Rev 12:9
     position: 10
 END ITEM
 
@@ -4082,6 +4671,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 12:17
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4091,6 +4681,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 13:1-5
+    reciprocal: yes
+    back: Rev 13:3
     position: 12
 END ITEM
 
@@ -4100,6 +4692,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 18:23
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4109,6 +4702,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 19:20
+    reciprocal: yes
+    back: Rev 19:20
     position: 14
 END ITEM
 
@@ -4118,6 +4713,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: is
     target: Rev 20:10
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4127,6 +4723,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Exo 7:22
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4136,6 +4733,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Exo 8:7
+    reciprocal: yes
+    back: Exo 8:7
     position: 17
 END ITEM
 
@@ -4145,6 +4744,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Exo 8:18
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4154,6 +4754,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Deu 13:1
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -4163,6 +4764,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Deu 13:2
+    reciprocal: yes
+    back: Deu 13:2
     position: 20
 END ITEM
 
@@ -4172,6 +4775,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Mat 24:24
+    reciprocal: yes
+    back: Mat 24:24
     position: 21
 END ITEM
 
@@ -4181,6 +4786,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Mrk 13:22
+    reciprocal: yes
+    back: Mrk 13:22
     position: 22
 END ITEM
 
@@ -4190,6 +4797,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: 2Ti 3:8
+    reciprocal: yes
+    back: 2Ti 3:8
     position: 23
 END ITEM
 
@@ -4199,6 +4808,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Rev 13:11-15
+    reciprocal: yes
+    back: Rev 13:13
     position: 24
 END ITEM
 
@@ -4208,6 +4819,7 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Rev 18:23
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -4217,6 +4829,8 @@ ITEM @tsk1830
     verse: 2Th 2:9
     catchword: and signs
     target: Rev 19:20
+    reciprocal: yes
+    back: Rev 19:20
     position: 26
 END ITEM
 
@@ -4226,6 +4840,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: Rom 16:18
+    reciprocal: yes
+    back: Rom 16:18
     position: 1
 END ITEM
 
@@ -4235,6 +4851,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: 2Co 2:17
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4244,6 +4861,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: 2Co 4:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4253,6 +4871,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: 2Co 11:13
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4262,6 +4881,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: 2Co 11:15
+    reciprocal: yes
+    back: 2Co 11:15
     position: 5
 END ITEM
 
@@ -4271,6 +4892,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: Eph 4:14
+    reciprocal: yes
+    back: Eph 4:14
     position: 6
 END ITEM
 
@@ -4280,6 +4903,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: 2Pe 2:18
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4289,6 +4913,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: deceivableness
     target: Heb 3:13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4298,6 +4923,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: in them
     target: 1Co 1:18
+    reciprocal: yes
+    back: 1Co 1:18
     position: 9
 END ITEM
 
@@ -4307,6 +4934,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: in them
     target: 2Co 2:15
+    reciprocal: yes
+    back: 2Co 2:15
     position: 10
 END ITEM
 
@@ -4316,6 +4945,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: in them
     target: 2Co 4:3
+    reciprocal: yes
+    back: 2Co 4:3
     position: 11
 END ITEM
 
@@ -4325,6 +4956,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: in them
     target: 2Pe 2:12
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4334,6 +4966,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Pro 1:7
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4343,6 +4976,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Pro 2:1-6
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4352,6 +4986,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Pro 4:5
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4361,6 +4996,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Pro 4:6
+    reciprocal: yes
+    back: Pro 4:6
     position: 16
 END ITEM
 
@@ -4370,6 +5007,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Pro 8:17
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -4379,6 +5017,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Mat 13:11
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4388,6 +5027,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Jhn 3:19-21
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -4397,6 +5037,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Jhn 8:45-47
+    reciprocal: yes
+    back: Jhn 8:45
     position: 20
 END ITEM
 
@@ -4406,6 +5048,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Rom 2:7
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4415,6 +5058,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Rom 2:8
+    reciprocal: yes
+    back: Rom 2:8
     position: 22
 END ITEM
 
@@ -4424,6 +5069,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Rom 6:17
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -4433,6 +5079,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: 1Co 16:22
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -4442,6 +5089,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: they received
     target: Jas 1:16-18
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -4451,6 +5099,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: that they
     target: Jhn 3:17
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -4460,6 +5109,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: that they
     target: Jhn 5:34
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -4469,6 +5119,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: that they
     target: Rom 10:1
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -4478,6 +5129,8 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: that they
     target: 1Th 2:16
+    reciprocal: yes
+    back: 1Th 2:16
     position: 29
 END ITEM
 
@@ -4487,6 +5140,7 @@ ITEM @tsk1830
     verse: 2Th 2:10
     catchword: that they
     target: 1Ti 2:4
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -4496,6 +5150,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Psa 81:11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4505,6 +5160,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Psa 81:12
+    reciprocal: yes
+    back: Psa 81:12
     position: 2
 END ITEM
 
@@ -4514,6 +5171,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Psa 109:17
+    reciprocal: yes
+    back: Psa 109:17
     position: 3
 END ITEM
 
@@ -4523,6 +5182,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Isa 29:9-14
+    reciprocal: yes
+    back: Isa 29:10
     position: 4
 END ITEM
 
@@ -4532,6 +5193,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Jhn 12:39-43
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4541,6 +5203,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Rom 1:21-25
+    reciprocal: yes
+    back: Rom 1:24
     position: 6
 END ITEM
 
@@ -4550,6 +5214,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: for
     target: Rom 1:28
+    reciprocal: yes
+    back: Rom 1:28
     position: 7
 END ITEM
 
@@ -4559,6 +5225,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: God
     target: 1Ki 22:18-22
+    reciprocal: yes
+    back: 1Ki 22:22
     position: 8
 END ITEM
 
@@ -4568,6 +5236,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: God
     target: 2Ch 18:18-22
+    reciprocal: yes
+    back: 2Ch 18:19
     position: 9
 END ITEM
 
@@ -4577,6 +5247,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: God
     target: Isa 6:9
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4586,6 +5257,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: God
     target: Isa 6:10
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4595,6 +5267,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: God
     target: Ezk 14:9
+    reciprocal: yes
+    back: Ezk 14:9
     position: 12
 END ITEM
 
@@ -4604,6 +5278,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Isa 44:20
+    reciprocal: yes
+    back: Isa 44:20
     position: 13
 END ITEM
 
@@ -4613,6 +5289,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Isa 66:4
+    reciprocal: yes
+    back: Isa 66:4
     position: 14
 END ITEM
 
@@ -4622,6 +5300,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Jer 27:10
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4631,6 +5310,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Ezk 21:29
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4640,6 +5320,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Mat 24:5
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -4649,6 +5330,7 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: Mat 24:11
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4658,6 +5340,8 @@ ITEM @tsk1830
     verse: 2Th 2:11
     catchword: that
     target: 1Ti 4:1
+    reciprocal: yes
+    back: 1Ti 4:1
     position: 19
 END ITEM
 
@@ -4667,6 +5351,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: Deu 32:35
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4676,6 +5361,8 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: Mrk 16:16
+    reciprocal: yes
+    back: Mrk 16:16
     position: 2
 END ITEM
 
@@ -4685,6 +5372,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: Jhn 3:36
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4694,6 +5382,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: 1Th 5:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4703,6 +5392,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: 2Pe 2:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4712,6 +5402,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: Jud 1:4
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4721,6 +5412,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: they
     target: Jud 1:5
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4730,6 +5422,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Psa 11:5
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4739,6 +5432,8 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Psa 50:16-21
+    reciprocal: yes
+    back: Psa 50:17
     position: 9
 END ITEM
 
@@ -4748,6 +5443,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Psa 52:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4757,6 +5453,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Psa 52:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4766,6 +5463,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Hos 7:3
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4775,6 +5473,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Mic 3:2
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4784,6 +5483,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Mrk 14:11
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4793,6 +5493,8 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Jhn 3:19-21
+    reciprocal: yes
+    back: Jhn 3:19
     position: 15
 END ITEM
 
@@ -4802,6 +5504,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Rom 1:32
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4811,6 +5514,8 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Rom 2:8
+    reciprocal: yes
+    back: Rom 2:8
     position: 17
 END ITEM
 
@@ -4820,6 +5525,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Rom 8:7
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4829,6 +5535,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Rom 8:8
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -4838,6 +5545,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: Rom 12:9
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -4847,6 +5555,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: 2Pe 2:13-15
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4856,6 +5565,7 @@ ITEM @tsk1830
     verse: 2Th 2:12
     catchword: but
     target: 3Jn 1:11
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -4865,6 +5575,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: we
     target: 2Th 1:3
+    reciprocal: yes
+    back: 2Th 1:3
     position: 1
 END ITEM
 
@@ -4874,6 +5586,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: we
     target: Rom 1:8
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4883,6 +5596,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: we
     target: Rom 6:17
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4892,6 +5606,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: 2Th 2:16
+    reciprocal: yes
+    back: 2Th 2:16
     position: 4
 END ITEM
 
@@ -4901,6 +5617,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Deu 33:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4910,6 +5627,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: 2Sa 12:25
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4919,6 +5637,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Jer 31:3
+    reciprocal: yes
+    back: Jer 31:3
     position: 7
 END ITEM
 
@@ -4928,6 +5648,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Ezk 16:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4937,6 +5658,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Dan 9:23
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4946,6 +5668,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Dan 10:11
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4955,6 +5678,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Dan 10:19
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4964,6 +5688,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Rom 1:7
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4973,6 +5698,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: Col 3:12
+    reciprocal: yes
+    back: Col 3:12
     position: 13
 END ITEM
 
@@ -4982,6 +5709,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: 1Jn 4:10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4991,6 +5719,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: beloved
     target: 1Jn 4:19
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5000,6 +5729,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Gen 1:1
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5009,6 +5739,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Pro 8:23
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5018,6 +5749,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Isa 46:10
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5027,6 +5759,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Jhn 1:1
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -5036,6 +5769,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Jhn 8:44
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5045,6 +5779,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: from
     target: Heb 1:10
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5054,6 +5789,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: Rom 8:33
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -5063,6 +5799,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: Rom 9:11
+    reciprocal: yes
+    back: Rom 9:11
     position: 23
 END ITEM
 
@@ -5072,6 +5810,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: Eph 1:4
+    reciprocal: yes
+    back: Eph 1:4
     position: 24
 END ITEM
 
@@ -5081,6 +5821,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: Eph 1:5
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -5090,6 +5831,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: 1Th 1:4
+    reciprocal: yes
+    back: 1Th 1:4
     position: 26
 END ITEM
 
@@ -5099,6 +5842,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: 2Ti 1:9
+    reciprocal: yes
+    back: 2Ti 1:9
     position: 27
 END ITEM
 
@@ -5108,6 +5853,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: chosen
     target: 1Pe 1:2
+    reciprocal: yes
+    back: 1Pe 1:2
     position: 28
 END ITEM
 
@@ -5117,6 +5864,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: through
     target: 2Th 2:10
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -5126,6 +5874,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: through
     target: 2Th 2:12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -5135,6 +5884,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: through
     target: Luk 1:75
+    reciprocal: yes
+    back: Luk 1:75
     position: 31
 END ITEM
 
@@ -5144,6 +5895,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: through
     target: 1Pe 1:2-5
+    reciprocal: yes
+    back: 1Pe 1:2
     position: 32
 END ITEM
 
@@ -5153,6 +5906,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Jhn 8:45
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -5162,6 +5916,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Jhn 8:46
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -5171,6 +5926,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Jhn 14:6
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -5180,6 +5936,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Act 13:48
+    reciprocal: yes
+    back: Act 13:48
     position: 36
 END ITEM
 
@@ -5189,6 +5947,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Act 15:9
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -5198,6 +5957,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Gal 3:1
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -5207,6 +5967,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Eph 2:8
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -5216,6 +5977,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Col 1:5
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -5225,6 +5987,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: 2Ti 2:15
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -5234,6 +5997,7 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: 2Ti 3:15
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -5243,6 +6007,8 @@ ITEM @tsk1830
     verse: 2Th 2:13
     catchword: belief
     target: Jas 1:18
+    reciprocal: yes
+    back: Jas 1:18
     position: 43
 END ITEM
 
@@ -5252,6 +6018,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: he called
     target: Rom 8:28-30
+    reciprocal: yes
+    back: Rom 8:28
     position: 1
 END ITEM
 
@@ -5261,6 +6029,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: he called
     target: 1Th 2:12
+    reciprocal: yes
+    back: 1Th 2:12
     position: 2
 END ITEM
 
@@ -5270,6 +6040,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: he called
     target: 1Pe 5:10
+    reciprocal: yes
+    back: 1Pe 5:10
     position: 3
 END ITEM
 
@@ -5279,6 +6051,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: our gospel
     target: Rom 2:16
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5288,6 +6061,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: our gospel
     target: Rom 16:25
+    reciprocal: yes
+    back: Rom 16:25
     position: 5
 END ITEM
 
@@ -5297,6 +6072,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: our gospel
     target: 1Th 1:5
+    reciprocal: yes
+    back: 1Th 1:5
     position: 6
 END ITEM
 
@@ -5306,6 +6083,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Psa 16:11
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5315,6 +6093,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Mat 25:21
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5324,6 +6103,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Jhn 14:2
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5333,6 +6113,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Jhn 14:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5342,6 +6123,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Jhn 17:22
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5351,6 +6133,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Jhn 17:24
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5360,6 +6143,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Rom 8:17
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5369,6 +6153,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Eph 1:18
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5378,6 +6163,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: 1Th 2:12
+    reciprocal: yes
+    back: 1Th 2:12
     position: 15
 END ITEM
 
@@ -5387,6 +6174,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: 2Ti 2:12
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5396,6 +6184,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: 1Pe 1:4
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5405,6 +6194,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: 1Pe 1:5
+    reciprocal: yes
+    back: 1Pe 1:5
     position: 18
 END ITEM
 
@@ -5414,6 +6205,8 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: 1Pe 5:10
+    reciprocal: yes
+    back: 1Pe 5:10
     position: 19
 END ITEM
 
@@ -5423,6 +6216,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Rev 3:21
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5432,6 +6226,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Rev 21:23
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5441,6 +6236,7 @@ ITEM @tsk1830
     verse: 2Th 2:14
     catchword: to
     target: Rev 22:3-5
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -5450,6 +6246,7 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: stand
     target: 1Co 15:58
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5459,6 +6256,8 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: stand
     target: 1Co 16:13
+    reciprocal: yes
+    back: 1Co 16:13
     position: 2
 END ITEM
 
@@ -5468,6 +6267,8 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: stand
     target: Php 4:1
+    reciprocal: yes
+    back: Php 4:1
     position: 3
 END ITEM
 
@@ -5477,6 +6278,8 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: hold
     target: 2Th 3:6
+    reciprocal: yes
+    back: 2Th 3:6
     position: 4
 END ITEM
 
@@ -5486,6 +6289,8 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: hold
     target: 1Co 11:2
+    reciprocal: yes
+    back: 1Co 11:2
     position: 5
 END ITEM
 
@@ -5495,6 +6300,7 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: the traditions
     target: Rom 16:17
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5504,6 +6310,7 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: the traditions
     target: Jud 1:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5513,6 +6320,7 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: whether
     target: 2Th 2:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5522,6 +6330,7 @@ ITEM @tsk1830
     verse: 2Th 2:15
     catchword: whether
     target: 2Th 3:14
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5531,6 +6340,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: our Lord
     target: 2Th 1:1
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5540,6 +6350,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: our Lord
     target: 2Th 1:2
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5549,6 +6360,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: our Lord
     target: Rom 1:7
+    reciprocal: yes
+    back: Rom 1:7
     position: 3
 END ITEM
 
@@ -5558,6 +6371,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: our Lord
     target: 1Th 3:11
+    reciprocal: yes
+    back: 1Th 3:11
     position: 4
 END ITEM
 
@@ -5567,6 +6382,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: 2Th 2:13
+    reciprocal: yes
+    back: 2Th 2:13
     position: 5
 END ITEM
 
@@ -5576,6 +6393,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Jhn 3:16
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5585,6 +6403,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Jhn 13:1
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5594,6 +6413,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Jhn 15:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5603,6 +6423,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Jhn 15:13
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5612,6 +6433,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Rom 5:8
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5621,6 +6443,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Eph 2:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5630,6 +6453,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Eph 2:5
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5639,6 +6463,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Eph 5:2
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5648,6 +6473,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Eph 5:25
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5657,6 +6483,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Tit 3:4-7
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5666,6 +6493,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: 1Jn 3:16
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5675,6 +6503,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: 1Jn 4:9
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5684,6 +6513,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: 1Jn 4:10
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5693,6 +6523,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Rev 1:5
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -5702,6 +6533,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: which
     target: Rev 3:9
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5711,6 +6543,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Psa 103:17
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5720,6 +6553,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Isa 35:10
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -5729,6 +6563,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Isa 51:11
+    reciprocal: yes
+    back: Isa 51:11
     position: 23
 END ITEM
 
@@ -5738,6 +6574,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Isa 60:19
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -5747,6 +6584,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Isa 60:20
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -5756,6 +6594,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Isa 61:7
+    reciprocal: yes
+    back: Isa 61:7
     position: 26
 END ITEM
 
@@ -5765,6 +6605,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Luk 16:25
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -5774,6 +6615,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Jhn 4:14
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -5783,6 +6625,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Jhn 14:16-18
+    reciprocal: yes
+    back: Jhn 14:16
     position: 29
 END ITEM
 
@@ -5792,6 +6636,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Jhn 16:22
+    reciprocal: yes
+    back: Jhn 16:22
     position: 30
 END ITEM
 
@@ -5801,6 +6647,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: 2Co 4:17
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -5810,6 +6657,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: 2Co 4:18
+    reciprocal: yes
+    back: 2Co 4:18
     position: 32
 END ITEM
 
@@ -5819,6 +6668,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Heb 6:18
+    reciprocal: yes
+    back: Heb 6:18
     position: 33
 END ITEM
 
@@ -5828,6 +6679,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: 1Pe 1:5-8
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -5837,6 +6689,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Rev 7:16
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -5846,6 +6699,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Rev 7:17
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -5855,6 +6709,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: everlasting
     target: Rev 22:5
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -5864,6 +6719,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Rom 5:2-5
+    reciprocal: yes
+    back: Rom 5:2
     position: 38
 END ITEM
 
@@ -5873,6 +6730,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Rom 8:24
+    reciprocal: yes
+    back: Rom 8:24
     position: 39
 END ITEM
 
@@ -5882,6 +6741,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Rom 8:25
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -5891,6 +6751,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Col 1:5
+    reciprocal: yes
+    back: Col 1:5
     position: 41
 END ITEM
 
@@ -5900,6 +6762,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Col 1:23
+    reciprocal: yes
+    back: Col 1:23
     position: 42
 END ITEM
 
@@ -5909,6 +6773,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: 1Th 1:3
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -5918,6 +6783,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Tit 1:2
+    reciprocal: no
     position: 44
 END ITEM
 
@@ -5927,6 +6793,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Tit 2:13
+    reciprocal: yes
+    back: Tit 2:13
     position: 45
 END ITEM
 
@@ -5936,6 +6804,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Heb 6:11
+    reciprocal: yes
+    back: Heb 6:11
     position: 46
 END ITEM
 
@@ -5945,6 +6815,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Heb 6:12
+    reciprocal: no
     position: 47
 END ITEM
 
@@ -5954,6 +6825,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Heb 6:19
+    reciprocal: no
     position: 48
 END ITEM
 
@@ -5963,6 +6835,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: Heb 7:19
+    reciprocal: no
     position: 49
 END ITEM
 
@@ -5972,6 +6845,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: 1Pe 1:3-5
+    reciprocal: no
     position: 50
 END ITEM
 
@@ -5981,6 +6855,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: 1Jn 3:2
+    reciprocal: no
     position: 51
 END ITEM
 
@@ -5990,6 +6865,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: good
     target: 1Jn 3:3
+    reciprocal: yes
+    back: 1Jn 3:3
     position: 52
 END ITEM
 
@@ -5999,6 +6876,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Act 15:11
+    reciprocal: no
     position: 53
 END ITEM
 
@@ -6008,6 +6886,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Act 18:27
+    reciprocal: no
     position: 54
 END ITEM
 
@@ -6017,6 +6896,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Rom 4:4
+    reciprocal: no
     position: 55
 END ITEM
 
@@ -6026,6 +6906,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Rom 4:16
+    reciprocal: no
     position: 56
 END ITEM
 
@@ -6035,6 +6916,8 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Rom 5:2
+    reciprocal: yes
+    back: Rom 5:2
     position: 57
 END ITEM
 
@@ -6044,6 +6927,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Rom 11:5
+    reciprocal: no
     position: 58
 END ITEM
 
@@ -6053,6 +6937,7 @@ ITEM @tsk1830
     verse: 2Th 2:16
     catchword: through
     target: Rom 11:6
+    reciprocal: no
     position: 59
 END ITEM
 
@@ -6062,6 +6947,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: 2Th 2:16
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -6071,6 +6957,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 51:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6080,6 +6967,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 51:12
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6089,6 +6977,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 57:15
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6098,6 +6987,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 61:1
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6107,6 +6997,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 61:2
+    reciprocal: yes
+    back: Isa 61:2
     position: 6
 END ITEM
 
@@ -6116,6 +7008,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Isa 66:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6125,6 +7018,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: Rom 15:13
+    reciprocal: yes
+    back: Rom 15:13
     position: 8
 END ITEM
 
@@ -6134,6 +7029,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: Comfort
     target: 2Co 1:3-6
+    reciprocal: yes
+    back: 2Co 1:4
     position: 9
 END ITEM
 
@@ -6143,6 +7040,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 2Th 3:3
+    reciprocal: yes
+    back: 2Th 3:3
     position: 10
 END ITEM
 
@@ -6152,6 +7051,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Isa 62:7
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6161,6 +7061,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Rom 1:11
+    reciprocal: yes
+    back: Rom 1:11
     position: 12
 END ITEM
 
@@ -6170,6 +7072,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Rom 16:25
+    reciprocal: yes
+    back: Rom 16:25
     position: 13
 END ITEM
 
@@ -6179,6 +7083,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 1Co 1:8
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6188,6 +7093,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 2Co 1:21
+    reciprocal: yes
+    back: 2Co 1:21
     position: 15
 END ITEM
 
@@ -6197,6 +7104,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Col 2:7
+    reciprocal: yes
+    back: Col 2:7
     position: 16
 END ITEM
 
@@ -6206,6 +7115,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 1Th 3:2
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6215,6 +7125,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 1Th 3:13
+    reciprocal: yes
+    back: 1Th 3:13
     position: 18
 END ITEM
 
@@ -6224,6 +7136,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Heb 13:9
+    reciprocal: yes
+    back: Heb 13:9
     position: 19
 END ITEM
 
@@ -6233,6 +7147,8 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: 1Pe 5:10
+    reciprocal: yes
+    back: 1Pe 5:10
     position: 20
 END ITEM
 
@@ -6242,6 +7158,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: stablish
     target: Jud 1:24
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -6251,6 +7168,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: in
     target: Jas 1:21
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6260,6 +7178,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: in
     target: Jas 1:22
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -6269,6 +7188,7 @@ ITEM @tsk1830
     verse: 2Th 2:17
     catchword: in
     target: 1Jn 3:18
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -6318,6 +7238,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Mat 9:38
+    reciprocal: yes
+    back: Mat 9:38
     position: 1
 END ITEM
 
@@ -6327,6 +7249,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Luk 10:2
+    reciprocal: yes
+    back: Luk 10:2
     position: 2
 END ITEM
 
@@ -6336,6 +7260,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Rom 15:30
+    reciprocal: yes
+    back: Rom 15:30
     position: 3
 END ITEM
 
@@ -6345,6 +7271,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: 2Co 1:11
+    reciprocal: yes
+    back: 2Co 1:11
     position: 4
 END ITEM
 
@@ -6354,6 +7282,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Eph 6:19
+    reciprocal: yes
+    back: Eph 6:19
     position: 5
 END ITEM
 
@@ -6363,6 +7293,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Eph 6:20
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6372,6 +7303,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Col 4:3
+    reciprocal: yes
+    back: Col 4:3
     position: 7
 END ITEM
 
@@ -6381,6 +7314,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: 1Th 5:17
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6390,6 +7324,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: 1Th 5:25
+    reciprocal: yes
+    back: 1Th 5:25
     position: 9
 END ITEM
 
@@ -6399,6 +7335,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Heb 13:18
+    reciprocal: yes
+    back: Heb 13:18
     position: 10
 END ITEM
 
@@ -6408,6 +7346,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: pray
     target: Heb 13:19
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6417,6 +7356,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Act 6:7
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6426,6 +7366,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Act 12:24
+    reciprocal: yes
+    back: Act 12:24
     position: 13
 END ITEM
 
@@ -6435,6 +7377,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Act 13:49
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6444,6 +7387,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Act 19:20
+    reciprocal: yes
+    back: Act 19:20
     position: 15
 END ITEM
 
@@ -6453,6 +7398,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: 1Co 16:9
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -6462,6 +7408,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: 2Ti 2:9
+    reciprocal: yes
+    back: 2Ti 2:9
     position: 17
 END ITEM
 
@@ -6471,6 +7419,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Psa 138:2
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -6480,6 +7429,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: the word
     target: Act 13:48
+    reciprocal: yes
+    back: Act 13:48
     position: 19
 END ITEM
 
@@ -6489,6 +7440,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: even
     target: 1Th 1:5
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6498,6 +7450,8 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: even
     target: 1Th 2:1
+    reciprocal: yes
+    back: 1Th 2:1
     position: 21
 END ITEM
 
@@ -6507,6 +7461,7 @@ ITEM @tsk1830
     verse: 2Th 3:1
     catchword: even
     target: 1Th 2:13
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6525,6 +7480,8 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: delivered
     target: Rom 15:31
+    reciprocal: yes
+    back: Rom 15:31
     position: 1
 END ITEM
 
@@ -6534,6 +7491,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: delivered
     target: 1Co 15:32
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6543,6 +7501,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: delivered
     target: 2Co 1:8-10
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6552,6 +7511,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: delivered
     target: 1Th 2:18
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6561,6 +7521,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: delivered
     target: 2Ti 4:17
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6570,6 +7531,8 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Deu 32:20
+    reciprocal: yes
+    back: Deu 32:20
     position: 6
 END ITEM
 
@@ -6579,6 +7542,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Mat 17:17
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6588,6 +7552,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Mat 23:23
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6597,6 +7562,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Luk 18:8
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6606,6 +7572,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Jhn 2:23-25
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6615,6 +7582,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Act 13:45
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6624,6 +7592,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Act 13:50
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6633,6 +7602,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Act 14:2
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6642,6 +7612,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Act 17:5
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6651,6 +7622,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Act 28:24
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6660,6 +7632,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: Rom 10:16
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -6669,6 +7642,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: 2Co 4:3
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6678,6 +7652,7 @@ ITEM @tsk1830
     verse: 2Th 3:2
     catchword: for
     target: 2Co 4:4
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -6696,6 +7671,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: the Lord
     target: 1Co 1:9
+    reciprocal: yes
+    back: 1Co 1:9
     position: 1
 END ITEM
 
@@ -6705,6 +7682,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: the Lord
     target: 1Co 10:13
+    reciprocal: yes
+    back: 1Co 10:13
     position: 2
 END ITEM
 
@@ -6714,6 +7693,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: the Lord
     target: 1Th 5:24
+    reciprocal: yes
+    back: 1Th 5:24
     position: 3
 END ITEM
 
@@ -6723,6 +7704,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: stablish
     target: 2Th 2:17
+    reciprocal: yes
+    back: 2Th 2:17
     position: 4
 END ITEM
 
@@ -6732,6 +7715,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Gen 48:16
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6741,6 +7725,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: 1Ch 4:10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6750,6 +7735,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Psa 19:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6759,6 +7745,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Psa 121:7
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6768,6 +7755,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Mat 6:13
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6777,6 +7765,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Luk 11:4
+    reciprocal: yes
+    back: Luk 11:4
     position: 10
 END ITEM
 
@@ -6786,6 +7776,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Jhn 17:15
+    reciprocal: yes
+    back: Jhn 17:15
     position: 11
 END ITEM
 
@@ -6795,6 +7787,8 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: 2Ti 4:18
+    reciprocal: yes
+    back: 2Ti 4:18
     position: 12
 END ITEM
 
@@ -6804,6 +7798,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: 2Pe 2:9
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6813,6 +7808,7 @@ ITEM @tsk1830
     verse: 2Th 3:3
     catchword: and
     target: Jud 1:24
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6822,6 +7818,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: Rom 15:14
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -6831,6 +7828,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: 2Co 2:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6840,6 +7838,8 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: 2Co 7:16
+    reciprocal: yes
+    back: 2Co 7:16
     position: 3
 END ITEM
 
@@ -6849,6 +7849,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: 2Co 8:22
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6858,6 +7859,8 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: Gal 5:10
+    reciprocal: yes
+    back: Gal 5:10
     position: 5
 END ITEM
 
@@ -6867,6 +7870,8 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: Php 1:6
+    reciprocal: yes
+    back: Php 1:6
     position: 6
 END ITEM
 
@@ -6876,6 +7881,8 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: we have
     target: Phm 1:21
+    reciprocal: yes
+    back: Phm 1:21
     position: 7
 END ITEM
 
@@ -6885,6 +7892,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 2Th 3:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6894,6 +7902,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 2Th 3:12
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6903,6 +7912,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: Mat 28:20
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6912,6 +7922,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: Rom 2:7
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6921,6 +7932,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: Rom 15:18
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6930,6 +7942,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 1Co 7:19
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6939,6 +7952,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 1Co 14:37
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6948,6 +7962,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 2Co 2:9
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6957,6 +7972,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 2Co 7:15
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -6966,6 +7982,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: Php 2:12
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6975,6 +7992,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 1Th 4:1
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -6984,6 +8002,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 1Th 4:2
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -6993,6 +8012,7 @@ ITEM @tsk1830
     verse: 2Th 3:4
     catchword: that
     target: 1Th 4:10
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7002,6 +8022,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: 1Ki 8:58
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7011,6 +8032,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: 1Ch 29:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7020,6 +8042,8 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: Psa 119:5
+    reciprocal: yes
+    back: Psa 119:5
     position: 3
 END ITEM
 
@@ -7029,6 +8053,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: Psa 119:36
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7038,6 +8063,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: Pro 3:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7047,6 +8073,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: Jer 10:23
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7056,6 +8083,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: the Lord
     target: Jas 1:16-18
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7065,6 +8093,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Deu 30:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7074,6 +8103,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Jer 31:33
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7083,6 +8113,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Rom 5:5
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -7092,6 +8123,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Rom 8:28
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7101,6 +8133,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: 1Co 8:3
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7110,6 +8143,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Gal 5:22
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -7119,6 +8153,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: Jas 2:5
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7128,6 +8163,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: into
     target: 1Jn 4:19
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7137,6 +8173,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Psa 40:1
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -7146,6 +8183,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Psa 130:5
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7155,6 +8193,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Psa 130:6
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -7164,6 +8203,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Lam 3:26
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -7173,6 +8213,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Luk 12:36
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7182,6 +8223,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Luk 12:37
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7191,6 +8233,8 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Rom 8:25
+    reciprocal: yes
+    back: Rom 8:25
     position: 22
 END ITEM
 
@@ -7200,6 +8244,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Php 3:20
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7209,6 +8254,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Php 3:21
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -7218,6 +8264,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: 1Th 1:3
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -7227,6 +8274,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: 1Th 1:10
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -7236,6 +8284,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: 2Ti 4:8
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -7245,6 +8294,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Tit 2:13
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -7254,6 +8304,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Heb 9:28
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -7263,6 +8314,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: 2Pe 3:12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -7272,6 +8324,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Rev 3:10
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -7281,6 +8334,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Rev 3:11
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -7290,6 +8344,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: and into
     target: Rev 13:10
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -7299,6 +8354,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: or, the patience of Christ
     target: Heb 12:2
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -7308,6 +8364,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: or, the patience of Christ
     target: Heb 12:3
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -7317,6 +8374,7 @@ ITEM @tsk1830
     verse: 2Th 3:5
     catchword: or, the patience of Christ
     target: 1Pe 4:1
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -7326,6 +8384,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 1Co 5:4
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7335,6 +8394,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 2Co 2:10
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7344,6 +8404,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: Eph 4:17
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7353,6 +8414,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: Col 3:17
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7362,6 +8424,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 1Th 4:1
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7371,6 +8434,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 1Ti 5:21
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7380,6 +8444,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 1Ti 6:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7389,6 +8454,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 1Ti 6:14
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7398,6 +8464,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: in the
     target: 2Ti 4:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7407,6 +8474,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 2Th 3:14
+    reciprocal: yes
+    back: 2Th 3:14
     position: 10
 END ITEM
 
@@ -7416,6 +8485,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 2Th 3:15
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7425,6 +8495,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: Mat 18:17
+    reciprocal: yes
+    back: Mat 18:17
     position: 12
 END ITEM
 
@@ -7434,6 +8506,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: Rom 16:17
+    reciprocal: yes
+    back: Rom 16:17
     position: 13
 END ITEM
 
@@ -7443,6 +8517,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 1Co 5:11-13
+    reciprocal: yes
+    back: 1Co 5:11
     position: 14
 END ITEM
 
@@ -7452,6 +8528,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 1Ti 6:5
+    reciprocal: yes
+    back: 1Ti 6:5
     position: 15
 END ITEM
 
@@ -7461,6 +8539,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 2Ti 3:5
+    reciprocal: yes
+    back: 2Ti 3:5
     position: 16
 END ITEM
 
@@ -7470,6 +8550,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: Heb 12:15
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7479,6 +8560,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: Heb 12:16
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -7488,6 +8570,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 3Jn 1:10
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -7497,6 +8580,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: that ye
     target: 3Jn 1:11
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7506,6 +8590,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: walketh
     target: 2Th 3:7
+    reciprocal: yes
+    back: 2Th 3:7
     position: 21
 END ITEM
 
@@ -7515,6 +8601,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: walketh
     target: 2Th 3:11
+    reciprocal: yes
+    back: 2Th 3:11
     position: 22
 END ITEM
 
@@ -7524,6 +8612,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: walketh
     target: 1Th 4:11
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7533,6 +8622,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: walketh
     target: 1Th 5:14
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -7542,6 +8632,7 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: after
     target: 2Th 3:10
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -7551,6 +8642,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: after
     target: 2Th 3:14
+    reciprocal: yes
+    back: 2Th 3:14
     position: 26
 END ITEM
 
@@ -7560,6 +8653,8 @@ ITEM @tsk1830
     verse: 2Th 3:6
     catchword: after
     target: 2Th 2:15
+    reciprocal: yes
+    back: 2Th 2:15
     position: 27
 END ITEM
 
@@ -7569,6 +8664,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 2Th 3:9
+    reciprocal: yes
+    back: 2Th 3:9
     position: 1
 END ITEM
 
@@ -7578,6 +8675,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Co 4:16
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7587,6 +8685,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Co 11:1
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7596,6 +8695,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: Php 3:17
+    reciprocal: yes
+    back: Php 3:17
     position: 4
 END ITEM
 
@@ -7605,6 +8706,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: Php 4:9
+    reciprocal: yes
+    back: Php 4:9
     position: 5
 END ITEM
 
@@ -7614,6 +8717,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Th 1:6
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7623,6 +8727,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Th 1:7
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7632,6 +8737,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Ti 4:12
+    reciprocal: yes
+    back: 1Ti 4:12
     position: 8
 END ITEM
 
@@ -7641,6 +8748,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: Tit 2:7
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7650,6 +8758,7 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: how
     target: 1Pe 5:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -7659,6 +8768,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: for
     target: 2Th 3:6
+    reciprocal: yes
+    back: 2Th 3:6
     position: 11
 END ITEM
 
@@ -7668,6 +8779,8 @@ ITEM @tsk1830
     verse: 2Th 3:7
     catchword: for
     target: 1Th 2:10
+    reciprocal: yes
+    back: 1Th 2:10
     position: 12
 END ITEM
 
@@ -7677,6 +8790,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: eat
     target: 2Th 3:12
+    reciprocal: yes
+    back: 2Th 3:12
     position: 1
 END ITEM
 
@@ -7686,6 +8801,7 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: eat
     target: Pro 31:27
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7695,6 +8811,7 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: eat
     target: Mat 6:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7704,6 +8821,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: but
     target: Act 18:3
+    reciprocal: yes
+    back: Act 18:3
     position: 4
 END ITEM
 
@@ -7713,6 +8832,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: but
     target: Act 20:34
+    reciprocal: yes
+    back: Act 20:34
     position: 5
 END ITEM
 
@@ -7722,6 +8843,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: but
     target: 1Co 4:12
+    reciprocal: yes
+    back: 1Co 4:12
     position: 6
 END ITEM
 
@@ -7731,6 +8854,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: but
     target: 2Co 11:9
+    reciprocal: yes
+    back: 2Co 11:9
     position: 7
 END ITEM
 
@@ -7740,6 +8865,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: but
     target: 1Th 4:11
+    reciprocal: yes
+    back: 1Th 4:11
     position: 8
 END ITEM
 
@@ -7749,6 +8876,8 @@ ITEM @tsk1830
     verse: 2Th 3:8
     catchword: night
     target: 1Th 2:9
+    reciprocal: yes
+    back: 1Th 2:9
     position: 9
 END ITEM
 
@@ -7758,6 +8887,7 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: Not
     target: Mat 10:10
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7767,6 +8897,8 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: Not
     target: 1Co 9:4-14
+    reciprocal: yes
+    back: 1Co 9:4
     position: 2
 END ITEM
 
@@ -7776,6 +8908,7 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: Not
     target: Gal 6:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7785,6 +8918,7 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: Not
     target: 1Th 2:6
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7794,6 +8928,8 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: to make
     target: 2Th 3:7
+    reciprocal: yes
+    back: 2Th 3:7
     position: 5
 END ITEM
 
@@ -7803,6 +8939,7 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: to make
     target: Jhn 13:15
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7812,6 +8949,7 @@ ITEM @tsk1830
     verse: 2Th 3:9
     catchword: to make
     target: 1Pe 2:21
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7821,6 +8959,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: when
     target: Luk 24:44
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7830,6 +8969,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: when
     target: Jhn 16:4
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7839,6 +8979,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: when
     target: Act 20:18
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7848,6 +8989,8 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: Gen 3:19
+    reciprocal: yes
+    back: Gen 3:19
     position: 4
 END ITEM
 
@@ -7857,6 +9000,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: Pro 13:4
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7866,6 +9010,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: Pro 20:4
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7875,6 +9020,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: Pro 21:25
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7884,6 +9030,7 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: Pro 24:30-34
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7893,6 +9040,8 @@ ITEM @tsk1830
     verse: 2Th 3:10
     catchword: that
     target: 1Th 4:11
+    reciprocal: yes
+    back: 1Th 4:11
     position: 9
 END ITEM
 
@@ -7902,6 +9051,8 @@ ITEM @tsk1830
     verse: 2Th 3:11
     catchword: walk
     target: 2Th 3:6
+    reciprocal: yes
+    back: 2Th 3:6
     position: 1
 END ITEM
 
@@ -7911,6 +9062,8 @@ ITEM @tsk1830
     verse: 2Th 3:11
     catchword: working
     target: 1Th 4:11
+    reciprocal: yes
+    back: 1Th 4:11
     position: 2
 END ITEM
 
@@ -7920,6 +9073,8 @@ ITEM @tsk1830
     verse: 2Th 3:11
     catchword: working
     target: 1Ti 5:13
+    reciprocal: yes
+    back: 1Ti 5:13
     position: 3
 END ITEM
 
@@ -7929,6 +9084,8 @@ ITEM @tsk1830
     verse: 2Th 3:11
     catchword: working
     target: 1Pe 4:15
+    reciprocal: yes
+    back: 1Pe 4:15
     position: 4
 END ITEM
 
@@ -7938,6 +9095,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: we
     target: 2Th 3:6
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7947,6 +9105,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: Gen 49:14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7956,6 +9115,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: Gen 49:15
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7965,6 +9125,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: Pro 17:1
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7974,6 +9135,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: Ecc 4:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7983,6 +9145,8 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: Eph 4:28
+    reciprocal: yes
+    back: Eph 4:28
     position: 6
 END ITEM
 
@@ -7992,6 +9156,8 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: 1Th 4:11
+    reciprocal: yes
+    back: 1Th 4:11
     position: 7
 END ITEM
 
@@ -8001,6 +9167,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: that with
     target: 1Ti 2:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8010,6 +9177,8 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: eat
     target: 2Th 3:8
+    reciprocal: yes
+    back: 2Th 3:8
     position: 9
 END ITEM
 
@@ -8019,6 +9188,7 @@ ITEM @tsk1830
     verse: 2Th 3:12
     catchword: eat
     target: Luk 11:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8028,6 +9198,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Isa 40:30
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8037,6 +9208,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Isa 40:31
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8046,6 +9218,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Mal 1:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8055,6 +9228,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Rom 2:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8064,6 +9238,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: 1Co 15:28
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8073,6 +9248,8 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Gal 6:9
+    reciprocal: yes
+    back: Gal 6:9
     position: 6
 END ITEM
 
@@ -8082,6 +9259,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Gal 6:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8091,6 +9269,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Php 1:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8100,6 +9279,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: 1Th 4:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8109,6 +9289,8 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: ye
     target: Heb 12:3
+    reciprocal: yes
+    back: Heb 12:3
     position: 10
 END ITEM
 
@@ -8118,6 +9300,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Deu 20:8
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8127,6 +9310,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Psa 27:13
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8136,6 +9320,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Isa 40:29
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8145,6 +9330,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Zep 3:16
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8154,6 +9340,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Luk 18:1
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8163,6 +9350,8 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: 2Co 4:1
+    reciprocal: yes
+    back: 2Co 4:1
     position: 16
 END ITEM
 
@@ -8172,6 +9361,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: 2Co 4:16
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8181,6 +9371,7 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Heb 12:5
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8190,6 +9381,8 @@ ITEM @tsk1830
     verse: 2Th 3:13
     catchword: or, faint not
     target: Rev 2:3
+    reciprocal: yes
+    back: Rev 2:3
     position: 19
 END ITEM
 
@@ -8199,6 +9392,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Deu 16:12
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8208,6 +9402,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Pro 5:13
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8217,6 +9412,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Zep 3:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8226,6 +9422,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: 2Co 2:9
+    reciprocal: yes
+    back: 2Co 2:9
     position: 4
 END ITEM
 
@@ -8235,6 +9433,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: 2Co 7:15
+    reciprocal: yes
+    back: 2Co 7:15
     position: 5
 END ITEM
 
@@ -8244,6 +9444,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: 2Co 10:6
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8253,6 +9454,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Php 2:12
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8262,6 +9464,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: 1Th 4:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8271,6 +9474,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Phm 1:21
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8280,6 +9484,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: obey
     target: Heb 13:17
+    reciprocal: yes
+    back: Heb 13:17
     position: 10
 END ITEM
 
@@ -8289,6 +9495,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: 2Th 3:6
+    reciprocal: yes
+    back: 2Th 3:6
     position: 11
 END ITEM
 
@@ -8298,6 +9506,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: Mat 18:17
+    reciprocal: yes
+    back: Mat 18:17
     position: 12
 END ITEM
 
@@ -8307,6 +9517,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: Rom 16:17
+    reciprocal: yes
+    back: Rom 16:17
     position: 13
 END ITEM
 
@@ -8316,6 +9528,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: 1Co 5:9
+    reciprocal: yes
+    back: 1Co 5:9
     position: 14
 END ITEM
 
@@ -8325,6 +9539,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: 1Co 5:11
+    reciprocal: yes
+    back: 1Co 5:11
     position: 15
 END ITEM
 
@@ -8334,6 +9550,8 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: or, signify that man by anepistle
     target: Tit 3:10
+    reciprocal: yes
+    back: Tit 3:10
     position: 16
 END ITEM
 
@@ -8343,6 +9561,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Num 12:14
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8352,6 +9571,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Ezr 9:6
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8361,6 +9581,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Psa 83:16
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -8370,6 +9591,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Jer 3:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -8379,6 +9601,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Jer 6:15
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -8388,6 +9611,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Jer 31:18-20
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -8397,6 +9621,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Ezk 16:61-63
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -8406,6 +9631,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Ezk 36:31
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -8415,6 +9641,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Ezk 36:32
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -8424,6 +9651,7 @@ ITEM @tsk1830
     verse: 2Th 3:14
     catchword: that he
     target: Luk 15:18-21
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -8433,6 +9661,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: Lev 19:17
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8442,6 +9671,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: Lev 19:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8451,6 +9681,8 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: 1Co 5:5
+    reciprocal: yes
+    back: 1Co 5:5
     position: 3
 END ITEM
 
@@ -8460,6 +9692,8 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: 2Co 2:6-10
+    reciprocal: yes
+    back: 2Co 2:7
     position: 4
 END ITEM
 
@@ -8469,6 +9703,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: 2Co 10:8
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8478,6 +9713,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: 2Co 13:10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8487,6 +9723,8 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: Gal 6:1
+    reciprocal: yes
+    back: Gal 6:1
     position: 7
 END ITEM
 
@@ -8496,6 +9734,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: 1Th 5:14
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8505,6 +9744,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: Jud 1:22
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8514,6 +9754,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: count
     target: Jud 1:23
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8523,6 +9764,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Psa 141:5
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8532,6 +9774,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Pro 9:9
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8541,6 +9784,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Pro 25:12
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8550,6 +9794,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Mat 18:15
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8559,6 +9804,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: 1Co 4:14
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8568,6 +9814,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Tit 3:10
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8577,6 +9824,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Jas 5:19
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8586,6 +9834,7 @@ ITEM @tsk1830
     verse: 2Th 3:15
     catchword: admonish
     target: Jas 5:20
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8595,6 +9844,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Psa 72:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8604,6 +9854,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Psa 72:7
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8613,6 +9864,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Isa 9:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8622,6 +9874,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Isa 9:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8631,6 +9884,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Zec 6:13
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8640,6 +9894,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Luk 2:14
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8649,6 +9904,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Jhn 14:27
+    reciprocal: yes
+    back: Jhn 14:27
     position: 7
 END ITEM
 
@@ -8658,6 +9915,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Rom 15:33
+    reciprocal: yes
+    back: Rom 15:33
     position: 8
 END ITEM
 
@@ -8667,6 +9926,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Rom 16:20
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8676,6 +9936,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: 1Co 14:33
+    reciprocal: yes
+    back: 1Co 14:33
     position: 10
 END ITEM
 
@@ -8685,6 +9947,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: 2Co 5:19-21
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8694,6 +9957,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: 2Co 13:11
+    reciprocal: yes
+    back: 2Co 13:11
     position: 12
 END ITEM
 
@@ -8703,6 +9968,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Eph 2:14-17
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8712,6 +9978,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: 1Th 5:23
+    reciprocal: yes
+    back: 1Th 5:23
     position: 14
 END ITEM
 
@@ -8721,6 +9989,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Heb 7:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8730,6 +9999,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: the Lord of
     target: Heb 13:20
+    reciprocal: yes
+    back: Heb 13:20
     position: 16
 END ITEM
 
@@ -8739,6 +10010,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Num 6:26
+    reciprocal: yes
+    back: Num 6:26
     position: 17
 END ITEM
 
@@ -8748,6 +10021,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Jdg 6:24
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8757,6 +10031,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Psa 29:11
+    reciprocal: yes
+    back: Psa 29:11
     position: 19
 END ITEM
 
@@ -8766,6 +10042,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Psa 85:8-10
+    reciprocal: yes
+    back: Psa 85:8
     position: 20
 END ITEM
 
@@ -8775,6 +10053,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Isa 26:12
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -8784,6 +10063,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Isa 45:7
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -8793,6 +10073,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Isa 54:10
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -8802,6 +10083,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Isa 66:12
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -8811,6 +10093,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Hag 2:9
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -8820,6 +10103,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Jhn 16:33
+    reciprocal: yes
+    back: Jhn 16:33
     position: 26
 END ITEM
 
@@ -8829,6 +10114,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Rom 1:7
+    reciprocal: yes
+    back: Rom 1:7
     position: 27
 END ITEM
 
@@ -8838,6 +10125,8 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: give
     target: Php 4:7-9
+    reciprocal: yes
+    back: Php 4:7
     position: 28
 END ITEM
 
@@ -8847,6 +10136,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: 2Th 3:18
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -8856,6 +10146,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: 1Sa 17:37
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -8865,6 +10156,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: 1Sa 20:13
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -8874,6 +10166,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Psa 46:7
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -8883,6 +10176,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Psa 46:11
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -8892,6 +10186,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Isa 8:10
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -8901,6 +10196,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Mat 1:23
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -8910,6 +10206,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Mat 28:20
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -8919,6 +10216,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: 2Ti 4:22
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -8928,6 +10226,7 @@ ITEM @tsk1830
     verse: 2Th 3:16
     catchword: The Lord be
     target: Phm 1:25
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -8937,6 +10236,8 @@ ITEM @tsk1830
     verse: 2Th 3:17
     catchword: with
     target: 1Co 16:21
+    reciprocal: yes
+    back: 1Co 16:21
     position: 1
 END ITEM
 
@@ -8946,6 +10247,8 @@ ITEM @tsk1830
     verse: 2Th 3:17
     catchword: with
     target: Col 4:18
+    reciprocal: yes
+    back: Col 4:18
     position: 2
 END ITEM
 
@@ -8955,6 +10258,7 @@ ITEM @tsk1830
     verse: 2Th 3:17
     catchword: the token
     target: 2Th 1:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8964,6 +10268,7 @@ ITEM @tsk1830
     verse: 2Th 3:17
     catchword: the token
     target: Jos 2:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8973,6 +10278,7 @@ ITEM @tsk1830
     verse: 2Th 3:17
     catchword: the token
     target: 1Sa 17:18
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8981,6 +10287,8 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 3:18
     target: Rom 16:20
+    reciprocal: yes
+    back: Rom 16:20
     position: 1
 END ITEM
 
@@ -8989,6 +10297,7 @@ ITEM @tsk1830
     book: 2Th
     verse: 2Th 3:18
     target: Rom 16:24
+    reciprocal: no
     position: 2
 END ITEM
 

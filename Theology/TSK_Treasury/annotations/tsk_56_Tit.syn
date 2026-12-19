@@ -36,6 +36,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: a servant
     target: 1Ch 6:49
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -45,6 +46,8 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: a servant
     target: Rom 1:1
+    reciprocal: yes
+    back: Rom 1:1
     position: 2
 END ITEM
 
@@ -54,6 +57,8 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: a servant
     target: Php 1:1
+    reciprocal: yes
+    back: Php 1:1
     position: 3
 END ITEM
 
@@ -63,6 +68,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: Jhn 10:26
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -72,6 +78,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: Jhn 10:27
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -81,6 +88,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: Act 13:48
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -90,6 +98,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: Eph 2:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -99,6 +108,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: 2Th 2:13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -108,6 +118,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: 2Th 2:14
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -117,6 +128,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: faith
     target: 1Ti 1:5
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -126,6 +138,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: the acknowledging
     target: Col 2:2
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -135,6 +148,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: the acknowledging
     target: 2Ti 2:23
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -144,6 +158,8 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: the acknowledging
     target: 2Ti 2:25
+    reciprocal: yes
+    back: 2Ti 2:25
     position: 13
 END ITEM
 
@@ -153,6 +169,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: the acknowledging
     target: 1Jn 2:23
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -162,6 +179,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: Tit 2:11
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -171,6 +189,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: Tit 2:12
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -180,6 +199,8 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: 1Ti 1:4
+    reciprocal: yes
+    back: 1Ti 1:4
     position: 17
 END ITEM
 
@@ -189,6 +210,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: 1Ti 3:16
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -198,6 +220,8 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: 1Ti 6:3
+    reciprocal: yes
+    back: 1Ti 6:3
     position: 19
 END ITEM
 
@@ -207,6 +231,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: 2Pe 1:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -216,6 +241,7 @@ ITEM @tsk1830
     verse: Tit 1:1
     catchword: after
     target: 2Pe 3:11
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -225,6 +251,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Tit 2:7
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -234,6 +261,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Tit 2:13
+    reciprocal: yes
+    back: Tit 2:13
     position: 2
 END ITEM
 
@@ -243,6 +272,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Tit 3:7
+    reciprocal: yes
+    back: Tit 3:7
     position: 3
 END ITEM
 
@@ -252,6 +283,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Jhn 5:39
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -261,6 +293,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Jhn 6:68
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -270,6 +303,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Rom 2:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -279,6 +313,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Rom 5:2
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -288,6 +323,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Rom 5:4
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -297,6 +333,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Col 1:27
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -306,6 +343,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Th 5:8
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -315,6 +353,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 2Ti 1:1
+    reciprocal: yes
+    back: 2Ti 1:1
     position: 11
 END ITEM
 
@@ -324,6 +364,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 2Ti 2:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -333,6 +374,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Pe 1:3
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -342,6 +384,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Pe 1:4
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -351,6 +394,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Jn 2:25
+    reciprocal: yes
+    back: 1Jn 2:25
     position: 15
 END ITEM
 
@@ -360,6 +405,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Jn 3:2
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -369,6 +415,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: 1Jn 3:3
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -378,6 +425,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: hope
     target: Jud 1:21
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -387,6 +435,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Mat 25:46
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -396,6 +445,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Mrk 10:17
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -405,6 +455,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Mrk 10:30
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -414,6 +465,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Jhn 3:15
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -423,6 +475,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Jhn 3:16
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -432,6 +485,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Jhn 6:54
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -441,6 +495,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Jhn 10:28
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -450,6 +505,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Jhn 17:2
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -459,6 +515,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Rom 5:21
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -468,6 +525,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: Rom 6:23
+    reciprocal: yes
+    back: Rom 6:23
     position: 28
 END ITEM
 
@@ -477,6 +536,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: 1Ti 6:12
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -486,6 +546,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: 1Ti 6:19
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -495,6 +556,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: 1Jn 5:11-13
+    reciprocal: yes
+    back: 1Jn 5:11
     position: 31
 END ITEM
 
@@ -504,6 +567,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: eternal
     target: 1Jn 5:20
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -513,6 +577,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: Num 23:19
+    reciprocal: yes
+    back: Num 23:19
     position: 33
 END ITEM
 
@@ -522,6 +588,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: 1Sa 15:29
+    reciprocal: yes
+    back: 1Sa 15:29
     position: 34
 END ITEM
 
@@ -531,6 +599,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: 1Th 2:15
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -540,6 +609,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: 2Ti 2:15
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -549,6 +619,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: Heb 6:17
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -558,6 +629,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: God
     target: Heb 6:18
+    reciprocal: yes
+    back: Heb 6:18
     position: 38
 END ITEM
 
@@ -567,6 +640,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: promised
     target: 2Ti 1:1
+    reciprocal: yes
+    back: 2Ti 1:1
     position: 39
 END ITEM
 
@@ -576,6 +651,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: promised
     target: 2Ti 1:9
+    reciprocal: yes
+    back: 2Ti 1:9
     position: 40
 END ITEM
 
@@ -585,6 +662,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: promised
     target: Rev 17:8
+    reciprocal: yes
+    back: Rev 17:8
     position: 41
 END ITEM
 
@@ -594,6 +673,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Pro 8:23-31
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -603,6 +683,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Mat 25:34
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -612,6 +693,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Jhn 17:24
+    reciprocal: no
     position: 44
 END ITEM
 
@@ -621,6 +703,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Act 15:18
+    reciprocal: no
     position: 45
 END ITEM
 
@@ -630,6 +713,7 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Rom 16:25
+    reciprocal: no
     position: 46
 END ITEM
 
@@ -639,6 +723,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: 1Pe 1:20-23
+    reciprocal: yes
+    back: 1Pe 1:20
     position: 47
 END ITEM
 
@@ -648,6 +734,8 @@ ITEM @tsk1830
     verse: Tit 1:2
     catchword: before
     target: Rev 13:8
+    reciprocal: yes
+    back: Rev 13:8
     position: 48
 END ITEM
 
@@ -657,6 +745,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Dan 8:23
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -666,6 +755,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Dan 9:24-27
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -675,6 +765,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Dan 10:1
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -684,6 +775,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Dan 11:27
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -693,6 +785,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Hab 2:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -702,6 +795,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Act 17:26
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -711,6 +805,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Rom 5:6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -720,6 +815,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Gal 4:4
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -729,6 +825,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: Eph 1:10
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -738,6 +835,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: 1Ti 2:6
+    reciprocal: yes
+    back: 1Ti 2:6
     position: 10
 END ITEM
 
@@ -747,6 +846,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: in
     target: 2Ti 1:10
+    reciprocal: yes
+    back: 2Ti 1:10
     position: 11
 END ITEM
 
@@ -756,6 +857,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Mrk 13:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -765,6 +867,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Mrk 16:15
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -774,6 +877,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Act 10:36
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -783,6 +887,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Rom 10:14
+    reciprocal: yes
+    back: Rom 10:14
     position: 15
 END ITEM
 
@@ -792,6 +898,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Rom 10:15
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -801,6 +908,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Rom 15:19
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -810,6 +918,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Rom 16:26
+    reciprocal: yes
+    back: Rom 16:26
     position: 18
 END ITEM
 
@@ -819,6 +929,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Eph 2:17
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -828,6 +939,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Eph 3:5-8
+    reciprocal: yes
+    back: Eph 3:5
     position: 20
 END ITEM
 
@@ -837,6 +950,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Php 1:13
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -846,6 +960,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Col 1:6
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -855,6 +970,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Col 1:23
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -864,6 +980,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: 1Ti 2:5
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -873,6 +990,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: manifested
     target: Rev 14:16
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -882,6 +1000,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: which
     target: 1Co 9:17
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -891,6 +1010,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: which
     target: 1Th 2:4
+    reciprocal: yes
+    back: 1Th 2:4
     position: 27
 END ITEM
 
@@ -900,6 +1021,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: which
     target: 1Ti 1:11
+    reciprocal: yes
+    back: 1Ti 1:11
     position: 28
 END ITEM
 
@@ -909,6 +1032,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: which
     target: 1Ti 2:7
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -918,6 +1042,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: which
     target: 2Ti 1:11
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -927,6 +1052,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Tit 2:10
+    reciprocal: yes
+    back: Tit 2:10
     position: 31
 END ITEM
 
@@ -936,6 +1063,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Tit 2:13
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -945,6 +1073,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Tit 3:4-6
+    reciprocal: yes
+    back: Tit 3:4
     position: 33
 END ITEM
 
@@ -954,6 +1084,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Isa 12:2
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -963,6 +1094,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Isa 45:15
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -972,6 +1104,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: Isa 45:21
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -981,6 +1114,8 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: 1Ti 1:1
+    reciprocal: yes
+    back: 1Ti 1:1
     position: 37
 END ITEM
 
@@ -990,6 +1125,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: 1Ti 2:3
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -999,6 +1135,7 @@ ITEM @tsk1830
     verse: Tit 1:3
     catchword: God
     target: 1Ti 4:10
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -1008,6 +1145,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 2:13
+    reciprocal: yes
+    back: 2Co 2:13
     position: 1
 END ITEM
 
@@ -1017,6 +1156,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 7:6
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1026,6 +1166,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 7:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1035,6 +1176,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 7:14
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1044,6 +1186,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 8:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1053,6 +1196,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 8:16
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1062,6 +1206,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 8:23
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1071,6 +1216,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: 2Co 12:18
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1080,6 +1226,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Titus
     target: Gal 2:3
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1089,6 +1236,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: mine
     target: 1Ti 1:1
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1098,6 +1246,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: mine
     target: 1Ti 1:2
+    reciprocal: yes
+    back: 1Ti 1:2
     position: 11
 END ITEM
 
@@ -1107,6 +1257,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: mine
     target: 2Ti 1:2
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1116,6 +1267,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: the common
     target: Rom 1:12
+    reciprocal: yes
+    back: Rom 1:12
     position: 13
 END ITEM
 
@@ -1125,6 +1278,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: the common
     target: 2Co 4:13
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1134,6 +1288,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: the common
     target: 2Pe 1:1
+    reciprocal: yes
+    back: 2Pe 1:1
     position: 15
 END ITEM
 
@@ -1143,6 +1299,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: the common
     target: Jud 1:3
+    reciprocal: yes
+    back: Jud 1:3
     position: 16
 END ITEM
 
@@ -1152,6 +1310,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Grace
     target: Rom 1:7
+    reciprocal: yes
+    back: Rom 1:7
     position: 17
 END ITEM
 
@@ -1161,6 +1321,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Grace
     target: Eph 1:2
+    reciprocal: yes
+    back: Eph 1:2
     position: 18
 END ITEM
 
@@ -1170,6 +1332,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Grace
     target: Col 1:2
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -1179,6 +1342,8 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Grace
     target: 1Ti 1:2
+    reciprocal: yes
+    back: 1Ti 1:2
     position: 20
 END ITEM
 
@@ -1188,6 +1353,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: Grace
     target: 2Ti 1:2
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -1197,6 +1363,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: Tit 1:3
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -1206,6 +1373,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: Luk 2:11
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -1215,6 +1383,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: Jhn 4:42
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -1224,6 +1393,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: 2Pe 1:11
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -1233,6 +1403,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: 2Pe 2:20
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -1242,6 +1413,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: 2Pe 3:2
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -1251,6 +1423,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: 2Pe 3:18
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -1260,6 +1433,7 @@ ITEM @tsk1830
     verse: Tit 1:4
     catchword: our
     target: 1Jn 5:14
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -1269,6 +1443,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: I left
     target: 1Ti 1:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1278,6 +1453,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: Crete
     target: Act 2:11
+    reciprocal: yes
+    back: Act 2:11
     position: 2
 END ITEM
 
@@ -1287,6 +1464,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: Crete
     target: Act 27:7
+    reciprocal: yes
+    back: Act 27:7
     position: 3
 END ITEM
 
@@ -1296,6 +1475,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: Crete
     target: Act 27:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1305,6 +1485,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: Crete
     target: Act 27:21
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1314,6 +1495,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: 1Ch 6:32
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1323,6 +1505,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: Ecc 12:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1332,6 +1515,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: Isa 44:7
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1341,6 +1525,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: 1Co 11:34
+    reciprocal: yes
+    back: 1Co 11:34
     position: 9
 END ITEM
 
@@ -1350,6 +1536,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: 1Co 14:40
+    reciprocal: yes
+    back: 1Co 14:40
     position: 10
 END ITEM
 
@@ -1359,6 +1547,7 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: set
     target: Col 2:5
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1368,6 +1557,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: and
     target: Act 14:23
+    reciprocal: yes
+    back: Act 14:23
     position: 12
 END ITEM
 
@@ -1377,6 +1568,8 @@ ITEM @tsk1830
     verse: Tit 1:5
     catchword: and
     target: 2Ti 2:2
+    reciprocal: yes
+    back: 2Ti 2:2
     position: 13
 END ITEM
 
@@ -1386,6 +1579,8 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: any
     target: 1Ti 3:2-7
+    reciprocal: yes
+    back: 1Ti 3:2
     position: 1
 END ITEM
 
@@ -1395,6 +1590,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: Lev 21:7
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1404,6 +1600,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: Lev 21:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1413,6 +1610,8 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: Ezk 44:22
+    reciprocal: yes
+    back: Ezk 44:22
     position: 4
 END ITEM
 
@@ -1422,6 +1621,8 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: Mal 2:15
+    reciprocal: yes
+    back: Mal 2:15
     position: 5
 END ITEM
 
@@ -1431,6 +1632,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: Luk 1:5
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1440,6 +1642,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: the husband
     target: 1Ti 3:12
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1449,6 +1652,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: Gen 18:19
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1458,6 +1662,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 2:11
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1467,6 +1672,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 2:22
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1476,6 +1682,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 2:29
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1485,6 +1692,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 2:30
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1494,6 +1702,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 3:12
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1503,6 +1712,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Sa 3:13
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1512,6 +1722,8 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Ti 3:4
+    reciprocal: yes
+    back: 1Ti 3:4
     position: 15
 END ITEM
 
@@ -1521,6 +1733,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: having
     target: 1Ti 3:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -1530,6 +1743,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: not
     target: Pro 28:7
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1539,6 +1753,7 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: or
     target: Tit 1:10
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -1548,6 +1763,8 @@ ITEM @tsk1830
     verse: Tit 1:6
     catchword: or
     target: 1Th 5:14
+    reciprocal: yes
+    back: 1Th 5:14
     position: 19
 END ITEM
 
@@ -1557,6 +1774,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: a bishop
     target: Tit 1:5
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1566,6 +1784,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: a bishop
     target: Php 1:1
+    reciprocal: yes
+    back: Php 1:1
     position: 2
 END ITEM
 
@@ -1575,6 +1795,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: a bishop
     target: 1Ti 3:1
+    reciprocal: yes
+    back: 1Ti 3:1
     position: 3
 END ITEM
 
@@ -1584,6 +1806,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: a bishop
     target: 1Ti 3:2-13
+    reciprocal: yes
+    back: 1Ti 3:2
     position: 4
 END ITEM
 
@@ -1593,6 +1817,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: as
     target: Mat 24:45
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1602,6 +1827,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: as
     target: Luk 12:42
+    reciprocal: yes
+    back: Luk 12:42
     position: 6
 END ITEM
 
@@ -1611,6 +1838,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: as
     target: 1Co 4:1
+    reciprocal: yes
+    back: 1Co 4:1
     position: 7
 END ITEM
 
@@ -1620,6 +1849,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: as
     target: 1Co 4:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1629,6 +1859,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: as
     target: 1Pe 4:10
+    reciprocal: yes
+    back: 1Pe 4:10
     position: 9
 END ITEM
 
@@ -1638,6 +1870,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not selfwilled
     target: Gen 49:6
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1647,6 +1880,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not selfwilled
     target: 2Pe 2:10
+    reciprocal: yes
+    back: 2Pe 2:10
     position: 11
 END ITEM
 
@@ -1656,6 +1891,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Pro 14:17
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1665,6 +1901,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Pro 15:18
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1674,6 +1911,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Pro 16:32
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1683,6 +1921,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Ecc 7:9
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -1692,6 +1931,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Jas 1:19
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -1701,6 +1941,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not soon
     target: Jas 1:20
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1710,6 +1951,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Tit 2:3
+    reciprocal: yes
+    back: Tit 2:3
     position: 18
 END ITEM
 
@@ -1719,6 +1962,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Lev 10:9
+    reciprocal: yes
+    back: Lev 10:9
     position: 19
 END ITEM
 
@@ -1728,6 +1973,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Pro 31:4
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -1737,6 +1983,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Pro 31:5
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -1746,6 +1993,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Isa 28:7
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -1755,6 +2003,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Isa 56:12
+    reciprocal: yes
+    back: Isa 56:12
     position: 23
 END ITEM
 
@@ -1764,6 +2014,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Ezk 44:21
+    reciprocal: yes
+    back: Ezk 44:21
     position: 24
 END ITEM
 
@@ -1773,6 +2025,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: Eph 5:18
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -1782,6 +2035,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to wine
     target: 1Ti 3:3
+    reciprocal: yes
+    back: 1Ti 3:3
     position: 26
 END ITEM
 
@@ -1791,6 +2046,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: no
     target: 2Ti 2:24
+    reciprocal: yes
+    back: 2Ti 2:24
     position: 27
 END ITEM
 
@@ -1800,6 +2057,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: no
     target: 2Ti 2:25
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -1809,6 +2067,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to filthy
     target: Isa 56:10
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -1818,6 +2077,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to filthy
     target: Isa 56:11
+    reciprocal: yes
+    back: Isa 56:11
     position: 30
 END ITEM
 
@@ -1827,6 +2088,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to filthy
     target: 1Ti 3:3
+    reciprocal: yes
+    back: 1Ti 3:3
     position: 31
 END ITEM
 
@@ -1836,6 +2099,7 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to filthy
     target: 1Ti 3:8
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -1845,6 +2109,8 @@ ITEM @tsk1830
     verse: Tit 1:7
     catchword: not given to filthy
     target: 1Pe 5:2
+    reciprocal: yes
+    back: 1Pe 5:2
     position: 33
 END ITEM
 
@@ -1854,6 +2120,8 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of hospitality
     target: 1Ti 3:2
+    reciprocal: yes
+    back: 1Ti 3:2
     position: 1
 END ITEM
 
@@ -1863,6 +2131,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: 1Sa 18:1
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1872,6 +2141,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: 1Ki 5:1
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1881,6 +2151,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: 1Ki 5:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1890,6 +2161,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: Psa 16:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1899,6 +2171,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: Amo 5:15
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1908,6 +2181,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: 1Jn 3:14
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1917,6 +2191,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: a lover of good
     target: 1Jn 5:1
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1926,6 +2201,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: Tit 2:7
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1935,6 +2211,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: 2Co 6:4-8
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1944,6 +2221,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: 1Th 2:10
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1953,6 +2231,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: 1Ti 4:12
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1962,6 +2241,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: 1Ti 6:11
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1971,6 +2251,7 @@ ITEM @tsk1830
     verse: Tit 1:8
     catchword: sober
     target: 2Ti 2:22
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1980,6 +2261,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Job 2:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1989,6 +2271,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Job 27:6
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1998,6 +2281,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Pro 23:23
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2007,6 +2291,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: 1Th 5:21
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2016,6 +2301,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: 2Th 2:15
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2025,6 +2311,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: 2Ti 1:13
+    reciprocal: yes
+    back: 2Ti 1:13
     position: 6
 END ITEM
 
@@ -2034,6 +2322,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Jud 1:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2043,6 +2332,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Rev 2:25
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2052,6 +2342,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Rev 3:3
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2061,6 +2352,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: Holding
     target: Rev 3:11
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2070,6 +2362,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: fast
     target: 1Ti 1:15
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2079,6 +2372,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: fast
     target: 1Ti 4:9
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2088,6 +2382,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: fast
     target: 1Ti 6:3
+    reciprocal: yes
+    back: 1Ti 6:3
     position: 13
 END ITEM
 
@@ -2097,6 +2393,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: fast
     target: 2Ti 2:2
+    reciprocal: yes
+    back: 2Ti 2:2
     position: 14
 END ITEM
 
@@ -2106,6 +2404,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: Tit 2:1
+    reciprocal: yes
+    back: Tit 2:1
     position: 15
 END ITEM
 
@@ -2115,6 +2415,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: Tit 2:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2124,6 +2425,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: Tit 2:8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2133,6 +2435,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: 1Ti 1:10
+    reciprocal: yes
+    back: 1Ti 1:10
     position: 18
 END ITEM
 
@@ -2142,6 +2446,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: 1Ti 6:3
+    reciprocal: yes
+    back: 1Ti 6:3
     position: 19
 END ITEM
 
@@ -2151,6 +2457,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: sound
     target: 2Ti 4:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -2160,6 +2467,8 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: to convince
     target: Tit 1:11
+    reciprocal: yes
+    back: Tit 1:11
     position: 21
 END ITEM
 
@@ -2169,6 +2478,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: to convince
     target: Act 18:28
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -2178,6 +2488,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: to convince
     target: 1Co 14:24
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -2187,6 +2498,7 @@ ITEM @tsk1830
     verse: Tit 1:9
     catchword: to convince
     target: 2Ti 2:25
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2196,6 +2508,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Act 20:29
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -2205,6 +2518,8 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Rom 16:17-18
+    reciprocal: yes
+    back: Rom 16:18
     position: 2
 END ITEM
 
@@ -2214,6 +2529,8 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Co 11:12-15
+    reciprocal: yes
+    back: 2Co 11:13
     position: 3
 END ITEM
 
@@ -2223,6 +2540,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Eph 4:14
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2232,6 +2550,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Th 2:10-12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2241,6 +2560,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 1Ti 1:4
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2250,6 +2570,8 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 1Ti 1:6
+    reciprocal: yes
+    back: 1Ti 1:6
     position: 7
 END ITEM
 
@@ -2259,6 +2581,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 1Ti 6:3-5
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2268,6 +2591,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Ti 3:13
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2277,6 +2601,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Ti 4:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2286,6 +2611,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Jas 1:26
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2295,6 +2621,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Pe 2:1
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2304,6 +2631,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 2Pe 2:2
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2313,6 +2641,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 1Jn 2:18
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2322,6 +2651,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: 1Jn 4:1
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2331,6 +2661,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Rev 2:6
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2340,6 +2671,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: there
     target: Rev 2:14
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2349,6 +2681,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Act 15:1
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -2358,6 +2691,8 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Act 15:24
+    reciprocal: yes
+    back: Act 15:24
     position: 19
 END ITEM
 
@@ -2367,6 +2702,8 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Gal 1:6-8
+    reciprocal: yes
+    back: Gal 1:7
     position: 20
 END ITEM
 
@@ -2376,6 +2713,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Gal 2:4
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -2385,6 +2723,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Gal 3:1
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -2394,6 +2733,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Gal 4:17-21
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -2403,6 +2743,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Gal 5:1-4
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2412,6 +2753,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Php 3:2
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -2421,6 +2763,7 @@ ITEM @tsk1830
     verse: Tit 1:10
     catchword: specially
     target: Php 3:3
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -2430,6 +2773,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Tit 1:9
+    reciprocal: yes
+    back: Tit 1:9
     position: 1
 END ITEM
 
@@ -2439,6 +2784,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Tit 3:10
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2448,6 +2794,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Psa 63:11
+    reciprocal: yes
+    back: Psa 63:11
     position: 3
 END ITEM
 
@@ -2457,6 +2805,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Psa 107:42
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2466,6 +2815,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Ezk 16:63
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2475,6 +2825,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Luk 20:40
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2484,6 +2835,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: Rom 3:19
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2493,6 +2845,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: mouths
     target: 2Co 11:10
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2502,6 +2855,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: subvert
     target: Mat 23:14
+    reciprocal: yes
+    back: Mat 23:14
     position: 9
 END ITEM
 
@@ -2511,6 +2866,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: subvert
     target: 2Ti 3:6
+    reciprocal: yes
+    back: 2Ti 3:6
     position: 10
 END ITEM
 
@@ -2520,6 +2877,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Tit 1:7
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2529,6 +2887,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Isa 56:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2538,6 +2897,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Isa 56:11
+    reciprocal: yes
+    back: Isa 56:11
     position: 13
 END ITEM
 
@@ -2547,6 +2908,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Jer 8:10
+    reciprocal: yes
+    back: Jer 8:10
     position: 14
 END ITEM
 
@@ -2556,6 +2919,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Ezk 13:19
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2565,6 +2929,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Mic 3:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2574,6 +2939,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Mic 3:11
+    reciprocal: yes
+    back: Mic 3:11
     position: 17
 END ITEM
 
@@ -2583,6 +2950,7 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: Jhn 10:12
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -2592,6 +2960,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: 1Ti 6:5
+    reciprocal: yes
+    back: 1Ti 6:5
     position: 19
 END ITEM
 
@@ -2601,6 +2971,8 @@ ITEM @tsk1830
     verse: Tit 1:11
     catchword: filthy
     target: 2Pe 2:1-3
+    reciprocal: yes
+    back: 2Pe 2:1
     position: 20
 END ITEM
 
@@ -2610,6 +2982,8 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: of
     target: Act 17:28
+    reciprocal: yes
+    back: Act 17:28
     position: 1
 END ITEM
 
@@ -2619,6 +2993,8 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: liars
     target: Rom 16:18
+    reciprocal: yes
+    back: Rom 16:18
     position: 2
 END ITEM
 
@@ -2628,6 +3004,7 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: liars
     target: 1Ti 4:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2637,6 +3014,7 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: liars
     target: 2Pe 2:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2646,6 +3024,7 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: liars
     target: 2Pe 2:15
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2655,6 +3034,7 @@ ITEM @tsk1830
     verse: Tit 1:12
     catchword: liars
     target: Jud 1:8-13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2664,6 +3044,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: rebuke
     target: Tit 2:15
+    reciprocal: yes
+    back: Tit 2:15
     position: 1
 END ITEM
 
@@ -2673,6 +3055,7 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: rebuke
     target: Pro 27:5
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2682,6 +3065,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: rebuke
     target: 2Co 13:10
+    reciprocal: yes
+    back: 2Co 13:10
     position: 3
 END ITEM
 
@@ -2691,6 +3076,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: rebuke
     target: 1Ti 5:20
+    reciprocal: yes
+    back: 1Ti 5:20
     position: 4
 END ITEM
 
@@ -2700,6 +3087,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: rebuke
     target: 2Ti 4:2
+    reciprocal: yes
+    back: 2Ti 4:2
     position: 5
 END ITEM
 
@@ -2709,6 +3098,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: Tit 2:2
+    reciprocal: yes
+    back: Tit 2:2
     position: 6
 END ITEM
 
@@ -2718,6 +3109,8 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: Lev 19:17
+    reciprocal: yes
+    back: Lev 19:17
     position: 7
 END ITEM
 
@@ -2727,6 +3120,7 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: Psa 119:80
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2736,6 +3130,7 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: Psa 141:5
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2745,6 +3140,7 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: 2Co 7:8-12
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2754,6 +3150,7 @@ ITEM @tsk1830
     verse: Tit 1:13
     catchword: that
     target: 1Ti 4:6
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2763,6 +3160,8 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: Jewish
     target: 1Ti 1:4-7
+    reciprocal: yes
+    back: 1Ti 1:4
     position: 1
 END ITEM
 
@@ -2772,6 +3171,8 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: Jewish
     target: 2Ti 4:4
+    reciprocal: yes
+    back: 2Ti 4:4
     position: 2
 END ITEM
 
@@ -2781,6 +3182,7 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: commandments
     target: Isa 29:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2790,6 +3192,8 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: commandments
     target: Mat 15:9
+    reciprocal: yes
+    back: Mat 15:9
     position: 4
 END ITEM
 
@@ -2799,6 +3203,7 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: commandments
     target: Mrk 7:7
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2808,6 +3213,8 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: commandments
     target: Col 2:22
+    reciprocal: yes
+    back: Col 2:22
     position: 6
 END ITEM
 
@@ -2817,6 +3224,7 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: turn
     target: Gal 4:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2826,6 +3234,8 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: turn
     target: 2Ti 4:4
+    reciprocal: yes
+    back: 2Ti 4:4
     position: 8
 END ITEM
 
@@ -2835,6 +3245,7 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: turn
     target: Heb 12:25
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2844,6 +3255,7 @@ ITEM @tsk1830
     verse: Tit 1:14
     catchword: turn
     target: 2Pe 2:22
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2853,6 +3265,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: Luk 11:39-41
+    reciprocal: yes
+    back: Luk 11:39
     position: 1
 END ITEM
 
@@ -2862,6 +3276,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: Act 10:15
+    reciprocal: yes
+    back: Act 10:15
     position: 2
 END ITEM
 
@@ -2871,6 +3287,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: Rom 14:14
+    reciprocal: yes
+    back: Rom 14:14
     position: 3
 END ITEM
 
@@ -2880,6 +3298,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: Rom 14:20
+    reciprocal: yes
+    back: Rom 14:20
     position: 4
 END ITEM
 
@@ -2889,6 +3309,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Co 6:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2898,6 +3319,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Co 6:13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2907,6 +3329,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Co 10:23
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2916,6 +3339,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Co 10:25
+    reciprocal: yes
+    back: 1Co 10:25
     position: 8
 END ITEM
 
@@ -2925,6 +3350,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Co 10:31
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2934,6 +3360,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Ti 4:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -2943,6 +3370,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: the pure
     target: 1Ti 4:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2952,6 +3380,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Pro 21:4
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2961,6 +3390,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Hag 2:13
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2970,6 +3400,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Zec 7:5
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2979,6 +3410,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Zec 7:6
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2988,6 +3420,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Mat 15:18
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2997,6 +3430,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Rom 14:20
+    reciprocal: yes
+    back: Rom 14:20
     position: 17
 END ITEM
 
@@ -3006,6 +3441,8 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: Rom 14:23
+    reciprocal: yes
+    back: Rom 14:23
     position: 18
 END ITEM
 
@@ -3015,6 +3452,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: but
     target: 1Co 11:27-29
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3024,6 +3462,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: their
     target: 1Co 8:7
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3033,6 +3472,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: their
     target: Heb 9:14
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -3042,6 +3482,7 @@ ITEM @tsk1830
     verse: Tit 1:15
     catchword: their
     target: Heb 10:22
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -3051,6 +3492,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Num 24:16
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3060,6 +3502,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Isa 29:13
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3069,6 +3512,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Isa 48:1
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3078,6 +3522,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Isa 58:2
+    reciprocal: yes
+    back: Isa 58:2
     position: 4
 END ITEM
 
@@ -3087,6 +3533,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Ezk 33:31
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3096,6 +3543,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Hos 8:2
+    reciprocal: yes
+    back: Hos 8:2
     position: 6
 END ITEM
 
@@ -3105,6 +3554,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Hos 8:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3114,6 +3564,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Rom 2:18-24
+    reciprocal: yes
+    back: Rom 2:20
     position: 8
 END ITEM
 
@@ -3123,6 +3575,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: 2Ti 3:5-8
+    reciprocal: yes
+    back: 2Ti 3:5
     position: 9
 END ITEM
 
@@ -3132,6 +3586,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: profess
     target: Jud 1:4
+    reciprocal: yes
+    back: Jud 1:4
     position: 10
 END ITEM
 
@@ -3141,6 +3597,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: being
     target: Job 15:16
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3150,6 +3607,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: being
     target: Rev 21:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3159,6 +3617,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: being
     target: Rev 21:27
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3168,6 +3627,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: and disobedient
     target: 1Sa 15:22
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3177,6 +3637,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: and disobedient
     target: 1Sa 15:24
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -3186,6 +3647,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: and disobedient
     target: Eph 5:6
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3195,6 +3657,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: and disobedient
     target: 1Ti 1:9
+    reciprocal: yes
+    back: 1Ti 1:9
     position: 17
 END ITEM
 
@@ -3204,6 +3668,7 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: unto
     target: Jer 6:30
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3213,6 +3678,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: unto
     target: Rom 1:28
+    reciprocal: yes
+    back: Rom 1:28
     position: 19
 END ITEM
 
@@ -3222,6 +3689,8 @@ ITEM @tsk1830
     verse: Tit 1:16
     catchword: unto
     target: 2Ti 3:8
+    reciprocal: yes
+    back: 2Ti 3:8
     position: 20
 END ITEM
 
@@ -3246,6 +3715,7 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: Tit 2:11-14
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3254,6 +3724,8 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: Tit 1:9
+    reciprocal: yes
+    back: Tit 1:9
     position: 2
 END ITEM
 
@@ -3262,6 +3734,7 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: Tit 3:8
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3270,6 +3743,8 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: 1Ti 1:10
+    reciprocal: yes
+    back: 1Ti 1:10
     position: 4
 END ITEM
 
@@ -3278,6 +3753,8 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: 1Ti 6:3
+    reciprocal: yes
+    back: 1Ti 6:3
     position: 5
 END ITEM
 
@@ -3286,6 +3763,8 @@ ITEM @tsk1830
     book: Tit
     verse: Tit 2:1
     target: 2Ti 1:13
+    reciprocal: yes
+    back: 2Ti 1:13
     position: 6
 END ITEM
 
@@ -3295,6 +3774,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: the
     target: Lev 19:32
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3304,6 +3784,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: the
     target: Job 12:12
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3313,6 +3794,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: the
     target: Psa 92:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3322,6 +3804,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: the
     target: Pro 16:31
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3331,6 +3814,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: the
     target: Isa 65:20
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3340,6 +3824,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Co 15:34
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3349,6 +3834,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Th 5:6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3358,6 +3844,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Th 5:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3367,6 +3854,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Ti 3:2
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3376,6 +3864,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Ti 3:11
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3385,6 +3874,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Pe 1:13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3394,6 +3884,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Pe 4:7
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3403,6 +3894,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: or, vigilant
     target: 1Pe 5:8
+    reciprocal: yes
+    back: 1Pe 5:8
     position: 13
 END ITEM
 
@@ -3412,6 +3905,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: grave
     target: Tit 2:7
+    reciprocal: yes
+    back: Tit 2:7
     position: 14
 END ITEM
 
@@ -3421,6 +3916,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: grave
     target: 1Ti 3:4
+    reciprocal: yes
+    back: 1Ti 3:4
     position: 15
 END ITEM
 
@@ -3430,6 +3927,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: grave
     target: 1Ti 3:8
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3439,6 +3937,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: grave
     target: 1Ti 3:11
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3448,6 +3947,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: grave
     target: Php 4:8
+    reciprocal: yes
+    back: Php 4:8
     position: 18
 END ITEM
 
@@ -3457,6 +3958,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Tit 1:8
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3466,6 +3968,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Act 24:25
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3475,6 +3978,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: 1Co 9:25
+    reciprocal: yes
+    back: 1Co 9:25
     position: 21
 END ITEM
 
@@ -3484,6 +3989,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Gal 5:23
+    reciprocal: yes
+    back: Gal 5:23
     position: 22
 END ITEM
 
@@ -3493,6 +4000,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: 2Pe 1:6
+    reciprocal: yes
+    back: 2Pe 1:6
     position: 23
 END ITEM
 
@@ -3502,6 +4011,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Mrk 5:15
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -3511,6 +4021,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Luk 8:35
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -3520,6 +4031,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: Rom 12:3
+    reciprocal: yes
+    back: Rom 12:3
     position: 26
 END ITEM
 
@@ -3529,6 +4042,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: 2Co 5:13
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -3538,6 +4052,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: temperate
     target: 1Pe 4:7
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -3547,6 +4062,8 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: sound
     target: Tit 1:13
+    reciprocal: yes
+    back: Tit 1:13
     position: 29
 END ITEM
 
@@ -3556,6 +4073,7 @@ ITEM @tsk1830
     verse: Tit 2:2
     catchword: in patience
     target: 1Ti 1:5
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -3565,6 +4083,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: Rom 16:2
+    reciprocal: yes
+    back: Rom 16:2
     position: 1
 END ITEM
 
@@ -3574,6 +4094,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: Eph 5:3
+    reciprocal: yes
+    back: Eph 5:3
     position: 2
 END ITEM
 
@@ -3583,6 +4105,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: 1Ti 2:9
+    reciprocal: yes
+    back: 1Ti 2:9
     position: 3
 END ITEM
 
@@ -3592,6 +4116,7 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: 1Ti 2:10
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3601,6 +4126,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: 1Ti 3:11
+    reciprocal: yes
+    back: 1Ti 3:11
     position: 5
 END ITEM
 
@@ -3610,6 +4137,7 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: 1Ti 5:5-10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3619,6 +4147,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: as
     target: 1Pe 3:3-5
+    reciprocal: yes
+    back: 1Pe 3:3
     position: 7
 END ITEM
 
@@ -3628,6 +4158,7 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: or, makebates
     target: 1Ti 3:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3637,6 +4168,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: or, makebates
     target: 1Ti 3:11
+    reciprocal: yes
+    back: 1Ti 3:11
     position: 9
 END ITEM
 
@@ -3646,6 +4179,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: not given
     target: Tit 1:7
+    reciprocal: yes
+    back: Tit 1:7
     position: 10
 END ITEM
 
@@ -3655,6 +4190,7 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: teachers
     target: Tit 2:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3664,6 +4200,8 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: teachers
     target: Heb 5:12
+    reciprocal: yes
+    back: Heb 5:12
     position: 12
 END ITEM
 
@@ -3673,6 +4211,7 @@ ITEM @tsk1830
     verse: Tit 2:3
     catchword: teachers
     target: Rev 2:20
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3682,6 +4221,7 @@ ITEM @tsk1830
     verse: Tit 2:4
     catchword: the
     target: 1Ti 5:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3691,6 +4231,7 @@ ITEM @tsk1830
     verse: Tit 2:4
     catchword: the
     target: 1Ti 5:11
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3700,6 +4241,7 @@ ITEM @tsk1830
     verse: Tit 2:4
     catchword: the
     target: 1Ti 5:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3709,6 +4251,7 @@ ITEM @tsk1830
     verse: Tit 2:4
     catchword: or, wise
     target: Tit 2:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3718,6 +4261,7 @@ ITEM @tsk1830
     verse: Tit 2:4
     catchword: to love their husbands
     target: 1Ti 5:14
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3727,6 +4271,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: discreet
     target: Tit 2:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3736,6 +4281,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: Gen 16:8
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3745,6 +4291,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: Gen 16:9
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3754,6 +4301,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: Gen 18:9
+    reciprocal: yes
+    back: Gen 18:9
     position: 4
 END ITEM
 
@@ -3763,6 +4312,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: Pro 7:11
+    reciprocal: yes
+    back: Pro 7:11
     position: 5
 END ITEM
 
@@ -3772,6 +4323,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: Pro 31:10-31
+    reciprocal: yes
+    back: Pro 31:13
     position: 6
 END ITEM
 
@@ -3781,6 +4334,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: keepers
     target: 1Ti 5:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3790,6 +4344,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: good
     target: Act 9:36
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3799,6 +4354,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: good
     target: Act 9:39
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3808,6 +4364,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: good
     target: 1Ti 5:10
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3817,6 +4374,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: Gen 3:16
+    reciprocal: yes
+    back: Gen 3:16
     position: 11
 END ITEM
 
@@ -3826,6 +4385,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: 1Co 11:3
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3835,6 +4395,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: 1Co 14:34
+    reciprocal: yes
+    back: 1Co 14:34
     position: 13
 END ITEM
 
@@ -3844,6 +4406,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: Eph 5:22-24
+    reciprocal: yes
+    back: Eph 5:22
     position: 14
 END ITEM
 
@@ -3853,6 +4417,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: Eph 5:33
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -3862,6 +4427,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: Col 3:18
+    reciprocal: yes
+    back: Col 3:18
     position: 16
 END ITEM
 
@@ -3871,6 +4438,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: 1Ti 2:11
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3880,6 +4448,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: 1Ti 2:12
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3889,6 +4458,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: obedient
     target: 1Pe 3:1-5
+    reciprocal: yes
+    back: 1Pe 3:1
     position: 19
 END ITEM
 
@@ -3898,6 +4469,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: that
     target: 2Sa 12:14
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3907,6 +4479,7 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: that
     target: Psa 74:10
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -3916,6 +4489,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: that
     target: Rom 2:24
+    reciprocal: yes
+    back: Rom 2:24
     position: 22
 END ITEM
 
@@ -3925,6 +4500,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: that
     target: 1Ti 5:14
+    reciprocal: yes
+    back: 1Ti 5:14
     position: 23
 END ITEM
 
@@ -3934,6 +4511,8 @@ ITEM @tsk1830
     verse: Tit 2:5
     catchword: that
     target: 1Ti 6:1
+    reciprocal: yes
+    back: 1Ti 6:1
     position: 24
 END ITEM
 
@@ -3943,6 +4522,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: Job 29:8
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3952,6 +4532,8 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: Psa 148:12
+    reciprocal: yes
+    back: Psa 148:12
     position: 2
 END ITEM
 
@@ -3961,6 +4543,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: Ecc 11:9
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3970,6 +4553,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: Ecc 12:1
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3979,6 +4563,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: Jol 2:28
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3988,6 +4573,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: 1Pe 5:5
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3997,6 +4583,8 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: Young
     target: 1Jn 2:13
+    reciprocal: yes
+    back: 1Jn 2:13
     position: 7
 END ITEM
 
@@ -4006,6 +4594,7 @@ ITEM @tsk1830
     verse: Tit 2:6
     catchword: or, discreet
     target: Tit 2:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4015,6 +4604,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: all
     target: Act 20:33-35
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4024,6 +4614,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: all
     target: 2Th 3:9
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4033,6 +4624,8 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: all
     target: 1Ti 4:12
+    reciprocal: yes
+    back: 1Ti 4:12
     position: 3
 END ITEM
 
@@ -4042,6 +4635,8 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: all
     target: 1Pe 5:3
+    reciprocal: yes
+    back: 1Pe 5:3
     position: 4
 END ITEM
 
@@ -4051,6 +4646,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: uncorruptness
     target: 2Co 2:17
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4060,6 +4656,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: uncorruptness
     target: 2Co 4:2
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4069,6 +4666,8 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: gravity
     target: Tit 2:2
+    reciprocal: yes
+    back: Tit 2:2
     position: 7
 END ITEM
 
@@ -4078,6 +4677,8 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: sincerity
     target: 2Co 1:12
+    reciprocal: yes
+    back: 2Co 1:12
     position: 8
 END ITEM
 
@@ -4087,6 +4688,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: sincerity
     target: 2Co 8:8
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4096,6 +4698,8 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: sincerity
     target: Eph 6:24
+    reciprocal: yes
+    back: Eph 6:24
     position: 10
 END ITEM
 
@@ -4105,6 +4709,7 @@ ITEM @tsk1830
     verse: Tit 2:7
     catchword: sincerity
     target: Php 1:10
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4114,6 +4719,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: Sound
     target: Mrk 12:17
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4123,6 +4729,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: Sound
     target: Mrk 12:28
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4132,6 +4739,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: Sound
     target: Mrk 12:32
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4141,6 +4749,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: Sound
     target: Mrk 12:34
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4150,6 +4759,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: Sound
     target: 1Ti 6:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4159,6 +4769,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: that he
     target: Neh 5:9
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4168,6 +4779,8 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: that he
     target: 1Ti 5:14
+    reciprocal: yes
+    back: 1Ti 5:14
     position: 7
 END ITEM
 
@@ -4177,6 +4790,8 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: that he
     target: 1Pe 2:12
+    reciprocal: yes
+    back: 1Pe 2:12
     position: 8
 END ITEM
 
@@ -4186,6 +4801,8 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: that he
     target: 1Pe 2:15
+    reciprocal: yes
+    back: 1Pe 2:15
     position: 9
 END ITEM
 
@@ -4195,6 +4812,8 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: that he
     target: 1Pe 3:16
+    reciprocal: yes
+    back: 1Pe 3:16
     position: 10
 END ITEM
 
@@ -4204,6 +4823,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: may
     target: Isa 66:5
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4213,6 +4833,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: may
     target: Luk 13:17
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4222,6 +4843,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: may
     target: 2Th 3:14
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4231,6 +4853,7 @@ ITEM @tsk1830
     verse: Tit 2:8
     catchword: having
     target: Php 2:14-16
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4240,6 +4863,8 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: servants
     target: Eph 6:5-8
+    reciprocal: yes
+    back: Eph 6:5
     position: 1
 END ITEM
 
@@ -4249,6 +4874,8 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: servants
     target: Col 3:22-25
+    reciprocal: yes
+    back: Col 3:22
     position: 2
 END ITEM
 
@@ -4258,6 +4885,8 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: servants
     target: 1Ti 6:1
+    reciprocal: yes
+    back: 1Ti 6:1
     position: 3
 END ITEM
 
@@ -4267,6 +4896,7 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: servants
     target: 1Ti 6:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4276,6 +4906,8 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: servants
     target: 1Pe 2:18-25
+    reciprocal: yes
+    back: 1Pe 2:18
     position: 5
 END ITEM
 
@@ -4285,6 +4917,8 @@ ITEM @tsk1830
     verse: Tit 2:9
     catchword: to please
     target: Eph 5:24
+    reciprocal: yes
+    back: Eph 5:24
     position: 6
 END ITEM
 
@@ -4294,6 +4928,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: purloining
     target: 2Ki 5:20-24
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4303,6 +4938,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: purloining
     target: Luk 16:6-8
+    reciprocal: yes
+    back: Luk 16:6
     position: 2
 END ITEM
 
@@ -4312,6 +4949,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: purloining
     target: Jhn 12:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4321,6 +4959,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: purloining
     target: Act 5:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4330,6 +4969,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: purloining
     target: Act 5:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4339,6 +4979,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Gen 31:37
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4348,6 +4989,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Gen 31:38
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4357,6 +4999,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Gen 39:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4366,6 +5009,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Gen 39:9
+    reciprocal: yes
+    back: Gen 39:9
     position: 9
 END ITEM
 
@@ -4375,6 +5020,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: 1Sa 22:14
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4384,6 +5030,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: 1Sa 26:23
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4393,6 +5040,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Psa 101:6
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4402,6 +5050,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Mat 24:45
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4411,6 +5060,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: Luk 16:10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4420,6 +5070,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: shewing
     target: 1Co 4:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4429,6 +5080,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Mat 5:16
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4438,6 +5090,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Eph 4:1
+    reciprocal: yes
+    back: Eph 4:1
     position: 17
 END ITEM
 
@@ -4447,6 +5101,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Php 1:27
+    reciprocal: yes
+    back: Php 1:27
     position: 18
 END ITEM
 
@@ -4456,6 +5112,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Php 2:15
+    reciprocal: yes
+    back: Php 2:15
     position: 19
 END ITEM
 
@@ -4465,6 +5123,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Php 2:16
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -4474,6 +5133,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: Php 4:8
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4483,6 +5143,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: 1Pe 2:12
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -4492,6 +5153,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: adorn
     target: 1Pe 3:16
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -4501,6 +5163,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: the doctrine
     target: 1Ti 5:17
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -4510,6 +5173,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: the doctrine
     target: 1Ti 6:1
+    reciprocal: yes
+    back: 1Ti 6:1
     position: 25
 END ITEM
 
@@ -4519,6 +5184,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: the doctrine
     target: 1Ti 6:3
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -4528,6 +5194,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: the doctrine
     target: 2Jn 1:9
+    reciprocal: yes
+    back: 2Jn 1:9
     position: 27
 END ITEM
 
@@ -4537,6 +5205,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: God
     target: Tit 1:3
+    reciprocal: yes
+    back: Tit 1:3
     position: 28
 END ITEM
 
@@ -4546,6 +5216,8 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: God
     target: 1Ti 1:1
+    reciprocal: yes
+    back: 1Ti 1:1
     position: 29
 END ITEM
 
@@ -4555,6 +5227,7 @@ ITEM @tsk1830
     verse: Tit 2:10
     catchword: God
     target: Isa 12:2
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -4564,6 +5237,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Tit 3:4
+    reciprocal: yes
+    back: Tit 3:4
     position: 1
 END ITEM
 
@@ -4573,6 +5248,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Tit 3:5
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4582,6 +5258,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Psa 84:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4591,6 +5268,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Zec 4:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4600,6 +5278,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Zec 12:10
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4609,6 +5288,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Jhn 1:14
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4618,6 +5298,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Jhn 1:16
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4627,6 +5308,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Jhn 1:17
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4636,6 +5318,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Act 11:23
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4645,6 +5328,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Act 13:43
+    reciprocal: yes
+    back: Act 13:43
     position: 10
 END ITEM
 
@@ -4654,6 +5339,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Act 20:24
+    reciprocal: yes
+    back: Act 20:24
     position: 11
 END ITEM
 
@@ -4663,6 +5350,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 4:4
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4672,6 +5360,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 4:5
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4681,6 +5370,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 5:2
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4690,6 +5380,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 5:15
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4699,6 +5390,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 5:20
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4708,6 +5400,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 5:21
+    reciprocal: yes
+    back: Rom 5:21
     position: 17
 END ITEM
 
@@ -4717,6 +5411,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 11:5
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4726,6 +5421,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Rom 11:6
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -4735,6 +5431,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: 2Co 6:1
+    reciprocal: yes
+    back: 2Co 6:1
     position: 20
 END ITEM
 
@@ -4744,6 +5442,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Gal 2:21
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4753,6 +5452,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Eph 1:6
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -4762,6 +5462,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Eph 1:7
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -4771,6 +5472,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Eph 2:5
+    reciprocal: yes
+    back: Eph 2:5
     position: 24
 END ITEM
 
@@ -4780,6 +5483,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Eph 2:8
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -4789,6 +5493,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: 2Th 2:16
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -4798,6 +5503,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: 1Ti 1:14
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -4807,6 +5513,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Heb 2:9
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -4816,6 +5523,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: Heb 12:15
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -4825,6 +5533,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: 1Pe 1:10-12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -4834,6 +5543,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: the grace
     target: 1Pe 5:5-12
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -4843,6 +5553,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Psa 96:1-3
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -4852,6 +5563,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Psa 96:10
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -4861,6 +5573,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Psa 98:1-3
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -4870,6 +5583,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Psa 117:1
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -4879,6 +5593,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Psa 117:2
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -4888,6 +5603,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 2:2
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -4897,6 +5613,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 2:3
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -4906,6 +5623,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 45:22
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -4915,6 +5633,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 49:6
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -4924,6 +5643,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 52:10
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -4933,6 +5653,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Isa 60:1-3
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -4942,6 +5663,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Mat 28:19
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -4951,6 +5673,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Mrk 16:15
+    reciprocal: no
     position: 44
 END ITEM
 
@@ -4960,6 +5683,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Luk 3:6
+    reciprocal: no
     position: 45
 END ITEM
 
@@ -4969,6 +5693,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Luk 24:47
+    reciprocal: no
     position: 46
 END ITEM
 
@@ -4978,6 +5703,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Act 13:47
+    reciprocal: no
     position: 47
 END ITEM
 
@@ -4987,6 +5713,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Jhn 1:9
+    reciprocal: no
     position: 48
 END ITEM
 
@@ -4996,6 +5723,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Rom 10:18
+    reciprocal: no
     position: 49
 END ITEM
 
@@ -5005,6 +5733,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Rom 15:9-19
+    reciprocal: no
     position: 50
 END ITEM
 
@@ -5014,6 +5743,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Eph 3:6-8
+    reciprocal: no
     position: 51
 END ITEM
 
@@ -5023,6 +5753,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Col 1:6
+    reciprocal: yes
+    back: Col 1:6
     position: 52
 END ITEM
 
@@ -5032,6 +5764,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: Col 1:23
+    reciprocal: no
     position: 53
 END ITEM
 
@@ -5041,6 +5774,8 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: 1Ti 2:4
+    reciprocal: yes
+    back: 1Ti 2:4
     position: 54
 END ITEM
 
@@ -5050,6 +5785,7 @@ ITEM @tsk1830
     verse: Tit 2:11
     catchword: hath
     target: 2Ti 4:17
+    reciprocal: no
     position: 55
 END ITEM
 
@@ -5059,6 +5795,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: Teaching
     target: Mat 28:20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5068,6 +5805,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: Teaching
     target: Jhn 6:25
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5077,6 +5815,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: Teaching
     target: 1Th 4:9
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -5086,6 +5825,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: Teaching
     target: Heb 8:11
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5095,6 +5835,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: Teaching
     target: 1Jn 2:27
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -5104,6 +5845,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Isa 55:6
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5113,6 +5855,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Isa 55:7
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5122,6 +5865,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Ezk 18:30
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5131,6 +5875,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Ezk 18:31
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5140,6 +5885,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Ezk 33:14
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5149,6 +5895,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Ezk 33:15
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5158,6 +5905,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Mat 3:8-10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5167,6 +5915,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Mat 16:24
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5176,6 +5925,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Luk 1:75
+    reciprocal: yes
+    back: Luk 1:75
     position: 14
 END ITEM
 
@@ -5185,6 +5936,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 6:4-6
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5194,6 +5946,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 6:12
+    reciprocal: yes
+    back: Rom 6:12
     position: 16
 END ITEM
 
@@ -5203,6 +5957,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 6:19
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5212,6 +5967,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 8:13
+    reciprocal: yes
+    back: Rom 8:13
     position: 18
 END ITEM
 
@@ -5221,6 +5978,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 13:12
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -5230,6 +5988,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Rom 13:13
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5239,6 +5998,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Co 6:9-11
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5248,6 +6008,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 2Co 7:1
+    reciprocal: yes
+    back: 2Co 7:1
     position: 22
 END ITEM
 
@@ -5257,6 +6019,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Gal 5:24
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -5266,6 +6029,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Eph 1:4
+    reciprocal: yes
+    back: Eph 1:4
     position: 24
 END ITEM
 
@@ -5275,6 +6040,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Eph 4:22-25
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -5284,6 +6050,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Col 1:22
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -5293,6 +6060,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Col 3:5-9
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -5302,6 +6070,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Th 4:7
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -5311,6 +6080,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Jas 4:8-10
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -5320,6 +6090,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Pe 2:11
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -5329,6 +6100,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Pe 2:12
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -5338,6 +6110,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Pe 4:2-5
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -5347,6 +6120,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 2Pe 1:4
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -5356,6 +6130,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 2Pe 2:20-22
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -5365,6 +6140,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: 1Jn 2:15-17
+    reciprocal: yes
+    back: 1Jn 2:16
     position: 35
 END ITEM
 
@@ -5374,6 +6151,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: denying
     target: Jud 1:18
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -5383,6 +6161,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Psa 105:45
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -5392,6 +6171,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Ezk 36:27
+    reciprocal: yes
+    back: Ezk 36:27
     position: 38
 END ITEM
 
@@ -5401,6 +6182,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Mat 5:19
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -5410,6 +6192,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Mat 5:20
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -5419,6 +6202,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Luk 1:6
+    reciprocal: yes
+    back: Luk 1:6
     position: 41
 END ITEM
 
@@ -5428,6 +6213,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Luk 1:75
+    reciprocal: yes
+    back: Luk 1:75
     position: 42
 END ITEM
 
@@ -5437,6 +6224,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Luk 3:9-13
+    reciprocal: yes
+    back: Luk 3:13
     position: 43
 END ITEM
 
@@ -5446,6 +6235,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Act 24:16
+    reciprocal: yes
+    back: Act 24:16
     position: 44
 END ITEM
 
@@ -5455,6 +6246,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Act 24:25
+    reciprocal: yes
+    back: Act 24:25
     position: 45
 END ITEM
 
@@ -5464,6 +6257,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Rom 6:19
+    reciprocal: no
     position: 46
 END ITEM
 
@@ -5473,6 +6267,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: 1Ti 4:12
+    reciprocal: no
     position: 47
 END ITEM
 
@@ -5482,6 +6277,8 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: 1Pe 1:14-18
+    reciprocal: yes
+    back: 1Pe 1:15
     position: 48
 END ITEM
 
@@ -5491,6 +6288,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: 2Pe 1:5-8
+    reciprocal: no
     position: 49
 END ITEM
 
@@ -5500,6 +6298,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: 2Pe 3:11
+    reciprocal: no
     position: 50
 END ITEM
 
@@ -5509,6 +6308,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: 1Jn 2:6
+    reciprocal: no
     position: 51
 END ITEM
 
@@ -5518,6 +6318,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: live
     target: Rev 14:12
+    reciprocal: no
     position: 52
 END ITEM
 
@@ -5527,6 +6328,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: soberly
     target: Tit 2:4
+    reciprocal: no
     position: 53
 END ITEM
 
@@ -5536,6 +6338,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: godly
     target: Psa 4:3
+    reciprocal: no
     position: 54
 END ITEM
 
@@ -5545,6 +6348,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: godly
     target: 2Co 1:12
+    reciprocal: no
     position: 55
 END ITEM
 
@@ -5554,6 +6358,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: godly
     target: 2Pe 2:9
+    reciprocal: no
     position: 56
 END ITEM
 
@@ -5563,6 +6368,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Jhn 14:30
+    reciprocal: no
     position: 57
 END ITEM
 
@@ -5572,6 +6378,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Jhn 17:14
+    reciprocal: no
     position: 58
 END ITEM
 
@@ -5581,6 +6388,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Jhn 17:15
+    reciprocal: no
     position: 59
 END ITEM
 
@@ -5590,6 +6398,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Rom 12:2
+    reciprocal: no
     position: 60
 END ITEM
 
@@ -5599,6 +6408,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Gal 1:4
+    reciprocal: no
     position: 61
 END ITEM
 
@@ -5608,6 +6418,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: Eph 2:2
+    reciprocal: no
     position: 62
 END ITEM
 
@@ -5617,6 +6428,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: 2Ti 4:10
+    reciprocal: no
     position: 63
 END ITEM
 
@@ -5626,6 +6438,7 @@ ITEM @tsk1830
     verse: Tit 2:12
     catchword: this
     target: 1Jn 5:19
+    reciprocal: no
     position: 64
 END ITEM
 
@@ -5635,6 +6448,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: Looking
     target: 1Co 1:7
+    reciprocal: yes
+    back: 1Co 1:7
     position: 1
 END ITEM
 
@@ -5644,6 +6459,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: Looking
     target: Php 3:20
+    reciprocal: yes
+    back: Php 3:20
     position: 2
 END ITEM
 
@@ -5653,6 +6470,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: Looking
     target: Php 3:21
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -5662,6 +6480,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: Looking
     target: 2Ti 4:8
+    reciprocal: yes
+    back: 2Ti 4:8
     position: 4
 END ITEM
 
@@ -5671,6 +6491,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: Looking
     target: 2Pe 3:12-14
+    reciprocal: yes
+    back: 2Pe 3:12
     position: 5
 END ITEM
 
@@ -5680,6 +6502,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Tit 1:2
+    reciprocal: yes
+    back: Tit 1:2
     position: 6
 END ITEM
 
@@ -5689,6 +6513,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Tit 3:7
+    reciprocal: yes
+    back: Tit 3:7
     position: 7
 END ITEM
 
@@ -5698,6 +6524,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Act 24:15
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5707,6 +6534,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Rom 5:5
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5716,6 +6544,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Rom 8:24
+    reciprocal: yes
+    back: Rom 8:24
     position: 10
 END ITEM
 
@@ -5725,6 +6555,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Rom 8:25
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5734,6 +6565,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Rom 15:13
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5743,6 +6575,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Col 1:5
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5752,6 +6585,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Col 1:23
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5761,6 +6595,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Col 1:27
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5770,6 +6605,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: 2Th 2:16
+    reciprocal: yes
+    back: 2Th 2:16
     position: 16
 END ITEM
 
@@ -5779,6 +6616,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Heb 6:18
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5788,6 +6626,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: Heb 6:19
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5797,6 +6636,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: 1Pe 1:3
+    reciprocal: yes
+    back: 1Pe 1:3
     position: 19
 END ITEM
 
@@ -5806,6 +6647,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: blessed
     target: 1Jn 3:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5815,6 +6657,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Job 19:25-27
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5824,6 +6667,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Isa 25:9
+    reciprocal: yes
+    back: Isa 25:9
     position: 22
 END ITEM
 
@@ -5833,6 +6678,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Mat 16:27
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -5842,6 +6688,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Mat 25:31
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -5851,6 +6698,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Mat 26:64
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -5860,6 +6708,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Mrk 8:38
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -5869,6 +6718,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Mrk 14:62
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -5878,6 +6728,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 1Ti 6:13
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -5887,6 +6738,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 1Ti 6:14
+    reciprocal: yes
+    back: 1Ti 6:14
     position: 29
 END ITEM
 
@@ -5896,6 +6749,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Heb 9:28
+    reciprocal: yes
+    back: Heb 9:28
     position: 30
 END ITEM
 
@@ -5905,6 +6760,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 2Co 4:4
+    reciprocal: yes
+    back: 2Co 4:4
     position: 31
 END ITEM
 
@@ -5914,6 +6771,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 2Co 4:6
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -5923,6 +6781,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Col 3:4
+    reciprocal: yes
+    back: Col 3:4
     position: 33
 END ITEM
 
@@ -5932,6 +6792,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 2Ti 4:1
+    reciprocal: yes
+    back: 2Ti 4:1
     position: 34
 END ITEM
 
@@ -5941,6 +6803,8 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 2Ti 4:8
+    reciprocal: yes
+    back: 2Ti 4:8
     position: 35
 END ITEM
 
@@ -5950,6 +6814,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 1Pe 1:7
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -5959,6 +6824,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: 1Jn 3:2
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -5968,6 +6834,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: the glorious
     target: Rev 1:7
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -5977,6 +6844,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: our
     target: Tit 3:4
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -5986,6 +6854,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: our
     target: Tit 3:6
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -5995,6 +6864,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: our
     target: 2Pe 3:18
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -6004,6 +6874,7 @@ ITEM @tsk1830
     verse: Tit 2:13
     catchword: our
     target: 1Jn 4:14
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -6013,6 +6884,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Mat 20:28
+    reciprocal: yes
+    back: Mat 20:28
     position: 1
 END ITEM
 
@@ -6022,6 +6895,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Jhn 6:51
+    reciprocal: yes
+    back: Jhn 6:51
     position: 2
 END ITEM
 
@@ -6031,6 +6906,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Jhn 10:15
+    reciprocal: yes
+    back: Jhn 10:15
     position: 3
 END ITEM
 
@@ -6040,6 +6917,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Gal 1:4
+    reciprocal: yes
+    back: Gal 1:4
     position: 4
 END ITEM
 
@@ -6049,6 +6928,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Gal 2:20
+    reciprocal: yes
+    back: Gal 2:20
     position: 5
 END ITEM
 
@@ -6058,6 +6939,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Gal 3:13
+    reciprocal: yes
+    back: Gal 3:13
     position: 6
 END ITEM
 
@@ -6067,6 +6950,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Eph 5:2
+    reciprocal: yes
+    back: Eph 5:2
     position: 7
 END ITEM
 
@@ -6076,6 +6961,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Eph 5:23-27
+    reciprocal: yes
+    back: Eph 5:26
     position: 8
 END ITEM
 
@@ -6085,6 +6972,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: 1Ti 1:15
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6094,6 +6982,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: 1Ti 2:6
+    reciprocal: yes
+    back: 1Ti 2:6
     position: 10
 END ITEM
 
@@ -6103,6 +6993,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Heb 9:14
+    reciprocal: yes
+    back: Heb 9:14
     position: 11
 END ITEM
 
@@ -6112,6 +7004,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: 1Pe 3:18
+    reciprocal: yes
+    back: 1Pe 3:18
     position: 12
 END ITEM
 
@@ -6121,6 +7015,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Rev 1:5
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6130,6 +7025,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: gave
     target: Rev 5:9
+    reciprocal: yes
+    back: Rev 5:9
     position: 14
 END ITEM
 
@@ -6139,6 +7036,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Gen 48:16
+    reciprocal: yes
+    back: Gen 48:16
     position: 15
 END ITEM
 
@@ -6148,6 +7047,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Psa 130:8
+    reciprocal: yes
+    back: Psa 130:8
     position: 16
 END ITEM
 
@@ -6157,6 +7058,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Ezk 36:25
+    reciprocal: yes
+    back: Ezk 36:25
     position: 17
 END ITEM
 
@@ -6166,6 +7069,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Mat 1:21
+    reciprocal: yes
+    back: Mat 1:21
     position: 18
 END ITEM
 
@@ -6175,6 +7080,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Rom 11:26
+    reciprocal: yes
+    back: Rom 11:26
     position: 19
 END ITEM
 
@@ -6184,6 +7091,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: that
     target: Rom 11:27
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6193,6 +7101,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: Mal 3:3
+    reciprocal: yes
+    back: Mal 3:3
     position: 21
 END ITEM
 
@@ -6202,6 +7112,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: Mat 3:12
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6211,6 +7122,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: Act 15:9
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -6220,6 +7132,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: Heb 9:14
+    reciprocal: yes
+    back: Heb 9:14
     position: 24
 END ITEM
 
@@ -6229,6 +7143,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: Jas 4:8
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -6238,6 +7153,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: 1Pe 1:22
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -6247,6 +7163,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: purify
     target: 1Jn 3:2
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -6256,6 +7173,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: unto
     target: Act 15:14
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -6265,6 +7183,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: unto
     target: Rom 14:7
+    reciprocal: yes
+    back: Rom 14:7
     position: 29
 END ITEM
 
@@ -6274,6 +7194,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: unto
     target: Rom 14:8
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -6283,6 +7204,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: unto
     target: 2Co 5:14
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -6292,6 +7214,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: unto
     target: 2Co 5:15
+    reciprocal: yes
+    back: 2Co 5:15
     position: 32
 END ITEM
 
@@ -6301,6 +7225,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Exo 15:16
+    reciprocal: yes
+    back: Exo 15:16
     position: 33
 END ITEM
 
@@ -6310,6 +7236,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Exo 19:5
+    reciprocal: yes
+    back: Exo 19:5
     position: 34
 END ITEM
 
@@ -6319,6 +7247,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Exo 19:6
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -6328,6 +7257,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Deu 7:6
+    reciprocal: yes
+    back: Deu 7:6
     position: 36
 END ITEM
 
@@ -6337,6 +7268,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Deu 14:2
+    reciprocal: yes
+    back: Deu 14:2
     position: 37
 END ITEM
 
@@ -6346,6 +7279,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Deu 26:18
+    reciprocal: yes
+    back: Deu 26:18
     position: 38
 END ITEM
 
@@ -6355,6 +7290,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: Psa 135:4
+    reciprocal: yes
+    back: Psa 135:4
     position: 39
 END ITEM
 
@@ -6364,6 +7301,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: peculiar
     target: 1Pe 2:9
+    reciprocal: yes
+    back: 1Pe 2:9
     position: 40
 END ITEM
 
@@ -6373,6 +7312,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Tit 2:7
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -6382,6 +7322,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Tit 3:8
+    reciprocal: yes
+    back: Tit 3:8
     position: 42
 END ITEM
 
@@ -6391,6 +7333,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Num 25:13
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -6400,6 +7343,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Act 9:36
+    reciprocal: yes
+    back: Act 9:36
     position: 44
 END ITEM
 
@@ -6409,6 +7354,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Eph 2:10
+    reciprocal: yes
+    back: Eph 2:10
     position: 45
 END ITEM
 
@@ -6418,6 +7365,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: 1Ti 2:10
+    reciprocal: yes
+    back: 1Ti 2:10
     position: 46
 END ITEM
 
@@ -6427,6 +7376,8 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: 1Ti 6:18
+    reciprocal: yes
+    back: 1Ti 6:18
     position: 47
 END ITEM
 
@@ -6436,6 +7387,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: Heb 10:24
+    reciprocal: no
     position: 48
 END ITEM
 
@@ -6445,6 +7397,7 @@ ITEM @tsk1830
     verse: Tit 2:14
     catchword: zealous
     target: 1Pe 2:12
+    reciprocal: no
     position: 49
 END ITEM
 
@@ -6454,6 +7407,8 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: speak
     target: Tit 1:13
+    reciprocal: yes
+    back: Tit 1:13
     position: 1
 END ITEM
 
@@ -6463,6 +7418,8 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: speak
     target: 2Ti 4:2
+    reciprocal: yes
+    back: 2Ti 4:2
     position: 2
 END ITEM
 
@@ -6472,6 +7429,7 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: with
     target: Mat 7:29
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6481,6 +7439,7 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: with
     target: Mrk 1:22
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6490,6 +7449,7 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: with
     target: Mrk 1:27
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6499,6 +7459,7 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: with
     target: Luk 4:36
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6508,6 +7469,7 @@ ITEM @tsk1830
     verse: Tit 2:15
     catchword: Let
     target: 1Ti 4:12
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6541,6 +7503,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: Isa 43:26
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -6550,6 +7513,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: 1Ti 4:6
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6559,6 +7523,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: 2Ti 1:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6568,6 +7533,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: 2Pe 1:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6577,6 +7543,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: 2Pe 3:1
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6586,6 +7553,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: 2Pe 3:2
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6595,6 +7563,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: Put
     target: Jud 1:5
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6604,6 +7573,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Deu 17:12
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6613,6 +7583,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Pro 24:21
+    reciprocal: yes
+    back: Pro 24:21
     position: 9
 END ITEM
 
@@ -6622,6 +7594,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Ecc 8:2-5
+    reciprocal: yes
+    back: Ecc 8:2
     position: 10
 END ITEM
 
@@ -6631,6 +7605,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Ecc 10:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6640,6 +7615,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Jer 27:17
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6649,6 +7625,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Mat 22:21
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6658,6 +7635,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Mat 23:2
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6667,6 +7645,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Mat 23:3
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6676,6 +7655,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: Rom 13:1-7
+    reciprocal: yes
+    back: Rom 13:1
     position: 16
 END ITEM
 
@@ -6685,6 +7666,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: 1Ti 2:2
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6694,6 +7676,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be subject
     target: 1Pe 2:13-17
+    reciprocal: yes
+    back: 1Pe 2:13
     position: 18
 END ITEM
 
@@ -6703,6 +7687,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Tit 3:8
+    reciprocal: yes
+    back: Tit 3:8
     position: 19
 END ITEM
 
@@ -6712,6 +7698,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Tit 3:14
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6721,6 +7708,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Tit 2:14
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -6730,6 +7718,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: 1Co 15:58
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6739,6 +7728,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Gal 6:9
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -6748,6 +7738,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Gal 6:10
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -6757,6 +7748,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Eph 2:10
+    reciprocal: yes
+    back: Eph 2:10
     position: 25
 END ITEM
 
@@ -6766,6 +7759,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Php 1:11
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -6775,6 +7769,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Col 1:10
+    reciprocal: yes
+    back: Col 1:10
     position: 27
 END ITEM
 
@@ -6784,6 +7780,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: 1Ti 5:10
+    reciprocal: yes
+    back: 1Ti 5:10
     position: 28
 END ITEM
 
@@ -6793,6 +7791,8 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: 2Ti 2:21
+    reciprocal: yes
+    back: 2Ti 2:21
     position: 29
 END ITEM
 
@@ -6802,6 +7802,7 @@ ITEM @tsk1830
     verse: Tit 3:1
     catchword: to be ready
     target: Heb 13:21
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -6811,6 +7812,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Psa 140:11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -6820,6 +7822,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Pro 6:19
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6829,6 +7832,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Act 23:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6838,6 +7842,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 1Co 6:10
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6847,6 +7852,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 2Co 12:20
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6856,6 +7862,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Eph 4:31
+    reciprocal: yes
+    back: Eph 4:31
     position: 6
 END ITEM
 
@@ -6865,6 +7873,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 1Ti 3:11
+    reciprocal: yes
+    back: 1Ti 3:11
     position: 7
 END ITEM
 
@@ -6874,6 +7884,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Jas 4:11
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6883,6 +7894,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 1Pe 2:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6892,6 +7904,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 1Pe 3:10
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6901,6 +7914,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 1Pe 4:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6910,6 +7924,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: 2Pe 2:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6919,6 +7934,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Jud 1:8
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6928,6 +7944,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: speak
     target: Jud 1:10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6937,6 +7954,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: no
     target: Pro 19:19
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6946,6 +7964,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: no
     target: Pro 25:24
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -6955,6 +7974,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: no
     target: 1Ti 3:3
+    reciprocal: yes
+    back: 1Ti 3:3
     position: 17
 END ITEM
 
@@ -6964,6 +7985,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: no
     target: 2Ti 2:24
+    reciprocal: yes
+    back: 2Ti 2:24
     position: 18
 END ITEM
 
@@ -6973,6 +7996,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: no
     target: 2Ti 2:25
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -6982,6 +8006,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 2Sa 22:36
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6991,6 +8016,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Isa 40:11
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7000,6 +8026,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Mat 11:29
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -7009,6 +8036,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 2Co 10:1
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7018,6 +8046,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Gal 5:22
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -7027,6 +8056,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Gal 6:1
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -7036,6 +8066,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Eph 4:2
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -7045,6 +8076,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Php 4:5
+    reciprocal: yes
+    back: Php 4:5
     position: 27
 END ITEM
 
@@ -7054,6 +8087,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Col 3:12
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -7063,6 +8097,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Col 3:13
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -7072,6 +8107,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 1Th 2:7
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -7081,6 +8117,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 2Ti 2:24
+    reciprocal: yes
+    back: 2Ti 2:24
     position: 31
 END ITEM
 
@@ -7090,6 +8128,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 2Ti 2:25
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -7099,6 +8138,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Jas 1:19
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -7108,6 +8148,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Jas 1:20
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -7117,6 +8158,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: Jas 3:17
+    reciprocal: yes
+    back: Jas 3:17
     position: 35
 END ITEM
 
@@ -7126,6 +8169,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: gentle
     target: 1Pe 3:8
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -7135,6 +8179,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: all men
     target: 1Co 9:19
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -7144,6 +8189,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: all men
     target: Gal 6:10
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -7153,6 +8199,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: all men
     target: 1Th 5:14
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -7162,6 +8209,8 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: all men
     target: 1Th 5:15
+    reciprocal: yes
+    back: 1Th 5:15
     position: 40
 END ITEM
 
@@ -7171,6 +8220,7 @@ ITEM @tsk1830
     verse: Tit 3:2
     catchword: all men
     target: 1Pe 2:17
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -7180,6 +8230,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: Rom 3:9-20
+    reciprocal: yes
+    back: Rom 3:10
     position: 1
 END ITEM
 
@@ -7189,6 +8241,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: 1Co 6:9-11
+    reciprocal: yes
+    back: 1Co 6:11
     position: 2
 END ITEM
 
@@ -7198,6 +8252,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: Eph 2:1-3
+    reciprocal: yes
+    back: Eph 2:3
     position: 3
 END ITEM
 
@@ -7207,6 +8263,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: Col 1:21
+    reciprocal: yes
+    back: Col 1:21
     position: 4
 END ITEM
 
@@ -7216,6 +8274,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: Col 3:7
+    reciprocal: yes
+    back: Col 3:7
     position: 5
 END ITEM
 
@@ -7225,6 +8285,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: we
     target: 1Pe 4:1-3
+    reciprocal: yes
+    back: 1Pe 4:2
     position: 6
 END ITEM
 
@@ -7234,6 +8296,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: foolish
     target: Pro 1:22
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7243,6 +8306,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: foolish
     target: Pro 1:23
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7252,6 +8316,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: foolish
     target: Pro 8:5
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7261,6 +8326,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: foolish
     target: Pro 9:6
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -7270,6 +8336,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: Mat 21:29
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7279,6 +8346,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: Act 9:1-6
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7288,6 +8356,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: Act 26:19
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -7297,6 +8366,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: Act 26:20
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7306,6 +8376,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: Eph 2:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7315,6 +8386,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: disobedient
     target: 1Pe 1:14
+    reciprocal: yes
+    back: 1Pe 1:14
     position: 16
 END ITEM
 
@@ -7324,6 +8397,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Isa 44:20
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7333,6 +8407,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Oba 1:3
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -7342,6 +8417,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Luk 21:8
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -7351,6 +8427,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Gal 6:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7360,6 +8437,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Jas 1:26
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7369,6 +8447,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Rev 12:9
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -7378,6 +8457,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: deceived
     target: Rev 13:14
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7387,6 +8467,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: serving
     target: Jhn 8:34
+    reciprocal: yes
+    back: Jhn 8:34
     position: 24
 END ITEM
 
@@ -7396,6 +8478,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: serving
     target: Rom 6:17
+    reciprocal: yes
+    back: Rom 6:17
     position: 25
 END ITEM
 
@@ -7405,6 +8489,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: serving
     target: Rom 6:22
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -7414,6 +8499,8 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: living
     target: Rom 1:29-31
+    reciprocal: yes
+    back: Rom 1:30
     position: 27
 END ITEM
 
@@ -7423,6 +8510,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: living
     target: 2Co 12:20
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -7432,6 +8520,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: living
     target: 2Ti 3:2
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -7441,6 +8530,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: living
     target: 2Ti 3:3
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -7450,6 +8540,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: hateful
     target: Psa 36:2
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -7459,6 +8550,7 @@ ITEM @tsk1830
     verse: Tit 3:3
     catchword: hateful
     target: Rev 18:2
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -7468,6 +8560,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: the kindness
     target: Tit 2:11
+    reciprocal: yes
+    back: Tit 2:11
     position: 1
 END ITEM
 
@@ -7477,6 +8571,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: the kindness
     target: Rom 5:20
+    reciprocal: yes
+    back: Rom 5:20
     position: 2
 END ITEM
 
@@ -7486,6 +8582,7 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: the kindness
     target: Rom 5:21
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7495,6 +8592,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: the kindness
     target: Eph 2:4-10
+    reciprocal: yes
+    back: Eph 2:4
     position: 4
 END ITEM
 
@@ -7504,6 +8603,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: God
     target: Tit 1:3
+    reciprocal: yes
+    back: Tit 1:3
     position: 5
 END ITEM
 
@@ -7513,6 +8614,7 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: God
     target: Tit 2:10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7522,6 +8624,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: God
     target: 1Ti 1:1
+    reciprocal: yes
+    back: 1Ti 1:1
     position: 7
 END ITEM
 
@@ -7531,6 +8635,7 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: God
     target: 1Ti 2:3
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7540,6 +8645,7 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: God
     target: 1Ti 4:10
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7549,6 +8655,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: appeared
     target: Tit 2:11
+    reciprocal: yes
+    back: Tit 2:11
     position: 10
 END ITEM
 
@@ -7558,6 +8666,8 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: appeared
     target: 2Ti 1:10
+    reciprocal: yes
+    back: 2Ti 1:10
     position: 11
 END ITEM
 
@@ -7567,6 +8677,7 @@ ITEM @tsk1830
     verse: Tit 3:4
     catchword: appeared
     target: Heb 9:26
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7576,6 +8687,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Job 9:20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7585,6 +8697,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Job 15:14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7594,6 +8707,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Job 25:4
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7603,6 +8717,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Psa 143:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7612,6 +8727,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Isa 57:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7621,6 +8737,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Luk 10:27-29
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7630,6 +8747,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 3:20
+    reciprocal: yes
+    back: Rom 3:20
     position: 7
 END ITEM
 
@@ -7639,6 +8758,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 3:28
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7648,6 +8768,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 4:5
+    reciprocal: yes
+    back: Rom 4:5
     position: 9
 END ITEM
 
@@ -7657,6 +8779,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 9:11
+    reciprocal: yes
+    back: Rom 9:11
     position: 10
 END ITEM
 
@@ -7666,6 +8790,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 9:16
+    reciprocal: yes
+    back: Rom 9:16
     position: 11
 END ITEM
 
@@ -7675,6 +8801,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 9:30
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7684,6 +8811,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Rom 11:6
+    reciprocal: yes
+    back: Rom 11:6
     position: 13
 END ITEM
 
@@ -7693,6 +8822,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Gal 2:16
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7702,6 +8832,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Gal 3:16-21
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7711,6 +8842,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Eph 2:4
+    reciprocal: yes
+    back: Eph 2:4
     position: 16
 END ITEM
 
@@ -7720,6 +8853,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Eph 2:8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7729,6 +8863,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: Eph 2:9
+    reciprocal: yes
+    back: Eph 2:9
     position: 18
 END ITEM
 
@@ -7738,6 +8874,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: by works
     target: 2Ti 1:9
+    reciprocal: yes
+    back: 2Ti 1:9
     position: 19
 END ITEM
 
@@ -7747,6 +8885,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Tit 3:4
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7756,6 +8895,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Psa 62:12
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7765,6 +8905,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Psa 86:5
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -7774,6 +8915,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Psa 86:15
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7783,6 +8925,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Psa 130:7
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -7792,6 +8935,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Mic 7:18
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -7801,6 +8945,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Luk 1:50
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -7810,6 +8955,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Luk 1:54
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -7819,6 +8965,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Luk 1:72
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -7828,6 +8975,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Luk 1:78
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -7837,6 +8985,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Eph 1:6
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -7846,6 +8995,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Eph 1:7
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -7855,6 +9005,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: Heb 4:16
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -7864,6 +9015,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: 1Pe 1:3
+    reciprocal: yes
+    back: 1Pe 1:3
     position: 33
 END ITEM
 
@@ -7873,6 +9026,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: according
     target: 1Pe 2:10
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -7882,6 +9036,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: washing
     target: Jhn 3:3-5
+    reciprocal: yes
+    back: Jhn 3:3
     position: 35
 END ITEM
 
@@ -7891,6 +9047,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: washing
     target: 1Co 6:11
+    reciprocal: yes
+    back: 1Co 6:11
     position: 36
 END ITEM
 
@@ -7900,6 +9058,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: washing
     target: Eph 5:26
+    reciprocal: yes
+    back: Eph 5:26
     position: 37
 END ITEM
 
@@ -7909,6 +9069,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: washing
     target: 1Pe 3:21
+    reciprocal: yes
+    back: 1Pe 3:21
     position: 38
 END ITEM
 
@@ -7918,6 +9080,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: renewing
     target: Psa 51:10
+    reciprocal: yes
+    back: Psa 51:10
     position: 39
 END ITEM
 
@@ -7927,6 +9091,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: renewing
     target: Rom 12:2
+    reciprocal: yes
+    back: Rom 12:2
     position: 40
 END ITEM
 
@@ -7936,6 +9102,8 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: renewing
     target: Eph 4:23
+    reciprocal: yes
+    back: Eph 4:23
     position: 41
 END ITEM
 
@@ -7945,6 +9113,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: renewing
     target: Col 3:10
+    reciprocal: no
     position: 42
 END ITEM
 
@@ -7954,6 +9123,7 @@ ITEM @tsk1830
     verse: Tit 3:5
     catchword: renewing
     target: Heb 6:6
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -7963,6 +9133,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Pro 1:23
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7972,6 +9143,8 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Isa 32:15
+    reciprocal: yes
+    back: Isa 32:15
     position: 2
 END ITEM
 
@@ -7981,6 +9154,8 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Isa 44:3
+    reciprocal: yes
+    back: Isa 44:3
     position: 3
 END ITEM
 
@@ -7990,6 +9165,8 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Ezk 36:25
+    reciprocal: yes
+    back: Ezk 36:25
     position: 4
 END ITEM
 
@@ -7999,6 +9176,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Jol 2:28
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8008,6 +9186,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Jhn 1:16
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8017,6 +9196,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Jhn 7:37
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8026,6 +9206,8 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Act 2:33
+    reciprocal: yes
+    back: Act 2:33
     position: 8
 END ITEM
 
@@ -8035,6 +9217,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Act 10:45
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8044,6 +9227,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Rom 5:5
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8053,6 +9237,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Eph 4:2
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8062,6 +9247,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: he shed
     target: Eph 3:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8071,6 +9257,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Tit 1:4
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8080,6 +9267,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Jhn 4:10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8089,6 +9277,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Jhn 14:16
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8098,6 +9287,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Jhn 14:17
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8107,6 +9297,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Jhn 16:7
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8116,6 +9307,7 @@ ITEM @tsk1830
     verse: Tit 3:6
     catchword: through
     target: Rom 8:2
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8134,6 +9326,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Tit 2:11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8143,6 +9336,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 3:24
+    reciprocal: yes
+    back: Rom 3:24
     position: 2
 END ITEM
 
@@ -8152,6 +9347,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 3:28
+    reciprocal: yes
+    back: Rom 3:28
     position: 3
 END ITEM
 
@@ -8161,6 +9358,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 4:4
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8170,6 +9368,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 4:16
+    reciprocal: yes
+    back: Rom 4:16
     position: 5
 END ITEM
 
@@ -8179,6 +9379,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 5:1
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8188,6 +9389,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 5:2
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8197,6 +9399,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 5:15-21
+    reciprocal: yes
+    back: Rom 5:20
     position: 8
 END ITEM
 
@@ -8206,6 +9410,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Rom 11:6
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8215,6 +9420,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: 1Co 6:11
+    reciprocal: yes
+    back: 1Co 6:11
     position: 10
 END ITEM
 
@@ -8224,6 +9431,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: being
     target: Gal 2:16
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8233,6 +9441,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Rom 8:17
+    reciprocal: yes
+    back: Rom 8:17
     position: 12
 END ITEM
 
@@ -8242,6 +9452,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Rom 8:23
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8251,6 +9462,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Rom 8:24
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8260,6 +9472,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Gal 3:29
+    reciprocal: yes
+    back: Gal 3:29
     position: 15
 END ITEM
 
@@ -8269,6 +9483,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Gal 4:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8278,6 +9493,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Heb 6:17
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8287,6 +9503,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Heb 11:7
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8296,6 +9513,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Heb 11:9
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -8305,6 +9523,7 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: Jas 2:5
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -8314,6 +9533,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: made
     target: 1Pe 3:7
+    reciprocal: yes
+    back: 1Pe 3:7
     position: 21
 END ITEM
 
@@ -8323,6 +9544,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: hope
     target: Tit 1:2
+    reciprocal: yes
+    back: Tit 1:2
     position: 22
 END ITEM
 
@@ -8332,6 +9555,8 @@ ITEM @tsk1830
     verse: Tit 3:7
     catchword: hope
     target: Tit 2:13
+    reciprocal: yes
+    back: Tit 2:13
     position: 23
 END ITEM
 
@@ -8341,6 +9566,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: a faithful
     target: Tit 1:9
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8350,6 +9576,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: a faithful
     target: 1Ti 1:15
+    reciprocal: yes
+    back: 1Ti 1:15
     position: 2
 END ITEM
 
@@ -8359,6 +9587,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: that thou
     target: Pro 21:28
+    reciprocal: yes
+    back: Pro 21:28
     position: 3
 END ITEM
 
@@ -8368,6 +9598,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: that thou
     target: Act 12:15
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8377,6 +9608,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: that thou
     target: 2Co 4:13
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8386,6 +9618,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: Psa 78:22
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8395,6 +9628,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: Jhn 5:24
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8404,6 +9638,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: Jhn 12:44
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8413,6 +9648,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: Rom 4:5
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8422,6 +9658,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: 1Pe 1:21
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8431,6 +9668,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: which
     target: 1Jn 5:10-13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8440,6 +9678,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: be
     target: Tit 3:1
+    reciprocal: yes
+    back: Tit 3:1
     position: 12
 END ITEM
 
@@ -8449,6 +9689,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: be
     target: Tit 3:14
+    reciprocal: yes
+    back: Tit 3:14
     position: 13
 END ITEM
 
@@ -8458,6 +9700,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: be
     target: Tit 2:14
+    reciprocal: yes
+    back: Tit 2:14
     position: 14
 END ITEM
 
@@ -8467,6 +9711,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Job 22:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8476,6 +9721,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Job 35:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8485,6 +9731,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Job 35:8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8494,6 +9741,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Psa 16:2
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8503,6 +9751,8 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Psa 16:3
+    reciprocal: yes
+    back: Psa 16:3
     position: 19
 END ITEM
 
@@ -8512,6 +9762,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: 2Co 9:12-15
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -8521,6 +9772,7 @@ ITEM @tsk1830
     verse: Tit 3:8
     catchword: good
     target: Phm 1:11
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -8530,6 +9782,7 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: avoid
     target: Tit 1:14
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8539,6 +9792,8 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: avoid
     target: 1Ti 1:3-7
+    reciprocal: yes
+    back: 1Ti 1:4
     position: 2
 END ITEM
 
@@ -8548,6 +9803,8 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: avoid
     target: 1Ti 4:7
+    reciprocal: yes
+    back: 1Ti 4:7
     position: 3
 END ITEM
 
@@ -8557,6 +9814,8 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: avoid
     target: 2Ti 2:23
+    reciprocal: yes
+    back: 2Ti 2:23
     position: 4
 END ITEM
 
@@ -8566,6 +9825,7 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: unprofitable
     target: Job 15:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8575,6 +9835,7 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: unprofitable
     target: 1Co 8:1
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8584,6 +9845,7 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: unprofitable
     target: 1Co 13:2
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8593,6 +9855,8 @@ ITEM @tsk1830
     verse: Tit 3:9
     catchword: unprofitable
     target: 2Ti 2:14
+    reciprocal: yes
+    back: 2Ti 2:14
     position: 8
 END ITEM
 
@@ -8602,6 +9866,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: heretick
     target: 1Co 11:19
+    reciprocal: yes
+    back: 1Co 11:19
     position: 1
 END ITEM
 
@@ -8611,6 +9877,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: heretick
     target: Gal 5:20
+    reciprocal: yes
+    back: Gal 5:20
     position: 2
 END ITEM
 
@@ -8620,6 +9888,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: heretick
     target: 2Pe 2:1
+    reciprocal: yes
+    back: 2Pe 2:1
     position: 3
 END ITEM
 
@@ -8629,6 +9899,7 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: after
     target: Mat 18:15-17
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8638,6 +9909,7 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: after
     target: 2Co 13:2
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8647,6 +9919,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: Rom 16:17
+    reciprocal: yes
+    back: Rom 16:17
     position: 6
 END ITEM
 
@@ -8656,6 +9930,7 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: 1Co 5:4-13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8665,6 +9940,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: Gal 5:12
+    reciprocal: yes
+    back: Gal 5:12
     position: 8
 END ITEM
 
@@ -8674,6 +9951,7 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: 2Th 3:6
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8683,6 +9961,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: 2Th 3:14
+    reciprocal: yes
+    back: 2Th 3:14
     position: 10
 END ITEM
 
@@ -8692,6 +9972,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: 2Ti 3:5
+    reciprocal: yes
+    back: 2Ti 3:5
     position: 11
 END ITEM
 
@@ -8701,6 +9983,8 @@ ITEM @tsk1830
     verse: Tit 3:10
     catchword: reject
     target: 2Jn 1:10
+    reciprocal: yes
+    back: 2Jn 1:10
     position: 12
 END ITEM
 
@@ -8710,6 +9994,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: Tit 1:11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8719,6 +10004,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: Act 15:24
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8728,6 +10014,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: 1Ti 1:19
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8737,6 +10024,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: 1Ti 1:20
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8746,6 +10034,8 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: 2Ti 2:14
+    reciprocal: yes
+    back: 2Ti 2:14
     position: 5
 END ITEM
 
@@ -8755,6 +10045,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: is subverted
     target: Heb 10:26
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8764,6 +10055,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Mat 25:26-28
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8773,6 +10065,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Luk 7:30
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8782,6 +10075,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Luk 19:22
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8791,6 +10085,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Jhn 3:18
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8800,6 +10095,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Act 13:46
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8809,6 +10105,7 @@ ITEM @tsk1830
     verse: Tit 3:11
     catchword: being
     target: Rom 3:19
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8818,6 +10115,8 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: Tychicus
     target: Act 20:4
+    reciprocal: yes
+    back: Act 20:4
     position: 1
 END ITEM
 
@@ -8827,6 +10126,8 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: Tychicus
     target: 2Ti 4:12
+    reciprocal: yes
+    back: 2Ti 4:12
     position: 2
 END ITEM
 
@@ -8836,6 +10137,7 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: be
     target: 2Ti 4:9
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8845,6 +10147,7 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: be
     target: 2Ti 4:21
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8854,6 +10157,8 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: for
     target: 1Co 16:6
+    reciprocal: yes
+    back: 1Co 16:6
     position: 5
 END ITEM
 
@@ -8863,6 +10168,7 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: for
     target: 1Co 16:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8872,6 +10178,7 @@ ITEM @tsk1830
     verse: Tit 3:12
     catchword: for
     target: 1Co 16:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8881,6 +10188,8 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Mat 22:35
+    reciprocal: yes
+    back: Mat 22:35
     position: 1
 END ITEM
 
@@ -8890,6 +10199,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Luk 7:30
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8899,6 +10209,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Luk 10:25
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8908,6 +10219,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Luk 11:45
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8917,6 +10229,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Luk 11:52
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8926,6 +10239,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: the lawyer
     target: Luk 14:3
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8935,6 +10249,8 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: Apollos
     target: Act 18:24
+    reciprocal: yes
+    back: Act 18:24
     position: 7
 END ITEM
 
@@ -8944,6 +10260,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: on
     target: Act 21:5
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8953,6 +10270,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: on
     target: Act 28:10
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8962,6 +10280,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: on
     target: Rom 15:24
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8971,6 +10290,7 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: on
     target: 1Co 16:11
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8980,6 +10300,8 @@ ITEM @tsk1830
     verse: Tit 3:13
     catchword: on
     target: 3Jn 1:6-8
+    reciprocal: yes
+    back: 3Jn 1:6
     position: 12
 END ITEM
 
@@ -8989,6 +10311,8 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: learn
     target: Tit 3:8
+    reciprocal: yes
+    back: Tit 3:8
     position: 1
 END ITEM
 
@@ -8998,6 +10322,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: or, profess honest trades
     target: Act 18:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -9007,6 +10332,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: or, profess honest trades
     target: Act 20:35
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -9016,6 +10342,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: or, profess honest trades
     target: Eph 4:28
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9025,6 +10352,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: or, profess honest trades
     target: 1Th 2:9
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -9034,6 +10362,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: or, profess honest trades
     target: 2Th 3:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -9043,6 +10372,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Isa 61:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -9052,6 +10382,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Mat 7:19
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9061,6 +10392,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Mat 21:19
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9070,6 +10402,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Luk 13:6-9
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -9079,6 +10412,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Jhn 15:8
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -9088,6 +10422,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Jhn 15:16
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9097,6 +10432,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Rom 15:28
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9106,6 +10442,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Php 1:11
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -9115,6 +10452,8 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Php 4:17
+    reciprocal: yes
+    back: Php 4:17
     position: 15
 END ITEM
 
@@ -9124,6 +10463,8 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Col 1:10
+    reciprocal: yes
+    back: Col 1:10
     position: 16
 END ITEM
 
@@ -9133,6 +10474,7 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: Heb 6:6-12
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -9142,6 +10484,8 @@ ITEM @tsk1830
     verse: Tit 3:14
     catchword: that
     target: 2Pe 1:8
+    reciprocal: yes
+    back: 2Pe 1:8
     position: 18
 END ITEM
 
@@ -9151,6 +10495,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: with me
     target: Rom 16:21-24
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -9160,6 +10505,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: Greet
     target: Rom 16:1-20
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -9169,6 +10515,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: Gal 5:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -9178,6 +10525,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: Eph 6:23
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9187,6 +10535,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: 1Ti 1:5
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -9196,6 +10545,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: Phm 1:5
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -9205,6 +10555,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: 2Jn 1:1
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -9214,6 +10565,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: 2Jn 1:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9223,6 +10575,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: love
     target: 3Jn 1:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9232,6 +10585,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: Grace
     target: 1Co 16:23
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -9241,6 +10595,8 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: Grace
     target: Eph 6:24
+    reciprocal: yes
+    back: Eph 6:24
     position: 11
 END ITEM
 
@@ -9250,6 +10606,7 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: Grace
     target: 2Ti 4:22
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9259,6 +10616,8 @@ ITEM @tsk1830
     verse: Tit 3:15
     catchword: Grace
     target: Heb 13:25
+    reciprocal: yes
+    back: Heb 13:25
     position: 13
 END ITEM
 

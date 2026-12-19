@@ -126,6 +126,7 @@ async function verse(idx) {
   document.title = `${D.label(idx)} · The Treasury of Scripture Knowledge`;
   const [entry, text] = await Promise.all([D.entry(idx), D.verseText(idx)]);
   const groups = entry.g, total = groups.reduce((n, g) => n + g[1].length, 0);
+  const pointBack = groups.reduce((n, g) => n + (g[2] || "").split("1").length - 1, 0);
   const inbound = D.citedBy(idx);
   const section = [...entry.outline].reverse().find(([v]) => v <= P.v);
   const sectionEnd = entry.outline.find(([v]) => v > P.v);
@@ -152,9 +153,10 @@ async function verse(idx) {
     </div>
     <div class="refs-col">
       <h2>${total ? `What the Treasury gives <span class="count">${total} ${total === 1 ? "reference" : "references"}</span>` : "The Treasury gives no reference for this verse"}</h2>
-      ${groups.map(([kw, refs], gi) => `<section class="group" data-g="${gi}"><h3>${kw ? esc(kw) : "<i>without a catchword</i>"}</h3><ol>${refs.map((r, ri) => {
-        const a = Array.isArray(r) ? r[0] : r, z = Array.isArray(r) ? r[1] : r;
-        return `<li data-key="${gi}.${ri}" data-a="${a}" data-z="${z}"><a href="${D.hashOf(a)}">${esc(D.label(a, z))}</a><span class="snip"></span></li>`;
+      ${total ? `<p class="recip-line"><span class="back" aria-hidden="true">↔</span> <b>${pointBack}</b> of ${total} ${pointBack === 1 ? "points" : "point"} back: another verse of the place it names has an entry that names this verse. Across the whole Treasury, ${((D.S.meta.reciprocal / D.S.meta.references) * 100).toFixed(0)}% do. <label><input type="checkbox" id="onlyback"> Only those</label></p>` : ""}
+      ${groups.map(([kw, refs, flags], gi) => `<section class="group" data-g="${gi}"><h3>${kw ? esc(kw) : "<i>without a catchword</i>"}</h3><ol>${refs.map((r, ri) => {
+        const a = Array.isArray(r) ? r[0] : r, z = Array.isArray(r) ? r[1] : r, back = (flags || "")[ri] === "1";
+        return `<li data-key="${gi}.${ri}" data-a="${a}" data-z="${z}"${back ? ' class="back"' : ""}><a href="${D.hashOf(a)}">${esc(D.label(a, z))}</a>${back ? ' <span class="back" title="Its entry names this verse" aria-label="points back">↔</span>' : ""}<span class="snip"></span></li>`;
       }).join("")}</ol></section>`).join("")}
     </div>
   </div>
@@ -187,6 +189,7 @@ async function verse(idx) {
     m.addEventListener("click", () => main.querySelector(`.group[data-g="${m.dataset.g}"]`)?.scrollIntoView({ block: "center", behavior: "smooth" }));
   });
   $("#showin")?.addEventListener("change", (e) => rose.svg.classList.toggle("no-in", !e.target.checked));
+  $("#onlyback")?.addEventListener("change", (e) => { main.querySelector(".refs-col").classList.toggle("only-back", e.target.checked); rose.svg.classList.toggle("only-back", e.target.checked); });
 
   // the text of each place, as the books arrive
   main.querySelectorAll(".refs-col li").forEach(async (li) => { li.querySelector(".snip").textContent = await passageText(+li.dataset.a, +li.dataset.z); });

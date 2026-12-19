@@ -16,6 +16,8 @@ annotations in `annotations/` (one file per book). One ITEM per reference, per m
 (391,187 items), in the order of the work. The compiler checks the structure (0 errors, 0 warnings) and writes the
 items with the file and line of each one; the site is built from that output.
 
+`reciprocal` and `back` are derived, not read: a reference A -> B is reciprocal when the entry of *another* verse of the place B names points back to A (`back` is that verse, so it can be checked in the work itself). 104,671 of the 381,713 references (27.4%) are. The test is easier to pass for a long target than for a single verse; `no` does not mean the relation is one-way in any theological sense, only that the work did not record the return.
+
 ## Rebuild
 
 ```bash

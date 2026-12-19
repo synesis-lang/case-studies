@@ -28,6 +28,7 @@ ITEM @tsk1830
     verse: Jol 1:1
     catchword: word
     target: Jer 1:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -37,6 +38,8 @@ ITEM @tsk1830
     verse: Jol 1:1
     catchword: word
     target: Ezk 1:3
+    reciprocal: yes
+    back: Ezk 1:3
     position: 2
 END ITEM
 
@@ -46,6 +49,8 @@ ITEM @tsk1830
     verse: Jol 1:1
     catchword: word
     target: Hos 1:1
+    reciprocal: yes
+    back: Hos 1:1
     position: 3
 END ITEM
 
@@ -55,6 +60,7 @@ ITEM @tsk1830
     verse: Jol 1:1
     catchword: word
     target: 2Pe 1:21
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -64,6 +70,7 @@ ITEM @tsk1830
     verse: Jol 1:1
     catchword: to
     target: Act 2:16
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -73,6 +80,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Psa 49:1
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -82,6 +90,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Isa 34:1
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -91,6 +100,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Jer 5:21
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -100,6 +110,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Hos 5:1
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -109,6 +120,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Amo 3:1
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -118,6 +130,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Amo 4:1
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -127,6 +140,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Amo 5:1
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -136,6 +150,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Mic 1:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -145,6 +160,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Mic 3:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -154,6 +170,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Mic 3:9
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -163,6 +180,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Mat 13:9
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -172,6 +190,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hear
     target: Rev 2:7
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -181,6 +200,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: ye old
     target: Job 8:8
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -190,6 +210,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: ye old
     target: Job 12:12
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -199,6 +220,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: ye old
     target: Job 15:10
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -208,6 +230,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: ye old
     target: Job 21:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -217,6 +240,8 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Jol 2:2
+    reciprocal: yes
+    back: Jol 2:2
     position: 17
 END ITEM
 
@@ -226,6 +251,8 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Deu 4:32-35
+    reciprocal: yes
+    back: Deu 4:32
     position: 18
 END ITEM
 
@@ -235,6 +262,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Isa 7:17
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -244,6 +272,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Jer 30:7
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -253,6 +282,7 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Dan 12:1
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -262,6 +292,8 @@ ITEM @tsk1830
     verse: Jol 1:2
     catchword: Hath
     target: Mat 24:21
+    reciprocal: yes
+    back: Mat 24:21
     position: 22
 END ITEM
 
@@ -270,6 +302,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Exo 10:1
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -278,6 +311,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Exo 10:2
+    reciprocal: yes
+    back: Exo 10:2
     position: 2
 END ITEM
 
@@ -286,6 +321,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Exo 13:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -294,6 +330,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Deu 6:7
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -302,6 +339,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Jos 4:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -310,6 +348,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Jos 4:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -318,6 +357,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Jos 4:21
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -326,6 +366,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Jos 4:22
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -334,6 +375,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Psa 44:1
+    reciprocal: yes
+    back: Psa 44:1
     position: 9
 END ITEM
 
@@ -342,6 +385,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Psa 71:18
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -350,6 +394,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Psa 78:3-8
+    reciprocal: yes
+    back: Psa 78:4
     position: 11
 END ITEM
 
@@ -358,6 +404,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Psa 145:4
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -366,6 +413,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:3
     target: Isa 38:19
+    reciprocal: yes
+    back: Isa 38:19
     position: 13
 END ITEM
 
@@ -374,6 +423,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:4
     target: Jol 2:25
+    reciprocal: yes
+    back: Jol 2:25
     position: 1
 END ITEM
 
@@ -382,6 +433,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:4
     target: Amo 4:9
+    reciprocal: yes
+    back: Amo 4:9
     position: 2
 END ITEM
 
@@ -390,6 +443,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:4
     target: Exo 10:4
+    reciprocal: yes
+    back: Exo 10:4
     position: 3
 END ITEM
 
@@ -399,6 +454,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Exo 10:12-15
+    reciprocal: yes
+    back: Exo 10:14
     position: 4
 END ITEM
 
@@ -408,6 +465,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Deu 28:38
+    reciprocal: yes
+    back: Deu 28:38
     position: 5
 END ITEM
 
@@ -417,6 +476,7 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Deu 28:42
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -426,6 +486,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: 1Ki 8:37
+    reciprocal: yes
+    back: 1Ki 8:37
     position: 7
 END ITEM
 
@@ -435,6 +497,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: 2Ch 6:28
+    reciprocal: yes
+    back: 2Ch 6:28
     position: 8
 END ITEM
 
@@ -444,6 +508,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: 2Ch 7:13
+    reciprocal: yes
+    back: 2Ch 7:13
     position: 9
 END ITEM
 
@@ -453,6 +519,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Psa 78:46
+    reciprocal: yes
+    back: Psa 78:46
     position: 10
 END ITEM
 
@@ -462,6 +530,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Psa 105:34
+    reciprocal: yes
+    back: Psa 105:34
     position: 11
 END ITEM
 
@@ -471,6 +541,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Amo 7:1
+    reciprocal: yes
+    back: Amo 7:1
     position: 12
 END ITEM
 
@@ -480,6 +552,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the locust eaten
     target: Rev 9:3-7
+    reciprocal: yes
+    back: Rev 9:3
     position: 13
 END ITEM
 
@@ -489,6 +563,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the canker-worm eaten
     target: Nam 3:15-17
+    reciprocal: yes
+    back: Nam 3:15
     position: 14
 END ITEM
 
@@ -498,6 +574,7 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the caterpillar
     target: Isa 33:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -507,6 +584,8 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the caterpillar
     target: Jer 51:14
+    reciprocal: yes
+    back: Jer 51:14
     position: 16
 END ITEM
 
@@ -516,6 +595,7 @@ ITEM @tsk1830
     verse: Jol 1:4
     catchword: the caterpillar
     target: Jer 51:27
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -534,6 +614,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: Awake
     target: Isa 24:7-11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -543,6 +624,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: Awake
     target: Amo 6:3-7
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -552,6 +634,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: Awake
     target: Luk 21:34-36
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -561,6 +644,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: Awake
     target: Rom 13:11-14
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -570,6 +654,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: weep
     target: Jol 1:11
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -579,6 +664,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: weep
     target: Jol 1:13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -588,6 +674,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: weep
     target: Jer 4:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -597,6 +684,8 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: weep
     target: Ezk 30:2
+    reciprocal: yes
+    back: Ezk 30:2
     position: 8
 END ITEM
 
@@ -606,6 +695,8 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: weep
     target: Jas 5:1
+    reciprocal: yes
+    back: Jas 5:1
     position: 9
 END ITEM
 
@@ -615,6 +706,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: for
     target: Isa 32:10-12
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -624,6 +716,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: for
     target: Luk 16:19
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -633,6 +726,7 @@ ITEM @tsk1830
     verse: Jol 1:5
     catchword: for
     target: Luk 16:23-25
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -642,6 +736,8 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: nation
     target: Jol 2:2-11
+    reciprocal: yes
+    back: Jol 2:2
     position: 1
 END ITEM
 
@@ -651,6 +747,8 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: nation
     target: Jol 2:25
+    reciprocal: yes
+    back: Jol 2:25
     position: 2
 END ITEM
 
@@ -660,6 +758,8 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: nation
     target: Pro 30:25-27
+    reciprocal: yes
+    back: Pro 30:27
     position: 3
 END ITEM
 
@@ -669,6 +769,7 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: my
     target: Psa 107:34
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -678,6 +779,7 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: my
     target: Isa 8:8
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -687,6 +789,7 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: my
     target: Isa 32:13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -696,6 +799,7 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: my
     target: Hos 9:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -705,6 +809,7 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: whose
     target: Pro 30:14
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -714,6 +819,8 @@ ITEM @tsk1830
     verse: Jol 1:6
     catchword: whose
     target: Rev 9:7-10
+    reciprocal: yes
+    back: Rev 9:8
     position: 9
 END ITEM
 
@@ -723,6 +830,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Jol 1:12
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -732,6 +840,8 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Exo 10:15
+    reciprocal: yes
+    back: Exo 10:15
     position: 2
 END ITEM
 
@@ -741,6 +851,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Psa 105:33
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -750,6 +861,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Isa 5:6
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -759,6 +871,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Isa 24:7
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -768,6 +881,8 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Jer 8:13
+    reciprocal: yes
+    back: Jer 8:13
     position: 6
 END ITEM
 
@@ -777,6 +892,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Hos 2:12
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -786,6 +902,7 @@ ITEM @tsk1830
     verse: Jol 1:7
     catchword: laid
     target: Hab 3:17
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -804,6 +921,8 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jol 1:13-15
+    reciprocal: yes
+    back: Jol 1:13
     position: 1
 END ITEM
 
@@ -813,6 +932,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jol 2:12-14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -822,6 +942,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Isa 22:12
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -831,6 +952,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Isa 24:7-12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -840,6 +962,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Isa 32:11
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -849,6 +972,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jer 9:17-19
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -858,6 +982,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jas 4:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -867,6 +992,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jas 4:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -876,6 +1002,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: Lament
     target: Jas 5:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -885,6 +1012,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: the husband
     target: Pro 2:17
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -894,6 +1022,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: the husband
     target: Jer 3:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -903,6 +1032,7 @@ ITEM @tsk1830
     verse: Jol 1:8
     catchword: the husband
     target: Mal 2:15
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -912,6 +1042,8 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: meat
     target: Jol 1:13
+    reciprocal: yes
+    back: Jol 1:13
     position: 1
 END ITEM
 
@@ -921,6 +1053,8 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: meat
     target: Jol 1:16
+    reciprocal: yes
+    back: Jol 1:16
     position: 2
 END ITEM
 
@@ -930,6 +1064,8 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: meat
     target: Jol 2:14
+    reciprocal: yes
+    back: Jol 2:14
     position: 3
 END ITEM
 
@@ -939,6 +1075,7 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: meat
     target: Hos 9:4
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -948,6 +1085,8 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the priests
     target: Jol 2:17
+    reciprocal: yes
+    back: Jol 2:17
     position: 5
 END ITEM
 
@@ -957,6 +1096,8 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the priests
     target: Lam 1:4
+    reciprocal: yes
+    back: Lam 1:4
     position: 6
 END ITEM
 
@@ -966,6 +1107,7 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the priests
     target: Lam 1:16
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -975,6 +1117,7 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the Lord's
     target: Exo 28:1
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -984,6 +1127,7 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the Lord's
     target: 2Ch 13:10
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -993,6 +1137,7 @@ ITEM @tsk1830
     verse: Jol 1:9
     catchword: the Lord's
     target: Isa 61:6
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1002,6 +1147,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Jol 1:17-20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1011,6 +1157,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Lev 26:20
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1020,6 +1167,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Isa 24:3
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1029,6 +1177,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Isa 24:4
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1038,6 +1187,8 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Jer 12:4
+    reciprocal: yes
+    back: Jer 12:4
     position: 5
 END ITEM
 
@@ -1047,6 +1198,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Jer 12:11
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1056,6 +1208,8 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Jer 14:2-6
+    reciprocal: yes
+    back: Jer 14:2
     position: 7
 END ITEM
 
@@ -1065,6 +1219,8 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: field
     target: Hos 4:3
+    reciprocal: yes
+    back: Hos 4:3
     position: 8
 END ITEM
 
@@ -1074,6 +1230,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Jol 1:5
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1083,6 +1240,8 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Jol 1:12
+    reciprocal: yes
+    back: Jol 1:12
     position: 10
 END ITEM
 
@@ -1092,6 +1251,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Isa 24:11
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1101,6 +1261,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Jer 48:33
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1110,6 +1271,8 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Hos 9:2
+    reciprocal: yes
+    back: Hos 9:2
     position: 13
 END ITEM
 
@@ -1119,6 +1282,7 @@ ITEM @tsk1830
     verse: Jol 1:10
     catchword: the new
     target: Hag 1:11
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1128,6 +1292,7 @@ ITEM @tsk1830
     verse: Jol 1:11
     catchword: ashamed
     target: Jer 14:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1137,6 +1302,8 @@ ITEM @tsk1830
     verse: Jol 1:11
     catchword: ashamed
     target: Jer 14:4
+    reciprocal: yes
+    back: Jer 14:4
     position: 2
 END ITEM
 
@@ -1146,6 +1313,7 @@ ITEM @tsk1830
     verse: Jol 1:11
     catchword: ashamed
     target: Rom 5:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1155,6 +1323,8 @@ ITEM @tsk1830
     verse: Jol 1:11
     catchword: because
     target: Isa 17:11
+    reciprocal: yes
+    back: Isa 17:11
     position: 4
 END ITEM
 
@@ -1164,6 +1334,7 @@ ITEM @tsk1830
     verse: Jol 1:11
     catchword: because
     target: Jer 9:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1172,6 +1343,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:12
     target: Jol 1:10
+    reciprocal: yes
+    back: Jol 1:10
     position: 1
 END ITEM
 
@@ -1180,6 +1353,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:12
     target: Hab 3:17
+    reciprocal: yes
+    back: Hab 3:17
     position: 2
 END ITEM
 
@@ -1188,6 +1363,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:12
     target: Hab 3:18
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1197,6 +1373,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: the pomegranate
     target: Num 13:23
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1206,6 +1383,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: the pomegranate
     target: Psa 92:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1215,6 +1393,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: the pomegranate
     target: Sng 2:3
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1224,6 +1403,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: the pomegranate
     target: Sng 4:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1233,6 +1413,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: the pomegranate
     target: Sng 7:7-9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1242,6 +1423,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Jol 1:16
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1251,6 +1433,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Psa 4:7
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1260,6 +1443,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Isa 9:3
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1269,6 +1453,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Isa 16:10
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1278,6 +1463,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Isa 24:11
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1287,6 +1473,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Jer 48:3
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1296,6 +1483,7 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Hos 9:1
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -1305,6 +1493,8 @@ ITEM @tsk1830
     verse: Jol 1:12
     catchword: joy
     target: Hos 9:2
+    reciprocal: yes
+    back: Hos 9:2
     position: 16
 END ITEM
 
@@ -1314,6 +1504,8 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Jol 1:8
+    reciprocal: yes
+    back: Jol 1:8
     position: 1
 END ITEM
 
@@ -1323,6 +1515,8 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Jol 1:9
+    reciprocal: yes
+    back: Jol 1:9
     position: 2
 END ITEM
 
@@ -1332,6 +1526,8 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Jol 2:17
+    reciprocal: yes
+    back: Jol 2:17
     position: 3
 END ITEM
 
@@ -1341,6 +1537,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Jer 4:8
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1350,6 +1547,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Jer 9:10
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1359,6 +1557,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: Gird
     target: Ezk 7:18
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1368,6 +1567,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: 1Co 9:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1377,6 +1577,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: Heb 7:13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1386,6 +1587,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: Heb 7:14
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1395,6 +1597,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: Isa 61:6
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1404,6 +1607,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: 1Co 4:1
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1413,6 +1617,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: 2Co 3:6
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1422,6 +1627,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: 2Co 6:4
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1431,6 +1637,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: ye ministers
     target: 2Co 11:23
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -1440,6 +1647,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: lie
     target: 2Sa 12:16
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -1449,6 +1657,8 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: lie
     target: 1Ki 21:27
+    reciprocal: yes
+    back: 1Ki 21:27
     position: 16
 END ITEM
 
@@ -1458,6 +1668,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: lie
     target: Jon 3:5-8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -1467,6 +1678,8 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: for
     target: Jol 1:9
+    reciprocal: yes
+    back: Jol 1:9
     position: 18
 END ITEM
 
@@ -1476,6 +1689,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: for
     target: Lev 2:8-10
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -1485,6 +1699,7 @@ ITEM @tsk1830
     verse: Jol 1:13
     catchword: for
     target: Num 29:6
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -1494,6 +1709,8 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: Sanctify
     target: Jol 2:15
+    reciprocal: yes
+    back: Jol 2:15
     position: 1
 END ITEM
 
@@ -1503,6 +1720,8 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: Sanctify
     target: Jol 2:16
+    reciprocal: yes
+    back: Jol 2:16
     position: 2
 END ITEM
 
@@ -1512,6 +1731,8 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: Sanctify
     target: 2Ch 20:3
+    reciprocal: yes
+    back: 2Ch 20:3
     position: 3
 END ITEM
 
@@ -1521,6 +1742,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: Sanctify
     target: 2Ch 20:4
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1530,6 +1752,8 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: or, day of restraint
     target: Lev 23:36
+    reciprocal: yes
+    back: Lev 23:36
     position: 5
 END ITEM
 
@@ -1539,6 +1763,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: or, day of restraint
     target: Neh 8:18
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1548,6 +1773,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: the elders
     target: Deu 29:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1557,6 +1783,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: the elders
     target: Deu 29:11
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1566,6 +1793,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: the elders
     target: 2Ch 20:13
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1575,6 +1803,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: the elders
     target: Neh 9:2
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1584,6 +1813,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: the elders
     target: Neh 9:3
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1593,6 +1823,7 @@ ITEM @tsk1830
     verse: Jol 1:14
     catchword: cry
     target: Jon 3:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1602,6 +1833,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: Alas
     target: Jol 2:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1611,6 +1843,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: Alas
     target: Jer 30:7
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1620,6 +1853,8 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: Alas
     target: Amo 5:16-18
+    reciprocal: yes
+    back: Amo 5:18
     position: 3
 END ITEM
 
@@ -1629,6 +1864,8 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Jol 2:1
+    reciprocal: yes
+    back: Jol 2:1
     position: 4
 END ITEM
 
@@ -1638,6 +1875,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Psa 37:13
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1647,6 +1885,8 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Isa 13:6-9
+    reciprocal: yes
+    back: Isa 13:6
     position: 6
 END ITEM
 
@@ -1656,6 +1896,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Ezk 7:2-12
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1665,6 +1906,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Ezk 12:22-28
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1674,6 +1916,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Zep 1:14-18
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1683,6 +1926,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Luk 19:41-44
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1692,6 +1936,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Jas 5:9
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1701,6 +1946,7 @@ ITEM @tsk1830
     verse: Jol 1:15
     catchword: the day of
     target: Rev 6:17
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1710,6 +1956,8 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: the meat
     target: Jol 1:5-9
+    reciprocal: yes
+    back: Jol 1:9
     position: 1
 END ITEM
 
@@ -1719,6 +1967,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: the meat
     target: Jol 1:13
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1728,6 +1977,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: the meat
     target: Amo 4:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1737,6 +1987,8 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: the meat
     target: Amo 4:7
+    reciprocal: yes
+    back: Amo 4:7
     position: 4
 END ITEM
 
@@ -1746,6 +1998,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Deu 12:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1755,6 +2008,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Deu 12:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1764,6 +2018,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Deu 12:11
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1773,6 +2028,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Deu 12:12
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1782,6 +2038,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Deu 16:10-15
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1791,6 +2048,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Psa 43:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -1800,6 +2058,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Psa 105:3
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1809,6 +2068,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Isa 62:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -1818,6 +2078,7 @@ ITEM @tsk1830
     verse: Jol 1:16
     catchword: joy
     target: Isa 62:9
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -1826,6 +2087,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:17
     target: Gen 23:16
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1843,6 +2105,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Jol 1:20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1851,6 +2114,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: 1Ki 18:5
+    reciprocal: yes
+    back: 1Ki 18:5
     position: 2
 END ITEM
 
@@ -1859,6 +2124,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Jer 12:4
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1867,6 +2133,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Jer 14:5
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1875,6 +2142,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Jer 14:6
+    reciprocal: yes
+    back: Jer 14:6
     position: 5
 END ITEM
 
@@ -1883,6 +2152,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Hos 4:3
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1891,6 +2161,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 1:18
     target: Rom 8:22
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1900,6 +2171,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Psa 50:15
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -1909,6 +2181,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Psa 91:15
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -1918,6 +2191,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Mic 7:7
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -1927,6 +2201,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Hab 3:17
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -1936,6 +2211,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Hab 3:18
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -1945,6 +2221,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Luk 18:1
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -1954,6 +2231,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Luk 18:7
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -1963,6 +2241,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Php 4:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -1972,6 +2251,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: to thee
     target: Php 4:7
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -1981,6 +2261,8 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: the fire
     target: Jol 2:3
+    reciprocal: yes
+    back: Jol 2:3
     position: 10
 END ITEM
 
@@ -1990,6 +2272,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: the fire
     target: Jer 9:10
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -1999,6 +2282,7 @@ ITEM @tsk1830
     verse: Jol 1:19
     catchword: the fire
     target: Amo 7:4
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2008,6 +2292,7 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: cry
     target: Job 38:41
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -2017,6 +2302,8 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: cry
     target: Psa 104:21
+    reciprocal: yes
+    back: Psa 104:21
     position: 2
 END ITEM
 
@@ -2026,6 +2313,7 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: cry
     target: Psa 145:15
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2035,6 +2323,7 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: cry
     target: Psa 147:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2044,6 +2333,7 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: the rivers
     target: 1Ki 17:7
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2053,6 +2343,7 @@ ITEM @tsk1830
     verse: Jol 1:20
     catchword: the rivers
     target: 1Ki 18:5
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2110,6 +2401,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: Blow
     target: Jol 2:15
+    reciprocal: yes
+    back: Jol 2:15
     position: 1
 END ITEM
 
@@ -2119,6 +2412,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: Blow
     target: Num 10:3
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2128,6 +2422,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: Blow
     target: Num 10:8
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2137,6 +2432,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: Blow
     target: Jer 4:5
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2146,6 +2442,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: Blow
     target: Hos 8:1
+    reciprocal: yes
+    back: Hos 8:1
     position: 5
 END ITEM
 
@@ -2155,6 +2453,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: or, cornet
     target: 1Ch 15:28
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2164,6 +2463,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: or, cornet
     target: Hos 5:8
+    reciprocal: yes
+    back: Hos 5:8
     position: 7
 END ITEM
 
@@ -2173,6 +2474,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Num 10:5-7
+    reciprocal: yes
+    back: Num 10:5
     position: 8
 END ITEM
 
@@ -2182,6 +2485,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Num 10:9
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2191,6 +2495,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Ezk 33:3
+    reciprocal: yes
+    back: Ezk 33:3
     position: 10
 END ITEM
 
@@ -2200,6 +2506,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Ezk 33:6
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2209,6 +2516,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Amo 3:6
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -2218,6 +2526,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: and sound
     target: Zep 1:16
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2227,6 +2536,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Jol 3:17
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2236,6 +2546,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Psa 87:1
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2245,6 +2556,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Dan 9:16
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -2254,6 +2566,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Dan 9:20
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2263,6 +2576,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Zep 3:11
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -2272,6 +2586,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: in my
     target: Zec 8:3
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -2281,6 +2596,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Ezr 9:3
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -2290,6 +2606,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Ezr 9:4
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -2299,6 +2616,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Psa 119:120
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -2308,6 +2626,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Isa 66:2
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -2317,6 +2636,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Isa 66:5
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2326,6 +2646,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Jer 5:22
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -2335,6 +2656,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Jer 16:7
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -2344,6 +2666,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Jer 16:10
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -2353,6 +2676,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Dan 6:26
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -2362,6 +2686,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: let
     target: Php 2:12
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -2371,6 +2696,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Jol 1:15
+    reciprocal: yes
+    back: Jol 1:15
     position: 30
 END ITEM
 
@@ -2380,6 +2707,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Isa 2:12
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -2389,6 +2717,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Ezk 7:5-7
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -2398,6 +2727,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Ezk 7:10
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -2407,6 +2737,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Ezk 7:12
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -2416,6 +2747,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Ezk 12:23
+    reciprocal: yes
+    back: Ezk 12:23
     position: 35
 END ITEM
 
@@ -2425,6 +2758,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Amo 8:2
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -2434,6 +2768,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Oba 1:15
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -2443,6 +2778,8 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Mal 4:1
+    reciprocal: yes
+    back: Mal 4:1
     position: 38
 END ITEM
 
@@ -2452,6 +2789,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: 1Th 5:2
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -2461,6 +2799,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: Jas 5:8
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -2470,6 +2809,7 @@ ITEM @tsk1830
     verse: Jol 2:1
     catchword: for the
     target: 1Pe 4:7
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -2478,6 +2818,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jol 2:10
+    reciprocal: yes
+    back: Jol 2:10
     position: 1
 END ITEM
 
@@ -2486,6 +2828,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jol 2:31
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2494,6 +2837,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jol 3:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2502,6 +2846,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jol 3:15
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2510,6 +2855,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Exo 20:21
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -2518,6 +2864,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Psa 97:2
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -2526,6 +2873,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Isa 5:30
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2534,6 +2882,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Isa 8:22
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2542,6 +2891,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jer 13:16
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2550,6 +2900,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Amo 5:18-20
+    reciprocal: yes
+    back: Amo 5:18
     position: 10
 END ITEM
 
@@ -2558,6 +2910,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Zep 1:14
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2566,6 +2919,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Zep 1:15
+    reciprocal: yes
+    back: Zep 1:15
     position: 12
 END ITEM
 
@@ -2574,6 +2929,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Heb 12:18
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2582,6 +2938,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:2
     target: Jud 1:13
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2591,6 +2948,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: as
     target: Amo 4:13
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -2600,6 +2958,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: a great
     target: Jol 2:5
+    reciprocal: yes
+    back: Jol 2:5
     position: 16
 END ITEM
 
@@ -2609,6 +2969,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: a great
     target: Jol 2:11
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -2618,6 +2979,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: a great
     target: Jol 2:25
+    reciprocal: yes
+    back: Jol 2:25
     position: 18
 END ITEM
 
@@ -2627,6 +2990,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: a great
     target: Jol 1:6
+    reciprocal: yes
+    back: Jol 1:6
     position: 19
 END ITEM
 
@@ -2636,6 +3001,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Jol 1:2
+    reciprocal: yes
+    back: Jol 1:2
     position: 20
 END ITEM
 
@@ -2645,6 +3012,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Jol 1:3
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -2654,6 +3022,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Exo 10:6
+    reciprocal: yes
+    back: Exo 10:6
     position: 22
 END ITEM
 
@@ -2663,6 +3033,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Exo 10:14
+    reciprocal: yes
+    back: Exo 10:14
     position: 23
 END ITEM
 
@@ -2672,6 +3044,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Dan 12:1
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -2681,6 +3054,8 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Mrk 13:19
+    reciprocal: yes
+    back: Mrk 13:19
     position: 25
 END ITEM
 
@@ -2690,6 +3065,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Deu 32:7
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -2699,6 +3075,7 @@ ITEM @tsk1830
     verse: Jol 2:2
     catchword: there
     target: Psa 10:6
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -2717,6 +3094,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: fire
     target: Jol 1:19
+    reciprocal: yes
+    back: Jol 1:19
     position: 1
 END ITEM
 
@@ -2726,6 +3105,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: fire
     target: Jol 1:20
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2735,6 +3115,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: fire
     target: Psa 50:3
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2744,6 +3125,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: fire
     target: Amo 7:4
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2753,6 +3135,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: the land
     target: Gen 2:8
+    reciprocal: yes
+    back: Gen 2:8
     position: 5
 END ITEM
 
@@ -2762,6 +3146,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: the land
     target: Gen 13:10
+    reciprocal: yes
+    back: Gen 13:10
     position: 6
 END ITEM
 
@@ -2771,6 +3157,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: the land
     target: Isa 51:3
+    reciprocal: yes
+    back: Isa 51:3
     position: 7
 END ITEM
 
@@ -2780,6 +3168,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: the land
     target: Ezk 31:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2789,6 +3178,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: the land
     target: Ezk 31:9
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -2798,6 +3188,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: and behind
     target: Jol 1:4-7
+    reciprocal: yes
+    back: Jol 1:6
     position: 10
 END ITEM
 
@@ -2807,6 +3199,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: and behind
     target: Exo 10:5
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -2816,6 +3209,8 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: and behind
     target: Exo 10:15
+    reciprocal: yes
+    back: Exo 10:15
     position: 12
 END ITEM
 
@@ -2825,6 +3220,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: and behind
     target: Jer 5:17
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -2834,6 +3230,7 @@ ITEM @tsk1830
     verse: Jol 2:3
     catchword: and behind
     target: Zec 7:14
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -2842,6 +3239,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:4
     target: Rev 9:7
+    reciprocal: yes
+    back: Rev 9:7
     position: 1
 END ITEM
 
@@ -2851,6 +3250,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: the noise
     target: Nam 2:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -2860,6 +3260,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: the noise
     target: Nam 2:4
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -2869,6 +3270,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: the noise
     target: Nam 3:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -2878,6 +3280,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: the noise
     target: Nam 3:3
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -2887,6 +3290,8 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: the noise
     target: Rev 9:9
+    reciprocal: yes
+    back: Rev 9:9
     position: 5
 END ITEM
 
@@ -2896,6 +3301,8 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: like the noise of a
     target: Isa 5:24
+    reciprocal: yes
+    back: Isa 5:24
     position: 6
 END ITEM
 
@@ -2905,6 +3312,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: like the noise of a
     target: Isa 30:30
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -2914,6 +3322,7 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: like the noise of a
     target: Mat 3:12
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -2923,6 +3332,8 @@ ITEM @tsk1830
     verse: Jol 2:5
     catchword: a strong
     target: Jol 2:2
+    reciprocal: yes
+    back: Jol 2:2
     position: 9
 END ITEM
 
@@ -2932,6 +3343,7 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Psa 119:83
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -2941,6 +3353,8 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Isa 13:8
+    reciprocal: yes
+    back: Isa 13:8
     position: 2
 END ITEM
 
@@ -2950,6 +3364,8 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Jer 8:21
+    reciprocal: yes
+    back: Jer 8:21
     position: 3
 END ITEM
 
@@ -2959,6 +3375,8 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Jer 30:6
+    reciprocal: yes
+    back: Jer 30:6
     position: 4
 END ITEM
 
@@ -2968,6 +3386,8 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Lam 4:8
+    reciprocal: yes
+    back: Lam 4:8
     position: 5
 END ITEM
 
@@ -2977,6 +3397,8 @@ ITEM @tsk1830
     verse: Jol 2:6
     catchword: all
     target: Nam 2:10
+    reciprocal: yes
+    back: Nam 2:10
     position: 6
 END ITEM
 
@@ -2994,6 +3416,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:7
     target: 2Sa 1:23
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3002,6 +3425,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:7
     target: 2Sa 2:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3010,6 +3434,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:7
     target: 2Sa 2:19
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3018,6 +3443,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:7
     target: Psa 19:5
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3026,6 +3452,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:7
     target: Isa 5:26-29
+    reciprocal: yes
+    back: Isa 5:26
     position: 5
 END ITEM
 
@@ -3035,6 +3463,7 @@ ITEM @tsk1830
     verse: Jol 2:7
     catchword: climb
     target: Jol 2:9
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3044,6 +3473,7 @@ ITEM @tsk1830
     verse: Jol 2:7
     catchword: climb
     target: 2Sa 5:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3053,6 +3483,7 @@ ITEM @tsk1830
     verse: Jol 2:7
     catchword: climb
     target: Jer 5:10
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3062,6 +3493,8 @@ ITEM @tsk1830
     verse: Jol 2:7
     catchword: they shall march
     target: Pro 30:27
+    reciprocal: yes
+    back: Pro 30:27
     position: 9
 END ITEM
 
@@ -3071,6 +3504,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: 2Ch 23:10
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3080,6 +3514,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: 2Ch 32:5
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3089,6 +3524,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: Neh 4:17
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3098,6 +3534,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: Neh 4:23
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3107,6 +3544,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: Job 33:18
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3116,6 +3554,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: Job 36:12
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3125,6 +3564,7 @@ ITEM @tsk1830
     verse: Jol 2:8
     catchword: or, dart
     target: Sng 4:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3134,6 +3574,7 @@ ITEM @tsk1830
     verse: Jol 2:9
     catchword: enter
     target: Exo 10:6
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3143,6 +3584,7 @@ ITEM @tsk1830
     verse: Jol 2:9
     catchword: enter
     target: Jer 9:21
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3152,6 +3594,7 @@ ITEM @tsk1830
     verse: Jol 2:9
     catchword: enter
     target: Jhn 10:1
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3161,6 +3604,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Psa 18:7
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3170,6 +3614,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Psa 114:7
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3179,6 +3624,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Nam 1:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3188,6 +3634,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Mat 27:51
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3197,6 +3644,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Rev 6:12
+    reciprocal: yes
+    back: Rev 6:12
     position: 5
 END ITEM
 
@@ -3206,6 +3655,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: earth
     target: Rev 20:11
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3215,6 +3665,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Jol 2:2
+    reciprocal: yes
+    back: Jol 2:2
     position: 7
 END ITEM
 
@@ -3224,6 +3676,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Jol 2:31
+    reciprocal: yes
+    back: Jol 2:31
     position: 8
 END ITEM
 
@@ -3233,6 +3687,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Jol 3:15
+    reciprocal: yes
+    back: Jol 3:15
     position: 9
 END ITEM
 
@@ -3242,6 +3698,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Isa 13:10
+    reciprocal: yes
+    back: Isa 13:10
     position: 10
 END ITEM
 
@@ -3251,6 +3709,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Isa 34:4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3260,6 +3719,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Jer 4:23
+    reciprocal: yes
+    back: Jer 4:23
     position: 12
 END ITEM
 
@@ -3269,6 +3730,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Ezk 32:7
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3278,6 +3740,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Amo 5:8
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3287,6 +3750,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Mat 24:29
+    reciprocal: yes
+    back: Mat 24:29
     position: 15
 END ITEM
 
@@ -3296,6 +3761,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Mrk 13:24
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3305,6 +3771,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Mrk 13:25
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3314,6 +3781,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Luk 21:25
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3323,6 +3791,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Luk 21:26
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3332,6 +3801,7 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Act 2:20
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3341,6 +3811,8 @@ ITEM @tsk1830
     verse: Jol 2:10
     catchword: the sun
     target: Rev 8:12
+    reciprocal: yes
+    back: Rev 8:12
     position: 21
 END ITEM
 
@@ -3350,6 +3822,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Jol 3:16
+    reciprocal: yes
+    back: Jol 3:16
     position: 1
 END ITEM
 
@@ -3359,6 +3833,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: 2Sa 22:14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3368,6 +3843,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: 2Sa 22:15
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3377,6 +3853,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Psa 46:6
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3386,6 +3863,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Isa 7:18
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3395,6 +3873,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Isa 13:4
+    reciprocal: yes
+    back: Isa 13:4
     position: 6
 END ITEM
 
@@ -3404,6 +3884,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Isa 42:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3413,6 +3894,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Jer 25:30
+    reciprocal: yes
+    back: Jer 25:30
     position: 8
 END ITEM
 
@@ -3422,6 +3905,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: utter
     target: Amo 1:2
+    reciprocal: yes
+    back: Amo 1:2
     position: 9
 END ITEM
 
@@ -3431,6 +3916,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: his army
     target: Jol 2:25
+    reciprocal: yes
+    back: Jol 2:25
     position: 10
 END ITEM
 
@@ -3440,6 +3927,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: he is
     target: Jer 50:34
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3449,6 +3937,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: he is
     target: Rev 18:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3458,6 +3947,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: the day
     target: Jer 30:7
+    reciprocal: yes
+    back: Jer 30:7
     position: 13
 END ITEM
 
@@ -3467,6 +3958,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: the day
     target: Amo 5:18
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3476,6 +3968,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: the day
     target: Amo 5:20
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -3485,6 +3978,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: the day
     target: Zep 1:15
+    reciprocal: yes
+    back: Zep 1:15
     position: 16
 END ITEM
 
@@ -3494,6 +3989,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: who
     target: Num 24:23
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3503,6 +3999,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: who
     target: Nam 1:6
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3512,6 +4009,7 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: who
     target: Mal 3:2
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3521,6 +4019,8 @@ ITEM @tsk1830
     verse: Jol 2:11
     catchword: who
     target: Rev 6:17
+    reciprocal: yes
+    back: Rev 6:17
     position: 20
 END ITEM
 
@@ -3530,6 +4030,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Deu 4:29
+    reciprocal: yes
+    back: Deu 4:29
     position: 1
 END ITEM
 
@@ -3539,6 +4041,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Deu 4:30
+    reciprocal: yes
+    back: Deu 4:30
     position: 2
 END ITEM
 
@@ -3548,6 +4052,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 1Sa 7:3
+    reciprocal: yes
+    back: 1Sa 7:3
     position: 3
 END ITEM
 
@@ -3557,6 +4063,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 1Ki 8:47-49
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3566,6 +4073,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 2Ch 6:38
+    reciprocal: yes
+    back: 2Ch 6:38
     position: 5
 END ITEM
 
@@ -3575,6 +4084,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 2Ch 6:39
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3584,6 +4094,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 2Ch 7:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3593,6 +4104,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: 2Ch 7:14
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3602,6 +4114,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Isa 55:6
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -3611,6 +4124,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Isa 55:7
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -3620,6 +4134,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Jer 4:1
+    reciprocal: yes
+    back: Jer 4:1
     position: 11
 END ITEM
 
@@ -3629,6 +4145,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Jer 29:12
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3638,6 +4155,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Jer 29:13
+    reciprocal: yes
+    back: Jer 29:13
     position: 13
 END ITEM
 
@@ -3647,6 +4166,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Lam 3:40
+    reciprocal: yes
+    back: Lam 3:40
     position: 14
 END ITEM
 
@@ -3656,6 +4177,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Lam 3:41
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -3665,6 +4187,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Hos 6:1
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3674,6 +4197,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Hos 12:6
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3683,6 +4207,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Hos 14:1
+    reciprocal: yes
+    back: Hos 14:1
     position: 18
 END ITEM
 
@@ -3692,6 +4218,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Zec 1:3
+    reciprocal: yes
+    back: Zec 1:3
     position: 19
 END ITEM
 
@@ -3701,6 +4229,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Zec 1:4
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -3710,6 +4239,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: turn
     target: Act 26:20
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -3719,6 +4249,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Jdg 20:26
+    reciprocal: yes
+    back: Jdg 20:26
     position: 22
 END ITEM
 
@@ -3728,6 +4260,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: 1Sa 7:6
+    reciprocal: yes
+    back: 1Sa 7:6
     position: 23
 END ITEM
 
@@ -3737,6 +4271,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: 2Ch 20:3
+    reciprocal: yes
+    back: 2Ch 20:3
     position: 24
 END ITEM
 
@@ -3746,6 +4282,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: 2Ch 20:4
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -3755,6 +4292,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Neh 9:1
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -3764,6 +4302,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Neh 9:2
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -3773,6 +4312,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Isa 22:12
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -3782,6 +4322,8 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Jon 3:5-8
+    reciprocal: yes
+    back: Jon 3:5
     position: 29
 END ITEM
 
@@ -3791,6 +4333,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Zec 7:3
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -3800,6 +4343,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Zec 7:5
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -3809,6 +4353,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Zec 12:10-14
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -3818,6 +4363,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Jas 4:8
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -3827,6 +4373,7 @@ ITEM @tsk1830
     verse: Jol 2:12
     catchword: with fasting
     target: Jas 4:9
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -3835,6 +4382,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: 2Ki 22:19
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -3843,6 +4391,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Psa 34:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -3851,6 +4400,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Psa 51:17
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -3859,6 +4409,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Isa 57:15
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -3867,6 +4418,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Isa 66:2
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -3875,6 +4427,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Ezk 9:4
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -3883,6 +4436,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Mat 5:3
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -3891,6 +4445,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:13
     target: Mat 5:4
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -3900,6 +4455,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: Gen 37:29
+    reciprocal: yes
+    back: Gen 37:29
     position: 9
 END ITEM
 
@@ -3909,6 +4466,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: Gen 37:34
+    reciprocal: yes
+    back: Gen 37:34
     position: 10
 END ITEM
 
@@ -3918,6 +4477,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 2Sa 1:11
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -3927,6 +4487,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 1Ki 21:27
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -3936,6 +4497,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 2Ki 5:7
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -3945,6 +4507,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 2Ki 6:30
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -3954,6 +4517,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 2Ki 22:11
+    reciprocal: yes
+    back: 2Ki 22:11
     position: 15
 END ITEM
 
@@ -3963,6 +4528,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: Job 1:20
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -3972,6 +4538,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: Isa 58:5
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -3981,6 +4548,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: Mat 6:16-18
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -3990,6 +4558,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: your garments
     target: 1Ti 4:8
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -3999,6 +4568,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Exo 34:6
+    reciprocal: yes
+    back: Exo 34:6
     position: 20
 END ITEM
 
@@ -4008,6 +4579,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Exo 34:7
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4017,6 +4589,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Num 14:18
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -4026,6 +4599,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Psa 86:5
+    reciprocal: yes
+    back: Psa 86:5
     position: 23
 END ITEM
 
@@ -4035,6 +4610,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Psa 86:15
+    reciprocal: yes
+    back: Psa 86:15
     position: 24
 END ITEM
 
@@ -4044,6 +4621,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Psa 145:7-9
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -4053,6 +4631,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Jon 4:2
+    reciprocal: yes
+    back: Jon 4:2
     position: 26
 END ITEM
 
@@ -4062,6 +4642,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Mic 7:18
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -4071,6 +4652,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Rom 2:4
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -4080,6 +4662,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Rom 5:20
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -4089,6 +4672,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Rom 5:21
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -4098,6 +4682,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: for
     target: Eph 2:4
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -4107,6 +4692,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: slow
     target: Neh 9:17
+    reciprocal: yes
+    back: Neh 9:17
     position: 32
 END ITEM
 
@@ -4116,6 +4703,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: slow
     target: Psa 103:8
+    reciprocal: yes
+    back: Psa 103:8
     position: 33
 END ITEM
 
@@ -4125,6 +4714,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: slow
     target: Nam 1:3
+    reciprocal: yes
+    back: Nam 1:3
     position: 34
 END ITEM
 
@@ -4134,6 +4725,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: slow
     target: Jas 1:19
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -4143,6 +4735,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: slow
     target: Jas 1:20
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -4152,6 +4745,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: and repenteth
     target: Psa 106:45
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -4161,6 +4755,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: and repenteth
     target: Jer 18:7
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -4170,6 +4765,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: and repenteth
     target: Jer 18:8
+    reciprocal: yes
+    back: Jer 18:8
     position: 39
 END ITEM
 
@@ -4179,6 +4776,7 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: and repenteth
     target: Amo 7:2-6
+    reciprocal: no
     position: 40
 END ITEM
 
@@ -4188,6 +4786,8 @@ ITEM @tsk1830
     verse: Jol 2:13
     catchword: and repenteth
     target: Jon 4:2
+    reciprocal: yes
+    back: Jon 4:2
     position: 41
 END ITEM
 
@@ -4197,6 +4797,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Exo 32:30
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4206,6 +4807,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Jos 14:12
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -4215,6 +4817,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: 1Sa 6:5
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4224,6 +4827,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: 2Sa 12:22
+    reciprocal: yes
+    back: 2Sa 12:22
     position: 4
 END ITEM
 
@@ -4233,6 +4838,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: 2Ki 19:4
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4242,6 +4848,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Amo 5:15
+    reciprocal: yes
+    back: Amo 5:15
     position: 6
 END ITEM
 
@@ -4251,6 +4859,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Jon 1:6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4260,6 +4869,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Jon 3:9
+    reciprocal: yes
+    back: Jon 3:9
     position: 8
 END ITEM
 
@@ -4269,6 +4880,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: Zep 2:3
+    reciprocal: yes
+    back: Zep 2:3
     position: 9
 END ITEM
 
@@ -4278,6 +4891,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: Who
     target: 2Ti 2:25
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4287,6 +4901,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: and leave
     target: Isa 65:8
+    reciprocal: yes
+    back: Isa 65:8
     position: 11
 END ITEM
 
@@ -4296,6 +4912,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: and leave
     target: Hag 2:19
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4305,6 +4922,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: and leave
     target: 2Co 9:5-11
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4314,6 +4932,8 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: even
     target: Jol 1:9
+    reciprocal: yes
+    back: Jol 1:9
     position: 14
 END ITEM
 
@@ -4323,6 +4943,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: even
     target: Jol 1:13
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4332,6 +4953,7 @@ ITEM @tsk1830
     verse: Jol 2:14
     catchword: even
     target: Jol 1:16
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4341,6 +4963,8 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: Blow
     target: Jol 2:1
+    reciprocal: yes
+    back: Jol 2:1
     position: 1
 END ITEM
 
@@ -4350,6 +4974,8 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: Blow
     target: Num 10:3
+    reciprocal: yes
+    back: Num 10:3
     position: 2
 END ITEM
 
@@ -4359,6 +4985,8 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: sanctify
     target: Jol 1:14
+    reciprocal: yes
+    back: Jol 1:14
     position: 3
 END ITEM
 
@@ -4368,6 +4996,7 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: sanctify
     target: 1Ki 21:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4377,6 +5006,7 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: sanctify
     target: 1Ki 21:12
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4386,6 +5016,7 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: sanctify
     target: 2Ki 10:20
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4395,6 +5026,8 @@ ITEM @tsk1830
     verse: Jol 2:15
     catchword: sanctify
     target: Jer 36:9
+    reciprocal: yes
+    back: Jer 36:9
     position: 7
 END ITEM
 
@@ -4404,6 +5037,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: Exo 19:10
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4413,6 +5047,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: Exo 19:15
+    reciprocal: yes
+    back: Exo 19:15
     position: 2
 END ITEM
 
@@ -4422,6 +5058,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: Exo 19:22
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4431,6 +5068,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: Jos 7:13
+    reciprocal: yes
+    back: Jos 7:13
     position: 4
 END ITEM
 
@@ -4440,6 +5079,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 1Sa 16:5
+    reciprocal: yes
+    back: 1Sa 16:5
     position: 5
 END ITEM
 
@@ -4449,6 +5090,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 29:5
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4458,6 +5100,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 29:23
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4467,6 +5110,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 29:24
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4476,6 +5120,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 30:17
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4485,6 +5130,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 30:19
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4494,6 +5140,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: 2Ch 35:6
+    reciprocal: yes
+    back: 2Ch 35:6
     position: 11
 END ITEM
 
@@ -4503,6 +5151,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: sanctify
     target: Job 1:5
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4512,6 +5161,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: Jol 1:14
+    reciprocal: yes
+    back: Jol 1:14
     position: 13
 END ITEM
 
@@ -4521,6 +5172,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: Deu 29:10
+    reciprocal: yes
+    back: Deu 29:10
     position: 14
 END ITEM
 
@@ -4530,6 +5183,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: Deu 29:11
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4539,6 +5193,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: 2Ch 20:13
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4548,6 +5203,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: Jon 3:7
+    reciprocal: yes
+    back: Jon 3:7
     position: 17
 END ITEM
 
@@ -4557,6 +5214,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: assemble
     target: Jon 3:8
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4566,6 +5224,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: let
     target: Zec 12:11-14
+    reciprocal: yes
+    back: Zec 12:12
     position: 19
 END ITEM
 
@@ -4575,6 +5235,7 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: let
     target: Mat 9:15
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -4584,6 +5245,8 @@ ITEM @tsk1830
     verse: Jol 2:16
     catchword: let
     target: 1Co 7:5
+    reciprocal: yes
+    back: 1Co 7:5
     position: 21
 END ITEM
 
@@ -4593,6 +5256,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: the priests
     target: Jol 1:9
+    reciprocal: yes
+    back: Jol 1:9
     position: 1
 END ITEM
 
@@ -4602,6 +5267,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: the priests
     target: Jol 1:13
+    reciprocal: yes
+    back: Jol 1:13
     position: 2
 END ITEM
 
@@ -4611,6 +5278,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: between
     target: 1Ki 6:3
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -4620,6 +5288,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: between
     target: 2Ch 8:12
+    reciprocal: yes
+    back: 2Ch 8:12
     position: 4
 END ITEM
 
@@ -4629,6 +5299,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: between
     target: Ezk 8:16
+    reciprocal: yes
+    back: Ezk 8:16
     position: 5
 END ITEM
 
@@ -4638,6 +5310,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: between
     target: Mat 23:35
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4647,6 +5320,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and let
     target: Hos 14:2
+    reciprocal: yes
+    back: Hos 14:2
     position: 7
 END ITEM
 
@@ -4656,6 +5331,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Exo 32:11-13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -4665,6 +5341,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Exo 34:9
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -4674,6 +5351,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Deu 9:16-29
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -4683,6 +5361,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Isa 37:20
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -4692,6 +5371,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Isa 64:9-12
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -4701,6 +5381,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Dan 9:18
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -4710,6 +5391,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Dan 9:19
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -4719,6 +5401,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Amo 7:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -4728,6 +5411,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Amo 7:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -4737,6 +5421,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: Spare
     target: Mal 1:9
+    reciprocal: yes
+    back: Mal 1:9
     position: 17
 END ITEM
 
@@ -4746,6 +5432,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 44:10-14
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -4755,6 +5442,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 74:10
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -4764,6 +5452,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 74:18-23
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -4773,6 +5462,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 79:4
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -4782,6 +5472,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 89:41
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -4791,6 +5482,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Psa 89:51
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -4800,6 +5492,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: and give
     target: Ezk 36:4-7
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -4809,6 +5502,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: that
     target: Neh 9:36
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -4818,6 +5512,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: that
     target: Isa 63:17-19
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -4827,6 +5522,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: or, use a byword against them
     target: Deu 28:37
+    reciprocal: yes
+    back: Deu 28:37
     position: 27
 END ITEM
 
@@ -4836,6 +5533,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: or, use a byword against them
     target: 1Ki 9:7
+    reciprocal: yes
+    back: 1Ki 9:7
     position: 28
 END ITEM
 
@@ -4845,6 +5544,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: or, use a byword against them
     target: 2Ch 7:20
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -4854,6 +5554,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: or, use a byword against them
     target: Psa 44:14
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -4863,6 +5564,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Num 14:14-16
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -4872,6 +5574,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Deu 32:27
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -4881,6 +5584,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Psa 42:10
+    reciprocal: yes
+    back: Psa 42:10
     position: 33
 END ITEM
 
@@ -4890,6 +5595,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Psa 79:10
+    reciprocal: yes
+    back: Psa 79:10
     position: 34
 END ITEM
 
@@ -4899,6 +5606,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Psa 115:2
+    reciprocal: yes
+    back: Psa 115:2
     position: 35
 END ITEM
 
@@ -4908,6 +5617,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Ezk 20:9
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -4917,6 +5627,8 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Mic 7:10
+    reciprocal: yes
+    back: Mic 7:10
     position: 37
 END ITEM
 
@@ -4926,6 +5638,7 @@ ITEM @tsk1830
     verse: Jol 2:17
     catchword: wherefore
     target: Mat 27:43
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -4935,6 +5648,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: be
     target: Isa 42:13
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -4944,6 +5658,8 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: be
     target: Zec 1:14
+    reciprocal: yes
+    back: Zec 1:14
     position: 2
 END ITEM
 
@@ -4953,6 +5669,8 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: be
     target: Zec 8:2
+    reciprocal: yes
+    back: Zec 8:2
     position: 3
 END ITEM
 
@@ -4962,6 +5680,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Deu 32:16
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -4971,6 +5690,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Deu 32:36
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -4980,6 +5700,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Deu 32:43
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -4989,6 +5710,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Jdg 10:16
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -4998,6 +5720,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Psa 103:13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5007,6 +5730,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Psa 103:17
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5016,6 +5740,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Isa 60:10
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5025,6 +5750,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Isa 63:9
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5034,6 +5760,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Isa 63:15
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5043,6 +5770,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Jer 31:20
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5052,6 +5780,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Lam 3:22
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5061,6 +5790,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Hos 11:8
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5070,6 +5800,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Hos 11:9
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5079,6 +5810,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Luk 15:20
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5088,6 +5820,7 @@ ITEM @tsk1830
     verse: Jol 2:18
     catchword: and pity
     target: Jas 5:11
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5097,6 +5830,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Jol 2:24
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5106,6 +5840,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Jol 1:10
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5115,6 +5850,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Isa 62:8
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -5124,6 +5860,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Isa 62:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5133,6 +5870,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Isa 65:21-24
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -5142,6 +5880,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Hos 2:15
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5151,6 +5890,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Amo 9:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5160,6 +5900,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Amo 9:14
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5169,6 +5910,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Hag 2:16-19
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5178,6 +5920,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Mal 3:10-12
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5187,6 +5930,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: I will send
     target: Mat 6:33
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5196,6 +5940,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: and ye
     target: Jol 2:26
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5205,6 +5950,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: and I
     target: Ezk 34:29
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5214,6 +5960,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: and I
     target: Ezk 36:15
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5223,6 +5970,7 @@ ITEM @tsk1830
     verse: Jol 2:19
     catchword: and I
     target: Ezk 39:29
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5232,6 +5980,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: remove
     target: Jol 2:2-11
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5241,6 +5990,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: remove
     target: Jol 1:4-6
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5250,6 +6000,8 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: remove
     target: Exo 10:19
+    reciprocal: yes
+    back: Exo 10:19
     position: 3
 END ITEM
 
@@ -5259,6 +6011,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: the northern
     target: Jer 1:14
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5268,6 +6021,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: the east
     target: Ezk 47:7
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -5277,6 +6031,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: the east
     target: Ezk 47:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5286,6 +6041,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: the east
     target: Ezk 47:18
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5295,6 +6051,8 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: the east
     target: Zec 14:8
+    reciprocal: yes
+    back: Zec 14:8
     position: 8
 END ITEM
 
@@ -5304,6 +6062,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: utmost
     target: Deu 11:24
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5313,6 +6072,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: his stink
     target: Ezk 39:12-16
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5322,6 +6082,7 @@ ITEM @tsk1830
     verse: Jol 2:20
     catchword: because
     target: 2Ki 8:13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5340,6 +6101,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Gen 15:1
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5349,6 +6111,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Isa 41:10
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5358,6 +6121,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Isa 54:4
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -5367,6 +6131,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Jer 30:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5376,6 +6141,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Jer 30:10
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -5385,6 +6151,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Zep 3:16
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5394,6 +6161,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Zep 3:17
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5403,6 +6171,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: Fear
     target: Zec 8:15
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5412,6 +6181,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Psa 65:12
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5421,6 +6191,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Psa 65:13
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5430,6 +6201,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Psa 96:11
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5439,6 +6211,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Psa 96:12
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5448,6 +6221,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Psa 98:8
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5457,6 +6231,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Isa 35:1
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5466,6 +6241,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Isa 44:23
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5475,6 +6251,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Isa 55:12
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5484,6 +6261,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: be glad
     target: Hos 2:21
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5493,6 +6271,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: Jol 2:20
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5502,6 +6281,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: Deu 4:32
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -5511,6 +6291,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: 1Sa 12:16
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5520,6 +6301,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: 1Sa 12:24
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5529,6 +6311,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: Psa 71:19
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -5538,6 +6321,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: Psa 126:1-3
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -5547,6 +6331,7 @@ ITEM @tsk1830
     verse: Jol 2:21
     catchword: for
     target: Jer 33:3
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -5556,6 +6341,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Jol 1:18-20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -5565,6 +6351,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 36:6
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5574,6 +6361,8 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 104:11-14
+    reciprocal: yes
+    back: Psa 104:14
     position: 3
 END ITEM
 
@@ -5583,6 +6372,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 104:27-29
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5592,6 +6382,8 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 145:15
+    reciprocal: yes
+    back: Psa 145:15
     position: 5
 END ITEM
 
@@ -5601,6 +6393,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 145:16
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5610,6 +6403,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 147:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5619,6 +6413,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Psa 147:9
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5628,6 +6423,8 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Isa 30:23
+    reciprocal: yes
+    back: Isa 30:23
     position: 9
 END ITEM
 
@@ -5637,6 +6434,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Isa 30:24
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5646,6 +6444,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: afraid
     target: Jon 4:11
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5655,6 +6454,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the pastures
     target: Jol 1:19
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5664,6 +6464,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the pastures
     target: Psa 65:12
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5673,6 +6474,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the pastures
     target: Isa 51:3
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5682,6 +6484,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Lev 26:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5691,6 +6494,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Lev 26:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5700,6 +6504,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Psa 67:6
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5709,6 +6514,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Psa 107:35-38
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5718,6 +6524,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Ezk 34:26
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -5727,6 +6534,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Ezk 34:27
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -5736,6 +6544,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Ezk 36:8
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -5745,6 +6554,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Ezk 36:30
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -5754,6 +6564,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Ezk 36:35
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -5763,6 +6574,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Hos 14:5-7
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -5772,6 +6584,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Amo 9:14
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -5781,6 +6594,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Amo 9:15
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -5790,6 +6604,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Hag 2:16
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -5799,6 +6614,8 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Zec 8:12
+    reciprocal: yes
+    back: Zec 8:12
     position: 28
 END ITEM
 
@@ -5808,6 +6625,8 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: for the tree
     target: Mal 3:10-12
+    reciprocal: yes
+    back: Mal 3:11
     position: 29
 END ITEM
 
@@ -5817,6 +6636,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: yield
     target: Gen 4:12
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -5826,6 +6646,7 @@ ITEM @tsk1830
     verse: Jol 2:22
     catchword: yield
     target: 1Co 3:7
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -5835,6 +6656,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: ye children
     target: Psa 149:2
+    reciprocal: yes
+    back: Psa 149:2
     position: 1
 END ITEM
 
@@ -5844,6 +6667,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: ye children
     target: Lam 4:2
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -5853,6 +6677,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: ye children
     target: Zec 9:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -5862,6 +6687,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: ye children
     target: Gal 4:26
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -5871,6 +6697,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: ye children
     target: Gal 4:27
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -5880,6 +6707,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Psa 28:7
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -5889,6 +6717,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Psa 32:11
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -5898,6 +6727,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Psa 33:1
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -5907,6 +6737,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Psa 95:1-3
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -5916,6 +6747,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Psa 104:34
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -5925,6 +6757,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Isa 12:2-6
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -5934,6 +6767,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Isa 41:16
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -5943,6 +6777,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Isa 61:10
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -5952,6 +6787,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Hab 3:17
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -5961,6 +6797,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Hab 3:18
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -5970,6 +6807,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Zep 3:14-17
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -5979,6 +6817,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Zec 9:9
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -5988,6 +6827,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Zec 10:7
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -5997,6 +6837,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Luk 1:46
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -6006,6 +6847,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Luk 1:47
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6015,6 +6857,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Php 3:1
+    reciprocal: yes
+    back: Php 3:1
     position: 21
 END ITEM
 
@@ -6024,6 +6868,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Php 3:3
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6033,6 +6878,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: rejoice
     target: Php 4:4
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -6042,6 +6888,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Jol 2:28
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -6051,6 +6898,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Jol 2:29
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -6060,6 +6908,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Deu 32:2
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -6069,6 +6918,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Job 33:23
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -6078,6 +6928,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Psa 72:6
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -6087,6 +6938,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Psa 72:7
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -6096,6 +6948,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Isa 30:21
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -6105,6 +6958,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Isa 30:23
+    reciprocal: yes
+    back: Isa 30:23
     position: 31
 END ITEM
 
@@ -6114,6 +6969,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: or, a teacher of righteousness
     target: Eph 4:8-11
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -6123,6 +6979,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Lev 26:4
+    reciprocal: yes
+    back: Lev 26:4
     position: 33
 END ITEM
 
@@ -6132,6 +6990,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Deu 11:14
+    reciprocal: yes
+    back: Deu 11:14
     position: 34
 END ITEM
 
@@ -6141,6 +7001,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Deu 28:12
+    reciprocal: yes
+    back: Deu 28:12
     position: 35
 END ITEM
 
@@ -6150,6 +7012,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Pro 16:15
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -6159,6 +7022,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Jer 3:3
+    reciprocal: no
     position: 37
 END ITEM
 
@@ -6168,6 +7032,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Hos 6:3
+    reciprocal: yes
+    back: Hos 6:3
     position: 38
 END ITEM
 
@@ -6177,6 +7043,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Zec 10:1
+    reciprocal: yes
+    back: Zec 10:1
     position: 39
 END ITEM
 
@@ -6186,6 +7054,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Jas 5:7
+    reciprocal: yes
+    back: Jas 5:7
     position: 40
 END ITEM
 
@@ -6195,6 +7065,7 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: he will
     target: Jas 5:8
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -6204,6 +7075,8 @@ ITEM @tsk1830
     verse: Jol 2:23
     catchword: in
     target: Amo 4:7
+    reciprocal: yes
+    back: Amo 4:7
     position: 42
 END ITEM
 
@@ -6221,6 +7094,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Jol 3:13
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -6229,6 +7103,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Jol 3:18
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6237,6 +7112,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Lev 26:10
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6245,6 +7121,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Pro 3:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6253,6 +7130,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Pro 3:10
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6261,6 +7139,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Amo 9:13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6269,6 +7148,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:24
     target: Mal 3:10
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6278,6 +7158,8 @@ ITEM @tsk1830
     verse: Jol 2:25
     catchword: that
     target: Jol 2:2-11
+    reciprocal: yes
+    back: Jol 2:2
     position: 1
 END ITEM
 
@@ -6287,6 +7169,8 @@ ITEM @tsk1830
     verse: Jol 2:25
     catchword: that
     target: Jol 1:4-7
+    reciprocal: yes
+    back: Jol 1:4
     position: 2
 END ITEM
 
@@ -6296,6 +7180,7 @@ ITEM @tsk1830
     verse: Jol 2:25
     catchword: that
     target: Zec 10:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6305,6 +7190,8 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Lev 26:5
+    reciprocal: yes
+    back: Lev 26:5
     position: 1
 END ITEM
 
@@ -6314,6 +7201,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Lev 26:26
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6323,6 +7211,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Deu 6:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -6332,6 +7221,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Deu 6:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6341,6 +7231,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Deu 8:10
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -6350,6 +7241,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Neh 9:25
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6359,6 +7251,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Psa 22:26
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6368,6 +7261,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Psa 103:5
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6377,6 +7271,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Pro 13:25
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6386,6 +7281,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Sng 5:1
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6395,6 +7291,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Isa 55:2
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6404,6 +7301,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Isa 62:8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6413,6 +7311,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Isa 62:9
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6422,6 +7321,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Mic 6:14
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6431,6 +7331,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Zec 9:15
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6440,6 +7341,8 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: Zec 9:17
+    reciprocal: yes
+    back: Zec 9:17
     position: 16
 END ITEM
 
@@ -6449,6 +7352,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: ye shall
     target: 1Ti 6:17
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6458,6 +7362,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: Deu 12:7
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -6467,6 +7372,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: Deu 12:12
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -6476,6 +7382,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: Deu 12:18
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6485,6 +7392,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: Deu 26:10
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -6494,6 +7402,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: Deu 26:11
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -6503,6 +7412,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and praise
     target: 1Ti 4:3-5
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -6512,6 +7422,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Jol 2:20
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -6521,6 +7432,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Jol 2:21
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -6530,6 +7442,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Gen 33:11
+    reciprocal: no
     position: 26
 END ITEM
 
@@ -6539,6 +7452,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Psa 13:6
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -6548,6 +7462,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Psa 72:18
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -6557,6 +7472,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Psa 116:7
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -6566,6 +7482,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Psa 126:2
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -6575,6 +7492,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Psa 126:3
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -6584,6 +7502,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: that
     target: Isa 25:1
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -6593,6 +7512,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Psa 25:2
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -6602,6 +7522,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Psa 25:3
+    reciprocal: no
     position: 34
 END ITEM
 
@@ -6611,6 +7532,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Psa 37:19
+    reciprocal: no
     position: 35
 END ITEM
 
@@ -6620,6 +7542,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Isa 29:22
+    reciprocal: no
     position: 36
 END ITEM
 
@@ -6629,6 +7552,8 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Isa 45:17
+    reciprocal: yes
+    back: Isa 45:17
     position: 37
 END ITEM
 
@@ -6638,6 +7563,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Isa 49:23
+    reciprocal: no
     position: 38
 END ITEM
 
@@ -6647,6 +7573,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Isa 54:4
+    reciprocal: no
     position: 39
 END ITEM
 
@@ -6656,6 +7583,8 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Zep 3:11
+    reciprocal: yes
+    back: Zep 3:11
     position: 40
 END ITEM
 
@@ -6665,6 +7594,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Rom 5:5
+    reciprocal: no
     position: 41
 END ITEM
 
@@ -6674,6 +7604,8 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Rom 9:33
+    reciprocal: yes
+    back: Rom 9:33
     position: 42
 END ITEM
 
@@ -6683,6 +7615,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: Rom 10:11
+    reciprocal: no
     position: 43
 END ITEM
 
@@ -6692,6 +7625,7 @@ ITEM @tsk1830
     verse: Jol 2:26
     catchword: and my
     target: 1Jn 2:28
+    reciprocal: no
     position: 44
 END ITEM
 
@@ -6701,6 +7635,8 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Jol 3:17
+    reciprocal: yes
+    back: Jol 3:17
     position: 1
 END ITEM
 
@@ -6710,6 +7646,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Lev 26:11
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -6719,6 +7656,8 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Lev 26:12
+    reciprocal: yes
+    back: Lev 26:12
     position: 3
 END ITEM
 
@@ -6728,6 +7667,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Deu 23:14
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -6737,6 +7677,8 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Psa 46:5
+    reciprocal: yes
+    back: Psa 46:5
     position: 5
 END ITEM
 
@@ -6746,6 +7688,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Psa 68:18
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -6755,6 +7698,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Isa 12:6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -6764,6 +7708,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Ezk 37:26-28
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6773,6 +7718,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Zep 3:17
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -6782,6 +7728,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: 2Co 6:16
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6791,6 +7738,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: I am
     target: Rev 21:3
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6800,6 +7748,8 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Isa 45:5
+    reciprocal: yes
+    back: Isa 45:5
     position: 12
 END ITEM
 
@@ -6809,6 +7759,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Isa 45:18
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -6818,6 +7769,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Isa 45:21
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -6827,6 +7779,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Isa 45:22
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -6836,6 +7789,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Isa 53:6
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -6845,6 +7799,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Ezk 39:22
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -6854,6 +7809,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: that I
     target: Ezk 39:28
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -6863,6 +7819,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: and my
     target: Jol 2:26
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -6872,6 +7829,7 @@ ITEM @tsk1830
     verse: Jol 2:27
     catchword: and my
     target: 1Pe 2:6
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -6881,6 +7839,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Pro 1:23
+    reciprocal: yes
+    back: Pro 1:23
     position: 1
 END ITEM
 
@@ -6890,6 +7850,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Isa 32:15
+    reciprocal: yes
+    back: Isa 32:15
     position: 2
 END ITEM
 
@@ -6899,6 +7861,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Isa 44:3
+    reciprocal: yes
+    back: Isa 44:3
     position: 3
 END ITEM
 
@@ -6908,6 +7872,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Ezk 39:29
+    reciprocal: yes
+    back: Ezk 39:29
     position: 4
 END ITEM
 
@@ -6917,6 +7883,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Jhn 7:39
+    reciprocal: yes
+    back: Jhn 7:39
     position: 5
 END ITEM
 
@@ -6926,6 +7894,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: that I
     target: Act 2:16-18
+    reciprocal: yes
+    back: Act 2:16
     position: 6
 END ITEM
 
@@ -6935,6 +7905,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Isa 40:5
+    reciprocal: yes
+    back: Isa 40:5
     position: 7
 END ITEM
 
@@ -6944,6 +7916,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Isa 49:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -6953,6 +7926,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Zec 12:10
+    reciprocal: yes
+    back: Zec 12:10
     position: 9
 END ITEM
 
@@ -6962,6 +7937,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Luk 3:6
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -6971,6 +7947,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 2:2-4
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -6980,6 +7957,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 2:33
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -6989,6 +7967,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 2:39
+    reciprocal: yes
+    back: Act 2:39
     position: 13
 END ITEM
 
@@ -6998,6 +7978,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 10:44-47
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7007,6 +7988,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 11:15-18
+    reciprocal: yes
+    back: Act 11:16
     position: 15
 END ITEM
 
@@ -7016,6 +7999,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 15:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -7025,6 +8009,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: upon
     target: Act 15:8
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7034,6 +8019,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: your daughters
     target: Isa 54:13
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -7043,6 +8029,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: your daughters
     target: Act 21:9
+    reciprocal: yes
+    back: Act 21:9
     position: 19
 END ITEM
 
@@ -7052,6 +8040,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: your daughters
     target: Gal 3:28
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7061,6 +8050,8 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: dream
     target: Gen 37:5-10
+    reciprocal: yes
+    back: Gen 37:5
     position: 21
 END ITEM
 
@@ -7070,6 +8061,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: dream
     target: Num 12:6
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -7079,6 +8071,7 @@ ITEM @tsk1830
     verse: Jol 2:28
     catchword: dream
     target: Jer 23:28
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7087,6 +8080,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:29
     target: 1Co 12:13
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7095,6 +8089,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:29
     target: Gal 3:28
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7103,6 +8098,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:29
     target: Col 3:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7112,6 +8108,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Mat 24:29
+    reciprocal: yes
+    back: Mat 24:29
     position: 1
 END ITEM
 
@@ -7121,6 +8119,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Mrk 13:24
+    reciprocal: yes
+    back: Mrk 13:24
     position: 2
 END ITEM
 
@@ -7130,6 +8130,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Luk 21:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7139,6 +8140,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Luk 21:25
+    reciprocal: yes
+    back: Luk 21:25
     position: 4
 END ITEM
 
@@ -7148,6 +8151,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Luk 21:26
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7157,6 +8161,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Act 2:19
+    reciprocal: yes
+    back: Act 2:19
     position: 6
 END ITEM
 
@@ -7166,6 +8172,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Act 2:20
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7175,6 +8182,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: I will
     target: Rev 6:12-17
+    reciprocal: yes
+    back: Rev 6:12
     position: 8
 END ITEM
 
@@ -7184,6 +8193,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Gen 19:28
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7193,6 +8203,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Jos 8:20
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -7202,6 +8213,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Jdg 20:38
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7211,6 +8223,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Jdg 20:40
+    reciprocal: yes
+    back: Jdg 20:40
     position: 12
 END ITEM
 
@@ -7220,6 +8234,8 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Sng 3:6
+    reciprocal: yes
+    back: Sng 3:6
     position: 13
 END ITEM
 
@@ -7229,6 +8245,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Rev 18:9
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7238,6 +8255,7 @@ ITEM @tsk1830
     verse: Jol 2:30
     catchword: pillars
     target: Rev 18:18
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7247,6 +8265,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Jol 2:10
+    reciprocal: yes
+    back: Jol 2:10
     position: 1
 END ITEM
 
@@ -7256,6 +8276,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Jol 3:1
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7265,6 +8286,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Jol 3:15
+    reciprocal: yes
+    back: Jol 3:15
     position: 3
 END ITEM
 
@@ -7274,6 +8297,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Isa 13:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7283,6 +8307,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Isa 13:10
+    reciprocal: yes
+    back: Isa 13:10
     position: 5
 END ITEM
 
@@ -7292,6 +8318,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Isa 34:4
+    reciprocal: yes
+    back: Isa 34:4
     position: 6
 END ITEM
 
@@ -7301,6 +8329,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Isa 34:5
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7310,6 +8339,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Mat 24:29
+    reciprocal: yes
+    back: Mat 24:29
     position: 8
 END ITEM
 
@@ -7319,6 +8350,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Mat 27:45
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7328,6 +8360,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Mrk 13:24
+    reciprocal: yes
+    back: Mrk 13:24
     position: 10
 END ITEM
 
@@ -7337,6 +8371,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Mrk 13:25
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7346,6 +8381,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Luk 21:25
+    reciprocal: yes
+    back: Luk 21:25
     position: 12
 END ITEM
 
@@ -7355,6 +8392,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Rev 6:12
+    reciprocal: yes
+    back: Rev 6:12
     position: 13
 END ITEM
 
@@ -7364,6 +8403,7 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: sun
     target: Rev 6:13
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -7373,6 +8413,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: the great
     target: Zep 1:14-16
+    reciprocal: yes
+    back: Zep 1:14
     position: 15
 END ITEM
 
@@ -7382,6 +8424,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: the great
     target: Mal 4:1
+    reciprocal: yes
+    back: Mal 4:1
     position: 16
 END ITEM
 
@@ -7391,6 +8435,8 @@ ITEM @tsk1830
     verse: Jol 2:31
     catchword: the great
     target: Mal 4:5
+    reciprocal: yes
+    back: Mal 4:5
     position: 17
 END ITEM
 
@@ -7399,6 +8445,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: Psa 50:15
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7407,6 +8454,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: Jer 33:3
+    reciprocal: yes
+    back: Jer 33:3
     position: 2
 END ITEM
 
@@ -7415,6 +8464,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: Zec 13:9
+    reciprocal: yes
+    back: Zec 13:9
     position: 3
 END ITEM
 
@@ -7423,6 +8474,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: Act 2:21
+    reciprocal: yes
+    back: Act 2:21
     position: 4
 END ITEM
 
@@ -7431,6 +8484,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: Rom 10:11-14
+    reciprocal: yes
+    back: Rom 10:13
     position: 5
 END ITEM
 
@@ -7439,6 +8494,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 2:32
     target: 1Co 1:2
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7448,6 +8504,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Isa 46:13
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7457,6 +8514,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Isa 59:20
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7466,6 +8524,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Isa 59:21
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -7475,6 +8534,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Oba 1:17
+    reciprocal: yes
+    back: Oba 1:17
     position: 10
 END ITEM
 
@@ -7484,6 +8545,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Oba 1:21
+    reciprocal: yes
+    back: Oba 1:21
     position: 11
 END ITEM
 
@@ -7493,6 +8556,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Jhn 4:22
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7502,6 +8566,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Rom 11:26
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -7511,6 +8576,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: for
     target: Heb 12:22
+    reciprocal: yes
+    back: Heb 12:22
     position: 14
 END ITEM
 
@@ -7520,6 +8587,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Isa 10:22
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7529,6 +8597,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Isa 11:11
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -7538,6 +8607,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Isa 11:16
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7547,6 +8617,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Jer 31:7
+    reciprocal: yes
+    back: Jer 31:7
     position: 18
 END ITEM
 
@@ -7556,6 +8628,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Mic 4:6
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -7565,6 +8638,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Mic 4:7
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7574,6 +8648,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Mic 5:3
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7583,6 +8658,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Mic 5:7
+    reciprocal: yes
+    back: Mic 5:7
     position: 22
 END ITEM
 
@@ -7592,6 +8669,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Mic 5:8
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -7601,6 +8679,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Jhn 10:16
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -7610,6 +8689,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Act 2:39
+    reciprocal: yes
+    back: Act 2:39
     position: 25
 END ITEM
 
@@ -7619,6 +8700,8 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Act 15:17
+    reciprocal: yes
+    back: Act 15:17
     position: 26
 END ITEM
 
@@ -7628,6 +8711,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Rom 8:28-30
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -7637,6 +8721,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Rom 9:24
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -7646,6 +8731,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Rom 9:27
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -7655,6 +8741,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Rom 11:5
+    reciprocal: no
     position: 30
 END ITEM
 
@@ -7664,6 +8751,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: Rom 11:7
+    reciprocal: no
     position: 31
 END ITEM
 
@@ -7673,6 +8761,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: 2Th 2:13
+    reciprocal: no
     position: 32
 END ITEM
 
@@ -7682,6 +8771,7 @@ ITEM @tsk1830
     verse: Jol 2:32
     catchword: and in
     target: 2Th 2:14
+    reciprocal: no
     position: 33
 END ITEM
 
@@ -7715,6 +8805,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: in those
     target: Jol 2:29
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -7724,6 +8815,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: in those
     target: Dan 12:1
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -7733,6 +8825,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: in those
     target: Zep 3:19
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7742,6 +8835,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: in those
     target: Zep 3:20
+    reciprocal: yes
+    back: Zep 3:20
     position: 4
 END ITEM
 
@@ -7751,6 +8846,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Deu 30:3
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7760,6 +8856,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: 2Ch 6:37
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7769,6 +8866,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: 2Ch 6:38
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -7778,6 +8876,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Psa 14:7
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7787,6 +8886,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Psa 85:1
+    reciprocal: yes
+    back: Psa 85:1
     position: 9
 END ITEM
 
@@ -7796,6 +8897,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Isa 11:11-16
+    reciprocal: yes
+    back: Isa 11:11
     position: 10
 END ITEM
 
@@ -7805,6 +8908,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Jer 16:15
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -7814,6 +8918,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Jer 23:3-8
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -7823,6 +8928,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Jer 29:14
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -7832,6 +8938,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Jer 30:3
+    reciprocal: yes
+    back: Jer 30:3
     position: 14
 END ITEM
 
@@ -7841,6 +8949,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Jer 30:18
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -7850,6 +8959,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 16:53
+    reciprocal: yes
+    back: Ezk 16:53
     position: 16
 END ITEM
 
@@ -7859,6 +8970,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 37:21
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -7868,6 +8980,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 37:22
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -7877,6 +8990,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 38:14-18
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -7886,6 +9000,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 39:25
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -7895,6 +9010,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 39:28
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -7904,6 +9020,7 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Ezk 39:29
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -7913,6 +9030,8 @@ ITEM @tsk1830
     verse: Jol 3:1
     catchword: when
     target: Amo 9:14
+    reciprocal: yes
+    back: Amo 9:14
     position: 23
 END ITEM
 
@@ -7922,6 +9041,8 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Zep 3:8
+    reciprocal: yes
+    back: Zep 3:8
     position: 1
 END ITEM
 
@@ -7931,6 +9052,8 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Zec 14:2-4
+    reciprocal: yes
+    back: Zec 14:2
     position: 2
 END ITEM
 
@@ -7940,6 +9063,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Rev 16:14
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -7949,6 +9073,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Rev 16:16
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -7958,6 +9083,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Rev 19:19-21
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -7967,6 +9093,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: also
     target: Rev 20:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -7976,6 +9103,8 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: the valley
     target: Jol 3:12
+    reciprocal: yes
+    back: Jol 3:12
     position: 7
 END ITEM
 
@@ -7985,6 +9114,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: the valley
     target: 2Ch 20:26
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -7994,6 +9124,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: the valley
     target: Ezk 39:11
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8003,6 +9134,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: the valley
     target: Zec 14:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8012,6 +9144,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Isa 66:16
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8021,6 +9154,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Ezk 38:22
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8030,6 +9164,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Amo 1:11
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8039,6 +9174,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Oba 1:10-16
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8048,6 +9184,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Zec 12:3
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8057,6 +9194,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Zec 12:4
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8066,6 +9204,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Rev 11:18
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8075,6 +9214,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Rev 16:6
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8084,6 +9224,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Rev 18:20
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -8093,6 +9234,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: will plead
     target: Rev 18:21
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -8102,6 +9244,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: and parted
     target: Jer 12:14
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -8111,6 +9254,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: and parted
     target: Jer 49:1
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -8120,6 +9264,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: and parted
     target: Ezk 25:8
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -8129,6 +9274,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: and parted
     target: Ezk 35:10
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -8138,6 +9284,7 @@ ITEM @tsk1830
     verse: Jol 3:2
     catchword: and parted
     target: Zep 2:8-10
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -8146,6 +9293,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: 2Ch 28:8
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8154,6 +9302,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: 2Ch 28:9
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8162,6 +9311,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: Amo 2:6
+    reciprocal: yes
+    back: Amo 2:6
     position: 3
 END ITEM
 
@@ -8170,6 +9321,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: Oba 1:11
+    reciprocal: yes
+    back: Oba 1:11
     position: 4
 END ITEM
 
@@ -8178,6 +9331,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: Nam 3:10
+    reciprocal: yes
+    back: Nam 3:10
     position: 5
 END ITEM
 
@@ -8186,6 +9341,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:3
     target: Rev 18:13
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8195,6 +9351,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: and what
     target: Jdg 11:12
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8204,6 +9361,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: and what
     target: 2Ch 21:16
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8213,6 +9371,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: and what
     target: 2Ch 28:17
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8222,6 +9381,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: and what
     target: 2Ch 28:18
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8231,6 +9391,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: and what
     target: Act 9:4
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8240,6 +9401,8 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: O Tyre
     target: Amo 1:6-10
+    reciprocal: yes
+    back: Amo 1:9
     position: 6
 END ITEM
 
@@ -8249,6 +9412,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: O Tyre
     target: Amo 1:12-14
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8258,6 +9422,8 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: O Tyre
     target: Zec 9:2-8
+    reciprocal: yes
+    back: Zec 9:2
     position: 8
 END ITEM
 
@@ -8267,6 +9433,8 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: will ye
     target: Ezk 25:12-17
+    reciprocal: yes
+    back: Ezk 25:15
     position: 9
 END ITEM
 
@@ -8276,6 +9444,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: Deu 32:35
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8285,6 +9454,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: Isa 34:8
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8294,6 +9464,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: Isa 59:18
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8303,6 +9474,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: Jer 51:6
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8312,6 +9484,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: Luk 18:7
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8321,6 +9494,7 @@ ITEM @tsk1830
     verse: Jol 3:4
     catchword: swiftly
     target: 2Th 1:6
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8330,6 +9504,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 12:18
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8339,6 +9514,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 16:8
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8348,6 +9524,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 18:15
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8357,6 +9534,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 18:16
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8366,6 +9544,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 24:13
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8375,6 +9554,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: 2Ki 25:13-17
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8384,6 +9564,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: Jer 50:28
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8393,6 +9574,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: Jer 51:11
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8402,6 +9584,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: Dan 5:2
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8411,6 +9594,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: ye
     target: Dan 5:3
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8420,6 +9604,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: into
     target: 1Sa 5:2-5
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8429,6 +9614,7 @@ ITEM @tsk1830
     verse: Jol 3:5
     catchword: into
     target: Dan 11:38
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8447,6 +9633,7 @@ ITEM @tsk1830
     verse: Jol 3:6
     catchword: have ye
     target: Jol 3:3
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8456,6 +9643,7 @@ ITEM @tsk1830
     verse: Jol 3:6
     catchword: have ye
     target: Jol 3:8
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8465,6 +9653,8 @@ ITEM @tsk1830
     verse: Jol 3:6
     catchword: have ye
     target: Deu 28:32
+    reciprocal: yes
+    back: Deu 28:32
     position: 3
 END ITEM
 
@@ -8474,6 +9664,8 @@ ITEM @tsk1830
     verse: Jol 3:6
     catchword: have ye
     target: Deu 28:68
+    reciprocal: yes
+    back: Deu 28:68
     position: 4
 END ITEM
 
@@ -8483,6 +9675,7 @@ ITEM @tsk1830
     verse: Jol 3:6
     catchword: have ye
     target: Ezk 27:13
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8501,6 +9694,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Isa 11:12
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8510,6 +9704,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Isa 43:5
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8519,6 +9714,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Isa 43:6
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8528,6 +9724,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Isa 49:12
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8537,6 +9734,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Jer 23:8
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8546,6 +9744,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Jer 30:10
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8555,6 +9754,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Jer 30:16
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8564,6 +9764,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Jer 31:8
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8573,6 +9774,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Jer 32:37
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -8582,6 +9784,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Ezk 34:12
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8591,6 +9794,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Ezk 34:13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -8600,6 +9804,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Ezk 36:24
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -8609,6 +9814,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Ezk 38:8
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -8618,6 +9824,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: I will
     target: Zec 10:6-10
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -8627,6 +9834,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Jol 3:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -8636,6 +9844,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Jdg 1:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -8645,6 +9854,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: 1Sa 15:33
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -8654,6 +9864,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Est 7:10
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -8663,6 +9874,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Mat 7:2
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -8672,6 +9884,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: 2Th 1:6
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -8681,6 +9894,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Jas 2:13
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -8690,6 +9904,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Rev 13:10
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -8699,6 +9914,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Rev 16:6
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -8708,6 +9924,7 @@ ITEM @tsk1830
     verse: Jol 3:7
     catchword: and will
     target: Rev 19:2
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -8717,6 +9934,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: I will
     target: Deu 32:30
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8726,6 +9944,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: I will
     target: Jdg 2:14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8735,6 +9954,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: I will
     target: Jdg 4:2
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8744,6 +9964,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: I will
     target: Jdg 4:9
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8753,6 +9974,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: your sons
     target: Isa 14:1
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8762,6 +9984,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: your sons
     target: Isa 14:2
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8771,6 +9994,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: your sons
     target: Isa 60:14
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -8780,6 +10004,8 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: Sabeans
     target: Job 1:15
+    reciprocal: yes
+    back: Job 1:15
     position: 8
 END ITEM
 
@@ -8789,6 +10015,8 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: Sabeans
     target: Ezk 23:42
+    reciprocal: yes
+    back: Ezk 23:42
     position: 9
 END ITEM
 
@@ -8798,6 +10026,7 @@ ITEM @tsk1830
     verse: Jol 3:8
     catchword: far off
     target: Jer 6:20
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8807,6 +10036,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Proclaim
     target: Psa 96:10
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8816,6 +10046,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Proclaim
     target: Isa 34:1
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -8825,6 +10056,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Proclaim
     target: Jer 31:10
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8834,6 +10066,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Proclaim
     target: Jer 50:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -8843,6 +10076,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Heb sanctify
     target: Ezk 21:21
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8852,6 +10086,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: Heb sanctify
     target: Ezk 21:22
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -8861,6 +10096,8 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: wake
     target: Isa 8:9
+    reciprocal: yes
+    back: Isa 8:9
     position: 7
 END ITEM
 
@@ -8870,6 +10107,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: wake
     target: Isa 8:10
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -8879,6 +10117,8 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: wake
     target: Jer 46:3
+    reciprocal: yes
+    back: Jer 46:3
     position: 9
 END ITEM
 
@@ -8888,6 +10128,7 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: wake
     target: Jer 46:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -8897,6 +10138,8 @@ ITEM @tsk1830
     verse: Jol 3:9
     catchword: wake
     target: Ezk 38:7
+    reciprocal: yes
+    back: Ezk 38:7
     position: 11
 END ITEM
 
@@ -8906,6 +10149,8 @@ ITEM @tsk1830
     verse: Jol 3:10
     catchword: your plowshares
     target: Isa 2:4
+    reciprocal: yes
+    back: Isa 2:4
     position: 1
 END ITEM
 
@@ -8915,6 +10160,8 @@ ITEM @tsk1830
     verse: Jol 3:10
     catchword: your plowshares
     target: Mic 4:3
+    reciprocal: yes
+    back: Mic 4:3
     position: 2
 END ITEM
 
@@ -8924,6 +10171,7 @@ ITEM @tsk1830
     verse: Jol 3:10
     catchword: your plowshares
     target: Luk 22:36
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8933,6 +10181,8 @@ ITEM @tsk1830
     verse: Jol 3:10
     catchword: let
     target: 2Ch 25:8
+    reciprocal: yes
+    back: 2Ch 25:8
     position: 4
 END ITEM
 
@@ -8942,6 +10192,8 @@ ITEM @tsk1830
     verse: Jol 3:10
     catchword: let
     target: Zec 12:8
+    reciprocal: yes
+    back: Zec 12:8
     position: 5
 END ITEM
 
@@ -8951,6 +10203,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Jol 3:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -8960,6 +10213,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Ezk 38:9-18
+    reciprocal: yes
+    back: Ezk 38:17
     position: 2
 END ITEM
 
@@ -8969,6 +10224,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Mic 4:12
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -8978,6 +10234,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Zep 3:8
+    reciprocal: yes
+    back: Zep 3:8
     position: 4
 END ITEM
 
@@ -8987,6 +10245,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Zec 14:2
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -8996,6 +10255,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Zec 14:3
+    reciprocal: yes
+    back: Zec 14:3
     position: 6
 END ITEM
 
@@ -9005,6 +10266,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Rev 16:14-16
+    reciprocal: yes
+    back: Rev 16:14
     position: 7
 END ITEM
 
@@ -9014,6 +10277,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Rev 19:19
+    reciprocal: yes
+    back: Rev 19:19
     position: 8
 END ITEM
 
@@ -9023,6 +10288,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Rev 19:20
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9032,6 +10298,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Rev 20:8
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -9041,6 +10308,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: Assemble
     target: Rev 20:9
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -9050,6 +10318,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: Psa 103:20
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9059,6 +10328,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: Isa 10:34
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9068,6 +10338,8 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: Isa 13:3
+    reciprocal: yes
+    back: Isa 13:3
     position: 14
 END ITEM
 
@@ -9077,6 +10349,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: Isa 37:36
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -9086,6 +10359,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: 2Th 1:7
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -9095,6 +10369,7 @@ ITEM @tsk1830
     verse: Jol 3:11
     catchword: or, the Lord shall bring down thy mighty ones.mighty
     target: Rev 19:14
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -9104,6 +10379,8 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Jol 3:2
+    reciprocal: yes
+    back: Jol 3:2
     position: 1
 END ITEM
 
@@ -9113,6 +10390,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Jol 3:14
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -9122,6 +10400,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: 2Ch 20:26
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -9131,6 +10410,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Ezk 39:11
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9140,6 +10420,8 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Zec 14:4
+    reciprocal: yes
+    back: Zec 14:4
     position: 5
 END ITEM
 
@@ -9149,6 +10431,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 2:8
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -9158,6 +10441,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 2:9
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -9167,6 +10451,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 7:6
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9176,6 +10461,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 76:8
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9185,6 +10471,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 76:9
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -9194,6 +10481,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 96:13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -9203,6 +10491,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 98:9
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9212,6 +10501,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 110:5
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9221,6 +10511,8 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Psa 110:6
+    reciprocal: yes
+    back: Psa 110:6
     position: 14
 END ITEM
 
@@ -9230,6 +10522,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Isa 2:4
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -9239,6 +10532,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Isa 3:13
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -9248,6 +10542,8 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Ezk 30:3
+    reciprocal: yes
+    back: Ezk 30:3
     position: 17
 END ITEM
 
@@ -9257,6 +10553,8 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Mic 4:3
+    reciprocal: yes
+    back: Mic 4:3
     position: 18
 END ITEM
 
@@ -9266,6 +10564,7 @@ ITEM @tsk1830
     verse: Jol 3:12
     catchword: valley
     target: Rev 19:11
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -9275,6 +10574,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the sickle
     target: Deu 16:9
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -9284,6 +10584,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the sickle
     target: Mrk 4:29
+    reciprocal: yes
+    back: Mrk 4:29
     position: 2
 END ITEM
 
@@ -9293,6 +10595,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the sickle
     target: Rev 14:15
+    reciprocal: yes
+    back: Rev 14:15
     position: 3
 END ITEM
 
@@ -9302,6 +10606,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the sickle
     target: Rev 14:16
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9311,6 +10616,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the harvest
     target: Jer 51:33
+    reciprocal: yes
+    back: Jer 51:33
     position: 5
 END ITEM
 
@@ -9320,6 +10627,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the harvest
     target: Hos 6:11
+    reciprocal: yes
+    back: Hos 6:11
     position: 6
 END ITEM
 
@@ -9329,6 +10638,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: the harvest
     target: Mat 13:39
+    reciprocal: yes
+    back: Mat 13:39
     position: 7
 END ITEM
 
@@ -9338,6 +10649,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for the press
     target: Isa 63:3
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9347,6 +10659,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for the press
     target: Lam 1:15
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9356,6 +10669,8 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for the press
     target: Rev 14:17-20
+    reciprocal: yes
+    back: Rev 14:18
     position: 10
 END ITEM
 
@@ -9365,6 +10680,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for their
     target: Gen 13:13
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -9374,6 +10690,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for their
     target: Gen 15:16
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9383,6 +10700,7 @@ ITEM @tsk1830
     verse: Jol 3:13
     catchword: for their
     target: Gen 18:20
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9392,6 +10710,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Jol 3:2
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -9401,6 +10720,8 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Isa 34:2-8
+    reciprocal: yes
+    back: Isa 34:2
     position: 2
 END ITEM
 
@@ -9410,6 +10731,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Isa 63:1-7
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -9419,6 +10741,8 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Ezk 38:8-23
+    reciprocal: yes
+    back: Ezk 38:17
     position: 4
 END ITEM
 
@@ -9428,6 +10752,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Ezk 39:8-20
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -9437,6 +10762,8 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Rev 16:14-16
+    reciprocal: yes
+    back: Rev 16:14
     position: 6
 END ITEM
 
@@ -9446,6 +10773,8 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: multitudes
     target: Rev 19:19-21
+    reciprocal: yes
+    back: Rev 19:19
     position: 7
 END ITEM
 
@@ -9455,6 +10784,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: or, concision
     target: Php 3:2
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9464,6 +10794,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: for
     target: Jol 2:1
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9473,6 +10804,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: for
     target: Psa 37:13
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -9482,6 +10814,7 @@ ITEM @tsk1830
     verse: Jol 3:14
     catchword: for
     target: 2Pe 3:7
+    reciprocal: no
     position: 11
 END ITEM
 
@@ -9490,6 +10823,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Jol 2:10
+    reciprocal: yes
+    back: Jol 2:10
     position: 1
 END ITEM
 
@@ -9498,6 +10833,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Jol 2:31
+    reciprocal: yes
+    back: Jol 2:31
     position: 2
 END ITEM
 
@@ -9506,6 +10843,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Isa 13:10
+    reciprocal: yes
+    back: Isa 13:10
     position: 3
 END ITEM
 
@@ -9514,6 +10853,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Mat 24:29
+    reciprocal: yes
+    back: Mat 24:29
     position: 4
 END ITEM
 
@@ -9522,6 +10863,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Luk 21:25
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -9530,6 +10872,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Luk 21:26
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -9538,6 +10881,8 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Rev 6:12
+    reciprocal: yes
+    back: Rev 6:12
     position: 7
 END ITEM
 
@@ -9546,6 +10891,7 @@ ITEM @tsk1830
     book: Jol
     verse: Jol 3:15
     target: Rev 6:13
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9555,6 +10901,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Jol 2:11
+    reciprocal: yes
+    back: Jol 2:11
     position: 1
 END ITEM
 
@@ -9564,6 +10912,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Isa 42:13
+    reciprocal: yes
+    back: Isa 42:13
     position: 2
 END ITEM
 
@@ -9573,6 +10923,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Jer 25:30
+    reciprocal: yes
+    back: Jer 25:30
     position: 3
 END ITEM
 
@@ -9582,6 +10934,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Jer 25:31
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9591,6 +10944,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Hos 11:10
+    reciprocal: yes
+    back: Hos 11:10
     position: 5
 END ITEM
 
@@ -9600,6 +10955,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Amo 1:2
+    reciprocal: yes
+    back: Amo 1:2
     position: 6
 END ITEM
 
@@ -9609,6 +10966,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: roar
     target: Amo 3:8
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -9618,6 +10976,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Jol 2:10
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -9627,6 +10986,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Ezk 38:19
+    reciprocal: yes
+    back: Ezk 38:19
     position: 9
 END ITEM
 
@@ -9636,6 +10997,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Hag 2:6
+    reciprocal: yes
+    back: Hag 2:6
     position: 10
 END ITEM
 
@@ -9645,6 +11008,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Heb 12:26
+    reciprocal: yes
+    back: Heb 12:26
     position: 11
 END ITEM
 
@@ -9654,6 +11019,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Rev 11:13
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9663,6 +11029,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Rev 11:19
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9672,6 +11039,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Rev 16:18
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -9681,6 +11049,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Psa 18:2
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -9690,6 +11059,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Psa 46:1-11
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -9699,6 +11069,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Psa 61:3
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -9708,6 +11079,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Psa 91:1
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -9717,6 +11089,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Psa 91:2
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -9726,6 +11099,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Pro 18:10
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -9735,6 +11109,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Isa 33:16
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -9744,6 +11119,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Isa 33:21
+    reciprocal: no
     position: 22
 END ITEM
 
@@ -9753,6 +11129,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Isa 51:5
+    reciprocal: no
     position: 23
 END ITEM
 
@@ -9762,6 +11139,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Isa 51:6
+    reciprocal: no
     position: 24
 END ITEM
 
@@ -9771,6 +11149,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the heavens
     target: Isa 51:16
+    reciprocal: no
     position: 25
 END ITEM
 
@@ -9780,6 +11159,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the strength
     target: 1Sa 15:29
+    reciprocal: yes
+    back: 1Sa 15:29
     position: 26
 END ITEM
 
@@ -9789,6 +11170,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the strength
     target: Psa 29:11
+    reciprocal: no
     position: 27
 END ITEM
 
@@ -9798,6 +11180,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the strength
     target: Zec 10:6
+    reciprocal: no
     position: 28
 END ITEM
 
@@ -9807,6 +11190,7 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the strength
     target: Zec 10:12
+    reciprocal: no
     position: 29
 END ITEM
 
@@ -9816,6 +11200,8 @@ ITEM @tsk1830
     verse: Jol 3:16
     catchword: and the strength
     target: Zec 12:5-8
+    reciprocal: yes
+    back: Zec 12:5
     position: 30
 END ITEM
 
@@ -9834,6 +11220,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Jol 3:21
+    reciprocal: yes
+    back: Jol 3:21
     position: 1
 END ITEM
 
@@ -9843,6 +11231,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Jol 2:27
+    reciprocal: yes
+    back: Jol 2:27
     position: 2
 END ITEM
 
@@ -9852,6 +11242,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Psa 9:11
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -9861,6 +11252,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Psa 76:2
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -9870,6 +11262,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Isa 12:6
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -9879,6 +11272,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Ezk 48:35
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -9888,6 +11282,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Mic 4:7
+    reciprocal: yes
+    back: Mic 4:7
     position: 7
 END ITEM
 
@@ -9897,6 +11293,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: shall ye
     target: Zep 3:14-16
+    reciprocal: yes
+    back: Zep 3:15
     position: 8
 END ITEM
 
@@ -9906,6 +11304,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: my
     target: Dan 11:45
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -9915,6 +11314,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: my
     target: Oba 1:16
+    reciprocal: yes
+    back: Oba 1:16
     position: 10
 END ITEM
 
@@ -9924,6 +11325,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: my
     target: Zec 8:3
+    reciprocal: yes
+    back: Zec 8:3
     position: 11
 END ITEM
 
@@ -9933,6 +11336,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: Jerusalem
     target: Isa 4:3
+    reciprocal: no
     position: 12
 END ITEM
 
@@ -9942,6 +11346,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: Jerusalem
     target: Jer 31:23
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -9951,6 +11356,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: Jerusalem
     target: Ezk 43:12
+    reciprocal: yes
+    back: Ezk 43:12
     position: 14
 END ITEM
 
@@ -9960,6 +11367,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: Jerusalem
     target: Oba 1:17
+    reciprocal: yes
+    back: Oba 1:17
     position: 15
 END ITEM
 
@@ -9969,6 +11378,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: Jerusalem
     target: Zec 14:20
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -9978,6 +11388,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: there
     target: Isa 35:8
+    reciprocal: yes
+    back: Isa 35:8
     position: 17
 END ITEM
 
@@ -9987,6 +11399,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: there
     target: Isa 52:1
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -9996,6 +11409,7 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: there
     target: Nam 1:15
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -10005,6 +11419,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: there
     target: Zec 14:21
+    reciprocal: yes
+    back: Zec 14:21
     position: 20
 END ITEM
 
@@ -10014,6 +11430,8 @@ ITEM @tsk1830
     verse: Jol 3:17
     catchword: there
     target: Rev 21:27
+    reciprocal: yes
+    back: Rev 21:27
     position: 21
 END ITEM
 
@@ -10032,6 +11450,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the mountains
     target: Job 29:6
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -10041,6 +11460,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the mountains
     target: Isa 55:12
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -10050,6 +11470,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the mountains
     target: Isa 55:13
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -10059,6 +11480,8 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the mountains
     target: Amo 9:13
+    reciprocal: yes
+    back: Amo 9:13
     position: 4
 END ITEM
 
@@ -10068,6 +11491,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the mountains
     target: Amo 9:14
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -10077,6 +11501,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and all
     target: Isa 30:25
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -10086,6 +11511,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and all
     target: Isa 35:6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -10095,6 +11521,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and all
     target: Isa 41:17
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -10104,6 +11531,8 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and all
     target: Isa 41:18
+    reciprocal: yes
+    back: Isa 41:18
     position: 9
 END ITEM
 
@@ -10113,6 +11542,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and a
     target: Psa 46:4
+    reciprocal: no
     position: 10
 END ITEM
 
@@ -10122,6 +11552,8 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and a
     target: Ezk 47:1-12
+    reciprocal: yes
+    back: Ezk 47:1
     position: 11
 END ITEM
 
@@ -10131,6 +11563,8 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and a
     target: Zec 14:8
+    reciprocal: yes
+    back: Zec 14:8
     position: 12
 END ITEM
 
@@ -10140,6 +11574,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and a
     target: Rev 22:1
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -10149,6 +11584,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: and a
     target: Rev 22:2
+    reciprocal: no
     position: 14
 END ITEM
 
@@ -10158,6 +11594,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the valley
     target: Num 25:1
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -10167,6 +11604,7 @@ ITEM @tsk1830
     verse: Jol 3:18
     catchword: the valley
     target: Mic 6:5
+    reciprocal: no
     position: 16
 END ITEM
 
@@ -10185,6 +11623,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Egypt
     target: Isa 11:15
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -10194,6 +11633,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Egypt
     target: Isa 19:1-15
+    reciprocal: yes
+    back: Isa 19:1
     position: 2
 END ITEM
 
@@ -10203,6 +11644,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Egypt
     target: Zec 10:10
+    reciprocal: no
     position: 3
 END ITEM
 
@@ -10212,6 +11654,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Egypt
     target: Zec 14:18
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -10221,6 +11664,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Egypt
     target: Zec 14:19
+    reciprocal: no
     position: 5
 END ITEM
 
@@ -10230,6 +11674,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Isa 34:1-17
+    reciprocal: no
     position: 6
 END ITEM
 
@@ -10239,6 +11684,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Isa 63:1-6
+    reciprocal: no
     position: 7
 END ITEM
 
@@ -10248,6 +11694,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Jer 49:17
+    reciprocal: no
     position: 8
 END ITEM
 
@@ -10257,6 +11704,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Lam 4:21
+    reciprocal: no
     position: 9
 END ITEM
 
@@ -10266,6 +11714,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Ezk 25:1-17
+    reciprocal: yes
+    back: Ezk 25:15
     position: 10
 END ITEM
 
@@ -10275,6 +11725,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Ezk 35:1-15
+    reciprocal: yes
+    back: Ezk 35:4
     position: 11
 END ITEM
 
@@ -10284,6 +11736,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Amo 1:11
+    reciprocal: yes
+    back: Amo 1:11
     position: 12
 END ITEM
 
@@ -10293,6 +11747,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Amo 1:12
+    reciprocal: no
     position: 13
 END ITEM
 
@@ -10302,6 +11757,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Oba 1:1
+    reciprocal: yes
+    back: Oba 1:1
     position: 14
 END ITEM
 
@@ -10311,6 +11768,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Oba 1:10-14
+    reciprocal: no
     position: 15
 END ITEM
 
@@ -10320,6 +11778,8 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Mal 1:3
+    reciprocal: yes
+    back: Mal 1:3
     position: 16
 END ITEM
 
@@ -10329,6 +11789,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: Edom
     target: Mal 1:4
+    reciprocal: no
     position: 17
 END ITEM
 
@@ -10338,6 +11799,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: for
     target: Psa 137:7
+    reciprocal: no
     position: 18
 END ITEM
 
@@ -10347,6 +11809,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: for
     target: Jer 51:35
+    reciprocal: no
     position: 19
 END ITEM
 
@@ -10356,6 +11819,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: for
     target: Oba 1:10-16
+    reciprocal: no
     position: 20
 END ITEM
 
@@ -10365,6 +11829,7 @@ ITEM @tsk1830
     verse: Jol 3:19
     catchword: for
     target: 2Th 1:6
+    reciprocal: no
     position: 21
 END ITEM
 
@@ -10374,6 +11839,7 @@ ITEM @tsk1830
     verse: Jol 3:20
     catchword: Judah
     target: Isa 33:20
+    reciprocal: no
     position: 1
 END ITEM
 
@@ -10383,6 +11849,8 @@ ITEM @tsk1830
     verse: Jol 3:20
     catchword: Judah
     target: Ezk 37:25
+    reciprocal: yes
+    back: Ezk 37:25
     position: 2
 END ITEM
 
@@ -10392,6 +11860,8 @@ ITEM @tsk1830
     verse: Jol 3:20
     catchword: Judah
     target: Amo 9:15
+    reciprocal: yes
+    back: Amo 9:15
     position: 3
 END ITEM
 
@@ -10401,6 +11871,8 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: will
     target: Isa 4:4
+    reciprocal: yes
+    back: Isa 4:4
     position: 1
 END ITEM
 
@@ -10410,6 +11882,7 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: will
     target: Ezk 36:25
+    reciprocal: no
     position: 2
 END ITEM
 
@@ -10419,6 +11892,8 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: will
     target: Ezk 36:29
+    reciprocal: yes
+    back: Ezk 36:29
     position: 3
 END ITEM
 
@@ -10428,6 +11903,7 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: will
     target: Mat 27:25
+    reciprocal: no
     position: 4
 END ITEM
 
@@ -10437,6 +11913,8 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: or, even I the Lord that
     target: Jol 3:17
+    reciprocal: yes
+    back: Jol 3:17
     position: 5
 END ITEM
 
@@ -10446,6 +11924,8 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: or, even I the Lord that
     target: Ezk 48:35
+    reciprocal: yes
+    back: Ezk 48:35
     position: 6
 END ITEM
 
@@ -10455,6 +11935,7 @@ ITEM @tsk1830
     verse: Jol 3:21
     catchword: or, even I the Lord that
     target: Rev 21:3
+    reciprocal: no
     position: 7
 END ITEM
 

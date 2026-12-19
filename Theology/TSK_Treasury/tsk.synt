@@ -29,6 +29,8 @@ ITEM FIELDS
     REQUIRED verse
     OPTIONAL catchword
     OPTIONAL target
+    OPTIONAL reciprocal
+    OPTIONAL back
     OPTIONAL text
     REQUIRED position
 END ITEM FIELDS
@@ -81,6 +83,32 @@ FIELD target TYPE TEXT
     GUIDELINES
         Mesma forma do campo verse. Intervalo no mesmo capítulo com hífen (Rom 1:8-10); entre capítulos, com o capítulo repetido (Isa 7:14-8:3).
         É o lugar que o módulo registra, ajustado ao texto da King James quando a obra cita um versículo que ela não tem.
+    END GUIDELINES
+END FIELD
+
+FIELD reciprocal TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Se outro versículo da passagem de destino traz, na sua própria entrada, uma referência de volta ao versículo de origem (só nos itens reference)
+    VALUES
+        yes: algum outro versículo da passagem de destino aponta de volta para o versículo de origem
+        no: nenhum outro versículo da passagem de destino aponta de volta
+    END VALUES
+    GUIDELINES
+        É derivado, não interpretado: confere-se nas entradas da obra, sem juízo sobre o sentido da relação. Ver o campo back.
+        Considera-se só outro versículo: quando a passagem de destino contém o próprio versículo de origem, isso não conta.
+        Em passagens de vários versículos basta um deles apontar de volta; por isso a reciprocidade é mais fácil de achar nos destinos longos.
+        no não quer dizer que a relação seja só de ida em sentido teológico: a obra pode ter deixado de registrar a volta.
+        Correto: Col 1:9 -> Eph 1:15 e a entrada de Eph 1:15 traz Col 1:9 -> yes
+        Errado: marcar yes porque os dois textos "se parecem"
+    END GUIDELINES
+END FIELD
+
+FIELD back TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION O versículo da passagem de destino cuja entrada devolve a referência (só quando reciprocal é yes)
+    GUIDELINES
+        Mesma forma do campo verse. É o primeiro versículo da passagem de destino, em ordem, que aponta de volta.
+        Serve para conferir a reciprocidade na própria obra.
     END GUIDELINES
 END FIELD
 
