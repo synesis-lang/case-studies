@@ -1,0 +1,136 @@
+TEMPLATE tsk
+# version: "1.0"
+# author: "Treasury of Scripture Knowledge, Samuel Bagster, c. 1830"
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    OPTIONAL reference
+END SOURCE FIELDS
+
+FIELD reference TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Obra de que vêm as entradas
+    GUIDELINES
+        Identifique a obra e a edição digital (ex: Treasury of Scripture Knowledge, Bagster c. 1830, módulo CrossWire TSK).
+        Mantenha a mesma grafia em todas as fontes.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED kind
+    REQUIRED book
+    REQUIRED verse
+    OPTIONAL catchword
+    OPTIONAL target
+    OPTIONAL text
+    REQUIRED position
+END ITEM FIELDS
+
+FIELD kind TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION O que o item registra da entrada de Bagster
+    VALUES
+        reference: Uma referência cruzada posta ao lado do versículo, sob uma palavra-chave
+        note: Uma nota marginal dos compiladores (hebraico, grego ou outra leitura)
+        heading: O título de uma seção do capítulo, no esboço de Bagster
+    END VALUES
+    GUIDELINES
+        Um item por referência: um versículo com várias referências gera vários itens, na ordem da obra.
+        Não junte referências diferentes num só item e não interprete a relação entre os textos.
+    END GUIDELINES
+END FIELD
+
+FIELD book TYPE CODE
+    SCOPE ITEM
+    DESCRIPTION Livro em que está o versículo da entrada
+    GUIDELINES
+        Use a sigla do livro como na ontologia (ex: Gen, Psa, Mat, 1Co, Rev).
+        Todo livro aplicado deve possuir um bloco ONTOLOGY correspondente.
+    END GUIDELINES
+END FIELD
+
+FIELD verse TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Versículo a que a entrada pertence (num título, o versículo em que a seção começa)
+    GUIDELINES
+        Sigla do livro, capítulo e versículo, com um espaço entre a sigla e o capítulo (ex: Col 1:9).
+        Não inclua o texto do versículo nem o nome da tradução.
+    END GUIDELINES
+END FIELD
+
+FIELD catchword TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Palavra ou expressão do versículo sob a qual Bagster agrupou a referência ou a nota
+    GUIDELINES
+        Transcreva como a obra a imprimiu, sem o ponto final (ex: that ye, of his, wisdom).
+        Deixe vazio quando a referência vem sem palavra-chave.
+        Repita a mesma grafia em todos os itens do mesmo grupo.
+    END GUIDELINES
+END FIELD
+
+FIELD target TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Lugar para onde a referência remete (só nos itens do tipo reference)
+    GUIDELINES
+        Mesma forma do campo verse. Intervalo no mesmo capítulo com hífen (Rom 1:8-10); entre capítulos, com o capítulo repetido (Isa 7:14-8:3).
+        É o lugar que o módulo registra, ajustado ao texto da King James quando a obra cita um versículo que ela não tem.
+    END GUIDELINES
+END FIELD
+
+FIELD text TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Texto da nota marginal ou do título da seção
+    GUIDELINES
+        Transcreva como o módulo traz. Use apenas nos itens note e heading.
+    END GUIDELINES
+END FIELD
+
+FIELD position TYPE SCALE
+    SCOPE ITEM
+    FORMAT [1..9999]
+    DESCRIPTION Ordem do item dentro do versículo (títulos: dentro do capítulo), como na obra
+    GUIDELINES
+        Numere a partir de 1, na ordem em que a obra imprime. A ordem é dos compiladores e não deve ser reorganizada.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    OPTIONAL title
+    OPTIONAL testament
+    OPTIONAL section
+    OPTIONAL chapters
+END ONTOLOGY FIELDS
+
+FIELD title TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Nome do livro
+    GUIDELINES
+        Nome em inglês, como na King James (ex: 1 Corinthians).
+    END GUIDELINES
+END FIELD
+
+FIELD testament TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Testamento do livro (Old ou New)
+END FIELD
+
+FIELD section TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Seção do cânon em que o livro está (ex: The Law, Gospels and Acts)
+END FIELD
+
+FIELD chapters TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Número de versículos de cada capítulo, em ordem, separados por vírgula
+END FIELD
