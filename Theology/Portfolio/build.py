@@ -1,4 +1,4 @@
-"""Gera web/index.html a partir dos dados dos três painéis. Nenhum número é digitado à mão.
+"""Gera web/index.html a partir dos dados dos quatro painéis. Nenhum número é digitado à mão.
 
     python build.py
 """
@@ -8,9 +8,9 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-NT, CT, NV = (HERE.parent / d / "web" for d in ("Synesis", "Thompson_Chain_Reference", "Nave_Topical_Concordance"))
+NT, CT, NV, TK = (HERE.parent / d / "web" for d in ("Synesis", "Thompson_Chain_Reference", "Nave_Topical_Concordance", "TSK_Treasury"))
 HOST = "https://synesis-{}.srv1940185.hstgr.cloud/"
-NT_URL, CT_URL, NV_URL = HOST.format("nt"), HOST.format("thompson"), HOST.format("nave")
+NT_URL, CT_URL, NV_URL, TK_URL = HOST.format("nt"), HOST.format("thompson"), HOST.format("nave"), HOST.format("tsk")
 OFICIAL = "https://synesis-lang.org/landing/pt/"
 esc = html.escape
 
@@ -23,7 +23,7 @@ def num(n):
     return f"{n:,}".replace(",", ".")
 
 
-nt, ct, nv = read(NT / "dados.json"), read(CT / "data" / "core.json"), read(NV / "data" / "core.json")
+nt, ct, nv, tk = read(NT / "dados.json"), read(CT / "data" / "core.json"), read(NV / "data" / "core.json"), read(TK / "data" / "meta.json")
 LIVRO = {"Eph": "Efésios", "Jhn": "João", "Jas": "Tiago", "Col": "Colossenses"}
 
 
@@ -38,6 +38,15 @@ def icon(folder, name, x, y, size):
         body = body.replace("#c23b22", "#ff9c8c")
     return (f'<svg x="{x - size / 2}" y="{y}" width="{size}" height="{size}" viewBox="0 0 48 48" class="pic" fill="none" '
             f'stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{body}</svg>')
+
+
+GH = "https://github.com/synesis-lang/case-studies/"
+
+
+def synline(folder, annotations, template, n, what):
+    """Where the project is written in Synesis, on GitHub: the annotations, the template and what compiled."""
+    return (f'<p class="synlinha">Escrito em Synesis · <a href="{GH}tree/main/Theology/{folder}/{annotations}">anotações no GitHub</a> · '
+            f'<a href="{GH}blob/main/Theology/{folder}/{template}">template</a> · {num(n)} {what}</p>')
 
 
 def item(path, *needles, skip=()):
@@ -139,6 +148,9 @@ tabelas = ("".join(traco(f"M{10 + 25 * c} 108V38a12.5 12.5 0 0 1 25 0V108") for 
 indice = traco("M4 60h26") + "".join(traco(f"M34 60L70 {12 + 12 * r}h{[40, 30, 44, 34, 42, 28, 44, 32, 38][r]}") for r in range(9))
 endereco = "".join(f'<text x="6" y="{22 + 22 * r}">{r + 8}</text>'
                    + traco(f"M28 {16 + 22 * r}h{[84, 76, 88, 70, 82][r]}M28 {24 + 22 * r}h{[64, 88, 54, 78, 44][r]}") for r in range(5))
+remissoes = ("".join(traco(f"M6 {14 + 18 * r}h{[52, 44, 56, 40, 50, 46][r]}") for r in range(6))
+             + traco("M64 50C100 50 100 14 64 14") + traco("M64 50C112 50 112 104 64 104") + traco("M64 50C90 50 90 68 64 68")
+             + '<circle cx="64" cy="50" r="4"/>')
 numero = nt["lemas"]["synesis"]["codigo"].lstrip("G")
 identificador = (f'<text class="w" x="60" y="54" text-anchor="middle" lang="grc">σύνεσις</text>' + traco("M10 68h100M60 68v14")
                  + f'<text class="n" x="60" y="106" text-anchor="middle">{numero}</text>')
@@ -151,6 +163,7 @@ LINHA = [
     ("século IV", "Cânones de Eusébio", "Dez tabelas ligam as passagens paralelas dos Evangelhos.", "Tabelas", tabelas),
     ("c. 1239", "Concordância de Saint-Jacques", "Frades dominicanos indexam as palavras da Vulgata.", "Índice", indice),
     ("1551", "Versículos de Estienne", "O Novo Testamento grego é impresso com versículos numerados.", "Endereço", endereco),
+    ("c. 1830", "Treasury of Scripture Knowledge", f"Samuel Bagster reúne {num(tk['references'])} referências cruzadas, de versículo a versículo.", "Remissão", remissoes),
     ("1890", "Strong", "As palavras hebraicas e gregas recebem um número.", "Identificador", identificador),
     ("1896", "Nave", "Um capelão divide a Bíblia em assuntos e subtópicos.", "Árvore", arvore),
     ("1934", "Thompson", "Cada tema vira um caminho de versículo em versículo.", "Cadeia", cadeia),
@@ -230,6 +243,9 @@ def passo(cls, n, nome, colunas):
 escala = (passo("a", GESTORES, "gestores", 10) + passo("b", ENTREVISTAS, "entrevistas", 10) + passo("c", CITACOES, "citações", 170)
           + passo("d", CONCEITOS, "conceitos", 20) + passo("e", DIMENSOES, "dimensões", 6))
 
+# ---------------------------------------------------------------- Treasury of Scripture Knowledge
+tk_ref, tk_v = tk["references"], tk["verses"]
+
 # ---------------------------------------------------------------- números e página
 versiculo = next(r["leitura"] for r in nt["recortes"] if r["id"] == "cl1_9")       # Almeida Original, como no painel
 c, k, v = nt["contagens"], ct["counts"], nv["counts"]
@@ -250,6 +266,7 @@ def leitura(id_, cor, titulo, texto, fig, code, url, rotulo):
         <div class="escrita"><h3>{titulo}</h3><p>{texto}</p><pre tabindex="0" aria-label="Anotação em Synesis"><code>{code}</code></pre><a class="link" href="{url}">{rotulo}{seta}</a></div></div>'''
 
 
+colecao_pt = (HERE / "colecao.html").read_text(encoding="utf-8")  # a mesma barra dos quatro painéis
 page = f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -257,7 +274,7 @@ page = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Synesis para a pesquisa cristã</title>
-<meta name="description" content="Três projetos mostram como a linguagem Synesis estrutura textos: duas obras clássicas de referência bíblica em nova forma e uma pesquisa nova a partir do grego.">
+<meta name="description" content="Quatro projetos mostram como a linguagem Synesis estrutura textos: três obras clássicas de referência bíblica em nova forma e uma pesquisa nova a partir do grego.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
@@ -266,13 +283,13 @@ page = f'''<!DOCTYPE html>
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header class="abertura">
+{colecao_pt}<header class="abertura">
   <nav class="topo" aria-label="Principal"><a class="marca" href="#">{marca("#f6f5f1", "#ef3b24")}<span>SYNESIS</span></a>
     <div><a href="#leituras">Um versículo</a><a href="#projetos">Projetos</a><a href="#formas">Ordem e relação</a><a href="#frentes">Pesquisa com pessoas</a></div></nav>
   <div class="tese">
     <h1>A igreja sempre criou ferramentas para ler melhor.</h1>
     <div><p>Colunas, tabelas, índices, cadeias: cada época deu uma forma nova ao texto. A Synesis continua essa história. É uma linguagem para estruturar textos, do grego do Novo Testamento à entrevista gravada ontem, com o caminho de volta à fonte sempre aberto.</p>
-      <a class="botao" href="#projetos">Ver os três projetos{seta}</a></div>
+      <a class="botao" href="#projetos">Ver os quatro projetos{seta}</a></div>
   </div>
   <ol class="linha">{linha}
     <li class="hoje" style="--i:{len(LINHA)}">{marca("#0b0b0b", "#f6f5f1")}<p class="ano">hoje</p><h2>Synesis</h2><p class="o">O projeto declara a forma que a sua pergunta pede.</p><p class="forma">A sua forma</p></li></ol>
@@ -294,28 +311,33 @@ page = f'''<!DOCTYPE html>
   </section>
 
   <section class="projetos" id="projetos">
-    <h2>Dois clássicos em nova forma e uma pesquisa nova</h2>
+    <h2>Três clássicos em nova forma e uma pesquisa nova</h2>
     <div class="dupla">
       <article class="projeto nv"><a class="tela" href="{NV_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/n-entry.webp" width="1440" height="990" alt=""></a>
         <h3>Nave’s Outline</h3><p class="sub">A Bíblia Temática de Orville J. Nave, 1896</p>
         <p>{num(v["entries"])} assuntos e {num(v["refs"])} referências, com a árvore original preservada. Entra-se pelo assunto, pelo versículo ou pelo nome: só de Zacarias, Nave distingue {zacarias} sentidos.</p>
-        <a class="botao" href="{NV_URL}">Abrir Nave’s Outline{seta}</a><p class="lingua">Em inglês, com a King James. Categorias propostas com IA, em revisão.</p></article>
+        <a class="botao" href="{NV_URL}">Abrir Nave’s Outline{seta}</a><p class="lingua">Em inglês, com a King James. Categorias propostas com IA, em revisão.</p>{synline("Nave_Topical_Concordance", "annotations", "nave.synt", v["lines"], "itens compilados")}</article>
       <article class="projeto ct"><a class="tela" href="{CT_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/t-home.webp" width="1440" height="990" alt=""></a>
         <h3>Chain Topics</h3><p class="sub">As cadeias temáticas de Frank C. Thompson, 1934</p>
         <p>{num(k["topics"])} cadeias e {num(k["refs"])} referências que, no papel, se seguem uma a uma. Agora se vê a cadeia inteira sobre os 66 livros e o caminho que liga um tema a outro.</p>
-        <a class="botao" href="{CT_URL}">Abrir Chain Topics{seta}</a><p class="lingua">Em inglês, com a King James. Categorias propostas com IA, em revisão.</p></article></div>
+        <a class="botao" href="{CT_URL}">Abrir Chain Topics{seta}</a><p class="lingua">Em inglês, com a King James. Categorias propostas com IA, em revisão.</p>{synline("Thompson_Chain_Reference", "annotations", "thompson_bible.synt", k["refs"], "itens compilados")}</article></div>
     <div class="achado"><p class="porcento">{comum}%</p><p><b>Estruturadas, as duas obras passam a conversar.</b> Thompson e Nave têm {num(len(compara))} temas com o mesmo nome. Sob esses nomes, só {comum}% dos versículos escolhidos por Thompson estão também em Nave.</p><a class="link" href="{NV_URL}#/compare">Ver a comparação{seta}</a></div>
     <article class="projeto grande nt">
       <a class="tela" href="{NT_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/nt-mapa.webp" width="1440" height="990" alt=""></a>
       <div><h3>Synesis NT</h3><p class="sub">O entendimento no Novo Testamento, a partir do grego</p>
         <p>Quem concede o entendimento? O que o impede? O que se segue a ele? O projeto examinou as {c["ocorrencias"]} ocorrências da família <span lang="grc" class="grego">σύνεσις</span> e leu na gramática {c["relacoes"]} relações com outras palavras do texto.</p>
-        <a class="botao" href="{NT_URL}">Abrir o Synesis NT{seta}</a><p class="lingua">Em português, com o texto grego</p></div></article>
+        <a class="botao" href="{NT_URL}">Abrir o Synesis NT{seta}</a><p class="lingua">Em português, com o texto grego</p>{synline("Synesis", "anotacoes", "synesis_nt.synt", c["itens"], "itens compilados")}</div></article>
     <div class="vozes"><h3>No Synesis NT, três vozes sem confusão</h3>
       <dl>
         <div><dt>O texto</dt><dd>O grego e o português aparecem lado a lado, e cada relação abre o trecho que a sustenta.</dd></div>
         <div><dt>A IA</dt><dd>Propôs as anotações sob as regras escritas no projeto. O que o texto deixa implícito vem marcado.</dd></div>
         <div><dt>O pesquisador</dt><dd>Definiu as regras e responde pela interpretação. São {c["revisoes"]} correções registradas, com o motivo de cada uma.</dd></div></dl>
       <p class="limite">A ferramenta confere se as regras foram cumpridas. Pela fidelidade da interpretação respondem pessoas.</p></div>
+    <article class="projeto grande tk">
+      <div><h3>The Treasury of Scripture Knowledge</h3><p class="sub">A obra de Samuel Bagster (c. 1830), inteira, com as referências desenhadas sobre o cânon</p>
+        <p>São {num(tk_v)} versículos da Bíblia King James e as {num(tk_ref)} referências que os compiladores de Bagster puseram ao lado deles. Cada referência é uma linha. No gráfico do cânon veem-se os feixes que ligam os livros; em cada versículo, uma rosa-dos-ventos traça uma linha até cada lugar a que a sua entrada remete, com o texto desse lugar ao lado.</p>
+        <a class="botao" href="{TK_URL}">Abrir o Treasury{seta}</a><p class="lingua">Em inglês, com a King James. As referências são as de Bagster, sem interpretação acrescentada.</p>{synline("TSK_Treasury", "annotations", "tsk.synt", tk.get("items", tk["references"]), "itens compilados")}</div>
+      <a class="tela" href="{TK_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/tsk-carta.webp" width="1440" height="990" alt=""></a></article>
   </section>
 
   <section class="formas" id="formas">
@@ -365,12 +387,13 @@ page = f'''<!DOCTYPE html>
   <h2>Que texto a sua comunidade precisa ler melhor?</h2>
   <div class="acoes"><a class="botao" href="{OFICIAL}">Conhecer a linguagem Synesis{seta}</a><a class="botao vazado" href="#projetos">Voltar aos projetos{seta}</a></div>
   <div class="rodape">
-    <p>Christian De Britto. Chain Topics e Nave’s Outline são estudos independentes de textos em domínio público, sem vínculo com as editoras das obras impressas.</p>
+    <p>Christian De Britto. Chain Topics, Nave’s Outline e o Treasury of Scripture Knowledge são estudos independentes de textos em domínio público, sem vínculo com as editoras das obras impressas.</p>
     <details><summary>Fontes das datas históricas</summary><ul>
       <li>Hexapla: <a href="https://septuaginta.uni-goettingen.de/blog/the-hexapla-of-psalms">Universidade de Göttingen</a></li>
       <li>Cânones de Eusébio: <a href="https://academic.oup.com/book/34983">Oxford University Press</a></li>
       <li>Concordância de Saint-Jacques: <a href="https://historyofinformation.com/detail.php?entryid=2310">History of Information, com citação de Rouse e Rouse</a></li>
       <li>Versículos de 1551: <a href="https://pitts.emory.edu/?p=6027">Pitts Theology Library, Emory</a></li>
+      <li>Treasury of Scripture Knowledge: <a href="https://scriptoriumdaily.com/what-was-the-treasury-of-scripture-knowledge/">Scriptorium Daily, sobre a edição de Samuel Bagster</a>; texto digital do <a href="https://crosswire.org/sword/modules/ModInfo.jsp?modName=TSK">módulo da CrossWire</a></li>
       <li>Strong: <a href="https://archive.org/details/exhaustiveconcor1890stro">edição de 1890, Internet Archive</a></li>
       <li>Nave: <a href="https://en.wikipedia.org/wiki/Nave%27s_Topical_Bible">Wikipedia, em inglês</a></li>
       <li>Thompson: <a href="https://crosswire.org/sword/modules/ModInfo.jsp?modName=TCR">CrossWire, edição de 1934</a></li></ul></details>

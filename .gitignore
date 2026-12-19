@@ -68,3 +68,8 @@ debug.log/
 deploy/
 # synesis_nt: the OKF export carries the full Almeida text
 /Theology/Synesis/okf/
+# The Living Treasury: downloaded sources, compiled JSON, run scratch and logs
+/Theology/Living_Treasury_Adam/.cache/
+/Theology/Living_Treasury_Adam/coding/work_*/
+/Theology/Living_Treasury_Adam/coding/log_*.txt
+/Theology/Living_Treasury_Adam/coding/*.runs/
