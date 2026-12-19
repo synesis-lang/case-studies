@@ -11,67 +11,58 @@
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <script defer src="vendor/cytoscape.min.js"></script>
+<script defer src="atlas.js"></script>
+<script defer src="estudos.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <a class="pular" href="#principal">Ir para o conteúdo</a>
+<nav class="colecao" aria-label="Coleção de estudos de teologia com Synesis">
+  <a href="https://synesis-theology.srv1940185.hstgr.cloud/">Estudos de teologia</a>
+  <a href="https://synesis-nave.srv1940185.hstgr.cloud/">Nave’s Outline</a>
+  <a href="https://synesis-thompson.srv1940185.hstgr.cloud/">Chain Topics</a>
+  <span aria-current="page">Synesis NT</span>
+  <a href="https://synesis-tsk.srv1940185.hstgr.cloud/">Treasury of Scripture Knowledge</a>
+</nav>
 
 <div class="casca">
-  <aside class="trilho" id="trilho">
-    <div class="trilho-topo">
-      <a class="marca" href="#/panorama">
-        <span class="marca-grego" lang="grc">σύνεσις</span>
-        <span class="marca-texto">O entendimento no Novo Testamento</span>
-      </a>
-      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="navegacao">
-        <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg>
-        <span>Seções</span>
-      </button>
+  <header class="trilho" id="trilho">
+    <div class="topo">
+      <a class="marca" href="#/mapa" aria-label="Synesis, mapa semântico"><svg viewBox="0 0 44 42" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+<path d="M22 37C17 32 9 31 2 32V12l4 1m16 24c5-5 13-6 20-5V12l-4 1M22 34C18 29 11 27 6 27V8q9 0 16 7 7-7 16-7v19c-5 0-12 2-16 7V15"/>
+<path d="M22 0v9M13 2l4 7M31 2l-4 7"/></svg>Synesis</a>
+      <nav id="primaria" aria-label="Vistas principais"><a href="#/mapa" data-tela="mapa" data-icon="map">Mapa semântico</a><a href="#/explorar" data-tela="explorar" data-icon="compass">Explorar</a><a href="#/comparar" data-tela="comparar" data-icon="grid">Comparar</a><a href="#/evidencias" data-tela="evidencias" data-icon="book">Evidências</a><a href="#/panorama" data-tela="panorama" data-icon="layers">Panorama</a></nav>
+      <button id="guia" type="button" aria-label="Como ler o mapa"><span>Como ler</span></button>
+      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="navegacao">Seções</button>
     </div>
-    <nav id="navegacao" aria-label="Seções do painel">
-      <ul>
-        <li><a href="#/panorama" data-tela="panorama">Panorama</a></li>
-      </ul>
-      <p class="nav-grupo" id="g-investigar">Investigar</p>
-      <ul aria-labelledby="g-investigar">
-        <li><a href="#/perguntas" data-tela="perguntas">Perguntas</a></li>
-        <li><a href="#/proposicoes" data-tela="proposicoes">Proposições</a></li>
-        <li><a href="#/configuracoes" data-tela="configuracoes">Configurações</a></li>
-        <li><a href="#/matriz" data-tela="matriz">Matriz</a></li>
-        <li><a href="#/caminhos" data-tela="caminhos">Caminhos</a></li>
-      </ul>
-      <p class="nav-grupo" id="g-explorar">Explorar</p>
-      <ul aria-labelledby="g-explorar">
-        <li><a href="#/mapa" data-tela="mapa">Mapa</a></li>
-        <li><a href="#/perfil" data-tela="perfil">Perfil do entendimento</a></li>
-        <li><a href="#/lemas" data-tela="lemas">Lemas</a></li>
-        <li><a href="#/passagens" data-tela="passagens">Passagens</a></li>
-      </ul>
-      <p class="nav-grupo" id="g-metodo">Método</p>
-      <ul aria-labelledby="g-metodo">
-        <li><a href="#/metodo" data-tela="metodo">Método e protocolo</a></li>
-      </ul>
-    </nav>
-    <p class="trilho-estado" id="estado"></p>
-    <a class="selo-synesis" href="https://synesis-lang.org" target="_blank" rel="noopener" aria-label="Made with Synesis (abre synesis-lang.org)">
-      <svg class="selo-marca" viewBox="323 236 377 377" aria-hidden="true"><path fill="#0b0b0b" d="M323 236H498V311H398V538H498V612H323Z"/><path fill="#0b0b0b" d="M525 236H700V612H525V538H625V311H525Z"/><rect x="458" y="371" width="108" height="108" fill="#f6f5f1"/></svg>
-      <span class="selo-texto"><span class="selo-de">Made with</span><span class="selo-nome">SYNESIS</span></span>
-    </a>
-  </aside>
+    <nav id="navegacao" aria-label="Seções do painel"><div><a href="#/perguntas" data-tela="perguntas">Perguntas</a><a href="#/proposicoes" data-tela="proposicoes">Proposições</a><a href="#/estudos" data-tela="estudos">Estudos dirigidos</a><a href="#/matriz" data-tela="matriz">Matriz</a><a href="#/caminhos" data-tela="caminhos">Caminhos</a><a href="#/perfil" data-tela="perfil">Perfil</a><a href="#/lemas" data-tela="lemas">Lemas</a><a href="#/passagens" data-tela="passagens">Passagens</a><a href="#/metodo" data-tela="metodo">Método</a></div></nav>
+  </header>
 
   <main id="principal" tabindex="-1">
-
+    <nav id="modos-explorar" aria-label="Modos de exploração" hidden>
+      <a href="#/explorar">Por lema</a><a href="#/explorar/rede">Rede livre</a>
+    </nav>
+    <section class="tela" id="tela-atlas" hidden></section>
+    <template id="modelo-atlas">
+      <link rel="stylesheet" href="atlas.css">
+      <div id="intro"></div>
+      <section id="workspace" aria-label="Estudo das relações">
+        <div id="visual"></div>
+        <aside id="evidence" aria-label="Evidência textual"></aside>
+      </section>
+      <dialog aria-labelledby="dialogTitle"><div id="dialogBody"></div></dialog>
+    </template>
     <!-- PANORAMA -->
     <section class="tela" id="tela-panorama" hidden>
       <div class="abertura">
         <div class="abertura-tese">
-          <h1>Como o Novo Testamento relaciona o entendimento a outras realidades</h1>
-          <p class="lead">Todas as ocorrências de <span lang="grc" class="rubrica">σύνεσις</span>, <span lang="grc" class="rubrica">συνίημι</span>, <span lang="grc" class="rubrica">συνετός</span> e <span lang="grc" class="rubrica">ἀσύνετος</span>, com cada palavra que a gramática do texto liga a elas e o trecho grego e português que sustenta a ligação. O painel não mostra só onde o entendimento aparece: mostra como o texto o articula, e cada resposta abre para a sua evidência.</p>
-          <p class="ressalva">O mapa é uma representação analítica. Resulta das decisões de método descritas em <a href="#/metodo">Método e protocolo</a>, não é a estrutura das Escrituras.</p>
+          <h1>O entendimento no Novo Testamento</h1>
+          <p class="lead">O estudo acompanha <span lang="grc">σύνεσις</span>, <span lang="grc">συνίημι</span>, <span lang="grc">συνετός</span> e <span lang="grc">ἀσύνετος</span>. Investigue como o texto relaciona esses termos e confira cada ligação em grego e português.</p>
+          <p class="ressalva">O mapa representa uma leitura analítica. Consulte as <a href="#/metodo">decisões de método</a> que orientam a anotação.</p>
+          <div class="atalhos"><a class="botao" href="#/mapa">Abrir mapa semântico</a><a class="botao secundario" href="#/comparar/dupla">Comparar livros</a></div>
         </div>
         <dl class="medidas" id="medidas"></dl>
       </div>
-      <div id="pergunta-destaque"></div>
       <div class="colunas">
         <section class="bloco">
           <h2>Ocorrências por lema e polaridade</h2>
@@ -89,12 +80,13 @@
         <h2>Onde a família ocorre</h2>
         <div id="graf-livros"></div>
       </section>
+      <div id="pergunta-destaque"></div>
     </section>
 
     <!-- PERGUNTAS -->
     <section class="tela" id="tela-perguntas" hidden>
       <header class="tela-cab">
-        <h1>Perguntas que o método permite fazer</h1>
+        <h1>Perguntas sobre o entendimento</h1>
         <p class="lead">Cada resposta é calculada a partir das relações anotadas e abre para os trechos que a sustentam. As contagens são pequenas: leia-as como descrição do corpus, não como tendência.</p>
       </header>
       <div class="lista-detalhe">
@@ -107,20 +99,20 @@
     <section class="tela" id="tela-proposicoes" hidden>
       <header class="tela-cab">
         <h1>Proposições de base</h1>
-        <p class="lead">O que as relações dizem, em frase: termo, relação, termo. Cada proposição reúne as relações iguais de todas as passagens e abre para elas. É a forma de ler o mapa sem ler um grafo.</p>
+        <p class="lead">Cada frase reúne uma mesma relação em diferentes passagens. Selecione uma proposição para conferir os trechos em que ela aparece.</p>
       </header>
       <div class="filtros" id="filtros-proposicoes"></div>
       <div id="lista-proposicoes"></div>
     </section>
 
-    <!-- CONFIGURAÇÕES -->
-    <section class="tela" id="tela-configuracoes" hidden>
+    <!-- ESTUDOS DIRIGIDOS -->
+    <section class="tela" id="tela-estudos" hidden>
       <header class="tela-cab">
-        <h1>Configurações</h1>
-        <p class="lead">Uma configuração é uma hipótese de leitura: um conjunto de relações que o pesquisador quer examinar juntas. A definição fica à vista; o painel mostra em que passagens o texto anotado sustenta cada elemento.</p>
+        <h1>Estudos dirigidos</h1>
+        <p class="lead">Escolha uma pergunta, examine as relações de cada passagem e compare as evidências.</p>
       </header>
       <div class="lista-detalhe">
-        <nav class="indice" aria-label="Configurações"><ol id="lista-configuracoes"></ol></nav>
+        <nav class="indice" aria-label="Estudos dirigidos"><h2>Temas</h2><select id="tema-estudo" aria-label="Tema do estudo"></select><ol id="lista-configuracoes"></ol></nav>
         <div id="detalhe-configuracao"></div>
       </div>
     </section>
@@ -151,15 +143,18 @@
       <div id="caminhos" aria-live="polite"></div>
     </section>
 
-    <!-- MAPA -->
-    <section class="tela" id="tela-mapa" hidden>
+    <!-- EXPLORAR · REDE LIVRE -->
+    <section class="tela" id="tela-rede" hidden>
       <header class="tela-cab">
-        <h1>Mapa das relações</h1>
-        <p class="lead">Cada nó é um lema grego do próprio texto; cada ligação, uma relação construída pela gramática. O percurso lê o mapa em cenas. Em cada uma a família fica no centro e só aparecem os lemas da relação em causa, agrupados por categoria de leitura; a última mostra a página inteira. O desenho de cada nó indica uma categoria, não um conceito do texto. Na Rede livre, arraste e aproxime para explorar; toque duas vezes num nó para abrir o lema.</p>
+        <h1>Rede livre</h1>
+        <p class="lead">Arraste os lemas para reorganizar a rede. Selecione um termo para destacar seus vínculos ou toque duas vezes para abrir a ficha.</p>
       </header>
       <div class="filtros" id="filtros-mapa"></div>
       <div class="mapa-area">
-        <div class="grafo grafo-grande" id="grafo-mapa" role="img" aria-label="Grafo das relações entre lemas"></div>
+        <div class="rede-quadro">
+          <div class="grafo grafo-grande" id="grafo-mapa" role="img" aria-label="Grafo das relações entre lemas"></div>
+          <div class="rede-zoom"><button class="chip" data-zoom="1.3" aria-label="Aproximar">+</button><button class="chip" data-zoom="0.77" aria-label="Afastar">−</button><button class="chip" data-zoom="0">Enquadrar</button></div>
+        </div>
         <aside class="mapa-lado" id="mapa-lado" aria-live="polite"><p class="vazio">Selecione um nó.</p></aside>
       </div>
       <div class="legenda" id="legenda-mapa"></div>
@@ -177,18 +172,24 @@
 
     <!-- LEMAS -->
     <section class="tela" id="tela-lemas" hidden>
+      <header class="tela-cab"><h1>Lemas do corpus</h1></header>
       <div class="lista-detalhe">
         <div class="indice">
           <label class="campo busca"><span>Buscar lema</span>
             <input type="search" id="busca-lemas" placeholder="grego, transliteração ou tradução"></label>
           <ul id="lista-lemas"></ul>
         </div>
-        <div id="detalhe-lema"></div>
+        <div id="detalhe-lema">
+          <div id="ficha-lema"></div>
+          <section id="grafo-lema" aria-label="Mapa semântico do lema"></section>
+          <div id="perfil-lema"></div>
+        </div>
       </div>
     </section>
 
     <!-- PASSAGENS -->
     <section class="tela" id="tela-passagens" hidden>
+      <header class="tela-cab"><h1>Passagens em grego e português</h1></header>
       <nav class="seletor-passagem filtros" id="lista-passagens" aria-label="Passagens"></nav>
       <div id="detalhe-passagem"></div>
     </section>
@@ -199,8 +200,14 @@
     </section>
 
     <footer class="rodape">
+      <div><p id="estado"></p>
       <p id="rodape-fontes"></p>
-      <p id="rodape-versao"></p>
+      <p id="rodape-versao"></p></div>
+    <a class="selo-synesis" href="https://synesis-lang.org" target="_blank" rel="noopener" aria-label="Made with Synesis (abre synesis-lang.org)">
+      <svg class="selo-marca" viewBox="323 236 377 377" aria-hidden="true"><path fill="#0b0b0b" d="M323 236H498V311H398V538H498V612H323Z"/><path fill="#0b0b0b" d="M525 236H700V612H525V538H625V311H525Z"/><rect x="458" y="371" width="108" height="108" fill="#f6f5f1"/></svg>
+      <span class="selo-texto"><span class="selo-de">Made with</span><span class="selo-nome">SYNESIS</span></span>
+    </a>
+
     </footer>
   </main>
 </div>

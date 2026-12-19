@@ -277,7 +277,7 @@ A two-column shell: a sticky lapis rail of 15.5rem on the left, and a main colum
 
 The gloss is the core grid: text (two equal columns, Portuguese and Greek, 1.2rem gap) and a 13–17rem margin separated by a 1.6rem gap and a hairline.
 
-The Map screen is the graph on a Leaf canvas beside a 20rem side panel, 1.2rem gap. Its default view is the illustrated route. Each scene composes only its active lemmas: the family in a centre row (2×2 when narrow), the other lemmas grouped by reading category above and below in a fixed order (family, divine names, seeing and hearing, word and teaching, people, other thinking / interior seats, consequences, closing, qualities, conduct, things), in cells of 116 × 112 graph units (168 for family blocks). Scale is fixed (1 on desktop, 0.85 at 860px and below) and the frame grows to the content, so nothing is cut and the page scrolls over it; pan and zoom are off. The last scene is the whole fixed category page seen at once. The free network ("Rede livre") is the secondary mode and keeps the force layout with pan and zoom. The same composer draws the lemma and configuration graphs.
+The semantic map and the lemma detail view share a renderer. A blue central medallion identifies the focus. Bilingual nodes connect through labelled curves grouped by relation. Arrows show direction and symmetric relations omit arrowheads. The counts on the nodes refer to distinct excerpts. Selecting a node opens the corresponding evidence in a side panel on the map or a dialog in the lemma view.
 
 Responsive behaviour: at 1100px the margin drops under the text with a dotted top rule, and the map side panel stacks above the graph so the scene caption comes first; the numbered scene list hides there and prev/next remain. At 860px the rail becomes a sticky top bar with a "Seções" menu button, the bilingual columns stack (Portuguese first, Greek directly under at the same size), list–detail stacks with a fading, height-capped index, and the Panorama reorders to thesis, featured question, figures, then charts. Rhythm is rem-based and loose: about 0.8rem between paragraphs, 1.6–2.2rem between screen sections.
 
@@ -346,22 +346,23 @@ A two-column definition list under a 1px Ink rule: right-aligned Fira Sans 600 1
 ### Matrix
 A table with 1px faint row rules; each cell is a full-bleed button filled from the lapis ramp with a 1px inset paper seam, a vermilion inner outline on hover or press, and hatched fill for empty columns.
 
-### Map nodes (node illustration)
+### Free network nodes (Rede livre)
 Each lemma is drawn, not dotted. Its drawing comes from its reading category (the template field `categoria`, twelve values: the family plus eleven drawn categories), and a lemma may override it with its own drawing (`icone`, for instance the ear for "to hear" inside the eye's category). The set has eleven category drawings and seven lemma-specific drawings, plus two versions of the family emblem. The open book with rays represents wisdom and the descending dove represents spiritual as visual aids within the qualities category.
 - **Lemma node:** the paper medallion (Shapes) with its drawing centred at 70% of the node, the Greek lemma and a short gloss under it in Cardo on a translucent Leaf label ground. Size grows gently with degree (40–52 units).
 - **Family node:** a Rubric Wash ellipse with a 6-unit double vermilion ring and a drawn vermilion Σ (struck through in ink for ἀσύνετος), the lemma in bold vermilion Cardo 21px. Larger than any lemma node.
-- **Focused node:** a 4-unit Lapis border.
-- **Edges:** polarity colour and dash as in the Validated Data Rule; symmetric relations have no arrowhead. On composed frames an edge never crosses a lemma it does not connect: it is routed around other nodes and rounded at the bends, parallel edges are offset apart, and each label (Fira Sans 11px, horizontal) sits on a free stretch of its own path. Labels show when the scene has 40 or fewer relations (24 on lemma graphs).
+- **Focused node** highlights the selected neighbourhood and reveals its edge labels.
+- **Edges** use polarity colour and line style. Symmetric relations omit the arrowhead. Small networks display labels directly. Larger networks reveal labels on focus.
 - **Legend:** the polarity strokes and the family swatch, a line break, then each drawn category as its miniature medallion with its name; the full category description is the hint.
 
-**The Reading Aid Rule.** Categories and their drawings are reading aids chosen to guide the eye. They are never analytic concepts: they do not change relations, definitions or counts, and the interface says so in the Map lead and in the final scene. A lemma's side summary may name its "Categoria de leitura"; nothing else may treat a category as a finding.
+**The Reading Aid Rule.** Categories and icons guide the eye. They preserve the relations, definitions and counts in the corpus.
 
-### Illustrated route (percurso ilustrado)
-The Map's default view, read in nine scenes. Each of the first eight shows one relation type: only its lemmas and the four family emblems are on the page; the ninth shows the whole category page. Changing scene fades the frame in (450ms, ease-out; none under reduced motion).
-- **Caption panel** (side panel): Scene Title, caption text in Reading 1.125rem, one link onward to the evidence, then a Secondary "Anterior", a Primary "Próxima cena" (disabled at the ends, 0.4 opacity) and the position "N / 9".
-- **Scene list:** a numbered list under a hairline, each row Fira Sans 0.86rem Ink Secondary on a faint row rule, numbers in tabular Ink Tertiary; hover Lapis on Rule Faint; the current scene is Lapis 600 with its number in vermilion.
-- **Routes:** each scene has its own address (`#/mapa/cena-N`), so a scene can be linked and the back button works.
-- **Tapping a node** shows the lemma summary under the scene list without leaving the scene.
+### Guided studies (Estudos dirigidos)
+
+- Each study opens with a question and a comparison prompt. Its expandable hypothesis lists the criteria, their review status and the rules for including passages.
+- Passage view shows each annotated relation with both lemmas, the Portuguese glosses and the polarity of the occurrence. Selecting a relation reveals its textual evidence.
+- Comparison view uses passages as rows and criteria as columns. A number links to the supporting relations in that passage. A dash means there is no matching annotation.
+- On small screens, the theme index becomes a select control. Both views keep the same study URL prefix, `#/estudos/<id>`.
+- Explore offers a focused view by lemma and a free network at `#/explorar/rede`. Legacy scene links open the corresponding study, relation or network.
 
 ## Do's and Don'ts
 

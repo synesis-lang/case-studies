@@ -47,7 +47,7 @@ A âncora é necessária porque a tradução não é unívoca nos dois sentidos:
 | `ferramentas/revisao5.py` | Quinta revisão (2026-12-13): aplicação estrita das regras do template, registrada em `revisoes.md` |
 | `ferramentas/categorias.py` | Escreve na ontologia `categoria` e `icone`: camada de apresentação do mapa (12 categorias de leitura), proposta em 2026-12-13, a confirmar |
 | `web/icones/` | Desenhos dos nós (um por categoria, mais `ouvido`, `olho-fechado`, `pao`, `mao`, `ave`) |
-| `configuracoes.toml` | Configurações: padrões de relações que o pesquisador declara como hipóteses de leitura |
+| `configuracoes.toml` | Critérios de seleção de passagens e relações dos estudos dirigidos |
 | `ferramentas/exportar_dashboard.py` | Gera `web/dados.json` (com perguntas, proposições, configurações e transversalidade já calculadas), `web/relacoes.csv`/`.json` (sem a Almeida) e copia o template |
 | `web/` | Painel: https://synesis-nt.srv1940185.hstgr.cloud (fontes e cytoscape servidos pelo próprio site) |
 | `PRODUCT.md`, `.impeccable/` | Leitor, propósito e direção visual do painel (Impeccable) |
@@ -76,7 +76,7 @@ o texto liga as palavras: agente (CONCEDE, REMOVE), sujeito (EXERCE), objeto
 tem um marcador verificável no grego. O mesmo conjunto deve ser usado nos
 projetos de Platão e Aristóteles, ou os grafos não serão comparáveis.
 
-**Categorias de leitura são apresentação, não análise.** Os campos `categoria` e `icone` da ontologia agrupam os lemas e escolhem o desenho de cada nó no mapa (percurso ilustrado em nove cenas; cada cena compõe só os lemas da relação, e as arestas contornam os demais nós). Não entram nas relações, nas definições nem nas contagens; o painel diz isso no Mapa.
+**Categorias de leitura.** Os campos `categoria` e `icone` da ontologia orientam o desenho dos lemas. Os agrupamentos visuais preservam as relações, as definições e as contagens do corpus.
 
 **Um ITEM é uma relação de uma ocorrência.** Cada ITEM traz a ocorrência
 (versículo, forma grega, lema, palavra portuguesa, polaridade), uma evidência
@@ -211,9 +211,18 @@ Comandos executados na pasta do projeto.
    bash deploy/publicar.sh                       # ver deploy/README.md
    ```
 
-   Abas: Panorama; Investigar (Perguntas, Proposições, Configurações, Matriz,
-   Caminhos); Explorar (Mapa, Perfil do entendimento, Lemas, Passagens); Método e
-   protocolo. Uma relação conta uma vez por ocorrência; as de primeira ordem tocam
+   O painel abre no Mapa semântico. Em Explorar, alterne entre Por lema e Rede livre.
+   Comparar, Evidências e Panorama completam a navegação principal. O menu de
+   seções reúne Perguntas, Proposições, Estudos dirigidos, Matriz, Caminhos,
+   Perfil, Lemas, Passagens e Método.
+
+   **Estudos dirigidos** (`#/estudos`) usa as hipóteses de `configuracoes.toml`.
+   Cada recorte atende a pelo menos um critério do núcleo. A comparação conta
+   relações anotadas por critério dentro de cada recorte. As sugestões de
+   leitura em `web/estudos.js` são editoriais e independentes das contagens.
+   Links antigos para configurações e cenas são redirecionados pelo painel.
+
+   Uma relação conta uma vez por ocorrência. As de primeira ordem tocam
    um lema da família. Cada glosa mostra o histórico de correção e um link para
    contestar a relação (registro público no repositório).
 

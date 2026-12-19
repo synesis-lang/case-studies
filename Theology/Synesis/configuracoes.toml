@@ -122,3 +122,68 @@ status = "proposta na revisão assistida (Claude, 2026-12-13); a confirmar pelo 
   rotulo = "Deus oculta ou anula"
   rel = "REMOVE"
   para = "familia"
+
+[[configuracao]]
+id = "transformacao"
+nome = "Do entendimento à transformação"
+pergunta = "Como a conversão, a cura, o perdão e o fruto aparecem quando o entendimento é afirmado ou negado?"
+status = "proposta de estudo a validar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "conversão"
+  nucleo = true
+  rel = "RESULTA_EM"
+  de = "familia"
+  para = ["epistrepho"]
+
+  [[configuracao.elemento]]
+  rotulo = "cura ou perdão"
+  nucleo = true
+  rel = "RESULTA_EM"
+  de = "familia"
+  para = ["iaomai", "aphiemi"]
+
+  [[configuracao.elemento]]
+  rotulo = "produção de fruto"
+  nucleo = true
+  rel = "RESULTA_EM"
+  de = "familia"
+  para = ["karpophoreo"]
+
+  [[configuracao.elemento]]
+  rotulo = "cura após a conversão"
+  rel = "RESULTA_EM"
+  de = ["epistrepho"]
+  para = ["iaomai"]
+
+[[configuracao]]
+id = "amor"
+nome = "Entendimento e amor"
+pergunta = "Em que passagem o entendimento é meio de amar? Em qual aparece associado ao amor?"
+status = "proposta de estudo a validar pelo pesquisador"
+
+  [[configuracao.elemento]]
+  rotulo = "meio de amar"
+  nucleo = true
+  rel = "MEIO_DE"
+  de = "familia"
+  para = ["agapao"]
+
+  [[configuracao.elemento]]
+  rotulo = "associação ao amor"
+  nucleo = true
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["agape"]
+
+  [[configuracao.elemento]]
+  rotulo = "associação ao coração"
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["kardia"]
+
+  [[configuracao.elemento]]
+  rotulo = "sede no coração"
+  rel = "RESIDE_EM"
+  de = "familia"
+  para = ["kardia"]

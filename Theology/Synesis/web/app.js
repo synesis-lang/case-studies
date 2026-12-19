@@ -94,7 +94,7 @@ const marcaImpl = '<span class="marca-impl" tabindex="0" data-dica="Um dos termo
 function cadeiaHtml(cadeia) {
   const partes = [lemaLink(cadeia[0][0])];
   cadeia.forEach(([, rel, para]) => {
-    partes.push(`<span class="rel" tabindex="0" data-dica="${esc(relDef(rel))}">${esc(relRotulo(rel))}</span>`, lemaLink(para));
+    partes.push(`<span class="rel" data-rel="${rel}" tabindex="0" data-dica="${esc(relDef(rel))}">${esc(relRotulo(rel))}</span>`, lemaLink(para));
   });
   return `<div class="cadeia">${partes.join('')}</div>`;
 }
@@ -252,7 +252,10 @@ function renderPanorama() {
   const porLivro = new Map();
   ix.ocorrencias.forEach((o) => { const r = ix.recorte.get(o.recorte); porLivro.set(r.livro_nome, (porLivro.get(r.livro_nome) || 0) + 1); });
   const ausentes = D.grupos.filter((g) => !g.livros.some((l) => D.recortes.some((r) => r.livro === l))).map((g) => g.nome);
-  $('#graf-livros').innerHTML = barras([...porLivro.entries()].map(([nome, n]) => ({ nome, n })))
+  $('#graf-livros').innerHTML = barras([...porLivro.entries()].map(([nome, n]) => {
+    const livro = D.recortes.find(r => r.livro_nome === nome).livro;
+    return { nome, n, html:`<a href="#/evidencias/livro/${encodeURIComponent(livro)}">${esc(nome)}</a>` };
+  }))
     + `<p class="nota-bloco">Nenhuma ocorrência: ${esc(ausentes.join('; '))}. Ver <a href="#/perguntas/ausencias">Onde a família não aparece?</a></p>`;
 }
 
@@ -302,7 +305,8 @@ function renderPerguntas(id) {
       <ul>${p.combinacoes_sem.map((c) => `<li>${lemaLink(c.lema)}: nenhuma relação <i>${esc(relRotulo(c.rel))}</i></li>`).join('')}</ul>`;
   }
   $('#detalhe-pergunta').innerHTML = `<div class="pergunta-cab"><h2>${esc(p.titulo)}</h2></div>
-    <p class="resposta">${esc(p.resposta)}</p><p class="explicacao">${esc(p.explicacao)}</p>${corpo}`;
+    <p class="resposta">${esc(p.resposta)}</p><p class="explicacao">${esc(p.explicacao)}</p>
+    ${p.rel ? `<a class="botao secundario no-mapa" href="#/mapa/${p.rel}">Ver no mapa semântico →</a>` : ''}${corpo}`;
 }
 
 /* ------------------------------------------------------------ proposições */
@@ -322,7 +326,7 @@ function renderProposicoes() {
     && (!filtroProp.lema || p.de === filtroProp.lema || p.para === filtroProp.lema) && (!filtroProp.rel || p.rel === filtroProp.rel));
   const termo = (n, txt) => `<a href="#/lemas/${encodeURIComponent(n)}" class="${isFam(n) ? 'fam' : ''}" style="color:inherit;text-decoration:none">${esc(txt)}</a> <span class="gr" lang="grc">${esc(D.lemas[n].lema_gr)}</span>`;
   $('#lista-proposicoes').innerHTML = `<p class="meta">${plural(lista.length, 'proposição', 'proposições')}.</p>` + lista.map((p) => `
-    <details class="prop"><summary>
+    <details class="prop" data-rel="${p.rel}"><summary>
       <span class="prop-frase"><span class="${isFam(p.de) ? 'fam' : ''}">${termo(p.de, p.frase[0])}</span>
         <span class="rel" data-dica="${esc(relDef(p.rel))}">${esc(p.frase[1])}</span>
         <span class="${isFam(p.para) ? 'fam' : ''}">${termo(p.para, p.frase[2])}</span></span>
@@ -334,47 +338,10 @@ function renderProposicoes() {
 
 /* ------------------------------------------------------------ configurações */
 
-let configLinha = null;
-
 function descreverElemento(e) {
   const alvo = (v) => (v === 'familia' ? 'a família <span lang="grc" class="rubrica">σύνεσις</span>'
     : v ? v.map((n) => `<span lang="grc">${esc(D.lemas[n]?.lema_gr || n)}</span>`).join(', ') : 'qualquer lema');
   return `<b>${esc(e.rotulo)}</b>${e.nucleo ? ' <span class="meta">(núcleo)</span>' : ''}: ${alvo(e.de)} <i>${esc(relRotulo(e.rel))}</i> ${alvo(e.para)}${e.polaridade ? `; polaridade ${esc(e.polaridade.join(' ou '))}` : ''}`;
-}
-
-function renderConfiguracoes(id) {
-  if (!D.configuracoes.length) { $('#detalhe-configuracao').innerHTML = '<p class="vazio">Nenhuma configuração declarada em configuracoes.toml.</p>'; return; }
-  const c = D.configuracoes.find((x) => x.id === id) || D.configuracoes[0];
-  $('#lista-configuracoes').innerHTML = D.configuracoes.map((x) => `<li><a class="item" href="#/configuracoes/${x.id}" ${x.id === c.id ? 'aria-current="true"' : ''}>${esc(x.nome)}<small>${x.passagens.length}</small></a></li>`).join('');
-  const els = c.elementos.slice().sort((a, b) => b.nucleo - a.nucleo);
-  $('#detalhe-configuracao').innerHTML = `<h2 style="margin-top:0;font-size:1.5rem">${esc(c.nome)}</h2>
-    <p class="resposta">${esc(c.pergunta)}</p>
-    <div class="config-def"><b>Definição</b>
-      <ol>${els.map((e) => `<li>${descreverElemento(e)}</li>`).join('')}</ol>
-      <p class="config-status" style="margin:.6rem 0 0">Hipótese de leitura, não resultado. Estado: ${esc(c.status)}. Entram as passagens com ao menos um elemento do núcleo; os outros elementos são procurados dentro delas.</p></div>
-    ${c.passagens.length ? `<h3>${plural(c.passagens.length, 'passagem', 'passagens')}</h3>
-    <div class="matriz-rolagem"><table class="tabela-config"><thead><tr><th>Passagem</th>${els.map((e) => `<th class="num${e.nucleo ? ' nucleo-col' : ''}">${esc(e.rotulo)}</th>`).join('')}</tr></thead><tbody>
-      ${c.passagens.map((p) => `<tr tabindex="0" data-recorte="${esc(p.recorte)}" aria-selected="${configLinha === p.recorte}"><td style="white-space:nowrap"><a href="#/passagens/${encodeURIComponent(p.recorte)}">${esc(ix.recorte.get(p.recorte).referencia)}</a></td>
-        ${els.map((e) => `<td class="tem">${p.elementos[e.id] ? `<span class="ponto" role="img" aria-label="sim" data-dica="${esc(e.rotulo)}: ${p.elementos[e.id].length}"></span>` : ''}</td>`).join('')}</tr>`).join('')}
-    </tbody></table></div>
-    <p class="nota-bloco">Escolha uma linha para ler, abaixo, as relações dessa passagem que entram na configuração.</p>
-    <h3>Relações da configuração</h3>
-    <div class="grafo" id="grafo-config" role="img" aria-label="Relações da configuração"></div>
-    <div class="legenda">${legendaGrafo()}</div>
-    <div id="config-glosas" aria-live="polite"></div>` : '<p class="vazio">O texto anotado não sustenta nenhum elemento do núcleo.</p>'}`;
-  const todos = c.passagens.flatMap((p) => Object.values(p.elementos).flat());
-  montarGrafo($('#grafo-config'), unicos(todos).map((h) => ix.hop.get(h)), { composto: true });
-  const mostrar = (rec) => {
-    configLinha = rec;
-    $$('.tabela-config tbody tr').forEach((tr) => tr.setAttribute('aria-selected', String(tr.dataset.recorte === rec)));
-    const p = c.passagens.find((x) => x.recorte === rec);
-    $('#config-glosas').innerHTML = p ? `<h3>${esc(ix.recorte.get(rec).referencia)}</h3><div class="glosas-lista">${glosas(itensDeHops(Object.values(p.elementos).flat()))}</div>` : '';
-  };
-  $$('.tabela-config tbody tr').forEach((tr) => {
-    tr.addEventListener('click', (e) => { if (!e.target.closest('a')) mostrar(tr.dataset.recorte); });
-    tr.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(tr.dataset.recorte); } });
-  });
-  mostrar(c.passagens.some((p) => p.recorte === configLinha) ? configLinha : c.passagens[0]?.recorte);
 }
 
 /* ------------------------------------------------------------ matriz */
@@ -389,7 +356,7 @@ function linhasMatriz() {
 
 function renderMatriz() {
   const modos = [['grupos', 'Conjuntos de escritos'], ['livros', 'Livros'], ['familia', 'Lemas da família']];
-  $('#filtros-matriz').innerHTML = `<div class="grupo-filtro"><span>Colunas</span>${modos.map(([v, t]) => `<button class="chip" data-col="${v}" aria-pressed="${filtroMatriz.colunas === v}">${t}</button>`).join('')}</div>`;
+  $('#filtros-matriz').innerHTML = `<a class="botao secundario" href="#/comparar/dupla">Comparar dois livros →</a><div class="grupo-filtro"><span>Colunas</span>${modos.map(([v, t]) => `<button class="chip" data-col="${v}" aria-pressed="${filtroMatriz.colunas === v}">${t}</button>`).join('')}</div>`;
   $$('[data-col]', $('#filtros-matriz')).forEach((b) => b.addEventListener('click', () => { filtroMatriz.colunas = b.dataset.col; filtroMatriz.celula = null; renderMatriz(); }));
   const presentes = new Set(D.recortes.map((r) => r.livro));
   let cols;
@@ -485,7 +452,7 @@ function renderCaminhos(arg) {
       const tipo = comuns.length
         ? `<span class="tipo-caminho escrito">escrito numa só passagem: ${esc(refRec(comuns))}</span>`
         : '<span class="tipo-caminho construido" tabindex="0" data-dica="Nenhuma passagem sustenta o caminho inteiro. Cada passo é uma relação do texto; a junção entre passagens diferentes é construída pela leitura.">ligação construída entre passagens</span>';
-      const frase = (h) => `${lemaLink(h.de)} <i class="rel" data-dica="${esc(relDef(h.rel))}">${esc(relRotulo(h.rel))}</i> ${lemaLink(h.para)}`;
+      const frase = (h) => `${lemaLink(h.de)} <i class="rel" data-rel="${h.rel}" data-dica="${esc(relDef(h.rel))}">${esc(relRotulo(h.rel))}</i> ${lemaLink(h.para)}`;
       const passosHtml = etapas.map((hs, k) => {
         const porRel = new Map();
         hs.forEach((h) => { const kk = `${h.de}|${h.rel}|${h.para}`; if (!porRel.has(kk)) porRel.set(kk, []); porRel.get(kk).push(h); });
@@ -499,8 +466,17 @@ function renderCaminhos(arg) {
         }
         return `${juncao}<li class="passo"><span class="passo-n">${k + 1}</span><ul>${linhas}</ul></li>`;
       }).join('');
-      const resumo = cam.map((n) => `<span lang="grc"${isFam(n) ? ' class="rubrica"' : ''}>${esc(D.lemas[n].lema_gr)}</span>`).join(' · ');
-      return `<details class="caminho"${i === 0 ? ' open' : ''}><summary class="caminho-cab"><span class="passos-resumo">${resumo}</span> ${tipo}</summary>
+      // The shortest path is undirected. Display every verb in its annotated direction.
+      const resumo = cam.map((n, k) => {
+        const termo = `<span class="no-caminho ${isFam(n) ? 'central' : ''}">${esc(glosaCurta(n))}<span lang="grc">${esc(D.lemas[n].lema_gr)}</span></span>`;
+        if (!k) return termo;
+        const ligacoes = unicos(etapas[k-1].map(h => {
+          const direcao = D.template.relacoes[h.rel].simetrica ? 'mutua' : h.de === cam[k-1] ? 'ida' : 'volta';
+          return `<span class="arco ${direcao}" data-rel="${h.rel}">${esc(relRotulo(h.rel))}<i aria-hidden="true"></i><span class="so-leitor">${direcao==='ida'?'para a direita':direcao==='volta'?'para a esquerda':'simétrica'}</span></span>`;
+        }));
+        return `<span class="arcos">${ligacoes.join('')}</span>${termo}`;
+      }).join('');
+      return `<details class="caminho"${i === 0 ? ' open' : ''}><summary class="caminho-cab"><span class="passos-resumo">${resumo}</span><span class="status-caminho">${tipo}<span class="seta-caminho" aria-hidden="true"></span></span></summary>
         <ol class="passos">${passosHtml}</ol>
         <div class="glosas-lista">${glosas(itensDeHops(etapas.flat().map((h) => h.id)))}</div></details>`;
     }).join('');
@@ -519,325 +495,11 @@ function esperarCytoscape(destino, refazer) {
   return false;
 }
 
-/* ------------------------------------------------------------ roteamento de arestas */
-
-/* Uma aresta que passa por cima de um lema que não é dela atribui a ele uma relação que o texto
-   não faz. Nos quadros compostos cada aresta contorna os outros nós (A* numa grade), arestas
-   paralelas se separam e cada rótulo vai para um trecho livre do próprio traçado. */
-
-const cruza = (a, b) => a.x1 < b.x2 && a.x2 > b.x1 && a.y1 < b.y2 && a.y2 > b.y1;
-const inflar = (r, m) => ({ x1: r.x1 - m, y1: r.y1 - m, x2: r.x2 + m, y2: r.y2 + m });
-
-function caixasDosNos(cy) {
-  const z = cy.zoom();
-  return cy.nodes().not('.oculto').map((n) => {
-    const comRotulo = parseFloat(n.style('font-size')) * z >= parseFloat(n.style('min-zoomed-font-size'));
-    const b = n.boundingBox({ includeLabels: comRotulo, includeOverlays: false, includeEdges: false });
-    return { id: n.id(), titulo: !!n.data('regiao'), x1: b.x1, y1: b.y1, x2: b.x2, y2: b.y2 };
-  });
-}
-
-function grade(caixas, g) {
-  const x0 = Math.min(...caixas.map((c) => c.x1)) - 60, y0 = Math.min(...caixas.map((c) => c.y1)) - 40;
-  const cols = Math.ceil((Math.max(...caixas.map((c) => c.x2)) + 60 - x0) / g);
-  const rows = Math.ceil((Math.max(...caixas.map((c) => c.y2)) + 40 - y0) / g);
-  const dono = new Int16Array(cols * rows), titulo = new Uint8Array(cols * rows), uso = new Uint8Array(cols * rows);
-  caixas.forEach((c, i) => {
-    const r = c.titulo ? c : inflar(c, 3);
-    for (let y = Math.max(0, Math.floor((r.y1 - y0) / g)); y <= Math.min(rows - 1, Math.floor((r.y2 - y0) / g)); y++) {
-      for (let x = Math.max(0, Math.floor((r.x1 - x0) / g)); x <= Math.min(cols - 1, Math.floor((r.x2 - x0) / g)); x++) {
-        if (c.titulo) titulo[y * cols + x] = 1; else dono[y * cols + x] = i + 1;
-      }
-    }
-  });
-  const celula = (p) => Math.min(rows - 1, Math.max(0, Math.floor((p.y - y0) / g))) * cols
-    + Math.min(cols - 1, Math.max(0, Math.floor((p.x - x0) / g)));
-  const ponto = (k) => ({ x: x0 + ((k % cols) + 0.5) * g, y: y0 + (Math.floor(k / cols) + 0.5) * g });
-  return { g, cols, rows, dono, titulo, uso, celula, ponto };
-}
-
-/* Segmento livre: não entra em célula de nenhum nó que não seja ponta. */
-function livre(a, b, gr, livres) {
-  const passos = Math.max(2, Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / (gr.g / 2)));
-  for (let i = 0; i <= passos; i++) {
-    const d = gr.dono[gr.celula({ x: a.x + ((b.x - a.x) * i) / passos, y: a.y + ((b.y - a.y) * i) / passos })];
-    if (d && !livres.has(d)) return false;
-  }
-  return true;
-}
-
-function caminho(gr, inicio, fim, livres) {
-  const { cols, rows, dono, titulo, uso } = gr;
-  const n = cols * rows, custo = new Float32Array(n).fill(Infinity), veio = new Int32Array(n).fill(-1);
-  const fx = fim % cols, fy = Math.floor(fim / cols);
-  const h = (k) => 1.25 * Math.hypot((k % cols) - fx, Math.floor(k / cols) - fy);
-  const fechado = new Uint8Array(n);
-  const fila = [[h(inicio), inicio]];
-  const por = (f, k) => { fila.push([f, k]); let i = fila.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (fila[p][0] <= fila[i][0]) break; [fila[p], fila[i]] = [fila[i], fila[p]]; i = p; } };
-  const tirar = () => { const topo = fila[0], ult = fila.pop(); if (fila.length) { fila[0] = ult; let i = 0; for (;;) { let m = i; const e = 2 * i + 1, d = e + 1; if (e < fila.length && fila[e][0] < fila[m][0]) m = e; if (d < fila.length && fila[d][0] < fila[m][0]) m = d; if (m === i) break; [fila[m], fila[i]] = [fila[i], fila[m]]; i = m; } } return topo[1]; };
-  custo[inicio] = 0;
-  const DIRS = [[1, 0, 1], [-1, 0, 1], [0, 1, 1], [0, -1, 1], [1, 1, 1.414], [-1, 1, 1.414], [1, -1, 1.414], [-1, -1, 1.414]];
-  while (fila.length) {
-    const k = tirar();
-    if (k === fim) break;
-    if (fechado[k]) continue;
-    fechado[k] = 1;
-    const x = k % cols, y = Math.floor(k / cols), ant = veio[k];
-    for (const [dx, dy, passo] of DIRS) {
-      const nx = x + dx, ny = y + dy;
-      if (nx < 0 || ny < 0 || nx >= cols || ny >= rows) continue;
-      const v = ny * cols + nx;
-      if (fechado[v] || (dono[v] && !livres.has(dono[v]))) continue;
-      const virada = ant >= 0 && (x - (ant % cols) !== dx || y - Math.floor(ant / cols) !== dy) ? 0.35 : 0;
-      const c = custo[k] + passo * (1 + 0.7 * Math.min(uso[v], 3) + (titulo[v] ? 1.5 : 0)) + virada;
-      if (c < custo[v]) { custo[v] = c; veio[v] = k; por(c + h(v), v); }
-    }
-  }
-  if (veio[fim] < 0) return null;
-  const rota = [];
-  for (let k = fim; k >= 0; k = veio[k]) rota.push(k);
-  return rota.reverse();
-}
-
-function rotear(cy, g) {
-  const caixas = caixasDosNos(cy);
-  if (!caixas.length) return;
-  const gr = grade(caixas, g);
-  const indice = new Map(caixas.map((c, i) => [c.id, i + 1]));
-  const arestas = cy.edges().filter((e) => !e.hasClass('fora') && !e.source().hasClass('oculto') && !e.target().hasClass('oculto'));
-  const pares = new Map();
-  arestas.forEach((e) => { const k = [e.source().id(), e.target().id()].sort().join('|'); if (!pares.has(k)) pares.set(k, []); pares.get(k).push(e.id()); });
-  // As curtas primeiro: ficam retas, e as longas se desviam delas.
-  const ordem = arestas.toArray().sort((a, b) => {
-    const d = (e) => Math.hypot(e.target().position().x - e.source().position().x, e.target().position().y - e.source().position().y);
-    return d(a) - d(b);
-  });
-  const tracados = [];
-  cy.batch(() => {
-    ordem.forEach((e) => {
-      const de = e.source().id(), para = e.target().id();
-      const s = { ...e.source().position() }, f = { ...e.target().position() };
-      const grupo = pares.get([de, para].sort().join('|'));
-      const desloc = (grupo.indexOf(e.id()) - (grupo.length - 1) / 2) * 22;
-      let pontos = [s, f];
-      const livres = new Set([indice.get(de), indice.get(para)]);
-      if (!livre(s, f, gr, livres)) {
-        const rota = caminho(gr, gr.celula(s), gr.celula(f), livres);
-        if (rota) {
-          // Pontos dentro dos nós das pontas saem antes da simplificação: um desvio ali deixa o
-          // cytoscape sem onde terminar a aresta, e assim todo segmento final passa pelo teste.
-          const pontas = [indice.get(de), indice.get(para)].map((i) => inflar(caixas[i - 1], 6));
-          const fora = (p) => !pontas.some((r) => p.x >= r.x1 && p.x <= r.x2 && p.y >= r.y1 && p.y <= r.y2);
-          const brutos = [s, ...rota.slice(1, -1).map(gr.ponto).filter(fora), f];
-          pontos = [s];
-          let i = 0;
-          while (i < brutos.length - 1) {
-            let j = i + 1;   // avança enquanto o próximo ponto ainda for visível
-            while (j + 1 < brutos.length && livre(brutos[i], brutos[j + 1], gr, livres)) j++;
-            pontos.push(brutos[j]); i = j;
-          }
-        }
-      }
-      if (desloc) {   // paralelas: cada uma se afasta para um lado
-        const [a, b] = de < para ? [s, f] : [f, s];
-        const l = Math.hypot(b.x - a.x, b.y - a.y) || 1, nx = -(b.y - a.y) / l, ny = (b.x - a.x) / l;
-        const m = Math.floor((pontos.length - 1) / 2), p0 = pontos[m], p1 = pontos[m + 1];
-        const meio = { x: (p0.x + p1.x) / 2 + nx * desloc, y: (p0.y + p1.y) / 2 + ny * desloc };
-        if (livre(p0, meio, gr, livres) && livre(meio, p1, gr, livres)) pontos.splice(m + 1, 0, meio);
-      }
-      pontos.slice(1).forEach((b, i) => {
-        const a = pontos[i], passos = Math.ceil(Math.hypot(b.x - a.x, b.y - a.y) / gr.g);
-        for (let k = 0; k <= passos; k++) gr.uso[gr.celula({ x: a.x + ((b.x - a.x) * k) / passos, y: a.y + ((b.y - a.y) * k) / passos })]++;
-      });
-      // Um desvio colado no nó de origem ou destino deixa o cytoscape sem onde terminar a aresta
-      // (ela some). Só nesse caso o ponto da ponta afetada sai, um de cada vez.
-      const desenhar = () => {
-        const meios = pontos.slice(1, -1);
-        if (!meios.length) { e.style({ 'curve-style': 'straight' }); return; }
-        const dx = f.x - s.x, dy = f.y - s.y, l = Math.hypot(dx, dy) || 1;
-        e.style({ 'curve-style': 'segments', 'edge-distances': 'node-position',
-          'segment-weights': meios.map((p) => ((p.x - s.x) * dx + (p.y - s.y) * dy) / (l * l)),
-          'segment-distances': meios.map((p) => ((p.x - s.x) * -dy + (p.y - s.y) * dx) / l) });
-      };
-      const valido = (q) => Number.isFinite(q.x) && Number.isFinite(q.y);
-      desenhar();
-      while (pontos.length > 2 && !(valido(e.sourceEndpoint()) && valido(e.targetEndpoint()))) {
-        pontos.splice(valido(e.targetEndpoint()) ? 1 : pontos.length - 2, 1);
-        desenhar();
-      }
-      tracados.push({ e, pontos, de, para });
-    });
-  });
-  rotular(cy, tracados, caixas);
-}
-
-/* Cada rótulo num ponto livre do traçado; o que não couber fica para o ponteiro e para os trechos. */
-function rotular(cy, tracados, caixas) {
-  const medir = document.createElement('canvas').getContext('2d');
-  medir.font = '11px "Fira Sans", sans-serif';
-  const postos = [];
-  const x1 = Math.min(...caixas.map((c) => c.x1)) - 40, x2 = Math.max(...caixas.map((c) => c.x2)) + 40;
-  tracados.forEach(({ e, pontos }) => {
-    if (!e.hasClass('rotulada')) return;
-    const w = medir.measureText(e.data('rotulo')).width + 8, h = 18;
-    const trechos = pontos.slice(1).map((b, i) => ({ a: pontos[i], b, l: Math.hypot(b.x - pontos[i].x, b.y - pontos[i].y) }));
-    const total = trechos.reduce((s, x) => s + x.l, 0);
-    const em = (fr) => {
-      let resto = total * fr;
-      for (const x of trechos) {
-        if (resto <= x.l) return { x: x.a.x + (x.b.x - x.a.x) * (resto / x.l), y: x.a.y + (x.b.y - x.a.y) * (resto / x.l) };
-        resto -= x.l;
-      }
-      return pontos[pontos.length - 1];
-    };
-    let achado = null;
-    for (const lado of [0, 9, -9, 18, -18, 28, -28, 40, -40]) {
-      for (const fr of [0.5, 0.4, 0.6, 0.32, 0.68, 0.25, 0.75, 0.18, 0.82, 0.55, 0.45]) {
-        const p = em(fr);
-        const r = { x1: p.x + lado * 2 - w / 2, x2: p.x + lado * 2 + w / 2, y1: p.y + lado - h / 2, y2: p.y + lado + h / 2 };
-        if (r.x1 < x1 || r.x2 > x2) continue;
-        if (caixas.some((c) => cruza(r, c)) || postos.some((q) => cruza(r, q))) continue;
-        achado = { p: { x: p.x + lado * 2, y: p.y + lado }, r };
-        break;
-      }
-      if (achado) break;
-    }
-    if (!achado) { e.removeClass('rotulada'); return; }
-    postos.push(achado.r);
-    const mid = e.midpoint();
-    e.style({ 'text-margin-x': achado.p.x - mid.x, 'text-margin-y': achado.p.y - mid.y });
-  });
-}
-
-/* ------------------------------------------------------------ composição de cena */
-
-/* Categorias acima e abaixo do centro: a mesma ordem de página em toda cena. */
-const ACIMA = ['familia', 'divino', 'sentidos', 'palavra', 'pessoas', 'mente'];
-const ABAIXO = ['interior', 'consequencia', 'bloqueio', 'qualidade', 'conduta', 'coisas'];
-const regioesComTitulo = () => REGIOES.map((r) => (r.id === 'familia' ? { ...r, titulo: 'Família σύνεσις' } : r));
-const estreita = () => matchMedia('(max-width: 860px)').matches;
-
-/* Posições só dos nós ativos, na largura do quadro: nada fica fora e a letra não encolhe. */
-function composicao(ativos, centros, largura, escala) {
-  const util = (largura - 32) / escala;
-  const pos = {};
-  const medir = document.createElement('canvas').getContext('2d');
-  medir.font = 'italic 20px Cardo, Georgia, serif';
-  const ordenar = (a, b) => (D.lemas[b].n_passagens - D.lemas[a].n_passagens) || a.localeCompare(b);
-  const centro = centros.filter((n) => ativos.has(n));
-  const blocos = (cats) => cats.map((id) => {
-    const nomes = [...ativos].filter((n) => !centro.includes(n) && D.lemas[n].categoria === id).sort(ordenar);
-    if (!nomes.length) return null;
-    const titulo = regioesComTitulo().find((r) => r.id === id).titulo;
-    const cw = id === 'familia' ? 168 : 116;
-    let cols = Math.min(nomes.length, Math.max(1, Math.floor(util / cw)));
-    if (cols > 2 && nomes.length % cols === 1) cols -= 1;   // sem um nó órfão no meio das ligações
-    return { id, nomes, cols, cw, largura: Math.max(cols * cw, medir.measureText(titulo).width + 20), altura: 44 + Math.ceil(nomes.length / cols) * 112 };
-  }).filter(Boolean);
-
-  let y = 0;
-  const fileiras = (lista) => {
-    let linha = [], soma = 0;
-    const fechar = () => {
-      if (!linha.length) return;
-      let x = -(soma - 32) / 2;
-      linha.forEach((b) => {
-        const meio = x + b.largura / 2;
-        pos[`rg-${b.id}`] = { x: meio, y: y + 12 };
-        b.nomes.forEach((n, i) => {
-          const lin = Math.floor(i / b.cols), col = i % b.cols;
-          const naLinha = Math.min(b.cols, b.nomes.length - lin * b.cols);
-          pos[n] = { x: meio + (col - (naLinha - 1) / 2) * b.cw, y: y + 62 + lin * 112 };
-        });
-        x += b.largura + 32;
-      });
-      y += Math.max(...linha.map((b) => b.altura)) + 20;
-      linha = []; soma = 0;
-    };
-    lista.forEach((b) => {
-      if (linha.length && soma + b.largura > util) fechar();
-      linha.push(b); soma += b.largura + 32;
-    });
-    fechar();
-  };
-
-  fileiras(blocos(ACIMA));
-  if (centro.length) {
-    const cols = centro.length === 4 && util < 4 * 165 ? 2 : Math.min(centro.length, Math.max(1, Math.floor(util / 165)));
-    const passo = Math.min(230, util / cols);
-    y += y ? 46 : 0;
-    centro.forEach((n, i) => {
-      const lin = Math.floor(i / cols), col = i % cols;
-      const naLinha = Math.min(cols, centro.length - lin * cols);
-      pos[n] = { x: (col - (naLinha - 1) / 2) * passo, y: y + 36 + lin * 150 };
-    });
-    y += Math.ceil(centro.length / cols) * 150 + 46;
-  }
-  fileiras(blocos(ABAIXO));
-  return { pos, altura: y };
-}
-
-/* Aplica a composição (ou a página inteira, na visão geral) e ajusta a altura do quadro. */
-function compor(cy, destino, ativos, centros, { animar = false, geral = false } = {}) {
-  const fino = estreita();
-  const mover = animar && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (mover) destino.animate([{ opacity: 0.15 }, { opacity: 1 }], { duration: 450, easing: 'cubic-bezier(.16,1,.3,1)' });
-  cy.batch(() => {
-    cy.edges().removeStyle();
-    cy.nodes().removeStyle();
-    cy.nodes().forEach((n) => {
-      const visivel = n.data('regiao') ? [...ativos].some((a) => !centros.includes(a) && D.lemas[a].categoria === n.id().slice(3)) : ativos.has(n.id());
-      n.toggleClass('oculto', !visivel);
-    });
-  });
-  const largura = destino.clientWidth;
-  let pos, escala, altura;
-  if (geral && !fino) {
-    pos = posicoesPercurso();
-    cy.nodes().positions((n) => pos[n.id()] || { x: 0, y: 0 });
-    cy.getElementById('rg-familia').addClass('oculto');
-    // Duas passadas: a letra da família e das categorias depende da escala, que depende da caixa.
-    let caixa = cy.nodes().not('.oculto').boundingBox();
-    const z0 = (largura - 32) / caixa.w;
-    cy.batch(() => {
-      cy.nodes('[familia = 1]').style({ 'font-size': 12.5 / z0, 'text-max-width': 220 });
-      cy.nodes('[regiao = 1]').style({ 'font-size': 11.5 / z0 });
-    });
-    caixa = cy.nodes().not('.oculto').boundingBox();
-    escala = (largura - 32) / caixa.w;
-    altura = Math.ceil(caixa.h * escala + 40);
-    destino.style.height = `${altura}px`;
-    cy.resize();
-    cy.zoom(escala);
-    cy.pan({ x: 16 - caixa.x1 * escala, y: 20 - caixa.y1 * escala });
-    rotear(cy, 8);
-    return;
-  }
-  escala = fino ? 0.85 : 1;
-  const c = composicao(ativos, centros, largura, escala);
-  altura = Math.max(240, Math.ceil(c.altura * escala + 48));
-  destino.style.height = `${altura}px`;
-  cy.resize();
-  cy.zoom(escala);
-  cy.pan({ x: largura / 2, y: (altura - c.altura * escala) / 2 });
-  cy.nodes().not('.oculto').positions((n) => c.pos[n.id()] || n.position());
-  rotear(cy, 6);
-}
-
-/* Quadros compostos se refazem quando a largura muda. */
-let larguraJanela = window.innerWidth, esperaResize = null;
-window.addEventListener('resize', () => {
-  if (window.innerWidth === larguraJanela) return;
-  larguraJanela = window.innerWidth;
-  clearTimeout(esperaResize);
-  esperaResize = setTimeout(() => $$('.grafo').forEach((g) => { if (g.offsetParent && g._recompor) g._recompor(); }), 200);
-});
-
-/* ------------------------------------------------------------ grafo */
-
 function montarGrafo(destino, hops, opts = {}) {
   if (!destino) return null;
   if (!esperarCytoscape(destino, () => montarGrafo(destino, hops, opts))) return null;
+  destino._cy?.destroy();
+  destino._cy = null;
   if (!hops.length) { destino.innerHTML = '<p class="vazio">Nenhuma relação com estes filtros.</p>'; return null; }
   const m = new Map();
   hops.forEach((h) => {
@@ -849,24 +511,16 @@ function montarGrafo(destino, hops, opts = {}) {
   const as = [...m.values()];
   const grau = new Map();
   as.forEach((a) => { grau.set(a.de, (grau.get(a.de) || 0) + a.n); grau.set(a.para, (grau.get(a.para) || 0) + a.n); });
-  const todos = opts.todosNos ? Object.keys(D.lemas) : [...grau.keys()];
+  const todos = [...grau.keys()];
   const els = todos.map((n) => ({ data: {
     id: n, rotulo: `${D.lemas[n]?.lema_gr || n}\n${glosaCurta(n)}`,
     tam: isFam(n) ? 44 + Math.sqrt(grau.get(n) || 1) * 4 : 40 + Math.min(Math.sqrt(grau.get(n) || 1) * 3, 12),
     icone: isFam(n) ? `icones/${n === 'asynetos' ? 'familia-negada' : 'familia'}.svg` : D.lemas[n]?.icone ? `icones/${D.lemas[n].icone}.svg` : '',
-    familia: isFam(n) ? 1 : 0, foco: n === opts.foco ? 1 : 0 } }))
-    .concat((opts.regioes || (opts.composto ? regioesComTitulo() : [])).filter((r) => r.titulo).map((r) => ({ data: { id: `rg-${r.id}`, rotulo: r.titulo, regiao: 1 }, selectable: false, grabbable: false })))
+    familia: isFam(n) ? 1 : 0 } }))
     .concat(as.map((a, i) => ({ data: { id: `e${i}`, source: a.de, target: a.para, pol: a.pol, rel: a.rel, sim: a.sim ? 1 : 0,
       rotulo: relRotulo(a.rel) + (a.n > 1 ? ` ×${a.n}` : ''), peso: Math.min(1.4 + Math.log2(a.n) * 1.2, 5) } })));
   destino.innerHTML = '';
   destino.style.height = '';
-  destino._recompor = null;
-  destino.classList.toggle('composto', !!opts.composto);
-  // Quadro composto não arrasta nem aproxima: o gesto de arrastar o dedo é da página.
-  if (!destino._toque) {
-    destino._toque = true;
-    destino.addEventListener('touchmove', (e) => { if (destino.classList.contains('composto')) e.stopPropagation(); }, { capture: true, passive: true });
-  }
   const fonte = '"Cardo", Georgia, serif';
   const estilo = [
     { selector: 'node', style: { width: 'data(tam)', height: 'data(tam)', 'background-color': corVar('--folha'),
@@ -877,12 +531,8 @@ function montarGrafo(destino, hops, opts = {}) {
     { selector: 'node[icone != ""]', style: { 'background-image': 'data(icone)', 'background-fit': 'none',
       'background-width': '70%', 'background-height': '70%', 'background-clip': 'none' } },
     { selector: 'node[familia = 1][icone != ""]', style: { 'background-width': '58%', 'background-height': '58%' } },
-    { selector: 'node[regiao = 1]', style: { width: 1, height: 1, 'background-opacity': 0, 'border-width': 0,
-      label: 'data(rotulo)', 'font-family': fonte, 'font-style': 'italic', 'font-size': 20, color: corVar('--tinta-2'),
-      'text-valign': 'center', 'text-halign': 'center', 'text-wrap': 'none', 'text-background-color': corVar('--folha'), 'text-background-opacity': 0.9, 'text-background-padding': 4, 'min-zoomed-font-size': 0, events: 'no' } },
     { selector: 'node[familia = 1]', style: { shape: 'ellipse', 'border-style': 'double',  'background-color': corVar('--rubrica-fundo'), 'border-color': corVar('--rubrica'),
       'border-width': 5, 'font-size': 20, 'font-weight': 'bold', color: corVar('--rubrica'), 'min-zoomed-font-size': 0 } },
-    { selector: 'node[foco = 1]', style: { 'border-width': 4, 'border-color': corVar('--lapis') } },
     { selector: 'edge', style: { width: 'data(peso)', 'curve-style': 'bezier', 'target-arrow-shape': 'triangle', 'arrow-scale': 0.95,
       label: 'data(rotulo)', 'font-size': 11, 'font-family': '"Fira Sans", sans-serif', color: corVar('--tinta-2'),
       'text-opacity': 0, 'text-rotation': 'autorotate', 'min-zoomed-font-size': 9,
@@ -891,32 +541,16 @@ function montarGrafo(destino, hops, opts = {}) {
       'target-arrow-color': corVar(`--pol-${p}`), 'line-style': TRACO[p] || 'solid' } })),
     { selector: 'edge[sim = 1]', style: { 'target-arrow-shape': 'none' } },
     { selector: '.apagado', style: { opacity: 0.12 } },
-    { selector: 'node.oculto', style: { display: 'none' } },
-    { selector: 'edge.fora', style: { display: 'none' } },
     { selector: 'edge.rotulada', style: { 'text-opacity': 1 } },
-    ...(opts.composto ? [{ selector: 'node[!regiao]', style: { 'text-max-width': 96 } },
-      { selector: 'edge', style: { 'text-rotation': 'none', 'segment-radii': 8, 'radius-type': 'arc-radius' } }] : []),
   ];
   const cy = cytoscape({
     container: destino, pixelRatio: Math.max(1.5, window.devicePixelRatio), elements: els, minZoom: 0.1, maxZoom: 2.5, style: estilo,
-    ...(opts.composto ? { userZoomingEnabled: false, userPanningEnabled: false, boxSelectionEnabled: false, autoungrabify: true } : {}),
-    layout: opts.composto
-      ? { name: 'preset' }
-      : { name: 'cose', animate: false, randomize: false, nodeDimensionsIncludeLabels: true, nodeRepulsion: () => 900000,
+    layout: { name: 'cose', animate: false, randomize: false, nodeDimensionsIncludeLabels: true, nodeRepulsion: () => 900000,
           idealEdgeLength: () => 120, nodeOverlap: 30, gravity: 0.5, numIter: 2500, componentSpacing: 80,
           boundingBox: { x1: 0, y1: 0, w: Math.max(destino.clientWidth, 600) * 1.35, h: Math.max(destino.clientHeight, 400) * 1.35 } },
   });
-  if (!opts.composto) {
-    cy.fit(undefined, 44);
-    if (cy.zoom() > 1.3) { cy.zoom(1.3); cy.center(); }
-  } else if (!opts.externo) {
-    const centros = opts.foco ? [opts.foco] : D.familia;
-    destino._recompor = () => {
-      if (cy.edges().length <= 24) cy.edges().addClass('rotulada');
-      compor(cy, destino, new Set(todos), centros);
-    };
-    destino._recompor();
-  }
+  cy.fit(undefined, 44);
+  if (cy.zoom() > 1.3) { cy.zoom(1.3); cy.center(); }
   if (cy.edges().length <= 24) cy.edges().addClass('rotulada');
   let fixo = null;
   const destacar = (no) => {
@@ -924,12 +558,11 @@ function montarGrafo(destino, hops, opts = {}) {
     if (cy.edges().length > 24) cy.edges().removeClass('rotulada');
     if (no) { cy.elements().not(no.closedNeighborhood()).addClass('apagado'); no.connectedEdges().addClass('rotulada'); }
   };
-  if (opts.semDestaque) { cy.on('tap', 'node[!regiao]', (e) => opts.aoTocar?.(e.target.id())); destino._cy = cy; return cy; }
-  cy.on('mouseover', 'node[!regiao]', (e) => destacar(e.target));
-  cy.on('mouseout', 'node[!regiao]', () => destacar(fixo));
-  cy.on('tap', 'node[!regiao]', (e) => { fixo = fixo && fixo.same(e.target) ? null : e.target; destacar(fixo); opts.aoTocar?.(e.target.id()); });
-  cy.on('tap', (e) => { if (e.target === cy) { fixo = null; destacar(null); } });
-  cy.on('dbltap', 'node[!regiao]', (e) => { location.hash = `#/lemas/${encodeURIComponent(e.target.id())}`; });
+  cy.on('mouseover', 'node', (e) => destacar(e.target));
+  cy.on('mouseout', 'node', () => destacar(fixo));
+  cy.on('tap', 'node', (e) => { fixo = fixo && fixo.same(e.target) ? null : e.target; destacar(fixo); opts.aoTocar?.(fixo?.id()); });
+  cy.on('tap', (e) => { if (e.target === cy) { fixo = null; destacar(null); opts.aoTocar?.(null); } });
+  cy.on('dbltap', 'node', (e) => { location.hash = `#/lemas/${encodeURIComponent(e.target.id())}`; });
   destino._cy = cy;
   return cy;
 }
@@ -945,138 +578,47 @@ function legendaGrafo() {
 
 /* ------------------------------------------------------------ mapa */
 
-const filtroMapa = { pols: new Set(POLARIDADES), rel: '', modo: 'percurso', cena: 0 };
-
-/* Onde cada categoria mora no percurso: uma página fixa, lida de cima para baixo. */
-const REGIOES = [
-  { id: 'divino', x: 800, y: 90, cols: 5, titulo: 'Deus e os nomes divinos' },
-  { id: 'sentidos', x: 470, y: 300, cols: 3, titulo: 'Ouvir e ver' },
-  { id: 'palavra', x: 1130, y: 250, cols: 4, titulo: 'Palavra e ensino' },
-  { id: 'familia', x: 800, y: 520, cols: 4, dx: 240, titulo: '' },
-  { id: 'pessoas', x: 130, y: 0, cols: 2, centrar: 560, titulo: 'Pessoas e grupos' },
-  { id: 'mente', x: 1480, y: 0, cols: 2, centrar: 560, titulo: 'Outras operações do pensar' },
-  { id: 'interior', x: 560, y: 720, cols: 4, titulo: 'Sedes interiores' },
-  { id: 'consequencia', x: 1080, y: 720, cols: 4, titulo: 'Consequências' },
-  { id: 'bloqueio', x: 560, y: 900, cols: 3, titulo: 'Fechamento' },
-  { id: 'qualidade', x: 1080, y: 1020, cols: 5, titulo: 'Qualidades' },
-  { id: 'conduta', x: 560, y: 1210, cols: 3, titulo: 'Conduta' },
-  { id: 'coisas', x: 1480, y: 1020, cols: 1, titulo: 'Coisas da cena' },
-];
-const PASSO_X = 112, PASSO_Y = 108;
-
-function posicoesPercurso() {
-  const pos = {};
-  for (const r of REGIOES) {
-    const nomes = Object.keys(D.lemas).filter((n) => (D.lemas[n].categoria || 'outros') === r.id)
-      .sort((a, b) => (D.lemas[b].n_passagens - D.lemas[a].n_passagens) || a.localeCompare(b));
-    const dx = r.dx || PASSO_X;
-    const linhas = Math.ceil(nomes.length / r.cols) || 1;
-    const y0 = r.centrar ? r.centrar - ((linhas - 1) * PASSO_Y) / 2 : r.y;
-    nomes.forEach((n, i) => {
-      const lin = Math.floor(i / r.cols), col = i % r.cols;
-      const naLinha = Math.min(r.cols, nomes.length - lin * r.cols);
-      pos[n] = { x: r.x + (col - (naLinha - 1) / 2) * dx, y: y0 + lin * PASSO_Y };
-    });
-    if (r.titulo) pos[`rg-${r.id}`] = { x: r.x, y: y0 - 74 };
-  }
-  return pos;
-}
-
-const pergunta = (id) => D.perguntas.find((p) => p.id === id);
-const lado = (h) => (isFam(h.de) ? h.para : h.de);
-
-/* As cenas do percurso. Cada uma mostra um tipo de relação; a legenda vem dos dados. */
-function cenas() {
-  const c = D.contagens;
-  const porLema = D.familia.map((f) => `${D.lemas[f].lema_gr} ${c.por_lema[f] || 0}`).join(', ');
-  const sentidos = D.hops.filter((h) => h.rel === 'ASSOCIA_SE_A' && D.lemas[lado(h)]?.categoria === 'sentidos');
-  const neg = sentidos.filter((h) => h.polaridade === 'negada').length;
-  return [
-    { titulo: 'A família σύνεσις', hops: [],
-      texto: `Quatro palavras gregas, ${c.ocorrencias} ocorrências em ${c.recortes} passagens (${porLema}). Elas ficam no centro; nas cenas seguintes aparecem em volta delas os lemas que a gramática do texto liga a cada uma.`,
-      link: ['#/perfil', 'Perfil do entendimento'] },
-    { titulo: 'Quem concede e quem oculta', hops: D.hops.filter((h) => h.rel === 'CONCEDE' || h.rel === 'REMOVE'),
-      texto: `Concede — ${pergunta('concede').resposta} Remove ou oculta — ${pergunta('remove').resposta}`, link: ['#/perguntas/concede', 'Ler os trechos'] },
-    { titulo: 'Quem entende', hops: D.hops.filter((h) => h.rel === 'EXERCE'), texto: pergunta('exerce').resposta, link: ['#/perguntas/exerce', 'Ler os trechos'] },
-    { titulo: 'Ouvir, ver e entender', hops: sentidos,
-      texto: `Ouvir e ver aparecem ${plural(sentidos.length, 'vez', 'vezes')} junto do entender; em ${neg} delas a oração nega o entender: vendo, não veem; ouvindo, não entendem.`,
-      link: ['#/configuracoes/ouvir_sem_entender', 'Abrir a configuração'] },
-    { titulo: 'O que se entende', hops: D.hops.filter((h) => h.rel === 'APREENDE'), texto: pergunta('apreende').resposta, link: ['#/perguntas/apreende', 'Ler os trechos'] },
-    { titulo: 'Onde o entender se dá', hops: D.hops.filter((h) => h.rel === 'RESIDE_EM'), texto: `${pergunta('reside').resposta} Em segunda ordem, o endurecimento que impede o entender também está no coração.`, link: ['#/perguntas/reside', 'Ler os trechos'] },
-    { titulo: 'O que fecha o entender', hops: D.hops.filter((h) => h.rel === 'IMPEDIDO_POR'), texto: pergunta('impede').resposta, link: ['#/perguntas/impede', 'Ler os trechos'] },
-    { titulo: 'O que se segue', hops: D.hops.filter((h) => h.rel === 'RESULTA_EM'), texto: pergunta('produz').resposta, link: ['#/perguntas/produz', 'Ler os trechos'] },
-    { titulo: 'O mapa inteiro', hops: D.hops,
-      texto: `A página inteira: ${c.relacoes} relações entre ${c.lemas} lemas. Toque num desenho para ler o lema; na Rede livre é possível aproximar e arrastar. O desenho de cada nó indica uma categoria de leitura, escolhida para orientar o olhar; não é conceito do texto e não entra na análise.`,
-      link: ['#/proposicoes', 'Ler as proposições'] },
-  ];
-}
-
-function renderMapa(arg) {
-  const m = /^cena-(\d+)$/.exec(arg || '');
-  if (m) { filtroMapa.modo = 'percurso'; filtroMapa.cena = +m[1] - 1; }
-  const rels = Object.keys(D.template.relacoes);
-  const percurso = filtroMapa.modo === 'percurso';
+const filtroMapa = { pols: new Set(POLARIDADES), rel: '' };
+function renderRede() {
+  const hs = D.hops.filter(h => filtroMapa.pols.has(h.polaridade) && (!filtroMapa.rel || h.rel === filtroMapa.rel));
+  const nos = unicos(hs.flatMap(h=>[h.de,h.para])).sort((a,b)=>glosaCurta(a).localeCompare(glosaCurta(b),'pt'));
   $('#filtros-mapa').innerHTML = `
-    <div class="grupo-filtro" role="group" aria-label="Modo"><span>Ver</span>
-      <button class="chip" data-modo="percurso" aria-pressed="${percurso}">Percurso ilustrado</button>
-      <button class="chip" data-modo="rede" aria-pressed="${!percurso}">Rede livre</button></div>
-    ${percurso ? '' : `<div class="grupo-filtro"><span>Polaridade</span>${POLARIDADES.map((p) => `<button class="chip" data-pol="${p}" aria-pressed="${filtroMapa.pols.has(p)}">${p}</button>`).join('')}</div>
-    <label class="campo"><span>Relação</span><select id="filtro-rel"><option value="">todas</option>${rels.map((r) => `<option value="${r}"${filtroMapa.rel === r ? ' selected' : ''}>${esc(relRotulo(r))}</option>`).join('')}</select></label>`}`;
-  $$('[data-modo]', $('#filtros-mapa')).forEach((b) => b.addEventListener('click', () => { filtroMapa.modo = b.dataset.modo; renderMapa(); }));
-  $$('[data-pol]', $('#filtros-mapa')).forEach((b) => b.addEventListener('click', () => {
-    const p = b.dataset.pol;
-    if (filtroMapa.pols.has(p) && filtroMapa.pols.size > 1) filtroMapa.pols.delete(p); else filtroMapa.pols.add(p);
-    renderMapa();
-  }));
-  $('#filtro-rel')?.addEventListener('change', (e) => { filtroMapa.rel = e.target.value; renderMapa(); });
-  $('#legenda-mapa').innerHTML = `${legendaGrafo()}<span class="leg-quebra"></span>${legendaCategorias()}`;
-  if (!percurso) {
-    const hops = D.hops.filter((h) => filtroMapa.pols.has(h.polaridade) && (!filtroMapa.rel || h.rel === filtroMapa.rel));
-    $('#mapa-lado').innerHTML = '<p class="vazio">Selecione um nó.</p>';
-    montarGrafo($('#grafo-mapa'), hops, { aoTocar: ladoMapa });
-    return;
+    <div class="grupo-filtro"><span>Polaridade</span>${POLARIDADES.map(p => `<button class="chip" data-pol="${p}" aria-pressed="${filtroMapa.pols.has(p)}">${p}</button>`).join('')}</div>
+    <label class="campo"><span>Relação</span><select id="filtro-rel"><option value="">Todas as relações</option>${Object.keys(D.template.relacoes).map(r => `<option value="${r}" ${filtroMapa.rel===r?'selected':''}>${esc(relRotulo(r))}</option>`).join('')}</select></label>
+    <label class="campo"><span>Localizar na rede</span><select id="filtro-no"><option value="">Escolha um lema</option>${nos.map(n=>`<option value="${n}">${esc(glosaCurta(n))} · ${esc(D.lemas[n].lema_gr)}</option>`).join('')}</select></label>
+    <button class="botao secundario" id="rede-limpar">Restaurar</button>`;
+  for (const b of $$('#filtros-mapa [data-pol]')) b.onclick=()=>{
+    const p=b.dataset.pol;
+    if(filtroMapa.pols.has(p)&&filtroMapa.pols.size>1) filtroMapa.pols.delete(p);
+    else filtroMapa.pols.add(p);
+    renderRede();
+  };
+  $('#filtro-rel').onchange=e=>{filtroMapa.rel=e.target.value;renderRede()};
+  $('#rede-limpar').onclick=()=>{filtroMapa.rel='';filtroMapa.pols=new Set(POLARIDADES);renderRede()};
+  $('#legenda-mapa').innerHTML = legendaGrafo() + '<span class="leg-quebra"></span>' + legendaCategorias();
+  const total=`<h2>${plural(nos.length,'lema')} · ${plural(hs.length,'relação','relações')}</h2>`;
+  const mostrar=n=>{
+    $('#filtro-no').value=n||'';
+    $('#mapa-lado').innerHTML=total+(n?noResumo(n)+`<a class="botao" href="#/explorar/${n}">Explorar por lema →</a>`:'<p>Selecione um lema na rede ou na lista para ver suas conexões.</p>');
+  };
+  mostrar(null);
+  const cy=montarGrafo($('#grafo-mapa'),hs,{aoTocar:mostrar});
+  for(const b of $$('.rede-zoom button')){
+    b.disabled=!cy;
+    b.onclick=()=>{
+      const fator=Number(b.dataset.zoom);
+      if(!fator)cy.fit(cy.elements(),44);
+      else cy.zoom({level:cy.zoom()*fator,renderedPosition:{x:cy.width()/2,y:cy.height()/2}});
+    };
   }
-  const cy = montarGrafo($('#grafo-mapa'), D.hops, {
-    todosNos: true, composto: true, externo: true, semDestaque: true,
-    aoTocar: (n) => { $('#mapa-no').innerHTML = noResumo(n); },
-  });
-  if (cy) mostrarCena(cy, filtroMapa.cena, false);
-}
-
-function mostrarCena(cy, i, animar = true) {
-  const lista = cenas();
-  i = Math.max(0, Math.min(lista.length - 1, i));
-  filtroMapa.cena = i;
-  if (location.hash.startsWith('#/mapa')) history.replaceState(null, '', `#/mapa/cena-${i + 1}`);
-  const cena = lista[i];
-  const ids = new Set(cena.hops.map((h) => `${h.de}|${h.rel}|${h.para}|${h.polaridade}`));
-  const geral = i === lista.length - 1;
-  const nos = new Set([...D.familia, ...cena.hops.flatMap((h) => [h.de, h.para])]);
-  const marcar = () => cy.batch(() => {
-    cy.edges().forEach((e) => {
-      const d = e.data();
-      const k = `${e.source().id()}|${d.rel}|${e.target().id()}|${d.pol}`;
-      e.toggleClass('fora', !ids.has(k));
-      e.toggleClass('rotulada', ids.has(k) && cena.hops.length <= 40);
-    });
-  });
-  const destino = cy.container();
-  destino._recompor = () => { marcar(); compor(cy, destino, nos, D.familia, { geral }); };
-  marcar();
-  compor(cy, destino, nos, D.familia, { animar, geral });
-  $('#mapa-lado').innerHTML = `<div class="cena">
-      <h2 class="cena-titulo">${esc(cena.titulo)}</h2>
-      <p class="cena-texto">${esc(cena.texto)}</p>
-      <p><a href="${cena.link[0]}">${esc(cena.link[1])}</a></p>
-      <div class="cena-nav">
-        <button class="botao secundario" type="button" data-cena="${i - 1}" ${i === 0 ? 'disabled' : ''}>Anterior</button>
-        <button class="botao" type="button" data-cena="${i + 1}" ${i === lista.length - 1 ? 'disabled' : ''}>Próxima cena</button>
-        <span class="cena-pos" aria-label="Cena ${i + 1} de ${lista.length}">${i + 1} / ${lista.length}</span>
-      </div>
-      <ol class="cena-lista">${lista.map((c2, k) => `<li><button type="button" data-cena="${k}" ${k === i ? 'aria-current="true"' : ''}>${esc(c2.titulo)}</button></li>`).join('')}</ol>
-      <div id="mapa-no" aria-live="polite"></div>
-    </div>`;
-  $$('[data-cena]', $('#mapa-lado')).forEach((b) => b.addEventListener('click', () => mostrarCena(cy, +b.dataset.cena)));
+  if(!cy)return;
+  $('#filtro-no').onchange=e=>{
+    const n=e.target.value;
+    if(!n){cy.emit('tap');cy.fit(cy.elements(),44);return}
+    const no=cy.getElementById(n);
+    no.emit('tap');
+    cy.zoom(1.15);cy.center(no);
+  };
 }
 
 function noResumo(n) {
@@ -1087,11 +629,7 @@ function noResumo(n) {
   return `<div class="no-resumo"><div class="cabeca-lema"><span class="grande${l.familia ? ' fam' : ''}" lang="grc" style="font-size:1.5rem">${esc(l.lema_gr)}</span><span class="translit">${esc(glosaCurta(n))}</span></div>
     ${cat && !l.familia ? `<p class="meta">Categoria de leitura: ${esc(cat.descricao.split('(')[0].trim())}</p>` : ''}
     <p class="definicao" style="font-size:1rem">${esc(l.definicao)}</p>
-    <p class="meta">${plural(hs.length, 'relação', 'relações')} em ${esc(refsDeHops(hs).join('; '))} · <a href="#/lemas/${encodeURIComponent(n)}">Abrir o lema</a></p></div>`;
-}
-
-function ladoMapa(n) {
-  $('#mapa-lado').innerHTML = noResumo(n);
+    <p class="meta">No corpus inteiro · ${plural(hs.length, 'relação', 'relações')} em ${esc(refsDeHops(hs).join('; '))} · <a href="#/lemas/${encodeURIComponent(n)}">Abrir o lema</a></p></div>`;
 }
 
 /* ------------------------------------------------------------ perfil */
@@ -1122,7 +660,7 @@ function htmlPerfil(centros, pols) {
     if (!s) continue;
     const linhas = [...s.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
     const total = linhas.reduce((t, [, hs]) => t + hs.length, 0);
-    partes.push(`<section class="perfil-secao"><h2>${esc(titulo)} <small data-dica="${esc(relDef(rel))}">${esc(relRotulo(rel))} · ${plural(total, 'relação', 'relações')}</small></h2>
+    partes.push(`<section class="perfil-secao" data-rel="${rel}"><h2>${esc(titulo)} <small data-dica="${esc(relDef(rel))}">${esc(relRotulo(rel))} · ${plural(total, 'relação', 'relações')}</small></h2>
       ${linhas.map(([outro, hs]) => {
         const cont = POLARIDADES.map((p) => [p, hs.filter((h) => h.polaridade === p).length]).filter(([, n]) => n);
         return `<details class="vizinho"><summary>${lemaLink(outro)} <span class="refs">${esc(refsDeHops(hs).join('; '))}</span>
@@ -1146,7 +684,18 @@ function renderPerfil(alvo) {
     if (filtroPerfil.pols.has(p) && filtroPerfil.pols.size > 1) filtroPerfil.pols.delete(p); else filtroPerfil.pols.add(p);
     renderPerfil();
   }));
-  $('#perfil').innerHTML = htmlPerfil(new Set(filtroPerfil.alvo === 'familia' ? D.familia : [filtroPerfil.alvo]), filtroPerfil.pols);
+  const painel = $('#perfil');
+  painel.innerHTML = htmlPerfil(new Set(filtroPerfil.alvo === 'familia' ? D.familia : [filtroPerfil.alvo]), filtroPerfil.pols);
+  const secoes = $$('.perfil-secao', painel);
+  if (!secoes.length) return;
+  const seletor = document.createElement('label');
+  seletor.className = 'campo';
+  seletor.innerHTML = '<span>Relação</span><select><option value="">Todas as relações</option>'
+    + secoes.map((s,i) => `<option value="${i}">${esc($('h2',s).firstChild.textContent.trim())}</option>`).join('') + '</select>';
+  seletor.addEventListener('change', e => {
+    secoes.forEach((s,i) => { s.hidden = e.target.value !== '' && i !== +e.target.value; });
+  });
+  $('#filtros-perfil').append(seletor);
 }
 
 /* ------------------------------------------------------------ lemas */
@@ -1174,20 +723,23 @@ function renderLema(n) {
   const l = D.lemas[n];
   const hs = ix.hopsLema.get(n) || [];
   const nomeGrupo = (g) => D.grupos.find((x) => x.id === g)?.nome || g;
-  $('#detalhe-lema').innerHTML = `
-    <div class="cabeca-lema"><span class="grande${l.familia ? ' fam' : ''}" lang="grc">${esc(l.lema_gr)}</span>
-      <span class="translit">${esc(n)}</span>${l.codigo ? `<span class="meta">Strong ${esc(l.codigo)}</span>` : ''}</div>
-    <p class="meta">Na Almeida: ${esc(l.glosa)}</p>
-    <p class="definicao">${esc(l.definicao)}</p>
-    <p><span class="selo-ia" tabindex="0" data-dica="Definição escrita por IA só a partir das relações do corpus, sem léxicos; corrigida em parte na revisão; ainda sem revisão do pesquisador.">definição gerada por IA · a revisar</span></p>
-    <div class="trans-linha"><span>${plural(l.n_passagens, 'passagem', 'passagens')}</span><span>${plural(hs.length, 'relação', 'relações')}</span>
-      <span>Livros: ${esc(l.livros.join(', '))}</span><span>${esc(l.grupos.map(nomeGrupo).join('; '))}</span></div>
-    ${l.familia ? `<p><a href="#/perfil/${n}">Perfil completo deste lema</a></p>` : ''}
-    <h2>Relações em volta</h2>
-    <div class="grafo" id="grafo-lema" role="img" aria-label="Relações em volta do lema"></div>
-    <div class="legenda">${legendaGrafo()}</div>
-    ${htmlPerfil(new Set([n]), new Set(POLARIDADES))}`;
-  montarGrafo($('#grafo-lema'), hs, { foco: n, composto: true });
+  $('#ficha-lema').innerHTML = `
+    <div class="ficha-topo">
+      <div class="cabeca-lema"><span class="grande${l.familia ? ' fam' : ''}" lang="grc">${esc(l.lema_gr)}</span>
+        <span class="translit">${esc(n)}</span>${l.codigo ? `<span class="meta">Strong ${esc(l.codigo)}</span>` : ''}</div>
+      <div class="atalhos">
+        ${l.familia ? `<a class="botao secundario" href="#/perfil/${n}">Perfil completo</a>` : ''}
+        <a class="botao secundario" href="#/caminhos/${n}..${n==='synesis'?'kardia':'synesis'}">Traçar caminhos</a>
+      </div>
+    </div>
+    <div class="trans-linha"><span>Na Almeida: ${esc(l.glosa)}</span><span>${plural(l.n_passagens,'passagem','passagens')}</span><span>${plural(hs.length,'relação','relações')}</span></div>
+    <details class="lema-definicao"><summary>Definição e distribuição por livro</summary>
+      <p class="definicao">${esc(l.definicao)}</p>
+      <p><span class="selo-ia" tabindex="0" data-dica="Definição escrita por IA só a partir das relações do corpus, sem léxicos; corrigida em parte na revisão; ainda sem revisão do pesquisador.">definição gerada por IA · a revisar</span></p>
+      <p class="meta">Livros: ${esc(l.livros.join(', '))} · ${esc(l.grupos.map(nomeGrupo).join('; '))}</p>
+    </details>`;
+  mapaLema.abrirFicha(n);
+  $('#perfil-lema').innerHTML = htmlPerfil(new Set([n]), new Set(POLARIDADES));
 }
 
 /* ------------------------------------------------------------ passagens */
@@ -1221,7 +773,7 @@ function renderPassagem(id) {
       ${glosas(its, { semTexto: true })}`;
   }).join('');
   $('#detalhe-passagem').innerHTML = `
-    <div class="passagem-cab"><h1>${esc(r.referencia)}</h1><p class="meta">${esc(r.livro_nome)} · toque numa glosa, ou passe o ponteiro, para ver no texto o trecho que a sustenta.</p></div>
+    <div class="passagem-cab"><h2>${esc(r.referencia)}</h2><p class="meta">${esc(r.livro_nome)} · toque numa glosa, ou passe o ponteiro, para ver no texto o trecho que a sustenta.</p></div>
     <div class="passagem-corpo"><div class="passagem-texto">
     <div class="texto-fixo" id="texto-passagem">
       <div class="bilingue">
@@ -1232,7 +784,8 @@ function renderPassagem(id) {
     <details><summary>Contexto (${esc(r.contexto_referencia)})</summary>
       <div class="bilingue"><div><p class="texto" lang="pt">${esc(r.contexto_leitura)}</p></div>
       <div><p class="texto" lang="grc">${marcarForma(r.contexto_gr, formas)}</p></div></div></details>
-    <p class="meta">Grego do Textus Receptus sem acentos, como no módulo CrossWire; as formas da família estão rubricadas.</p>
+    <p class="meta">Grego do Textus Receptus sem acentos, como no módulo CrossWire. As formas da família aparecem em destaque.</p>
+    <a class="botao secundario" href="#/evidencias/${encodeURIComponent(id)}">Ver relações desta passagem →</a>
     </div><aside class="passagem-margem" aria-label="Glosas: as relações de cada ocorrência">${blocos}</aside></div>`;
   const texto = $('#texto-passagem');
   const focar = (it) => {
@@ -1266,9 +819,13 @@ function renderMetodo() {
   $('#metodo').innerHTML = `
     <h1>Método e protocolo</h1>
     <p class="lead">${esc(D.projeto.descricao)}</p>
+    <h2>Como ler as visualizações</h2>
+    <p>O <a href="#/mapa">mapa semântico</a> agrupa os lemas por relação. As setas indicam a direção de leitura, e as linhas sem seta ligam termos em relação simétrica. Para facilitar a leitura, “é impedido por” aparece no mapa com os termos invertidos e o verbo “impede”.</p>
+    <p>Em <a href="#/comparar">Comparar</a>, cada célula conta recortes distintos. A <a href="#/matriz">Matriz</a> conta relações anotadas. Um mesmo recorte pode conter mais de uma relação. Em <a href="#/caminhos">Caminhos</a>, as setas mostram a direção de cada relação, mesmo quando o percurso a atravessa em sentido contrário.</p>
+    <p>Os símbolos e as categorias da <a href="#/explorar/rede">rede livre</a> orientam a leitura. As contagens e as relações provêm das anotações do corpus.</p>
     <h2>Decisões que sustentam o mapa</h2>
     <ul>
-      <li><b>Os nós são lemas gregos do próprio texto.</b> Conceitos teológicos (iluminação, endurecimento judicial) não são nós: quando existem, aparecem como padrões de relações, e podem ser examinados em <a href="#/configuracoes">Configurações</a>.</li>
+      <li><b>Os nós são lemas gregos do próprio texto.</b> Conceitos teológicos (iluminação, endurecimento judicial) não são nós: quando existem, aparecem como padrões de relações, e podem ser examinados em <a href="#/estudos">Estudos dirigidos</a>.</li>
       <li><b>As definições vêm só do uso no corpus</b>, sem léxicos (BDAG, Louw-Nida, Strong), grego clássico, filosofia ou teologia sistemática.</li>
       <li><b>As relações são gramaticais.</b> Cada uma tem um marcador verificável no grego: caso, preposição, conjunção, oração final, paralelismo.</li>
       <li><b>Cada relação guarda o trecho</b> português e grego que a fundamenta, copiado literalmente e conferido por programa.</li>
@@ -1279,7 +836,7 @@ function renderMetodo() {
     </ul>
     <h2>Relações</h2>
     <table><thead><tr><th>Relação</th><th>Definição no template</th><th class="num">Nº</th></tr></thead><tbody>
-      ${Object.entries(D.template.relacoes).map(([k, r]) => `<tr><td><b>${esc(r.rotulo)}</b><br><span class="meta">${esc(k)}</span></td><td>${esc(r.definicao)}</td><td class="num">${porRel.get(k) || 0}</td></tr>`).join('')}
+      ${Object.entries(D.template.relacoes).map(([k, r]) => `<tr><td><a href="#/mapa/${k}"><b>${esc(r.rotulo)}</b></a><br><span class="meta">${esc(k)}</span></td><td>${esc(r.definicao)}</td><td class="num">${porRel.get(k) || 0}</td></tr>`).join('')}
     </tbody></table>
     <h2>Polaridade</h2>
     <table><tbody>${POLARIDADES.map((p) => `<tr><td>${selo(p)}</td><td>${esc(polDef(p))}</td></tr>`).join('')}</tbody></table>
@@ -1324,27 +881,71 @@ function renderMetodo() {
 
 const renderizadas = new Set();
 
+let atlas, mapaLema;
+const vistasAtlas = ['mapa', 'explorar', 'comparar', 'evidencias'];
+
+function prepararAtlas() {
+  const lemas = Object.fromEntries(Object.entries(D.lemas).map(([n,l]) => [n, { ...l, gr:l.lema_gr }]));
+  const dados = { ...D, lemas, relacoes:D.template.relacoes, polaridades:D.template.polaridades,
+    itens:Object.fromEntries(ix.item) };
+  function montar(seletor, opcoes) {
+    const raiz = $(seletor).attachShadow({ mode:'open' });
+    raiz.append($('#modelo-atlas').content.cloneNode(true));
+    return criarAtlas(dados, raiz, opcoes);
+  }
+  atlas = montar('#tela-atlas');
+  mapaLema = montar('#grafo-lema', { ficha:true });
+  for (const a of $$('#primaria a')) a.insertAdjacentHTML('afterbegin', atlas.icon(a.dataset.icon));
+  $('#guia').insertAdjacentHTML('afterbegin',atlas.icon('help'));
+  $('#guia').addEventListener('click',atlas.guide);
+}
+
 function rota() {
-  let partes = (location.hash || '#/panorama').replace(/^#\/?/, '').split('/');
+  let partes = (location.hash || '#/mapa').replace(/^#\/?/, '').split('/');
   if (partes[0] === 'nt') partes = partes.slice(1);                       // endereços antigos
-  const mapa = { lema: 'lemas', passagem: 'passagens' };
-  const tela = mapa[partes[0]] || partes[0] || 'panorama';
-  const arg = partes[1] ? decodeURIComponent(partes.slice(1).join('/')) : '';
-  if (!document.getElementById(`tela-${tela}`)) { location.hash = '#/panorama'; return; }
-  $$('.tela').forEach((s) => { s.hidden = s.id !== `tela-${tela}`; });
-  $$('#navegacao a').forEach((a) => (a.dataset.tela === tela ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  const mapa = new Map([['lema','lemas'], ['passagem','passagens']]);
+  // Preserve os endereços antigos, levando cada cena à pergunta equivalente.
+  const cenasAntigas = ['perfil','estudos/dom','mapa/EXERCE','estudos/ouvir_sem_entender',
+    'mapa/APREENDE','mapa/RESIDE_EM','mapa/IMPEDIDO_POR','mapa/RESULTA_EM','explorar/rede'];
+  if (partes[0] === 'percurso' || (partes[0] === 'mapa' && /^cena-/.test(partes[1]))) {
+    const indice = Number((partes[1] || '').replace('cena-','')) - 1;
+    partes = (cenasAntigas[indice] || 'estudos').split('/');
+    history.replaceState(null,'','#/'+partes.join('/'));
+  }
+  if (partes[0] === 'configuracoes') {
+    partes[0]='estudos';
+    history.replaceState(null,'','#/'+partes.join('/'));
+  }
+  const tela = mapa.get(partes[0]) || partes[0] || 'mapa';
+  const rede = tela === 'explorar' && partes[1] === 'rede';
+  const destino = rede ? 'rede' : vistasAtlas.includes(tela) ? 'atlas' : tela;
+  $('#modos-explorar').hidden = tela !== 'explorar';
+  $$('#modos-explorar a').forEach((a,i) => {
+    if (i === Number(rede)) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+  let arg = '';
+  try { arg = decodeURIComponent(partes.slice(1).join('/')); }
+  catch { location.hash = '#/mapa'; return; }
+  if (!document.getElementById(`tela-${destino}`) || tela === 'atlas' || tela === 'rede') { location.hash = '#/panorama'; return; }
+  $$('.tela').forEach((s) => { s.hidden = s.id !== `tela-${destino}`; });
+  $$('#trilho a[data-tela]').forEach((a) => (a.dataset.tela === tela ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   $('#trilho').classList.remove('aberto');
   $('#menu-botao').setAttribute('aria-expanded', 'false');
-  const titulo = $(`#navegacao a[data-tela="${tela}"]`)?.textContent || '';
+  const titulo = $(`#trilho a[data-tela="${tela}"]`)?.textContent || '';
   document.title = `${titulo ? titulo + ' — ' : ''}Synesis · o entendimento no Novo Testamento`;
   const uma = (nome, f) => { if (!renderizadas.has(nome)) { f(); renderizadas.add(nome); } };
+  atlas.close();
+  mapaLema.close();
+  $('#guia').hidden = destino !== 'atlas';
+  if (destino === 'atlas') atlas.route(tela,arg);
   if (tela === 'panorama') uma('panorama', renderPanorama);
   if (tela === 'perguntas') renderPerguntas(arg);
   if (tela === 'proposicoes') uma('proposicoes', renderProposicoes);
-  if (tela === 'configuracoes') renderConfiguracoes(arg);
+  if (tela === 'estudos') renderEstudo(arg);
   if (tela === 'matriz') uma('matriz', renderMatriz);
   if (tela === 'caminhos') renderCaminhos(arg);
-  if (tela === 'mapa') { if (arg || !renderizadas.has('mapa')) renderMapa(arg); renderizadas.add('mapa'); }
+  if (rede) renderRede();
   if (tela === 'perfil') renderPerfil(arg || undefined);
   if (tela === 'lemas') renderLema(arg || lemaAtual);
   if (tela === 'passagens') renderPassagem(arg || passagemAtual);
@@ -1359,6 +960,10 @@ async function iniciar() {
     const aberto = $('#trilho').classList.toggle('aberto');
     $('#menu-botao').setAttribute('aria-expanded', String(aberto));
   });
+  $('#navegacao').addEventListener('click', () => {
+    $('#trilho').classList.remove('aberto');
+    $('#menu-botao').setAttribute('aria-expanded','false');
+  });
   $('#form-caminhos').addEventListener('submit', (e) => {
     e.preventDefault();
     location.hash = `#/caminhos/${$('#caminho-de').value}..${$('#caminho-ate').value}`;
@@ -1372,6 +977,7 @@ async function iniciar() {
     return;
   }
   indexar();
+  prepararAtlas();
   const c = D.contagens;
   $('#estado').textContent = `Anotação por IA (DeepSeek V4 Pro), conferida por programa e corrigida à mão em cinco revisões (${c.revisoes} correções). Definições dos lemas por IA, sem revisão do pesquisador. Dados de ${D.gerado_em}.`;
   $('#rodape-fontes').innerHTML = 'Grego: Textus Receptus, CrossWire TR 3.2 (CC BY-NC-SA 4.0). Português: Almeida Original, © 2026 Sociedade Bíblica do Brasil e Luiz Henrique Menezes Fernandes, citada para estudo. Anotação na linguagem <a href="https://synesis-lang.org">Synesis</a>.';
