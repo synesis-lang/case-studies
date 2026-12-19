@@ -50,6 +50,10 @@ function index() {
 /* ---------------------------------------------------------------- pieces */
 
 const chainUrl = (t, n) => `#/chain/${encodeURIComponent(t.id)}${n ? `/${n}` : ''}`;
+const verseChainUrl = (t, p) => {
+  const [book, verse] = p.split(' ');
+  return `${chainUrl(t)}/${encodeURIComponent(book)}/${encodeURIComponent(verse)}`;
+};
 const topicLink = (t) => (t.n ? `<a href="${chainUrl(t)}">${esc(t.title)}</a>` : `<a href="#/map/${encodeURIComponent(t.id)}">${esc(t.title)}</a>`);
 const ours = (text, tip) => `<span class="ours" tabindex="0" data-tip="${esc(tip || 'Added by this project, not by Thompson.')}">${esc(text)}</span>`;
 const added = (html) => `<span class="ours">${html}</span>`;   // the same mark, where a heading already explains it
@@ -67,17 +71,22 @@ const ground = (p) => { const r = parse(p); return ix.chapterStart.get(`${r.book
 /* The KJV marks words supplied by the translators; they are printed in italics. */
 const scripture = (s) => esc(s).replace(/\[([^\]]*)\]/g, '<i>$1</i>');
 
-async function verses(p, limit = 4) {
+async function verses(p, limit = 4, focus = null) {
   const r = parse(p), book = await load(`verses/${r.book}.json`), list = [], chapters = ix.book.get(r.book).chapters;
   for (let c = r.c1; c <= r.c2; c++) {
     for (let v = c === r.c1 ? r.v1 : 1; v <= (c === r.c2 ? r.v2 : chapters[c - 1]); v++) list.push([c, v, ...(book[`${c}:${v}`] || ['', []])]);
   }
-  const line = ([c, v, text]) => `<p>${list.length > 1 ? `<sup>${r.c1 === r.c2 ? v : `${c}:${v}`}</sup>` : ''}${scripture(text)}</p>`;
-  const rest = list.length > limit + 1 ? list.slice(limit) : [];
+  const line = ([c, v, text]) => `<p${focus===`${c}:${v}`?' class="shared-reading" tabindex="-1"':''}>${list.length > 1 ? `<sup>${r.c1 === r.c2 ? v : `${c}:${v}`}</sup>` : ''}${scripture(text)}</p>`;
+  const rest = !focus && list.length > limit + 1 ? list.slice(limit) : [];
+  const at = new Map();
+  for (const [c,v,,topics] of list) {
+    const verse = `${c}:${v}`;
+    for (const i of topics) if (!at.has(i) || verse===focus) at.set(i,verse);
+  }
   return {
     html: list.slice(0, rest.length ? limit : list.length).map(line).join('')
       + (rest.length ? `<details><summary>Read the other ${rest.length} verses</summary>${rest.map(line).join('')}</details>` : ''),
-    topics: [...new Set(list.flatMap((x) => x[3]))],
+    topics: [...at.keys()], at,
   };
 }
 
@@ -95,151 +104,11 @@ function tips() {
   document.addEventListener('scroll', () => { tip.hidden = true; }, { passive: true, capture: true });
 }
 
-/* ---------------------------------------------------------------- the ground */
+/* ---------------------------------------------------------------- chain reader */
 
-/** The plat: 66 books as lots, each as wide as its number of verses, with a chain staked on them. */
-const SLIM = { poetry: 'Poetry', gospels: 'Gospels, Acts' };
-
-function drawGround(el, rows, current) {
-  const W = Math.max(300, el.clientWidth), slim = W < 620, top = 78, lotH = slim ? 80 : 108, floor = top + lotH;
-  const x = (v) => (v / D.total) * W;
-  const key = (r) => `${r[1]}|${r[2]}`;
-  const at = rows.map((r) => x(ground(r[0])));
-  const sec = rows.map((r, i) => i).filter((i) => key(rows[i]) === key(rows[current]));
-  const arc = (a, b) => `M${a.toFixed(1)} ${top}Q${((a + b) / 2).toFixed(1)} ${(top - Math.min(76, 12 + Math.abs(b - a) * 0.42)).toFixed(1)} ${b.toFixed(1)} ${top}`;
-  const here = parse(rows[current][0]).book, held = new Map();
-  rows.forEach((r) => { const b = parse(r[0]).book; held.set(b, (held.get(b) || 0) + 1); });
-  const measure = document.createElement('canvas').getContext('2d');
-  const ui = getComputedStyle(el).fontFamily;
-  measure.font = '500 12px ' + ui;
-  const lots = D.books.map((b) => {
-    const n = held.get(b.id) || 0, a = x(b.start), w = Math.max(0.8, x(b.verses)), mid = a + w / 2;
-    return `<rect class="lot lot-${b.group}" x="${a.toFixed(2)}" y="${top}" width="${w.toFixed(2)}" height="${lotH}" data-tip="${esc(`${b.name}: ${n ? count(n, 'reference') : 'none in this chain'}`)}"${n ? ` data-book="${b.id}" style="cursor:pointer"` : ''}/>`
-      + (w >= 13 ? `<text class="lot-name" transform="translate(${(mid + 4).toFixed(1)} ${floor - 6}) rotate(-90)">${esc(measure.measureText(b.name).width <= lotH - 38 ? b.name : b.id)}</text>` : '');
-  }).join('');
-  // Every part of the Bible is named; a name too wide for its ground drops a line and keeps a leader.
-  measure.font = '500 13px ' + ui;
-  const ends = [], names = D.groups.map((g) => {
-    const bs = D.books.filter((b) => b.group === g.id), a = x(bs[0].start), z = x(bs[bs.length - 1].start + bs[bs.length - 1].verses);
-    const text = (slim && SLIM[g.id]) || g.name, w = Math.ceil(measure.measureText(text).width) + 6, mid = (a + z) / 2, c = Math.max(w / 2, Math.min(W - w / 2, mid));
-    let row = 0;
-    while (ends[row] !== undefined && ends[row] + 8 > c - w / 2) row++;
-    ends[row] = c + w / 2;
-    const y = floor + 19 + row * 20;
-    return `${a > 0 ? `<line class="bound" x1="${a.toFixed(1)}" x2="${a.toFixed(1)}" y1="${top - 5}" y2="${floor + 5}"/>` : ''}${row ? `<line class="leader" x1="${mid.toFixed(1)}" x2="${mid.toFixed(1)}" y1="${floor + 3}" y2="${y - 11}"/>` : ''}<text class="lot-label" x="${c.toFixed(1)}" y="${y}" text-anchor="middle">${esc(text)}</text>`;
-  }).join('');
-  const foot = floor + 19 + (ends.length - 1) * 20, unit = slim ? 5000 : 1000, bar = x(unit), H = foot + 32;
-  const scale = `<g class="scale"><path d="M1 ${foot + 17}v7h${bar.toFixed(1)}v-7M${(1 + bar / 2).toFixed(1)} ${foot + 20}v4"/><text x="${(bar + 9).toFixed(1)}" y="${foot + 25}">${num(unit)} verses</text></g>`;
-  const links = sec.slice(1).map((i, k) => (i === current ? '' : `<path class="link" d="${arc(at[sec[k]], at[i])}"/>`)).join('');
-  const d = current > 0 ? arc(at[current - 1], at[current]) : '';
-  const now = d ? `<mask id="laid" maskUnits="userSpaceOnUse" x="0" y="0" width="${W}" height="${H}"><path class="laid" d="${d}" fill="none" stroke="#fff" stroke-width="16"/></mask>
-    <g mask="url(#laid)"><path class="link now" d="${d}"/><path class="ring" d="${d}"/><path class="ring-in" d="${d}"/></g>` : '';
-  measure.font = '600 14px ' + ui;
-  const fx = at[current], name = full(rows[current][0]), right = fx + measure.measureText(name).width + 24 < W;
-  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`The 66 books as a strip of ground. ${count(rows.length, 'reference')} staked; now at ${name}.`)}">
-    ${lots}<rect class="neat" x="0.5" y="${top}" width="${W - 1}" height="${lotH}"/>${names}${scale}
-    <rect class="lot on" x="${x(ix.book.get(here).start).toFixed(2)}" y="${top}" width="${Math.max(2, x(ix.book.get(here).verses)).toFixed(2)}" height="${lotH}" fill="none" pointer-events="none"/>
-    ${at.map((a, i) => `<line class="stake${sec.includes(i) ? ' sec' : ''}" x1="${a.toFixed(1)}" x2="${a.toFixed(1)}" y1="${top}" y2="${top + (sec.includes(i) ? 26 : 12)}"/>`).join('')}
-    ${links}${now}
-    <line class="flag-line" x1="${fx}" x2="${fx}" y1="${top - 62}" y2="${top + 30}"/>
-    <circle class="pin" cx="${fx}" cy="${top}" r="4"/>
-    <path class="flag" d="M${fx} ${top - 64}l${right ? 14 : -14} 6l${right ? -14 : 14} 6z"/>
-    <text class="flag-label" x="${fx + (right ? 19 : -19)}" y="${top - 53}" text-anchor="${right ? 'start' : 'end'}">${esc(name)}</text>
-  </svg>`;
-  const path = $('.laid', el);
-  if (path && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const l = path.getTotalLength();
-    path.animate([{ strokeDasharray: l, strokeDashoffset: l }, { strokeDasharray: l, strokeDashoffset: 0 }], { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' });
-  }
-}
-
-const readings = (r) => [r[1] && r[1].slice(2), r[2] && r[2].replace(/^\d+\s*/, '')].filter(Boolean);
-
-/** One stop of the walk: the ground, the verse, why it is there, and the steps. */
-async function station(box, topic, rows, n, go) {
-  const r = rows[n - 1];
-  const v = await verses(r[0]);
-  const others = v.topics.filter((i) => i !== topic.i).map((i) => D.topics[i]).sort((a, b) => b.n - a.n);
-  $('.station', box).innerHTML = `
-    <div class="where"><b>${esc(full(r[0]))}</b><span class="meta">Link ${n} of ${rows.length}</span></div>
-    <p class="why">${readings(r).map(esc).join(' › ')}${readings(r).length && r[3] ? ' › ' : ''}${r[3] ? `<strong>${esc(r[3])}</strong>` : ''}</p>
-    <blockquote class="verse">${v.html}</blockquote>
-    <div class="steps">
-      <button class="btn" type="button" data-step="1" ${n === rows.length ? 'disabled' : ''}>Next link</button>
-      <button class="btn alt" type="button" data-step="-1" ${n === 1 ? 'disabled' : ''}>Previous</button>
-    </div>
-    <div class="also"><h3>${others.length ? `Other chains through this ${parse(r[0]).v1 === parse(r[0]).v2 ? 'verse' : 'reading'}` : 'No other chain passes here'}</h3>
-      <ul class="topic-list">${others.slice(0, 14).map((t) => `<li>${topicLink(t)}</li>`).join('')}${others.length > 14 ? `<li class="meta">and ${others.length - 14} more</li>` : ''}</ul></div>`;
-  $$('[data-step]', box).forEach((b) => b.addEventListener('click', () => go(n + +b.dataset.step)));
-  const g = $('.ground', box);
-  g._draw = () => drawGround(g, rows, n - 1);
-  g._draw();
-  $$('[data-book]', g).forEach((lot) => lot.addEventListener('click', () => go(rows.findIndex((x) => parse(x[0]).book === lot.dataset.book) + 1)));
-}
-
-/* ---------------------------------------------------------------- views */
-
+async function home() { await Reader.open('FAITH-UNBELIEF', true); }
+async function chain(arg) { await Reader.open(arg || 'PRAYER', false); }
 const view = () => $('#view');
-
-async function home() {
-  const t = ix.id.get('FAITH-UNBELIEF'), rows = await load(`chains/${t.i}.json`), c = D.counts;
-  view().innerHTML = `
-    <h1>One theme, followed through the whole Bible</h1>
-    <p class="lead">Frank Thompson laid chains across Scripture: start at one verse, and each link sends you to the next on the same theme. Here is one of them, <a href="${chainUrl(t)}">${esc(t.title)}</a>, staked on the 66 books. Take the next link.</p>
-    <div id="walk"><div class="ground"></div><div class="station"></div></div>
-    <h2>What the work holds</h2>
-    <p class="lead">${num(c.topics)} chains and ${num(c.refs)} references, in the order he printed them, with his headings. ${num(c.bridges)} chains join the Old and the New Testament. Between the themes he left ${num(c.see)} notes that say “see also”: a network of his own making.</p>
-    <p class="steps"><a class="btn" href="#/questions">See what can be asked</a><a class="btn alt" href="#/map">Open the illustrated map</a></p>
-    <h2>Whose hand is it?</h2>
-    <p class="prose">The choice of verses, their order, the headings and the “see also” links are Thompson’s. What this project added is marked ${ours('like this')}: the grouping of themes by category, their place in theology, and any connection inferred from a shared verse.</p>`;
-  const box = $('#walk');
-  const go = (n) => station(box, t, rows, Math.max(1, Math.min(rows.length, n)), go);
-  // Opens inside the gallery of victorious faith, where the headings show what a chain is.
-  await go(rows.findIndex((r) => r[0] === 'Rom 10:17') + 1 || 1);
-}
-
-async function chain(arg) {
-  const [id, at] = (arg || '').split('/');
-  const t = ix.id.get(id) || ix.id.get('PRAYER');
-  if (!t.n) { location.replace(`#/map/${encodeURIComponent(t.id)}`); return; }
-  const rows = await load(`chains/${t.i}.json`);
-  let n = Math.max(1, Math.min(rows.length, +at || 1));
-  const blocks = [];
-  rows.forEach((r, i) => {
-    let part = blocks[blocks.length - 1];
-    if (!part || part.name !== r[1]) blocks.push(part = { name: r[1], secs: [] });
-    let s = part.secs[part.secs.length - 1];
-    if (!s || s.name !== r[2]) part.secs.push(s = { name: r[2], heads: [] });
-    let h = s.heads[s.heads.length - 1];
-    if (!h || h.name !== r[3]) s.heads.push(h = { name: r[3], refs: [] });
-    h.refs.push(i + 1);
-  });
-  const refs = (h) => `${h.name ? `<p class="head">${esc(h.name)}</p>` : ''}<div class="refs">${h.refs.map((k) => `<a href="${chainUrl(t, k)}" data-n="${k}">${esc(rows[k - 1][0])}</a>`).join('')}</div>`;
-  view().innerHTML = `
-    <div class="theme-head"><img src="icons/${esc(t.icon)}.svg" alt=""><div><h1>${esc(t.title)}</h1>
-      <p class="meta">${t.desc ? `${esc(t.desc)}. ` : ''}${count(rows.length, 'reference')} in ${count(Object.keys(t.books).length, 'book')} · ${ours(category(t.cat).name)}${t.locus ? ` · ${ours(locus(t.locus).name)}` : ''}</p></div></div>
-    <div class="filters"><label class="field"><span>Walk another chain</span><input type="text" id="jump" list="all-topics" placeholder="Type a theme"></label>
-      ${t.linked.size ? `<a class="btn alt" href="#/map/${encodeURIComponent(t.id)}">See its ${count(t.linked.size, 'linked theme')}</a>` : ''}</div>
-    <div class="ground"></div>
-    <div class="walk"><div class="station"></div>
-      <div class="outline"><h2>The whole chain</h2>${blocks.map((b) => `${b.name ? `<p class="part">${esc(b.name.slice(2))}</p>` : ''}${b.secs.map((s) => (s.name || blocks.length > 1 || b.secs.length > 1
-        ? `<details data-from="${s.heads[0].refs[0]}" data-to="${s.heads[s.heads.length - 1].refs.slice(-1)[0]}"><summary>${esc(s.name.replace(/^\d+\s*/, '') || 'General references')}</summary>${s.heads.map(refs).join('')}</details>`
-        : s.heads.map(refs).join(''))).join('')}`).join('')}</div></div>`;
-  topicInput($('#jump'), (x) => { location.hash = chainUrl(x); });
-  const go = async (k) => {
-    n = Math.max(1, Math.min(rows.length, k));
-    history.replaceState(null, '', chainUrl(t, n));
-    await station(view(), t, rows, n, go);
-    $$('.outline [data-n]').forEach((a) => (+a.dataset.n === n ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
-    const d = $$('.outline details').find((x) => +x.dataset.from <= n && +x.dataset.to >= n);
-    if (d) d.open = true;
-    const a = $('.outline [aria-current]'), o = $('.outline');
-    if (a && o.scrollHeight > o.clientHeight) o.scrollTop = a.offsetTop - o.clientHeight / 2;
-  };
-  $$('.outline [data-n]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); go(+a.dataset.n); }));
-  step = (d) => go(n + d);
-  await go(n);
-}
 
 /** Text field that completes over the titles. */
 function topicInput(el, pick) {
@@ -275,8 +144,9 @@ function themes() {
     const q = list.q.toLowerCase();
     const by = { n: (a, b) => b.n - a.n, books: (a, b) => Object.keys(b.books).length - Object.keys(a.books).length || b.n - a.n, see: (a, b) => b.linked.size - a.linked.size || b.n - a.n, az: () => 0 }[list.sort];
     const hit = D.topics.filter((t) => (!list.cat || t.cat === list.cat) && (!q || t.title.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q))).sort(by);
+    const max=Math.max(1,...hit.map(t=>t.n));
     $('#found').innerHTML = `<p class="meta">${count(hit.length, 'theme')}.</p><div class="scroll"><table><thead><tr><th>Theme</th><th class="num">References</th><th class="num">Books</th><th class="num">Themes linked by “see also”</th></tr></thead><tbody>
-      ${hit.slice(0, list.max).map((t) => `<tr><td>${topicLink(t)}${t.desc ? ` <span class="meta">${esc(t.desc)}</span>` : ''}</td><td class="num">${t.n || '–'}</td><td class="num">${Object.keys(t.books).length || '–'}</td><td class="num">${t.linked.size ? `<a href="#/map/${encodeURIComponent(t.id)}">${t.linked.size}</a>` : '–'}</td></tr>`).join('')}</tbody></table></div>
+      ${hit.slice(0, list.max).map((t) => `<tr><td><div class="theme-row"><img loading="lazy" alt="" src="icons/${esc(t.icon)}.svg"><span>${topicLink(t)}${t.desc ? ` <span class="meta">${esc(t.desc)}</span>` : ''}</span></div></td><td class="num"><i class="theme-meter" style="--fraction:${100*t.n/max}%"></i>${t.n || '–'}</td><td class="num">${Object.keys(t.books).length || '–'}</td><td class="num">${t.linked.size ? `<a href="#/map/${encodeURIComponent(t.id)}">${t.linked.size}</a>` : '–'}</td></tr>`).join('')}</tbody></table></div>
       ${hit.length ? '' : '<p class="empty">No theme matches. Try a shorter word, or clear the category.</p>'}
       ${hit.length > list.max ? `<p><button class="btn alt" type="button" id="more">Show ${Math.min(60, hit.length - list.max)} more</button></p>` : ''}`;
     $('#more')?.addEventListener('click', () => { list.max += 60; draw(); });
@@ -293,7 +163,7 @@ const barRow = (t, value, max, unit) => `<div class="bar-row"><span>${topicLink(
 
 async function verseRows(rows) {
   return (await Promise.all(rows.map(async ([p, ts]) => `<li class="verse-row"><b>${esc(full(p))}</b><div class="verse">${(await verses(p)).html}</div>
-    <ul class="topic-list">${ts.map((i) => `<li>${topicLink(D.topics[i])}</li>`).join('') || '<li class="empty">In no chain.</li>'}</ul></li>`))).join('');
+    <ul class="topic-list">${ts.map((i) => `<li><a href="${verseChainUrl(D.topics[i],p)}">${esc(D.topics[i].title)}</a></li>`).join('') || '<li class="empty">In no chain.</li>'}</ul></li>`))).join('');
 }
 
 async function questions(arg) {
@@ -361,7 +231,8 @@ function nodeNote(i, from, centre) {
 }
 
 async function map(arg) {
-  const m = /^scene-(\d+)$/.exec(arg || 'scene-1');
+  if (!arg) return themeMap('FAITH-UNBELIEF');
+  const m = /^scene-(\d+)$/.exec(arg);
   if (!m) return themeMap(arg);
   const all = scenes(), k = Math.max(0, Math.min(all.length - 1, +m[1] - 1)), s = all[k];
   const ids = [...s.centres, ...s.near], nodes = ids.map(node);
@@ -378,31 +249,116 @@ async function map(arg) {
   Graph.draw($('.graph'), { nodes, edges: seeEdges(set, new Set(s.centres)), centres: s.centres.map(String), groups: groupsFor(nodes), onTap: (id) => { $('#note').innerHTML = nodeNote(+id, set); } });
 }
 
-let withShared = false;
+let networkLayout;
 
 async function themeMap(id) {
-  const t = ix.id.get(id);
+  const t = ix.id.get(id), request = ticket;
   if (!t) { location.replace('#/map/scene-1'); return; }
-  const linked = t.linked;
-  const pairs = t.n ? (await load('shared.json')).filter(([a, b]) => (a === t.i || b === t.i)) : [];
-  const extra = pairs.map(([a, b, n, ex]) => ({ i: a === t.i ? b : a, n, ex })).filter((x) => !linked.has(x.i)).sort((a, b) => b.n - a.n).slice(0, 12);
-  const on = withShared || !linked.size, ids = [t.i, ...linked, ...(on ? extra.map((x) => x.i) : [])], nodes = ids.map(node);
-  const edges = seeEdges(new Set(ids), new Set([t.i])).concat(on ? extra.map((x) => ({ from: String(t.i), to: String(x.i), kind: 'shared', label: count(x.n, 'verse') })) : []);
-  view().innerHTML = `<h1>${esc(t.title)}</h1>
-    <p class="lead">${linked.size ? `Thompson ties this theme to ${count(linked.size, 'other')}: it sends the reader to ${t.see_out} and is named by ${t.see_in}.` : 'Thompson printed no “see also” for this theme.'} ${!linked.size && extra.length ? 'The links below come only from shared verses.' : ''}</p>
-    <div class="filters"><label class="field"><span>Put another theme in the centre</span><input type="text" id="centre" list="all-topics" placeholder="Type a theme"></label>
-      ${linked.size && extra.length ? `<button class="chip" id="toggle" type="button" aria-pressed="${on}">Add themes that only share verses</button>` : ''}
-      ${t.n ? `<a class="btn alt" href="${chainUrl(t)}">Walk this chain</a>` : ''}<a class="btn alt" href="#/map/scene-1">Back to the scenes</a></div>
-    <div class="map-grid one"><div><div class="graph" role="img" aria-label="${esc(`${t.title} and its linked themes: ${ids.slice(1).map((i) => D.topics[i].title).join('; ')}`)}"></div>${legend(on && extra.length)}</div>
-      <div class="scene"><div id="note">${ids.length > 1 ? nodeNote(t.i, linked, true) : '<p class="empty">This theme stands alone: no printed link and no shared verse.</p>'}</div></div></div>`;
-  topicInput($('#centre'), (x) => { location.hash = `#/map/${encodeURIComponent(x.id)}`; });
-  $('#toggle')?.addEventListener('click', () => { withShared = !withShared; themeMap(id); });
-  Graph.draw($('.graph'), { nodes, edges, centres: [String(t.i)], groups: groupsFor(nodes.slice(1)), onTap: (x) => {
-    const e = extra.find((y) => y.i === +x && on);
-    $('#note').innerHTML = (+x === t.i ? nodeNote(t.i, linked, true) : nodeNote(+x, new Set([t.i]))) + (e ? `<p class="meta">${ours(`Shares ${count(e.n, 'verse')} with ${t.title}`, 'Inferred from the verses, not printed by Thompson.')}: ${e.ex.map(verseRef).join('; ')}${e.n > e.ex.length ? '…' : ''}</p>` : '');
-  } });
+  const pairs = t.n ? await load('shared.json') : [];
+  if (request !== ticket) return;
+  const sharedOnly = pairs.filter(([a,b]) => a === t.i || b === t.i)
+    .map(([a,b,n,ex]) => ({i:a === t.i ? b : a, kind:'shared', n, ex}))
+    .filter(e => !t.linked.has(e.i)).sort((a,b) => b.n-a.n);
+  const printed = seeEdges(new Set([t.i,...t.linked]), new Set([t.i])).map(e => {
+    const out = +e.from === t.i;
+    return {i:out ? +e.to : +e.from, kind:e.kind === 'both' ? 'both' : out ? 'out' : 'in'};
+  }).sort((a,b) => D.topics[b.i].n - D.topics[a.i].n);
+  const sets = [
+    ['See also',printed],
+    ['Points to',printed.filter(e => e.kind !== 'in')],
+    ['Cited by',printed.filter(e => e.kind !== 'out')],
+    ['Shared verses',sharedOnly]
+  ];
+  let filter=printed.length ? 0 : 3, page=0;
+  const icon=Reader.icon, size=8;
+  const relation=e=>({out:'Points to', in:'Cited by', both:'Both ways', shared:e.n+' shared'})[e.kind];
+  view().innerHTML = `<div class="reader-head map-heading"><div class="topic-heading">
+   <div class="kicker">${icon('map',16)} Illustrated map</div><h1>${esc(t.title)}</h1>
+   <div class="reader-meta">${count(t.n,'reference')} <i></i> ${count(printed.length,'linked theme')} in Thompson’s index</div></div>
+   <div class="switcher"><input type="search" list="all-topics" id="centre" aria-label="Centre another theme" placeholder="Find a theme…">
+    ${t.n?`<a class="btn" href="${chainUrl(t)}">${icon('chain',16)} Walk this chain</a>`:''}
+    <a class="btn alt" href="#/map/scene-1">Guided scenes</a></div></div>
+   <section class="reader network">
+    <div class="reader-bar">
+     <div class="net-filters">${sets.map(([label,items],k)=>`<button class="chip" data-filter="${k}" ${items.length?'':'disabled'}>${k===3?added(label):label} <b>${items.length}</b></button>`).join('')}</div>
+     <div class="net-pages"><button class="round" aria-label="Previous themes">${icon('prev')}</button><span></span><button class="round" aria-label="Next themes">${icon('next')}</button></div>
+    </div>
+    <div class="net-body"><div class="net-plot"></div>
+    <aside id="note" aria-live="polite"></aside></div>
+   </section>
+   <p class="meta net-guide">Arrows follow Thompson’s “see also” references. ${ours('Dashed lines')} show other themes with verses in common. The drawings are reading aids added by this project.</p>`;
+  topicInput($('#centre'), x=>{location.hash='#/map/'+encodeURIComponent(x.id)});
+  const plot=$('.net-plot'), note=$('#note');
+  const [prev,next]=$$('.net-pages button');
+  function select(e){
+    const other=D.topics[e.i];
+    for(const b of $$('.net-node'))b.setAttribute('aria-pressed',String(+b.dataset.node===e.i));
+    for(const line of $$('.net-wire'))line.classList.toggle('selected',+line.dataset.edge===e.i);
+    function quotes(a,b){
+      const words=(ix.out.get(a.i)||[]).filter(x=>x.to===b.i).flatMap(x=>x.words);
+      return `<div class="citation"><b>${esc(a.title)}</b> ${icon('right',16)} <b>${esc(b.title)}</b>
+       ${words.length?`<p>“${esc(words.join('”, “'))}”</p>`:''}</div>`;
+    }
+    note.innerHTML=`<div class="kicker">${e.kind==='shared'?ours('Shared verses'):'Thompson’s wording'}</div>
+     <h2>${esc(other.title)}</h2>
+     <p class="meta">${other.n?count(other.n,'reference'):'Cross-reference only'}${other.desc?' · '+esc(other.desc):''}</p>
+     ${e.kind==='shared'?`<p>${ours(count(e.n,'verse')+' in common with '+t.title)}</p><p>${e.ex.map(verseRef).join(' · ')}${e.ex.length<e.n?' …':''}</p>`:
+        (e.kind!=='in'?quotes(t,other):'')+(e.kind!=='out'?quotes(other,t):'')}
+     <div class="steps">${other.n?`<a class="btn" href="${chainUrl(other)}">${icon('chain',16)} Walk this chain</a>`:''}
+     <a class="plain-link" href="#/map/${encodeURIComponent(other.id)}">Centre this theme ${icon('right',17)}</a></div>`;
+  }
+  function lines(){
+    const origin=plot.getBoundingClientRect(), hub=$('.net-hub',plot).getBoundingClientRect();
+    const svg=$('svg',plot);
+    if(!svg||!svg.clientWidth)return;
+    const centreY=hub.top-origin.top+hub.height/2;
+    svg.innerHTML=$$('.net-node',plot).map(button=>{
+      const r=button.getBoundingClientRect(), left=r.left<hub.left, d=left?-1:1;
+      const x=(left?hub.left:hub.right)-origin.left, x2=(left?r.right:r.left)-origin.left-d*5;
+      const y=r.top-origin.top+r.height/2, mid=(x+x2)/2, split=mid+d*9;
+      const {node,kind}=button.dataset;
+      const cy=centreY+(y-centreY)*.26;
+      const arrow=(x,y,sign)=>`<path d="M${x-sign*6} ${y-4}l${sign*6} 4 ${-sign*6} 4"/>`;
+      return `<g data-edge="${node}" class="net-wire ${kind} ${button.matches('[aria-pressed=true]')?'selected':''}">
+       <path d="M${x} ${cy} C${mid} ${cy} ${x+12*d} ${y} ${split} ${y} H${x2}"/>
+       ${kind==='in'||kind==='both'?arrow(x,cy,-d):''}${kind==='out'||kind==='both'?arrow(x2,y,d):''}
+       <text x="${split}" y="${y-8}" text-anchor="middle">${button.dataset.relation}</text></g>`;
+    }).join('');
+  }
+  function draw(){
+    const rows=sets[filter][1], start=page*size, shown=rows.slice(start,start+size);
+    $$('.net-filters button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===filter&&!!rows.length)));
+    prev.disabled=!page;
+    next.disabled=start+size>=rows.length;
+    $('.net-pages span').textContent=rows.length?`${start+1}–${start+shown.length} of ${rows.length}`:'';
+    $('.net-pages').hidden=rows.length<=size;
+    const side=items=>`<div class="net-column">${items.map(e=>{
+      const other=D.topics[e.i];
+      return `<button class="net-node" data-node="${e.i}" data-kind="${e.kind}" data-relation="${relation(e)}" aria-label="${relation(e)}, ${esc(other.title)}" aria-controls="note">
+       <img src="icons/${esc(other.icon)}.svg" alt="">
+       <span>${esc(other.title)}<small>${other.n?count(other.n,'reference'):'Cross-reference'}</small></span></button>`;
+    }).join('')}</div>`;
+    const cut=Math.ceil(shown.length/2);
+    plot.innerHTML=`<svg aria-hidden="true"></svg>${side(shown.slice(0,cut))}
+      <div class="net-hub"><img src="icons/${esc(t.icon)}.svg" alt=""><strong>${esc(t.title)}</strong><small>${count(t.n,'reference')}</small></div>
+      ${side(shown.slice(cut))}`;
+    if(shown.length)select(shown[0]);
+    else note.innerHTML='<p class="meta">No printed link or shared verse was found for this theme.</p>';
+    plot.onclick=event=>{
+      const b=event.target.closest('[data-node]');
+      if(!b)return;
+      select(shown.find(e=>e.i===+b.dataset.node));
+      if(note.getBoundingClientRect().top>innerHeight-140)note.scrollIntoView({block:'nearest'});
+    };
+    lines();
+  }
+  $$('.net-filters button').forEach((b,i)=>{b.onclick=()=>{filter=i;page=0;draw()}});
+  prev.onclick=()=>{page--;draw()};
+  next.onclick=()=>{page++;draw()};
+  draw();
+  networkLayout=new ResizeObserver(()=>{if(plot.isConnected)lines()});
+  networkLayout.observe(plot);
 }
-
 /* --- paired themes */
 
 const pairRow = (t, max) => {
@@ -484,7 +440,7 @@ function matrix() {
     let html;
     if (ts.length === 1) {
       const ch = await load(`chains/${ts[0].t.i}.json`);
-      html = `<div class="refs">${ch.map((x, i) => [x, i + 1]).filter(([x]) => set.has(x[0].split(' ')[0])).map(([x, i]) => `<a href="${chainUrl(ts[0].t, i)}" data-tip="${esc(x[3] || readings(x).join(' › '))}">${esc(x[0])}</a>`).join('')}</div>`;
+      html = `<div class="refs">${ch.map((x, i) => [x, i + 1]).filter(([x]) => set.has(x[0].split(' ')[0])).map(([x, i]) => `<a href="${chainUrl(ts[0].t, i)}" data-tip="${esc(x[3] || Reader.textLabel(x).join(' › '))}">${esc(x[0])}</a>`).join('')}</div>`;
     } else html = `<ul class="topic-list">${ts.slice(0, 40).map((x) => `<li>${topicLink(x.t)} <span class="meta">${x.n}</span></li>`).join('')}${ts.length > 40 ? `<li class="meta">and ${ts.length - 40} more</li>` : ''}</ul>`;
     $('#cell').innerHTML = `<h2>${esc(r.name)} in ${esc(c.tip || c.name)}</h2>${html}`;
   };
@@ -573,7 +529,7 @@ function method() {
     <h2>What this project added</h2><ul>
       <li>${ours('Categories')} group the themes. The drawings follow them, and the themes that meet in the illustrated scenes have a drawing each. Names of persons and places follow Thompson’s own descriptions; the rest was assigned theme by theme.</li>
       <li>${ours('Headings of theology')} place ${num(c.in_locus)} chains under twelve traditional headings, one heading each.</li>
-      <li>${ours('Shared verses')} connect two themes that hold the same passage. Only readings of up to three verses count; a whole chapter would connect everything.</li>
+      <li>${ours('Shared verses')} connect two themes that hold the same passage. The map counts readings of up to three verses. The chain reader shows intersections for every verse in the open passage.</li>
       <li>Both classifications were proposed with AI assistance and wait for the researcher’s confirmation. They change no reference and no link.</li></ul>
     <h2>The two sides of a pair</h2><p>In ${c.pairs} themes the title names two sides and the lettered parts follow them. A part goes to the second side from the point where a part first names it. Where Thompson breaks that order (after “Sorrow Banished” he returns to rejoicing and gladness), the parts were read and assigned one by one.</p>
     <h2>Limits</h2><ul>
@@ -598,6 +554,11 @@ async function router() {
   const key = name || 'home', arg = rest.map(decodeURIComponent).join('/'), mine = ++ticket;
   if (!VIEWS[key]) { location.replace('#/'); return; }
   step = null;
+  Reader.close();
+  networkLayout?.disconnect();
+  view().dataset.view=key;
+  view().setAttribute('aria-live',key==='home'||key==='chain'?'off':'polite');
+  $('#tip').hidden=true;
   $$('#nav a').forEach((a) => (a.dataset.view === key ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
   $('#rail').classList.remove('open');
   $('#menu').setAttribute('aria-expanded', 'false');
@@ -612,6 +573,7 @@ async function router() {
 
 async function start() {
   tips();
+  Reader.setup();
   $('#menu').addEventListener('click', () => $('#menu').setAttribute('aria-expanded', String($('#rail').classList.toggle('open'))));
   document.addEventListener('click', async (e) => {
     const b = e.target.closest?.('[data-verse]');
@@ -627,14 +589,14 @@ async function start() {
     if (b.getAttribute('aria-expanded') === 'true') (b.closest('.path li > span, .rows > li') || box).append(s);
   });
   document.addEventListener('keydown', (e) => {
-    if (!step || e.target.closest('input, select, textarea') || e.ctrlKey || e.metaKey || e.altKey) return;
-    if (e.key === 'ArrowRight') step(1);
-    if (e.key === 'ArrowLeft') step(-1);
+    if (!step || $('dialog[open]') || e.target.closest('input, select, textarea, [data-book]') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === 'ArrowRight') {e.preventDefault();step(1)}
+    if (e.key === 'ArrowLeft') {e.preventDefault();step(-1)}
   });
-  let w = innerWidth;
-  addEventListener('resize', () => { if (innerWidth !== w) { w = innerWidth; $$('.ground').forEach((g) => g._draw?.()); } });
+
   try { D = await load('core.json'); } catch (e) { view().innerHTML = `<p class="warn">The data could not be loaded (${esc(e.message)}). Reload the page.</p>`; return; }
   index();
+  Reader.ready();
   $('#rail-note').textContent = 'Chains, headings and cross-references are Thompson’s. Categories and headings of theology are ours, proposed with AI assistance and not yet confirmed.';
   $('#foot-version').textContent = `Christian De Britto · data of ${D.generated} · ${num(D.counts.refs)} references, ${num(D.counts.see)} links.`;
   addEventListener('hashchange', router);

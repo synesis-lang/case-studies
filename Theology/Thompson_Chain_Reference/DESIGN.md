@@ -2,6 +2,8 @@
 name: Chain Topics
 description: Thompson's chain topics surveyed across the 66 books of Scripture, drawn like a county-atlas plat.
 colors:
+  header: "#113f36"
+  gold: "#efcf92"
   cover: "#143d33"
   cover-2: "#1d5145"
   cover-3: "#2b6a5b"
@@ -98,8 +100,8 @@ typography:
     fontWeight: 400
     lineHeight: 1.55
   rail-group:
-    fontFamily: "Besley, Rockwell, Georgia, serif"
-    fontSize: "0.84rem"
+    fontFamily: "Libre Franklin, Segoe UI, system-ui, sans-serif"
+    fontSize: "14px"
     fontWeight: 500
   badge-prefix:
     fontFamily: "Libre Franklin, Segoe UI, system-ui, sans-serif"
@@ -113,10 +115,10 @@ typography:
     lineHeight: 1.05
 rounded:
   swatch: "2px"
-  control: "3px"
+  control: "7px"
 spacing:
-  rail: "15.5rem"
-  content-max: "76rem"
+  rail: "78px"
+  content-max: "1510px"
   main-inline: "clamp(1.1rem, 3.4vw, 3.2rem)"
   outline: "minmax(16rem, 20rem)"
   index: "minmax(13rem, 18rem)"
@@ -155,15 +157,15 @@ components:
     rounded: "{rounded.control}"
     padding: "0.48rem 0.6rem"
   rail:
-    backgroundColor: "{colors.cover}"
+    backgroundColor: "{colors.header}"
     textColor: "{colors.on-cover}"
-    width: "{spacing.rail}"
+    minHeight: "{spacing.rail}"
   rail-link-hover:
     backgroundColor: "{colors.cover-2}"
     textColor: "{colors.sheet}"
   rail-link-active:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.cover}"
+    borderColor: "{colors.gold}"
+    textColor: "{colors.sheet}"
   index-item-active:
     backgroundColor: "{colors.cover}"
     textColor: "{colors.sheet}"
@@ -213,7 +215,7 @@ A green, ink and paper ground on which each remaining colour carries a single fi
 - **Atlas Cover Green** (`cover`): the navigation rail, primary buttons, pressed chips, the active index item, the names of the themes in focus on the map, and Thompson's printed links between themes. **Cover Mid** (`cover-2`) is the rail hover. **Cover Light** (`cover-3`) is text links, primary-button hover, chip-hover border, single-series bars and the focus ring. **Cover Lettering** (`on-cover`) and **Cover Lettering Muted** (`on-cover-2`) are the resting text colours on the rail; white is used for the name, hover and the focus ring there.
 
 ### Secondary
-- **Survey Red** (`survey`): the chain being walked. It colours the flag and its label, the links, the stakes of the current section, the outline of the current lot, the 2px rule that opens the current station, and the current reference in the chain's outline.
+- **Survey Red** (`survey`): the chain being walked. It colours the flag and its label, the links, the current book and the current reference in the sequence.
 - **Survey Wash** (`survey-wash`): ground of the load-failure notice. This is the one use outside the chain, and it is a pale wash with ink text, never the full red.
 
 ### Tertiary
@@ -264,7 +266,7 @@ A green, ink and paper ground on which each remaining colour carries a single fi
 - **Lead** (Libre Franklin 400, 1.05rem, Ink Secondary, max 68ch): the paragraph under a headline.
 - **Body** (Libre Franklin 400, 0.95rem, 1.55): interface prose, max 72ch in running text. Tables 0.9rem with 600 heads at 0.84rem.
 - **Control** (Libre Franklin 500, 0.88rem) and **Label** (400, 0.82–0.85rem): buttons and chips; field labels, counts and notes.
-- **Rail Group** (Besley 500, 0.84rem, sentence case): the three group names in the rail.
+- **Navigation** uses Libre Franklin 500 at 14px on desktop.
 - **Plat lettering** (Libre Franklin, in drawing units): 10.5 for book names set upright in their lots, 12 for groups, 13 at weight 600 for the flag.
 
 **Badge Face:** "Synesis Selo", a subset of Archivo 800 wide, sets the word SYNESIS in the badge and nothing else.
@@ -274,36 +276,23 @@ A green, ink and paper ground on which each remaining colour carries a single fi
 
 **The Three Voices Rule.** If it names, it is Besley; if it is operated or counted, it is Libre Franklin; if it is Scripture or the sentence a reader came for, it is Libre Caslon Text. Verse references in lists stay in Libre Franklin.
 
-**The Printed Case Rule.** Capitals inside Thompson's headings are his and are kept. The interface adds no uppercase labels of its own.
+**The Printed Case Rule.** Capitals inside Thompson's headings are his and are kept. Short interface labels may use spaced capitals.
 
 ## Layout
 
-A two-column shell: a sticky green rail of 15.5rem and a main column padded clamp(1.1rem, 3.4vw, 3.2rem), with content capped at 76rem. Content starts at the left edge of that column; nothing is centred. Sections open with 2.2rem above a title, and paragraphs sit 0.8rem apart.
+A green header spans the page. The content uses 93% of the viewport up to 1,510px. The book strip and the chain sequence occupy the full content width. The reading appears beside the intersecting chains, which move below it on narrower screens.
 
-Three splits carry the working screens. Walking a chain puts the station beside the outline of the whole chain (16–20rem, sticky, hairline on its left, 2.6rem gap), with the strip of lots full width above both. Questions put a sticky index (13–18rem, hairline on its right) before the answer. The map puts the graph beside a 19rem panel.
-
-At 1100px the outline drops under the station, and on the scene map the scene text moves above the graph while the list of scenes hides; previous and next remain. At 860px the rail becomes a sticky green top bar with a "Sections" button, the splits stack, controls take full width, and tables of headings turn into stacked rows with their units spelled out. The seven-column matrix fits by abbreviating its heads; the 66-book matrix scrolls sideways with its first column fixed.
-
-The strip of lots is drawn to the width it gets. Below 620 units it shortens book and group names, lowers the lots from 84 to 72 and changes the scale bar from 1,000 to 5,000 verses. Names that do not fit drop a line and keep a leader.
+The theme map places the selected theme between two columns of neighbours and shows the evidence alongside. Below 1,200px the evidence moves underneath. Below 760px each theme carries a direction label in place of the connecting curve. Guided scenes keep their own chapter controls.
 
 ## Elevation & Depth
 
-The system is flat. Depth is carried by rules: a 1px Rule hairline between siblings, a 1px Ink line under a table head or above a node note, a 2px Survey Red line above the current station. White Sheet on Plat Paper is enough to show a field or a chip. The current rail item is filled with Plat Paper, so it reads as a tab opening onto the page.
-
-### Shadow Vocabulary
-- **Tooltip lift** (`box-shadow: 0 6px 18px rgba(28, 33, 30, .18)`): the floating hint, the only element that really sits above the page.
-- **Badge hover** (`box-shadow: 0 4px 12px rgba(0, 0, 0, .25)` with a 1px lift): the Synesis badge on hover, part of the brand exception.
-
-### Named Rules
-**The Ruled Plat Rule.** Separate with a line, never with a card. No panel, list or figure gets a shadow or a filled box to hold it.
+Use flat white surfaces, fine borders and generous space between the main tasks. Reserve shadows for temporary overlays, focus indicators and the Synesis badge on hover.
 
 ## Shapes
 
-Near-square. Controls, the tooltip, the badge and the active index item have 3px corners; swatches 2px. Bars are 14px high, square at the baseline and 3px at the end that shows the value. The graph field and the lots have square corners.
+Panels use a 12–14px corner radius. Books share straight boundaries. Circles mark steps and previous or next controls. Solid and dashed lines separate printed references from inferred relationships on the map.
 
-Lines are the main material and their weight has meaning: the neat line and the group bounds at 1.2, stakes at 1 in half-strength ink, the current section's stakes at 1.4 in red, the flag pole at 2. The chain link itself is an oval, drawn as a 7-unit red dash with a 3.6-unit paper core. Disclosure marks are two 1.5px borders rotated, not glyphs.
-
-The drawings share one hand: a 48 × 48 view box, Plat Ink strokes of 2.2 with round caps and joins, no fill except small solid details. They are never coloured.
+Theme drawings share a 48 × 48 view box, 2.2-unit ink strokes, round caps and joins. The same drawing appears in the chain header, the index and the map.
 
 ## Components
 
@@ -325,24 +314,32 @@ Solid and plain, like a label stamped on the cover.
 - **Error:** a plain sentence that names what was not found and what to do; no red.
 
 ### Navigation
-- **Rail:** the name in Besley 700, a muted subtitle, then three groups (Walk, Examine, Understand) with links at 0.92rem. Hover fills Cover Mid; the current page is a Plat Paper fill with green 600 text. At its foot, a note says whose hand is whose, then the badge.
-- **Mobile:** a sticky top bar with the name and a bordered "Sections" button; note and badge appear only in the open menu.
 
-### The ground (signature)
-The strip of 66 lots with a chain staked on it. Lots are as wide as their books are long, tinted by group, seamed in paper and bounded by a neat line, with group names below and a scale bar in verses.
-- **Stakes:** one per reference, hanging from the top edge; short half-strength ink for the whole chain, longer and red for the section being read.
-- **Links:** faint red arcs join the stakes of the section. The link just taken is drawn as real chain, oval by oval, from the last stake to the current one.
-- **Flag:** a red pennant on a pole at the current verse, its reference beside it, turning to the side that has room.
-- **Motion:** the link lays itself from stake to stake in 480ms on the out-expo curve. Under reduced motion it is simply there.
-- **Use:** a lot that holds references is clickable and goes to the chain's first verse in that book; every lot gives its name and count as a hint. Left and right arrow keys walk the chain.
+Overview, Walk a chain, All themes and Illustrated map stay visible in the header. More sections opens the remaining research views. Find a chain opens title search from any view. The slash key opens it from outside a text field.
 
-### The station
-The stop on the walk, opened by a 2px Survey Red rule: reference and position ("Link 4 of 234"), Thompson's headings as a path with the nearest one in 600 ink, the verse, then Next link and Previous, then the other chains that pass through the same verse. Beside it, the outline lists the whole chain by part and section, with the current reference in red.
+### The book strip
+
+The 66 books follow biblical order. Equal widths give each book the same target. By verse count scales each book by its KJV length and locates each reading at its first verse.
+
+- Arcs join consecutive readings. Repeated pairs share a heavier arc. The active arc traces the last step in red over 400ms, with no animation under reduced motion.
+- A red pin identifies the current passage. Hover or focus a book to inspect its references. Choose a book to open its only reference or choose from all its readings.
+- On narrow screens, a miniature strip shows the visible window. Drag it to pan across the enlarged books.
+
+### The sequence and reading
+
+The lower strip follows Thompson’s printed order. The slider, arrow controls, keyboard and swipe gestures move along the same sequence. Whole chain opens all links under their original headings.
+
+The reading keeps Thompson’s headings above the KJV passage. Intersecting chains lists other chains passing through a verse in the reading. Following a link opens the destination passage and highlights the shared verse, even if the passage spans several chapters. The URL keeps the link number and the highlighted verse.
 
 ### The ochre mark
 Inline text in Field-Note Ochre over a 1px dotted line. On its own it carries a hint that says what was added and is reachable by keyboard; under a heading that already explains it, the hint is left off. It can wrap a word, a heading, a table cell or a field label.
 
 ### The illustrated map
+
+The individual map presents up to eight neighbours at a time. See also shows all printed links. Points to and Cited by filter by direction. Shared verses shows additional neighbours with no printed link. Selecting a theme reveals Thompson’s words or examples of shared verses. The reader can walk that chain or put the theme at the centre.
+
+#### Guided scenes
+
 Themes drawn and tied together, one scene or one theme at a time. Pan and zoom are off; the frame grows to its content and the page scrolls over it.
 - **Nodes:** the node is the drawing itself with its name beneath (Libre Franklin 500, 14). There is no ring, medallion, disc or frame, and no colour. The themes in focus stand in the middle row, larger (92 against 54–66), named in green Besley 700 at 18.
 - **Groups:** category titles in ochre Besley with the dotted line, because the categories are this project's.
@@ -366,12 +363,12 @@ A table whose cells are buttons filled from the Cover Ramp with a paper seam, ea
 Underlined green. Where the reader should not lose their place, the reference is a button that opens the verse text under it in Caslon and closes on a second press.
 
 ### Made with Synesis badge (brand exception)
-A red lockup with the black bracket mark and black lettering, 3px corners, at the foot of the rail. It lifts 1px on hover. Its colours are the Synesis brand's and do not adapt to this palette.
+A red lockup with the black bracket mark and black lettering, 3px corners, in the page footer. It lifts 1px on hover. Its colours are the Synesis brand's and do not adapt to this palette.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep survey red (#b3261e) for the chain being walked: flag, links, current stakes, current lot, station rule, current reference.
+- **Do** keep survey red (#b3261e) for the chain being walked: flag, links, current pin, current book and current reference.
 - **Do** mark every category, heading of theology and inferred connection with the ochre dotted mark, and give it a hint when nothing nearby explains it.
 - **Do** name the group of books in text wherever a lot tint appears.
 - **Do** print both numbers beside a pair of side-coloured bars.
@@ -379,15 +376,15 @@ A red lockup with the black bracket mark and black lettering, 3px corners, at th
 - **Do** keep printed links solid green with arrows and inferred links dashed ochre without them.
 - **Do** set the KJV's supplied words in italics.
 - **Do** let a count open the chains or verses behind it.
-- **Do** keep the Synesis badge in its own brand colours at the foot of the rail.
+- **Do** keep the Synesis badge in its own brand colours in the page footer.
 
 ### Don't:
 - **Don't** use ochre or the dotted underline on anything of Thompson's: his headings, his order, his "see also" links.
 - **Don't** use survey red for buttons, alerts, emphasis or a data series.
 - **Don't** use a lot tint for anything but a group of books.
-- **Don't** put a ring, disc, medallion or frame around a map figure, and don't colour a drawing.
+- **Don't** put a frame around a drawing in a guided scene.
 - **Don't** let an inferred link run along a printed one, or any link pass through a theme it does not join.
 - **Don't** draw all the chains at once; show a scene, or one theme and its neighbours.
-- **Don't** hold content in cards or shadows; use hairlines.
+- **Don't** use heavy shadows to separate panels. Use hairlines.
 - **Don't** yellow the paper or add a parchment texture.
 - **Don't** swap the badge red (#ef3b24) for survey red, or use either in the other's place.
