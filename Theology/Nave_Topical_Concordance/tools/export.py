@@ -76,7 +76,7 @@ def main() -> int:
     for item in data["corpus"]:
         f = item["data"]
         rows[one(f["entry"])].append((int(one(f["position"])), one(f.get("passage")) or "", one(f.get("sense")) or "",
-                                      one(f.get("heading")) or "", one(f.get("subheading")) or ""))
+                                      one(f.get("heading")) or "", one(f.get("subheading")) or "", one(f.get("facet")) or ""))
     ids = sorted(onto, key=lambda k: (one(onto[k]["title"]).lower(), k))
     at = {k: i for i, k in enumerate(ids)}
 
@@ -101,12 +101,15 @@ def main() -> int:
     (WEB / "data" / "entries").mkdir(parents=True, exist_ok=True)      # files are overwritten: the set of names is fixed
     (WEB / "data" / "verses").mkdir(exist_ok=True)
 
+    facet_rows = defaultdict(Counter)
     entries, verse_in, chapter_in, short = [], defaultdict(set), defaultdict(set), defaultdict(set)
     book_refs, total, csv_rows, verse_count = Counter(), 0, [], Counter()
     for i, k in enumerate(ids):
         lines = sorted(rows.get(k, []))
         books, n, senses, branches = Counter(), 0, set(), set()
-        for _, p, sense, heading, sub in lines:
+        for _, p, sense, heading, sub, facet in lines:
+            if facet:
+                facet_rows[facet][i] += 1
             if sense and p:
                 senses.add(sense)
             if heading or sense:
@@ -177,6 +180,10 @@ def main() -> int:
     template = (PROJECT / "nave.synt").read_text(encoding="utf-8")
     cats = enum_labels(template, "category")
     loci = enum_labels(template, "locus")
+    facet_names = enum_labels(template, "facet")
+    facets = sorted(({"id": f, "label": facet_names[f], "entries": len(facet_rows[f]), "lines": sum(facet_rows[f].values())}
+                     for f in facet_names if facet_rows[f]), key=lambda x: (-x["entries"], x["id"]))
+    dump(WEB / "data" / "facets.json", {f["id"]: sorted(([i, n] for i, n in facet_rows[f["id"]].items()), key=lambda x: (-x[1], entries[x[0]]["title"])) for f in facets})
     cat_n = Counter(e["cat"] for e in entries)
     top = lambda key, n=15: sorted(range(len(entries)), key=lambda i: (-entries[i][key], entries[i]["title"]))[:n]
     crossroads = sorted(verse_in, key=lambda x: (-len(verse_in[x]), source.ORDER[x[0]], x[1], x[2]))[:40]
@@ -184,6 +191,7 @@ def main() -> int:
         "entries": len(entries), "refs": total, "lines": sum(len(v) for v in rows.values()),
         "see": len(pairs), "homonyms": sum(e["senses"] > 1 for e in entries), "pointers": sum(not e["n"] for e in entries),
         "verses": len(verse_in), "kjv": len(kjv), "matched": len(compare), "in_locus": sum("locus" in e for e in entries),
+        "facets": len(facets), "faceted": sum(f["lines"] for f in facets),
     }
     core = {
         "generated": date.today().isoformat(), "counts": counts,
@@ -192,7 +200,7 @@ def main() -> int:
         "categories": [{"id": c, "name": cats[c], "n": cat_n[c]} for c in cats if cat_n[c]],
         "loci": [{"id": c, "name": loci[c], "n": sum(e.get("locus") == c for e in entries),
                   "refs": sum(e["n"] for e in entries if e.get("locus") == c)} for c in loci],
-        "entries": entries, "see": pairs,
+        "entries": entries, "see": pairs, "facets": facets,
         "top": {"long": top("n"), "senses": top("senses"), "linked": top("in")},
         "crossroads": [[f"{b} {c}:{v}", len(verse_in[b, c, v])] for b, c, v in crossroads],
     }

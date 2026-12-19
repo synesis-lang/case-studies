@@ -2,6 +2,7 @@ ITEM @nave1905
     passage: Lev 11:13
     entry: EAGLE
     heading: Forbidden as food
+    facet: forbidden_as_food
     position: 1
 END ITEM
 
@@ -9,6 +10,7 @@ ITEM @nave1905
     passage: Deu 14:12
     entry: EAGLE
     heading: Forbidden as food
+    facet: forbidden_as_food
     position: 2
 END ITEM
 
@@ -114,6 +116,7 @@ ITEM @nave1905
     passage: Exo 19:4
     entry: EAGLE
     heading: FIGURATIVE
+    facet: figurative
     position: 17
 END ITEM
 
@@ -121,6 +124,7 @@ ITEM @nave1905
     passage: Deu 32:11
     entry: EAGLE
     heading: FIGURATIVE
+    facet: figurative
     position: 18
 END ITEM
 
@@ -128,6 +132,7 @@ ITEM @nave1905
     passage: Jer 48:40
     entry: EAGLE
     heading: FIGURATIVE
+    facet: figurative
     position: 19
 END ITEM
 
@@ -135,6 +140,7 @@ ITEM @nave1905
     passage: Hos 8:1
     entry: EAGLE
     heading: FIGURATIVE
+    facet: figurative
     position: 20
 END ITEM
 
@@ -142,6 +148,7 @@ ITEM @nave1905
     passage: Ezk 1:10
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 21
 END ITEM
 
@@ -149,6 +156,7 @@ ITEM @nave1905
     passage: Ezk 10:14
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 22
 END ITEM
 
@@ -156,6 +164,7 @@ ITEM @nave1905
     passage: Ezk 17:3
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 23
 END ITEM
 
@@ -163,6 +172,7 @@ ITEM @nave1905
     passage: Dan 7:4
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 24
 END ITEM
 
@@ -170,6 +180,7 @@ ITEM @nave1905
     passage: Rev 4:7
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 25
 END ITEM
 
@@ -177,6 +188,7 @@ ITEM @nave1905
     passage: Rev 12:14
     entry: EAGLE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 26
 END ITEM
 
@@ -246,6 +258,7 @@ END ITEM
 ITEM @nave1905
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     position: 10
 END ITEM
 
@@ -253,6 +266,7 @@ ITEM @nave1905
     passage: Psa 17:6
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: Anthropomorphic uses of
     position: 11
 END ITEM
@@ -261,6 +275,7 @@ ITEM @nave1905
     passage: Psa 39:12
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: Anthropomorphic uses of
     position: 12
 END ITEM
@@ -269,6 +284,7 @@ ITEM @nave1905
     passage: Psa 77:1
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: Anthropomorphic uses of
     position: 13
 END ITEM
@@ -277,6 +293,7 @@ ITEM @nave1905
     passage: Psa 80:1
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: Anthropomorphic uses of
     position: 14
 END ITEM
@@ -285,6 +302,7 @@ ITEM @nave1905
     passage: Psa 84:8
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: Anthropomorphic uses of
     position: 15
 END ITEM
@@ -292,6 +310,7 @@ END ITEM
 ITEM @nave1905
     entry: EAR
     heading: FIGURATIVE
+    facet: figurative
     subheading: For more extended anthropomorphic uses, consult a concordance
     position: 16
 END ITEM
@@ -407,6 +426,7 @@ ITEM @nave1905
     passage: Isa 45:18
     entry: EARTH
     heading: Design of
+    facet: design_of
     position: 5
 END ITEM
 
@@ -830,6 +850,7 @@ ITEM @nave1905
     passage: Job 9:6
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -837,6 +858,7 @@ ITEM @nave1905
     passage: Psa 18:7
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -844,6 +866,7 @@ ITEM @nave1905
     passage: Psa 46:2
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -851,6 +874,7 @@ ITEM @nave1905
     passage: Psa 46:3
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -858,6 +882,7 @@ ITEM @nave1905
     passage: Psa 104:32
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -865,6 +890,7 @@ ITEM @nave1905
     passage: Jer 4:24
     entry: EARTHQUAKES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -969,6 +995,7 @@ END ITEM
 ITEM @nave1905
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     position: 21
 END ITEM
 
@@ -976,6 +1003,7 @@ ITEM @nave1905
     passage: Exo 19:18
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At Sinai
     position: 22
 END ITEM
@@ -984,6 +1012,7 @@ ITEM @nave1905
     passage: Psa 68:8
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At Sinai
     position: 23
 END ITEM
@@ -992,6 +1021,7 @@ ITEM @nave1905
     passage: Psa 77:18
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At Sinai
     position: 24
 END ITEM
@@ -1000,6 +1030,7 @@ ITEM @nave1905
     passage: Psa 114:4-7
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At Sinai
     position: 25
 END ITEM
@@ -1008,6 +1039,7 @@ ITEM @nave1905
     passage: Heb 12:26
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At Sinai
     position: 26
 END ITEM
@@ -1016,6 +1048,7 @@ ITEM @nave1905
     passage: Num 16:31
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: When Korah, Dathan, and Abiram were swallowed up
     position: 27
 END ITEM
@@ -1024,6 +1057,7 @@ ITEM @nave1905
     passage: Num 16:32
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: When Korah, Dathan, and Abiram were swallowed up
     position: 28
 END ITEM
@@ -1032,6 +1066,7 @@ ITEM @nave1905
     passage: 1Sa 14:15
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: When Jonathan and his armor-bearer attacked the garrison at Gibeah
     position: 29
 END ITEM
@@ -1040,6 +1075,7 @@ ITEM @nave1905
     passage: 1Ki 19:11
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: When the Lord revealed himself to Elijah in the still small voice
     position: 30
 END ITEM
@@ -1048,6 +1084,7 @@ ITEM @nave1905
     passage: Amo 1:1
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: In Canaan, in the days of Uzziah, king of Judah
     position: 31
 END ITEM
@@ -1056,6 +1093,7 @@ ITEM @nave1905
     passage: Zec 14:5
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: In Canaan, in the days of Uzziah, king of Judah
     position: 32
 END ITEM
@@ -1064,6 +1102,7 @@ ITEM @nave1905
     passage: Mat 27:51
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At the crucifixion of Jesus
     position: 33
 END ITEM
@@ -1072,6 +1111,7 @@ ITEM @nave1905
     passage: Mat 28:2
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: At the resurrection of Jesus
     position: 34
 END ITEM
@@ -1080,6 +1120,7 @@ ITEM @nave1905
     passage: Act 16:26
     entry: EARTHQUAKES
     heading: INSTANCES OF
+    facet: instances_of
     subheading: When Paul and Silas were in prison at Philippi
     position: 35
 END ITEM
@@ -1088,6 +1129,7 @@ ITEM @nave1905
     passage: Psa 60:2
     entry: EARTHQUAKES
     heading: FIGURATIVE
+    facet: figurative
     position: 36
 END ITEM
 
@@ -1095,6 +1137,7 @@ ITEM @nave1905
     passage: Rev 6:12-14
     entry: EARTHQUAKES
     heading: SYMBOLICAL
+    facet: symbolical
     position: 37
 END ITEM
 
@@ -1102,6 +1145,7 @@ ITEM @nave1905
     passage: Rev 11:13
     entry: EARTHQUAKES
     heading: SYMBOLICAL
+    facet: symbolical
     position: 38
 END ITEM
 
@@ -1109,6 +1153,7 @@ ITEM @nave1905
     passage: Rev 16:18
     entry: EARTHQUAKES
     heading: SYMBOLICAL
+    facet: symbolical
     position: 39
 END ITEM
 
@@ -1116,6 +1161,7 @@ ITEM @nave1905
     passage: Rev 16:20
     entry: EARTHQUAKES
     heading: SYMBOLICAL
+    facet: symbolical
     position: 40
 END ITEM
 
@@ -1284,6 +1330,7 @@ ITEM @nave1905
     passage: Jer 39:16-18
     entry: EBED-MELECH
     heading: Prophecy concerning
+    facet: prophecy_concerning
     position: 3
 END ITEM
 
@@ -1632,6 +1679,7 @@ ITEM @nave1905
     passage: Isa 60:19
     entry: ECLIPSE
     heading: FIGURATIVE
+    facet: figurative
     position: 15
 END ITEM
 
@@ -1639,6 +1687,7 @@ ITEM @nave1905
     passage: Gen 41:33-57
     entry: ECONOMICS
     heading: POLITICAL
+    facet: political
     position: 1
 END ITEM
 
@@ -1680,6 +1729,7 @@ END ITEM
 ITEM @nave1905
     entry: ECONOMY
     heading: POLITICAL
+    facet: political
     position: 1
 END ITEM
 
@@ -2311,6 +2361,7 @@ ITEM @nave1905
     passage: Gen 25:23
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 45
 END ITEM
 
@@ -2318,6 +2369,7 @@ ITEM @nave1905
     passage: Gen 27:29
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 46
 END ITEM
 
@@ -2325,6 +2377,7 @@ ITEM @nave1905
     passage: Gen 27:37-40
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 47
 END ITEM
 
@@ -2332,6 +2385,7 @@ ITEM @nave1905
     passage: Num 24:18
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 48
 END ITEM
 
@@ -2339,6 +2393,7 @@ ITEM @nave1905
     passage: Isa 11:14
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 49
 END ITEM
 
@@ -2346,6 +2401,7 @@ ITEM @nave1905
     passage: Isa 21:11
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 50
 END ITEM
 
@@ -2353,6 +2409,7 @@ ITEM @nave1905
     passage: Isa 21:12
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 51
 END ITEM
 
@@ -2360,6 +2417,7 @@ ITEM @nave1905
     passage: Isa 34
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 52
 END ITEM
 
@@ -2367,6 +2425,7 @@ ITEM @nave1905
     passage: Isa 63:1-4
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 53
 END ITEM
 
@@ -2374,6 +2433,7 @@ ITEM @nave1905
     passage: Jer 9:25
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 54
 END ITEM
 
@@ -2381,6 +2441,7 @@ ITEM @nave1905
     passage: Jer 9:26
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 55
 END ITEM
 
@@ -2388,6 +2449,7 @@ ITEM @nave1905
     passage: Jer 27:1-11
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 56
 END ITEM
 
@@ -2395,6 +2457,7 @@ ITEM @nave1905
     passage: Jer 49:7-22
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 57
 END ITEM
 
@@ -2402,6 +2465,7 @@ ITEM @nave1905
     passage: Lam 4:21
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 58
 END ITEM
 
@@ -2409,6 +2473,7 @@ ITEM @nave1905
     passage: Lam 4:22
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 59
 END ITEM
 
@@ -2416,6 +2481,7 @@ ITEM @nave1905
     passage: Ezk 25:12-14
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 60
 END ITEM
 
@@ -2423,6 +2489,7 @@ ITEM @nave1905
     passage: Ezk 32:29
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 61
 END ITEM
 
@@ -2430,6 +2497,7 @@ ITEM @nave1905
     passage: Ezk 32:30
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 62
 END ITEM
 
@@ -2437,6 +2505,7 @@ ITEM @nave1905
     passage: Ezk 35
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 63
 END ITEM
 
@@ -2444,6 +2513,7 @@ ITEM @nave1905
     passage: Ezk 36:5
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 64
 END ITEM
 
@@ -2451,6 +2521,7 @@ ITEM @nave1905
     passage: Jol 3:19
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 65
 END ITEM
 
@@ -2458,6 +2529,7 @@ ITEM @nave1905
     passage: Amo 1:11
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 66
 END ITEM
 
@@ -2465,6 +2537,7 @@ ITEM @nave1905
     passage: Amo 1:12
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 67
 END ITEM
 
@@ -2472,6 +2545,7 @@ ITEM @nave1905
     passage: Amo 9:12
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 68
 END ITEM
 
@@ -2479,6 +2553,7 @@ ITEM @nave1905
     passage: Oba 1:21
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 69
 END ITEM
 
@@ -2486,6 +2561,7 @@ ITEM @nave1905
     passage: Mal 1:2-5
     entry: EDOMITES
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 70
 END ITEM
 
@@ -2915,6 +2991,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Civil war in
     position: 41
 END ITEM
@@ -2924,6 +3001,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: The king acquires title to land of
     position: 42
 END ITEM
@@ -2933,6 +3011,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Abraham lives in
     position: 43
 END ITEM
@@ -2942,6 +3021,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Abraham lives in
     position: 44
 END ITEM
@@ -2950,6 +3030,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Israelites in bondage in
     position: 45
 END ITEM
@@ -2959,6 +3040,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Joseph takes Jesus to
     position: 46
 END ITEM
@@ -2968,6 +3050,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 47
 END ITEM
@@ -2977,6 +3060,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 48
 END ITEM
@@ -2986,6 +3070,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 49
 END ITEM
@@ -2995,6 +3080,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 50
 END ITEM
@@ -3004,6 +3090,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 51
 END ITEM
@@ -3013,6 +3100,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 52
 END ITEM
@@ -3022,6 +3110,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 53
 END ITEM
@@ -3031,6 +3120,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 54
 END ITEM
@@ -3040,6 +3130,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 55
 END ITEM
@@ -3049,6 +3140,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 56
 END ITEM
@@ -3058,6 +3150,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 57
 END ITEM
@@ -3067,6 +3160,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 58
 END ITEM
@@ -3076,6 +3170,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 59
 END ITEM
@@ -3085,6 +3180,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 60
 END ITEM
@@ -3094,6 +3190,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 61
 END ITEM
@@ -3103,6 +3200,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 62
 END ITEM
@@ -3112,6 +3210,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: Prophecies against
     position: 63
 END ITEM
@@ -3121,6 +3220,7 @@ ITEM @nave1905
     entry: EGYPT
     sense: 1. The country of
     heading: See
+    facet: see
     subheading: SYMBOLICAL
     position: 64
 END ITEM
@@ -3732,6 +3832,7 @@ ITEM @nave1905
     passage: Jer 25:20
     entry: EKRON
     heading: Prophecies against
+    facet: prophecies_against
     position: 8
 END ITEM
 
@@ -3739,6 +3840,7 @@ ITEM @nave1905
     passage: Amo 1:8
     entry: EKRON
     heading: Prophecies against
+    facet: prophecies_against
     position: 9
 END ITEM
 
@@ -3746,6 +3848,7 @@ ITEM @nave1905
     passage: Zep 2:4
     entry: EKRON
     heading: Prophecies against
+    facet: prophecies_against
     position: 10
 END ITEM
 
@@ -3753,6 +3856,7 @@ ITEM @nave1905
     passage: Zec 9:5
     entry: EKRON
     heading: Prophecies against
+    facet: prophecies_against
     position: 11
 END ITEM
 
@@ -4862,6 +4966,7 @@ ITEM @nave1905
     passage: 1Sa 4:18
     entry: ELI
     heading: Death of
+    facet: death_of
     position: 14
 END ITEM
 
@@ -5083,6 +5188,7 @@ ITEM @nave1905
     passage: 2Sa 23:32
     entry: ELIAHBA
     heading: One of David's heroes
+    facet: one_of_david_s_heroes
     position: 1
 END ITEM
 
@@ -5090,6 +5196,7 @@ ITEM @nave1905
     passage: 1Ch 11:33
     entry: ELIAHBA
     heading: One of David's heroes
+    facet: one_of_david_s_heroes
     position: 2
 END ITEM
 
@@ -5890,6 +5997,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     position: 34
 END ITEM
 
@@ -5898,6 +6006,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Increases the oil of the widow of Zarephath
     position: 35
 END ITEM
@@ -5907,6 +6016,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Raises the son of the woman of Zarephath from the dead
     position: 36
 END ITEM
@@ -5916,6 +6026,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Causes rain after seven years of drought
     position: 37
 END ITEM
@@ -5925,6 +6036,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Causes rain after seven years of drought
     position: 38
 END ITEM
@@ -5934,6 +6046,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Causes rain after seven years of drought
     position: 39
 END ITEM
@@ -5943,6 +6056,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Causes fire to consume the sacrifice
     position: 40
 END ITEM
@@ -5952,6 +6066,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Causes fire to consume the sacrifice
     position: 41
 END ITEM
@@ -5961,6 +6076,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Calls fire down upon the soldiers of Ahaziah
     position: 42
 END ITEM
@@ -5970,6 +6086,7 @@ ITEM @nave1905
     entry: ELIJAH
     sense: 1. The Tishbite, a Gileadite and prophet, called ELIAS in the King James Version of the N. T
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Calls fire down upon the soldiers of Ahaziah
     position: 43
 END ITEM
@@ -6328,6 +6445,7 @@ ITEM @nave1905
     passage: Luk 4:27
     entry: ELISEUS
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -6411,6 +6529,7 @@ ITEM @nave1905
     passage: 2Ki 13:14-20
     entry: ELISHA
     heading: Death of
+    facet: death_of
     position: 12
 END ITEM
 
@@ -6424,6 +6543,7 @@ END ITEM
 ITEM @nave1905
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     position: 14
 END ITEM
 
@@ -6431,6 +6551,7 @@ ITEM @nave1905
     passage: 2Ki 2:14
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Divides the Jordan
     position: 15
 END ITEM
@@ -6439,6 +6560,7 @@ ITEM @nave1905
     passage: 2Ki 2:19-22
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Purifies the waters of Jericho by casting salt into the fountain
     position: 16
 END ITEM
@@ -6447,6 +6569,7 @@ ITEM @nave1905
     passage: 2Ki 4:1-7
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Increases the oil of the woman whose sons were to be sold for her debt
     position: 17
 END ITEM
@@ -6455,6 +6578,7 @@ ITEM @nave1905
     passage: 2Ki 4:18-37
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Raises the son of the Shunammite woman from the dead
     position: 18
 END ITEM
@@ -6463,6 +6587,7 @@ ITEM @nave1905
     passage: 2Ki 4:38-41
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Neutralizes the poison of the stew
     position: 19
 END ITEM
@@ -6471,6 +6596,7 @@ ITEM @nave1905
     passage: 2Ki 4:42-44
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Increases the bread to feed one-hundred men
     position: 20
 END ITEM
@@ -6479,6 +6605,7 @@ ITEM @nave1905
     passage: 2Ki 5:1-19
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Heals Naaman the leper
     position: 21
 END ITEM
@@ -6487,6 +6614,7 @@ ITEM @nave1905
     passage: Luk 4:27
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Heals Naaman the leper
     position: 22
 END ITEM
@@ -6495,6 +6623,7 @@ ITEM @nave1905
     passage: 2Ki 5:26
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Sends Naaman's leprosy upon Gehazi as a judgment
     position: 23
 END ITEM
@@ -6503,6 +6632,7 @@ ITEM @nave1905
     passage: 2Ki 5:27
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Sends Naaman's leprosy upon Gehazi as a judgment
     position: 24
 END ITEM
@@ -6511,6 +6641,7 @@ ITEM @nave1905
     passage: 2Ki 6:6
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Recovers the ax that had fallen into a stream by causing it to float
     position: 25
 END ITEM
@@ -6519,6 +6650,7 @@ ITEM @nave1905
     passage: 2Ki 6:12
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Reveals the counsel of the king of Syria
     position: 26
 END ITEM
@@ -6527,6 +6659,7 @@ ITEM @nave1905
     passage: 2Ki 6:17
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Opens the eyes of his servant to see the hosts of the Lord
     position: 27
 END ITEM
@@ -6535,6 +6668,7 @@ ITEM @nave1905
     passage: 2Ki 6:18
     entry: ELISHA
     heading: MIRACLES OF
+    facet: miracles_of
     subheading: Brings blindness upon the army of Syria
     position: 28
 END ITEM
@@ -6773,6 +6907,7 @@ ITEM @nave1905
     passage: Mat 1:14
     entry: ELIUD
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 1
 END ITEM
 
@@ -6780,6 +6915,7 @@ ITEM @nave1905
     passage: Mat 1:15
     entry: ELIUD
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 2
 END ITEM
 
@@ -7024,6 +7160,7 @@ ITEM @nave1905
     passage: Hos 4:13
     entry: ELM
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7031,6 +7168,7 @@ ITEM @nave1905
     passage: Luk 3:28
     entry: ELMODAM
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 1
 END ITEM
 
@@ -7080,6 +7218,7 @@ ITEM @nave1905
     passage: Mrk 15:34
     entry: ELOI
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7157,6 +7296,7 @@ ITEM @nave1905
     passage: 1Ch 8:11
     entry: ELPAAL
     heading: A Benjamite
+    facet: a_benjamite
     position: 1
 END ITEM
 
@@ -7164,6 +7304,7 @@ ITEM @nave1905
     passage: 1Ch 8:12
     entry: ELPAAL
     heading: A Benjamite
+    facet: a_benjamite
     position: 2
 END ITEM
 
@@ -7171,6 +7312,7 @@ ITEM @nave1905
     passage: 1Ch 8:18
     entry: ELPAAL
     heading: A Benjamite
+    facet: a_benjamite
     position: 3
 END ITEM
 
@@ -7199,6 +7341,7 @@ ITEM @nave1905
     passage: Jos 19:44
     entry: ELTEKEH
     heading: A city of the tribe of Dan
+    facet: a_city_of_the_tribe_of_dan
     position: 1
 END ITEM
 
@@ -7206,6 +7349,7 @@ ITEM @nave1905
     passage: Jos 21:23
     entry: ELTEKEH
     heading: A city of the tribe of Dan
+    facet: a_city_of_the_tribe_of_dan
     position: 2
 END ITEM
 
@@ -7213,6 +7357,7 @@ ITEM @nave1905
     passage: Jos 15:59
     entry: ELTEKON
     heading: A city of the tribe of Judah
+    facet: a_city_of_the_tribe_of_judah
     position: 1
 END ITEM
 
@@ -7220,6 +7365,7 @@ ITEM @nave1905
     passage: Jos 15:30
     entry: ELTOLAD
     heading: A city of the tribe of Judah
+    facet: a_city_of_the_tribe_of_judah
     position: 1
 END ITEM
 
@@ -7227,6 +7373,7 @@ ITEM @nave1905
     passage: Jos 19:4
     entry: ELTOLAD
     heading: A city of the tribe of Judah
+    facet: a_city_of_the_tribe_of_judah
     position: 2
 END ITEM
 
@@ -7268,6 +7415,7 @@ ITEM @nave1905
     passage: 1Ch 12:5
     entry: ELUZAI
     heading: A Benjamite
+    facet: a_benjamite
     position: 1
 END ITEM
 
@@ -7340,6 +7488,7 @@ ITEM @nave1905
     passage: Gen 50:2
     entry: EMBALMING
     heading: Of Jacob
+    facet: of_jacob
     position: 1
 END ITEM
 
@@ -7347,6 +7496,7 @@ ITEM @nave1905
     passage: Gen 50:3
     entry: EMBALMING
     heading: Of Jacob
+    facet: of_jacob
     position: 2
 END ITEM
 
@@ -7354,6 +7504,7 @@ ITEM @nave1905
     passage: Gen 50:26
     entry: EMBALMING
     heading: Of Joseph
+    facet: of_joseph
     position: 3
 END ITEM
 
@@ -7368,6 +7519,7 @@ ITEM @nave1905
     passage: Mrk 15:46
     entry: EMBALMING
     heading: Of Jesus
+    facet: of_jesus
     position: 5
 END ITEM
 
@@ -7375,6 +7527,7 @@ ITEM @nave1905
     passage: Mrk 16:1
     entry: EMBALMING
     heading: Of Jesus
+    facet: of_jesus
     position: 6
 END ITEM
 
@@ -7382,6 +7535,7 @@ ITEM @nave1905
     passage: Luk 16:1-7
     entry: EMBEZZLEMENT
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7520,6 +7674,7 @@ END ITEM
 ITEM @nave1905
     entry: EMERALD
     heading: SYMBOLICAL
+    facet: symbolical
     position: 6
 END ITEM
 
@@ -7527,6 +7682,7 @@ ITEM @nave1905
     passage: Rev 21:19
     entry: EMERALD
     heading: SYMBOLICAL
+    facet: symbolical
     subheading: In the foundation of the holy city
     position: 7
 END ITEM
@@ -7535,6 +7691,7 @@ ITEM @nave1905
     passage: Exo 14:15
     entry: EMERGENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7542,6 +7699,7 @@ ITEM @nave1905
     passage: Jos 7:10-13
     entry: EMERGENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -7570,6 +7728,7 @@ ITEM @nave1905
     passage: Mat 1:23
     entry: EMMANUEL
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7590,6 +7749,7 @@ ITEM @nave1905
     passage: Act 7:16
     entry: EMMOR
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7597,6 +7757,7 @@ ITEM @nave1905
     passage: Lev 19:13
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7604,6 +7765,7 @@ ITEM @nave1905
     passage: Lev 25:6
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -7611,6 +7773,7 @@ ITEM @nave1905
     passage: Deu 15:18
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -7618,6 +7781,7 @@ ITEM @nave1905
     passage: Deu 24:14
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -7625,6 +7789,7 @@ ITEM @nave1905
     passage: Deu 24:15
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -7632,6 +7797,7 @@ ITEM @nave1905
     passage: Mat 10:10
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -7639,6 +7805,7 @@ ITEM @nave1905
     passage: Luk 10:7
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -7646,6 +7813,7 @@ ITEM @nave1905
     passage: Rom 4:4
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -7653,6 +7821,7 @@ ITEM @nave1905
     passage: 1Ti 5:18
     entry: EMPLOYEE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -7709,6 +7878,7 @@ ITEM @nave1905
     passage: Rut 2:4
     entry: EMPLOYEE
     heading: KINDNESS TO
+    facet: kindness_to
     position: 17
 END ITEM
 
@@ -7716,6 +7886,7 @@ ITEM @nave1905
     passage: Luk 15:17
     entry: EMPLOYEE
     heading: KINDNESS TO
+    facet: kindness_to
     position: 18
 END ITEM
 
@@ -7723,6 +7894,7 @@ ITEM @nave1905
     passage: Luk 15:19
     entry: EMPLOYEE
     heading: KINDNESS TO
+    facet: kindness_to
     position: 19
 END ITEM
 
@@ -7765,6 +7937,7 @@ ITEM @nave1905
     passage: Lev 25:43
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7772,6 +7945,7 @@ ITEM @nave1905
     passage: Deu 5:14
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -7779,6 +7953,7 @@ ITEM @nave1905
     passage: Deu 24:14
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -7786,6 +7961,7 @@ ITEM @nave1905
     passage: Deu 24:15
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -7793,6 +7969,7 @@ ITEM @nave1905
     passage: Lev 19:13
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -7800,6 +7977,7 @@ ITEM @nave1905
     passage: Job 31:13-15
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -7807,6 +7985,7 @@ ITEM @nave1905
     passage: Pro 22:16
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -7814,6 +7993,7 @@ ITEM @nave1905
     passage: Pro 29:21
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -7821,6 +8001,7 @@ ITEM @nave1905
     passage: Jer 22:13
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -7828,6 +8009,7 @@ ITEM @nave1905
     passage: Mal 3:5
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -7835,6 +8017,7 @@ ITEM @nave1905
     passage: Mat 10:10
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -7842,6 +8025,7 @@ ITEM @nave1905
     passage: Mat 20:10-15
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -7849,6 +8033,7 @@ ITEM @nave1905
     passage: Luk 10:7
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 13
 END ITEM
 
@@ -7856,6 +8041,7 @@ ITEM @nave1905
     passage: Rom 4:4
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 14
 END ITEM
 
@@ -7863,6 +8049,7 @@ ITEM @nave1905
     passage: Eph 6:9
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 15
 END ITEM
 
@@ -7870,6 +8057,7 @@ ITEM @nave1905
     passage: Col 4:1
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 16
 END ITEM
 
@@ -7877,6 +8065,7 @@ ITEM @nave1905
     passage: 1Ti 5:18
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 17
 END ITEM
 
@@ -7884,6 +8073,7 @@ ITEM @nave1905
     passage: Phm 1:15
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 18
 END ITEM
 
@@ -7891,6 +8081,7 @@ ITEM @nave1905
     passage: Phm 1:16
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 19
 END ITEM
 
@@ -7898,6 +8089,7 @@ ITEM @nave1905
     passage: Jas 5:4
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 20
 END ITEM
 
@@ -7905,6 +8097,7 @@ ITEM @nave1905
     passage: Jas 5:5
     entry: EMPLOYER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 21
 END ITEM
 
@@ -7912,6 +8105,7 @@ ITEM @nave1905
     passage: Rom 11:11
     entry: EMULATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -7919,6 +8113,7 @@ ITEM @nave1905
     passage: Rom 11:14
     entry: EMULATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -7926,6 +8121,7 @@ ITEM @nave1905
     passage: 2Co 8:1-8
     entry: EMULATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -7933,6 +8129,7 @@ ITEM @nave1905
     passage: 2Co 9:1-5
     entry: EMULATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -7940,6 +8137,7 @@ ITEM @nave1905
     passage: Heb 10:24
     entry: EMULATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -8163,6 +8361,7 @@ ITEM @nave1905
     passage: Jos 15:34
     entry: ENAM
     heading: A city of the tribe of Judah
+    facet: a_city_of_the_tribe_of_judah
     position: 1
 END ITEM
 
@@ -8212,6 +8411,7 @@ ITEM @nave1905
     passage: Exo 23:5
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -8219,6 +8419,7 @@ ITEM @nave1905
     passage: Job 31:29
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -8226,6 +8427,7 @@ ITEM @nave1905
     passage: Job 31:30
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -8233,6 +8435,7 @@ ITEM @nave1905
     passage: Psa 35:1-28
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -8240,6 +8443,7 @@ ITEM @nave1905
     passage: Pro 24:17
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -8247,6 +8451,7 @@ ITEM @nave1905
     passage: Pro 24:18
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -8254,6 +8459,7 @@ ITEM @nave1905
     passage: Pro 25:21
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -8261,6 +8467,7 @@ ITEM @nave1905
     passage: Pro 25:22
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -8268,6 +8475,7 @@ ITEM @nave1905
     passage: Mat 5:43-48
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -8275,6 +8483,7 @@ ITEM @nave1905
     passage: Luk 6:27-36
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -8282,6 +8491,7 @@ ITEM @nave1905
     passage: Rom 12:14
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -8289,6 +8499,7 @@ ITEM @nave1905
     passage: Rom 12:20
     entry: ENEMY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -8577,6 +8788,7 @@ ITEM @nave1905
     passage: Psa 74:4
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -8584,6 +8796,7 @@ ITEM @nave1905
     passage: Isa 5:26
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -8591,6 +8804,7 @@ ITEM @nave1905
     passage: Isa 11:10
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -8598,6 +8812,7 @@ ITEM @nave1905
     passage: Isa 11:12
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -8605,6 +8820,7 @@ ITEM @nave1905
     passage: Isa 18:3
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -8612,6 +8828,7 @@ ITEM @nave1905
     passage: Isa 30:17
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -8619,6 +8836,7 @@ ITEM @nave1905
     passage: Isa 31:9
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -8626,12 +8844,14 @@ ITEM @nave1905
     passage: Zec 9:16
     entry: ENSIGN
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
 ITEM @nave1905
     entry: ENTHUSIASM
     heading: INSTANCES OF
+    facet: instances_of
     position: 1
 END ITEM
 
@@ -8639,6 +8859,7 @@ ITEM @nave1905
     passage: Jdg 6
     entry: ENTHUSIASM
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Gideon
     position: 2
 END ITEM
@@ -8647,6 +8868,7 @@ ITEM @nave1905
     passage: Jdg 7
     entry: ENTHUSIASM
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Gideon
     position: 3
 END ITEM
@@ -8655,6 +8877,7 @@ ITEM @nave1905
     passage: 2Ki 9:1-14
     entry: ENTHUSIASM
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Jehu
     position: 4
 END ITEM
@@ -8663,6 +8886,7 @@ ITEM @nave1905
     passage: 2Ki 10:1-28
     entry: ENTHUSIASM
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Jehu
     position: 5
 END ITEM
@@ -8671,6 +8895,7 @@ ITEM @nave1905
     passage: Job 5:2
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -8678,6 +8903,7 @@ ITEM @nave1905
     passage: Job 5:3
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -8685,6 +8911,7 @@ ITEM @nave1905
     passage: Psa 37:1
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -8692,6 +8919,7 @@ ITEM @nave1905
     passage: Psa 37:7
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -8699,6 +8927,7 @@ ITEM @nave1905
     passage: Psa 49:16
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -8706,6 +8935,7 @@ ITEM @nave1905
     passage: Psa 73:3
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -8713,6 +8943,7 @@ ITEM @nave1905
     passage: Psa 73:17-20
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -8720,6 +8951,7 @@ ITEM @nave1905
     passage: Psa 112:10
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -8727,6 +8959,7 @@ ITEM @nave1905
     passage: Pro 3:31
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -8734,6 +8967,7 @@ ITEM @nave1905
     passage: Pro 14:30
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -8741,6 +8975,7 @@ ITEM @nave1905
     passage: Pro 23:17
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -8748,6 +8983,7 @@ ITEM @nave1905
     passage: Pro 24:1
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -8755,6 +8991,7 @@ ITEM @nave1905
     passage: Pro 24:19
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 13
 END ITEM
 
@@ -8762,6 +8999,7 @@ ITEM @nave1905
     passage: Pro 27:4
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 14
 END ITEM
 
@@ -8769,6 +9007,7 @@ ITEM @nave1905
     passage: Ecc 4:4
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 15
 END ITEM
 
@@ -8776,6 +9015,7 @@ ITEM @nave1905
     passage: Sng 8:6
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 16
 END ITEM
 
@@ -8783,6 +9023,7 @@ ITEM @nave1905
     passage: Isa 26:11
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 17
 END ITEM
 
@@ -8790,6 +9031,7 @@ ITEM @nave1905
     passage: Ezk 35:11
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 18
 END ITEM
 
@@ -8797,6 +9039,7 @@ ITEM @nave1905
     passage: Rom 1:29
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 19
 END ITEM
 
@@ -8804,6 +9047,7 @@ ITEM @nave1905
     passage: Rom 13:13
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 20
 END ITEM
 
@@ -8811,6 +9055,7 @@ ITEM @nave1905
     passage: 1Co 3:3
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 21
 END ITEM
 
@@ -8818,6 +9063,7 @@ ITEM @nave1905
     passage: 1Co 13:4
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 22
 END ITEM
 
@@ -8825,6 +9071,7 @@ ITEM @nave1905
     passage: 2Co 12:20
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 23
 END ITEM
 
@@ -8832,6 +9079,7 @@ ITEM @nave1905
     passage: Gal 5:19-21
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 24
 END ITEM
 
@@ -8839,6 +9087,7 @@ ITEM @nave1905
     passage: Gal 5:26
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 25
 END ITEM
 
@@ -8846,6 +9095,7 @@ ITEM @nave1905
     passage: 1Ti 6:4
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 26
 END ITEM
 
@@ -8853,6 +9103,7 @@ ITEM @nave1905
     passage: 1Ti 6:5
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 27
 END ITEM
 
@@ -8860,6 +9111,7 @@ ITEM @nave1905
     passage: Tit 3:3
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 28
 END ITEM
 
@@ -8867,6 +9119,7 @@ ITEM @nave1905
     passage: Jas 3:14
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 29
 END ITEM
 
@@ -8874,6 +9127,7 @@ ITEM @nave1905
     passage: Jas 3:16
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 30
 END ITEM
 
@@ -8881,6 +9135,7 @@ ITEM @nave1905
     passage: Jas 4:5
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 31
 END ITEM
 
@@ -8888,6 +9143,7 @@ ITEM @nave1905
     passage: Jas 5:9
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 32
 END ITEM
 
@@ -8895,12 +9151,14 @@ ITEM @nave1905
     passage: 1Pe 2:1
     entry: ENVY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 33
 END ITEM
 
 ITEM @nave1905
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     position: 34
 END ITEM
 
@@ -8908,6 +9166,7 @@ ITEM @nave1905
     passage: Gen 4:4-8
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Cain, of Abel
     position: 35
 END ITEM
@@ -8916,6 +9175,7 @@ ITEM @nave1905
     passage: Gen 16:5
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Sarah, of Hagar
     position: 36
 END ITEM
@@ -8924,6 +9184,7 @@ ITEM @nave1905
     passage: Gen 16:6
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Sarah, of Hagar
     position: 37
 END ITEM
@@ -8932,6 +9193,7 @@ ITEM @nave1905
     passage: Gen 21:9
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Sarah, of Hagar
     position: 38
 END ITEM
@@ -8940,6 +9202,7 @@ ITEM @nave1905
     passage: Gen 21:10
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Sarah, of Hagar
     position: 39
 END ITEM
@@ -8948,6 +9211,7 @@ ITEM @nave1905
     passage: Gen 26:14
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Philistines, of Isaac
     position: 40
 END ITEM
@@ -8956,6 +9220,7 @@ ITEM @nave1905
     passage: Gen 30:1
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Rachel, of Leah
     position: 41
 END ITEM
@@ -8964,6 +9229,7 @@ ITEM @nave1905
     passage: Gen 30:15
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Leah, of Rachel
     position: 42
 END ITEM
@@ -8972,6 +9238,7 @@ ITEM @nave1905
     passage: Gen 31:1
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Laban's sons, of Jacob
     position: 43
 END ITEM
@@ -8980,6 +9247,7 @@ ITEM @nave1905
     passage: Gen 37:4-11
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joseph's brethren, of Joseph
     position: 44
 END ITEM
@@ -8988,6 +9256,7 @@ ITEM @nave1905
     passage: Gen 37:19
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joseph's brethren, of Joseph
     position: 45
 END ITEM
@@ -8996,6 +9265,7 @@ ITEM @nave1905
     passage: Gen 37:20
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joseph's brethren, of Joseph
     position: 46
 END ITEM
@@ -9004,6 +9274,7 @@ ITEM @nave1905
     passage: Act 7:9
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joseph's brethren, of Joseph
     position: 47
 END ITEM
@@ -9012,6 +9283,7 @@ ITEM @nave1905
     passage: Num 11:28-30
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joshua, of Eldad and Medad
     position: 48
 END ITEM
@@ -9020,6 +9292,7 @@ ITEM @nave1905
     passage: Num 12:1-10
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Miriam and Aaron, of Moses
     position: 49
 END ITEM
@@ -9028,6 +9301,7 @@ ITEM @nave1905
     passage: Num 16:3
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Korah, Dathan, and Abiram, of Moses
     position: 50
 END ITEM
@@ -9036,6 +9310,7 @@ ITEM @nave1905
     passage: Psa 106:16-18
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Korah, Dathan, and Abiram, of Moses
     position: 51
 END ITEM
@@ -9044,6 +9319,7 @@ ITEM @nave1905
     passage: 1Sa 18:8
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul, of David
     position: 52
 END ITEM
@@ -9052,6 +9328,7 @@ ITEM @nave1905
     passage: 1Sa 18:9
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul, of David
     position: 53
 END ITEM
@@ -9060,6 +9337,7 @@ ITEM @nave1905
     passage: 1Sa 18:29
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul, of David
     position: 54
 END ITEM
@@ -9068,6 +9346,7 @@ ITEM @nave1905
     passage: 1Sa 20:31
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul, of David
     position: 55
 END ITEM
@@ -9076,6 +9355,7 @@ ITEM @nave1905
     passage: Est 5:13
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Haman, of Mordecai
     position: 56
 END ITEM
@@ -9084,6 +9364,7 @@ ITEM @nave1905
     passage: Dan 6:4
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: The princes of Babylon, of Daniel
     position: 57
 END ITEM
@@ -9092,6 +9373,7 @@ ITEM @nave1905
     passage: Mat 27:18
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Priests, of Jesus
     position: 58
 END ITEM
@@ -9100,6 +9382,7 @@ ITEM @nave1905
     passage: Mrk 15:10
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Priests, of Jesus
     position: 59
 END ITEM
@@ -9108,6 +9391,7 @@ ITEM @nave1905
     passage: Jhn 11:47
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Priests, of Jesus
     position: 60
 END ITEM
@@ -9116,6 +9400,7 @@ ITEM @nave1905
     passage: Act 13:45
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Jews, of Paul and Barnabas
     position: 61
 END ITEM
@@ -9124,6 +9409,7 @@ ITEM @nave1905
     passage: Act 17:5
     entry: ENVY
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Jews, of Paul and Barnabas
     position: 62
 END ITEM
@@ -9284,6 +9570,7 @@ ITEM @nave1905
     passage: Eph 1
     entry: EPHESIANS
     heading: See
+    facet: see
     position: 2
 END ITEM
 
@@ -10476,6 +10763,7 @@ ITEM @nave1905
     passage: Mrk 9:17-22
     entry: EPILEPSY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -10821,6 +11109,7 @@ ITEM @nave1905
     passage: Gen 36
     entry: ESAU
     heading: Descendants of
+    facet: descendants_of
     position: 24
 END ITEM
 
@@ -10891,6 +11180,7 @@ ITEM @nave1905
     passage: Oba 1:18
     entry: ESAU
     heading: Prophecies concerning
+    facet: prophecies_concerning
     position: 34
 END ITEM
 
@@ -11066,6 +11356,7 @@ ITEM @nave1905
     passage: 1Ch 8:39
     entry: ESHEK
     heading: A Benjamite
+    facet: a_benjamite
     position: 1
 END ITEM
 
@@ -11188,6 +11479,7 @@ ITEM @nave1905
     passage: Luk 3:25
     entry: ESLI
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 1
 END ITEM
 
@@ -11195,6 +11487,7 @@ ITEM @nave1905
     passage: Mat 1:3
     entry: ESROM
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 1
 END ITEM
 
@@ -11202,6 +11495,7 @@ ITEM @nave1905
     passage: Luk 3:33
     entry: ESROM
     heading: An ancestor of Jesus
+    facet: an_ancestor_of_jesus
     position: 2
 END ITEM
 
@@ -11348,6 +11642,7 @@ ITEM @nave1905
     passage: Psa 30:12
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 4
 END ITEM
 
@@ -11355,6 +11650,7 @@ ITEM @nave1905
     passage: Psa 41:13
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 5
 END ITEM
 
@@ -11362,6 +11658,7 @@ ITEM @nave1905
     passage: Psa 72:17
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 6
 END ITEM
 
@@ -11369,6 +11666,7 @@ ITEM @nave1905
     passage: Psa 90:2
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 7
 END ITEM
 
@@ -11376,6 +11674,7 @@ ITEM @nave1905
     passage: Psa 110:4
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 8
 END ITEM
 
@@ -11383,6 +11682,7 @@ ITEM @nave1905
     passage: Psa 119:142
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 9
 END ITEM
 
@@ -11390,6 +11690,7 @@ ITEM @nave1905
     passage: Mat 6:13
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 10
 END ITEM
 
@@ -11397,6 +11698,7 @@ ITEM @nave1905
     passage: Mat 18:8
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 11
 END ITEM
 
@@ -11404,6 +11706,7 @@ ITEM @nave1905
     passage: 2Co 9:9
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 12
 END ITEM
 
@@ -11411,6 +11714,7 @@ ITEM @nave1905
     passage: Jud 1:6
     entry: ETERNITY
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 13
 END ITEM
 
@@ -11832,6 +12136,7 @@ ITEM @nave1905
     passage: Mat 26:17-30
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -11839,6 +12144,7 @@ ITEM @nave1905
     passage: Mrk 14:22-24
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -11846,6 +12152,7 @@ ITEM @nave1905
     passage: Luk 13:26
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -11853,6 +12160,7 @@ ITEM @nave1905
     passage: Luk 22:19
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -11860,6 +12168,7 @@ ITEM @nave1905
     passage: Luk 22:20
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -11867,6 +12176,7 @@ ITEM @nave1905
     passage: Jhn 13:1-4
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -11874,6 +12184,7 @@ ITEM @nave1905
     passage: Act 2:42
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -11881,6 +12192,7 @@ ITEM @nave1905
     passage: Act 2:46
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -11888,6 +12200,7 @@ ITEM @nave1905
     passage: Act 2:47
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -11895,6 +12208,7 @@ ITEM @nave1905
     passage: Act 20:7
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -11902,6 +12216,7 @@ ITEM @nave1905
     passage: 1Co 10:16
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -11909,6 +12224,7 @@ ITEM @nave1905
     passage: 1Co 10:17
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -11916,6 +12232,7 @@ ITEM @nave1905
     passage: 1Co 10:21
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 13
 END ITEM
 
@@ -11923,6 +12240,7 @@ ITEM @nave1905
     passage: 1Co 10:22
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 14
 END ITEM
 
@@ -11930,6 +12248,7 @@ ITEM @nave1905
     passage: 1Co 11:20-34
     entry: EUCHARIST_THE_LORD_S_SUPPER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 15
 END ITEM
 
@@ -11944,6 +12263,7 @@ ITEM @nave1905
     passage: Act 16:1
     entry: EUNICE
     heading: See
+    facet: see
     position: 2
 END ITEM
 
@@ -11951,6 +12271,7 @@ ITEM @nave1905
     passage: Mat 19:12
     entry: EUNUCH
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -12111,6 +12432,7 @@ END ITEM
 ITEM @nave1905
     entry: EUPHRATES
     heading: SYMBOLICAL
+    facet: symbolical
     position: 15
 END ITEM
 
@@ -12118,6 +12440,7 @@ ITEM @nave1905
     passage: Isa 8:6-8
     entry: EUPHRATES
     heading: SYMBOLICAL
+    facet: symbolical
     subheading: The inundations of, of the extension of the empire of Assyria
     position: 16
 END ITEM
@@ -12126,6 +12449,7 @@ ITEM @nave1905
     passage: Rev 9:14
     entry: EUPHRATES
     heading: SYMBOLICAL
+    facet: symbolical
     subheading: In the symbolisms of the Apocalypse
     position: 17
 END ITEM
@@ -12134,6 +12458,7 @@ ITEM @nave1905
     passage: Rev 16:12
     entry: EUPHRATES
     heading: SYMBOLICAL
+    facet: symbolical
     subheading: In the symbolisms of the Apocalypse
     position: 18
 END ITEM
@@ -12156,6 +12481,7 @@ ITEM @nave1905
     passage: Psa 135:7
     entry: EVAPORATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -12163,6 +12489,7 @@ ITEM @nave1905
     passage: Jer 10:13
     entry: EVAPORATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -12170,6 +12497,7 @@ ITEM @nave1905
     passage: Jer 51:16
     entry: EVAPORATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -12177,6 +12505,7 @@ ITEM @nave1905
     passage: Amo 5:8
     entry: EVAPORATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -12184,6 +12513,7 @@ ITEM @nave1905
     passage: Amo 9:6
     entry: EVAPORATION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -12191,6 +12521,7 @@ ITEM @nave1905
     passage: Gen 1:26-28
     entry: EVE
     heading: Creation of
+    facet: creation_of
     position: 1
 END ITEM
 
@@ -12198,6 +12529,7 @@ ITEM @nave1905
     passage: Gen 2:21-24
     entry: EVE
     heading: Creation of
+    facet: creation_of
     position: 2
 END ITEM
 
@@ -12205,6 +12537,7 @@ ITEM @nave1905
     passage: 1Ti 2:13
     entry: EVE
     heading: Creation of
+    facet: creation_of
     position: 3
 END ITEM
 
@@ -12275,6 +12608,7 @@ ITEM @nave1905
     passage: Gen 4:1
     entry: EVE
     heading: Children of
+    facet: children_of
     position: 13
 END ITEM
 
@@ -12282,6 +12616,7 @@ ITEM @nave1905
     passage: Gen 4:2
     entry: EVE
     heading: Children of
+    facet: children_of
     position: 14
 END ITEM
 
@@ -12289,6 +12624,7 @@ ITEM @nave1905
     passage: Gen 4:25
     entry: EVE
     heading: Children of
+    facet: children_of
     position: 15
 END ITEM
 
@@ -12296,6 +12632,7 @@ ITEM @nave1905
     passage: Gen 5:3
     entry: EVE
     heading: Children of
+    facet: children_of
     position: 16
 END ITEM
 
@@ -12303,6 +12640,7 @@ ITEM @nave1905
     passage: Gen 5:4
     entry: EVE
     heading: Children of
+    facet: children_of
     position: 17
 END ITEM
 
@@ -12338,6 +12676,7 @@ ITEM @nave1905
     passage: Exo 20:16
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 1
 END ITEM
 
@@ -12345,6 +12684,7 @@ ITEM @nave1905
     passage: Exo 23:1
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 2
 END ITEM
 
@@ -12352,6 +12692,7 @@ ITEM @nave1905
     passage: Exo 23:7
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 3
 END ITEM
 
@@ -12359,6 +12700,7 @@ ITEM @nave1905
     passage: Lev 5:1
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 4
 END ITEM
 
@@ -12366,6 +12708,7 @@ ITEM @nave1905
     passage: Lev 24:14
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 5
 END ITEM
 
@@ -12373,6 +12716,7 @@ ITEM @nave1905
     passage: Num 35:30
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 6
 END ITEM
 
@@ -12380,6 +12724,7 @@ ITEM @nave1905
     passage: Deu 17:6
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 7
 END ITEM
 
@@ -12387,6 +12732,7 @@ ITEM @nave1905
     passage: Deu 17:7
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 8
 END ITEM
 
@@ -12394,6 +12740,7 @@ ITEM @nave1905
     passage: Deu 19:15-21
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 9
 END ITEM
 
@@ -12401,6 +12748,7 @@ ITEM @nave1905
     passage: Pro 24:28
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 10
 END ITEM
 
@@ -12408,6 +12756,7 @@ ITEM @nave1905
     passage: Mat 18:16
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 11
 END ITEM
 
@@ -12415,6 +12764,7 @@ ITEM @nave1905
     passage: Mat 19:18
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 12
 END ITEM
 
@@ -12422,6 +12772,7 @@ ITEM @nave1905
     passage: Heb 10:28
     entry: EVIDENCE
     heading: LAWS CONCERNING
+    facet: laws_concerning
     position: 13
 END ITEM
 
@@ -12477,6 +12828,7 @@ END ITEM
 ITEM @nave1905
     entry: EVIL
     heading: INSTANCES OF
+    facet: instances_of
     position: 7
 END ITEM
 
@@ -12484,6 +12836,7 @@ ITEM @nave1905
     passage: 1Co 8:13
     entry: EVIL
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Paul, in refusing to eat what had been offered to idols
     position: 8
 END ITEM
@@ -12492,6 +12845,7 @@ ITEM @nave1905
     passage: 1Co 9:7-23
     entry: EVIL
     heading: INSTANCES OF
+    facet: instances_of
     subheading: In supporting himself
     position: 9
 END ITEM
@@ -12500,6 +12854,7 @@ ITEM @nave1905
     passage: Psa 7:4
     entry: EVIL_FOR_GOOD
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -12507,6 +12862,7 @@ ITEM @nave1905
     passage: Psa 7:5
     entry: EVIL_FOR_GOOD
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -12514,6 +12870,7 @@ ITEM @nave1905
     passage: Psa 35:12
     entry: EVIL_FOR_GOOD
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -12521,6 +12878,7 @@ ITEM @nave1905
     passage: Psa 109:5
     entry: EVIL_FOR_GOOD
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -12528,12 +12886,14 @@ ITEM @nave1905
     passage: Pro 17:13
     entry: EVIL_FOR_GOOD
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
 ITEM @nave1905
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     position: 6
 END ITEM
 
@@ -12541,6 +12901,7 @@ ITEM @nave1905
     passage: Gen 44:4
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Joseph accuses his brothers of rendering
     position: 7
 END ITEM
@@ -12549,6 +12910,7 @@ ITEM @nave1905
     passage: Exo 5:21
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 8
 END ITEM
@@ -12557,6 +12919,7 @@ ITEM @nave1905
     passage: Exo 14:11
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 9
 END ITEM
@@ -12565,6 +12928,7 @@ ITEM @nave1905
     passage: Exo 15:24
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 10
 END ITEM
@@ -12573,6 +12937,7 @@ ITEM @nave1905
     passage: Exo 16:2
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 11
 END ITEM
@@ -12581,6 +12946,7 @@ ITEM @nave1905
     passage: Exo 16:3
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 12
 END ITEM
@@ -12589,6 +12955,7 @@ ITEM @nave1905
     passage: Exo 17:3
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 13
 END ITEM
@@ -12597,6 +12964,7 @@ ITEM @nave1905
     passage: Exo 17:4
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Israelites, to Moses
     position: 14
 END ITEM
@@ -12605,6 +12973,7 @@ ITEM @nave1905
     passage: 1Sa 25:21
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Nabal returns, to David
     position: 15
 END ITEM
@@ -12613,6 +12982,7 @@ ITEM @nave1905
     passage: 1Sa 19:1
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul returns, to David
     position: 16
 END ITEM
@@ -12621,6 +12991,7 @@ ITEM @nave1905
     passage: 1Sa 19:4
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul returns, to David
     position: 17
 END ITEM
@@ -12629,6 +13000,7 @@ ITEM @nave1905
     passage: 1Sa 19:5
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul returns, to David
     position: 18
 END ITEM
@@ -12637,6 +13009,7 @@ ITEM @nave1905
     passage: 1Sa 19:10
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Saul returns, to David
     position: 19
 END ITEM
@@ -12645,6 +13018,7 @@ ITEM @nave1905
     passage: 2Sa 11
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: David, to Uriah
     position: 20
 END ITEM
@@ -12653,6 +13027,7 @@ ITEM @nave1905
     passage: 1Ki 2:4
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: To Joab
     position: 21
 END ITEM
@@ -12661,6 +13036,7 @@ ITEM @nave1905
     passage: 1Ki 2:5
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: To Joab
     position: 22
 END ITEM
@@ -12669,6 +13045,7 @@ ITEM @nave1905
     passage: 1Ki 2:6
     entry: EVIL_FOR_GOOD
     heading: INSTANCES OF
+    facet: instances_of
     subheading: To Joab
     position: 23
 END ITEM
@@ -12696,6 +13073,7 @@ END ITEM
 ITEM @nave1905
     entry: EXALTATION
     heading: OF CHRIST
+    facet: of_christ
     position: 1
 END ITEM
 
@@ -12849,6 +13227,7 @@ ITEM @nave1905
     passage: Neh 5:8-19
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 21
 END ITEM
 
@@ -12856,6 +13235,7 @@ ITEM @nave1905
     passage: Psa 101:2
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 22
 END ITEM
 
@@ -12863,6 +13243,7 @@ ITEM @nave1905
     passage: 1Th 1:6-8
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 23
 END ITEM
 
@@ -12870,6 +13251,7 @@ ITEM @nave1905
     passage: 1Ti 4:12
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 24
 END ITEM
 
@@ -12877,6 +13259,7 @@ ITEM @nave1905
     passage: Tit 2:7
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 25
 END ITEM
 
@@ -12884,6 +13267,7 @@ ITEM @nave1905
     passage: Tit 2:8
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 26
 END ITEM
 
@@ -12891,6 +13275,7 @@ ITEM @nave1905
     passage: Heb 13:7
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 27
 END ITEM
 
@@ -12898,6 +13283,7 @@ ITEM @nave1905
     passage: Jas 5:10
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 28
 END ITEM
 
@@ -12905,6 +13291,7 @@ ITEM @nave1905
     passage: Jas 5:11
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 29
 END ITEM
 
@@ -12912,6 +13299,7 @@ ITEM @nave1905
     passage: 1Pe 2:11-25
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 30
 END ITEM
 
@@ -12919,6 +13307,7 @@ ITEM @nave1905
     passage: 1Pe 3:5
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 31
 END ITEM
 
@@ -12926,6 +13315,7 @@ ITEM @nave1905
     passage: 1Pe 3:6
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 32
 END ITEM
 
@@ -12933,6 +13323,7 @@ ITEM @nave1905
     passage: 1Pe 5:3
     entry: EXAMPLE
     heading: GOOD
+    facet: good
     position: 33
 END ITEM
 
@@ -13192,6 +13583,7 @@ ITEM @nave1905
     passage: Gen 3:12
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13199,6 +13591,7 @@ ITEM @nave1905
     passage: Gen 3:13
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13206,6 +13599,7 @@ ITEM @nave1905
     passage: Exo 4:1
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13213,6 +13607,7 @@ ITEM @nave1905
     passage: Exo 4:10-14
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -13220,6 +13615,7 @@ ITEM @nave1905
     passage: Exo 32:22-24
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -13227,6 +13623,7 @@ ITEM @nave1905
     passage: Deu 30:11-14
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -13234,6 +13631,7 @@ ITEM @nave1905
     passage: Jdg 6:12-17
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -13241,6 +13639,7 @@ ITEM @nave1905
     passage: 1Ki 19:19-21
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -13248,6 +13647,7 @@ ITEM @nave1905
     passage: 2Ki 5:10-14
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -13255,6 +13655,7 @@ ITEM @nave1905
     passage: Jer 1:1
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -13262,6 +13663,7 @@ ITEM @nave1905
     passage: Jer 1:4-10
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -13269,6 +13671,7 @@ ITEM @nave1905
     passage: Mat 8:21
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -13276,6 +13679,7 @@ ITEM @nave1905
     passage: Luk 9:59-62
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 13
 END ITEM
 
@@ -13283,6 +13687,7 @@ ITEM @nave1905
     passage: Luk 14:18-20
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 14
 END ITEM
 
@@ -13290,6 +13695,7 @@ ITEM @nave1905
     passage: Act 24:25
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 15
 END ITEM
 
@@ -13297,6 +13703,7 @@ ITEM @nave1905
     passage: Rom 1:20
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 16
 END ITEM
 
@@ -13304,6 +13711,7 @@ ITEM @nave1905
     passage: Rom 2:1
     entry: EXCUSES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 17
 END ITEM
 
@@ -13311,6 +13719,7 @@ ITEM @nave1905
     passage: Gen 37:36
     entry: EXECUTIONER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13318,6 +13727,7 @@ ITEM @nave1905
     passage: Pro 16:14
     entry: EXECUTIONER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13325,6 +13735,7 @@ ITEM @nave1905
     passage: Jer 39:9
     entry: EXECUTIONER
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13393,6 +13804,7 @@ ITEM @nave1905
     passage: Rom 14:14-22
     entry: EXPEDIENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13400,6 +13812,7 @@ ITEM @nave1905
     passage: 1Co 6:12
     entry: EXPEDIENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13407,6 +13820,7 @@ ITEM @nave1905
     passage: 1Co 8:8-13
     entry: EXPEDIENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13414,6 +13828,7 @@ ITEM @nave1905
     passage: 1Co 9:19-23
     entry: EXPEDIENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -13421,6 +13836,7 @@ ITEM @nave1905
     passage: 1Co 10:23-33
     entry: EXPEDIENCY
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -13619,6 +14035,7 @@ ITEM @nave1905
     passage: Psa 109:11
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13626,6 +14043,7 @@ ITEM @nave1905
     passage: Isa 16:4
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13633,6 +14051,7 @@ ITEM @nave1905
     passage: Ezk 22:12
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13640,6 +14059,7 @@ ITEM @nave1905
     passage: Mic 3:2
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -13647,6 +14067,7 @@ ITEM @nave1905
     passage: Mic 3:3
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -13654,6 +14075,7 @@ ITEM @nave1905
     passage: Mat 23:25
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -13661,6 +14083,7 @@ ITEM @nave1905
     passage: Luk 18:11
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -13668,6 +14091,7 @@ ITEM @nave1905
     passage: 1Co 5:10
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -13675,6 +14099,7 @@ ITEM @nave1905
     passage: 1Co 5:11
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -13682,12 +14107,14 @@ ITEM @nave1905
     passage: 1Co 6:10
     entry: EXTORTION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
 ITEM @nave1905
     entry: EXTORTION
     heading: INSTANCES OF
+    facet: instances_of
     position: 11
 END ITEM
 
@@ -13695,6 +14122,7 @@ ITEM @nave1905
     passage: Gen 25:31
     entry: EXTORTION
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Jacob in demanding Esau's birthright for a mess of pottage
     position: 12
 END ITEM
@@ -13703,6 +14131,7 @@ ITEM @nave1905
     passage: Gen 47:13-26
     entry: EXTORTION
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Pharaoh in exacting of the Egyptians lands and persons, for corn (grain)
     position: 13
 END ITEM
@@ -13711,6 +14140,7 @@ ITEM @nave1905
     passage: 1Ki 18:7
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13718,6 +14148,7 @@ ITEM @nave1905
     passage: 1Ki 18:10
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13725,6 +14156,7 @@ ITEM @nave1905
     passage: Jer 26:21-23
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13732,6 +14164,7 @@ ITEM @nave1905
     passage: Act 9:2
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -13739,6 +14172,7 @@ ITEM @nave1905
     passage: Act 9:14
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -13746,6 +14180,7 @@ ITEM @nave1905
     passage: Act 22:5
     entry: EXTRADITION
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -13753,6 +14188,7 @@ ITEM @nave1905
     passage: Pro 21:17
     entry: EXTRAVAGANCE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -13760,6 +14196,7 @@ ITEM @nave1905
     passage: Pro 21:20
     entry: EXTRAVAGANCE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -13767,6 +14204,7 @@ ITEM @nave1905
     passage: Luk 16:19
     entry: EXTRAVAGANCE
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -13843,6 +14281,7 @@ END ITEM
 ITEM @nave1905
     entry: EYE
     heading: FIGURATIVE
+    facet: figurative
     position: 11
 END ITEM
 
@@ -13850,6 +14289,7 @@ ITEM @nave1905
     passage: Pro 27:20
     entry: EYE
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of evil desire, never satisfied
     position: 12
 END ITEM
@@ -13858,6 +14298,7 @@ ITEM @nave1905
     passage: Ecc 1:8
     entry: EYE
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of evil desire, never satisfied
     position: 13
 END ITEM
@@ -13866,6 +14307,7 @@ ITEM @nave1905
     passage: 1Jn 2:16
     entry: EYE
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of evil desire, never satisfied
     position: 14
 END ITEM
@@ -13874,6 +14316,7 @@ ITEM @nave1905
     passage: Mat 5:29
     entry: EYE
     heading: FIGURATIVE
+    facet: figurative
     subheading: The offending
     position: 15
 END ITEM

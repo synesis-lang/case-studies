@@ -535,3 +535,9 @@ h1{font-size:clamp(32px,2.9vw,44px)}
 .colecao [aria-current] { color: var(--colecao-ativo); font-weight: 600; }
 @media (max-width: 640px) { .colecao { flex-wrap: wrap; white-space: normal; gap: .2rem 1.1rem; } }
 :root { --colecao-fundo:#33121a; --colecao-tinta:#d3b3ae; --colecao-ativo:#e8d9b5; --colecao-margem:calc((100% - min(93%,1480px)) / 2); }
+
+/* the same heading in many subjects */
+.facetlink { margin-left: .5rem; font-size: .78rem; color: var(--muted, #5a6470); text-decoration: none; border: 1px solid currentColor; border-radius: 999px; padding: 0 .45em; white-space: nowrap; }
+.facetlink:hover { color: inherit; text-decoration: underline; }
+table.facets { border-collapse: collapse; min-width: min(100%, 34rem); } table.facets th, table.facets td { text-align: left; padding: .3rem .8rem .3rem 0; border-bottom: 1px solid rgba(0,0,0,.12); font-weight: 400; } table.facets th a { font-weight: 600; } table.facets .n { text-align: right; font-variant-numeric: tabular-nums; }
+.facetlist { columns: 2 18rem; column-gap: 2.4rem; padding-left: 1.2rem; } .facetlist li { break-inside: avoid; margin: .12rem 0; } .facetlist .n { color: var(--muted, #5a6470); font-size: .85em; margin-left: .4rem; }

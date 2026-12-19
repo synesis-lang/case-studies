@@ -114,6 +114,7 @@ ITEM @nave1905
     entry: VAIL
     sense: 3. Of the temple
     heading: FIGURATIVE
+    facet: figurative
     position: 16
 END ITEM
 
@@ -121,6 +122,7 @@ ITEM @nave1905
     passage: Est 9:9
     entry: VAJEZATHA
     heading: Son of Haman
+    facet: son_of_haman
     position: 1
 END ITEM
 
@@ -926,6 +928,7 @@ END ITEM
 ITEM @nave1905
     entry: VENGEANCE
     heading: INSTANCE OF
+    facet: instance_of
     position: 3
 END ITEM
 
@@ -933,6 +936,7 @@ ITEM @nave1905
     passage: Gen 34:20-31
     entry: VENGEANCE
     heading: INSTANCE OF
+    facet: instance_of
     subheading: Sons of Jacob on Hamor and Shechem
     position: 4
 END ITEM
@@ -941,6 +945,7 @@ ITEM @nave1905
     passage: Isa 29:4
     entry: VENTRILOQUISM
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -1003,6 +1008,7 @@ END ITEM
 ITEM @nave1905
     entry: VESTMENTS
     heading: Of priests
+    facet: of_priests
     position: 1
 END ITEM
 
@@ -1150,6 +1156,7 @@ END ITEM
 ITEM @nave1905
     entry: VIGILANCE
     heading: INSTANCE OF
+    facet: instance_of
     position: 1
 END ITEM
 
@@ -1157,6 +1164,7 @@ ITEM @nave1905
     passage: Jos 2:1-3
     entry: VIGILANCE
     heading: INSTANCE OF
+    facet: instance_of
     subheading: King of Jericho
     position: 2
 END ITEM
@@ -1200,6 +1208,7 @@ ITEM @nave1905
     passage: Psa 80:8-14
     entry: VINE
     heading: Parables of
+    facet: parables_of
     position: 6
 END ITEM
 
@@ -1207,6 +1216,7 @@ ITEM @nave1905
     passage: Ezk 17:6-10
     entry: VINE
     heading: Parables of
+    facet: parables_of
     position: 7
 END ITEM
 
@@ -1214,6 +1224,7 @@ ITEM @nave1905
     passage: Ezk 19:10-14
     entry: VINE
     heading: Parables of
+    facet: parables_of
     position: 8
 END ITEM
 
@@ -1221,6 +1232,7 @@ ITEM @nave1905
     passage: Jhn 15:1-5
     entry: VINE
     heading: SYMBOLICAL
+    facet: symbolical
     position: 9
 END ITEM
 
@@ -1402,6 +1414,7 @@ ITEM @nave1905
     passage: Isa 5:1-7
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 16
 END ITEM
 
@@ -1409,6 +1422,7 @@ ITEM @nave1905
     passage: Isa 27:2
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 17
 END ITEM
 
@@ -1416,6 +1430,7 @@ ITEM @nave1905
     passage: Isa 27:3
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 18
 END ITEM
 
@@ -1423,6 +1438,7 @@ ITEM @nave1905
     passage: Jer 12:10
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 19
 END ITEM
 
@@ -1430,6 +1446,7 @@ ITEM @nave1905
     passage: Mat 20:1-16
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 20
 END ITEM
 
@@ -1437,6 +1454,7 @@ ITEM @nave1905
     passage: Mat 21:28-31
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 21
 END ITEM
 
@@ -1444,6 +1462,7 @@ ITEM @nave1905
     passage: Mat 21:33-41
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 22
 END ITEM
 
@@ -1451,6 +1470,7 @@ ITEM @nave1905
     passage: Luk 13:6-9
     entry: VINEYARD
     heading: Parables of
+    facet: parables_of
     position: 23
 END ITEM
 
@@ -1493,6 +1513,7 @@ ITEM @nave1905
     passage: Mat 3:7
     entry: VIPER
     heading: FIGURATIVE
+    facet: figurative
     position: 5
 END ITEM
 
@@ -1500,6 +1521,7 @@ ITEM @nave1905
     passage: Mat 23:33
     entry: VIPER
     heading: FIGURATIVE
+    facet: figurative
     position: 6
 END ITEM
 
@@ -1507,6 +1529,7 @@ ITEM @nave1905
     passage: Luk 3:7
     entry: VIPER
     heading: FIGURATIVE
+    facet: figurative
     position: 7
 END ITEM
 
@@ -1632,6 +1655,7 @@ END ITEM
 ITEM @nave1905
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     position: 18
 END ITEM
 
@@ -1639,6 +1663,7 @@ ITEM @nave1905
     passage: Isa 62:5
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of the body of Christ (the ekklesia)
     position: 19
 END ITEM
@@ -1647,6 +1672,7 @@ ITEM @nave1905
     passage: Jer 14:17
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of the body of Christ (the ekklesia)
     position: 20
 END ITEM
@@ -1655,6 +1681,7 @@ ITEM @nave1905
     passage: Jer 31:4
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of the body of Christ (the ekklesia)
     position: 21
 END ITEM
@@ -1663,6 +1690,7 @@ ITEM @nave1905
     passage: Jer 31:13
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of the body of Christ (the ekklesia)
     position: 22
 END ITEM
@@ -1671,6 +1699,7 @@ ITEM @nave1905
     passage: 2Co 11:2
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of the body of Christ (the ekklesia)
     position: 23
 END ITEM
@@ -1679,6 +1708,7 @@ ITEM @nave1905
     passage: 1Co 7:25
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of personal purity
     position: 24
 END ITEM
@@ -1687,6 +1717,7 @@ ITEM @nave1905
     passage: 1Co 7:37
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of personal purity
     position: 25
 END ITEM
@@ -1695,6 +1726,7 @@ ITEM @nave1905
     passage: Rev 14:4
     entry: VIRGIN
     heading: FIGURATIVE
+    facet: figurative
     subheading: Of personal purity
     position: 26
 END ITEM
@@ -1841,6 +1873,7 @@ END ITEM
 ITEM @nave1905
     entry: VISION
     heading: Of Jacob
+    facet: of_jacob
     position: 16
 END ITEM
 
@@ -1848,6 +1881,7 @@ ITEM @nave1905
     passage: Gen 28:12
     entry: VISION
     heading: Of Jacob
+    facet: of_jacob
     subheading: Of the ladder with ascending and descending angels
     position: 17
 END ITEM
@@ -1856,6 +1890,7 @@ ITEM @nave1905
     passage: Gen 46:2
     entry: VISION
     heading: Of Jacob
+    facet: of_jacob
     subheading: At Beer-sheba
     position: 18
 END ITEM
@@ -1877,6 +1912,7 @@ END ITEM
 ITEM @nave1905
     entry: VISION
     heading: Of Moses
+    facet: of_moses
     position: 21
 END ITEM
 
@@ -1884,6 +1920,7 @@ ITEM @nave1905
     passage: Exo 3:2
     entry: VISION
     heading: Of Moses
+    facet: of_moses
     subheading: Of the burning bush
     position: 22
 END ITEM
@@ -1892,6 +1929,7 @@ ITEM @nave1905
     passage: Exo 24:9-11
     entry: VISION
     heading: Of Moses
+    facet: of_moses
     subheading: Of the glory of God
     position: 23
 END ITEM
@@ -1900,6 +1938,7 @@ ITEM @nave1905
     passage: Exo 33:18-23
     entry: VISION
     heading: Of Moses
+    facet: of_moses
     subheading: Of the glory of God
     position: 24
 END ITEM
@@ -2001,6 +2040,7 @@ END ITEM
 ITEM @nave1905
     entry: VISION
     heading: Of David
+    facet: of_david
     position: 38
 END ITEM
 
@@ -2008,6 +2048,7 @@ ITEM @nave1905
     passage: 1Ch 21:15-18
     entry: VISION
     heading: Of David
+    facet: of_david
     subheading: Of the angel of the Lord beside the threshing-floor of Ornan
     position: 39
 END ITEM
@@ -2439,6 +2480,7 @@ END ITEM
 ITEM @nave1905
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     position: 96
 END ITEM
 
@@ -2446,6 +2488,7 @@ ITEM @nave1905
     passage: Act 9:3-6
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: Of Christ, on the way to Damascus
     position: 97
 END ITEM
@@ -2454,6 +2497,7 @@ ITEM @nave1905
     passage: 1Co 9:1
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: Of Christ, on the way to Damascus
     position: 98
 END ITEM
@@ -2462,6 +2506,7 @@ ITEM @nave1905
     passage: Act 9:12
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: Of Ananias
     position: 99
 END ITEM
@@ -2470,6 +2515,7 @@ ITEM @nave1905
     passage: Act 16:9
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: Of a man of Macedonia, saying, “Come over into Macedonia, and help us,”
     position: 100
 END ITEM
@@ -2478,6 +2524,7 @@ ITEM @nave1905
     passage: Act 18:9
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: In Corinth
     position: 101
 END ITEM
@@ -2486,6 +2533,7 @@ ITEM @nave1905
     passage: Act 18:10
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: In Corinth
     position: 102
 END ITEM
@@ -2494,6 +2542,7 @@ ITEM @nave1905
     passage: Act 22:17-21
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: In a trance
     position: 103
 END ITEM
@@ -2502,6 +2551,7 @@ ITEM @nave1905
     passage: 2Co 12:1-4
     entry: VISION
     heading: Of Paul
+    facet: of_paul
     subheading: Of Paradise
     position: 104
 END ITEM
@@ -3149,6 +3199,7 @@ ITEM @nave1905
     passage: Ezk 1:24
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 1
 END ITEM
 
@@ -3156,6 +3207,7 @@ ITEM @nave1905
     passage: Ezk 1:28
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 2
 END ITEM
 
@@ -3163,6 +3215,7 @@ ITEM @nave1905
     passage: Ezk 10:5
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 3
 END ITEM
 
@@ -3170,6 +3223,7 @@ ITEM @nave1905
     passage: Jhn 5:37
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 4
 END ITEM
 
@@ -3177,6 +3231,7 @@ ITEM @nave1905
     passage: Jhn 12:28-30
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 5
 END ITEM
 
@@ -3184,6 +3239,7 @@ ITEM @nave1905
     passage: Act 7:31
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 6
 END ITEM
 
@@ -3191,6 +3247,7 @@ ITEM @nave1905
     passage: Act 9:4
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 7
 END ITEM
 
@@ -3198,6 +3255,7 @@ ITEM @nave1905
     passage: Act 9:7
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 8
 END ITEM
 
@@ -3205,6 +3263,7 @@ ITEM @nave1905
     passage: Act 26:14
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 9
 END ITEM
 
@@ -3212,6 +3271,7 @@ ITEM @nave1905
     passage: Act 26:15
     entry: VOICE
     heading: OF GOD
+    facet: of_god
     position: 10
 END ITEM
 
@@ -3219,6 +3279,7 @@ ITEM @nave1905
     passage: Deu 4:11
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 1
 END ITEM
 
@@ -3226,6 +3287,7 @@ ITEM @nave1905
     passage: Deu 5:23
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 2
 END ITEM
 
@@ -3233,6 +3295,7 @@ ITEM @nave1905
     passage: Jdg 5:5
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 3
 END ITEM
 
@@ -3240,6 +3303,7 @@ ITEM @nave1905
     passage: Psa 97:5
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 4
 END ITEM
 
@@ -3247,6 +3311,7 @@ ITEM @nave1905
     passage: Psa 104:32
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 5
 END ITEM
 
@@ -3254,6 +3319,7 @@ ITEM @nave1905
     passage: Psa 144:5
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 6
 END ITEM
 
@@ -3261,6 +3327,7 @@ ITEM @nave1905
     passage: Isa 34:9
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 7
 END ITEM
 
@@ -3268,6 +3335,7 @@ ITEM @nave1905
     passage: Isa 34:10
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 8
 END ITEM
 
@@ -3275,6 +3343,7 @@ ITEM @nave1905
     passage: Isa 64:1-3
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 9
 END ITEM
 
@@ -3282,6 +3351,7 @@ ITEM @nave1905
     passage: Jer 51:25
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 10
 END ITEM
 
@@ -3289,6 +3359,7 @@ ITEM @nave1905
     passage: Mic 1:4
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 11
 END ITEM
 
@@ -3296,6 +3367,7 @@ ITEM @nave1905
     passage: Nam 1:5
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 12
 END ITEM
 
@@ -3303,6 +3375,7 @@ ITEM @nave1905
     passage: Nam 1:6
     entry: VOLCANOES
     heading: General scriptures concerning
+    facet: general_scriptures_concerning
     position: 13
 END ITEM
 
@@ -3479,6 +3552,7 @@ ITEM @nave1905
     passage: Gen 28:20
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 24
 END ITEM
 
@@ -3486,6 +3560,7 @@ ITEM @nave1905
     passage: Gen 28:21
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 25
 END ITEM
 
@@ -3493,6 +3568,7 @@ ITEM @nave1905
     passage: Gen 31:13
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 26
 END ITEM
 
@@ -3500,6 +3576,7 @@ ITEM @nave1905
     passage: Lev 5:4-13
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 27
 END ITEM
 
@@ -3507,6 +3584,7 @@ ITEM @nave1905
     passage: Lev 22:18-25
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 28
 END ITEM
 
@@ -3514,6 +3592,7 @@ ITEM @nave1905
     passage: Num 15:2-16
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 29
 END ITEM
 
@@ -3521,6 +3600,7 @@ ITEM @nave1905
     passage: Num 30:1-16
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 30
 END ITEM
 
@@ -3528,6 +3608,7 @@ ITEM @nave1905
     passage: Deu 23:18
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 31
 END ITEM
 
@@ -3535,6 +3616,7 @@ ITEM @nave1905
     passage: Deu 23:21-23
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 32
 END ITEM
 
@@ -3542,6 +3624,7 @@ ITEM @nave1905
     passage: Job 22:27
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 33
 END ITEM
 
@@ -3549,6 +3632,7 @@ ITEM @nave1905
     passage: Psa 22:25
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 34
 END ITEM
 
@@ -3556,6 +3640,7 @@ ITEM @nave1905
     passage: Psa 50:14
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 35
 END ITEM
 
@@ -3563,6 +3648,7 @@ ITEM @nave1905
     passage: Psa 50:15
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 36
 END ITEM
 
@@ -3570,6 +3656,7 @@ ITEM @nave1905
     passage: Psa 56:12
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 37
 END ITEM
 
@@ -3577,6 +3664,7 @@ ITEM @nave1905
     passage: Psa 61:5
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 38
 END ITEM
 
@@ -3584,6 +3672,7 @@ ITEM @nave1905
     passage: Psa 61:8
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 39
 END ITEM
 
@@ -3591,6 +3680,7 @@ ITEM @nave1905
     passage: Psa 65:1
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 40
 END ITEM
 
@@ -3598,6 +3688,7 @@ ITEM @nave1905
     passage: Psa 66:13
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 41
 END ITEM
 
@@ -3605,6 +3696,7 @@ ITEM @nave1905
     passage: Psa 66:14
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 42
 END ITEM
 
@@ -3612,6 +3704,7 @@ ITEM @nave1905
     passage: Psa 76:11
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 43
 END ITEM
 
@@ -3619,6 +3712,7 @@ ITEM @nave1905
     passage: Psa 116:14-19
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 44
 END ITEM
 
@@ -3626,6 +3720,7 @@ ITEM @nave1905
     passage: Pro 20:25
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 45
 END ITEM
 
@@ -3633,6 +3728,7 @@ ITEM @nave1905
     passage: Ecc 5:4-6
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 46
 END ITEM
 
@@ -3640,6 +3736,7 @@ ITEM @nave1905
     passage: Jon 2:9
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 47
 END ITEM
 
@@ -3647,12 +3744,14 @@ ITEM @nave1905
     passage: Nam 1:15
     entry: VOWS
     heading: UNCLASSIFIED SCRIPTURES RELATING TO
+    facet: unclassified_scriptures_relating_to
     position: 48
 END ITEM
 
 ITEM @nave1905
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     position: 49
 END ITEM
 
@@ -3660,6 +3759,7 @@ ITEM @nave1905
     passage: Gen 28:20-22
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Jacob, see above
     position: 50
 END ITEM
@@ -3668,6 +3768,7 @@ ITEM @nave1905
     passage: Jdg 17:2
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of the mother of Micah, in the dedication of silver for the making of an idol
     position: 51
 END ITEM
@@ -3676,6 +3777,7 @@ ITEM @nave1905
     passage: Jdg 17:3
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of the mother of Micah, in the dedication of silver for the making of an idol
     position: 52
 END ITEM
@@ -3684,6 +3786,7 @@ ITEM @nave1905
     passage: 1Sa 1:11
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Hannah, to consecrate to the Lord the child for which she prayed
     position: 53
 END ITEM
@@ -3692,6 +3795,7 @@ ITEM @nave1905
     passage: 1Sa 1:27
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Hannah, to consecrate to the Lord the child for which she prayed
     position: 54
 END ITEM
@@ -3700,6 +3804,7 @@ ITEM @nave1905
     passage: 1Sa 1:28
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Hannah, to consecrate to the Lord the child for which she prayed
     position: 55
 END ITEM
@@ -3708,6 +3813,7 @@ ITEM @nave1905
     passage: 1Sa 1:21
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Elkanah
     position: 56
 END ITEM
@@ -3716,6 +3822,7 @@ ITEM @nave1905
     passage: 2Sa 15:7
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Absalom
     position: 57
 END ITEM
@@ -3724,6 +3831,7 @@ ITEM @nave1905
     passage: 2Sa 15:8
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Absalom
     position: 58
 END ITEM
@@ -3732,6 +3840,7 @@ ITEM @nave1905
     passage: Job 31:1
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Job, not to entertain thoughts of fornication
     position: 59
 END ITEM
@@ -3740,6 +3849,7 @@ ITEM @nave1905
     passage: Psa 132:2
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of David
     position: 60
 END ITEM
@@ -3748,6 +3858,7 @@ ITEM @nave1905
     passage: Act 5:1-11
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Ananias and Sapphira, in the dedication of the proceeds of the sale of their land
     position: 61
 END ITEM
@@ -3756,6 +3867,7 @@ ITEM @nave1905
     passage: Act 23:12-15
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of the Jews, to kill Paul
     position: 62
 END ITEM
@@ -3763,6 +3875,7 @@ END ITEM
 ITEM @nave1905
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: Of Jephthah, and of the Israelites
     position: 63
 END ITEM
@@ -3770,6 +3883,7 @@ END ITEM
 ITEM @nave1905
     entry: VOWS
     heading: INSTANCES OF
+    facet: instances_of
     subheading: See RASH VOWS, above
     position: 64
 END ITEM

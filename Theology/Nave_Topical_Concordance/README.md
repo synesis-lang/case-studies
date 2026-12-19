@@ -42,3 +42,11 @@ bash deploy/publish.sh
 ```
 
 Then `python ../Portfolio/build.py`, which takes its figures from here.
+
+## Facets of the headings (2026-12-19)
+
+Nave repeats some headings under many subjects. `tools/facets.py` gives each item a `facet` when the text of its heading (lower case, spaces collapsed,
+closing punctuation removed) is the heading of at least five different subjects: 97 facets, on 25,620 of the 80,881 items (35% of the headings). There is no
+judgement in it and variants are not merged (*Death of* and *Death and burial of* are two facets). `facets.tsv` lists every facet with its counts, for the
+researcher to review; the template (`nave.synt`) carries the values. The dashboard has a view **Same heading** and a link on each heading that is a facet.
+Four generic headings carry most of it (*General scriptures concerning*, *Figurative*, *Instances of*, *Unclassified scriptures relating to*); the rest is short.

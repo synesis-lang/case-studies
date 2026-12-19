@@ -31,6 +31,7 @@ ITEM FIELDS
     OPTIONAL sense
     OPTIONAL heading
     OPTIONAL subheading
+    OPTIONAL facet
     REQUIRED position
 END ITEM FIELDS
 
@@ -99,6 +100,121 @@ FIELD position TYPE SCALE
         Não reutilize um número no mesmo verbete.
     END GUIDELINES
 END FIELD
+
+# facet:begin
+FIELD facet TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Faceta do tópico: o mesmo tópico (heading) que Nave repete sob vários verbetes
+    VALUES
+        general_scriptures_concerning: General scriptures concerning
+        figurative: Figurative
+        instances_of: Instances of
+        symbolical: Symbolical
+        unclassified_scriptures_relating_to: Unclassified scriptures relating to
+        a_benjamite: A Benjamite
+        prophecies_concerning: Prophecies concerning
+        of_jesus: Of jesus
+        an_ancestor_of_jesus: An ancestor of Jesus
+        exemplified: Exemplified
+        a_city_of_the_tribe_of_judah: A city of the tribe of Judah
+        one_of_the_nethinim: One of the Nethinim
+        forbidden: Forbidden
+        of_god: Of god
+        spiritual: Spiritual
+        a_levite: A Levite
+        a_priest: A priest
+        death_of: Death of
+        forbidden_as_food: Forbidden as food
+        a_city_of_judah: A city of Judah
+        see: See
+        descendants_of: Descendants of
+        laws_concerning: Laws concerning
+        paul_visits: Paul visits
+        a_precious_stone: A precious stone
+        punishment_of: Punishment of
+        prophecy_concerning: Prophecy concerning
+        design_of: Design of
+        of_david: Of David
+        son_of_haman: Son of Haman
+        made_of_gold: Made of gold
+        of_christ: Of christ
+        false: False
+        from_god: From god
+        good: Good
+        instance_of: Instance of
+        of_the_wicked: Of the wicked
+        sent_as_a_judgment: Sent as a judgment
+        a_city_in_the_territory_of_the_tribe_of_judah: A city in the territory of the tribe of Judah
+        a_city_of_moab: A city of Moab
+        ancestor_of_jesus: Ancestor of Jesus
+        called: Called
+        children_of: Children of
+        made_of_iron: Made of iron
+        miscellany_of_minor_sub_topics: Miscellany of minor sub-topics
+        of_jacob: Of Jacob
+        of_the_righteous: Of the righteous
+        one_of_david_s_heroes: One of David's heroes
+        prophecies_against: Prophecies against
+        son_of_nahor: Son of Nahor
+        traffic_in: Traffic in
+        wickedness_of: Wickedness of
+        a_city_of_the_tribe_of_dan: A city of the tribe of Dan
+        a_gadite: A Gadite
+        a_levitical_city: A Levitical city
+        a_prophet: A prophet
+        a_tree: A tree
+        character_of: Character of
+        history_of: History of
+        of_paul: Of Paul
+        parable_of: Parable of
+        parables_of: Parables of
+        political: Political
+        son_of_gad: Son of Gad
+        son_of_joktan: Son of Joktan
+        with_god: With God
+        a_camping_place_of_the_israelites: A camping place of the Israelites
+        a_city_of_the_territory_of_the_tribe_of_judah: A city of the territory of the tribe of Judah
+        a_city_of_the_tribe_of_benjamin: A city of the tribe of Benjamin
+        a_descendant_of_judah: A descendant of Judah
+        a_returned_exile: A returned exile
+        attributed_to_god: Attributed to God
+        commerce_in: Commerce in
+        creation_of: Creation of
+        duties_of: Duties of
+        enjoined: Enjoined
+        in_the_tabernacle: In the tabernacle
+        inspiration_of: Inspiration of
+        kindness_to: Kindness to
+        law_concerning: Law concerning
+        love_of: Love of
+        miracles_of: Miracles of
+        of_jerusalem: Of Jerusalem
+        of_joseph: Of Joseph
+        of_moses: Of Moses
+        of_priests: Of priests
+        of_the_tabernacle: Of the tabernacle
+        of_the_temple: Of the temple
+        one_of_david_s_valiant_men: One of David's valiant men
+        personal: Personal
+        plague_of: Plague of
+        scriptures_relating_to: Scriptures relating to
+        son_of_caleb: Son of Caleb
+        son_of_david: Son of David
+        son_of_ishmael: Son of Ishmael
+        territory_of: Territory of
+        used_in_war: Used in war
+    END VALUES
+    GUIDELINES
+        É derivado do campo heading por regra mecânica, sem interpretação: o texto do tópico, em minúsculas, sem espaços repetidos nem pontuação final,
+        igual ao tópico de pelo menos 5 verbetes diferentes.
+        Não junte variantes: Death of e Death and burial of são facetas diferentes.
+        Deixe vazio quando o tópico é mais raro ou está escrito de outro modo. Nem todo item tem faceta.
+        A lista completa, com as contagens, está em facets.tsv.
+        Correto: heading Prophecies concerning -> facet prophecies_concerning
+        Errado: dar facet a um tópico só porque o assunto lembra outro
+    END GUIDELINES
+END FIELD
+# facet:end
 
 # ============================================
 # CAMPOS DE ONTOLOGY

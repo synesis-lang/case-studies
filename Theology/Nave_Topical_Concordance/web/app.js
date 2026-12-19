@@ -150,8 +150,9 @@ function tree(data) {
   };
   const walk = (labels) => labels.reduce((n, l) => (l && !/^See( also)?$/.test(l) ? child(n, l, n.path ? `${n.path} > ${l}` : l) : n), root);
   let position=0;
-  data.rows.forEach(([p, sense, heading, sub]) => {
+  data.rows.forEach(([p, sense, heading, sub, facet]) => {
     const node = walk([sense, heading, sub]);
+    if (facet && heading) walk([sense, heading]).facet = facet;
     if (p) { node.refs.push(p); (node.positions ||= []).push(position++); }
   });
   data.see.forEach(([path, to]) => {
@@ -178,7 +179,9 @@ function branch(node, depth, i, senses, open) {
   const isSense = senses && depth === 0 && /^\d+\./.test(node.label);
   const m = isSense ? `${/^\d+\./.exec(node.label)[0]}` : mark(depth, i, false);
   const label = isSense ? node.label.replace(/^\d+\.\s*/, '') : node.label;
-  const head = `<span class="mark${isSense ? '' : ' added'}">${m}</span><span class="label">${esc(label)}</span><span class="n">${node.total || ''}</span>`;
+  const fc = node.facet && D.facets.find((f) => f.id === node.facet);
+  const same = fc ? `<a class="facetlink" href="#/heading/${fc.id}" title="Nave uses this heading in ${num(fc.entries)} subjects">↔ ${num(fc.entries)}</a>` : '';
+  const head = `<span class="mark${isSense ? '' : ' added'}">${m}</span><span class="label">${esc(label)}</span>${same}<span class="n">${node.total || ''}</span>`;
   const body = `${refList(node)}${seeList(node.see)}${node.kids.length ? `<ol>${node.kids.map((k, j) => branch(k, depth + 1, j, senses, open)).join('')}</ol>` : ''}`;
   if (!body) return `<li class="leaf d${depth}"><div class="row">${head}</div></li>`;
   return `<li class="d${depth}"><details${open(node) ? ' open' : ''}><summary class="row">${head}</summary><div class="body">${body}</div></details></li>`;
@@ -865,10 +868,29 @@ function method() {
     <p class="steps"><a class="btn alt" href="references.csv" download>References (CSV)</a><a class="btn alt" href="see_links.csv" download>“See” links (CSV)</a><a class="btn alt" href="nave.synt" download>Template (.synt)</a></p></div>`;
 }
 
+/* ---------------------------------------------------------------- the same heading, in many subjects */
+
+async function heading(arg) {
+  const intro = `<p class="lead">Nave repeats some headings under many subjects: <i>Prophecies concerning</i>, <i>Instances of</i>, <i>Death of</i>. Here each one is gathered, so that the same kind of verse can be read across subjects.</p>`;
+  const rule = `<p class="meta">A heading counts when at least five subjects use it, in the same words (case, spaces and closing punctuation aside). Nothing is merged: <i>Death of</i> and <i>Death and burial of</i> are two headings. ${ours('The grouping', 'Derived by this project from the text of the headings, by a fixed rule. It reads nothing into them.')} covers ${num(D.counts.faceted)} of ${num(D.counts.lines)} lines.</p>`;
+  if (!arg) {
+    view().innerHTML = `<h1>The same heading</h1>${intro}${rule}
+      <div class="scroll"><table class="facets"><thead><tr><th>Heading</th><th class="n">Subjects</th><th class="n">Lines</th></tr></thead><tbody>${D.facets.map((f) =>
+        `<tr><th scope="row"><a href="#/heading/${f.id}">${esc(f.label)}</a></th><td class="n">${num(f.entries)}</td><td class="n">${num(f.lines)}</td></tr>`).join('')}</tbody></table></div>`;
+    return;
+  }
+  const f = D.facets.find((x) => x.id === arg);
+  if (!f) { location.replace('#/heading'); return; }
+  const rows = (await load('facets.json'))[f.id];
+  view().innerHTML = `<p class="meta"><a href="#/heading">‹ All headings</a></p><h1>${esc(f.label)}</h1>
+    <p class="lead">${num(f.entries)} subjects use this heading, with ${num(f.lines)} lines of verses under it.</p>${rule}
+    <ol class="facetlist">${rows.map(([i, n]) => `<li>${link(D.entries[i])} <span class="n">${num(n)} ${n === 1 ? 'line' : 'lines'}</span></li>`).join('')}</ol>`;
+}
+
 /* ---------------------------------------------------------------- navigation */
 
 let ticket = 0;
-const VIEWS = { home, entry, index: indexView, verse, which, map, compare, theology, method };
+const VIEWS = { home, entry, index: indexView, verse, which, map, compare, theology, method, heading };
 
 async function router() {
   const [name, ...rest] = location.hash.replace(/^#\/?/, '').split('/');
