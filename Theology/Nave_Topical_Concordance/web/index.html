@@ -10,29 +10,43 @@
 <link rel="preload" href="fonts/OldStandardTT-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
-<script defer src="vendor/cytoscape.min.js"></script>
-<script defer src="graph.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<nav class="colecao" aria-label="The Synesis theology collection">
+  <a href="https://synesis-theology.srv1940185.hstgr.cloud/">Theology studies</a>
+  <span aria-current="page">Nave’s Outline</span>
+  <a href="https://synesis-thompson.srv1940185.hstgr.cloud/">Chain Topics</a>
+  <a href="https://synesis-nt.srv1940185.hstgr.cloud/">Synesis NT</a>
+  <a href="https://synesis-tsk.srv1940185.hstgr.cloud/">Treasury of Scripture Knowledge</a>
+</nav>
 <header class="binding">
   <div class="binding-in">
-    <a class="brand" href="#/"><span class="brand-name">Nave’s Outline</span><span class="brand-sub">the Topical Bible of O. J. Nave</span></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">
-      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none"/></svg><span>Sections</span>
-    </button>
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 48 48" width="44" height="44" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+       <path d="M24 41Q16 36 3 38V10l4 1m17 30q8-5 21-3V10l-4 1M24 37Q17 31 7 33V6q10-1 17 5 7-6 17-5v27q-10-2-17 4V11"/>
+       <path d="M12 13q4 0 8 2m-8 4q4 0 8 2m-8 4q4 0 8 2m10-13v12m0-7 6-2m-6 8 6-2"/>
+      </svg>
+      <span><span class="brand-name">Nave’s Outline</span><span class="brand-sub">The Topical Bible of O. J. Nave</span></span>
+    </a>
     <nav id="nav" aria-label="Sections">
-      <a href="#/" data-view="home">Overview</a>
-      <a href="#/index" data-view="index">Index</a>
-      <a href="#/entry" data-view="entry">Outline</a>
-      <a href="#/verse" data-view="verse">From a verse</a>
-      <a href="#/which" data-view="which">Which one?</a>
-      <a href="#/map" data-view="map">“See” map</a>
-      <a href="#/compare" data-view="compare">Beside Thompson</a>
-      <a href="#/theology" data-view="theology">Place in theology</a>
-      <a href="#/method" data-view="method">Method</a>
+      <div class="primary">
+        <a href="#/" data-view="home">Overview</a>
+        <a href="#/index" data-view="index">Index</a>
+        <a href="#/entry" data-view="entry">Outline</a>
+        <a href="#/verse" data-view="verse">From a verse</a>
+        <a href="#/map" data-view="map">“See” map</a>
+      </div>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="more-nav">More</button>
+      <div id="more-nav">
+        <a href="#/which" data-view="which">Which one?</a>
+        <a href="#/compare" data-view="compare">Beside Thompson</a>
+        <a href="#/theology" data-view="theology">Place in theology</a>
+        <a href="#/method" data-view="method">Method</a>
+      </div>
     </nav>
+    <button id="search" type="button" aria-label="Find a subject" disabled>Find a subject</button>
   </div>
 </header>
 <main id="main" tabindex="-1">
@@ -49,6 +63,7 @@
   </a>
 </footer>
 <div class="tip" id="tip" role="tooltip" hidden></div>
+<dialog id="picker" aria-labelledby="picker-title"></dialog>
 <noscript><p class="warn">This dashboard needs JavaScript.</p></noscript>
 </body>
 </html>

@@ -275,12 +275,9 @@ An oxblood, ink and white-stock book in which buff marks the place in the alphab
 **The Printed Case Rule.** Capitals inside Nave's headings are his and are kept. The interface adds no uppercase labels of its own.
 
 ## Layout
+The oxblood header spans the page. The main content uses 93% of the viewport up to 1,480px. Five links lead to the overview, index, outline, verse lookup and map. More opens the remaining research views. A gold rule identifies the current section.
 
-One centred page of min(76rem, 100% − 2.4rem) under a full-width binding. The binding holds the name at the left and the sections at the right, aligned to its bottom edge so the current tab sits on the buff line. The scrollbar gutter is always reserved. Sections open 2.2rem above a title and paragraphs sit 0.8rem apart. Text blocks stay at their reading measure and start at the left edge; outlines, lists and tables take the width.
-
-The outline row is a three-column grid: a 3.1rem number gutter, the label, and the count at the right, with 0.42rem above and below. A branch body is indented 3.6rem. The entry page and the map put a side column of 15–20rem beside the main column with a 2.6rem gap. The index runs in 18rem text columns with dot leaders, with the letter tabs sticky at its right. Sense cards form a grid of at least 17rem, each opened by a 2px ink rule.
-
-At 960px and below the side column drops under the main one. At 820px and below the binding becomes the name and a bordered "Sections" button, the nest indent narrows to 0.9rem and the gutter to 2.8rem, controls take full width, the letter tabs move above the list and hang downward, comparison bars take their own line, and wide tables turn into stacked rows with units spelled out.
+The reference chart spans the page above a two-column reading area. The scrollable outline takes 37% of the width and keeps the active reference in view. The passage and its related subjects occupy the remaining space. On narrow screens the passage moves above the outline.
 
 ## Elevation & Depth
 
@@ -319,8 +316,12 @@ Solid and plain, like a stamp on the cover.
 - **Empty and error:** a plain sentence saying what was not found and what to do; italic Ink Tertiary for empty, Signal Wash for a load failure.
 
 ### Navigation
-- **Binding:** name in Old Standard 700 white with a muted subtitle; section links at 0.88rem. Hover fills Binding Cloth; the current section is a buff tab with 600 text.
-- **Letter tabs:** buff, Old Standard 700, stacked 2px apart and sticky; the current letter is oxblood with white.
+The header holds a subject search that also opens with the slash key. A subject can be selected with the arrow keys and Enter. Escape closes the search. Previous and next buttons move through the subject index. Letter tabs stay beside the alphabetical list on wide screens and move above it on phones.
+
+### Reference chart
+The seven groups of books appear in biblical order. Curves join each group to the books cited in the subject. Bar height shows the number of citations in a book. The current book has a solid oxblood background and a ring above its bar. On narrow screens the group buttons select which books to show.
+
+By heading lists the first level of Nave’s outline in its original order and counts references in all subordinate branches. The sequence below the chart retains repeated citations and follows the reference rows in the source. Readers can use the arrows, slider, swipe gesture or All references dialog.
 
 ### The numbered outline (signature)
 The whole entry as sense, heading and subheading, each row carrying its number, label and count of references.
@@ -330,18 +331,17 @@ The whole entry as sense, heading and subheading, each row carrying its number, 
 - **Motion:** a branch unfolds in 200ms from 4px above, on the out-expo curve; none under reduced motion.
 
 ### Verse references and the opened verse
-A reference is a button in signal red-brown over a solid line. Pressing it fills it and opens the verse below the list on the Signal Wash, headed by the full reference; a second press closes it, and one verse is open per list. Long passages show six verses and fold the rest.
+Selecting a citation updates the chart, opens its outline branch and shows the passage with its headings. The reading links to other subjects citing the selected verse. A link from the verse index highlights that verse inside its passage. Each reference has a shareable URL.
+
+The homonym and Thompson comparison views open one passage below each reference list. Pressing an open citation closes it.
 
 ### The added mark
 Inline text in blue-green over a 1px dotted line. Where nothing nearby explains it, it carries a hint saying what was added and is reachable by keyboard. It wraps a word, a section title, a table cell or a field label.
 
 ### "See" map
-The subject in the centre and the subjects tied to it, grouped by category.
-- **Nodes:** the drawing itself with its name beneath, with no ring, disc or frame; the centre is larger and named in oxblood serif. Drawings repeat within a category.
-- **Groups:** category titles in blue-green serif over a dotted line.
-- **Links:** solid oxblood with an arrow in the direction Nave sends the reader, heavier with two arrows when both name each other, routed around every node they do not join.
-- **State:** pointing or selecting fades what is not tied and names the neighbours in oxblood. Pan and zoom are off. A scene fades in over 350ms, none under reduced motion.
-- **Frame:** 1px Rule Dark on White Stock, with a line key and a sentence saying that drawings and group titles are this project's.
+The subject sits between two columns of neighbours. The map shows up to eight at a time. Filters separate outgoing, incoming and reciprocal links. Arrows follow the direction of Nave’s references and point both ways for reciprocal links. On phones, each subject displays a direction label.
+
+Selecting a neighbour shows the source and destination with the headings under which Nave placed the cross-reference. Readers can open the linked outline or put that subject at the centre of the map. Illustrations and classifications are editorial additions.
 
 ### Comparison bar
 One bar in three parts: only Nave, both, only Thompson, with 2px gaps. A key names the parts.
