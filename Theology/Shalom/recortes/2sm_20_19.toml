@@ -1,0 +1,49 @@
+# Recorte 2Sm 20.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_20_19"
+versos = "2Sm 20.19"
+passage = "2Sa 20:19"
+contexto = "2Sm 20.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 20.19"
+kjv = "I am one of them that are peaceable and faithful in Israel: thou seekest to destroy a city and a mother in Israel: why wilt thou swallow up the inheritance of the LORD?"
+he = "אָנֹכִי שְׁלֻמֵי אֱמוּנֵי יִשְׂרָאֵל אַתָּה מְבַקֵּשׁ לְהָמִית עִיר וְאֵם בְּיִשְׂרָאֵל לָמָּה תְבַלַּע נַחֲלַת יְהוָה׃"
+translit = "anokhi shelume emune yisrael atah mevaqesh lehamit ir veem beyisrael lamah tevala nachalat YHWH"
+contexto_referencia = "2Sm 20.16-22"
+contexto_kjv = "(16) Then cried a wise woman out of the city, Hear, hear; say, I pray you, unto Joab, Come near hither, that I may speak with thee. (17) And when he was come near unto her, the woman said, Art thou Joab? And he answered, I am he. Then she said unto him, Hear the words of thine handmaid. And he answered, I do hear. (18) Then she spake, saying, They were wont to speak in old time, saying, They shall surely ask counsel at Abel: and so they ended the matter. (19) I am one of them that are peaceable and faithful in Israel: thou seekest to destroy a city and a mother in Israel: why wilt thou swallow up the inheritance of the LORD? (20) And Joab answered and said, Far be it, far be it from me, that I should swallow up or destroy. (21) The matter is not so: but a man of mount Ephraim, Sheba the son of Bichri by name, hath lifted up his hand against the king, even against David: deliver him only, and I will depart from the city. And the woman said unto Joab, Behold, his head shall be thrown to thee over the wall. (22) Then the woman went unto all the people in her wisdom. And they cut off the head of Sheba the son of Bichri, and cast it out to Joab. And he blew a trumpet, and they retired from the city, every man to his tent. And Joab returned to Jerusalem unto the king."
+
+[palavras]
+lista = [
+    "1 | anokhi | pronome 'I' = ishah",
+    "2 | shelume | NÓ shalam | verbo | [am] the peaceful [ones]",
+    "3 | emune | NÓ emun_a | adj. | of the faithful [ones]",
+    "4 | yisrael | NÓ yisrael | subst. | of Israel",
+    "6 | mevaqesh | NÓ baqash | verbo | [are] seeking",
+    "7 | lehamit | NÓ mut | verbo | kill | sujeito: ir",
+    "8 | ir | NÓ ir | subst. | a city",
+    "9 | veem | NÓ em | subst. | a mother",
+    "10 | beyisrael | NÓ yisrael | subst. | Israel",
+    "12 | tevala | NÓ bala | verbo | will you swallow up | objeto: nachalah",
+    "13 | nachalat | NÓ nachalah | subst. | the inheritance",
+    "14 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = ["ishah"]
+nomes_no_contexto = ["avel", "bikhri", "david", "efrayim", "yerushalaim", "yoav"]
+
+[analise]
+formas = ["1 אָנֹכִי", "2 שְׁלֻמֵי", "3 אֱמוּנֵי", "4 יִשְׂרָאֵל", "5 אַתָּה", "6 מְבַקֵּשׁ", "7 לְהָמִית", "8 עִיר", "9 וְאֵם", "10 בְּיִשְׂרָאֵל", "11 לָמָּה", "12 תְבַלַּע", "13 נַחֲלַת", "14 יְהוָה"]
+morfologia = ["2 shalam Vqsmpc", "3 emun_a Aampc", "4 yisrael Np", "6 baqash Vprmsa", "7 mut Vhc", "8 ir Ncfsa", "9 em Ncfsa", "10 yisrael Np", "12 bala Vpi2ms", "13 nachalah Ncfsc", "14 yhwh Np"]
+
+[[ocorrencias]]
+verso = "2Sm 20.19"
+palavra = 2
+forma_he = "שְׁלֻמֵי"
+translit = "shelume"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqsmpc"
+termo_kjv = "peaceable"
+glosa = "[am] the peaceful [ones]"

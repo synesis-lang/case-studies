@@ -1,0 +1,64 @@
+SOURCE @is_38_3
+END SOURCE
+
+ITEM @is_38_3
+    verso: Is 38.3
+    passage: Isa 38:3
+    palavra: 12
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente lembra a Deus que andou de coração inteiro
+    contexto: coracao; saude
+    trecho_kjv: how I have walked before thee in truth and with a perfect heart
+    trecho_he: וּבְלֵב שָׁלֵם
+    evidencia: shalem (שָׁלֵם) é o adjetivo que qualifica lev (לֵב, 'coração') em 'uvlev shalem' (com um coração completo), parte do que chizqiyahu (חִזְקִיָּהוּ) lembra diante de yhwh (יְהוָה).
+    chain: shalem -> QUALIFICA -> lev
+    nota: A KJV traduz shalem como 'perfect'; o hebraico diz 'coração completo' (שָׁלֵם).
+    estado: proposed
+END ITEM
+
+ITEM @is_38_3
+    verso: Is 38.3
+    passage: Isa 38:3
+    palavra: 12
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente lembra a Deus que andou de coração inteiro
+    contexto: coracao; saude
+    trecho_kjv: how I have walked before thee in truth and with a perfect heart
+    trecho_he: בֶּאֱמֶת וּבְלֵב שָׁלֵם
+    evidencia: beemet (בֶּאֱמֶת) e ulev shalem (וּבְלֵב שָׁלֵם) são coordenados pela preposição 'com' e pela conjunção vav, descrevendo o modo como chizqiyahu (חִזְקִיָּהוּ) androu diante de yhwh (יְהוָה).
+    chain: shalem -> ASSOCIA_SE_A -> emet
+    nota: A KJV traduz shalem como 'perfect'; o hebraico diz 'coração completo' (שָׁלֵם).
+    estado: to_confirm
+    revisao: Revisão automática: a série é 'be'emet u-lev shalem' — o que se coordena são 'emet' e 'lev'; shalem só qualifica lev, ficando o paralelo indireto.
+END ITEM
+
+ITEM @is_38_3
+    verso: Is 38.3
+    passage: Isa 38:3
+    palavra: 12
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente lembra a Deus que andou de coração inteiro
+    contexto: coracao; saude
+    trecho_kjv: how I have walked before thee in truth and with a perfect heart
+    trecho_he: שָׁלֵם וְהַטּוֹב בְּעֵינֶיךָ עָשִׂיתִי וַיֵּבְךְּ חִזְקִיָּהוּ
+    evidencia: chizqiyahu (חִזְקִיָּהוּ) é o sujeito da primeira pessoa hithalakhti (הִתְהַלַּכְתִּי, 'eu andei'); ulev shalem (וּבְלֵב שָׁלֵם) é a circunstância do andar com coração completo.
+    chain: chizqiyahu -> EXERCE -> shalem
+    nota: A KJV traduz shalem como 'perfect'; o hebraico diz 'coração completo' (שָׁלֵם).
+    estado: to_confirm
+    revisao: Revisão automática: chizqiyahu é o possuidor do 'lev shalem', mas a qualidade é dita do coração, não dele diretamente.
+END ITEM

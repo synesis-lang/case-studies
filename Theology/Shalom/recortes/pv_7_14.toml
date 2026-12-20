@@ -1,0 +1,55 @@
+# Recorte Pv 7.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_7_14"
+versos = "Pv 7.14"
+passage = "Pro 7:14"
+contexto = "Pv 7.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 7.14"
+kjv = "I have peace offerings with me; this day have I payed my vows."
+he = "זִבְחֵי שְׁלָמִים עָלָי הַיּוֹם שִׁלַּמְתִּי נְדָרָי׃"
+translit = "zivche shelamim alay hayom shilamti nedaray"
+contexto_referencia = "Pv 7.11-17"
+contexto_kjv = "(11) (She is loud and stubborn; her feet abide not in her house: (12) Now is she without, now in the streets, and lieth in wait at every corner.) (13) So she caught him, and kissed him, and with an impudent face said unto him, (14) I have peace offerings with me; this day have I payed my vows. (15) Therefore came I forth to meet thee, diligently to seek thy face, and I have found thee. (16) I have decked my bed with coverings of tapestry, with carved works, with fine linen of Egypt. (17) I have perfumed my bed with myrrh, aloes, and cinnamon."
+
+[palavras]
+lista = [
+    "1 | zivche | NÓ zevach | subst. | sacrifices",
+    "2 | shelamim | NÓ shelem | subst. | of peace offerings",
+    "3 | alay | pronome 'me' = ishah",
+    "4 | hayom | NÓ yom | subst. | day",
+    "5 | shilamti | NÓ shalam | verbo | I have paid | sujeito: ishah; objeto: neder",
+    "6 | nedaray | NÓ neder | subst. | vows",
+    "6 | nedaray | pronome 'my' = ishah",
+]
+referentes_fora_do_verso = ["ishah"]
+nomes_no_contexto = ["mitsrayim"]
+
+[analise]
+formas = ["1 זִבְחֵי", "2 שְׁלָמִים", "3 עָלָי", "4 הַיּוֹם", "5 שִׁלַּמְתִּי", "6 נְדָרָי"]
+morfologia = ["1 zevach Ncmpc", "2 shelem Ncmpa", "4 yom Ncmsa", "5 shalam Vpp1cs", "6 neder Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Pv 7.14"
+palavra = 2
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "peace"
+glosa = "of peace offerings"
+
+[[ocorrencias]]
+verso = "Pv 7.14"
+palavra = 5
+forma_he = "שִׁלַּמְתִּי"
+translit = "shilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpp1cs"
+termo_kjv = "payed"
+glosa = "I have paid"

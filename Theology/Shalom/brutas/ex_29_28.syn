@@ -1,0 +1,22 @@
+SOURCE @ex_29_28
+END SOURCE
+
+ITEM @ex_29_28
+    verso: Ex 29.28
+    palavra: 18
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel contribui com sacrifícios das suas ofertas pacíficas
+    trecho_kjv: it shall be an heave offering from the children of Israel of the sacrifice of their peace offerings
+    evidencia: [implícito] shoq é o sujeito de terumah (terumah) e mizivche (zevach) é genitivo de origem de shelem (shelem): a contribuição será tirada dos sacrifícios das ofertas pacíficas do povo.
+    chain: shelem -> PROCEDE_DE -> zevach
+    nota: O hebraico diz mizivche shalmehem ('sacrifícios das suas ofertas pacíficas'); a KJV traduz 'sacrifice of their peace offerings', mantendo as duas palavras.
+    forma_he: שַׁלְמֵיהֶם
+    translit: shalmehem
+    trecho_he: מִזִּבְחֵי שַׁלְמֵיהֶם
+    passage: Exo 29:28
+    contexto: Ex 29.25-31
+    estado: proposed
+END ITEM

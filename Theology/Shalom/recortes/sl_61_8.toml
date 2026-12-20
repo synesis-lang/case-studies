@@ -1,0 +1,47 @@
+# Recorte Sl 61.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_61_8"
+versos = "Sl 61.8"
+passage = "Psa 61:8"
+contexto = "Sl 61.5-62.2"
+verso_hebraico = "61.9"
+observacao = ""
+
+[texto]
+referencia = "Sl 61.8"
+kjv = "So will I sing praise unto thy name for ever, that I may daily perform my vows."
+he = "כֵּן אֲזַמְּרָה שִׁמְךָ לָעַד לְשַׁלְּמִי נְדָרַי יוֹם יוֹם׃"
+translit = "ken azamerah shimkha laad leshalemi nedaray yom yom"
+contexto_referencia = "Sl 61.5-62.2"
+contexto_kjv = "(5) For thou, O God, hast heard my vows: thou hast given me the heritage of those that fear thy name. (6) Thou wilt prolong the king's life: and his years as many generations. (7) He shall abide before God for ever: O prepare mercy and truth, which may preserve him. (8) So will I sing praise unto thy name for ever, that I may daily perform my vows. (1) Truly my soul waiteth upon God: from him cometh my salvation. (2) He only is my rock and my salvation; he is my defence; I shall not be greatly moved."
+
+[palavras]
+lista = [
+    "2 | azamerah | NÓ zamar | verbo | I will sing praises to | sujeito: david; objeto: shem",
+    "3 | shimkha | NÓ shem | subst. | name",
+    "3 | shimkha | pronome 'your' = elohim",
+    "4 | laad | NÓ ad | subst. | ever",
+    "5 | leshalemi | NÓ shalam | verbo | to | objeto: neder",
+    "5 | leshalemi | pronome 'pay' = david",
+    "6 | nedaray | NÓ neder | subst. | vows",
+    "6 | nedaray | pronome 'my' = david",
+    "7 | yom | NÓ yom | subst. | day",
+    "8 | yom | NÓ yom | subst. | day",
+]
+referentes_fora_do_verso = ["david", "elohim"]
+nomes_no_contexto = ["yedutun"]
+
+[analise]
+formas = ["1 כֵּן", "2 אֲזַמְּרָה", "3 שִׁמְךָ", "4 לָעַד", "5 לְשַׁלְּמִי", "6 נְדָרַי", "7 יוֹם", "8 יוֹם"]
+morfologia = ["2 zamar Vph1cs", "3 shem Ncmsc sufixo", "4 ad Ncmsa", "5 shalam Vpc sufixo", "6 neder Ncmpc sufixo", "7 yom Ncmsa", "8 yom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 61.8"
+palavra = 5
+forma_he = "לְשַׁלְּמִי"
+translit = "leshalemi"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpc"
+termo_kjv = "perform"
+glosa = "to"

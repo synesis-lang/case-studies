@@ -1,0 +1,68 @@
+# Recorte 1Cr 28.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_28_9"
+versos = "1Cr 28.9"
+passage = "1Ch 28:9"
+contexto = "1Cr 28.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 28.9"
+kjv = "And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever."
+he = "וְאַתָּה שְׁלֹמֹה־בְנִי דַּע אֶת־אֱלֹהֵי אָבִיךָ וְעָבְדֵהוּ בְּלֵב שָׁלֵם וּבְנֶפֶשׁ חֲפֵצָה כִּי כָל־לְבָבוֹת דּוֹרֵשׁ יְהוָה וְכָל־יֵצֶר מַחֲשָׁבוֹת מֵבִין אִם־תִּדְרְשֶׁנּוּ יִמָּצֵא לָךְ וְאִם־תַּעַזְבֶנּוּ יַזְנִיחֲךָ לָעַד׃"
+translit = "veatah shelomoh veni da et elohe avikha veavdehu belev shalem uvnefesh chafetsah ki khal levavot doresh YHWH vekhal yetser machashavot mevin im tidreshenu yimatse lakh veim taazvenu yaznichakha laad"
+contexto_referencia = "1Cr 28.6-12"
+contexto_kjv = "(6) And he said unto me, Solomon thy son, he shall build my house and my courts: for I have chosen him to be my son, and I will be his father. (7) Moreover I will establish his kingdom for ever, if he be constant to do my commandments and my judgments, as at this day. (8) Now therefore in the sight of all Israel the congregation of the LORD, and in the audience of our God, keep and seek for all the commandments of the LORD your God: that ye may possess this good land, and leave it for an inheritance for your children after you for ever. (9) And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever. (10) Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do it. (11) Then David gave to Solomon his son the pattern of the porch, and of the houses thereof, and of the treasuries thereof, and of the upper chambers thereof, and of the inner parlours thereof, and of the place of the mercy seat, (12) And the pattern of all that he had by the spirit, of the courts of the house of the LORD, and of all the chambers round about, of the treasuries of the house of God, and of the treasuries of the dedicated things:"
+
+[palavras]
+lista = [
+    "1 | veatah | pronome 'you' = shelomoh",
+    "2 | shelomoh | NÓ shelomoh | subst. | O Solomon",
+    "3 | veni | NÓ ben_n | subst. | son",
+    "3 | veni | pronome 'my' = david",
+    "4 | da | NÓ yada | verbo | know | objeto: elohim",
+    "6 | elohe | NÓ elohim | subst. | the God",
+    "7 | avikha | NÓ av | subst. | your father",
+    "7 | avikha | pronome 'your' = shelomoh",
+    "8 | veavdehu | NÓ avad_h5647 | verbo | serve | sujeito: shelomoh",
+    "8 | veavdehu | pronome 'him' = elohim",
+    "9 | belev | NÓ lev | subst. | a heart",
+    "10 | shalem | NÓ shalem | adj. | complete",
+    "11 | uvnefesh | NÓ nefesh | subst. | a being",
+    "12 | chafetsah | NÓ chafets_a | adj. | willing",
+    "14 | khal | NÓ kol | subst. | all",
+    "15 | levavot | NÓ levav | subst. | hearts",
+    "16 | doresh | NÓ darash | verbo | [is] searching | sujeito: yhwh; objeto: levav",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | vekhal | NÓ kol | subst. | every",
+    "19 | yetser | NÓ yetser | subst. | inclination",
+    "20 | machashavot | NÓ machashavah | subst. | of thoughts",
+    "21 | mevin | NÓ bin | verbo | [he is] understanding | sujeito: yhwh",
+    "23 | tidreshenu | NÓ darash | verbo | you | sujeito: shelomoh",
+    "23 | tidreshenu | pronome 'will seek him' = yhwh",
+    "24 | yimatse | NÓ matsa | verbo | he will let himself be found | sujeito: yhwh; objeto: yhwh",
+    "25 | lakh | pronome 'you' = shelomoh",
+    "27 | taazvenu | NÓ azav | verbo | you | sujeito: shelomoh",
+    "27 | taazvenu | pronome 'will forsake him' = yhwh",
+    "28 | yaznichakha | NÓ zanach | verbo | he | sujeito: yhwh",
+    "28 | yaznichakha | pronome 'will reject you' = shelomoh",
+    "29 | laad | NÓ ad | subst. | ever",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 וְאַתָּה", "2 שְׁלֹמֹה־", "3 בְנִי", "4 דַּע", "5 אֶת־", "6 אֱלֹהֵי", "7 אָבִיךָ", "8 וְעָבְדֵהוּ", "9 בְּלֵב", "10 שָׁלֵם", "11 וּבְנֶפֶשׁ", "12 חֲפֵצָה", "13 כִּי", "14 כָל־", "15 לְבָבוֹת", "16 דּוֹרֵשׁ", "17 יְהוָה", "18 וְכָל־", "19 יֵצֶר", "20 מַחֲשָׁבוֹת", "21 מֵבִין", "22 אִם־", "23 תִּדְרְשֶׁנּוּ", "24 יִמָּצֵא", "25 לָךְ", "26 וְאִם־", "27 תַּעַזְבֶנּוּ", "28 יַזְנִיחֲךָ", "29 לָעַד"]
+morfologia = ["2 shelomoh Np", "3 ben_n Ncmsc sufixo", "4 yada Vqv2ms", "6 elohim Ncmpc", "7 av Ncmsc sufixo", "8 avad_h5647 Vqv2ms sufixo", "9 lev Ncmsa", "10 shalem Aamsa", "11 nefesh Ncbsa", "12 chafets_a Aafsa", "14 kol Ncmsc", "15 levav Ncmpa", "16 darash Vqrmsa", "17 yhwh Np", "18 kol Ncmsc", "19 yetser Ncmsc", "20 machashavah Ncfpa", "21 bin Vhrmsa", "23 darash Vqi2ms sufixo", "24 matsa VNi3ms", "27 azav Vqi2ms sufixo", "28 zanach Vhi3ms sufixo", "29 ad Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Cr 28.9"
+palavra = 10
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

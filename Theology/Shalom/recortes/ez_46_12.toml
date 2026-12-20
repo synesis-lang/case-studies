@@ -1,0 +1,73 @@
+# Recorte Ez 46.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_46_12"
+versos = "Ez 46.12"
+passage = "Ezk 46:12"
+contexto = "Ez 46.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 46.12"
+kjv = "Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD, one shall then open him the gate that looketh toward the east, and he shall prepare his burnt offering and his peace offerings, as he did on the sabbath day: then he shall go forth; and after his going forth one shall shut the gate."
+he = "וְכִי־יַעֲשֶׂה הַנָּשִׂיא נְדָבָה עוֹלָה אוֹ־שְׁלָמִים נְדָבָה לַיהוָה וּפָתַח לוֹ אֶת הַשַּׁעַר הַפֹּנֶה קָדִים וְעָשָׂה אֶת־עֹלָתוֹ וְאֶת־שְׁלָמָיו כַּאֲשֶׁר יַעֲשֶׂה בְּיוֹם הַשַּׁבָּת וְיָצָא וְסָגַר אֶת־הַשַּׁעַר אַחֲרֵי צֵאתוֹ׃"
+translit = "vekhi yaaseh hanasi nedavah olah o shelamim nedavah layhvah ufatach lo et hashaar haponeh qadim veasah et olato veet shelamayv kaasher yaaseh beom hashabat veyatsa vesagar et hashaar achare tseto"
+contexto_referencia = "Ez 46.9-15"
+contexto_kjv = "(9) But when the people of the land shall come before the LORD in the solemn feasts, he that entereth in by the way of the north gate to worship shall go out by the way of the south gate; and he that entereth by the way of the south gate shall go forth by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go forth over against it. (10) And the prince in the midst of them, when they go in, shall go in; and when they go forth, shall go forth. (11) And in the feasts and in the solemnities the meat offering shall be an ephah to a bullock, and an ephah to a ram, and to the lambs as he is able to give, and an hin of oil to an ephah. (12) Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD, one shall then open him the gate that looketh toward the east, and he shall prepare his burnt offering and his peace offerings, as he did on the sabbath day: then he shall go forth; and after his going forth one shall shut the gate. (13) Thou shalt daily prepare a burnt offering unto the LORD of a lamb of the first year without blemish: thou shalt prepare it every morning. (14) And thou shalt prepare a meat offering for it every morning, the sixth part of an ephah, and the third part of an hin of oil, to temper with the fine flour; a meat offering continually by a perpetual ordinance unto the LORD. (15) Thus shall they prepare the lamb, and the meat offering, and the oil, every morning for a continual burnt offering."
+
+[palavras]
+lista = [
+    "2 | yaaseh | NÓ asah | verbo | he will provide | sujeito: nasi; objeto: nedavah",
+    "3 | hanasi | NÓ nasi | subst. | prince",
+    "4 | nedavah | NÓ nedavah | subst. | a freewill offering",
+    "5 | olah | NÓ olah | subst. | a burnt offering",
+    "7 | shelamim | NÓ shelem | subst. | peace offerings",
+    "8 | nedavah | NÓ nedavah | subst. | a freewill offering",
+    "9 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "10 | ufatach | NÓ patach | verbo | someone will open | objeto: shaar",
+    "11 | lo | pronome 'him' = nasi",
+    "13 | hashaar | NÓ shaar | subst. | gate",
+    "14 | haponeh | NÓ panah | verbo | faces | sujeito: shaar",
+    "15 | qadim | NÓ qadim | subst. | east",
+    "16 | veasah | NÓ asah | verbo | he will offer | sujeito: nasi; objeto: olah, shelem",
+    "18 | olato | NÓ olah | subst. | offering",
+    "18 | olato | pronome 'his burnt' = nasi",
+    "20 | shelamayv | NÓ shelem | subst. | offerings",
+    "20 | shelamayv | pronome 'his peace' = nasi",
+    "22 | yaaseh | NÓ asah | verbo | he will offer | sujeito: nasi",
+    "23 | beom | NÓ yom | subst. | the day",
+    "24 | hashabat | NÓ shabat | subst. | the sabbath",
+    "25 | veyatsa | NÓ yatsa | verbo | he will go out | sujeito: nasi",
+    "26 | vesagar | NÓ sagar | verbo | someone will shut | objeto: shaar",
+    "28 | hashaar | NÓ shaar | subst. | gate",
+    "30 | tseto | NÓ yatsa | verbo | he",
+    "30 | tseto | pronome 'has gone out' = nasi",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְכִי־", "2 יַעֲשֶׂה", "3 הַנָּשִׂיא", "4 נְדָבָה", "5 עוֹלָה", "6 אוֹ־", "7 שְׁלָמִים", "8 נְדָבָה", "9 לַיהוָה", "10 וּפָתַח", "11 לוֹ", "12 אֶת", "13 הַשַּׁעַר", "14 הַפֹּנֶה", "15 קָדִים", "16 וְעָשָׂה", "17 אֶת־", "18 עֹלָתוֹ", "19 וְאֶת־", "20 שְׁלָמָיו", "21 כַּאֲשֶׁר", "22 יַעֲשֶׂה", "23 בְּיוֹם", "24 הַשַּׁבָּת", "25 וְיָצָא", "26 וְסָגַר", "27 אֶת־", "28 הַשַּׁעַר", "29 אַחֲרֵי", "30 צֵאתוֹ"]
+morfologia = ["2 asah Vqi3ms", "3 nasi Ncmsa", "4 nedavah Ncfsa", "5 olah Ncfsa", "7 shelem Ncmpa", "8 nedavah Ncfsa", "9 yhwh Np", "10 patach Vqq3ms", "13 shaar Ncmsa", "14 panah Vqrmsa", "15 qadim Ncmsa", "16 asah Vqq3ms", "18 olah Ncfsc sufixo", "20 shelem Ncmpc sufixo", "22 asah Vqi3ms", "23 yom Ncmsc", "24 shabat Ncbsa", "25 yatsa Vqq3ms", "26 sagar Vqq3ms", "28 shaar Ncmsa", "30 yatsa Vqc sufixo"]
+
+[[ocorrencias]]
+verso = "Ez 46.12"
+palavra = 7
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"
+
+[[ocorrencias]]
+verso = "Ez 46.12"
+palavra = 20
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "offerings"

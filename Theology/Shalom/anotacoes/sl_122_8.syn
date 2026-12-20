@@ -1,0 +1,83 @@
+SOURCE @sl_122_8
+END SOURCE
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    passage: Psa 122:8
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: salmista deseja o bem à cidade por amor dos irmãos
+    contexto: cidade; saudacao
+    trecho_kjv: I will now say, Peace be within thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] I é o sujeito oculto do verbo adabrah (davar_v), cuja oração final contém shalom (shalom) como conteúdo desejado; o orador é david, indicado pelo pronome 'my' em achay (ach).
+    chain: david -> DESEJA -> shalom
+    nota: Fórmula de voto em oração final: 'Peace be within thee' é um optativo hebraico sem verbo expresso.
+    estado: proposed
+END ITEM
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    passage: Psa 122:8
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: salmista deseja o bem à cidade por amor dos irmãos
+    contexto: cidade; saudacao
+    trecho_kjv: I will now say, Peace be within thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] thee é o sufixo pronominal em bakh (pronome 'you' = yerushalaim), beneficiário do shalom (shalom) desejado na oração final.
+    chain: shalom -> DIRIGE_SE_A -> yerushalaim
+    nota: Fórmula de voto em oração final: 'Peace be within thee' é um optativo hebraico sem verbo expresso.
+    estado: to_confirm
+    revisao: Revisão automática: «Peace be within thee»: a paz é dirigida a Jerusalém como beneficiária, mas «within thee» é marcadamente locativo, o que sugere RESIDE_EM (a paz reside em Jerusalém) em vez de destinatário.
+END ITEM
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    passage: Psa 122:8
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: salmista deseja o bem à cidade por amor dos irmãos
+    contexto: cidade; saudacao
+    trecho_kjv: For my brethren and companions' sakes, I will now say, Peace be within thee.
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] «I will now say, Peace be within thee» — david diz/proclama a paz.
+    chain: david -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    passage: Psa 122:8
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: salmista deseja o bem à cidade por amor dos irmãos
+    contexto: cidade; saudacao
+    trecho_kjv: For my brethren and companions' sakes, I will now say, Peace be within thee.
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] «Peace be within thee» — a paz está dentro de Jerusalém (cf. v. 7 «within thy walls»).
+    chain: shalom -> RESIDE_EM -> yerushalaim
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

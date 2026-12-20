@@ -1,0 +1,23 @@
+SOURCE @sl_50_14
+END SOURCE
+
+ITEM @sl_50_14
+    verso: Sl 50.14
+    palavra: 4
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: orador ordenado a pagar votos ao Altíssimo
+    trecho_kjv: pay thy vows unto the most High
+    evidencia: [implícito] yisrael é o sujeito do verbo pay (veshalem), no imperativo; vows (neder) é o objeto que se paga; leelyon (elyon) é o destinatário com a preposição le.
+    chain: yisrael -> EXERCE -> shalam -> INCIDE_SOBRE -> neder
+    chain: shalam -> DIRIGE_SE_A -> elyon
+    nota: O sujeito é o segundo pessoa do imperativo, não escrito no hebraico; yisrael vem do referente fora do verso.
+    forma_he: וְשַׁלֵּם
+    translit: veshalem
+    trecho_he: וְשַׁלֵּם לְעֶלְיוֹן נְדָרֶיךָ׃
+    passage: Psa 50:14
+    contexto: Sl 50.11-17
+    estado: proposed
+END ITEM

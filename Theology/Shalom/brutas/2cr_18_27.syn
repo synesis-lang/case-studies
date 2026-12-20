@@ -1,0 +1,62 @@
+SOURCE @2cr_18_27
+END SOURCE
+
+ITEM @2cr_18_27
+    verso: 2Cr 18.27
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Micaiah responde ao rei sobre seu retorno seguro
+    trecho_kjv: If thou certainly return in peace, then hath not the LORD spoken by me
+    evidencia: A condicional im (se) liga shalom (shalom) como circunstância do retorno do rei (melekh): se ele retornar em paz, então yhwh não falou por Micaiah. shalom qualifica o modo do retorno.
+    chain: shalom -> QUALIFICA -> shuv
+    nota: A condicional im pressupõe a negação: se o rei retornar em paz, a profecia de yhwh por Micaiah seria falsa.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: אִם־שׁוֹב תָּשׁוּב בְּשָׁלוֹם לֹא־דִבֶּר יְהוָה בִּי
+    passage: 2Ch 18:27
+    contexto: 2Cr 18.24-30
+    estado: proposed
+END ITEM
+
+ITEM @2cr_18_27
+    verso: 2Cr 18.27
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Micaiah responde ao rei sobre seu retorno seguro
+    trecho_kjv: If thou certainly return in peace, then hath not the LORD spoken by me
+    evidencia: [implícito] thou é o sujeito do verbo tashuv (shuv), que tem shalom (shalom) como circunstância; o retorno é do rei (melekh), referenciado fora do verso.
+    chain: melekh -> EXERCE -> shuv -> MEIO_DE -> shalom
+    nota: A condicional im pressupõe a negação: se o rei retornar em paz, a profecia de yhwh por Micaiah seria falsa.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: אִם־שׁוֹב תָּשׁוּב בְּשָׁלוֹם לֹא־דִבֶּר יְהוָה בִּי
+    passage: 2Ch 18:27
+    contexto: 2Cr 18.24-30
+    estado: proposed
+END ITEM
+
+ITEM @2cr_18_27
+    verso: 2Cr 18.27
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Micaiah responde ao rei sobre seu retorno seguro
+    trecho_kjv: If thou certainly return in peace, then hath not the LORD spoken by me
+    evidencia: [implícito] thou é o sujeito do verbo tashuv (shuv); o retorno é do rei (melekh), referenciado fora do verso. shalom (shalom) é a circunstância desse retorno.
+    chain: melekh -> DIRIGE_SE_A -> shalom
+    nota: A condicional im pressupõe a negação: se o rei retornar em paz, a profecia de yhwh por Micaiah seria falsa.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: אִם־שׁוֹב תָּשׁוּב בְּשָׁלוֹם לֹא־דִבֶּר יְהוָה בִּי
+    passage: 2Ch 18:27
+    contexto: 2Cr 18.24-30
+    estado: proposed
+END ITEM

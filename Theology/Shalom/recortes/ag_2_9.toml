@@ -1,0 +1,53 @@
+# Recorte Ag 2.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ag_2_9"
+versos = "Ag 2.9"
+passage = "Hag 2:9"
+contexto = "Ag 2.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ag 2.9"
+kjv = "The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts."
+he = "גָּדוֹל יִהְיֶה כְּבוֹד הַבַּיִת הַזֶּה הָאַחֲרוֹן מִן־הָרִאשׁוֹן אָמַר יְהוָה צְבָאוֹת וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם נְאֻם יְהוָה צְבָאוֹת׃"
+translit = "gadol yihyeh kevod habayit hazeh haacharon min harishon amar YHWH tsevaot uvamaqom hazeh eten shalom neum YHWH tsevaot"
+contexto_referencia = "Ag 2.6-12"
+contexto_kjv = "(6) For thus saith the LORD of hosts; Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land; (7) And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, saith the LORD of hosts. (8) The silver is mine, and the gold is mine, saith the LORD of hosts. (9) The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts. (10) In the four and twentieth day of the ninth month, in the second year of Darius, came the word of the LORD by Haggai the prophet, saying, (11) Thus saith the LORD of hosts; Ask now the priests concerning the law, saying, (12) If one bear holy flesh in the skirt of his garment, and with his skirt do touch bread, or pottage, or wine, or oil, or any meat, shall it be holy? And the priests answered and said, No."
+
+[palavras]
+lista = [
+    "1 | gadol | NÓ gadol | adj. | great",
+    "2 | yihyeh | NÓ hayah | verbo | it will be | sujeito: kavod",
+    "3 | kevod | NÓ kavod | subst. | the splendor",
+    "4 | habayit | NÓ bayit | subst. | the house",
+    "5 | hazeh | pronome 'this' = bayit",
+    "6 | haacharon | NÓ acharon | adj. | latter",
+    "9 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "10 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "11 | tsevaot | NÓ tsava | subst. | of hosts",
+    "12 | uvamaqom | NÓ maqom | subst. | place",
+    "13 | hazeh | pronome 'this' = bayit",
+    "14 | eten | NÓ natan_v | verbo | I will give | sujeito: yhwh; objeto: shalom",
+    "15 | shalom | NÓ shalom | subst. | peace",
+    "16 | neum | NÓ neum | subst. | the utterance",
+    "17 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "18 | tsevaot | NÓ tsava | subst. | of hosts",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chagay", "daryavesh"]
+
+[analise]
+formas = ["1 גָּדוֹל", "2 יִהְיֶה", "3 כְּבוֹד", "4 הַבַּיִת", "5 הַזֶּה", "6 הָאַחֲרוֹן", "7 מִן־", "8 הָרִאשׁוֹן", "9 אָמַר", "10 יְהוָה", "11 צְבָאוֹת", "12 וּבַמָּקוֹם", "13 הַזֶּה", "14 אֶתֵּן", "15 שָׁלוֹם", "16 נְאֻם", "17 יְהוָה", "18 צְבָאוֹת"]
+morfologia = ["1 gadol Aamsa", "2 hayah Vqi3ms", "3 kavod Ncbsc", "4 bayit Ncmsa", "6 acharon Aamsa", "9 amar Vqp3ms", "10 yhwh Np", "11 tsava Ncbpa", "12 maqom Ncmsa", "14 natan_v Vqi1cs", "15 shalom Ncmsa", "16 neum Ncmsc", "17 yhwh Np", "18 tsava Ncbpa"]
+
+[[ocorrencias]]
+verso = "Ag 2.9"
+palavra = 15
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

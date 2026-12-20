@@ -1,0 +1,49 @@
+# Recorte 2Sm 19.30 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_19_30"
+versos = "2Sm 19.30"
+passage = "2Sa 19:30"
+contexto = "2Sm 19.27-33"
+verso_hebraico = "19.31"
+observacao = ""
+
+[texto]
+referencia = "2Sm 19.30"
+kjv = "And Mephibosheth said unto the king, Yea, let him take all, forasmuch as my lord the king is come again in peace unto his own house."
+he = "וַיֹּאמֶר מְפִיבֹשֶׁת אֶל־הַמֶּלֶךְ גַּם אֶת־הַכֹּל יִקָּח אַחֲרֵי אֲשֶׁר־בָּא אֲדֹנִי הַמֶּלֶך בְּשָׁלוֹם אֶל־בֵּיתוֹ׃"
+translit = "vayomer mefivoshet el hamelekh gam et hakol yiqach achare asher ba adoni hamelekh beshalom el beto"
+contexto_referencia = "2Sm 19.27-33"
+contexto_kjv = "(27) And he hath slandered thy servant unto my lord the king; but my lord the king is as an angel of God: do therefore what is good in thine eyes. (28) For all of my father's house were but dead men before my lord the king: yet didst thou set thy servant among them that did eat at thine own table. What right therefore have I yet to cry any more unto the king? (29) And the king said unto him, Why speakest thou any more of thy matters? I have said, Thou and Ziba divide the land. (30) And Mephibosheth said unto the king, Yea, let him take all, forasmuch as my lord the king is come again in peace unto his own house. (31) And Barzillai the Gileadite came down from Rogelim, and went over Jordan with the king, to conduct him over Jordan. (32) Now Barzillai was a very aged man, even fourscore years old: and he had provided the king of sustenance while he lay at Mahanaim; for he was a very great man. (33) And the king said unto Barzillai, Come thou over with me, and I will feed thee with me in Jerusalem."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: mefivoshet",
+    "2 | mefivoshet | NÓ mefivoshet | subst. | Mephibosheth",
+    "4 | hamelekh | NÓ melekh | subst. | king",
+    "7 | hakol | NÓ kol | subst. | everything",
+    "8 | yiqach | NÓ laqach | verbo | let him take | sujeito: tsiva; objeto: kol",
+    "11 | ba | NÓ bo | verbo | he has come | sujeito: adon",
+    "12 | adoni | NÓ adon | subst. | lord",
+    "12 | adoni | pronome 'my' = mefivoshet",
+    "13 | hamelekh | NÓ melekh | subst. | king",
+    "14 | beshalom | NÓ shalom | subst. | peace",
+    "16 | beto | NÓ bayit | subst. | house",
+    "16 | beto | pronome 'his' = adon",
+]
+referentes_fora_do_verso = ["tsiva"]
+nomes_no_contexto = ["barzilay", "machanayim", "roglim", "yarden", "yerushalaim"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 מְפִיבֹשֶׁת", "3 אֶל־", "4 הַמֶּלֶךְ", "5 גַּם", "6 אֶת־", "7 הַכֹּל", "8 יִקָּח", "9 אַחֲרֵי", "10 אֲשֶׁר־", "11 בָּא", "12 אֲדֹנִי", "13 הַמֶּלֶך", "14 בְּשָׁלוֹם", "15 אֶל־", "16 בֵּיתוֹ"]
+morfologia = ["1 amar Vqw3ms", "2 mefivoshet Np", "4 melekh Ncmsa", "7 kol Ncmsa", "8 laqach Vqj3ms", "11 bo Vqp3ms", "12 adon Ncmsc sufixo", "13 melekh Ncmsa", "14 shalom Ncmsa", "16 bayit Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "2Sm 19.30"
+palavra = 14
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

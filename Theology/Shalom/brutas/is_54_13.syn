@@ -1,0 +1,22 @@
+SOURCE @is_54_13
+END SOURCE
+
+ITEM @is_54_13
+    verso: Is 54.13
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Filhos serão ensinados pelo Senhor e terão grande bem-estar
+    trecho_kjv: And all thy children shall be taught of the LORD; and great shall be the peace of thy children.
+    evidencia: great (rav_a) qualifica shalom (shelom) como quantidade abundante; shalom (shelom) tem banayikh (ben_n) como genitivo possessivo, indicando a quem pertence; [implícito] a frase declara que shalom (shelom) será grande para os filhos de ani (a cidade).
+    chain: rav_a -> QUALIFICA -> shalom -> DIRIGE_SE_A -> ben_n
+    nota: O hebraico usa shelom (sh-l-m) com vogal curta, enquanto a lista de palavras registra shelom; a forma é a mesma raiz.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: וְרַב שְׁלוֹם בָּנָיִךְ
+    passage: Isa 54:13
+    contexto: Is 54.10-16
+    estado: proposed
+END ITEM

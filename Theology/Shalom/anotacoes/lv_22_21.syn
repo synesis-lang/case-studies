@@ -1,0 +1,101 @@
+SOURCE @lv_22_21
+END SOURCE
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    passage: Lev 22:21
+    palavra: 5
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: animal dado por voto deve ser perfeito, sem defeito
+    contexto: oferta; voto; inteireza
+    trecho_kjv: whosoever offereth a sacrifice of peace offerings unto the LORD
+    trecho_he: יַקְרִיב זֶבַח־שְׁלָמִים
+    evidencia: O sujeito [implícito] de yaqriv (qarav) é ish, que apresenta (qarav) zevach (sacrifício) de shelem (oferta pacífica) como objeto direto do verbo de oferecer.
+    chain: qarav -> INCIDE_SOBRE -> shelem
+    nota: O hebraico usa a forma plural shelamim (שְׁלָמִים); a KJV traduz 'offerings' no plural.
+    estado: to_confirm
+    revisao: Revisão automática: objeto direto de "yaqriv" é "zevach"; "shelamim" é genitivo dependente, não o objeto direto
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    passage: Lev 22:21
+    palavra: 5
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: animal dado por voto deve ser perfeito, sem defeito
+    contexto: oferta; voto; inteireza
+    trecho_kjv: a sacrifice of peace offerings unto the LORD
+    trecho_he: שְׁלָמִים לַיהוָה
+    evidencia: A preposição lamed em layhvah (yhwh) indica o destinatário do sacrifício que inclui shelem (oferta pacífica).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    estado: proposed
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    passage: Lev 22:21
+    palavra: 5
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: animal dado por voto deve ser perfeito, sem defeito
+    contexto: oferta; voto; inteireza
+    trecho_kjv: a sacrifice of peace offerings
+    trecho_he: זֶבַח־שְׁלָמִים
+    evidencia: Shelem (oferta pacífica) aparece em estado construto com zevach (sacrifício), especificando o tipo de sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    estado: to_confirm
+    revisao: Revisão automática: "zevach shelamim" é cadeia genitiva, não coordenação; pode ser QUALIFICA
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    passage: Lev 22:21
+    palavra: 5
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: animal dado por voto deve ser perfeito, sem defeito
+    contexto: oferta; voto; inteireza
+    trecho_kjv: peace offerings unto the LORD to accomplish his vow, or a freewill offering
+    trecho_he: שְׁלָמִים לַיהוָה לְפַלֵּא
+    evidencia: A preposição lamed em lefale (pala, cumprir) indica a finalidade da oferta: shelem (oferta pacífica) é oferecida para cumprir neder (voto) ou como nedavah (oferta voluntária).
+    chain: shelem -> MEIO_DE -> pala
+    estado: proposed
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    passage: Lev 22:21
+    palavra: 5
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: animal dado por voto deve ser perfeito, sem defeito
+    contexto: oferta; voto; inteireza
+    trecho_kjv: whosoever offereth a sacrifice of peace offerings unto the LORD
+    trecho_he: שְׁלָמִים לַיהוָה לְפַלֵּא־נֶדֶר אוֹ לִנְדָבָה
+    evidencia: "zevach shelamim ... o lindavah" — oferta de paz e oferta voluntária em série alternativa
+    chain: shelem -> ASSOCIA_SE_A -> nedavah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

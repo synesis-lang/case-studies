@@ -1,0 +1,62 @@
+SOURCE @1sm_20_7
+END SOURCE
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jonathan explica a David a resposta do pai caso ele pergunte
+    trecho_kjv: If he say thus, It is well; thy servant shall have peace
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan, cujo consentimento é hipotético; shalom é o predicativo do que será de eved (David), chamado "thy servant"; a oração condicional afirma o resultado.
+    chain: av -> CONCEDE -> shalom -> DIRIGE_SE_A -> david
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אִם־כֹּה יֹאמַר טוֹב שָׁלוֹם לְעַבְדֶּךָ
+    passage: 1Sa 20:7
+    contexto: 1Sm 20.4-10
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jonathan explica a David a resposta do pai caso ele pergunte
+    trecho_kjv: It is well; thy servant shall have peace
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan; yomar ("say") é o verbo da condicional que antecede shalom como predicativo do resultado; a resposta favorável do pai produz shalom.
+    chain: yomar -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אִם־כֹּה יֹאמַר טוֹב שָׁלוֹם לְעַבְדֶּךָ
+    passage: 1Sa 20:7
+    contexto: 1Sm 20.4-10
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jonathan explica a David a resposta do pai caso ele pergunte
+    trecho_kjv: It is well; thy servant shall have peace
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan; yomar ("say") é o verbo da condicional que antecede shalom como predicativo do resultado; a resposta favorável do pai produz shalom.
+    chain: av -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אִם־כֹּה יֹאמַר טוֹב שָׁלוֹם לְעַבְדֶּךָ
+    passage: 1Sa 20:7
+    contexto: 1Sm 20.4-10
+    estado: proposed
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @gn_26_29
+END SOURCE
+
+ITEM @gn_26_29
+    verso: Gn 26.29
+    passage: Gen 26:29
+    palavra: 14
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Abimeleque lembra que deixou Isaque partir sem lhe fazer mal
+    contexto: acordo; despedida
+    trecho_kjv: and have sent thee away in peace
+    trecho_he: וַנְּשַׁלֵּחֲךָ בְּשָׁלוֹם
+    evidencia: 'em paz' (beshalom) é a circunstância do envio (vaneshalechakha), e não o envio sendo meio da paz.
+    chain: shalom -> MEIO_DE -> shalach
+    estado: revised
+    revisao: Revisão automática: antes, shalach MEIO_DE shalom
+END ITEM

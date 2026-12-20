@@ -1,0 +1,62 @@
+SOURCE @dn_5_26
+END SOURCE
+
+ITEM @dn_5_26
+    verso: Dn 5.26
+    passage: Dan 5:26
+    palavra: 8
+    forma_he: וְהַשְׁלְמַהּ
+    translit: vehashlemah
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Daniel lê na parede que o reino chegou ao fim
+    contexto: obra
+    trecho_kjv: God hath numbered thy kingdom, and finished it
+    trecho_he: אֱלָהָא מַלְכוּתָךְ וְהַשְׁלְמַהּ
+    evidencia: God (elah) é o sujeito do verbo shelem_ar (vehashlemah), que conclui o reino (malkhu) de bar_h1247; o objeto é o sufixo 'it' (= malkhu).
+    chain: elah -> CONCEDE -> shelem_ar
+    nota: O verbo aramaico shelem_ar aqui significa 'encerrou, completou' o reino, não desejar ou conceder paz.
+    estado: proposed
+END ITEM
+
+ITEM @dn_5_26
+    verso: Dn 5.26
+    passage: Dan 5:26
+    palavra: 8
+    forma_he: וְהַשְׁלְמַהּ
+    translit: vehashlemah
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Daniel lê na parede que o reino chegou ao fim
+    contexto: obra
+    trecho_kjv: God hath numbered thy kingdom, and finished it
+    trecho_he: מַלְכוּתָךְ וְהַשְׁלְמַהּ
+    evidencia: God (elah) é o sujeito do verbo shelem_ar (vehashlemah), que conclui o reino (malkhu) de bar_h1247; o objeto é o sufixo 'it' (= malkhu).
+    chain: shelem_ar -> INCIDE_SOBRE -> malkhu
+    nota: O verbo aramaico shelem_ar aqui significa 'encerrou, completou' o reino, não desejar ou conceder paz.
+    estado: proposed
+END ITEM
+
+ITEM @dn_5_26
+    verso: Dn 5.26
+    passage: Dan 5:26
+    palavra: 8
+    forma_he: וְהַשְׁלְמַהּ
+    translit: vehashlemah
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Daniel lê na parede que o reino chegou ao fim
+    contexto: obra
+    trecho_kjv: This is the interpretation of the thing: MENE; God hath numbered thy kingdom, and finished it.
+    trecho_he: מְנָה־אֱלָהָא מַלְכוּתָךְ וְהַשְׁלְמַהּ
+    evidencia: 'he has numbered ... and finished it' — os dois verbos coordenados sobre o mesmo sujeito elah.
+    chain: shelem_ar -> ASSOCIA_SE_A -> menah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

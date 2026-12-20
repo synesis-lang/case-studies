@@ -1,0 +1,57 @@
+# Recorte 2Cr 7.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_7_7"
+versos = "2Cr 7.7"
+passage = "2Ch 7:7"
+contexto = "2Cr 7.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 7.7"
+kjv = "Moreover Solomon hallowed the middle of the court that was before the house of the LORD: for there he offered burnt offerings, and the fat of the peace offerings, because the brasen altar which Solomon had made was not able to receive the burnt offerings, and the meat offerings, and the fat."
+he = "וַיְקַדֵּשׁ שְׁלֹמֹה אֶת־תּוֹךְ הֶחָצֵר אֲשֶׁר לִפְנֵי בֵית־יְהוָה כִּי־עָשָׂה שָׁם הָעֹלוֹת וְאֵת חֶלְבֵי הַשְּׁלָמִים כִּי־מִזְבַּח הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה שְׁלֹמֹה לֹא יָכוֹל לְהָכִיל אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֶת־הַחֲלָבִים׃"
+translit = "vayqadesh shelomoh et tokh hechatser asher lifne vet YHWH ki asah sham haolot veet chelve hashelamim ki mizbach hanechoshet asher asah shelomoh lo yakhol lehakhil et haolah veet haminchah veet hachalavim"
+contexto_referencia = "2Cr 7.4-10"
+contexto_kjv = "(4) Then the king and all the people offered sacrifices before the LORD. (5) And king Solomon offered a sacrifice of twenty and two thousand oxen, and an hundred and twenty thousand sheep: so the king and all the people dedicated the house of God. (6) And the priests waited on their offices: the Levites also with instruments of musick of the LORD, which David the king had made to praise the LORD, because his mercy endureth for ever, when David praised by their ministry; and the priests sounded trumpets before them, and all Israel stood. (7) Moreover Solomon hallowed the middle of the court that was before the house of the LORD: for there he offered burnt offerings, and the fat of the peace offerings, because the brasen altar which Solomon had made was not able to receive the burnt offerings, and the meat offerings, and the fat. (8) Also at the same time Solomon kept the feast seven days, and all Israel with him, a very great congregation, from the entering in of Hamath unto the river of Egypt. (9) And in the eighth day they made a solemn assembly: for they kept the dedication of the altar seven days, and the feast seven days. (10) And on the three and twentieth day of the seventh month he sent the people away into their tents, glad and merry in heart for the goodness that the LORD had shewed unto David, and to Solomon, and to Israel his people."
+
+[palavras]
+lista = [
+    "1 | vayqadesh | NÓ qadash | verbo | he consecrated | sujeito: shelomoh; objeto: tavekh",
+    "2 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "4 | tokh | NÓ tavekh | subst. | the middle",
+    "5 | hechatser | NÓ chatser | subst. | the courtyard",
+    "7 | lifne | NÓ paneh | subst. | before",
+    "8 | vet | NÓ bayit | subst. | the house",
+    "9 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "11 | asah | NÓ asah | verbo | he offered | sujeito: shelomoh; objeto: olah, chelev",
+    "13 | haolot | NÓ olah | subst. | offerings",
+    "15 | chelve | NÓ chelev | subst. | the fat(s)",
+    "16 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "18 | mizbach | NÓ mizbeach | subst. | the altar",
+    "19 | hanechoshet | NÓ nechoshet | subst. | bronze",
+    "21 | asah | NÓ asah | verbo | he had made | sujeito: shelomoh; objeto: mizbeach",
+    "22 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "24 | yakhol | NÓ yakhol | verbo | it was able | sujeito: mizbeach",
+    "25 | lehakhil | NÓ kul | verbo | contain | sujeito: mizbeach",
+    "27 | haolah | NÓ olah | subst. | offering[s]",
+    "29 | haminchah | NÓ minchah | subst. | offering[s]",
+    "31 | hachalavim | NÓ chelev | subst. | fat(s)",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chamat", "david", "lev", "mitsrayim", "yisrael"]
+
+[analise]
+formas = ["1 וַיְקַדֵּשׁ", "2 שְׁלֹמֹה", "3 אֶת־", "4 תּוֹךְ", "5 הֶחָצֵר", "6 אֲשֶׁר", "7 לִפְנֵי", "8 בֵית־", "9 יְהוָה", "10 כִּי־", "11 עָשָׂה", "12 שָׁם", "13 הָעֹלוֹת", "14 וְאֵת", "15 חֶלְבֵי", "16 הַשְּׁלָמִים", "17 כִּי־", "18 מִזְבַּח", "19 הַנְּחֹשֶׁת", "20 אֲשֶׁר", "21 עָשָׂה", "22 שְׁלֹמֹה", "23 לֹא", "24 יָכוֹל", "25 לְהָכִיל", "26 אֶת־", "27 הָעֹלָה", "28 וְאֶת־", "29 הַמִּנְחָה", "30 וְאֶת־", "31 הַחֲלָבִים"]
+morfologia = ["1 qadash Vpw3ms", "2 shelomoh Np", "4 tavekh Ncmsc", "5 chatser Ncbsa", "7 paneh Ncbpc", "8 bayit Ncmsc", "9 yhwh Np", "11 asah Vqp3ms", "13 olah Ncfpa", "15 chelev Ncmpc", "16 shelem Ncmpa", "18 mizbeach Ncmsc", "19 nechoshet Ncfsa", "21 asah Vqp3ms", "22 shelomoh Np", "24 yakhol Vqp3ms", "25 kul Vhc", "27 olah Ncfsa", "29 minchah Ncfsa", "31 chelev Ncmpa"]
+
+[[ocorrencias]]
+verso = "2Cr 7.7"
+palavra = 16
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

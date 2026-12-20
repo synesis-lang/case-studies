@@ -1,0 +1,50 @@
+# Recorte Ex 22.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_1"
+versos = "Ex 22.1"
+passage = "Exo 22:1"
+contexto = "Ex 21.34-22.4"
+verso_hebraico = "21.37"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.1"
+kjv = "If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep."
+he = "כִּי יִגְנֹב־אִישׁ שׁוֹר אוֹ־שֶׂה וּטְבָחוֹ אוֹ מְכָרוֹ חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחַת הַשּׁוֹר וְאַרְבַּע־צֹאן תַּחַת הַשֶּׂה׃"
+translit = "ki yignov ish shor o seh utvacho o mekharo chamishah vaqar yeshalem tachat hashor vearba tson tachat haseh"
+contexto_referencia = "Ex 21.34-22.4"
+contexto_kjv = "(34) The owner of the pit shall make it good, and give money unto the owner of them; and the dead beast shall be his. (35) And if one man's ox hurt another's, that he die; then they shall sell the live ox, and divide the money of it; and the dead ox also they shall divide. (36) Or if it be known that the ox hath used to push in time past, and his owner hath not kept him in; he shall surely pay ox for ox; and the dead shall be his own. (1) If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep. (2) If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. (3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft. (4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double."
+
+[palavras]
+lista = [
+    "2 | yignov | NÓ ganav_v | verbo | he will steal | sujeito: ish; objeto: shor, seh",
+    "3 | ish | NÓ ish | subst. | anyone",
+    "4 | shor | NÓ shor | subst. | an ox",
+    "6 | seh | NÓ seh | subst. | a sheep",
+    "7 | utvacho | NÓ tavach | verbo | he | sujeito: ish",
+    "7 | utvacho | pronome 'will slaughter it' = shor, seh",
+    "9 | mekharo | NÓ makhar | verbo | he | sujeito: ish",
+    "9 | mekharo | pronome 'has sold it' = shor, seh",
+    "11 | vaqar | NÓ baqar | subst. | cattle",
+    "12 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: ish; objeto: baqar",
+    "14 | hashor | NÓ shor | subst. | ox",
+    "16 | tson | NÓ tson | subst. | sheep",
+    "18 | haseh | NÓ seh | subst. | sheep",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 יִגְנֹב־", "3 אִישׁ", "4 שׁוֹר", "5 אוֹ־", "6 שֶׂה", "7 וּטְבָחוֹ", "8 אוֹ", "9 מְכָרוֹ", "10 חֲמִשָּׁה", "11 בָקָר", "12 יְשַׁלֵּם", "13 תַּחַת", "14 הַשּׁוֹר", "15 וְאַרְבַּע־", "16 צֹאן", "17 תַּחַת", "18 הַשֶּׂה"]
+morfologia = ["2 ganav_v Vqi3ms", "3 ish Ncmsa", "4 shor Ncmsa", "6 seh Ncbsa", "7 tavach Vqq3ms sufixo", "9 makhar Vqp3ms sufixo", "11 baqar Ncbsa", "12 shalam Vpi3ms", "14 shor Ncmsa", "16 tson Ncbsa", "18 seh Ncbsa"]
+
+[[ocorrencias]]
+verso = "Ex 22.1"
+palavra = 12
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restore"
+glosa = "he will repay"

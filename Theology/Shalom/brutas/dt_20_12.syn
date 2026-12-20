@@ -1,0 +1,42 @@
+SOURCE @dt_20_12
+END SOURCE
+
+ITEM @dt_20_12
+    verso: Dt 20.12
+    palavra: 3
+    lema: shalam
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Cidade que recusa acordo e declara guerra a Israel
+    trecho_kjv: if it will make no peace with thee
+    evidencia: [implícito] it é o sujeito da negação da oração condicional; o verbo shalam (shalam) é negado por lo, e a cidade (ir) é quem não faz a ação.
+    chain: ir -> EXERCE -> shalam
+    nota: A negação lo impede que a cidade exercite shalam; a ação é afirmada apenas na sua ausência.
+    forma_he: תַשְׁלִים
+    translit: tashlim
+    trecho_he: וְאִם־לֹא תַשְׁלִים עִמָּךְ
+    passage: Deu 20:12
+    contexto: Dt 20.9-15
+    estado: proposed
+END ITEM
+
+ITEM @dt_20_12
+    verso: Dt 20.12
+    palavra: 3
+    lema: shalam
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Cidade que recusa acordo e declara guerra a Israel
+    trecho_kjv: if it will make no peace with thee
+    evidencia: thee é o sufixo pronominal imakh, que se refere a am; a preposição im marca o destinatário da ação negada de shalam (shalam).
+    chain: shalam -> DIRIGE_SE_A -> am
+    nota: A preposição im com o sufixo pronominal indica com quem a cidade deveria fazer acordo.
+    forma_he: תַשְׁלִים
+    translit: tashlim
+    trecho_he: תַשְׁלִים עִמָּךְ
+    passage: Deu 20:12
+    contexto: Dt 20.9-15
+    estado: proposed
+END ITEM

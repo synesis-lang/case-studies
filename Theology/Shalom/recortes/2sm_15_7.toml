@@ -1,0 +1,50 @@
+# Recorte 2Sm 15.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_15_7"
+versos = "2Sm 15.7"
+passage = "2Sa 15:7"
+contexto = "2Sm 15.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 15.7"
+kjv = "And it came to pass after forty years, that Absalom said unto the king, I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron."
+he = "וַיְהִי מִקֵּץ אַרְבָּעִים שָׁנָה וַיֹּאמֶר אַבְשָׁלוֹם אֶל־הַמֶּלֶךְ אֵלֲכָה נָּא וַאֲשַׁלֵּם אֶת־נִדְרִי אֲשֶׁר־נָדַרְתִּי לַיהוָה בְּחֶבְרוֹן׃"
+translit = "vayhi miqets arbaim shanah vayomer avshalom el hamelekh elakhah na vaashalem et nidri asher nadarti layhvah bechevron"
+contexto_referencia = "2Sm 15.4-10"
+contexto_kjv = "(4) Absalom said moreover, Oh that I were made judge in the land, that every man which hath any suit or cause might come unto me, and I would do him justice! (5) And it was so, that when any man came nigh to him to do him obeisance, he put forth his hand, and took him, and kissed him. (6) And on this manner did Absalom to all Israel that came to the king for judgment: so Absalom stole the hearts of the men of Israel. (7) And it came to pass after forty years, that Absalom said unto the king, I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron. (8) For thy servant vowed a vow while I abode at Geshur in Syria, saying, If the LORD shall bring me again indeed to Jerusalem, then I will serve the LORD. (9) And the king said unto him, Go in peace. So he arose, and went to Hebron. (10) But Absalom sent spies throughout all the tribes of Israel, saying, As soon as ye hear the sound of the trumpet, then ye shall say, Absalom reigneth in Hebron."
+
+[palavras]
+lista = [
+    "1 | vayhi | NÓ hayah | verbo | it was",
+    "2 | miqets | NÓ qets | subst. | end",
+    "4 | shanah | NÓ shanah | subst. | year[s]",
+    "5 | vayomer | NÓ amar | verbo | he said | sujeito: avshalom",
+    "6 | avshalom | NÓ avshalom | subst. | Absalom",
+    "8 | hamelekh | NÓ melekh | subst. | king",
+    "9 | elakhah | NÓ halakh_v | verbo | let me go | sujeito: avshalom",
+    "11 | vaashalem | NÓ shalam | verbo | that I may pay | sujeito: avshalom; objeto: neder",
+    "13 | nidri | NÓ neder | subst. | vow",
+    "13 | nidri | pronome 'my' = avshalom",
+    "15 | nadarti | NÓ nadar | verbo | I vowed | sujeito: avshalom; objeto: neder",
+    "16 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "17 | bechevron | NÓ chevron | subst. | Hebron",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aram", "geshur", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וַיְהִי", "2 מִקֵּץ", "3 אַרְבָּעִים", "4 שָׁנָה", "5 וַיֹּאמֶר", "6 אַבְשָׁלוֹם", "7 אֶל־", "8 הַמֶּלֶךְ", "9 אֵלֲכָה", "10 נָּא", "11 וַאֲשַׁלֵּם", "12 אֶת־", "13 נִדְרִי", "14 אֲשֶׁר־", "15 נָדַרְתִּי", "16 לַיהוָה", "17 בְּחֶבְרוֹן"]
+morfologia = ["1 hayah Vqw3ms", "2 qets Ncmsc", "4 shanah Ncfsa", "5 amar Vqw3ms", "6 avshalom Np", "8 melekh Ncmsa", "9 halakh_v Vqh1cs", "11 shalam Vph1cs", "13 neder Ncmsc sufixo", "15 nadar Vqp1cs", "16 yhwh Np", "17 chevron Np"]
+
+[[ocorrencias]]
+verso = "2Sm 15.7"
+palavra = 11
+forma_he = "וַאֲשַׁלֵּם"
+translit = "vaashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vph1cs"
+termo_kjv = "pay"
+glosa = "that I may pay"

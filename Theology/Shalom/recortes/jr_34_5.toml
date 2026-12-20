@@ -1,0 +1,57 @@
+# Recorte Jr 34.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_34_5"
+versos = "Jr 34.5"
+passage = "Jer 34:5"
+contexto = "Jr 34.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 34.5"
+kjv = "But thou shalt die in peace: and with the burnings of thy fathers, the former kings which were before thee, so shall they burn odours for thee; and they will lament thee, saying, Ah lord! for I have pronounced the word, saith the LORD."
+he = "בְּשָׁלוֹם תָּמוּת וּכְמִשְׂרְפוֹת אֲבוֹתֶיךָ הַמְּלָכִים הָרִאשֹׁנִים אֲשֶׁר־הָיוּ לְפָנֶיךָ כֵּן יִשְׂרְפוּ־לָךְ וְהוֹי אָדוֹן יִסְפְּדוּ־לָךְ כִּי־דָבָר אֲנִי־דִבַּרְתִּי נְאֻם־יְהוָה׃"
+translit = "beshalom tamut ukhmisrefot avotekha hamelakhim harishonim asher hayu lefanekha ken yisrefu lakh vehoy adon yispedu lakh ki davar ani dibarti neum YHWH"
+contexto_referencia = "Jr 34.2-8"
+contexto_kjv = "(2) Thus saith the LORD, the God of Israel; Go and speak to Zedekiah king of Judah, and tell him, Thus saith the LORD; Behold, I will give this city into the hand of the king of Babylon, and he shall burn it with fire: (3) And thou shalt not escape out of his hand, but shalt surely be taken, and delivered into his hand; and thine eyes shall behold the eyes of the king of Babylon, and he shall speak with thee mouth to mouth, and thou shalt go to Babylon. (4) Yet hear the word of the LORD, O Zedekiah king of Judah; Thus saith the LORD of thee, Thou shalt not die by the sword: (5) But thou shalt die in peace: and with the burnings of thy fathers, the former kings which were before thee, so shall they burn odours for thee; and they will lament thee, saying, Ah lord! for I have pronounced the word, saith the LORD. (6) Then Jeremiah the prophet spake all these words unto Zedekiah king of Judah in Jerusalem, (7) When the king of Babylon's army fought against Jerusalem, and against all the cities of Judah that were left, against Lachish, and against Azekah: for these defenced cities remained of the cities of Judah. (8) This is the word that came unto Jeremiah from the LORD, after that the king Zedekiah had made a covenant with all the people which were at Jerusalem, to proclaim liberty unto them;"
+
+[palavras]
+lista = [
+    "1 | beshalom | NÓ shalom | subst. | peace",
+    "2 | tamut | NÓ mut | verbo | you will die | sujeito: tsidqiyahu",
+    "3 | ukhmisrefot | NÓ misrefot | subst. | the burnings",
+    "4 | avotekha | NÓ av | subst. | your fathers",
+    "4 | avotekha | pronome 'your' = tsidqiyahu",
+    "5 | hamelakhim | NÓ melekh | subst. | kings",
+    "6 | harishonim | NÓ rishon | adj. | former",
+    "8 | hayu | NÓ hayah | verbo | they were | sujeito: melekh",
+    "9 | lefanekha | NÓ paneh | subst. | ",
+    "9 | lefanekha | pronome 'you' = tsidqiyahu",
+    "11 | yisrefu | NÓ saraf | verbo | people will burn | sujeito: yehudah",
+    "12 | lakh | pronome 'you' = tsidqiyahu",
+    "14 | adon | NÓ adon | subst. | O lord",
+    "15 | yispedu | NÓ safad | verbo | they will mourn | sujeito: yehudah",
+    "16 | lakh | pronome 'you' = tsidqiyahu",
+    "18 | davar | NÓ davar | subst. | a promise",
+    "19 | ani | pronome 'I' = yhwh",
+    "20 | dibarti | NÓ davar_v | verbo | I have spoken | objeto: davar",
+    "21 | neum | NÓ neum | subst. | the utterance",
+    "22 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = ["tsidqiyahu", "yehudah"]
+nomes_no_contexto = ["azeqah", "bavel", "lakhish", "yerushalaim", "yirmeyahu", "yisrael"]
+
+[analise]
+formas = ["1 בְּשָׁלוֹם", "2 תָּמוּת", "3 וּכְמִשְׂרְפוֹת", "4 אֲבוֹתֶיךָ", "5 הַמְּלָכִים", "6 הָרִאשֹׁנִים", "7 אֲשֶׁר־", "8 הָיוּ", "9 לְפָנֶיךָ", "10 כֵּן", "11 יִשְׂרְפוּ־", "12 לָךְ", "13 וְהוֹי", "14 אָדוֹן", "15 יִסְפְּדוּ־", "16 לָךְ", "17 כִּי־", "18 דָבָר", "19 אֲנִי־", "20 דִבַּרְתִּי", "21 נְאֻם־", "22 יְהוָה"]
+morfologia = ["1 shalom Ncmsa", "2 mut Vqi2ms", "3 misrefot Ncfpc", "4 av Ncmpc sufixo", "5 melekh Ncmpa", "6 rishon Aampa", "8 hayah Vqp3cp", "9 paneh Ncbpc sufixo", "11 saraf Vqi3mp", "14 adon Ncmsa", "15 safad Vqi3mp", "18 davar Ncmsa", "20 davar_v Vpp1cs", "21 neum Ncmsc", "22 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Jr 34.5"
+palavra = 1
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

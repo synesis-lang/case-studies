@@ -1,0 +1,57 @@
+# Recorte 2Cr 30.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_30_22"
+versos = "2Cr 30.22"
+passage = "2Ch 30:22"
+contexto = "2Cr 30.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 30.22"
+kjv = "And Hezekiah spake comfortably unto all the Levites that taught the good knowledge of the LORD: and they did eat throughout the feast seven days, offering peace offerings, and making confession to the LORD God of their fathers."
+he = "וַיְדַבֵּר יְחִזְקִיָּהוּ עַל־לֵב כָּל־הַלְוִיִּם הַמַּשְׂכִּילִים שֵׂכֶל־טוֹב לַיהוָה וַיֹּאכְלוּ אֶת־הַמּוֹעֵד שִׁבְעַת הַיָּמִים מְזַבְּחִים זִבְחֵי שְׁלָמִים וּמִתְוַדִּים לַיהוָה אֱלֹהֵי אֲבוֹתֵיהֶם׃"
+translit = "vaydaber yechizqiyahu al lev kal halviyim hamaskilim sekhel tov layhvah vayokhlu et hamoed shivat hayamim mezabchim zivche shelamim umitvadim layhvah elohe avotehem"
+contexto_referencia = "2Cr 30.19-25"
+contexto_kjv = "(19) That prepareth his heart to seek God, the LORD God of his fathers, though he be not cleansed according to the purification of the sanctuary. (20) And the LORD hearkened to Hezekiah, and healed the people. (21) And the children of Israel that were present at Jerusalem kept the feast of unleavened bread seven days with great gladness: and the Levites and the priests praised the LORD day by day, singing with loud instruments unto the LORD. (22) And Hezekiah spake comfortably unto all the Levites that taught the good knowledge of the LORD: and they did eat throughout the feast seven days, offering peace offerings, and making confession to the LORD God of their fathers. (23) And the whole assembly took counsel to keep other seven days: and they kept other seven days with gladness. (24) For Hezekiah king of Judah did give to the congregation a thousand bullocks and seven thousand sheep; and the princes gave to the congregation a thousand bullocks and ten thousand sheep: and a great number of priests sanctified themselves. (25) And all the congregation of Judah, with the priests and the Levites, and all the congregation that came out of Israel, and the strangers that came out of the land of Israel, and that dwelt in Judah, rejoiced."
+
+[palavras]
+lista = [
+    "1 | vaydaber | NÓ davar_v | verbo | he spoke | sujeito: yechizqiyahu",
+    "2 | yechizqiyahu | NÓ yechizqiyahu | subst. | Hezekiah",
+    "4 | lev | NÓ lev | subst. | the heart",
+    "5 | kal | NÓ kol | subst. | of all",
+    "6 | halviyim | NÓ levi_n | subst. | Levites",
+    "7 | hamaskilim | NÓ sakhal_v | verbo | were] understanding | sujeito: levi_n",
+    "8 | sekhel | NÓ sekhel | subst. | understanding",
+    "9 | tov | NÓ tov_a | adj. | good",
+    "10 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "11 | vayokhlu | NÓ akhal | verbo | they ate | sujeito: levi_n; objeto: moed",
+    "13 | hamoed | NÓ moed | subst. | feast",
+    "15 | hayamim | NÓ yom | subst. | days",
+    "16 | mezabchim | NÓ zavach | verbo | sacrificing | sujeito: levi_n; objeto: zevach",
+    "17 | zivche | NÓ zevach | subst. | sacrifices",
+    "18 | shelamim | NÓ shelem | subst. | of peace offerings",
+    "19 | umitvadim | NÓ yadah | verbo | giving thanks | sujeito: levi_n",
+    "20 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "21 | elohe | NÓ elohim | subst. | the God",
+    "22 | avotehem | NÓ av | subst. | their ancestors",
+    "22 | avotehem | pronome 'their' = levi_n",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chizqiyahu", "yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וַיְדַבֵּר", "2 יְחִזְקִיָּהוּ", "3 עַל־", "4 לֵב", "5 כָּל־", "6 הַלְוִיִּם", "7 הַמַּשְׂכִּילִים", "8 שֵׂכֶל־", "9 טוֹב", "10 לַיהוָה", "11 וַיֹּאכְלוּ", "12 אֶת־", "13 הַמּוֹעֵד", "14 שִׁבְעַת", "15 הַיָּמִים", "16 מְזַבְּחִים", "17 זִבְחֵי", "18 שְׁלָמִים", "19 וּמִתְוַדִּים", "20 לַיהוָה", "21 אֱלֹהֵי", "22 אֲבוֹתֵיהֶם"]
+morfologia = ["1 davar_v Vpw3ms", "2 yechizqiyahu Np", "4 lev Ncmsc", "5 kol Ncmsc", "6 levi_n Ngmpa", "7 sakhal_v Vhrmpa", "8 sekhel Ncmsc", "9 tov_a Aamsa", "10 yhwh Np", "11 akhal Vqw3mp", "13 moed Ncmsa", "15 yom Ncmpa", "16 zavach Vprmpa", "17 zevach Ncmpc", "18 shelem Ncmpa", "19 yadah Vtrmpa", "20 yhwh Np", "21 elohim Ncmpc", "22 av Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "2Cr 30.22"
+palavra = 18
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "peace"
+glosa = "of peace offerings"

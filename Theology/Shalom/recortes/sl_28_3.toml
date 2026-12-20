@@ -1,0 +1,49 @@
+# Recorte Sl 28.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_28_3"
+versos = "Sl 28.3"
+passage = "Psa 28:3"
+contexto = "Sl 27.14-28.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 28.3"
+kjv = "Draw me not away with the wicked, and with the workers of iniquity, which speak peace to their neighbours, but mischief is in their hearts."
+he = "אַל־תִּמְשְׁכֵנִי עִם־רְשָׁעִים וְעִם־פֹּעֲלֵי אָוֶן דֹּבְרֵי שָׁלוֹם עִם־רֵעֵיהֶם וְרָעָה בִּלְבָבָם׃"
+translit = "al timshekheni im reshaim veim poale aven dovre shalom im reehem veraah bilvavam"
+contexto_referencia = "Sl 27.14-28.6"
+contexto_kjv = "(14) Wait on the LORD: be of good courage, and he shall strengthen thine heart: wait, I say, on the LORD. (1) Unto thee will I cry, O LORD my rock; be not silent to me: lest, if thou be silent to me, I become like them that go down into the pit. (2) Hear the voice of my supplications, when I cry unto thee, when I lift up my hands toward thy holy oracle. (3) Draw me not away with the wicked, and with the workers of iniquity, which speak peace to their neighbours, but mischief is in their hearts. (4) Give them according to their deeds, and according to the wickedness of their endeavours: give them after the work of their hands; render to them their desert. (5) Because they regard not the works of the LORD, nor the operation of his hands, he shall destroy them, and not build them up. (6) Blessed be the LORD, because he hath heard the voice of my supplications."
+
+[palavras]
+lista = [
+    "2 | timshekheni | NÓ mashakh | verbo | drag | sujeito: tsur",
+    "2 | timshekheni | pronome 'me away' = david",
+    "4 | reshaim | NÓ rasha_a | adj. | wicked [people]",
+    "6 | poale | NÓ paal | verbo | [those who] do | objeto: aven",
+    "7 | aven | NÓ aven | subst. | (of) wickedness",
+    "8 | dovre | NÓ davar_v | verbo | [who] speak | sujeito: rasha_a, paal; objeto: shalom",
+    "9 | shalom | NÓ shalom | subst. | (of) peace",
+    "11 | reehem | NÓ rea | subst. | neighbors",
+    "11 | reehem | pronome 'their' = rasha_a, paal",
+    "12 | veraah | NÓ raah_n | subst. | evil",
+    "13 | bilvavam | NÓ levav | subst. | heart",
+    "13 | bilvavam | pronome 'their' = rasha_a, paal",
+]
+referentes_fora_do_verso = ["david", "tsur"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 אַל־", "2 תִּמְשְׁכֵנִי", "3 עִם־", "4 רְשָׁעִים", "5 וְעִם־", "6 פֹּעֲלֵי", "7 אָוֶן", "8 דֹּבְרֵי", "9 שָׁלוֹם", "10 עִם־", "11 רֵעֵיהֶם", "12 וְרָעָה", "13 בִּלְבָבָם"]
+morfologia = ["2 mashakh Vqj2ms sufixo", "4 rasha_a Aampa", "6 paal Vqrmpc", "7 aven Ncmsa", "8 davar_v Vqrmpc", "9 shalom Ncmsa", "11 rea Ncmpc sufixo", "12 raah_n Ncfsa", "13 levav Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 28.3"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "(of) peace"

@@ -1,0 +1,122 @@
+SOURCE @nm_7_77
+END SOURCE
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: for a sacrifice of peace offerings
+    evidencia: hashelamim (shelem) aparece em estado constructivo dependente de zevach (sacrifice), indicando a modalidade do sacrifício; a frase afirma a oferta de Pagiel.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico é hashelamim (forma definida, plural) em constructo com zevach.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: hashelamim (shelem) é o tipo de sacrifício; baqar (bois), ayil (arietes), atud (cabras) e keves (cordeiros) são os animais listados como o conteúdo concreto da oferta pacífica.
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    nota: Quatro relações INCIDE_SOBRE distintas (baqar, ayil, atud, keves) foram registradas em itens separados.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: hashelamim (shelem) é o tipo de sacrifício; ayil (arietes) é um dos animais listados como conteúdo da oferta pacífica.
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    nota: Quatro relações INCIDE_SOBRE distintas (baqar, ayil, atud, keves) foram registradas em itens separados.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: hashelamim (shelem) é o tipo de sacrifício; atud (cabras) é um dos animais listados como conteúdo da oferta pacífica.
+    chain: shelem -> INCIDE_SOBRE -> atud
+    nota: Quatro relações INCIDE_SOBRE distintas (baqar, ayil, atud, keves) foram registradas em itens separados.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: hashelamim (shelem) é o tipo de sacrifício; keves (cordeiros) é um dos animais listados como conteúdo da oferta pacífica.
+    chain: shelem -> INCIDE_SOBRE -> keves
+    nota: Quatro relações INCIDE_SOBRE distintas (baqar, ayil, atud, keves) foram registradas em itens separados.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_77
+    verso: Nm 7.77
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pagiel oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: this was the offering of Pagiel the son of Ocran
+    evidencia: [implícito] pagiel é o doador da oferta; a frase atribui a shelem (oferta pacífica) a Pagiel como quem oferece os animais listados.
+    chain: pagiel -> CONCEDE -> shelem
+    nota: O verbo hebraico é qarban (oferta), não da raiz שׁלם; a atribuição é pelo construto zeh qarban pagiel.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים... זֶה קָרְבַּן פַּגְעִיאֵל
+    passage: Num 7:77
+    contexto: Nm 7.74-80
+    estado: proposed
+END ITEM

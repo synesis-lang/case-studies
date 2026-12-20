@@ -1,0 +1,41 @@
+SOURCE @lm_3_17
+END SOURCE
+
+ITEM @lm_3_17
+    verso: Lm 3.17
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: alguém afasta a alma do autor da paz
+    trecho_kjv: thou hast removed my soul far off from peace
+    evidencia: [implícito] thou é o segundo-persona singular que, pelo contexto (v. 15-16), se refere a yhwh, sujeito do verbo zanach (afastou); shalom (paz) é o objeto da preposição mi (de), regido por zanach.
+    chain: yhwh -> REMOVE -> shalom
+    nota: O verbo zanach (Strong H2274) não pertence à raiz שׁלם; a relação é registrada pelo contexto sintático do versículo.
+    forma_he: מִשָּׁלוֹם
+    translit: mishalom
+    trecho_he: וַתִּזְנַח מִשָּׁלוֹם נַפְשִׁי
+    passage: Lam 3:17
+    contexto: Lm 3.14-20
+    estado: proposed
+END ITEM
+
+ITEM @lm_3_17
+    verso: Lm 3.17
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: a alma do autor é afastada da paz
+    trecho_kjv: thou hast removed my soul far off from peace
+    evidencia: my soul (nafshi) é o objeto direto do verbo zanach (afastou); shalom (paz) é o que resta depois da preposição mi (de), indicando a distância da alma em relação à paz.
+    chain: shalom -> DIRIGE_SE_A -> nefesh
+    forma_he: מִשָּׁלוֹם
+    translit: mishalom
+    trecho_he: מִשָּׁלוֹם נַפְשִׁי
+    passage: Lam 3:17
+    contexto: Lm 3.14-20
+    estado: proposed
+END ITEM

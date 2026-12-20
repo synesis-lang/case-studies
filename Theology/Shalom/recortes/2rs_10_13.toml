@@ -1,0 +1,55 @@
+# Recorte 2Rs 10.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_10_13"
+versos = "2Rs 10.13"
+passage = "2Ki 10:13"
+contexto = "2Rs 10.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 10.13"
+kjv = "Jehu met with the brethren of Ahaziah king of Judah, and said, Who are ye? And they answered, We are the brethren of Ahaziah; and we go down to salute the children of the king and the children of the queen."
+he = "וְיֵהוּא מָצָא אֶת־אֲחֵי אֲחַזְיָהוּ מֶלֶךְ־יְהוּדָה וַיֹּאמֶר מִי אַתֶּם וַיֹּאמְרוּ אֲחֵי אֲחַזְיָהוּ אֲנַחְנוּ וַנֵּרֶד לִשְׁלוֹם בְּנֵי־הַמֶּלֶךְ וּבְנֵי הַגְּבִירָה׃"
+translit = "veyehu matsa et ache achazyahu melekh yehudah vayomer mi atem vayomru ache achazyahu anachnu vanered lishlom bene hamelekh uvne hagvirah"
+contexto_referencia = "2Rs 10.10-16"
+contexto_kjv = "(10) Know now that there shall fall unto the earth nothing of the word of the LORD, which the LORD spake concerning the house of Ahab: for the LORD hath done that which he spake by his servant Elijah. (11) So Jehu slew all that remained of the house of Ahab in Jezreel, and all his great men, and his kinsfolks, and his priests, until he left him none remaining. (12) And he arose and departed, and came to Samaria. And as he was at the shearing house in the way, (13) Jehu met with the brethren of Ahaziah king of Judah, and said, Who are ye? And they answered, We are the brethren of Ahaziah; and we go down to salute the children of the king and the children of the queen. (14) And he said, Take them alive. And they took them alive, and slew them at the pit of the shearing house, even two and forty men; neither left he any of them. (15) And when he was departed thence, he lighted on Jehonadab the son of Rechab coming to meet him: and he saluted him, and said to him, Is thine heart right, as my heart is with thy heart? And Jehonadab answered, It is. If it be, give me thine hand. And he gave him his hand; and he took him up to him into the chariot. (16) And he said, Come with me, and see my zeal for the LORD. So they made him ride in his chariot."
+
+[palavras]
+lista = [
+    "1 | veyehu | NÓ yehu | subst. | Jehu",
+    "2 | matsa | NÓ matsa | verbo | he found | sujeito: yehu; objeto: ach",
+    "4 | ache | NÓ ach | subst. | the brothers",
+    "5 | achazyahu | NÓ achazyah | subst. | of Ahaziah",
+    "6 | melekh | NÓ melekh | subst. | the king",
+    "7 | yehudah | NÓ yehudah | subst. | of Judah",
+    "8 | vayomer | NÓ amar | verbo | he said | sujeito: yehu",
+    "10 | atem | pronome '[are] you' = ach",
+    "11 | vayomru | NÓ amar | verbo | they said | sujeito: ach",
+    "12 | ache | NÓ ach | subst. | [are] the brothers",
+    "13 | achazyahu | NÓ achazyah | subst. | of Ahaziah",
+    "14 | anachnu | pronome 'we' = ach",
+    "15 | vanered | NÓ yarad | verbo | we have come down | sujeito: ach",
+    "16 | lishlom | NÓ shalom | subst. | the peace",
+    "17 | bene | NÓ ben_n | subst. | of the sons",
+    "18 | hamelekh | NÓ melekh | subst. | the king",
+    "19 | uvne | NÓ ben_n | subst. | the sons",
+    "20 | hagvirah | NÓ gevirah | subst. | the queen-mother",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achav", "beteqed", "eliyahu", "rekhav", "shomron", "yehonadav", "yhwh", "yizreel"]
+
+[analise]
+formas = ["1 וְיֵהוּא", "2 מָצָא", "3 אֶת־", "4 אֲחֵי", "5 אֲחַזְיָהוּ", "6 מֶלֶךְ־", "7 יְהוּדָה", "8 וַיֹּאמֶר", "9 מִי", "10 אַתֶּם", "11 וַיֹּאמְרוּ", "12 אֲחֵי", "13 אֲחַזְיָהוּ", "14 אֲנַחְנוּ", "15 וַנֵּרֶד", "16 לִשְׁלוֹם", "17 בְּנֵי־", "18 הַמֶּלֶךְ", "19 וּבְנֵי", "20 הַגְּבִירָה"]
+morfologia = ["1 yehu Np", "2 matsa Vqp3ms", "4 ach Ncmpc", "5 achazyah Np", "6 melekh Ncmsc", "7 yehudah Np", "8 amar Vqw3ms", "11 amar Vqw3mp", "12 ach Ncmpc", "13 achazyah Np", "15 yarad Vqw1cp", "16 shalom Ncmsc", "17 ben_n Ncmpc", "18 melekh Ncmsa", "19 ben_n Ncmpc", "20 gevirah Ncfsa"]
+
+[[ocorrencias]]
+verso = "2Rs 10.13"
+palavra = 16
+forma_he = "לִשְׁלוֹם"
+translit = "lishlom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "salute"
+glosa = "the peace"

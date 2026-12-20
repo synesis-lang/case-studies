@@ -1,0 +1,23 @@
+SOURCE @jz_6_24
+END SOURCE
+
+ITEM @jz_6_24
+    verso: Jz 6.24
+    palavra: 9
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Gideon constrói altar e lhe dá nome composto
+    trecho_kjv: Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom
+    evidencia: gidon é o sujeito do verbo qara (vayiqra, "he called") que dá o nome shalom ao altar (mizbeach); o nome é composto com yhwh (YHWH), que é o destinatário do altar e a primeira parte do nome.
+    chain: gidon -> EXERCE -> qara -> INCIDE_SOBRE -> mizbeach -> DIRIGE_SE_A -> yhwh
+    chain: gidon -> EXERCE -> banah -> INCIDE_SOBRE -> mizbeach -> DIRIGE_SE_A -> yhwh
+    nota: O nome do altar é composto com o nome divino yhwh; a KJV translitera como "Jehovah-shalom".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיִּבֶן שָׁם גִּדְעוֹן מִזְבֵּחַ לַיהוָה וַיִּקְרָא־לוֹ יְהוָה שָׁלוֹם
+    passage: Jdg 6:24
+    contexto: Jz 6.21-27
+    estado: proposed
+END ITEM

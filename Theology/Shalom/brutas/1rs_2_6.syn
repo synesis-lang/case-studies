@@ -1,0 +1,22 @@
+SOURCE @1rs_2_6
+END SOURCE
+
+ITEM @1rs_2_6
+    verso: 1Rs 2.6
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Salomão ordena que Joab não desça à sepultura tranquilo
+    trecho_kjv: let not his hoar head go down to the grave in peace
+    evidencia: A preposição be (em) liga shalom (shalom) ao verbo tored (yarad, descer); o contexto (v. 5) descreve yoav (yoav) derramando sangue em guerra, e o v. 9 ordena que desça "with blood" — a negação (lo) opõe shalom (shalom) ao destino violento ordenado para yoav (yoav).
+    chain: shalom -> OPOE_SE_A -> sheol
+    nota: A negação (lo) torna a ordem negativa: shalom (shalom) é o que não deve acontecer na descida de yoav (yoav) a sheol (sheol).
+    forma_he: בְּשָׁלֹם
+    translit: beshalom
+    trecho_he: וְלֹא־תוֹרֵד שֵׂיבָתוֹ בְּשָׁלֹם שְׁאֹל
+    passage: 1Ki 2:6
+    contexto: 1Rs 2.3-9
+    estado: proposed
+END ITEM

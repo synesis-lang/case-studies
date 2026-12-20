@@ -1,0 +1,41 @@
+SOURCE @ex_22_3
+END SOURCE
+
+ITEM @ex_22_3
+    verso: Ex 22.3
+    passage: Exo 22:3
+    palavra: 7
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: full
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão tem de repor o que furtou
+    contexto: restituicao
+    trecho_kjv: he should make full restitution
+    trecho_he: שַׁלֵּם
+    evidencia: [implícito] o infinitivo absoluto full (shalam) repete e reforça o verbo finito que o segue; o sujeito he é o ladrão (ganav)
+    chain: ganav -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @ex_22_3
+    verso: Ex 22.3
+    passage: Exo 22:3
+    palavra: 8
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão tem de repor o que furtou
+    contexto: restituicao
+    trecho_kjv: for he should make full restitution
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] O sujeito do verbo yeshalem (palavra 8) é ganav, implícito no contexto do ladrão morto; o verbo diz que ele fará a restituição.
+    chain: ganav -> EXERCE -> shalam
+    estado: proposed
+END ITEM

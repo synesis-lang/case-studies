@@ -1,0 +1,51 @@
+# Recorte Zc 8.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_8_16"
+versos = "Zc 8.16"
+passage = "Zec 8:16"
+contexto = "Zc 8.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 8.16"
+kjv = "These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates:"
+he = "אֵלֶּה הַדְּבָרִים אֲשֶׁר תַּעֲשׂוּ דַּבְּרוּ אֱמֶת אִישׁ אֶת־רֵעֵהוּ אֱמֶת וּמִשְׁפַּט שָׁלוֹם שִׁפְטוּ בְּשַׁעֲרֵיכֶם׃"
+translit = "eleh hadvarim asher taasu dabru emet ish et reehu emet umishpat shalom shiftu beshaarekhem"
+contexto_referencia = "Zc 8.13-19"
+contexto_kjv = "(13) And it shall come to pass, that as ye were a curse among the heathen, O house of Judah, and house of Israel; so will I save you, and ye shall be a blessing: fear not, but let your hands be strong. (14) For thus saith the LORD of hosts; As I thought to punish you, when your fathers provoked me to wrath, saith the LORD of hosts, and I repented not: (15) So again have I thought in these days to do well unto Jerusalem and to the house of Judah: fear ye not. (16) These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates: (17) And let none of you imagine evil in your hearts against his neighbour; and love no false oath: for all these are things that I hate, saith the LORD. (18) And the word of the LORD of hosts came unto me, saying, (19) Thus saith the LORD of hosts; The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall be to the house of Judah joy and gladness, and cheerful feasts; therefore love the truth and peace."
+
+[palavras]
+lista = [
+    "1 | eleh | pronome 'these' = davar_v, shafat",
+    "2 | hadvarim | NÓ davar | subst. | things",
+    "4 | taasu | NÓ asah | verbo | you will do | sujeito: yerushalaim, bayit; objeto: davar",
+    "5 | dabru | NÓ davar_v | verbo | speak | sujeito: yerushalaim, bayit; objeto: emet",
+    "6 | emet | NÓ emet | subst. | truth",
+    "7 | ish | NÓ ish | subst. | each",
+    "9 | reehu | NÓ rea | subst. | neighbor",
+    "9 | reehu | pronome 'his' = ish",
+    "10 | emet | NÓ emet | subst. | faithfulness",
+    "11 | umishpat | NÓ mishpat | subst. | justice",
+    "12 | shalom | NÓ shalom | subst. | of peace",
+    "13 | shiftu | NÓ shafat | verbo | judge | sujeito: yerushalaim, bayit; objeto: emet, mishpat",
+    "14 | beshaarekhem | NÓ shaar | subst. | gates",
+    "14 | beshaarekhem | pronome 'your' = yerushalaim, bayit",
+]
+referentes_fora_do_verso = ["bayit", "yerushalaim"]
+nomes_no_contexto = ["yehudah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 אֵלֶּה", "2 הַדְּבָרִים", "3 אֲשֶׁר", "4 תַּעֲשׂוּ", "5 דַּבְּרוּ", "6 אֱמֶת", "7 אִישׁ", "8 אֶת־", "9 רֵעֵהוּ", "10 אֱמֶת", "11 וּמִשְׁפַּט", "12 שָׁלוֹם", "13 שִׁפְטוּ", "14 בְּשַׁעֲרֵיכֶם"]
+morfologia = ["2 davar Ncmpa", "4 asah Vqi2mp", "5 davar_v Vpv2mp", "6 emet Ncfsa", "7 ish Ncmsa", "9 rea Ncmsc sufixo", "10 emet Ncfsa", "11 mishpat Ncmsc", "12 shalom Ncmsa", "13 shafat Vqv2mp", "14 shaar Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Zc 8.16"
+palavra = 12
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

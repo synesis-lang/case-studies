@@ -1,0 +1,82 @@
+SOURCE @nm_7_47
+END SOURCE
+
+ITEM @nm_7_47
+    verso: Nm 7.47
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de animais para sacrifício pacífico de Eliasaf
+    trecho_kjv: for a sacrifice of peace offerings
+    evidencia: hashelamim (shelem) é especificado como tipo de zevach (sacrifício) pela preposição l- ('para um sacrifício de ofertas pacíficas')
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O plural hashelamim é traduzido na KJV como 'peace offerings'; o hebraico traz a forma definida ha- + shelamim.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:47
+    contexto: Nm 7.44-50
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_47
+    verso: Nm 7.47
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de animais para sacrifício pacífico de Eliasaf
+    trecho_kjv: a sacrifice of peace offerings, two oxen
+    evidencia: hashelamim (shelem) tem como conteúdo os animais listados: baqar (touros), ayil (arietes), atud (cabras) e keves (cordeiros), coordenados como os animais da oferta
+    chain: shelem -> ASSOCIA_SE_A -> baqar
+    nota: Os quatro tipos de animal (baqar, ayil, atud, keves) são coordenados como conteúdo da oferta shelem.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר
+    passage: Num 7:47
+    contexto: Nm 7.44-50
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_47
+    verso: Nm 7.47
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de animais para sacrifício pacífico de Eliasaf
+    trecho_kjv: this was the offering of Eliasaph
+    evidencia: qarban (oferta) é o substantivo que identifica hashelamim (shelem) como a oferta trazida; elyasaf é o portador designado por zeh ('isto foi')
+    chain: shelem -> ASSOCIA_SE_A -> qorban
+    nota: Qarban e shelem designam o mesmo item: a oferta de Eliasaf é identificada como shelem.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים [...] זֶה קָרְבַּן
+    passage: Num 7:47
+    contexto: Nm 7.44-50
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_47
+    verso: Nm 7.47
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de animais para sacrifício pacífico de Eliasaf
+    trecho_kjv: the offering of Eliasaph the son of Deuel
+    evidencia: [implícito] zeh ('isto') aponta para hashelamim (shelem) como a oferta; elyasaf é o portador nomeado como dono da oferta shelem
+    chain: elyasaf -> EXERCE -> shelem
+    nota: O verbo implícito é qorban ('foi a oferta'); elyasaf é o portador da shelem.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים [...] זֶה קָרְבַּן אֶלְיָסָף
+    passage: Num 7:47
+    contexto: Nm 7.44-50
+    estado: proposed
+END ITEM

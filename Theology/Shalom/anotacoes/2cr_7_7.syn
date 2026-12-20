@@ -1,0 +1,83 @@
+SOURCE @2cr_7_7
+END SOURCE
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    passage: 2Ch 7:7
+    palavra: 16
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    trecho_he: חֶלְבֵי הַשְּׁלָמִים
+    evidencia: «chelve hashelamim»: genitivo; a gordura é a das ofertas pacíficas.
+    chain: shelem -> QUALIFICA -> chelev
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A chelev
+END ITEM
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    passage: 2Ch 7:7
+    palavra: 16
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    trecho_he: הַשְּׁלָמִים כִּי־מִזְבַּח הַנְּחֹשֶׁת אֲשֶׁר עָשָׂה שְׁלֹמֹה
+    evidencia: he é o sujeito do verbo asah ('he offered'), que tem shelem como parte do objeto oferecido junto com olah (burnt offerings). O texto afirma que Salomão ofereceu as ofertas pacíficas.
+    chain: shelomoh -> EXERCE -> shelem
+    nota: O verbo asah (palavra 11) tem shelomoh como sujeito implícito; a KJV traduz como 'he offered'.
+    estado: proposed
+END ITEM
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    passage: 2Ch 7:7
+    palavra: 16
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    trecho_he: הֶחָצֵר [...] הַשְּׁלָמִים
+    evidencia: there (sham) é o advérbio que indica o lugar onde as ofertas pacíficas (shelem) foram oferecidas: o pátio (chatser) diante da casa de YHWH.
+    chain: shelem -> RESIDE_EM -> chatser
+    nota: O advérbio sham ('there') retoma o tavekh hechatser ('middle of the court') da primeira parte do versículo.
+    estado: to_confirm
+    revisao: Revisão automática: "ki asah sham haolot" — o "sham" (ali) liga o lugar ao ato de ofertar, não necessariamente à permanência das ofertas no pátio.
+END ITEM
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    passage: 2Ch 7:7
+    palavra: 16
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    trecho_he: עָשָׂה שָׁם הָעֹלוֹת וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: asah (11) tem por objeto as ofertas, entre elas hashelamim
+    chain: asah -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

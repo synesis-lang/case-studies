@@ -1,0 +1,82 @@
+SOURCE @dt_27_7
+END SOURCE
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    passage: Deu 27:7
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo deve sacrificar, comer e alegrar-se no monte Ebal
+    contexto: oferta
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God
+    trecho_he: שְׁלָמִים
+    evidencia: [implícito] O sujeito oculto "am" (2ª pessoa singular do imperativo vezavachta) é quem oferece shelem (shelamim); o objeto é shelem.
+    chain: am -> EXERCE -> shelem
+    nota: A KJV traduz shelem como "offerings" e acrescenta "peace" como descritor; o hebraico traz apenas shelamim.
+    estado: proposed
+END ITEM
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    passage: Deu 27:7
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo deve sacrificar, comer e alegrar-se no monte Ebal
+    contexto: oferta
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God
+    trecho_he: שְׁלָמִים וְאָכַלְתָּ
+    evidencia: O verbo akhal (veakhalta, "thou shalt eat") toma shelem como objeto: o Israel comerá os sacrifícios oferecidos.
+    chain: akhal -> INCIDE_SOBRE -> shelem
+    nota: A KJV traduz akhal como "eat" sem objeto explícito; o hebraico implica shelem como objeto.
+    estado: proposed
+END ITEM
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    passage: Deu 27:7
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo deve sacrificar, comer e alegrar-se no monte Ebal
+    contexto: oferta
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God
+    trecho_he: שְׁלָמִים וְאָכַלְתָּ שָּׁם וְשָׂמַחְתָּ לִפְנֵי יְהוָה
+    evidencia: A preposição lifne ("before") liga a cena do sacrifício a yhwh: os shelemim são oferecidos diante do SENHOR.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O hebraico não tem preposição explícita com shelem; a relação é sustentada pelo contexto da oração inteira.
+    estado: proposed
+END ITEM
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    passage: Deu 27:7
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo deve sacrificar, comer e alegrar-se no monte Ebal
+    contexto: oferta
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God.
+    trecho_he: וְזָבַחְתָּ שְׁלָמִים
+    evidencia: "thou shalt offer peace offerings" — o objeto do sacrifício é a oferta de paz
+    chain: zavach -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

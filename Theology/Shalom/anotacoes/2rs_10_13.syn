@@ -1,0 +1,42 @@
+SOURCE @2rs_10_13
+END SOURCE
+
+ITEM @2rs_10_13
+    verso: 2Rs 10.13
+    passage: 2Ki 10:13
+    palavra: 16
+    forma_he: לִשְׁלוֹם
+    translit: lishlom
+    lema: shalom
+    termo_kjv: salute
+    polaridade: afirmada
+    alcance: aberto
+    situacao: parentes do rei Acazias descem para saber dos filhos do rei
+    contexto: saudacao; noticias
+    trecho_kjv: we go down to salute the children of the king and the children of the queen
+    trecho_he: אֲחֵי אֲחַזְיָהוּ אֲנַחְנוּ וַנֵּרֶד לִשְׁלוֹם
+    evidencia: we (anachnu, = ach) é o sujeito do verbo yarad; lishlom é o propósito da descida, introduzido pela preposição le (para). Os irmãos (ach) são os que cumprem.
+    chain: ach -> DESEJA -> shalom
+    nota: O verbo hebraico é yarad (descer); a KJV traduz como "go down". shalom aparece como preposição de propósito (le + shalom), não como objeto direto.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_10_13
+    verso: 2Rs 10.13
+    passage: 2Ki 10:13
+    palavra: 16
+    forma_he: לִשְׁלוֹם
+    translit: lishlom
+    lema: shalom
+    termo_kjv: salute
+    polaridade: afirmada
+    alcance: aberto
+    situacao: parentes do rei Acazias descem para saber dos filhos do rei
+    contexto: saudacao; noticias
+    trecho_kjv: we go down to salute the children of the king and the children of the queen
+    trecho_he: לִשְׁלוֹם בְּנֵי
+    evidencia: "we go down to salute the children of the king" — a saudação é dirigida aos filhos do rei
+    chain: shalom -> DIRIGE_SE_A -> ben_n
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

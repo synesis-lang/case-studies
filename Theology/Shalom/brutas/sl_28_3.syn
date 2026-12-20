@@ -1,0 +1,82 @@
+SOURCE @sl_28_3
+END SOURCE
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descrição da fala dos ímpios aos vizinhos
+    trecho_kjv: which speak peace to their neighbours
+    evidencia: davar_v (dobre) é o verbo que fala e tem shalom como objeto direto; os ímpios (rasha_a, paal) são o sujeito do verbo speak.
+    chain: rasha_a -> EXERCE -> davar_v -> INCIDE_SOBRE -> shalom
+    nota: O sujeito do verbo speak (davar_v) é rasha_a/paal, mencionado na oração anterior como os maus e os operadores da iniquidade.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דֹּבְרֵי שָׁלוֹם
+    passage: Psa 28:3
+    contexto: Sl 27.14-28.6
+    estado: proposed
+END ITEM
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descrição da fala dos ímpios aos vizinhos
+    trecho_kjv: speak peace to their neighbours
+    evidencia: davar_v (dobre) é o verbo que fala e reehem (vizinhos) é o destinatário da fala indicada pela preposição im (com/para).
+    chain: davar_v -> DIRIGE_SE_A -> rea
+    nota: O sujeito do verbo speak (davar_v) é rasha_a/paal, mencionado na oração anterior.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דֹּבְרֵי שָׁלוֹם עִם־רֵעֵיהֶם
+    passage: Psa 28:3
+    contexto: Sl 27.14-28.6
+    estado: proposed
+END ITEM
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: contraste entre a fala e o coração dos ímpios
+    trecho_kjv: which speak peace to their neighbours, but mischief is in their hearts
+    evidencia: veraah (mal) é o que está em bilvavam (corações) dos ímpios, em contraste explícito com shalom falado; a partícula waw (v) marca a antítese.
+    chain: shalom -> OPOE_SE_A -> raah_n
+    nota: A antítese é entre o que os ímpios falam (shalom) e o que há em seus corações (raah_n).
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דֹּבְרֵי שָׁלוֹם עִם־רֵעֵיהֶם וְרָעָה בִּלְבָבָם
+    passage: Psa 28:3
+    contexto: Sl 27.14-28.6
+    estado: proposed
+END ITEM
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descrição da fala dos ímpios aos vizinhos
+    trecho_kjv: which speak peace to their neighbours
+    evidencia: davar_v (dobre) é o verbo que fala e tem shalom como objeto direto; o sujeito do verbo é rasha_a/paal, os ímpios da oração anterior.
+    chain: paal -> EXERCE -> davar_v
+    nota: O sujeito do verbo speak (davar_v) inclui paal (os que praticam), mencionado em paralelo a rasha_a.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דֹּבְרֵי שָׁלוֹם
+    passage: Psa 28:3
+    contexto: Sl 27.14-28.6
+    estado: proposed
+END ITEM

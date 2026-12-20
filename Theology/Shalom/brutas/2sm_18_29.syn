@@ -1,0 +1,23 @@
+SOURCE @2sm_18_29
+END SOURCE
+
+ITEM @2sm_18_29
+    verso: 2Sm 18.29
+    palavra: 3
+    lema: shalom
+    termo_kjv: safe
+    polaridade: interrogada
+    alcance: aberto
+    situacao: rei pergunta a Ahimaaz sobre Absalom
+    trecho_kjv: Is the young man Absalom safe?
+    evidencia: the king (hamelekh) é o sujeito que pergunta; shalom aparece como interrogativo absoluto, sem verbo de ser, ligado ao young man (naar) Absalom (avshalom) pelo que o texto pergunta sobre ele.
+    chain: hamelekh -> DESEJA -> shalom -> DIRIGE_SE_A -> avshalom
+    chain: shalom -> QUALIFICA -> naar
+    nota: A KJV traduz shalom como 'safe', restringindo o sentido a segurança; o hebraico usa shalom como interrogativo absoluto, sem verbo de ser.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לַנַּעַר לְאַבְשָׁלוֹם
+    passage: 2Sa 18:29
+    contexto: 2Sm 18.26-32
+    estado: proposed
+END ITEM

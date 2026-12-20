@@ -1,0 +1,63 @@
+SOURCE @lv_7_15
+END SOURCE
+
+ITEM @lv_7_15
+    verso: Lv 7.15
+    passage: Lev 7:15
+    palavra: 4
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne da oferta de gratidão é comida no mesmo dia
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered
+    trecho_he: תּוֹדַת שְׁלָמָיו
+    evidencia: shelem (shelem) está em estado construto com zevach (sacrifício) e coordenado com todah (gratidão), indicando o tipo da oferta; o verbo akhal (será comida) tem basar (carne) como objeto, delimitando a área: a carne da oferta é consumida no dia.
+    chain: shelem -> ASSOCIA_SE_A -> todah
+    nota: O sufixo shelamayv inclui o pronome 'his' (= ish), o ofertante.
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_15
+    verso: Lv 7.15
+    passage: Lev 7:15
+    palavra: 4
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne da oferta de gratidão é comida no mesmo dia
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered
+    trecho_he: זֶבַח תּוֹדַת שְׁלָמָיו
+    evidencia: shelem (shelem) está em estado construto com zevach (sacrifício) e coordenado com todah (gratidão), indicando o tipo da oferta; o verbo akhal (será comida) tem basar (carne) como objeto, delimitando a área: a carne da oferta é consumida no dia.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O sufixo shelamayv inclui o pronome 'his' (= ish), o ofertante.
+    estado: to_confirm
+    revisao: Revisão automática: zevach e shelem só se tocam através da cadeia 'basar zevach todat shelamayv'; não há coordenação direta entre eles.
+END ITEM
+
+ITEM @lv_7_15
+    verso: Lv 7.15
+    passage: Lev 7:15
+    palavra: 4
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne da oferta de gratidão é comida no mesmo dia
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered
+    trecho_he: שְׁלָמָיו
+    evidencia: [implícito] o sufixo 'seu' (shelamayv) faz de ish o possuidor das ofertas de paz.
+    chain: ish -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

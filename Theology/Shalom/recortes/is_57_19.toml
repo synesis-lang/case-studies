@@ -1,0 +1,59 @@
+# Recorte Is 57.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_57_19"
+versos = "Is 57.19"
+passage = "Isa 57:19"
+contexto = "Is 57.16-58.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 57.19"
+kjv = "I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him."
+he = "בּוֹרֵא נִיב שְׂפָתָיִם שָׁלוֹם שָׁלוֹם לָרָחוֹק וְלַקָּרוֹב אָמַר יְהוָה וּרְפָאתִיו׃"
+translit = "bore niv sefatayim shalom shalom larachoq velaqarov amar YHWH urfativ"
+contexto_referencia = "Is 57.16-58.1"
+contexto_kjv = "(16) For I will not contend for ever, neither will I be always wroth: for the spirit should fail before me, and the souls which I have made. (17) For the iniquity of his covetousness was I wroth, and smote him: I hid me, and was wroth, and he went on frowardly in the way of his heart. (18) I have seen his ways, and will heal him: I will lead him also, and restore comforts unto him and to his mourners. (19) I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him. (20) But the wicked are like the troubled sea, when it cannot rest, whose waters cast up mire and dirt. (21) There is no peace, saith my God, to the wicked. (1) Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins."
+
+[palavras]
+lista = [
+    "1 | bore | NÓ bara | verbo | [I am] about to create | sujeito: ramom; objeto: niv",
+    "3 | niv | NÓ niv | subst. | [the] fruit",
+    "4 | sefatayim | NÓ safah | subst. | of lips",
+    "5 | shalom | NÓ shalom | subst. | peace",
+    "6 | shalom | NÓ shalom | subst. | peace",
+    "7 | larachoq | NÓ rachoq | adj. | [person]",
+    "8 | velaqarov | NÓ qarov | adj. | [person]",
+    "9 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "10 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "11 | urfativ | NÓ rafa | verbo | I | sujeito: yhwh",
+    "11 | urfativ | pronome 'will heal him' = am",
+]
+referentes_fora_do_verso = ["am", "ramom"]
+nomes_no_contexto = ["yaaqov"]
+
+[analise]
+formas = ["1 בּוֹרֵא", "3 נִיב", "4 שְׂפָתָיִם", "5 שָׁלוֹם", "6 שָׁלוֹם", "7 לָרָחוֹק", "8 וְלַקָּרוֹב", "9 אָמַר", "10 יְהוָה", "11 וּרְפָאתִיו"]
+morfologia = ["1 bara Vqrmsa", "3 niv Ncmsc", "4 safah Ncfda", "5 shalom Ncmsa", "6 shalom Ncmsa", "7 rachoq Aamsa", "8 qarov Aamsa", "9 amar Vqp3ms", "10 yhwh Np", "11 rafa Vqq1cs sufixo"]
+
+[[ocorrencias]]
+verso = "Is 57.19"
+palavra = 5
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Is 57.19"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

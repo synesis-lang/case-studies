@@ -1,0 +1,81 @@
+SOURCE @2sm_15_7
+END SOURCE
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    passage: 2Sa 15:7
+    palavra: 11
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalão pede licença para cumprir um voto
+    contexto: voto
+    trecho_kjv: let me go and pay my vow
+    trecho_he: אַבְשָׁלוֹם אֶל־הַמֶּלֶךְ אֵלֲכָה נָּא וַאֲשַׁלֵּם
+    evidencia: I é o sufixo verbal da primeira pessoa que se refere a avshalom, sujeito do verbo shalam (vaashalem); o objeto direto é neder (nidri), o voto que Absalom quer cumprir.
+    chain: avshalom -> EXERCE -> shalam
+    nota: O hifil de shalam aqui significa 'pagar, cumprir' um voto; a KJV traduz 'pay'. A polaridade 'ordenada' reflete a forma de pedido ('let me go and pay'), que é um imperativo combinado com hlkh_v.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    passage: 2Sa 15:7
+    palavra: 11
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalão pede licença para cumprir um voto
+    contexto: voto
+    trecho_kjv: pay my vow
+    trecho_he: וַאֲשַׁלֵּם אֶת־נִדְרִי
+    evidencia: O objeto direto do verbo shalam (vaashalem) é neder (nidri), o voto que Absalom deseja cumprir; a preposição 'et' marca o objeto.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    passage: 2Sa 15:7
+    palavra: 11
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalão pede licença para cumprir um voto
+    contexto: voto
+    trecho_kjv: And it came to pass after forty years, that Absalom said unto the king, I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron.
+    trecho_he: וַאֲשַׁלֵּם אֶת־נִדְרִי אֲשֶׁר־נָדַרְתִּי לַיהוָה
+    evidencia: o pagamento do voto é dirigido a "layhvah" ("ashalem et nidri ... layhvah")
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    passage: 2Sa 15:7
+    palavra: 11
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalão pede licença para cumprir um voto
+    contexto: voto
+    trecho_kjv: And it came to pass after forty years, that Absalom said unto the king, I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron.
+    trecho_he: אֵלֲכָה נָּא וַאֲשַׁלֵּם
+    evidencia: "elakhah na vaashalem": ir é a circunstância/finalidade do pagar o voto
+    chain: shalam -> MEIO_DE -> halakh_v
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

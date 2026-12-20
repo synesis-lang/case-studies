@@ -1,0 +1,56 @@
+# Recorte Zc 6.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_6_13"
+versos = "Zc 6.13"
+passage = "Zec 6:13"
+contexto = "Zc 6.10-7.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 6.13"
+kjv = "Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both."
+he = "וְהוּא יִבְנֶה אֶת־הֵיכַל יְהוָה וְהוּא־יִשָּׂא הוֹד וְיָשַׁב וּמָשַׁל עַל־כִּסְאוֹ וְהָיָה כֹהֵן עַל־כִּסְאוֹ וַעֲצַת שָׁלוֹם תִּהְיֶה בֵּין שְׁנֵיהֶם׃"
+translit = "vehu yivneh et hekhal YHWH vehu yisa hod veyashav umashal al kiso vehayah khohen al kiso vaatsat shalom tihyeh ben shenehem"
+contexto_referencia = "Zc 6.10-7.1"
+contexto_kjv = "(10) Take of them of the captivity, even of Heldai, of Tobijah, and of Jedaiah, which are come from Babylon, and come thou the same day, and go into the house of Josiah the son of Zephaniah; (11) Then take silver and gold, and make crowns, and set them upon the head of Joshua the son of Josedech, the high priest; (12) And speak unto him, saying, Thus speaketh the LORD of hosts, saying, Behold the man whose name is The BRANCH; and he shall grow up out of his place, and he shall build the temple of the LORD: (13) Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both. (14) And the crowns shall be to Helem, and to Tobijah, and to Jedaiah, and to Hen the son of Zephaniah, for a memorial in the temple of the LORD. (15) And they that are far off shall come and build in the temple of the LORD, and ye shall know that the LORD of hosts hath sent me unto you. And this shall come to pass, if ye will diligently obey the voice of the LORD your God. (1) And it came to pass in the fourth year of king Darius, that the word of the LORD came unto Zechariah in the fourth day of the ninth month, even in Chisleu;"
+
+[palavras]
+lista = [
+    "1 | vehu | pronome 'he' = ish",
+    "2 | yivneh | NÓ banah | verbo | he will build | objeto: hekhal",
+    "4 | hekhal | NÓ hekhal | subst. | the temple",
+    "5 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "6 | vehu | pronome 'he' = ish",
+    "7 | yisa | NÓ nasa_v | verbo | he will bear | objeto: hod",
+    "8 | hod | NÓ hod | subst. | majesty",
+    "9 | veyashav | NÓ yashav | verbo | he will sit | sujeito: ish",
+    "10 | umashal | NÓ mashal | verbo | he will rule | sujeito: ish",
+    "12 | kiso | NÓ kise | subst. | throne",
+    "12 | kiso | pronome 'his' = ish",
+    "13 | vehayah | NÓ hayah | verbo | he will be | sujeito: kohen",
+    "14 | khohen | NÓ kohen | subst. | a priest",
+    "16 | kiso | NÓ kise | subst. | throne",
+    "16 | kiso | pronome 'his' = kohen",
+    "17 | vaatsat | NÓ etsah | subst. | a counsel",
+    "18 | shalom | NÓ shalom | subst. | of peace",
+    "19 | tihyeh | NÓ hayah | verbo | it will be | sujeito: etsah",
+    "21 | shenehem | pronome 'of them' = ish, kohen",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["bavel", "chelday", "chelem", "chen_n", "daryavesh", "kislev", "toviyah", "tsefanyah", "yedayah", "yehoshua", "yehotsadaq", "yoshiyahu", "zekharyah"]
+
+[analise]
+formas = ["1 וְהוּא", "2 יִבְנֶה", "3 אֶת־", "4 הֵיכַל", "5 יְהוָה", "6 וְהוּא־", "7 יִשָּׂא", "8 הוֹד", "9 וְיָשַׁב", "10 וּמָשַׁל", "11 עַל־", "12 כִּסְאוֹ", "13 וְהָיָה", "14 כֹהֵן", "15 עַל־", "16 כִּסְאוֹ", "17 וַעֲצַת", "18 שָׁלוֹם", "19 תִּהְיֶה", "20 בֵּין", "21 שְׁנֵיהֶם"]
+morfologia = ["2 banah Vqi3ms", "4 hekhal Ncmsc", "5 yhwh Np", "7 nasa_v Vqi3ms", "8 hod Ncmsa", "9 yashav Vqq3ms", "10 mashal Vqq3ms", "12 kise Ncmsc sufixo", "13 hayah Vqq3ms", "14 kohen Ncmsa", "16 kise Ncmsc sufixo", "17 etsah Ncfsc", "18 shalom Ncmsa", "19 hayah Vqi3fs"]
+
+[[ocorrencias]]
+verso = "Zc 6.13"
+palavra = 18
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

@@ -1,0 +1,63 @@
+SOURCE @nm_10_10
+END SOURCE
+
+ITEM @nm_10_10
+    verso: Nm 10.10
+    passage: Num 10:10
+    palavra: 12
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: trombetas tocam sobre os sacrifícios nas festas
+    contexto: oferta
+    trecho_kjv: ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings
+    trecho_he: זִבְחֵי שַׁלְמֵיכֶם
+    evidencia: O preposition al (sobre) liga o ato de soprar as trombetas (taqa) aos sacrifícios (zevach) das ofertas pacíficas (shelem); o sujeito do imperativo é [implícito] vós (mosheh, qahal).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem apenas como 'offerings'; o hebraico traz a forma completa 'sacrificios das ofertas pacíficas' (zevche shalmekhem).
+    estado: to_confirm
+    revisao: Revisão automática: "al zivche shalmekhem" une zevach e shelem numa cadeia de genitivo ('os sacrifícios de vossas ofertas de paz'), mais aproximação que coordenação plena.
+END ITEM
+
+ITEM @nm_10_10
+    verso: Nm 10.10
+    passage: Num 10:10
+    palavra: 12
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: trombetas tocam sobre os sacrifícios nas festas
+    contexto: oferta
+    trecho_kjv: ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings
+    trecho_he: וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם
+    evidencia: "utqatem ... ve-al zivche shalmekhem" — o toque das trombetas incide sobre as ofertas de paz.
+    chain: taqa -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @nm_10_10
+    verso: Nm 10.10
+    passage: Num 10:10
+    palavra: 12
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: trombetas tocam sobre os sacrifícios nas festas
+    contexto: oferta
+    trecho_kjv: ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings
+    trecho_he: עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם
+    evidencia: "al olotekhem ve-al zivche shalmekhem" — as ofertas ascensivas e as ofertas de paz em série paralela.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

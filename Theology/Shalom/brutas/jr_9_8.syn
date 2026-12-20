@@ -1,0 +1,26 @@
+SOURCE @jr_9_8
+END SOURCE
+
+ITEM @jr_9_8
+    verso: Jr 9.8
+    palavra: 8
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: um fala ao vizinho com a boca, mas no coração armava armadilha
+    trecho_kjv: one speaketh peaceably to his neighbour with his mouth
+    evidencia: yedaber é o verbo que fala e shalom é o objeto direto da fala; befiv (peh) é a esfera por onde a fala sai; reehu é o destinatário da fala; uvqirbo (qerev) é a esfera interior que contrasta com a boca.
+    chain: bat -> EXERCE -> davar_v
+    chain: shalom -> INCIDE_SOBRE -> davar_v
+    chain: shalom -> DIRIGE_SE_A -> rea
+    chain: shalom -> MEIO_DE -> peh
+    chain: qerev -> OPOE_SE_A -> peh
+    nota: A KJV traduz shalom como advérbio "peaceably"; o hebraico é o substantivo shalom como objeto do verbo davar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: בְּפִיו שָׁלוֹם אֶת־רֵעֵהוּ יְדַבֵּרוּבְקִרְבּוֹ
+    passage: Jer 9:8
+    contexto: Jr 9.5-11
+    estado: proposed
+END ITEM

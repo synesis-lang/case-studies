@@ -1,0 +1,23 @@
+SOURCE @sl_116_18
+END SOURCE
+
+ITEM @sl_116_18
+    verso: Sl 116.18
+    palavra: 3
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cantante paga votos ao Senhor diante do povo
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people,
+    evidencia: I (sujeito implícito, o cantor) é o sujeito do verbo ashalem (shalam); nedaray (neder) é o objeto direto do verbo, o que se paga; layhvah (yhwh) é o destinatário introduzido pela preposição lamed; negdah na (preposição) marca a presença diante de kol (kol) e amo (am), a esfera pública do pagamento.
+    chain: neder -> INCIDE_SOBRE -> shalam
+    chain: yhwh -> DIRIGE_SE_A -> shalam -> MEIO_DE -> am
+    nota: O verbo hebraico ashalem (H7999) é Hifil de shalam; a KJV traduz 'pay', sem correspondente para a noção de completude.
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    trecho_he: נְדָרַי לַיהוָה אֲשַׁלֵּם נֶגְדָה־נָּא לְכָל־עַמּוֹ
+    passage: Psa 116:18
+    contexto: Sl 116.15-117.2
+    estado: proposed
+END ITEM

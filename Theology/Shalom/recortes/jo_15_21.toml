@@ -1,0 +1,45 @@
+# Recorte Jó 15.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_15_21"
+versos = "Jó 15.21"
+passage = "Job 15:21"
+contexto = "Jó 15.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 15.21"
+kjv = "A dreadful sound is in his ears: in prosperity the destroyer shall come upon him."
+he = "קוֹל־פְּחָדִים בְּאָזְנָיו בַּשָּׁלוֹם שׁוֹדֵד יְבוֹאֶנּוּ׃"
+translit = "qol pechadim beaznayv bashalom shoded yevoenu"
+contexto_referencia = "Jó 15.18-24"
+contexto_kjv = "(18) Which wise men have told from their fathers, and have not hid it: (19) Unto whom alone the earth was given, and no stranger passed among them. (20) The wicked man travaileth with pain all his days, and the number of years is hidden to the oppressor. (21) A dreadful sound is in his ears: in prosperity the destroyer shall come upon him. (22) He believeth not that he shall return out of darkness, and he is waited for of the sword. (23) He wandereth abroad for bread, saying, Where is it? he knoweth that the day of darkness is ready at his hand. (24) Trouble and anguish shall make him afraid; they shall prevail against him, as a king ready to the battle."
+
+[palavras]
+lista = [
+    "1 | qol | NÓ qol | subst. | [the] sound",
+    "2 | pechadim | NÓ pachad | subst. | of dread(s)",
+    "3 | beaznayv | NÓ ozen | subst. | ears",
+    "3 | beaznayv | pronome 'his' = rasha_a",
+    "4 | bashalom | NÓ shalom | subst. | peace",
+    "5 | shoded | NÓ shadad | verbo | a destroyer",
+    "6 | yevoenu | NÓ bo | verbo | he | sujeito: shadad",
+    "6 | yevoenu | pronome 'will come to him' = rasha_a",
+]
+referentes_fora_do_verso = ["rasha_a"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 קוֹל־", "2 פְּחָדִים", "3 בְּאָזְנָיו", "4 בַּשָּׁלוֹם", "5 שׁוֹדֵד", "6 יְבוֹאֶנּוּ"]
+morfologia = ["1 qol Ncmsc", "2 pachad Ncmpa", "3 ozen Ncfdc sufixo", "4 shalom Ncmsa", "5 shadad Vqrmsa", "6 bo Vqi3ms sufixo"]
+
+[[ocorrencias]]
+verso = "Jó 15.21"
+palavra = 4
+forma_he = "בַּשָּׁלוֹם"
+translit = "bashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "prosperity"
+glosa = "peace"

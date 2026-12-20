@@ -1,0 +1,45 @@
+# Recorte 2Rs 5.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_5_19"
+versos = "2Rs 5.19"
+passage = "2Ki 5:19"
+contexto = "2Rs 5.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 5.19"
+kjv = "And he said unto him, Go in peace. So he departed from him a little way."
+he = "וַיֹּאמֶר לוֹ לֵךְ לְשָׁלוֹם וַיֵּלֶךְ מֵאִתּוֹ כִּבְרַת־אָרֶץ׃"
+translit = "vayomer lo lekh leshalom vayelekh meito kivrat arets"
+contexto_referencia = "2Rs 5.16-22"
+contexto_kjv = "(16) But he said, As the LORD liveth, before whom I stand, I will receive none. And he urged him to take it; but he refused. (17) And Naaman said, Shall there not then, I pray thee, be given to thy servant two mules' burden of earth? for thy servant will henceforth offer neither burnt offering nor sacrifice unto other gods, but unto the LORD. (18) In this thing the LORD pardon thy servant, that when my master goeth into the house of Rimmon to worship there, and he leaneth on my hand, and I bow myself in the house of Rimmon: when I bow down myself in the house of Rimmon, the LORD pardon thy servant in this thing. (19) And he said unto him, Go in peace. So he departed from him a little way. (20) But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in not receiving at his hands that which he brought: but, as the LORD liveth, I will run after him, and take somewhat of him. (21) So Gehazi followed after Naaman. And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well? (22) And he said, All is well. My master hath sent me, saying, Behold, even now there be come to me from mount Ephraim two young men of the sons of the prophets: give them, I pray thee, a talent of silver, and two changes of garments."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: ish",
+    "2 | lo | pronome 'him' = naaman",
+    "3 | lekh | NÓ halakh_v | verbo | go | sujeito: naaman",
+    "4 | leshalom | NÓ shalom | subst. | peace",
+    "5 | vayelekh | NÓ halakh_v | verbo | he went | sujeito: naaman",
+    "6 | meito | pronome 'him' = ish",
+    "7 | kivrat | NÓ kivrah | subst. | a distance",
+    "8 | arets | NÓ erets | subst. | of land",
+]
+referentes_fora_do_verso = ["ish", "naaman"]
+nomes_no_contexto = ["efrayim", "elisha", "gechazi", "rimon", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 לוֹ", "3 לֵךְ", "4 לְשָׁלוֹם", "5 וַיֵּלֶךְ", "6 מֵאִתּוֹ", "7 כִּבְרַת־", "8 אָרֶץ"]
+morfologia = ["1 amar Vqw3ms", "3 halakh_v Vqv2ms", "4 shalom Ncmsa", "5 halakh_v Vqw3ms", "7 kivrah Ncfsc", "8 erets Ncbsa"]
+
+[[ocorrencias]]
+verso = "2Rs 5.19"
+palavra = 4
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

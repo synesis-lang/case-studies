@@ -1,0 +1,63 @@
+# Recorte 2Rs 9.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_19"
+versos = "2Rs 9.19"
+passage = "2Ki 9:19"
+contexto = "2Rs 9.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.19"
+kjv = "Then he sent out a second on horseback, which came to them, and said, Thus saith the king, Is it peace? And Jehu answered, What hast thou to do with peace? turn thee behind me."
+he = "וַיִּשְׁלַח רֹכֵב סוּס שֵׁנִי וַיָּבֹא אֲלֵהֶם וַיֹּאמֶר כֹּה־אָמַר הַמֶּלֶךְ שָׁלוֹם וַיֹּאמֶר יֵהוּא מַה־לְּךָ וּלְשָׁלוֹם סֹב אֶל־אַחֲרָי׃"
+translit = "vayishlach rokhev sus sheni vayavo alehem vayomer koh amar hamelekh shalom vayomer yehu mah lekha ulshalom sov el acharay"
+contexto_referencia = "2Rs 9.16-22"
+contexto_kjv = "(16) So Jehu rode in a chariot, and went to Jezreel; for Joram lay there. And Ahaziah king of Judah was come down to see Joram. (17) And there stood a watchman on the tower in Jezreel, and he spied the company of Jehu as he came, and said, I see a company. And Joram said, Take an horseman, and send to meet them, and let him say, Is it peace? (18) So there went one on horseback to meet him, and said, Thus saith the king, Is it peace? And Jehu said, What hast thou to do with peace? turn thee behind me. And the watchman told, saying, The messenger came to them, but he cometh not again. (19) Then he sent out a second on horseback, which came to them, and said, Thus saith the king, Is it peace? And Jehu answered, What hast thou to do with peace? turn thee behind me. (20) And the watchman told, saying, He came even unto them, and cometh not again: and the driving is like the driving of Jehu the son of Nimshi; for he driveth furiously. (21) And Joram said, Make ready. And his chariot was made ready. And Joram king of Israel and Ahaziah king of Judah went out, each in his chariot, and they went out against Jehu, and met him in the portion of Naboth the Jezreelite. (22) And it came to pass, when Joram saw Jehu, that he said, Is it peace, Jehu? And he answered, What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many?"
+
+[palavras]
+lista = [
+    "1 | vayishlach | NÓ shalach | verbo | he sent | sujeito: yehoram; objeto: rakhav",
+    "2 | rokhev | NÓ rakhav | verbo | a rider | objeto: sus",
+    "3 | sus | NÓ sus | subst. | of a horse",
+    "5 | vayavo | NÓ bo | verbo | he came | sujeito: rakhav",
+    "6 | alehem | pronome 'them' = shifah, yehu, rakhav",
+    "7 | vayomer | NÓ amar | verbo | he said | sujeito: rakhav",
+    "9 | amar | NÓ amar | verbo | he says | sujeito: melekh",
+    "10 | hamelekh | NÓ melekh | subst. | king",
+    "11 | shalom | NÓ shalom | subst. | peace",
+    "12 | vayomer | NÓ amar | verbo | he said | sujeito: yehu",
+    "13 | yehu | NÓ yehu | subst. | Jehu",
+    "15 | lekha | pronome 'you' = rakhav",
+    "16 | ulshalom | NÓ shalom | subst. | peace",
+    "17 | sov | NÓ savav | verbo | go around | sujeito: rakhav",
+    "19 | acharay | pronome 'me' = yehu",
+]
+referentes_fora_do_verso = ["shifah", "yehoram"]
+nomes_no_contexto = ["achazyah", "izevel", "navot", "nimshi", "yehudah", "yisrael", "yizreel", "yoram"]
+
+[analise]
+formas = ["1 וַיִּשְׁלַח", "2 רֹכֵב", "3 סוּס", "4 שֵׁנִי", "5 וַיָּבֹא", "6 אֲלֵהֶם", "7 וַיֹּאמֶר", "8 כֹּה־", "9 אָמַר", "10 הַמֶּלֶךְ", "11 שָׁלוֹם", "12 וַיֹּאמֶר", "13 יֵהוּא", "14 מַה־", "15 לְּךָ", "16 וּלְשָׁלוֹם", "17 סֹב", "18 אֶל־", "19 אַחֲרָי"]
+morfologia = ["1 shalach Vqw3ms", "2 rakhav Vqrmsc", "3 sus Ncmsa", "5 bo Vqw3ms", "7 amar Vqw3ms", "9 amar Vqp3ms", "10 melekh Ncmsa", "11 shalom Ncmsa", "12 amar Vqw3ms", "13 yehu Np", "16 shalom Ncmsa", "17 savav Vqv2ms"]
+
+[[ocorrencias]]
+verso = "2Rs 9.19"
+palavra = 11
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "2Rs 9.19"
+palavra = 16
+forma_he = "וּלְשָׁלוֹם"
+translit = "ulshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

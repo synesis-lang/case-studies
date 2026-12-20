@@ -1,0 +1,43 @@
+SOURCE @ez_13_16
+END SOURCE
+
+ITEM @ez_13_16
+    verso: Ez 13.16
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: profetas de Israel veem visão de bem-estar para Jerusalém
+    trecho_kjv: which see visions of peace for her
+    evidencia: the prophets (navi) é o sujeito do verbo chozeh_v (ver) e shalom é o objeto da preposição de chazon (visão); lah é o pronome que se refere a yerushalaim (Jerusalém), a quem a visão se dirige.
+    chain: navi -> EXERCE -> chazah_v -> INCIDE_SOBRE -> chazon -> ASSOCIA_SE_A -> shalom
+    chain: chazon -> DIRIGE_SE_A -> yerushalaim
+    nota: O hebraico usa lamed (para) com lah (ela = Jerusalém), indicando a direção da visão.
+    forma_he: שָׁלֹם
+    translit: shalom
+    trecho_he: וְהַחֹזִים לָהּ חֲזוֹן שָׁלֹם
+    passage: Ezk 13:16
+    contexto: Ez 13.13-19
+    estado: proposed
+END ITEM
+
+ITEM @ez_13_16
+    verso: Ez 13.16
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: o Senhor declara que não há bem-estar
+    trecho_kjv: and there is no peace, saith the Lord GOD
+    evidencia: [implícito] há (ein = não há) é a negação existencial; shalom é o sujeito da ausência declarada por yhwh (adonay yehovih), que fala por neum (declaração).
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: A negação ein (אֵין) declara ausência; yhwh é o que pronuncia a declaração por meio de neum.
+    forma_he: שָׁלֹם
+    translit: shalom
+    trecho_he: וְאֵין שָׁלֹם נְאֻם אֲדֹנָי יְהֹוִה
+    passage: Ezk 13:16
+    contexto: Ez 13.13-19
+    estado: proposed
+END ITEM

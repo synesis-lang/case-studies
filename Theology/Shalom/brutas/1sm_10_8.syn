@@ -1,0 +1,23 @@
+SOURCE @1sm_10_8
+END SOURCE
+
+ITEM @1sm_10_8
+    verso: 1Sm 10.8
+    palavra: 12
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Samuel anuncia sacrifícios que oferecerá em Gilgal
+    trecho_kjv: I will come down unto thee, to offer burnt offerings, and to sacrifice sacrifices of peace offerings
+    evidencia: shemuel (anokhi) é o sujeito do verbo zavach (lizboach), que tem zevach (zivche) como objeto; shelem (shelamim) é o complemento do objeto zevach, delimitando o tipo de sacrifício.
+    chain: shemuel -> EXERCE -> zavach -> INCIDE_SOBRE -> zevach
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'sacrifices of peace offerings'; o hebraico usa a forma plural shelamim como complemento de zevach.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: לִזְבֹּחַ זִבְחֵי שְׁלָמִים
+    passage: 1Sa 10:8
+    contexto: 1Sm 10.5-11
+    estado: proposed
+END ITEM

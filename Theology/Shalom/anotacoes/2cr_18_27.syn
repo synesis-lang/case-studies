@@ -1,0 +1,43 @@
+SOURCE @2cr_18_27
+END SOURCE
+
+ITEM @2cr_18_27
+    verso: 2Cr 18.27
+    passage: 2Ch 18:27
+    palavra: 6
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: profeta responde que o rei não voltará vivo da batalha
+    contexto: ir_voltar
+    trecho_kjv: If thou certainly return in peace, then hath not the LORD spoken by me
+    trecho_he: תָּשׁוּב בְּשָׁלוֹם
+    evidencia: A condicional im (se) liga shalom (shalom) como circunstância do retorno do rei (melekh): se ele retornar em paz, então yhwh não falou por Micaiah. shalom qualifica o modo do retorno.
+    chain: shalom -> QUALIFICA -> shuv
+    nota: A condicional im pressupõe a negação: se o rei retornar em paz, a profecia de yhwh por Micaiah seria falsa.
+    estado: to_confirm
+    revisao: Revisão automática: "beshalom" é beth de circunstância em "im shov tashuv beshalom" ("se verdadeiramente retornares em paz"): pode ler-se como qualidade do retorno ou como circunstância do verbo.
+END ITEM
+
+ITEM @2cr_18_27
+    verso: 2Cr 18.27
+    passage: 2Ch 18:27
+    palavra: 6
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: profeta responde que o rei não voltará vivo da batalha
+    contexto: ir_voltar
+    trecho_kjv: And Micaiah said, If thou certainly return in peace, then hath not the LORD spoken by me. And he said, Hearken, all ye people.
+    trecho_he: תָּשׁוּב בְּשָׁלוֹם
+    evidencia: é "beshalom" que funciona como circunstância do retorno de "tashuv", e não o retorno como meio da paz.
+    chain: shalom -> MEIO_DE -> shuv
+    estado: revised
+    revisao: Revisão automática: antes, shuv MEIO_DE shalom
+END ITEM

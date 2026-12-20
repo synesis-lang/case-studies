@@ -1,0 +1,22 @@
+SOURCE @1rs_3_15
+END SOURCE
+
+ITEM @1rs_3_15
+    verso: 1Rs 3.15
+    palavra: 15
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão oferece sacrifícios pacíficos diante da arca
+    trecho_kjv: And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings
+    evidencia: [implícito] he é o sujeito do verbo asah (vayaas, 'he made'), que tem shelem (shelamim, 'peace offerings') como objeto direto; a ação ocorre em yerushalaim (v. 6), diante da arca do Senhor.
+    chain: shelem -> INCIDE_SOBRE -> olah
+    nota: A KJV traduz shelem apenas como 'offerings'; o hebraico shelamim é o plural de shelem, e o 'peace' vem da expressão em inglês 'peace offerings'.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וַיָּבוֹא יְרוּשָׁלִַם וַיַּעֲמֹד לִפְנֵי אֲרוֹן בְּרִית־אֲדֹנָי וַיַּעַל עֹלוֹת וַיַּעַשׂ שְׁלָמִים
+    passage: 1Ki 3:15
+    contexto: 1Rs 3.12-18
+    estado: proposed
+END ITEM

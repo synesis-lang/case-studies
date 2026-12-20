@@ -1,0 +1,22 @@
+SOURCE @2rs_5_21
+END SOURCE
+
+ITEM @2rs_5_21
+    verso: 2Rs 5.21
+    palavra: 14
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Naamã pergunta a Geazi se está tudo bem
+    trecho_kjv: And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well?
+    evidencia: [implícito] Naamã (naaman) é o sujeito do verbo amar (vayomer) que introduz a pergunta; hashalom é a pergunta interrogativa sobre o estado de Geazi (gechazi), sem marcador de preposição ou destinatário explícito.
+    chain: naaman -> DESEJA -> shalom
+    nota: A pergunta é retórica: Naamã já sabe que Geazi o seguiu para pedir algo; a resposta no v. 22 é "All is well".
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וַיִּרְדֹּף גֵּיחֲזִי אַחֲרֵי נַעֲמָן וַיִּרְאֶה נַעֲמָן רָץ אַחֲרָיו וַיִּפֹּל מֵעַל הַמֶּרְכָּבָה לִקְרָאתוֹ וַיֹּאמֶר הֲשָׁלוֹם
+    passage: 2Ki 5:21
+    contexto: 2Rs 5.18-24
+    estado: proposed
+END ITEM

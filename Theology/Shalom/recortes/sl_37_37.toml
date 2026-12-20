@@ -1,0 +1,44 @@
+# Recorte Sl 37.37 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_37_37"
+versos = "Sl 37.37"
+passage = "Psa 37:37"
+contexto = "Sl 37.34-40"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 37.37"
+kjv = "Mark the perfect man, and behold the upright: for the end of that man is peace."
+he = "שְׁמָר־תָּם וּרְאֵה יָשָׁר כִּי־אַחֲרִית לְאִישׁ שָׁלוֹם׃"
+translit = "shemar tam ureh yashar ki acharit leish shalom"
+contexto_referencia = "Sl 37.34-40"
+contexto_kjv = "(34) Wait on the LORD, and keep his way, and he shall exalt thee to inherit the land: when the wicked are cut off, thou shalt see it. (35) I have seen the wicked in great power, and spreading himself like a green bay tree. (36) Yet he passed away, and, lo, he was not: yea, I sought him, but he could not be found. (37) Mark the perfect man, and behold the upright: for the end of that man is peace. (38) But the transgressors shall be destroyed together: the end of the wicked shall be cut off. (39) But the salvation of the righteous is of the LORD: he is their strength in the time of trouble. (40) And the LORD shall help them, and deliver them: he shall deliver them from the wicked, and save them, because they trust in him."
+
+[palavras]
+lista = [
+    "1 | shemar | NÓ shamar | verbo | watch | objeto: tam",
+    "2 | tam | NÓ tam | adj. | [the] blameless",
+    "3 | ureh | NÓ raah_v | verbo | see | objeto: yashar_a",
+    "4 | yashar | NÓ yashar_a | adj. | [the] upright",
+    "6 | acharit | NÓ acharit | subst. | a future",
+    "7 | leish | NÓ ish | subst. | a person",
+    "8 | shalom | NÓ shalom | subst. | of peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 שְׁמָר־", "2 תָּם", "3 וּרְאֵה", "4 יָשָׁר", "5 כִּי־", "6 אַחֲרִית", "7 לְאִישׁ", "8 שָׁלוֹם"]
+morfologia = ["1 shamar Vqv2ms", "2 tam Aamsa", "3 raah_v Vqv2ms", "4 yashar_a Aamsa", "6 acharit Ncfsa", "7 ish Ncmsc", "8 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 37.37"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

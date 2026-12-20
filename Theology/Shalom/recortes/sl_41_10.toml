@@ -1,0 +1,45 @@
+# Recorte Sl 41.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_41_10"
+versos = "Sl 41.10"
+passage = "Psa 41:10"
+contexto = "Sl 41.7-13"
+verso_hebraico = "41.11"
+observacao = ""
+
+[texto]
+referencia = "Sl 41.10"
+kjv = "But thou, O LORD, be merciful unto me, and raise me up, that I may requite them."
+he = "וְאַתָּה יְהוָה חָנֵּנִי וַהֲקִימֵנִי וַאֲשַׁלְּמָה לָהֶם׃"
+translit = "veatah YHWH chaneni vahaqimeni vaashalemah lahem"
+contexto_referencia = "Sl 41.7-13"
+contexto_kjv = "(7) All that hate me whisper together against me: against me do they devise my hurt. (8) An evil disease, say they, cleaveth fast unto him: and now that he lieth he shall rise up no more. (9) Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me. (10) But thou, O LORD, be merciful unto me, and raise me up, that I may requite them. (11) By this I know that thou favourest me, because mine enemy doth not triumph over me. (12) And as for me, thou upholdest me in mine integrity, and settest me before thy face for ever. (13) Blessed be the LORD God of Israel from everlasting, and to everlasting. Amen, and Amen."
+
+[palavras]
+lista = [
+    "1 | veatah | pronome 'you' = yhwh",
+    "2 | YHWH | NÓ yhwh | subst. | O Yahweh",
+    "3 | chaneni | NÓ chanan | verbo | show",
+    "3 | chaneni | pronome 'favor to me' = david",
+    "4 | vahaqimeni | NÓ qum | verbo | raise | sujeito: yhwh",
+    "4 | vahaqimeni | pronome 'me up' = david",
+    "5 | vaashalemah | NÓ shalam | verbo | that I may repay | sujeito: david",
+    "6 | lahem | pronome 'them' = sane, ish",
+]
+referentes_fora_do_verso = ["david", "ish", "sane"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 וְאַתָּה", "2 יְהוָה", "3 חָנֵּנִי", "4 וַהֲקִימֵנִי", "5 וַאֲשַׁלְּמָה", "6 לָהֶם"]
+morfologia = ["2 yhwh Np", "3 chanan Vqv2ms sufixo", "4 qum Vhv2ms sufixo", "5 shalam Vph1cs"]
+
+[[ocorrencias]]
+verso = "Sl 41.10"
+palavra = 5
+forma_he = "וַאֲשַׁלְּמָה"
+translit = "vaashalemah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vph1cs"
+termo_kjv = "requite"
+glosa = "that I may repay"

@@ -1,0 +1,42 @@
+# Recorte Is 57.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_57_21"
+versos = "Is 57.21"
+passage = "Isa 57:21"
+contexto = "Is 57.18-58.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 57.21"
+kjv = "There is no peace, saith my God, to the wicked."
+he = "אֵין שָׁלוֹם אָמַר אֱלֹהַי לָרְשָׁעִים׃"
+translit = "en shalom amar elohay larshaim"
+contexto_referencia = "Is 57.18-58.3"
+contexto_kjv = "(18) I have seen his ways, and will heal him: I will lead him also, and restore comforts unto him and to his mourners. (19) I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him. (20) But the wicked are like the troubled sea, when it cannot rest, whose waters cast up mire and dirt. (21) There is no peace, saith my God, to the wicked. (1) Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression, and the house of Jacob their sins. (2) Yet they seek me daily, and delight to know my ways, as a nation that did righteousness, and forsook not the ordinance of their God: they ask of me the ordinances of justice; they take delight in approaching to God. (3) Wherefore have we fasted, say they, and thou seest not? wherefore have we afflicted our soul, and thou takest no knowledge? Behold, in the day of your fast ye find pleasure, and exact all your labours."
+
+[palavras]
+lista = [
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | amar | NÓ amar | verbo | he says | sujeito: elohim",
+    "4 | elohay | NÓ elohim | subst. | God",
+    "4 | elohay | pronome 'my' = yeshayahu",
+    "5 | larshaim | NÓ rasha_a | adj. | [people]",
+]
+referentes_fora_do_verso = ["yeshayahu"]
+nomes_no_contexto = ["yaaqov", "yhwh"]
+
+[analise]
+formas = ["1 אֵין", "2 שָׁלוֹם", "3 אָמַר", "4 אֱלֹהַי", "5 לָרְשָׁעִים"]
+morfologia = ["2 shalom Ncmsa", "3 amar Vqp3ms", "4 elohim Ncmpc sufixo", "5 rasha_a Aampa"]
+
+[[ocorrencias]]
+verso = "Is 57.21"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,45 @@
+# Recorte 2Sm 15.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_15_9"
+versos = "2Sm 15.9"
+passage = "2Sa 15:9"
+contexto = "2Sm 15.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 15.9"
+kjv = "And the king said unto him, Go in peace. So he arose, and went to Hebron."
+he = "וַיֹּאמֶר־לוֹ הַמֶּלֶךְ לֵךְ בְּשָׁלוֹם וַיָּקָם וַיֵּלֶךְ חֶבְרוֹנָה׃"
+translit = "vayomer lo hamelekh lekh beshalom vayaqam vayelekh chevronah"
+contexto_referencia = "2Sm 15.6-12"
+contexto_kjv = "(6) And on this manner did Absalom to all Israel that came to the king for judgment: so Absalom stole the hearts of the men of Israel. (7) And it came to pass after forty years, that Absalom said unto the king, I pray thee, let me go and pay my vow, which I have vowed unto the LORD, in Hebron. (8) For thy servant vowed a vow while I abode at Geshur in Syria, saying, If the LORD shall bring me again indeed to Jerusalem, then I will serve the LORD. (9) And the king said unto him, Go in peace. So he arose, and went to Hebron. (10) But Absalom sent spies throughout all the tribes of Israel, saying, As soon as ye hear the sound of the trumpet, then ye shall say, Absalom reigneth in Hebron. (11) And with Absalom went two hundred men out of Jerusalem, that were called; and they went in their simplicity, and they knew not any thing. (12) And Absalom sent for Ahithophel the Gilonite, David's counsellor, from his city, even from Giloh, while he offered sacrifices. And the conspiracy was strong; for the people increased continually with Absalom."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: melekh",
+    "2 | lo | pronome 'him' = avshalom",
+    "3 | hamelekh | NÓ melekh | subst. | king",
+    "4 | lekh | NÓ halakh_v | verbo | go | sujeito: avshalom",
+    "5 | beshalom | NÓ shalom | subst. | peace",
+    "6 | vayaqam | NÓ qum | verbo | he arose | sujeito: avshalom",
+    "7 | vayelekh | NÓ halakh_v | verbo | he went | sujeito: avshalom",
+    "8 | chevronah | NÓ chevron | subst. | to",
+]
+referentes_fora_do_verso = ["avshalom"]
+nomes_no_contexto = ["achitofel", "aram", "david", "geshur", "giloh", "yerushalaim", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר־", "2 לוֹ", "3 הַמֶּלֶךְ", "4 לֵךְ", "5 בְּשָׁלוֹם", "6 וַיָּקָם", "7 וַיֵּלֶךְ", "8 חֶבְרוֹנָה"]
+morfologia = ["1 amar Vqw3ms", "3 melekh Ncmsa", "4 halakh_v Vqv2ms", "5 shalom Ncmsa", "6 qum Vqw3ms", "7 halakh_v Vqw3ms", "8 chevron Np sufixo"]
+
+[[ocorrencias]]
+verso = "2Sm 15.9"
+palavra = 5
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

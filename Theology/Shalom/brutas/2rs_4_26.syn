@@ -1,0 +1,82 @@
+SOURCE @2rs_4_26
+END SOURCE
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    palavra: 7
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Elisha ordena Geazi a perguntar à mulher
+    trecho_kjv: Run now, I pray thee, to meet her, and say unto her, Is it well with thee?
+    evidencia: [implícito] gechazi é o sujeito do verbo say (amar) que transmite a pergunta; shalom é o objeto da pergunta sobre em, a mulher.
+    chain: gechazi -> ANUNCIA -> shalom -> DIRIGE_SE_A -> em
+    nota: As três perguntas com hashalom (palavras 7, 9, 11) são fórmulas de saudação; cada uma tem destinatário diferente.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וֶאֱמָר־לָהּ הֲשָׁלוֹם לָךְ
+    passage: 2Ki 4:26
+    contexto: 2Rs 4.23-29
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    palavra: 9
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Pergunta sobre o estado do marido da mulher
+    trecho_kjv: is it well with thy husband?
+    evidencia: [implícito] gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o marido (ish) da mulher.
+    chain: gechazi -> ANUNCIA -> shalom -> DIRIGE_SE_A -> ish
+    nota: Terceira das três perguntas de saudação no versículo.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם לְאִישֵׁךְ
+    passage: 2Ki 4:26
+    contexto: 2Rs 4.23-29
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    palavra: 11
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Pergunta sobre o estado do filho recém-nascido
+    trecho_kjv: is it well with the child?
+    evidencia: [implícito] gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o filho (yeled).
+    chain: gechazi -> ANUNCIA -> shalom -> DIRIGE_SE_A -> yeled
+    nota: Terceira das três perguntas de saudação no versículo.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם לַיָּלֶד
+    passage: 2Ki 4:26
+    contexto: 2Rs 4.23-29
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    palavra: 14
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: A mulher responde que está bem
+    trecho_kjv: And she answered, It is well.
+    evidencia: [implícito] em é o sujeito do verbo say (amar) que declara shalom como resposta à pergunta.
+    chain: em -> ANUNCIA -> shalom
+    nota: Resposta afirmativa à saudação; a partícula interrogativa he não aparece.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַתֹּאמֶר שָׁלוֹם׃
+    passage: 2Ki 4:26
+    contexto: 2Rs 4.23-29
+    estado: proposed
+END ITEM

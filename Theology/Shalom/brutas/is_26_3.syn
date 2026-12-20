@@ -1,0 +1,42 @@
+SOURCE @is_26_3
+END SOURCE
+
+ITEM @is_26_3
+    verso: Is 26.3
+    palavra: 4
+    lema: shalom
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus mantém firme o que confia nele
+    trecho_kjv: Thou wilt keep him in perfect peace
+    evidencia: O primeiro shalom (shalom) é o objeto direto do verbo natsar (titsor), 'manter': yhwh mantém shalom para quem tem yetser firm. A repetição do termo funciona como intensificação.
+    chain: shalom -> QUALIFICA -> shalom
+    nota: O primeiro shalom funciona como qualificador do segundo, construindo a expressão 'paz completa' (shalom shalom).
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: תִּצֹּר שָׁלוֹם שָׁלוֹם
+    passage: Isa 26:3
+    contexto: Is 25.12-26.6
+    estado: proposed
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus mantém firme o que confia nele
+    trecho_kjv: Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.
+    evidencia: O segundo shalom (shalom) é o objeto direto do verbo natsar (titsor), 'manter': yhwh mantém shalom para quem tem yetser samukh em yhwh.
+    chain: yhwh -> CONCEDE -> shalom -> DIRIGE_SE_A -> yetser
+    nota: O referente implícito 'him' é yetser, o objeto de natsar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: תִּצֹּר שָׁלוֹם
+    passage: Isa 26:3
+    contexto: Is 25.12-26.6
+    estado: proposed
+END ITEM

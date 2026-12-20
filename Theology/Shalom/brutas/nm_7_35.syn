@@ -1,0 +1,27 @@
+SOURCE @nm_7_35
+END SOURCE
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Elizar oferece animais no sacrifício de oferta pacífica
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    evidencia: shelem (hashelamim) aparece em estado construto dependente de zevach (ulzevach), indicando o tipo de sacrifício; os animais (baqar, ayil, atud, keves) são o conteúdo concreto da oferta; qorban (qarban) retoma a lista como 'esta foi a oferta', ligando tudo a elitsur (elitsur), o dono da oferta.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    chain: elitsur -> EXERCE -> qorban -> ASSOCIA_SE_A -> shelem
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico usa a forma plural definitiva hashelamim.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:35
+    contexto: Nm 7.32-38
+    estado: proposed
+END ITEM

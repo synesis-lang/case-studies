@@ -1,0 +1,42 @@
+SOURCE @ex_22_7
+END SOURCE
+
+ITEM @ex_22_7
+    verso: Ex 22.7
+    palavra: 16
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão encontrado deve pagar o dobro ao dono
+    trecho_kjv: let him pay double
+    evidencia: O sujeito do verbo yeshalem (shalam) é o ladrão (ganav), indicado pela condicional im yimatse haganav; a frase ordena que o ladrão pague (yeshalem) o dobro (shenayim).
+    chain: ganav -> EXERCE -> shalam
+    nota: O imperativo 'let him pay' em KJV corresponde ao particípio futuro hebraico yeshalem com força ordenada.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אִם־יִמָּצֵא הַגַּנָּב יְשַׁלֵּם שְׁנָיִם
+    passage: Exo 22:7
+    contexto: Ex 22.4-10
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_7
+    verso: Ex 22.7
+    palavra: 16
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão encontrado deve pagar o dobro ao dono
+    trecho_kjv: let him pay double
+    evidencia: O objeto do verbo yeshalem (shalam) é shenayim (dobro), a quantia que o ladrão deve pagar como restituição.
+    chain: shalam -> INCIDE_SOBRE -> shenayim
+    nota: shenayim (dobro) não consta na lista de nós do recorte; o valor é registrado como observação.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם שְׁנָיִם
+    passage: Exo 22:7
+    contexto: Ex 22.4-10
+    estado: proposed
+END ITEM

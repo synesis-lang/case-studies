@@ -1,0 +1,45 @@
+# Recorte Dt 27.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_27_7"
+versos = "Dt 27.7"
+passage = "Deu 27:7"
+contexto = "Dt 27.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 27.7"
+kjv = "And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God."
+he = "וְזָבַחְתָּ שְׁלָמִים וְאָכַלְתָּ שָּׁם וְשָׂמַחְתָּ לִפְנֵי יְהוָה אֱלֹהֶיךָ׃"
+translit = "vezavachta shelamim veakhalta sham vesamachta lifne YHWH elohekha"
+contexto_referencia = "Dt 27.4-10"
+contexto_kjv = "(4) Therefore it shall be when ye be gone over Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaister them with plaister. (5) And there shalt thou build an altar unto the LORD thy God, an altar of stones: thou shalt not lift up any iron tool upon them. (6) Thou shalt build the altar of the LORD thy God of whole stones: and thou shalt offer burnt offerings thereon unto the LORD thy God: (7) And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God. (8) And thou shalt write upon the stones all the words of this law very plainly. (9) And Moses and the priests the Levites spake unto all Israel, saying, Take heed, and hearken, O Israel; this day thou art become the people of the LORD thy God. (10) Thou shalt therefore obey the voice of the LORD thy God, and do his commandments and his statutes, which I command thee this day."
+
+[palavras]
+lista = [
+    "1 | vezavachta | NÓ zavach | verbo | you will sacrifice | sujeito: am; objeto: shelem",
+    "2 | shelamim | NÓ shelem | subst. | peace offerings",
+    "3 | veakhalta | NÓ akhal | verbo | you will eat [them] | sujeito: am",
+    "5 | vesamachta | NÓ samach | verbo | you will rejoice | sujeito: am",
+    "6 | lifne | NÓ paneh | subst. | presence",
+    "7 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "8 | elohekha | NÓ elohim | subst. | God",
+    "8 | elohekha | pronome 'your' = am",
+]
+referentes_fora_do_verso = ["am"]
+nomes_no_contexto = ["eval", "mosheh", "yarden", "yisrael"]
+
+[analise]
+formas = ["1 וְזָבַחְתָּ", "2 שְׁלָמִים", "3 וְאָכַלְתָּ", "4 שָּׁם", "5 וְשָׂמַחְתָּ", "6 לִפְנֵי", "7 יְהוָה", "8 אֱלֹהֶיךָ"]
+morfologia = ["1 zavach Vqq2ms", "2 shelem Ncmpa", "3 akhal Vqq2ms", "5 samach Vqq2ms", "6 paneh Ncbpc", "7 yhwh Np", "8 elohim Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Dt 27.7"
+palavra = 2
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

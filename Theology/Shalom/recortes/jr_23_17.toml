@@ -1,0 +1,55 @@
+# Recorte Jr 23.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_23_17"
+versos = "Jr 23.17"
+passage = "Jer 23:17"
+contexto = "Jr 23.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 23.17"
+kjv = "They say still unto them that despise me, The LORD hath said, Ye shall have peace; and they say unto every one that walketh after the imagination of his own heart, No evil shall come upon you."
+he = "אֹמְרִים אָמוֹר לִמְנַאֲצַי דִּבֶּר יְהוָה שָׁלוֹם יִהְיֶה לָכֶם וְכֹל הֹלֵךְ בִּשְׁרִרוּת לִבּוֹ אָמְרוּ לֹא־תָבוֹא עֲלֵיכֶם רָעָה׃"
+translit = "omrim amor limnaatsay diber YHWH shalom yihyeh lakhem vekhol holekh bishrirut libo amru lo tavo alekhem raah"
+contexto_referencia = "Jr 23.14-20"
+contexto_kjv = "(14) I have seen also in the prophets of Jerusalem an horrible thing: they commit adultery, and walk in lies: they strengthen also the hands of evildoers, that none doth return from his wickedness: they are all of them unto me as Sodom, and the inhabitants thereof as Gomorrah. (15) Therefore thus saith the LORD of hosts concerning the prophets; Behold, I will feed them with wormwood, and make them drink the water of gall: for from the prophets of Jerusalem is profaneness gone forth into all the land. (16) Thus saith the LORD of hosts, Hearken not unto the words of the prophets that prophesy unto you: they make you vain: they speak a vision of their own heart, and not out of the mouth of the LORD. (17) They say still unto them that despise me, The LORD hath said, Ye shall have peace; and they say unto every one that walketh after the imagination of his own heart, No evil shall come upon you. (18) For who hath stood in the counsel of the LORD, and hath perceived and heard his word? who hath marked his word, and heard it? (19) Behold, a whirlwind of the LORD is gone forth in fury, even a grievous whirlwind: it shall fall grievously upon the head of the wicked. (20) The anger of the LORD shall not return, until he have executed, and till he have performed the thoughts of his heart: in the latter days ye shall consider it perfectly."
+
+[palavras]
+lista = [
+    "1 | omrim | NÓ amar | verbo | [they are] saying | sujeito: navi",
+    "2 | amor | NÓ amar | verbo | continually (say)",
+    "3 | limnaatsay | NÓ naats | verbo | [those",
+    "3 | limnaatsay | pronome 'who] despise me' = yhwh",
+    "4 | diber | NÓ davar_v | verbo | he says | sujeito: yhwh",
+    "5 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | shalom | NÓ shalom | subst. | peace",
+    "7 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: shalom",
+    "8 | lakhem | pronome 'you' = naats",
+    "9 | vekhol | NÓ kol | subst. | every",
+    "10 | holekh | NÓ halakh_v | verbo | [one who] walks",
+    "11 | bishrirut | NÓ sherirut | subst. | the stubbornness",
+    "12 | libo | NÓ lev | subst. | his own heart",
+    "12 | libo | pronome 'his' = halakh_v",
+    "13 | amru | NÓ amar | verbo | they have said | sujeito: navi",
+    "15 | tavo | NÓ bo | verbo | it will come | sujeito: raah_n",
+    "16 | alekhem | pronome 'you' = halakh_v",
+    "17 | raah | NÓ raah_n | subst. | calamity",
+]
+referentes_fora_do_verso = ["navi"]
+nomes_no_contexto = ["amorah", "sedom", "yerushalaim"]
+
+[analise]
+formas = ["1 אֹמְרִים", "2 אָמוֹר", "3 לִמְנַאֲצַי", "4 דִּבֶּר", "5 יְהוָה", "6 שָׁלוֹם", "7 יִהְיֶה", "8 לָכֶם", "9 וְכֹל", "10 הֹלֵךְ", "11 בִּשְׁרִרוּת", "12 לִבּוֹ", "13 אָמְרוּ", "14 לֹא־", "15 תָבוֹא", "16 עֲלֵיכֶם", "17 רָעָה"]
+morfologia = ["1 amar Vqrmpa", "2 amar Vqa", "3 naats Vprmpc sufixo", "4 davar_v Vpp3ms", "5 yhwh Np", "6 shalom Ncmsa", "7 hayah Vqi3ms", "9 kol Ncmsa", "10 halakh_v Vqrmsa", "11 sherirut Ncfsc", "12 lev Ncmsc sufixo", "13 amar Vqp3cp", "15 bo Vqi3fs", "17 raah_n Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 23.17"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

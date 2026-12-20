@@ -1,0 +1,62 @@
+SOURCE @2sm_11_7
+END SOURCE
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    palavra: 6
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Uriah sobre o bem-estar de Joab
+    trecho_kjv: David demanded of him how Joab did
+    evidencia: david é o sujeito do verbo shaal (vayishal, 'he asked'); shalom (lishlom) é o objeto da pergunta, regido pela preposição lamed; yoav é o genitivo que especifica de quem se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> yoav
+    nota: A KJV traduz shalom com o verbo 'did' ('how Joab did'), perdendo o substantivo hebraico.
+    forma_he: לִשְׁלוֹם
+    translit: lishlom
+    trecho_he: וַיִּשְׁאַל דָּוִד לִשְׁלוֹם יוֹאב
+    passage: 2Sa 11:7
+    contexto: 2Sm 11.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    palavra: 8
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Uriah sobre o bem-estar do povo
+    trecho_kjv: David demanded of him how Joab did, and how the people did
+    evidencia: [implícito] david é o sujeito do verbo shaal (vayishal); shalom (velishlom) é o objeto da pergunta, coordenado com a primeira pergunta; am é o genitivo que especifica de quem se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> am
+    nota: A KJV traduz shalom com o verbo 'did' ('how the people did'), perdendo o substantivo hebraico.
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    trecho_he: וַיִּשְׁאַל דָּוִד לִשְׁלוֹם יוֹאָב וְלִשְׁלוֹם הָעָם
+    passage: 2Sa 11:7
+    contexto: 2Sm 11.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    palavra: 10
+    lema: shalom
+    termo_kjv: prospered
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Uriah sobre o andamento da guerra
+    trecho_kjv: David demanded of him how Joab did, and how the people did, and how the war prospered
+    evidencia: [implícito] david é o sujeito do verbo shaal (vayishal); shalom (velishlom) é o objeto da pergunta, coordenado com as anteriores; milchamah é o genitivo que especifica sobre o que se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> milchamah
+    nota: A KJV traduz shalom com o verbo 'prospered' ('how the war prospered'), perdendo o substantivo hebraico.
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    trecho_he: וַיִּשְׁאַל דָּוִד לִשְׁלוֹם יוֹאָב וְלִשְׁלוֹם הָעָם וְלִשְׁלוֹם הַמִּלְחָמָה
+    passage: 2Sa 11:7
+    contexto: 2Sm 11.4-10
+    estado: proposed
+END ITEM

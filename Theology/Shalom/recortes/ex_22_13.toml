@@ -1,0 +1,44 @@
+# Recorte Ex 22.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_13"
+versos = "Ex 22.13"
+passage = "Exo 22:13"
+contexto = "Ex 22.10-16"
+verso_hebraico = "22.12"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.13"
+kjv = "If it be torn in pieces, then let him bring it for witness, and he shall not make good that which was torn."
+he = "אִם־טָרֹף יִטָּרֵף יְבִאֵהוּ עֵד הַטְּרֵפָה לֹא יְשַׁלֵּם׃"
+translit = "im tarof yitaref yeviehu ed haterefah lo yeshalem"
+contexto_referencia = "Ex 22.10-16"
+contexto_kjv = "(10) If a man deliver unto his neighbour an ass, or an ox, or a sheep, or any beast, to keep; and it die, or be hurt, or driven away, no man seeing it: (11) Then shall an oath of the LORD be between them both, that he hath not put his hand unto his neighbour's goods; and the owner of it shall accept thereof, and he shall not make it good. (12) And if it be stolen from him, he shall make restitution unto the owner thereof. (13) If it be torn in pieces, then let him bring it for witness, and he shall not make good that which was torn. (14) And if a man borrow ought of his neighbour, and it be hurt, or die, the owner thereof being not with it, he shall surely make it good. (15) But if the owner thereof be with it, he shall not make it good: if it be an hired thing, it came for his hire. (16) And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife."
+
+[palavras]
+lista = [
+    "2 | tarof | NÓ taraf | verbo | actually (tear)",
+    "3 | yitaref | NÓ taraf | verbo | it will be torn in pieces | sujeito: melekhet; objeto: melekhet",
+    "4 | yeviehu | NÓ bo | verbo | he | sujeito: rea",
+    "4 | yeviehu | pronome 'will bring it' = melekhet",
+    "5 | ed | NÓ ed_n | subst. | evidence",
+    "6 | haterefah | NÓ terefah | subst. | animal",
+    "8 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: rea; objeto: terefah",
+]
+referentes_fora_do_verso = ["melekhet", "rea"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 אִם־", "2 טָרֹף", "3 יִטָּרֵף", "4 יְבִאֵהוּ", "5 עֵד", "6 הַטְּרֵפָה", "7 לֹא", "8 יְשַׁלֵּם"]
+morfologia = ["2 taraf Vqa", "3 taraf VNi3ms", "4 bo Vhi3ms sufixo", "5 ed_n Ncmsa", "6 terefah Ncfsa", "8 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.13"
+palavra = 8
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "good"
+glosa = "he will make restitution"

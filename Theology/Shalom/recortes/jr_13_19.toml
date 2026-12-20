@@ -1,0 +1,47 @@
+# Recorte Jr 13.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_13_19"
+versos = "Jr 13.19"
+passage = "Jer 13:19"
+contexto = "Jr 13.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 13.19"
+kjv = "The cities of the south shall be shut up, and none shall open them: Judah shall be carried away captive all of it, it shall be wholly carried away captive."
+he = "עָרֵי הַנֶּגֶב סֻגְּרוּ וְאֵין פֹּתֵחַ הָגְלָת יְהוּדָה כֻּלָּהּ הָגְלָת שְׁלוֹמִים׃"
+translit = "are hanegev sugru veen poteach haglat yehudah kulah haglat shelomim"
+contexto_referencia = "Jr 13.16-22"
+contexto_kjv = "(16) Give glory to the LORD your God, before he cause darkness, and before your feet stumble upon the dark mountains, and, while ye look for light, he turn it into the shadow of death, and make it gross darkness. (17) But if ye will not hear it, my soul shall weep in secret places for your pride; and mine eye shall weep sore, and run down with tears, because the LORD's flock is carried away captive. (18) Say unto the king and to the queen, Humble yourselves, sit down: for your principalities shall come down, even the crown of your glory. (19) The cities of the south shall be shut up, and none shall open them: Judah shall be carried away captive all of it, it shall be wholly carried away captive. (20) Lift up your eyes, and behold them that come from the north: where is the flock that was given thee, thy beautiful flock? (21) What wilt thou say when he shall punish thee? for thou hast taught them to be captains, and as chief over thee: shall not sorrows take thee, as a woman in travail? (22) And if thou say in thine heart, Wherefore come these things upon me? For the greatness of thine iniquity are thy skirts discovered, and thy heels made bare."
+
+[palavras]
+lista = [
+    "1 | are | NÓ ir | subst. | the cities",
+    "2 | hanegev | NÓ negev | subst. | the Negev",
+    "3 | sugru | NÓ sagar | verbo | they have been shut up | objeto: ir",
+    "5 | poteach | NÓ patach | verbo | [one who] opens | objeto: ir",
+    "6 | haglat | NÓ galah | verbo | it has been taken into exile | objeto: yehudah",
+    "7 | yehudah | NÓ yehudah | subst. | Judah",
+    "8 | kulah | NÓ kol | subst. | of it",
+    "8 | kulah | pronome 'all' = yehudah",
+    "9 | haglat | NÓ galah | verbo | it has been taken into exile",
+    "10 | shelomim | NÓ shalom | subst. | completeness(es)",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 עָרֵי", "2 הַנֶּגֶב", "3 סֻגְּרוּ", "4 וְאֵין", "5 פֹּתֵחַ", "6 הָגְלָת", "7 יְהוּדָה", "8 כֻּלָּהּ", "9 הָגְלָת", "10 שְׁלוֹמִים"]
+morfologia = ["1 ir Ncfpc", "2 negev Ncmsa", "3 sagar VPp3cp", "5 patach Vqrmsa", "6 galah VHp3fs", "7 yehudah Np", "8 kol Ncmsc sufixo", "9 galah VHp3fs", "10 shalom Ncmpa"]
+
+[[ocorrencias]]
+verso = "Jr 13.19"
+palavra = 10
+forma_he = "שְׁלוֹמִים"
+translit = "shelomim"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmpa"
+termo_kjv = "wholly"
+glosa = "completeness(es)"

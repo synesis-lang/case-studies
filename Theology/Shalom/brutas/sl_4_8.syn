@@ -1,0 +1,62 @@
+SOURCE @sl_4_8
+END SOURCE
+
+ITEM @sl_4_8
+    verso: Sl 4.8
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: david declara que vai deitar-se e dormir
+    trecho_kjv: I will both lay me down in peace, and sleep
+    evidencia: in (preposição) peace (shalom) é a circunstância do verbo I will lie down (eshkevah), cujo sujeito é david; a preposição marca o modo como ele se deita.
+    chain: david -> EXERCE -> shalom
+    nota: beshalom é preposição + substantivo, funcionando como circunstância do verbo eshkevah.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה
+    passage: Psa 4:8
+    contexto: Sl 4.5-5.2
+    estado: proposed
+END ITEM
+
+ITEM @sl_4_8
+    verso: Sl 4.8
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: david declara que vai deitar-se e dormir
+    trecho_kjv: I will both lay me down in peace, and sleep
+    evidencia: sleep (yashen) é o segundo verbo coordenado por waw com I will lie down (eshkevah); peace (shalom) é a circunstância que vale para ambos os verbos.
+    chain: shalom -> ASSOCIA_SE_A -> yashen
+    nota: yachdav (together) reforça a coordenação dos dois verbos.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן
+    passage: Psa 4:8
+    contexto: Sl 4.5-5.2
+    estado: proposed
+END ITEM
+
+ITEM @sl_4_8
+    verso: Sl 4.8
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: david declara que vai deitar-se e dormir
+    trecho_kjv: I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.
+    evidencia: for (ki) introduz a razão da declaração de deitar-se em peace (shalom); yhwh é o sujeito do verbo makest me to dwell (toshiveni), e lavetach (security) é o objeto dessa ação.
+    chain: yhwh -> CONCEDE -> lavetach
+    nota: A cadeia registra a relação que sustenta a segurança declarada; shalom é o estado de descanso que yhwh concede por meio de lavetach.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן כִּי־אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי
+    passage: Psa 4:8
+    contexto: Sl 4.5-5.2
+    estado: proposed
+END ITEM

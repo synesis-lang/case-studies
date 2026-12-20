@@ -1,0 +1,58 @@
+# Recorte Is 9.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_9_6"
+versos = "Is 9.6"
+passage = "Isa 9:6"
+contexto = "Is 9.3-9"
+verso_hebraico = "9.5"
+observacao = ""
+
+[texto]
+referencia = "Is 9.6"
+kjv = "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
+he = "כִּי־יֶלֶד יֻלַּד־לָנוּ בֵּן נִתַּן־לָנוּ וַתְּהִי הַמִּשְׂרָה עַל־שִׁכְמוֹ וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַד שַׂר־שָׁלוֹם׃"
+translit = "ki yeled yulad lanu ben nitan lanu vathi hamisrah al shikhmo vayiqra shemo pele yoets el gibor avi ad sar shalom"
+contexto_referencia = "Is 9.3-9"
+contexto_kjv = "(3) Thou hast multiplied the nation, and not increased the joy: they joy before thee according to the joy in harvest, and as men rejoice when they divide the spoil. (4) For thou hast broken the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, as in the day of Midian. (5) For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire. (6) For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. (7) Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this. (8) The Lord sent a word into Jacob, and it hath lighted upon Israel. (9) And all the people shall know, even Ephraim and the inhabitant of Samaria, that say in the pride and stoutness of heart,"
+
+[palavras]
+lista = [
+    "2 | yeled | NÓ yeled | subst. | a child",
+    "3 | yulad | NÓ yalad | verbo | he will be born | objeto: yeled",
+    "4 | lanu | pronome 'us' = yeshayahu, yashav",
+    "5 | ben | NÓ ben_n | subst. | a son",
+    "6 | nitan | NÓ natan_v | verbo | he will be given | objeto: ben_n",
+    "7 | lanu | pronome 'us' = yeshayahu, yashav",
+    "8 | vathi | NÓ hayah | verbo | it was | sujeito: misrah",
+    "9 | hamisrah | NÓ misrah | subst. | dominion",
+    "11 | shikhmo | NÓ shekhem | subst. | shoulder",
+    "11 | shikhmo | pronome 'his' = ben_n",
+    "12 | vayiqra | NÓ qara | verbo | someone called | objeto: shem",
+    "13 | shemo | NÓ shem | subst. | name",
+    "13 | shemo | pronome 'his' = ben_n",
+    "14 | pele | NÓ pele | subst. | a wonder",
+    "15 | yoets | NÓ yaats | verbo | a counselor",
+    "16 | el | NÓ el | subst. | God",
+    "17 | gibor | NÓ gibor | adj. | mighty",
+    "18 | avi | NÓ av | subst. | father",
+    "19 | ad | NÓ ad | subst. | of perpetuity",
+    "20 | sar | NÓ sar | subst. | prince",
+    "21 | shalom | NÓ shalom | subst. | of peace",
+]
+referentes_fora_do_verso = ["yashav", "yeshayahu"]
+nomes_no_contexto = ["david", "efrayim", "midyan_n", "shomron", "yaaqov", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 כִּי־", "2 יֶלֶד", "3 יֻלַּד־", "4 לָנוּ", "5 בֵּן", "6 נִתַּן־", "7 לָנוּ", "8 וַתְּהִי", "9 הַמִּשְׂרָה", "10 עַל־", "11 שִׁכְמוֹ", "12 וַיִּקְרָא", "13 שְׁמוֹ", "14 פֶּלֶא", "15 יוֹעֵץ", "16 אֵל", "17 גִּבּוֹר", "18 אֲבִי", "19 עַד", "20 שַׂר־", "21 שָׁלוֹם"]
+morfologia = ["2 yeled Ncmsa", "3 yalad VPp3ms", "5 ben_n Ncmsa", "6 natan_v VNp3ms", "8 hayah Vqw3fs", "9 misrah Ncfsa", "11 shekhem Ncmsc sufixo", "12 qara Vqw3ms", "13 shem Ncmsc sufixo", "14 pele Ncmsc", "15 yaats Vqrmsa", "16 el Ncmsa", "17 gibor Aamsa", "18 av Ncmsc", "19 ad Ncmsa", "20 sar Ncmsc", "21 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Is 9.6"
+palavra = 21
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "of peace"

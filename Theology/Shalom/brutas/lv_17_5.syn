@@ -1,0 +1,62 @@
+SOURCE @lv_17_5
+END SOURCE
+
+ITEM @lv_17_5
+    verso: Lv 17.5
+    palavra: 24
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: filhos de Israel trazem sacrifícios ao santuário
+    trecho_kjv: To the end that the children of Israel may bring their sacrifices, which they offer in the open field, even that they may bring them unto the LORD, unto the door of the tabernacle of the congregation, unto the priest, and offer them for peace offerings unto the LORD.
+    evidencia: peace offerings (shelem) é o objeto do verbo sacrifice (zavach, vezavchu): os filhos de Israel (ben_n) sacrificam shelem como o tipo de sacrifício oferecido ao SENHOR (yhwh).
+    chain: shelem -> INCIDE_SOBRE -> zavach
+    nota: A KJV traduz shelem apenas como 'peace' em 'peace offerings'; a forma hebraica é o plural shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְזָבְחוּ זִבְחֵי שְׁלָמִים לַיהוָה
+    passage: Lev 17:5
+    contexto: Lv 17.2-8
+    estado: proposed
+END ITEM
+
+ITEM @lv_17_5
+    verso: Lv 17.5
+    palavra: 24
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: filhos de Israel trazem sacrifícios ao santuário
+    trecho_kjv: To the end that the children of Israel may bring their sacrifices, which they offer in the open field, even that they may bring them unto the LORD, unto the door of the tabernacle of the congregation, unto the priest, and offer them for peace offerings unto the LORD.
+    evidencia: [implícito] os filhos de Israel (ben_n) são o sujeito do verbo sacrifice (zavach, vezavchu) cuja oferta é shelem; o sujeito não está escrito em vezavchu, mas retoma ben_n da primeira metade do versículo.
+    chain: ben_n -> EXERCE -> zavach
+    nota: A KJV traduz shelem apenas como 'peace' em 'peace offerings'; a forma hebraica é o plural shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְזָבְחוּ זִבְחֵי שְׁלָמִים לַיהוָה
+    passage: Lev 17:5
+    contexto: Lv 17.2-8
+    estado: proposed
+END ITEM
+
+ITEM @lv_17_5
+    verso: Lv 17.5
+    palavra: 24
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: filhos de Israel trazem sacrifícios ao santuário
+    trecho_kjv: To the end that the children of Israel may bring their sacrifices, which they offer in the open field, even that they may bring them unto the LORD, unto the door of the tabernacle of the congregation, unto the priest, and offer them for peace offerings unto the LORD.
+    evidencia: unto the LORD (layhvah) é a preposição que indica o destinatário do sacrifício de shelem: a oferta é dirigida ao SENHOR (yhwh).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem apenas como 'peace' em 'peace offerings'; a forma hebraica é o plural shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְזָבְחוּ זִבְחֵי שְׁלָמִים לַיהוָה
+    passage: Lev 17:5
+    contexto: Lv 17.2-8
+    estado: proposed
+END ITEM

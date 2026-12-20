@@ -1,0 +1,82 @@
+SOURCE @is_19_21
+END SOURCE
+
+ITEM @is_19_21
+    verso: Is 19.21
+    passage: Isa 19:21
+    palavra: 16
+    forma_he: וְשִׁלֵּמוּ
+    translit: veshilemu
+    lema: shalam
+    termo_kjv: perform
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: egípcios farão votos a Deus e os cumprirão
+    contexto: voto
+    trecho_kjv: yea, they shall vow a vow unto the LORD, and perform it
+    trecho_he: מִצְרַיִם [...] וְשִׁלֵּמוּ
+    evidencia: they é o sujeito do verbo shilemu (shalam), retomando mitsrayim (egípcios) da oração anterior; o objeto é o neder (voto) da oração anterior com nadar (vow), ligado pela preposição layhvah (para yhwh).
+    chain: mitsrayim -> EXERCE -> shalam
+    nota: O hebraico veshilemu é literalmente 'e pagarão'; a KJV traduz 'perform it', sem correspondente direto com a raiz.
+    estado: proposed
+END ITEM
+
+ITEM @is_19_21
+    verso: Is 19.21
+    passage: Isa 19:21
+    palavra: 16
+    forma_he: וְשִׁלֵּמוּ
+    translit: veshilemu
+    lema: shalam
+    termo_kjv: perform
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: egípcios farão votos a Deus e os cumprirão
+    contexto: voto
+    trecho_kjv: yea, they shall vow a vow unto the LORD, and perform it
+    trecho_he: נֵדֶר לַיהוָה וְשִׁלֵּמוּ
+    evidencia: they é o sujeito do verbo shilemu (shalam), retomando mitsrayim (egípcios) da oração anterior; o objeto é o neder (voto) da oração anterior com nadar (vow), ligado pela preposição layhvah (para yhwh).
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O hebraico veshilemu é literalmente 'e pagarão'; a KJV traduz 'perform it', sem correspondente direto com a raiz.
+    estado: proposed
+END ITEM
+
+ITEM @is_19_21
+    verso: Is 19.21
+    passage: Isa 19:21
+    palavra: 16
+    forma_he: וְשִׁלֵּמוּ
+    translit: veshilemu
+    lema: shalam
+    termo_kjv: perform
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: egípcios farão votos a Deus e os cumprirão
+    contexto: voto
+    trecho_kjv: yea, they shall vow a vow unto the LORD, and perform it
+    trecho_he: לַיהוָה וְשִׁלֵּמוּ
+    evidencia: "veshilemu" ... "layhvah" — cumprem o voto dirigido a YHWH
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_19_21
+    verso: Is 19.21
+    passage: Isa 19:21
+    palavra: 16
+    forma_he: וְשִׁלֵּמוּ
+    translit: veshilemu
+    lema: shalam
+    termo_kjv: perform
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: egípcios farão votos a Deus e os cumprirão
+    contexto: voto
+    trecho_kjv: yea, they shall vow a vow unto the LORD, and perform it
+    trecho_he: וְנָדְרוּ־נֵדֶר לַיהוָה וְשִׁלֵּמוּ
+    evidencia: "venadru neder layhvah veshilemu" — votos e cumprimento em série
+    chain: shalam -> ASSOCIA_SE_A -> nadar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

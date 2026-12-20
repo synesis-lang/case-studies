@@ -1,0 +1,82 @@
+SOURCE @2sm_12_6
+END SOURCE
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    passage: 2Sa 12:6
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi sentencia o homem rico a pagar quatro vezes a ovelha
+    contexto: restituicao; justica
+    trecho_kjv: he shall restore the lamb fourfold
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] he é o sujeito do verbo restore (shalam), objeto kivsah (a ovelha); a frase declara que o homem pagará a ovelha quatro vezes.
+    chain: ish -> EXERCE -> shalam
+    nota: O sujeito não está escrito no versículo; Nathan acaba de dizer "the man that hath done this thing shall surely die" (v.5), e o futuro hebraico retoma esse homem.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    passage: 2Sa 12:6
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi sentencia o homem rico a pagar quatro vezes a ovelha
+    contexto: restituicao; justica
+    trecho_kjv: he shall restore the lamb fourfold
+    trecho_he: הַכִּבְשָׂה יְשַׁלֵּם
+    evidencia: he é o sujeito do verbo restore (shalam), objeto kivsah (a ovelha); a frase declara que o homem pagará a ovelha quatro vezes.
+    chain: shalam -> INCIDE_SOBRE -> kivsah
+    nota: O sujeito não está escrito no versículo; Nathan acaba de dizer "the man that hath done this thing shall surely die" (v.5), e o futuro hebraico retoma esse homem.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    passage: 2Sa 12:6
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi sentencia o homem rico a pagar quatro vezes a ovelha
+    contexto: restituicao; justica
+    trecho_kjv: he shall restore the lamb fourfold, because he did this thing
+    trecho_he: יְשַׁלֵּם אַרְבַּעְתָּיִם עֵקֶב אֲשֶׁר עָשָׂה
+    evidencia: eqev (por causa de) é a preposição que liga a restituição (shalam) ao ato praticado: asah (ele fez) o davar (a coisa).
+    chain: shalam -> PROCEDE_DE -> asah
+    nota: eqev não é marcado como NÓ na lista; a cadeia registra a relação entre shalam e asah.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    passage: 2Sa 12:6
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi sentencia o homem rico a pagar quatro vezes a ovelha
+    contexto: restituicao; justica
+    trecho_kjv: And he shall restore the lamb fourfold, because he did this thing, and because he had no pity.
+    trecho_he: יְשַׁלֵּם [...] חָמָל
+    evidencia: "ve'el asher lo chamal" — a restituição ocorre por causa da falta de piedade
+    chain: shalam -> PROCEDE_DE -> chamal
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

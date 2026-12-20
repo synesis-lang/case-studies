@@ -1,0 +1,22 @@
+SOURCE @1cr_18_10
+END SOURCE
+
+ITEM @1cr_18_10
+    verso: 1Cr 18.10
+    passage: 1Ch 18:10
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei de Hamate manda o filho saudar Davi depois da vitória
+    contexto: saudacao; noticias
+    trecho_kjv: He sent Hadoram his son to king David, to enquire of his welfare
+    trecho_he: לִשְׁאָל־לוֹ לְשָׁלוֹם
+    evidencia: Em 'lishal lo leshalom', o shalom é o que se pede (objeto de shaal), não o destinatário; quem tem david como destinatário é o verbo shaal.
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A david
+END ITEM

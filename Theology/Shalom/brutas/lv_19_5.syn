@@ -1,0 +1,62 @@
+SOURCE @lv_19_5
+END SOURCE
+
+ITEM @lv_19_5
+    verso: Lv 19.5
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei sobre oferta de sacrifício ao SENHOR
+    trecho_kjv: And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will.
+    evidencia: zevach (zevach) é o substantivo genérico do qual shelem (shelem) qualifica o tipo: shelem determina que o sacrifício é do tipo shelemim. A construção é nominal: zevach + shelemim.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim como qualificador de zevach.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: זֶבַח שְׁלָמִים
+    passage: Lev 19:5
+    contexto: Lv 19.2-8
+    estado: proposed
+END ITEM
+
+ITEM @lv_19_5
+    verso: Lv 19.5
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei sobre oferta de sacrifício ao SENHOR
+    trecho_kjv: And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will.
+    evidencia: shelem (shelem) qualifica zevach (zevach) como tipo de sacrifício; a oferta é dirigida a yhwh (yhwh), indicado pela preposição le (layhvah). O texto liga shelemim a yhwh como destinatário do sacrifício.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A preposição le em layhvah marca yhwh como destinatário do zevach shelemim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים לַיהוָה
+    passage: Lev 19:5
+    contexto: Lv 19.2-8
+    estado: proposed
+END ITEM
+
+ITEM @lv_19_5
+    verso: Lv 19.5
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei sobre oferta de sacrifício ao SENHOR
+    trecho_kjv: And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will.
+    evidencia: [implícito] edah é o sujeito do verbo tizbechu (zavach), que tem zevach (zevach) como objeto; shelem (shelem) qualifica zevach como o tipo de sacrifício que edah oferece a yhwh.
+    chain: shelem -> INCIDE_SOBRE -> ratson
+    nota: A segunda ocorrência do verbo zavach (tizbachuhu) retoma zevach shelemim; ratson (ratson) marca a aceitação que o sacrifício deve ter, ligando shelem ao critério de aceitação.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים... לִרְצֹנְכֶם
+    passage: Lev 19:5
+    contexto: Lv 19.2-8
+    estado: proposed
+END ITEM

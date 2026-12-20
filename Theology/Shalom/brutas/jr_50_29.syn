@@ -1,0 +1,23 @@
+SOURCE @jr_50_29
+END SOURCE
+
+ITEM @jr_50_29
+    verso: Jr 50.29
+    palavra: 15
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Comandante ordena que Babilônia seja paga conforme suas obras
+    trecho_kjv: recompense her according to her work
+    evidencia: [implícito] os arqueiros (rav) são o sujeito do imperativo shaleu (shalam), 'recompensai/pagai'; lah é o sufixo pronominal que se refere a bavel, destinatário da recompensa; kefaolah é a preposição ke + poal, indicando a medida da recompensa segundo as obras de bavel.
+    chain: rav -> EXERCE -> shalam -> DIRIGE_SE_A -> bavel
+    chain: shalam -> INCIDE_SOBRE -> poal
+    nota: O imperativo shalemu é traduzido 'recompense' na KJV; a forma hebraica é plural ('recompense ye'), dirigindo-se aos arqueiros convocados.
+    forma_he: שַׁלְּמוּ
+    translit: shalemu
+    trecho_he: שַׁלְּמוּ־לָהּ כְּפָעֳלָהּ
+    passage: Jer 50:29
+    contexto: Jr 50.26-32
+    estado: proposed
+END ITEM

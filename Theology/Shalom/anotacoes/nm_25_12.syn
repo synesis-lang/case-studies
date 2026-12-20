@@ -1,0 +1,43 @@
+SOURCE @nm_25_12
+END SOURCE
+
+ITEM @nm_25_12
+    verso: Nm 25.12
+    passage: Num 25:12
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus dá a Fineias uma aliança de paz
+    contexto: alianca
+    trecho_kjv: Behold, I give unto him my covenant of peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] I (hinni = yhwh) é o sujeito do verbo noten (dar) e shalom qualifica berit (aliança) como genitivo; o objeto indireto lo (him = pinchas) é o beneficiário da dádiva.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: O verbo noten (dar) não é da raiz שׁלם; a relação yhwh -> CONCEDE -> shalom é sustentada por ele como o verbo que estabelece a aliança.
+    estado: to_confirm
+    revisao: Revisão automática: o objeto de 'noten' é 'berit' ('my covenant'); 'shalom' é genitivo de qualidade dela, logo yhwh só indiretamente 'concede' a paz
+END ITEM
+
+ITEM @nm_25_12
+    verso: Nm 25.12
+    passage: Num 25:12
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus dá a Fineias uma aliança de paz
+    contexto: alianca
+    trecho_kjv: Behold, I give unto him my covenant of peace
+    trecho_he: בְּרִיתִי שָׁלוֹם
+    evidencia: I (hinni = yhwh) é o sujeito do verbo noten (dar) e shalom qualifica berit (aliança) como genitivo; o objeto indireto lo (him = pinchas) é o beneficiário da dádiva.
+    chain: shalom -> QUALIFICA -> berit
+    nota: O verbo noten (dar) não é da raiz שׁלם; a relação yhwh -> CONCEDE -> shalom é sustentada por ele como o verbo que estabelece a aliança.
+    estado: proposed
+END ITEM

@@ -1,0 +1,62 @@
+SOURCE @pv_19_17
+END SOURCE
+
+ITEM @pv_19_17
+    verso: Pv 19.17
+    passage: Pro 19:17
+    palavra: 6
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem empresta ao pobre
+    contexto: retribuicao; restituicao
+    trecho_kjv: He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.
+    trecho_he: יְהוָה חוֹנֵן דָּל וּגְמֻלוֹ יְשַׁלֶּם
+    evidencia: yeshalem é dito com yhwh como sujeito ('he will repay'), não como o que YHWH dá
+    chain: yhwh -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, yhwh CONCEDE shalam
+END ITEM
+
+ITEM @pv_19_17
+    verso: Pv 19.17
+    passage: Pro 19:17
+    palavra: 6
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem empresta ao pobre
+    contexto: retribuicao; restituicao
+    trecho_kjv: He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again
+    trecho_he: וּגְמֻלוֹ יְשַׁלֶּם
+    evidencia: yhwh é o sujeito do verbo yeshalem (shalam), que paga o gemul (recompensa) do que o homem deu ao pobre; lo é o sufixo pronominal que se refere a chanan (o que mostra favor), o beneficiário do pagamento.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: A KJV traduz yeshalem como 'pay him again', sem correspondente direto para o verbo shalam.
+    estado: proposed
+END ITEM
+
+ITEM @pv_19_17
+    verso: Pv 19.17
+    passage: Pro 19:17
+    palavra: 6
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem empresta ao pobre
+    contexto: retribuicao; restituicao
+    trecho_kjv: He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again
+    trecho_he: חוֹנֵן דָּל וּגְמֻלוֹ יְשַׁלֶּם
+    evidencia: yhwh é o sujeito do verbo yeshalem (shalam), que paga o gemul (recompensa) do que o homem deu ao pobre; lo é o sufixo pronominal que se refere a chanan (o que mostra favor), o beneficiário do pagamento.
+    chain: shalam -> DIRIGE_SE_A -> chanan
+    nota: A KJV traduz yeshalem como 'pay him again', sem correspondente direto para o verbo shalam.
+    estado: proposed
+END ITEM

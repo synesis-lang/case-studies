@@ -1,0 +1,47 @@
+# Recorte Dt 2.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_2_26"
+versos = "Dt 2.26"
+passage = "Deu 2:26"
+contexto = "Dt 2.23-29"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 2.26"
+kjv = "And I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying,"
+he = "וָאֶשְׁלַח מַלְאָכִים מִמִּדְבַּר קְדֵמוֹת אֶל־סִיחוֹן מֶלֶךְ חֶשְׁבּוֹן דִּבְרֵי שָׁלוֹם לֵאמֹר׃"
+translit = "vaeshlach malakhim mimidbar qedemot el sichon melekh cheshbon divre shalom lemor"
+contexto_referencia = "Dt 2.23-29"
+contexto_kjv = "(23) And the Avims which dwelt in Hazerim, even unto Azzah, the Caphtorims, which came forth out of Caphtor, destroyed them, and dwelt in their stead.) (24) Rise ye up, take your journey, and pass over the river Arnon: behold, I have given into thine hand Sihon the Amorite, king of Heshbon, and his land: begin to possess it, and contend with him in battle. (25) This day will I begin to put the dread of thee and the fear of thee upon the nations that are under the whole heaven, who shall hear report of thee, and shall tremble, and be in anguish because of thee. (26) And I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying, (27) Let me pass through thy land: I will go along by the high way, I will neither turn unto the right hand nor to the left. (28) Thou shalt sell me meat for money, that I may eat; and give me water for money, that I may drink: only I will pass through on my feet; (29) (As the children of Esau which dwell in Seir, and the Moabites which dwell in Ar, did unto me;) until I shall pass over Jordan into the land which the LORD our God giveth us."
+
+[palavras]
+lista = [
+    "1 | vaeshlach | NÓ shalach | verbo | I sent | sujeito: mosheh; objeto: malakh",
+    "2 | malakhim | NÓ malakh | subst. | messengers",
+    "3 | mimidbar | NÓ midbar | subst. | the wilderness",
+    "4 | qedemot | NÓ qedemot | subst. | of Kedemoth",
+    "6 | sichon | NÓ sichon | subst. | Sihon",
+    "7 | melekh | NÓ melekh | subst. | the king",
+    "8 | cheshbon | NÓ cheshbon | subst. | of Heshbon",
+    "9 | divre | NÓ davar | subst. | words",
+    "10 | shalom | NÓ shalom | subst. | of peace",
+    "11 | lemor | NÓ amar | verbo | saying | sujeito: mosheh",
+]
+referentes_fora_do_verso = ["mosheh"]
+nomes_no_contexto = ["ar", "arnon", "avim", "azah", "esav", "kaftor", "seir", "yarden", "yhwh"]
+
+[analise]
+formas = ["1 וָאֶשְׁלַח", "2 מַלְאָכִים", "3 מִמִּדְבַּר", "4 קְדֵמוֹת", "5 אֶל־", "6 סִיחוֹן", "7 מֶלֶךְ", "8 חֶשְׁבּוֹן", "9 דִּבְרֵי", "10 שָׁלוֹם", "11 לֵאמֹר"]
+morfologia = ["1 shalach Vqw1cs", "2 malakh Ncmpa", "3 midbar Ncmsc", "4 qedemot Np", "6 sichon Np", "7 melekh Ncmsc", "8 cheshbon Np", "9 davar Ncmpc", "10 shalom Ncmsa", "11 amar Vqc"]
+
+[[ocorrencias]]
+verso = "Dt 2.26"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

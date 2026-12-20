@@ -1,0 +1,45 @@
+# Recorte Gn 15.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_15_15"
+versos = "Gn 15.15"
+passage = "Gen 15:15"
+contexto = "Gn 15.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 15.15"
+kjv = "And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age."
+he = "וְאַתָּה תָּבוֹא אֶל־אֲבֹתֶיךָ בְּשָׁלוֹם תִּקָּבֵר בְּשֵׂיבָה טוֹבָה׃"
+translit = "veatah tavo el avotekha beshalom tiqaver besevah tovah"
+contexto_referencia = "Gn 15.12-18"
+contexto_kjv = "(12) And when the sun was going down, a deep sleep fell upon Abram; and, lo, an horror of great darkness fell upon him. (13) And he said unto Abram, Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years; (14) And also that nation, whom they shall serve, will I judge: and afterward shall they come out with great substance. (15) And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age. (16) But in the fourth generation they shall come hither again: for the iniquity of the Amorites is not yet full. (17) And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces. (18) In the same day the LORD made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates:"
+
+[palavras]
+lista = [
+    "1 | veatah | pronome 'you' = avram",
+    "2 | tavo | NÓ bo | verbo | you will go",
+    "4 | avotekha | NÓ av | subst. | ancestors",
+    "4 | avotekha | pronome 'your' = avram",
+    "5 | beshalom | NÓ shalom | subst. | peace",
+    "6 | tiqaver | NÓ qavar | verbo | you will be buried | sujeito: avram; objeto: avram",
+    "7 | besevah | NÓ sevah | subst. | old age",
+    "8 | tovah | NÓ tov_a | adj. | good",
+]
+referentes_fora_do_verso = ["avram"]
+nomes_no_contexto = ["mitsrayim", "perat", "yhwh"]
+
+[analise]
+formas = ["1 וְאַתָּה", "2 תָּבוֹא", "3 אֶל־", "4 אֲבֹתֶיךָ", "5 בְּשָׁלוֹם", "6 תִּקָּבֵר", "7 בְּשֵׂיבָה", "8 טוֹבָה"]
+morfologia = ["2 bo Vqi2ms", "4 av Ncmpc sufixo", "5 shalom Ncmsa", "6 qavar VNi2ms", "7 sevah Ncfsa", "8 tov_a Aafsa"]
+
+[[ocorrencias]]
+verso = "Gn 15.15"
+palavra = 5
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

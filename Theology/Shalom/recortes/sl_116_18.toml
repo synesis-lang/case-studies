@@ -1,0 +1,43 @@
+# Recorte Sl 116.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_116_18"
+versos = "Sl 116.18"
+passage = "Psa 116:18"
+contexto = "Sl 116.15-117.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 116.18"
+kjv = "I will pay my vows unto the LORD now in the presence of all his people,"
+he = "נְדָרַי לַיהוָה אֲשַׁלֵּם נֶגְדָה־נָּא לְכָל־עַמּוֹ׃"
+translit = "nedaray layhvah ashalem negdah na lekhal amo"
+contexto_referencia = "Sl 116.15-117.2"
+contexto_kjv = "(15) Precious in the sight of the LORD is the death of his saints. (16) O LORD, truly I am thy servant; I am thy servant, and the son of thine handmaid: thou hast loosed my bonds. (17) I will offer to thee the sacrifice of thanksgiving, and will call upon the name of the LORD. (18) I will pay my vows unto the LORD now in the presence of all his people, (19) In the courts of the LORD's house, in the midst of thee, O Jerusalem. Praise ye the LORD. (1) O praise the LORD, all ye nations: praise him, all ye people. (2) For his merciful kindness is great toward us: and the truth of the LORD endureth for ever. Praise ye the LORD."
+
+[palavras]
+lista = [
+    "1 | nedaray | NÓ neder | subst. | vows",
+    "2 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "3 | ashalem | NÓ shalam | verbo | I will pay | objeto: neder",
+    "6 | lekhal | NÓ kol | subst. | all",
+    "7 | amo | NÓ am | subst. | people",
+    "7 | amo | pronome 'his' = yhwh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yah", "yerushalaim"]
+
+[analise]
+formas = ["1 נְדָרַי", "2 לַיהוָה", "3 אֲשַׁלֵּם", "4 נֶגְדָה־", "5 נָּא", "6 לְכָל־", "7 עַמּוֹ"]
+morfologia = ["1 neder Ncmpc sufixo", "2 yhwh Np", "3 shalam Vpi1cs", "6 kol Ncmsc", "7 am Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 116.18"
+palavra = 3
+forma_he = "אֲשַׁלֵּם"
+translit = "ashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "pay"
+glosa = "I will pay"

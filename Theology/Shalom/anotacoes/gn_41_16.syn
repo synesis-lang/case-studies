@@ -1,0 +1,61 @@
+SOURCE @gn_41_16
+END SOURCE
+
+ITEM @gn_41_16
+    verso: Gn 41.16
+    passage: Gen 41:16
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José diz a Faraó que é Deus quem lhe dará resposta favorável
+    contexto: noticias; alianca
+    trecho_kjv: God shall give Pharaoh an answer of peace
+    trecho_he: אֱלֹהִים יַעֲנֶה אֶת־שְׁלוֹם
+    evidencia: God (elohim) é o sujeito do verbo future que dá (yaaneh) uma resposta de peace (shelom); peace (shelom) é o objeto direto do verbo, em estado construto com paroh (of Pharaoh).
+    chain: elohim -> CONCEDE -> shalom
+    nota: O verbo yaaneh (anah_v) tem shalom como objeto direto; a KJV traduz 'an answer of peace', sendo shelom o termo que qualifica a resposta.
+    estado: proposed
+END ITEM
+
+ITEM @gn_41_16
+    verso: Gn 41.16
+    passage: Gen 41:16
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José diz a Faraó que é Deus quem lhe dará resposta favorável
+    contexto: noticias; alianca
+    trecho_kjv: God shall give Pharaoh an answer of peace
+    trecho_he: שְׁלוֹם פַּרְעֹה
+    evidencia: paroh é o genitivo possessivo que especifica a quem se dirige a peace (shelom): 'of Pharaoh' em estado construto com shelom.
+    chain: shalom -> DIRIGE_SE_A -> paroh
+    estado: proposed
+END ITEM
+
+ITEM @gn_41_16
+    verso: Gn 41.16
+    passage: Gen 41:16
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José diz a Faraó que é Deus quem lhe dará resposta favorável
+    contexto: noticias; alianca
+    trecho_kjv: And Joseph answered Pharaoh, saying, It is not in me: God shall give Pharaoh an answer of peace.
+    trecho_he: אֱלֹהִים יַעֲנֶה אֶת־שְׁלוֹם
+    evidencia: «elohim yaaneh» — Deus dá a resposta de paz, o que ele proclama
+    chain: elohim -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

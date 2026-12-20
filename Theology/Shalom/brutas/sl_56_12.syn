@@ -1,0 +1,24 @@
+SOURCE @sl_56_12
+END SOURCE
+
+ITEM @sl_56_12
+    verso: Sl 56.12
+    palavra: 4
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: david promete pagar ofertas de gratificação a Deus
+    trecho_kjv: I will render praises unto thee
+    evidencia: [implícito] david é o sujeito do verbo ashalem (shalam, 'pagar'); neder (votos) é o sujeito que recai sobre ele (alay); todot (ofertas de gratificação) é o objeto do verbo, o que se paga; lakh é o sufixo pronominal que indica o destinatário de quem se paga, elohim.
+    chain: david -> EXERCE -> shalam
+    chain: neder -> INCIDE_SOBRE -> shalam -> INCIDE_SOBRE -> todah
+    chain: shalam -> DIRIGE_SE_A -> elohim
+    nota: O verbo shalam aqui significa 'pagar' (cumprir votos), não desejar bem-estar; a KJV traduz 'render'.
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    trecho_he: נְדָרֶיךָ אֲשַׁלֵּם תּוֹדֹת לָךְ
+    passage: Psa 56:12
+    contexto: Sl 56.9-57.1
+    estado: proposed
+END ITEM

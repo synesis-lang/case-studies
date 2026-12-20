@@ -1,0 +1,42 @@
+SOURCE @lm_3_17
+END SOURCE
+
+ITEM @lm_3_17
+    verso: Lm 3.17
+    passage: Lam 3:17
+    palavra: 2
+    forma_he: מִשָּׁלוֹם
+    translit: mishalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem em ruína já não se lembra do que é o bem
+    contexto: falta; fartura
+    trecho_kjv: thou hast removed my soul far off from peace
+    trecho_he: מִשָּׁלוֹם
+    evidencia: [implícito] thou é o segundo-persona singular que, pelo contexto (v. 15-16), se refere a yhwh, sujeito do verbo zanach (afastou); shalom (paz) é o objeto da preposição mi (de), regido por zanach.
+    chain: yhwh -> REMOVE -> shalom
+    nota: O verbo zanach (Strong H2274) não pertence à raiz שׁלם; a relação é registrada pelo contexto sintático do versículo.
+    estado: proposed
+END ITEM
+
+ITEM @lm_3_17
+    verso: Lm 3.17
+    passage: Lam 3:17
+    palavra: 2
+    forma_he: מִשָּׁלוֹם
+    translit: mishalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem em ruína já não se lembra do que é o bem
+    contexto: falta; fartura
+    trecho_kjv: And thou hast removed my soul far off from peace: I forgat prosperity.
+    trecho_he: מִשָּׁלוֹם נַפְשִׁי נָשִׁיתִי טוֹבָה
+    evidencia: 'far off from peace' e 'I forgat prosperity' — shalom e tovah em paralelismo no mesmo distico.
+    chain: shalom -> ASSOCIA_SE_A -> tov_a
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

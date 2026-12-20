@@ -1,0 +1,23 @@
+SOURCE @ed_7_19
+END SOURCE
+
+ITEM @ed_7_19
+    verso: Ed 7.19
+    palavra: 8
+    lema: shelem_ar
+    termo_kjv: deliver
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Ezra instrua a entregar os vasos ao Deus de Jerusalém
+    trecho_kjv: The vessels also that are given thee for the service of the house of thy God, those deliver thou before the God of Jerusalem.
+    evidencia: [implícito] thou é o sujeito do verbo shelem (hashlem), dirigido a ezra; os vasos (man) são o objeto que ezra deve entregar (shelem) qodam (antes de) elah (Deus) de yerushlem (Jerusalém). A preposição qodam marca o destinatário da entrega.
+    chain: ezra -> EXERCE -> shelem_ar -> INCIDE_SOBRE -> man
+    chain: shelem_ar -> DIRIGE_SE_A -> elah
+    nota: Forma aramaica (particípio haf'el) traduzida como 'deliver'; o sentido literal é 'fazer completo, completar', aplicado à entrega dos vasos.
+    forma_he: הַשְׁלֵם
+    translit: hashlem
+    trecho_he: וּמָאנַיָּא דִּי־מִתְיַהֲבִין לָךְ לְפָלְחָן בֵּית אֱלָהָךְ הַשְׁלֵם קֳדָם אֱלָהּ יְרוּשְׁלֶם
+    passage: Ezr 7:19
+    contexto: Ed 7.16-22
+    estado: proposed
+END ITEM

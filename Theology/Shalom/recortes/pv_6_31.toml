@@ -1,0 +1,43 @@
+# Recorte Pv 6.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_6_31"
+versos = "Pv 6.31"
+passage = "Pro 6:31"
+contexto = "Pv 6.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 6.31"
+kjv = "But if he be found, he shall restore sevenfold; he shall give all the substance of his house."
+he = "וְנִמְצָא יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן׃"
+translit = "venimtsa yeshalem shivatayim et kal hon beto yiten"
+contexto_referencia = "Pv 6.28-34"
+contexto_kjv = "(28) Can one go upon hot coals, and his feet not be burned? (29) So he that goeth in to his neighbour's wife; whosoever toucheth her shall not be innocent. (30) Men do not despise a thief, if he steal to satisfy his soul when he is hungry; (31) But if he be found, he shall restore sevenfold; he shall give all the substance of his house. (32) But whoso committeth adultery with a woman lacketh understanding: he that doeth it destroyeth his own soul. (33) A wound and dishonour shall he get; and his reproach shall not be wiped away. (34) For jealousy is the rage of a man: therefore he will not spare in the day of vengeance."
+
+[palavras]
+lista = [
+    "1 | venimtsa | NÓ matsa | verbo | he will be found out",
+    "2 | yeshalem | NÓ shalam | verbo | he will make restitution",
+    "5 | kal | NÓ kol | subst. | all",
+    "6 | hon | NÓ hon | subst. | the wealth",
+    "7 | beto | NÓ bayit | subst. | his house",
+    "8 | yiten | NÓ natan_v | verbo | he will give | objeto: hon",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְנִמְצָא", "2 יְשַׁלֵּם", "3 שִׁבְעָתָיִם", "4 אֶת־", "5 כָּל־", "6 הוֹן", "7 בֵּיתוֹ", "8 יִתֵּן"]
+morfologia = ["1 matsa VNq3ms", "2 shalam Vpi3ms", "5 kol Ncmsc", "6 hon Ncmsc", "7 bayit Ncmsc sufixo", "8 natan_v Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 6.31"
+palavra = 2
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restore"
+glosa = "he will make restitution"

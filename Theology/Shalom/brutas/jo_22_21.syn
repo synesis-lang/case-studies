@@ -1,0 +1,22 @@
+SOURCE @jo_22_21
+END SOURCE
+
+ITEM @jo_22_21
+    verso: Jó 22.21
+    palavra: 4
+    lema: shalam
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Elifez insta Jó a reconciliar-se com Deus
+    trecho_kjv: Acquaint now thyself with him, and be at peace: thereby good shall come unto thee.
+    evidencia: [implícito] thy é o sujeito do imperativo shalam (ushlm), dirigido a iyov, que deve praticar a reconciliação; him é o destinatário da reconciliação, identificado pelo contexto como shaday.
+    chain: iyov -> EXERCE -> shalam -> DIRIGE_SE_A -> shaday
+    nota: O imperativo וּשְׁלם (ushlm) é traduzido pela KJV como 'be at peace', sem verbo correspondente em inglês; a raiz שׁלם aqui tem o sentido de reconciliar-se.
+    forma_he: וּשְׁלם
+    translit: ushlm
+    trecho_he: הַסְכֶּן־נָא עִמּוֹ וּשְׁלם
+    passage: Job 22:21
+    contexto: Jó 22.18-24
+    estado: proposed
+END ITEM

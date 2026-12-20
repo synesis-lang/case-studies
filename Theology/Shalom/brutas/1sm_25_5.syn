@@ -1,0 +1,22 @@
+SOURCE @1sm_25_5
+END SOURCE
+
+ITEM @1sm_25_5
+    verso: 1Sm 25.5
+    palavra: 16
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: David ordena que os jovens cumprimentem Nabal em seu nome
+    trecho_kjv: go to Nabal, and greet him in my name:
+    evidencia: [implícito] o sujeito dos jovens (nearim) é quem deve cumprimentar Nabal (naval) com shalom (leshalom), preposição le- marca o alvo do saudação; a saudação é sem restrição de área.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> naval
+    nota: A KJV traduz 'greet him' sem correspondente direto para leshalom; a preposição hebraica le- ('para welfare') não tem equivalente na KJV.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וּבָאתֶם אֶל־נָבָל וּשְׁאֶלְתֶּם־לוֹ בִשְׁמִי לְשָׁלוֹם
+    passage: 1Sa 25:5
+    contexto: 1Sm 25.2-8
+    estado: proposed
+END ITEM

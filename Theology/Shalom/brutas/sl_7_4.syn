@@ -1,0 +1,22 @@
+SOURCE @sl_7_4
+END SOURCE
+
+ITEM @sl_7_4
+    verso: Sl 7.4
+    palavra: 3
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: david nega ter pago mal ao que estava em relação leal com ele
+    trecho_kjv: If I have rewarded evil unto him that was at peace with me
+    evidencia: sholmi é particípio (Vqrmsc) usado como substantivo com sufixo pronominal 'my' (= david), descrevendo a pessoa que estava em relação leal com david; ra (evil) é o objeto direto de gamalti (I have repaid), e sholmi é quem recebe essa ação.
+    chain: david -> EXERCE -> gamal_v -> INCIDE_SOBRE -> ra -> DIRIGE_SE_A -> sholmi
+    nota: O particípio sholmi funciona como substantivo ('quem estava em relação leal'), não como verbo ativo nesta oração.
+    forma_he: שׁוֹלְמִי
+    translit: sholmi
+    trecho_he: אִם־גָּמַלְתִּי שׁוֹלְמִי רָע
+    passage: Psa 7:4
+    contexto: Sl 7.1-7
+    estado: proposed
+END ITEM

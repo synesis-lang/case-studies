@@ -1,0 +1,43 @@
+SOURCE @1rs_9_25
+END SOURCE
+
+ITEM @1rs_9_25
+    verso: 1Rs 9.25
+    palavra: 7
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão oferece sacrifícios de paz sobre o altar
+    trecho_kjv: did Solomon offer burnt offerings and peace offerings upon the altar which he built unto the LORD
+    evidencia: Solomon (shelomoh) é o sujeito do verbo offer (veheelah), que rege olot (burnt offerings) e shelem (peace offerings) em série coordenada pelo waw; o objeto é o altar (mizbeach), sobre o qual se oferecem.
+    chain: shelomoh -> EXERCE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> INCIDE_SOBRE -> mizbeach
+    nota: termo_kjv 'offerings' traduz apenas shelem; 'burnt offerings' traduz olah (palavra 6).
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    trecho_he: וּשְׁלָמִים עַל־הַמִּזְבֵּחַ
+    passage: 1Ki 9:25
+    contexto: 1Rs 9.22-28
+    estado: proposed
+END ITEM
+
+ITEM @1rs_9_25
+    verso: 1Rs 9.25
+    palavra: 18
+    lema: shalam
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão concluiu a construção do templo
+    trecho_kjv: So he finished the house
+    evidencia: [implícito] he é o sujeito do verbo shalam (veshilam), referente a Solomon (shelomoh); o objeto direto é house (bayit), completado pelo shalam.
+    chain: shelomoh -> EXERCE -> shalam -> INCIDE_SOBRE -> bayit
+    nota: O verbo shalam aqui tem sentido de 'completar/concluir' a obra, não de sacrifício.
+    forma_he: וְשִׁלַּם
+    translit: veshilam
+    trecho_he: וְשִׁלַּם אֶת־הַבָּיִת
+    passage: 1Ki 9:25
+    contexto: 1Rs 9.22-28
+    estado: proposed
+END ITEM

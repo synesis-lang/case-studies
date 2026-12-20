@@ -1,0 +1,46 @@
+# Recorte Jn 2.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jn_2_9"
+versos = "Jn 2.9"
+passage = "Jon 2:9"
+contexto = "Jn 2.6-3.2"
+verso_hebraico = "2.10"
+observacao = ""
+
+[texto]
+referencia = "Jn 2.9"
+kjv = "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD."
+he = "וַאֲנִי בְּקוֹל תּוֹדָה אֶזְבְּחָה־לָּךְ אֲשֶׁר נָדַרְתִּי אֲשַׁלֵּמָה יְשׁוּעָתָה לַיהוָה׃"
+translit = "vaani beqol todah ezbechah lakh asher nadarti ashalemah yeshuatah layhvah"
+contexto_referencia = "Jn 2.6-3.2"
+contexto_kjv = "(6) I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God. (7) When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple. (8) They that observe lying vanities forsake their own mercy. (9) But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD. (10) And the LORD spake unto the fish, and it vomited out Jonah upon the dry land. (1) And the word of the LORD came unto Jonah the second time, saying, (2) Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee."
+
+[palavras]
+lista = [
+    "1 | vaani | pronome 'I' = yonah_n",
+    "2 | beqol | NÓ qol | subst. | a voice",
+    "3 | todah | NÓ todah | subst. | of thanksgiving",
+    "4 | ezbechah | NÓ zavach | verbo | I will sacrifice",
+    "5 | lakh | pronome 'you' = yhwh",
+    "7 | nadarti | NÓ nadar | verbo | I have vowed | sujeito: yonah_n",
+    "8 | ashalemah | NÓ shalam | verbo | I will fulfill | sujeito: yonah_n; objeto: nadar",
+    "9 | yeshuatah | NÓ yeshuah | subst. | rescue",
+    "10 | layhvah | NÓ yhwh | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["yonah_n"]
+nomes_no_contexto = ["ninveh"]
+
+[analise]
+formas = ["1 וַאֲנִי", "2 בְּקוֹל", "3 תּוֹדָה", "4 אֶזְבְּחָה־", "5 לָּךְ", "6 אֲשֶׁר", "7 נָדַרְתִּי", "8 אֲשַׁלֵּמָה", "9 יְשׁוּעָתָה", "10 לַיהוָה"]
+morfologia = ["2 qol Ncmsc", "3 todah Ncfsa", "4 zavach Vqh1cs", "7 nadar Vqp1cs", "8 shalam Vph1cs", "9 yeshuah Ncfsa sufixo", "10 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Jn 2.9"
+palavra = 8
+forma_he = "אֲשַׁלֵּמָה"
+translit = "ashalemah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vph1cs"
+termo_kjv = "pay"
+glosa = "I will fulfill"

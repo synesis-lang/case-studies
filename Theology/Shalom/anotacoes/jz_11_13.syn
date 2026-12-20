@@ -1,0 +1,43 @@
+SOURCE @jz_11_13
+END SOURCE
+
+ITEM @jz_11_13
+    verso: Jz 11.13
+    passage: Jdg 11:13
+    palavra: 23
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Amom exige a terra de volta sem guerra
+    contexto: acordo
+    trecho_kjv: now therefore restore those lands again peaceably
+    trecho_he: יִפְתָּח [...] בְּשָׁלוֹם
+    evidencia: o sujeito da 2ª pessoa feminina do imperativo hashivah (shuv) é yiftach, a quem o rei se dirige; beshalom (shalom) é a maneira como a terra deve ser devolvida, modificando o verbo restaurar.
+    chain: yiftach -> DESEJA -> shalom
+    nota: O imperativo hashivah é 2ª pessoa feminina singular; a KJV traduz 'restore those lands again peaceably'.
+    estado: to_confirm
+    revisao: Revisão automática: O rei pede 'hashivah ethen beshalom' — o objeto do pedido é a terra ('ethen'), e 'beshalom' funciona como a maneira da restauração; ler isso como desejo de 'shalom' é aceitável, mas não explícito.
+END ITEM
+
+ITEM @jz_11_13
+    verso: Jz 11.13
+    passage: Jdg 11:13
+    palavra: 23
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Amom exige a terra de volta sem guerra
+    contexto: acordo
+    trecho_kjv: now therefore restore those lands again peaceably
+    trecho_he: הָשִׁיבָה אֶתְהֶן בְּשָׁלוֹם
+    evidencia: 'erets' é substantivo, não verbo, e não governa 'shalom'; o que rege 'ethen' (= erets) é 'hashivah', e 'beshalom' é a circunstância desse verbo.
+    chain: shalom -> MEIO_DE -> shuv
+    estado: revised
+    revisao: Revisão automática: antes, erets INCIDE_SOBRE shalom
+END ITEM

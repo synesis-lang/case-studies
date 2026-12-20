@@ -1,0 +1,72 @@
+# Recorte Jr 29.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_29_7"
+versos = "Jr 29.7"
+passage = "Jer 29:7"
+contexto = "Jr 29.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 29.7"
+kjv = "And seek the peace of the city whither I have caused you to be carried away captives, and pray unto the LORD for it: for in the peace thereof shall ye have peace."
+he = "וְדִרְשׁוּ אֶת־שְׁלוֹם הָעִיר אֲשֶׁר הִגְלֵיתִי אֶתְכֶם שָׁמָּה וְהִתְפַּלְלוּ בַעֲדָהּ אֶל־יְהוָה כִּי בִשְׁלוֹמָהּ יִהְיֶה לָכֶם שָׁלוֹם׃"
+translit = "vedirshu et shelom hair asher higleti etkhem shamah vehitpallu vaadah el YHWH ki vishlomah yihyeh lakhem shalom"
+contexto_referencia = "Jr 29.4-10"
+contexto_kjv = "(4) Thus saith the LORD of hosts, the God of Israel, unto all that are carried away captives, whom I have caused to be carried away from Jerusalem unto Babylon; (5) Build ye houses, and dwell in them; and plant gardens, and eat the fruit of them; (6) Take ye wives, and beget sons and daughters; and take wives for your sons, and give your daughters to husbands, that they may bear sons and daughters; that ye may be increased there, and not diminished. (7) And seek the peace of the city whither I have caused you to be carried away captives, and pray unto the LORD for it: for in the peace thereof shall ye have peace. (8) For thus saith the LORD of hosts, the God of Israel; Let not your prophets and your diviners, that be in the midst of you, deceive you, neither hearken to your dreams which ye cause to be dreamed. (9) For they prophesy falsely unto you in my name: I have not sent them, saith the LORD. (10) For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place."
+
+[palavras]
+lista = [
+    "1 | vedirshu | NÓ darash | verbo | seek | sujeito: golah; objeto: shalom",
+    "3 | shelom | NÓ shalom | subst. | the welfare",
+    "4 | hair | NÓ ir | subst. | the city",
+    "6 | higleti | NÓ galah | verbo | I have sent into exile | sujeito: yhwh",
+    "7 | etkhem | pronome 'you' = golah",
+    "9 | vehitpallu | NÓ palal | verbo | pray | sujeito: golah",
+    "10 | vaadah | pronome 'it' = ir",
+    "12 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "14 | vishlomah | NÓ shalom | subst. | welfare",
+    "14 | vishlomah | pronome 'its' = ir",
+    "15 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: shalom",
+    "16 | lakhem | pronome 'you' = golah",
+    "17 | shalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = ["golah"]
+nomes_no_contexto = ["bavel", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וְדִרְשׁוּ", "2 אֶת־", "3 שְׁלוֹם", "4 הָעִיר", "5 אֲשֶׁר", "6 הִגְלֵיתִי", "7 אֶתְכֶם", "8 שָׁמָּה", "9 וְהִתְפַּלְלוּ", "10 בַעֲדָהּ", "11 אֶל־", "12 יְהוָה", "13 כִּי", "14 בִשְׁלוֹמָהּ", "15 יִהְיֶה", "16 לָכֶם", "17 שָׁלוֹם"]
+morfologia = ["1 darash Vqv2mp", "3 shalom Ncmsc", "4 ir Ncfsa", "6 galah Vhp1cs", "9 palal Vtv2mp", "12 yhwh Np", "14 shalom Ncmsc sufixo", "15 hayah Vqi3ms", "17 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 29.7"
+palavra = 3
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "the welfare"
+
+[[ocorrencias]]
+verso = "Jr 29.7"
+palavra = 14
+forma_he = "בִשְׁלוֹמָהּ"
+translit = "vishlomah"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "welfare"
+
+[[ocorrencias]]
+verso = "Jr 29.7"
+palavra = 17
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "welfare"

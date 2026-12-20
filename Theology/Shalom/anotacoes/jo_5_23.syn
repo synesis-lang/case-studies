@@ -1,0 +1,42 @@
+SOURCE @jo_5_23
+END SOURCE
+
+ITEM @jo_5_23
+    verso: Jó 5.23
+    passage: Job 5:23
+    palavra: 8
+    forma_he: הָשְׁלְמָה
+    translit: hashlemah
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: feras do campo viverão em paz com o homem
+    contexto: convivio; seguranca
+    trecho_kjv: the beasts of the field shall be at peace with thee
+    trecho_he: וְחַיַּת הַשָּׂדֶה הָשְׁלְמָה
+    evidencia: chayah (chayah) é o sujeito do verbo shalam (shalam), que afirma que os animais do campo estarão em acordo com iyov (lakh, pronome 'you' = iyov).
+    chain: chayim -> EXERCE -> shalam
+    nota: O sufixo -ah em hashlemah é o pronome feminino que concorda com o sujeito chayah; o referente é o sujeito, não iyov.
+    estado: proposed
+END ITEM
+
+ITEM @jo_5_23
+    verso: Jó 5.23
+    passage: Job 5:23
+    palavra: 8
+    forma_he: הָשְׁלְמָה
+    translit: hashlemah
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: feras do campo viverão em paz com o homem
+    contexto: convivio; seguranca
+    trecho_kjv: the beasts of the field shall be at peace with thee
+    trecho_he: הָשְׁלְמָה
+    evidencia: [implícito] chayah (chayah) é o sujeito do verbo shalam (shalam), que afirma que os animais do campo estarão em acordo com iyov (lakh, pronome 'you' = iyov).
+    chain: shalam -> DIRIGE_SE_A -> iyov
+    nota: O sufixo -ah em hashlemah é o pronome feminino que concorda com o sujeito chayah; o referente é o sujeito, não iyov.
+    estado: proposed
+END ITEM

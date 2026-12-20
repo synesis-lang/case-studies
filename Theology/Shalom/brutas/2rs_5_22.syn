@@ -1,0 +1,22 @@
+SOURCE @2rs_5_22
+END SOURCE
+
+ITEM @2rs_5_22
+    verso: 2Rs 5.22
+    palavra: 2
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Geazi responde a Naaman que está tudo bem
+    trecho_kjv: And he said, All is well.
+    evidencia: [implícito] he é Geazi (gechazi), que responde à pergunta de Naaman; shalom é o objeto direto elíptico do verbo vayomer (dizer), numa fórmula de resposta à pergunta "Is all well?" (2Rs 5.21).
+    chain: gechazi -> ANUNCIA -> shalom -> DIRIGE_SE_A -> naaman
+    nota: A resposta é a fórmula "All is well" (שָׁלוֹם), que responde à pergunta "Is all well?" de Naaman no versículo anterior.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיֹּאמֶר שָׁלוֹם
+    passage: 2Ki 5:22
+    contexto: 2Rs 5.19-25
+    estado: proposed
+END ITEM

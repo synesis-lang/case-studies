@@ -1,0 +1,23 @@
+SOURCE @2sm_3_22
+END SOURCE
+
+ITEM @2sm_3_22
+    verso: 2Sm 3.22
+    palavra: 19
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Abner parte de Hebron após ser enviado por David
+    trecho_kjv: he was gone in peace
+    evidencia: [implícito] he é o sujeito da oração que descreve avner (avner) como tendo ido (hlkh_v) em shalom (shalom); a preposição be marca shalom como circunstância do modo como ele partiu.
+    chain: avner -> EXERCE -> halakh_v
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: O mesmo shalom aparece em 2Sm 3.21 e 3.23, repetindo a fórmula de envio em paz.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וַיֵּלֶךְ בְּשָׁלוֹם
+    passage: 2Sa 3:22
+    contexto: 2Sm 3.19-25
+    estado: proposed
+END ITEM

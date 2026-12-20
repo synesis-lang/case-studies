@@ -1,0 +1,54 @@
+# Recorte Lv 22.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_22_21"
+versos = "Lv 22.21"
+passage = "Lev 22:21"
+contexto = "Lv 22.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 22.21"
+kjv = "And whosoever offereth a sacrifice of peace offerings unto the LORD to accomplish his vow, or a freewill offering in beeves or sheep, it shall be perfect to be accepted; there shall be no blemish therein."
+he = "וְאִישׁ כִּי־יַקְרִיב זֶבַח־שְׁלָמִים לַיהוָה לְפַלֵּא־נֶדֶר אוֹ לִנְדָבָה בַּבָּקָר אוֹ בַצֹּאן תָּמִים יִהְיֶה לְרָצוֹן כָּל־מוּם לֹא יִהְיֶה־בּוֹ׃"
+translit = "veish ki yaqriv zevach shelamim layhvah lefale neder o lindavah babaqar o vatson tamim yihyeh leratson kal mum lo yihyeh bo"
+contexto_referencia = "Lv 22.18-24"
+contexto_kjv = "(18) Speak unto Aaron, and to his sons, and unto all the children of Israel, and say unto them, Whatsoever he be of the house of Israel, or of the strangers in Israel, that will offer his oblation for all his vows, and for all his freewill offerings, which they will offer unto the LORD for a burnt offering; (19) Ye shall offer at your own will a male without blemish, of the beeves, of the sheep, or of the goats. (20) But whatsoever hath a blemish, that shall ye not offer: for it shall not be acceptable for you. (21) And whosoever offereth a sacrifice of peace offerings unto the LORD to accomplish his vow, or a freewill offering in beeves or sheep, it shall be perfect to be accepted; there shall be no blemish therein. (22) Blind, or broken, or maimed, or having a wen, or scurvy, or scabbed, ye shall not offer these unto the LORD, nor make an offering by fire of them upon the altar unto the LORD. (23) Either a bullock or a lamb that hath any thing superfluous or lacking in his parts, that mayest thou offer for a freewill offering; but for a vow it shall not be accepted. (24) Ye shall not offer unto the LORD that which is bruised, or crushed, or broken, or cut; neither shall ye make any offering thereof in your land."
+
+[palavras]
+lista = [
+    "1 | veish | NÓ ish | subst. | anyone",
+    "3 | yaqriv | NÓ qarav | verbo | he will present | sujeito: ish",
+    "4 | zevach | NÓ zevach | subst. | a sacrifice",
+    "5 | shelamim | NÓ shelem | subst. | of peace offering(s)",
+    "6 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "7 | lefale | NÓ pala | verbo | fulfill | sujeito: ish; objeto: neder",
+    "8 | neder | NÓ neder | subst. | a vow",
+    "10 | lindavah | NÓ nedavah | subst. | a freewill offering",
+    "11 | babaqar | NÓ baqar | subst. | herd",
+    "13 | vatson | NÓ tson | subst. | flock",
+    "14 | tamim | NÓ tamim | adj. | unblemished",
+    "15 | yihyeh | NÓ hayah | verbo | it will be | sujeito: zevach",
+    "16 | leratson | NÓ ratson | subst. | acceptance",
+    "17 | kal | NÓ kol | subst. | any",
+    "18 | mum | NÓ mum | subst. | blemish",
+    "20 | yihyeh | NÓ hayah | verbo | it will be | sujeito: mum",
+    "21 | bo | pronome 'it' = zevach",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aharon", "yisrael"]
+
+[analise]
+formas = ["1 וְאִישׁ", "2 כִּי־", "3 יַקְרִיב", "4 זֶבַח־", "5 שְׁלָמִים", "6 לַיהוָה", "7 לְפַלֵּא־", "8 נֶדֶר", "9 אוֹ", "10 לִנְדָבָה", "11 בַּבָּקָר", "12 אוֹ", "13 בַצֹּאן", "14 תָּמִים", "15 יִהְיֶה", "16 לְרָצוֹן", "17 כָּל־", "18 מוּם", "19 לֹא", "20 יִהְיֶה־", "21 בּוֹ"]
+morfologia = ["1 ish Ncmsa", "3 qarav Vhi3ms", "4 zevach Ncmsc", "5 shelem Ncmpa", "6 yhwh Np", "7 pala Vpc", "8 neder Ncmsa", "10 nedavah Ncfsa", "11 baqar Ncbsa", "13 tson Ncbsa", "14 tamim Aamsa", "15 hayah Vqi3ms", "16 ratson Ncmsa", "17 kol Ncmsc", "18 mum Ncmsa", "20 hayah Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Lv 22.21"
+palavra = 5
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "of peace offering(s)"

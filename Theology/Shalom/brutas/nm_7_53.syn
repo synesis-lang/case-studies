@@ -1,0 +1,85 @@
+SOURCE @nm_7_53
+END SOURCE
+
+ITEM @nm_7_53
+    verso: Nm 7.53
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais como sacrifício de Elishama
+    trecho_kjv: for a sacrifice of peace offerings
+    evidencia: O prepositivo l' (le) liga shelem (hashelamim) a zevach (ulzevach): shelem qualifica o tipo de sacrifício como oferta pacífica.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz 'peace offerings' como 'offerings' no termo_kjv; o hebraico é hashelamim, forma definida do plural de shelem.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:53
+    contexto: Nm 7.50-56
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_53
+    verso: Nm 7.53
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais como sacrifício de Elishama
+    trecho_kjv: for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: O prepositivo l' (le) liga shelem (hashelamim) aos animais listados como conteúdo da oferta: baqar (bovinos), ayil (arietes), atud (cabras) e keves (cordeiros) especificam o que compõe shelem.
+    chain: shelem -> ASSOCIA_SE_A -> baqar
+    chain: shelem -> ASSOCIA_SE_A -> ayil
+    chain: shelem -> ASSOCIA_SE_A -> atud
+    chain: shelem -> ASSOCIA_SE_A -> keves
+    nota: Os quatro animais são coordenados em série como o conteúdo enumerado da oferta de shelem.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים
+    passage: Num 7:53
+    contexto: Nm 7.50-56
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_53
+    verso: Nm 7.53
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais como sacrifício de Elishama
+    trecho_kjv: for a sacrifice of peace offerings [...] this was the offering of Elishama
+    evidencia: O verbo qorban (qarban, 'oferta') e o prepositivo l' (le) ligam shelem (hashelamim) a qorban (qarban): shelem designa o tipo da oferta trazida.
+    chain: shelem -> QUALIFICA -> qorban
+    nota: O hebraico usa l' (le) tanto em 'sacrifice' quanto em 'offerings', ligando shelem a ambos os termos.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים [...] זֶה קָרְבַּן
+    passage: Num 7:53
+    contexto: Nm 7.50-56
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_53
+    verso: Nm 7.53
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais como sacrifício de Elishama
+    trecho_kjv: for a sacrifice of peace offerings [...] this was the offering of Elishama
+    evidencia: [implícito] Elishama (elishama) é o sujeito da oferta: o prepositivo l' (le) e a construção 'zeh qarban' atribuem a shelem (hashelamim) a elishama como quem traz a oferta.
+    chain: elishama -> CONCEDE -> shelem
+    nota: O nome de Elishama aparece no fim do versículo como atribuidor da oferta; o nexo com shelem é sintático pela construção 'zeh qarban' que retoma a lista.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים [...] זֶה קָרְבַּן אֱלִישָׁמָע
+    passage: Num 7:53
+    contexto: Nm 7.50-56
+    estado: proposed
+END ITEM

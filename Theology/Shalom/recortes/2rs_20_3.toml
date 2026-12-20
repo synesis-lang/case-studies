@@ -1,0 +1,53 @@
+# Recorte 2Rs 20.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_20_3"
+versos = "2Rs 20.3"
+passage = "2Ki 20:3"
+contexto = "2Rs 19.37-20.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 20.3"
+kjv = "I beseech thee, O LORD, remember now how I have walked before thee in truth and with a perfect heart, and have done that which is good in thy sight. And Hezekiah wept sore."
+he = "אָנָּה יְהוָה זְכָר־נָא אֵת אֲשֶׁר הִתְהַלַּכְתִּי לְפָנֶיךָ בֶּאֱמֶת וּבְלֵבָב שָׁלֵם וְהַטּוֹב בְּעֵינֶיךָ עָשִׂיתִי וַיֵּבְךְּ חִזְקִיָּהוּ בְּכִי גָדוֹל׃"
+translit = "anah YHWH zekhar na et asher hithalakhti lefanekha beemet uvlevav shalem vehatov beenekha asiti vayevk chizqiyahu bekhi gadol"
+contexto_referencia = "2Rs 19.37-20.6"
+contexto_kjv = "(37) And it came to pass, as he was worshipping in the house of Nisroch his god, that Adrammelech and Sharezer his sons smote him with the sword: and they escaped into the land of Armenia. And Esar-haddon his son reigned in his stead. (1) In those days was Hezekiah sick unto death. And the prophet Isaiah the son of Amoz came to him, and said unto him, Thus saith the LORD, Set thine house in order; for thou shalt die, and not live. (2) Then he turned his face to the wall, and prayed unto the LORD, saying, (3) I beseech thee, O LORD, remember now how I have walked before thee in truth and with a perfect heart, and have done that which is good in thy sight. And Hezekiah wept sore. (4) And it came to pass, afore Isaiah was gone out into the middle court, that the word of the LORD came to him, saying, (5) Turn again, and tell Hezekiah the captain of my people, Thus saith the LORD, the God of David thy father, I have heard thy prayer, I have seen thy tears: behold, I will heal thee: on the third day thou shalt go up unto the house of the LORD. (6) And I will add unto thy days fifteen years; and I will deliver thee and this city out of the hand of the king of Assyria; and I will defend this city for mine own sake, and for my servant David's sake."
+
+[palavras]
+lista = [
+    "2 | YHWH | NÓ yhwh | subst. | O Yahweh",
+    "3 | zekhar | NÓ zakhar | verbo | remember | sujeito: yhwh; objeto: halakh_v, asah",
+    "7 | hithalakhti | NÓ halakh_v | verbo | I have walked about | sujeito: chizqiyahu",
+    "8 | lefanekha | NÓ paneh | subst. | ",
+    "8 | lefanekha | pronome 'you' = yhwh",
+    "9 | beemet | NÓ emet | subst. | faithfulness",
+    "10 | uvlevav | NÓ levav | subst. | a heart",
+    "11 | shalem | NÓ shalem | adj. | complete",
+    "12 | vehatov | NÓ tov_a | adj. | good",
+    "13 | beenekha | NÓ ayin | subst. | eyes",
+    "13 | beenekha | pronome 'your' = yhwh",
+    "14 | asiti | NÓ asah | verbo | I have done | sujeito: chizqiyahu; objeto: tov_a",
+    "15 | vayevk | NÓ bakhah | verbo | he wept | sujeito: chizqiyahu",
+    "16 | chizqiyahu | NÓ chizqiyahu | subst. | Hezekiah",
+    "17 | bekhi | NÓ bekhi | subst. | weeping",
+    "18 | gadol | NÓ gadol | adj. | great",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["adramelekh", "amots", "ararat", "ashur", "david", "esar", "nisrokh", "sharetser", "yeshayahu"]
+
+[analise]
+formas = ["1 אָנָּה", "2 יְהוָה", "3 זְכָר־", "4 נָא", "5 אֵת", "6 אֲשֶׁר", "7 הִתְהַלַּכְתִּי", "8 לְפָנֶיךָ", "9 בֶּאֱמֶת", "10 וּבְלֵבָב", "11 שָׁלֵם", "12 וְהַטּוֹב", "13 בְּעֵינֶיךָ", "14 עָשִׂיתִי", "15 וַיֵּבְךְּ", "16 חִזְקִיָּהוּ", "17 בְּכִי", "18 גָדוֹל"]
+morfologia = ["2 yhwh Np", "3 zakhar Vqv2ms", "7 halakh_v Vtp1cs", "8 paneh Ncbpc sufixo", "9 emet Ncfsa", "10 levav Ncmsa", "11 shalem Aamsa", "12 tov_a Aamsa", "13 ayin Ncbdc sufixo", "14 asah Vqp1cs", "15 bakhah Vqw3ms", "16 chizqiyahu Np", "17 bekhi Ncmsa", "18 gadol Aamsa"]
+
+[[ocorrencias]]
+verso = "2Rs 20.3"
+palavra = 11
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

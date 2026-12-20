@@ -1,0 +1,53 @@
+# Recorte Ml 2.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ml_2_6"
+versos = "Ml 2.6"
+passage = "Mal 2:6"
+contexto = "Ml 2.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ml 2.6"
+kjv = "The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity."
+he = "תּוֹרַת אֱמֶת הָיְתָה בְּפִיהוּ וְעַוְלָה לֹא־נִמְצָא בִשְׂפָתָיו בְּשָׁלוֹם וּבְמִישׁוֹר הָלַךְ אִתִּי וְרַבִּים הֵשִׁיב מֵעָוֺן׃"
+translit = "torat emet haytah befihu veavlah lo nimtsa visfatayv beshalom uvmishor halakh iti verabim heshiv meavon"
+contexto_referencia = "Ml 2.3-9"
+contexto_kjv = "(3) Behold, I will corrupt your seed, and spread dung upon your faces, even the dung of your solemn feasts; and one shall take you away with it. (4) And ye shall know that I have sent this commandment unto you, that my covenant might be with Levi, saith the LORD of hosts. (5) My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name. (6) The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity. (7) For the priest's lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the LORD of hosts. (8) But ye are departed out of the way; ye have caused many to stumble at the law; ye have corrupted the covenant of Levi, saith the LORD of hosts. (9) Therefore have I also made you contemptible and base before all the people, according as ye have not kept my ways, but have been partial in the law."
+
+[palavras]
+lista = [
+    "1 | torat | NÓ torah | subst. | instruction",
+    "2 | emet | NÓ emet | subst. | of truth",
+    "3 | haytah | NÓ hayah | verbo | it was | sujeito: torah",
+    "4 | befihu | NÓ peh | subst. | mouth",
+    "4 | befihu | pronome 'his' = levi",
+    "5 | veavlah | NÓ avel_h5766 | subst. | unrighteousness",
+    "7 | nimtsa | NÓ matsa | verbo | it was found | objeto: avel_h5766",
+    "8 | visfatayv | NÓ safah | subst. | lips",
+    "8 | visfatayv | pronome 'his' = levi",
+    "9 | beshalom | NÓ shalom | subst. | peace",
+    "10 | uvmishor | NÓ mishor | subst. | uprightness",
+    "11 | halakh | NÓ halakh_v | verbo | he walked | sujeito: levi",
+    "12 | iti | pronome 'me' = yhwh",
+    "13 | verabim | NÓ rav_a | adj. | many [people]",
+    "14 | heshiv | NÓ shuv | verbo | he turned away | sujeito: levi",
+    "15 | meavon | NÓ avon | subst. | iniquity",
+]
+referentes_fora_do_verso = ["levi", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 תּוֹרַת", "2 אֱמֶת", "3 הָיְתָה", "4 בְּפִיהוּ", "5 וְעַוְלָה", "6 לֹא־", "7 נִמְצָא", "8 בִשְׂפָתָיו", "9 בְּשָׁלוֹם", "10 וּבְמִישׁוֹר", "11 הָלַךְ", "12 אִתִּי", "13 וְרַבִּים", "14 הֵשִׁיב", "15 מֵעָוֺן"]
+morfologia = ["1 torah Ncfsc", "2 emet Ncfsa", "3 hayah Vqp3fs", "4 peh Ncmsc sufixo", "5 avel_h5766 Ncbsa", "7 matsa VNp3ms", "8 safah Ncfdc sufixo", "9 shalom Ncmsa", "10 mishor Ncmsa", "11 halakh_v Vqp3ms", "13 rav_a Aampa", "14 shuv Vhp3ms", "15 avon Ncbsa"]
+
+[[ocorrencias]]
+verso = "Ml 2.6"
+palavra = 9
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

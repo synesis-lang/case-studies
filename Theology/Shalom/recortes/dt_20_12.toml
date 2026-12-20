@@ -1,0 +1,44 @@
+# Recorte Dt 20.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_20_12"
+versos = "Dt 20.12"
+passage = "Deu 20:12"
+contexto = "Dt 20.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 20.12"
+kjv = "And if it will make no peace with thee, but will make war against thee, then thou shalt besiege it:"
+he = "וְאִם־לֹא תַשְׁלִים עִמָּךְ וְעָשְׂתָה עִמְּךָ מִלְחָמָה וְצַרְתָּ עָלֶיהָּ׃"
+translit = "veim lo tashlim imakh veastah imekha milchamah vetsarta aleha"
+contexto_referencia = "Dt 20.9-15"
+contexto_kjv = "(9) And it shall be, when the officers have made an end of speaking unto the people, that they shall make captains of the armies to lead the people. (10) When thou comest nigh unto a city to fight against it, then proclaim peace unto it. (11) And it shall be, if it make thee answer of peace, and open unto thee, then it shall be, that all the people that is found therein shall be tributaries unto thee, and they shall serve thee. (12) And if it will make no peace with thee, but will make war against thee, then thou shalt besiege it: (13) And when the LORD thy God hath delivered it into thine hands, thou shalt smite every male thereof with the edge of the sword: (14) But the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shalt thou take unto thyself; and thou shalt eat the spoil of thine enemies, which the LORD thy God hath given thee. (15) Thus shalt thou do unto all the cities which are very far off from thee, which are not of the cities of these nations."
+
+[palavras]
+lista = [
+    "3 | tashlim | NÓ shalam | verbo | it will make peace | sujeito: ir",
+    "4 | imakh | pronome 'you' = am",
+    "5 | veastah | NÓ asah | verbo | it will make | sujeito: ir; objeto: milchamah",
+    "6 | imekha | pronome 'you' = am",
+    "7 | milchamah | NÓ milchamah | subst. | war",
+    "8 | vetsarta | NÓ tsur_v | verbo | you will lay siege | sujeito: am",
+    "9 | aleha | pronome 'it' = ir",
+]
+referentes_fora_do_verso = ["am", "ir"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְאִם־", "2 לֹא", "3 תַשְׁלִים", "4 עִמָּךְ", "5 וְעָשְׂתָה", "6 עִמְּךָ", "7 מִלְחָמָה", "8 וְצַרְתָּ", "9 עָלֶיהָּ"]
+morfologia = ["3 shalam Vhi3fs", "5 asah Vqq3fs", "7 milchamah Ncfsa", "8 tsur_v Vqq2ms"]
+
+[[ocorrencias]]
+verso = "Dt 20.12"
+palavra = 3
+forma_he = "תַשְׁלִים"
+translit = "tashlim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi3fs"
+termo_kjv = "peace"
+glosa = "it will make peace"

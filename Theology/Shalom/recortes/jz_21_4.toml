@@ -1,0 +1,46 @@
+# Recorte Jz 21.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_21_4"
+versos = "Jz 21.4"
+passage = "Jdg 21:4"
+contexto = "Jz 21.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 21.4"
+kjv = "And it came to pass on the morrow, that the people rose early, and built there an altar, and offered burnt offerings and peace offerings."
+he = "וַיְהִי מִמָּחֳרָת וַיַּשְׁכִּימוּ הָעָם וַיִּבְנוּ־שָׁם מִזְבֵּחַ וַיַּעֲלוּ עֹלוֹת וּשְׁלָמִים׃"
+translit = "vayhi mimachorat vayashkimu haam vayivnu sham mizbeach vayaalu olot ushlamim"
+contexto_referencia = "Jz 21.1-7"
+contexto_kjv = "(1) Now the men of Israel had sworn in Mizpeh, saying, There shall not any of us give his daughter unto Benjamin to wife. (2) And the people came to the house of God, and abode there till even before God, and lifted up their voices, and wept sore; (3) And said, O LORD God of Israel, why is this come to pass in Israel, that there should be to day one tribe lacking in Israel? (4) And it came to pass on the morrow, that the people rose early, and built there an altar, and offered burnt offerings and peace offerings. (5) And the children of Israel said, Who is there among all the tribes of Israel that came not up with the congregation unto the LORD? For they had made a great oath concerning him that came not up to the LORD to Mizpeh, saying, He shall surely be put to death. (6) And the children of Israel repented them for Benjamin their brother, and said, There is one tribe cut off from Israel this day. (7) How shall we do for wives for them that remain, seeing we have sworn by the LORD that we will not give them of our daughters to wives?"
+
+[palavras]
+lista = [
+    "1 | vayhi | NÓ hayah | verbo | it was",
+    "2 | mimachorat | NÓ mochorat | subst. | next day",
+    "3 | vayashkimu | NÓ shakham | verbo | they rose early | sujeito: am",
+    "4 | haam | NÓ am | subst. | people",
+    "5 | vayivnu | NÓ banah | verbo | they built | sujeito: am; objeto: mizbeach",
+    "7 | mizbeach | NÓ mizbeach | subst. | an altar",
+    "8 | vayaalu | NÓ alah_v | verbo | they offered up | sujeito: am",
+    "9 | olot | NÓ olah | subst. | burnt offerings",
+    "10 | ushlamim | NÓ shelem | subst. | peace offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bet", "binyamin", "mitspah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיְהִי", "2 מִמָּחֳרָת", "3 וַיַּשְׁכִּימוּ", "4 הָעָם", "5 וַיִּבְנוּ־", "6 שָׁם", "7 מִזְבֵּחַ", "8 וַיַּעֲלוּ", "9 עֹלוֹת", "10 וּשְׁלָמִים"]
+morfologia = ["1 hayah Vqw3ms", "2 mochorat Ncfsa", "3 shakham Vhw3mp", "4 am Ncmsa", "5 banah Vqw3mp", "7 mizbeach Ncmsa", "8 alah_v Vhw3mp", "9 olah Ncfpa", "10 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Jz 21.4"
+palavra = 10
+forma_he = "וּשְׁלָמִים"
+translit = "ushlamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

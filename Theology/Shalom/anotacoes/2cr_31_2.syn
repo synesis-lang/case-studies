@@ -1,0 +1,167 @@
+SOURCE @2cr_31_2
+END SOURCE
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: the priests and Levites for burnt offerings and for peace offerings, to minister
+    trecho_he: לְעֹלָה וְלִשְׁלָמִים
+    evidencia: shelem (velishlamim) é coordenado com olah (leolah) como objeto da preposição le- ('for'), indicando o tipo de oferta para o qual os sacerdotes e levitas foram designados; a frase delimita a área como sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz 'offerings' para shelem sem 'peace'; o hebraico diz velishlamim ('e para ofertas pacíficas'), coordenado com leolah ('para oferta queimada').
+    estado: proposed
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: the priests and Levites for burnt offerings and for peace offerings, to minister
+    trecho_he: לַכֹּהֲנִים וְלַלְוִיִּם לְעֹלָה וְלִשְׁלָמִים
+    evidencia: os sacerdotes e levitas (kohen, levi_n) são os designados para as ofertas; a preposição le- ('para') liga shelem (velishlamim) à sua função no serviço ministerial.
+    chain: shelem -> DIRIGE_SE_A -> kohen
+    nota: A preposição le- marca a destinação das ofertas ao serviço dos sacerdotes e levitas.
+    estado: to_confirm
+    revisao: Revisão automática: as ofertas são 'para os sacerdotes e levitas', mas são eles que ministram e oferecem; pode ser beneficiário ou agente
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: the priests and Levites for burnt offerings and for peace offerings, to minister
+    trecho_he: וְלַלְוִיִּם לְעֹלָה וְלִשְׁלָמִים
+    evidencia: os levitas (levi_n) são os designados junto com os sacerdotes para as ofertas; a preposição le- ('para') liga shelem (velishlamim) à sua função no serviço ministerial.
+    chain: shelem -> DIRIGE_SE_A -> levi_n
+    nota: A preposição le- marca a destinação das ofertas ao serviço dos sacerdotes e levitas.
+    estado: to_confirm
+    revisao: Revisão automática: 'para os sacerdotes e levitas ... para oferta e para oferta pacífica' — os levitas podem ser beneficiários ou os que oferecem
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: for peace offerings, to minister, and to give thanks, and to praise
+    trecho_he: וְלִשְׁלָמִים לְשָׁרֵת
+    evidencia: shelem (velishlamim) é seguido pela série de infinitivos lesharet (para servir), ulhodot (para dar graças) e ulhalel (para louvar), que descrevem as funções associadas às ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> sharat
+    nota: Os infinitivos descrevem o serviço ministerial associado às ofertas.
+    estado: to_confirm
+    revisao: Revisão automática: 'para oferta pacífica, para servir' liga a oferta à finalidade do serviço, e não a uma coordenação
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: for peace offerings, to minister, and to give thanks, and to praise
+    trecho_he: וְלִשְׁלָמִים לְשָׁרֵת וּלְהֹדוֹת
+    evidencia: shelem (velishlamim) é seguido pela série de infinitivos lesharet (para servir), ulhodot (para dar graças) e ulhalel (para louvar), que descrevem as funções associadas às ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> yadah
+    nota: Os infinitivos descrevem o serviço ministerial associado às ofertas.
+    estado: to_confirm
+    revisao: Revisão automática: 'para dar graças' é infinitivo de finalidade da ordenação, não termo coordenado com a oferta
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: for peace offerings, to minister, and to give thanks, and to praise
+    trecho_he: וְלִשְׁלָמִים לְשָׁרֵת וּלְהֹדוֹת וּלְהַלֵּל
+    evidencia: shelem (velishlamim) é seguido pela série de infinitivos lesharet (para servir), ulhodot (para dar graças) e ulhalel (para louvar), que descrevem as funções associadas às ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> halal
+    nota: Os infinitivos descrevem o serviço ministerial associado às ofertas.
+    estado: to_confirm
+    revisao: Revisão automática: 'para louvar' é infinitivo de finalidade, ligado ao serviço e não coordenado com a oferta
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: the priests and Levites for burnt offerings and for peace offerings, to minister
+    trecho_he: לַכֹּהֲנִים וְלַלְוִיִּם לְעֹלָה וְלִשְׁלָמִים
+    evidencia: 'os sacerdotes e levitas ... para oferta e para oferta pacífica, para servir'
+    chain: kohen -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2cr_31_2
+    verso: 2Cr 31.2
+    passage: 2Ch 31:2
+    palavra: 15
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ezequias organiza os turnos dos sacerdotes
+    contexto: oferta
+    trecho_kjv: the priests and Levites for burnt offerings and for peace offerings, to minister
+    trecho_he: וְלַלְוִיִּם לְעֹלָה וְלִשְׁלָמִים
+    evidencia: 'e os levitas ... para oferta pacífica, para ministrar'
+    chain: levi_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,63 @@
+SOURCE @dt_2_26
+END SOURCE
+
+ITEM @dt_2_26
+    verso: Dt 2.26
+    passage: Deu 2:26
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Moisés propõe ao rei Seom passar sem guerra
+    contexto: acordo
+    trecho_kjv: I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] mosheh é o sujeito do verbo shalach (enviar); shalom é genitivo que qualifica davar (palavras), indicando a natureza das palavras enviadas; sichon é o destinatário da mensagem.
+    chain: mosheh -> CONCEDE -> shalom
+    nota: O hebraico usa o genitivo divre shalom (palavras de paz); a KJV traduz 'words of peace'.
+    estado: to_confirm
+    revisao: Revisão automática: Mosheh envia 'divre shalom' como proposta de paz a Sihon; oferece termos, mas não se diz que concede a paz em si.
+END ITEM
+
+ITEM @dt_2_26
+    verso: Dt 2.26
+    passage: Deu 2:26
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Moisés propõe ao rei Seom passar sem guerra
+    contexto: acordo
+    trecho_kjv: I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying
+    trecho_he: דִּבְרֵי שָׁלוֹם
+    evidencia: mosheh é o sujeito do verbo shalach (enviar); shalom é genitivo que qualifica davar (palavras), indicando a natureza das palavras enviadas; sichon é o destinatário da mensagem.
+    chain: shalom -> QUALIFICA -> davar
+    nota: O hebraico usa o genitivo divre shalom (palavras de paz); a KJV traduz 'words of peace'.
+    estado: proposed
+END ITEM
+
+ITEM @dt_2_26
+    verso: Dt 2.26
+    passage: Deu 2:26
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Moisés propõe ao rei Seom passar sem guerra
+    contexto: acordo
+    trecho_kjv: I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying
+    trecho_he: סִיחוֹן מֶלֶךְ חֶשְׁבּוֹן דִּבְרֵי שָׁלוֹם
+    evidencia: mosheh é o sujeito do verbo shalach (enviar); shalom é genitivo que qualifica davar (palavras), indicando a natureza das palavras enviadas; sichon é o destinatário da mensagem.
+    chain: shalom -> DIRIGE_SE_A -> sichon
+    nota: O hebraico usa o genitivo divre shalom (palavras de paz); a KJV traduz 'words of peace'.
+    estado: proposed
+END ITEM

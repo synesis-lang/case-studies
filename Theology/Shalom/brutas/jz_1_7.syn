@@ -1,0 +1,23 @@
+SOURCE @jz_1_7
+END SOURCE
+
+ITEM @jz_1_7
+    verso: Jz 1.7
+    palavra: 17
+    lema: shalam
+    termo_kjv: requited
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Adoni-Bezek reconhece que Deus pagou o que ele fez
+    trecho_kjv: as I have done, so God hath requited me
+    evidencia: elohim (elohim) é o sujeito do verbo shilam (shalam); [implícito] li é o sufixo pronominal que se refere a Adoni-Bezek (adoni), o beneficiário do pagamento; ken (ken) retoma asiti (asah), a ação de Adoni-Bezek como causa do pagamento.
+    chain: elohim -> CONCEDE -> shalam -> DIRIGE_SE_A -> adoni
+    chain: shalam -> PROCEDE_DE -> asah
+    nota: O verbo shilam (H7999) aqui é Piel, 3ª pessoa masculina singular; a KJV traduz 'requited'. A forma é distinta do substantivo shillum (H7966).
+    forma_he: שִׁלַּם
+    translit: shilam
+    trecho_he: כַּאֲשֶׁר עָשִׂיתִי כֵּן שִׁלַּם־לִי אֱלֹהִים
+    passage: Jdg 1:7
+    contexto: Jz 1.4-10
+    estado: proposed
+END ITEM

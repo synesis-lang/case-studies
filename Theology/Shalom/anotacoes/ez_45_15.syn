@@ -1,0 +1,102 @@
+SOURCE @ez_45_15
+END SOURCE
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    passage: Ezk 45:15
+    palavra: 11
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: uma ovelha de cada duzentas é separada para as ofertas
+    contexto: oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD
+    trecho_he: לְמִנְחָה וּלְעוֹלָה וְלִשְׁלָמִים
+    evidencia: O preposition l'm (leminchah ulolah velishlamim) liga shelem (shelem) a minchah (minchah) e olah (olah) como tipos de oferta coordenados; a preposição 'for' marca a finalidade do cordeiro.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: A KJV traduz 'peace offerings' como duas palavras; o campo termo_kjv registra apenas 'offerings' conforme a entrada de ocorrências.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    passage: Ezk 45:15
+    palavra: 11
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: uma ovelha de cada duzentas é separada para as ofertas
+    contexto: oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD
+    trecho_he: וּלְעוֹלָה וְלִשְׁלָמִים
+    evidencia: O preposition l'm (leminchah ulolah velishlamim) liga shelem (shelem) a minchah (minchah) e olah (olah) como tipos de oferta coordenados; a preposição 'for' marca a finalidade do cordeiro.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz 'peace offerings' como duas palavras; o campo termo_kjv registra apenas 'offerings' conforme a entrada de ocorrências.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    passage: Ezk 45:15
+    palavra: 11
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: uma ovelha de cada duzentas é separada para as ofertas
+    contexto: oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD
+    trecho_he: וְשֶׂה [...] וְלִשְׁלָמִים
+    evidencia: O preposition l'm (leminchah ulolah velishlamim) liga shelem (shelem) a minchah (minchah) e olah (olah) como tipos de oferta coordenados; a preposição 'for' marca a finalidade do cordeiro.
+    chain: shelem -> PROCEDE_DE -> seh
+    nota: A KJV traduz 'peace offerings' como duas palavras; o campo termo_kjv registra apenas 'offerings' conforme a entrada de ocorrências.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    passage: Ezk 45:15
+    palavra: 11
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: uma ovelha de cada duzentas é separada para as ofertas
+    contexto: oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD
+    trecho_he: יִשְׂרָאֵל לְמִנְחָה וּלְעוֹלָה וְלִשְׁלָמִים
+    evidencia: O preposition l'm (leminchah ulolah velishlamim) liga shelem (shelem) a minchah (minchah) e olah (olah) como tipos de oferta coordenados; a preposição 'for' marca a finalidade do cordeiro.
+    chain: shelem -> DIRIGE_SE_A -> yisrael
+    nota: A KJV traduz 'peace offerings' como duas palavras; o campo termo_kjv registra apenas 'offerings' conforme a entrada de ocorrências.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    passage: Ezk 45:15
+    palavra: 11
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: uma ovelha de cada duzentas é separada para as ofertas
+    contexto: oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD
+    trecho_he: וְלִשְׁלָמִים לְכַפֵּר
+    evidencia: as ofertas de paz são dadas "lekhaper alehem", "para fazer expiação por eles".
+    chain: shelem -> MEIO_DE -> kiper
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

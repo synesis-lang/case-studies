@@ -1,0 +1,62 @@
+SOURCE @lv_7_32
+END SOURCE
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    palavra: 8
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: a porção do ombro direito dada ao sacerdote
+    trecho_kjv: And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings.
+    evidencia: the sacrifices (zevach) é o genitivo que especifica a que tipo de sacrifício pertence shelem (shalmekhem): as ofertas pacíficas são o conjunto sacrificial do qual essa porção se destaca.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O termo_kjv 'offerings' traduz shelem; a KJV acrescenta 'peace' que não corresponde ao hebraico neste versículo.
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    trecho_he: מִזִּבְחֵי שַׁלְמֵיכֶם
+    passage: Lev 7:32
+    contexto: Lv 7.29-35
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    palavra: 8
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: a porção do ombro direito dada ao sacerdote
+    trecho_kjv: for an heave offering of the sacrifices of your peace offerings
+    evidencia: [implícito] o ombro direito (shoq) é o objeto que se destaca das ofertas pacíficas (shelem) como a porção do heave offering (terumah); a preposição 'of' em hebraico (mizivche shelemekhem) liga shoq a shelem como o todo do qual se toma.
+    chain: shelem -> PROCEDE_DE -> shoq
+    nota: A cadeia expressa que a porção do ombro é retirada do conjunto das ofertas pacíficas; a preposição hebraica 'de' (m-) liga o objeto ao todo.
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    trecho_he: שַׁלְמֵיכֶם
+    passage: Lev 7:32
+    contexto: Lv 7.29-35
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    palavra: 8
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: a porção do ombro direito dada ao sacerdote
+    trecho_kjv: And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings.
+    evidencia: [implícito] o sufixo 'your' (-khem) em shelem (shalmekhem) refere-se a ben_n (os filhos de Israel), que são os offerentes das ofertas pacíficas.
+    chain: shelem -> DIRIGE_SE_A -> ben_n
+    nota: O sufixo possessivo marca a posse das ofertas; os filhos de Israel são quem oferece.
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    trecho_he: שַׁלְמֵיכֶם
+    passage: Lev 7:32
+    contexto: Lv 7.29-35
+    estado: proposed
+END ITEM

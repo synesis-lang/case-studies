@@ -1,0 +1,54 @@
+# Recorte 2Sm 3.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_3_23"
+versos = "2Sm 3.23"
+passage = "2Sa 3:23"
+contexto = "2Sm 3.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 3.23"
+kjv = "When Joab and all the host that was with him were come, they told Joab, saying, Abner the son of Ner came to the king, and he hath sent him away, and he is gone in peace."
+he = "וְיוֹאָב וְכָל־הַצָּבָא אֲשֶׁר־אִתּוֹ בָּאוּ וַיַּגִּדוּ לְיוֹאָב לֵאמֹר בָּא־אַבְנֵר בֶּן־נֵר אֶל־הַמֶּלֶךְ וַיְשַׁלְּחֵהוּ וַיֵּלֶךְ בְּשָׁלוֹם׃"
+translit = "veoav vekhal hatsava asher ito bau vayagidu leoav lemor ba avner ben ner el hamelekh vayshalechehu vayelekh beshalom"
+contexto_referencia = "2Sm 3.20-26"
+contexto_kjv = "(20) So Abner came to David to Hebron, and twenty men with him. And David made Abner and the men that were with him a feast. (21) And Abner said unto David, I will arise and go, and will gather all Israel unto my lord the king, that they may make a league with thee, and that thou mayest reign over all that thine heart desireth. And David sent Abner away; and he went in peace. (22) And, behold, the servants of David and Joab came from pursuing a troop, and brought in a great spoil with them: but Abner was not with David in Hebron; for he had sent him away, and he was gone in peace. (23) When Joab and all the host that was with him were come, they told Joab, saying, Abner the son of Ner came to the king, and he hath sent him away, and he is gone in peace. (24) Then Joab came to the king, and said, What hast thou done? behold, Abner came unto thee; why is it that thou hast sent him away, and he is quite gone? (25) Thou knowest Abner the son of Ner, that he came to deceive thee, and to know thy going out and thy coming in, and to know all that thou doest. (26) And when Joab was come out from David, he sent messengers after Abner, which brought him again from the well of Sirah: but David knew it not."
+
+[palavras]
+lista = [
+    "1 | veoav | NÓ yoav | subst. | Joab",
+    "2 | vekhal | NÓ kol | subst. | all",
+    "3 | hatsava | NÓ tsava | subst. | army",
+    "5 | ito | pronome 'him' = yoav",
+    "6 | bau | NÓ bo | verbo | they came | sujeito: yoav, tsava",
+    "7 | vayagidu | NÓ nagad | verbo | people told",
+    "8 | leoav | NÓ yoav | subst. | Joab",
+    "9 | lemor | NÓ amar | verbo | saying",
+    "10 | ba | NÓ bo | verbo | he came | sujeito: avner",
+    "11 | avner | NÓ avner | subst. | Abner",
+    "12 | ben | NÓ ben_n | subst. | the son",
+    "13 | ner | NÓ ner_n | subst. | of Ner",
+    "15 | hamelekh | NÓ melekh | subst. | king",
+    "16 | vayshalechehu | NÓ shalach | verbo | he | sujeito: melekh",
+    "16 | vayshalechehu | pronome 'has sent him away' = avner",
+    "17 | vayelekh | NÓ halakh_v | verbo | he has gone | sujeito: avner",
+    "18 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bor_h5626", "chevron", "david", "yisrael"]
+
+[analise]
+formas = ["1 וְיוֹאָב", "2 וְכָל־", "3 הַצָּבָא", "4 אֲשֶׁר־", "5 אִתּוֹ", "6 בָּאוּ", "7 וַיַּגִּדוּ", "8 לְיוֹאָב", "9 לֵאמֹר", "10 בָּא־", "11 אַבְנֵר", "12 בֶּן־", "13 נֵר", "14 אֶל־", "15 הַמֶּלֶךְ", "16 וַיְשַׁלְּחֵהוּ", "17 וַיֵּלֶךְ", "18 בְּשָׁלוֹם"]
+morfologia = ["1 yoav Np", "2 kol Ncmsc", "3 tsava Ncbsa", "6 bo Vqp3cp", "7 nagad Vhw3mp", "8 yoav Np", "9 amar Vqc", "10 bo Vqp3ms", "11 avner Np", "12 ben_n Ncmsc", "13 ner_n Np", "15 melekh Ncmsa", "16 shalach Vpw3ms sufixo", "17 halakh_v Vqw3ms", "18 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 3.23"
+palavra = 18
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

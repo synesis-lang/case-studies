@@ -1,0 +1,22 @@
+SOURCE @2sm_19_30
+END SOURCE
+
+ITEM @2sm_19_30
+    verso: 2Sm 19.30
+    passage: 2Sa 19:30
+    palavra: 14
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mefibosete abre mão da terra porque o rei voltou para casa
+    contexto: ir_voltar
+    trecho_kjv: And Mephibosheth said unto the king, Yea, let him take all, forasmuch as my lord the king is come again in peace unto his own house.
+    trecho_he: בָּא אֲדֹנִי הַמֶּלֶך בְּשָׁלוֹם
+    evidencia: "beshalom" é a circunstância de "ba" (veio em paz), não algo que o rei possui ou exerce
+    chain: shalom -> MEIO_DE -> bo
+    estado: revised
+    revisao: Revisão automática: antes, melekh EXERCE shalom
+END ITEM

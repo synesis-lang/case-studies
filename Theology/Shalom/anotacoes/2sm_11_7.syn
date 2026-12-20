@@ -1,0 +1,122 @@
+SOURCE @2sm_11_7
+END SOURCE
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 6
+    forma_he: לִשְׁלוֹם
+    translit: lishlom
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como está Joabe
+    contexto: noticias
+    trecho_kjv: David demanded of him how Joab did
+    trecho_he: דָּוִד לִשְׁלוֹם
+    evidencia: david é o sujeito do verbo shaal (vayishal, 'he asked'); shalom (lishlom) é o objeto da pergunta, regido pela preposição lamed; yoav é o genitivo que especifica de quem se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom
+    nota: A KJV traduz shalom com o verbo 'did' ('how Joab did'), perdendo o substantivo hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 6
+    forma_he: לִשְׁלוֹם
+    translit: lishlom
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como está Joabe
+    contexto: noticias
+    trecho_kjv: And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered.
+    trecho_he: לִשְׁלוֹם יוֹאָב
+    evidencia: 'lishlom yoav' é genitivo de posse: Joab é o possuidor do shalom, não seu destinatário.
+    chain: yoav -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A yoav
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 8
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como está o povo
+    contexto: noticias
+    trecho_kjv: David demanded of him how Joab did, and how the people did
+    trecho_he: דָּוִד לִשְׁלוֹם יוֹאָב וְלִשְׁלוֹם
+    evidencia: david é o sujeito do verbo shaal (vayishal); shalom (velishlom) é o objeto da pergunta, coordenado com a primeira pergunta; am é o genitivo que especifica de quem se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom
+    nota: A KJV traduz shalom com o verbo 'did' ('how the people did'), perdendo o substantivo hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 8
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    lema: shalom
+    termo_kjv: did
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como está o povo
+    contexto: noticias
+    trecho_kjv: And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered.
+    trecho_he: וְלִשְׁלוֹם הָעָם
+    evidencia: 'lishlom haam' faz do povo o possuidor do shalom perguntado, não beneficiário.
+    chain: am -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A am
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 10
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    lema: shalom
+    termo_kjv: prospered
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como vai a guerra
+    contexto: noticias; acordo
+    trecho_kjv: David demanded of him how Joab did, and how the people did, and how the war prospered
+    trecho_he: דָּוִד לִשְׁלוֹם יוֹאָב וְלִשְׁלוֹם הָעָם וְלִשְׁלוֹם
+    evidencia: david é o sujeito do verbo shaal (vayishal); shalom (velishlom) é o objeto da pergunta, coordenado com as anteriores; milchamah é o genitivo que especifica sobre o que se pergunta o bem-estar.
+    chain: david -> DESEJA -> shalom
+    nota: A KJV traduz shalom com o verbo 'prospered' ('how the war prospered'), perdendo o substantivo hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_11_7
+    verso: 2Sm 11.7
+    passage: 2Sa 11:7
+    palavra: 10
+    forma_he: וְלִשְׁלוֹם
+    translit: velishlom
+    lema: shalom
+    termo_kjv: prospered
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Davi pergunta a Urias como vai a guerra
+    contexto: noticias; acordo
+    trecho_kjv: And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered.
+    trecho_he: וְלִשְׁלוֹם הַמִּלְחָמָה
+    evidencia: 'lishlom hamilchamah' é posse: a guerra é quem tem o shalom (prosperidade), não quem o recebe.
+    chain: milchamah -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A milchamah
+END ITEM

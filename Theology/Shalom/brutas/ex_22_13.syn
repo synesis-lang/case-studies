@@ -1,0 +1,22 @@
+SOURCE @ex_22_13
+END SOURCE
+
+ITEM @ex_22_13
+    verso: Ex 22.13
+    palavra: 8
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: delimitado
+    situacao: Guardião traz animal despedaçado como prova e não indeniza
+    trecho_kjv: he shall not make good that which was torn
+    evidencia: [implícito] he é o sujeito do verbo yeshalem (shalam), negado por lo; o objeto é terefah (animal despedaçado), o que não seria indenizado. A negação indica que o guardião fica dispensado de restituir.
+    chain: rea -> EXERCE -> shalam -> INCIDE_SOBRE -> terefah
+    nota: A KJV traduz yeshalem como 'make good', não como 'restituir' ou 'pagar'; o hebraico é hifil de shalam, usado em Ex 22.12 e 22.14 com o sentido de restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: לֹא יְשַׁלֵּם
+    passage: Exo 22:13
+    contexto: Ex 22.10-16
+    estado: proposed
+END ITEM

@@ -1,0 +1,47 @@
+# Recorte Sl 125.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_125_5"
+versos = "Sl 125.5"
+passage = "Psa 125:5"
+contexto = "Sl 125.2-126.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 125.5"
+kjv = "As for such as turn aside unto their crooked ways, the LORD shall lead them forth with the workers of iniquity: but peace shall be upon Israel."
+he = "וְהַמַּטִּים עַקַלְקַלּוֹתָם יוֹלִיכֵם יְהוָה אֶת־פֹּעֲלֵי הָאָוֶן שָׁלוֹם עַל־יִשְׂרָאֵל׃"
+translit = "vehamatim aqalqalotam yolikhem YHWH et poale haaven shalom al yisrael"
+contexto_referencia = "Sl 125.2-126.3"
+contexto_kjv = "(2) As the mountains are round about Jerusalem, so the LORD is round about his people from henceforth even for ever. (3) For the rod of the wicked shall not rest upon the lot of the righteous; lest the righteous put forth their hands unto iniquity. (4) Do good, O LORD, unto those that be good, and to them that are upright in their hearts. (5) As for such as turn aside unto their crooked ways, the LORD shall lead them forth with the workers of iniquity: but peace shall be upon Israel. (1) When the LORD turned again the captivity of Zion, we were like them that dream. (2) Then was our mouth filled with laughter, and our tongue with singing: then said they among the heathen, The LORD hath done great things for them. (3) The LORD hath done great things for us; whereof we are glad."
+
+[palavras]
+lista = [
+    "1 | vehamatim | NÓ natah | verbo | who] turn aside | objeto: aqalqal",
+    "2 | aqalqalotam | NÓ aqalqal | adj. | their twisting",
+    "2 | aqalqalotam | pronome '[ways]' = natah",
+    "3 | yolikhem | NÓ halakh_v | verbo | he",
+    "3 | yolikhem | pronome 'will lead them away' = natah",
+    "4 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | poale | NÓ paal | verbo | [those who] do | objeto: aven",
+    "7 | haaven | NÓ aven | subst. | [the] wickedness",
+    "8 | shalom | NÓ shalom | subst. | peace",
+    "10 | yisrael | NÓ yisrael | subst. | Israel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["tsiyon", "yerushalaim"]
+
+[analise]
+formas = ["1 וְהַמַּטִּים", "2 עַקַלְקַלּוֹתָם", "3 יוֹלִיכֵם", "4 יְהוָה", "5 אֶת־", "6 פֹּעֲלֵי", "7 הָאָוֶן", "8 שָׁלוֹם", "9 עַל־", "10 יִשְׂרָאֵל"]
+morfologia = ["1 natah Vhrmpa", "2 aqalqal Aafpc sufixo", "3 halakh_v Vhi3ms sufixo", "4 yhwh Np", "6 paal Vqrmpc", "7 aven Ncmsa", "8 shalom Ncmsa", "10 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Sl 125.5"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

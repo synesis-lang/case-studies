@@ -1,0 +1,83 @@
+SOURCE @1rs_5_12
+END SOURCE
+
+ITEM @1rs_5_12
+    verso: 1Rs 5.12
+    passage: 1Ki 5:12
+    palavra: 9
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão e Hirão firmam aliança
+    contexto: acordo
+    trecho_kjv: and there was peace between Hiram and Solomon
+    trecho_he: שָׁלֹם בֵּין חִירָם
+    evidencia: O sujeito de vayhi (hayah) é shalom; a preposição ben (entre) delimita os participantes como chiram e shelomoh, e o resultado da relação é a aliança (berit).
+    chain: shalom -> DIRIGE_SE_A -> chiram_n
+    nota: A preposição hebraica ben (entre) marca os dois polos da relação; a KJV usa 'between' para ambos.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_5_12
+    verso: 1Rs 5.12
+    passage: 1Ki 5:12
+    palavra: 9
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão e Hirão firmam aliança
+    contexto: acordo
+    trecho_kjv: and there was peace between Hiram and Solomon
+    trecho_he: שָׁלֹם בֵּין חִירָם וּבֵין שְׁלֹמֹה
+    evidencia: O sujeito de vayhi (hayah) é shalom; a preposição ben (entre) delimita os participantes como chiram e shelomoh, e o resultado da relação é a aliança (berit).
+    chain: shalom -> DIRIGE_SE_A -> shelomoh
+    nota: A preposição hebraica ben (entre) marca os dois polos da relação; a KJV usa 'between' para ambos.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_5_12
+    verso: 1Rs 5.12
+    passage: 1Ki 5:12
+    palavra: 9
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão e Hirão firmam aliança
+    contexto: acordo
+    trecho_kjv: and there was peace between Hiram and Solomon
+    trecho_he: שָׁלֹם בֵּין חִירָם וּבֵין שְׁלֹמֹה וַיִּכְרְתוּ בְרִית
+    evidencia: O sujeito de vayhi (hayah) é shalom; a preposição ben (entre) delimita os participantes como chiram e shelomoh, e o resultado da relação é a aliança (berit).
+    chain: shalom -> RESULTA_EM -> berit
+    nota: A preposição hebraica ben (entre) marca os dois polos da relação; a KJV usa 'between' para ambos.
+    estado: to_confirm
+    revisao: Revisão automática: 'shalom' é o sujeito de 'vayhi' e 'berit' o objeto de 'vayikhretu' cujo sujeito é 'shenehem'; a aliança pode ser lida como consequência da paz, mas gramaticalmente é feita por eles.
+END ITEM
+
+ITEM @1rs_5_12
+    verso: 1Rs 5.12
+    passage: 1Ki 5:12
+    palavra: 9
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão e Hirão firmam aliança
+    contexto: acordo
+    trecho_kjv: And the LORD gave Solomon wisdom, as he promised him: and there was peace between Hiram and Solomon; and they two made a league together.
+    trecho_he: שָׁלֹם בֵּין חִירָם וּבֵין שְׁלֹמֹה וַיִּכְרְתוּ בְרִית
+    evidencia: 'vayhi shalom ben chiram uven shelomoh vayikhretu verit' — paz e aliança em série
+    chain: shalom -> ASSOCIA_SE_A -> berit
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

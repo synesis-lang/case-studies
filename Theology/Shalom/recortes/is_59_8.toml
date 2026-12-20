@@ -1,0 +1,63 @@
+# Recorte Is 59.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_59_8"
+versos = "Is 59.8"
+passage = "Isa 59:8"
+contexto = "Is 59.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 59.8"
+kjv = "The way of peace they know not; and there is no judgment in their goings: they have made them crooked paths: whosoever goeth therein shall not know peace."
+he = "דֶּרֶךְ שָׁלוֹם לֹא יָדָעוּ וְאֵין מִשְׁפָּט בְּמַעְגְּלוֹתָם נְתִיבוֹתֵיהֶם עִקְּשׁוּ לָהֶם כֹּל דֹּרֵךְ בָּהּ לֹא יָדַע שָׁלוֹם׃"
+translit = "derekh shalom lo yadau veen mishpat bemagelotam netivotehem iqeshu lahem kol dorekh bah lo yada shalom"
+contexto_referencia = "Is 59.5-11"
+contexto_kjv = "(5) They hatch cockatrice' eggs, and weave the spider's web: he that eateth of their eggs dieth, and that which is crushed breaketh out into a viper. (6) Their webs shall not become garments, neither shall they cover themselves with their works: their works are works of iniquity, and the act of violence is in their hands. (7) Their feet run to evil, and they make haste to shed innocent blood: their thoughts are thoughts of iniquity; wasting and destruction are in their paths. (8) The way of peace they know not; and there is no judgment in their goings: they have made them crooked paths: whosoever goeth therein shall not know peace. (9) Therefore is judgment far from us, neither doth justice overtake us: we wait for light, but behold obscurity; for brightness, but we walk in darkness. (10) We grope for the wall like the blind, and we grope as if we had no eyes: we stumble at noonday as in the night; we are in desolate places as dead men. (11) We roar all like bears, and mourn sore like doves: we look for judgment, but there is none; for salvation, but it is far off from us."
+
+[palavras]
+lista = [
+    "1 | derekh | NÓ derekh | subst. | a way",
+    "2 | shalom | NÓ shalom | subst. | of peace",
+    "4 | yadau | NÓ yada | verbo | they know | sujeito: bayit; objeto: derekh",
+    "6 | mishpat | NÓ mishpat | subst. | justice",
+    "7 | bemagelotam | NÓ magal | subst. | tracks",
+    "7 | bemagelotam | pronome 'their' = bayit",
+    "8 | netivotehem | NÓ netivah | subst. | paths",
+    "8 | netivotehem | pronome 'their' = bayit",
+    "9 | iqeshu | NÓ aqash | verbo | they have made crooked | sujeito: bayit; objeto: netivah",
+    "10 | lahem | pronome 'themselves' = bayit",
+    "11 | kol | NÓ kol | subst. | any",
+    "12 | dorekh | NÓ darakh | verbo | [one who] treads",
+    "13 | bah | pronome 'it' = netivah",
+    "15 | yada | NÓ yada | verbo | he knows | sujeito: darakh; objeto: shalom",
+    "16 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["bayit"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 דֶּרֶךְ", "2 שָׁלוֹם", "3 לֹא", "4 יָדָעוּ", "5 וְאֵין", "6 מִשְׁפָּט", "7 בְּמַעְגְּלוֹתָם", "8 נְתִיבוֹתֵיהֶם", "9 עִקְּשׁוּ", "10 לָהֶם", "11 כֹּל", "12 דֹּרֵךְ", "13 בָּהּ", "14 לֹא", "15 יָדַע", "16 שָׁלוֹם"]
+morfologia = ["1 derekh Ncbsc", "2 shalom Ncmsa", "4 yada Vqp3cp", "6 mishpat Ncmsa", "7 magal Ncmpc sufixo", "8 netivah Ncbpc sufixo", "9 aqash Vpp3cp", "11 kol Ncmsc", "12 darakh Vqrmsa", "15 yada Vqp3ms", "16 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Is 59.8"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"
+
+[[ocorrencias]]
+verso = "Is 59.8"
+palavra = 16
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

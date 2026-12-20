@@ -1,0 +1,50 @@
+# Recorte Ez 45.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_45_15"
+versos = "Ez 45.15"
+passage = "Ezk 45:15"
+contexto = "Ez 45.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 45.15"
+kjv = "And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD."
+he = "וְשֶׂה־אַחַת מִן־הַצֹּאן מִן־הַמָּאתַיִם מִמַּשְׁקֵה יִשְׂרָאֵל לְמִנְחָה וּלְעוֹלָה וְלִשְׁלָמִים לְכַפֵּר עֲלֵיהֶם נְאֻם אֲדֹנָי יְהוִה׃"
+translit = "veseh achat min hatson min hamatayim mimashqeh yisrael leminchah ulolah velishlamim lekhaper alehem neum adonay YHWH"
+contexto_referencia = "Ez 45.12-18"
+contexto_kjv = "(12) And the shekel shall be twenty gerahs: twenty shekels, five and twenty shekels, fifteen shekels, shall be your maneh. (13) This is the oblation that ye shall offer; the sixth part of an ephah of an homer of wheat, and ye shall give the sixth part of an ephah of an homer of barley: (14) Concerning the ordinance of oil, the bath of oil, ye shall offer the tenth part of a bath out of the cor, which is an homer of ten baths; for ten baths are an homer: (15) And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD. (16) All the people of the land shall give this oblation for the prince in Israel. (17) And it shall be the prince's part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel. (18) Thus saith the Lord GOD; In the first month, in the first day of the month, thou shalt take a young bullock without blemish, and cleanse the sanctuary:"
+
+[palavras]
+lista = [
+    "1 | veseh | NÓ seh | subst. | a sheep",
+    "4 | hatson | NÓ tson | subst. | flock",
+    "7 | mimashqeh | NÓ mashqeh | subst. | the well-watered land",
+    "8 | yisrael | NÓ yisrael | subst. | of Israel",
+    "9 | leminchah | NÓ minchah | subst. | a grain offering",
+    "10 | ulolah | NÓ olah | subst. | a burnt offering",
+    "11 | velishlamim | NÓ shelem | subst. | peace offerings",
+    "12 | lekhaper | NÓ kiper | verbo | make atonement",
+    "13 | alehem | pronome 'them' = yisrael",
+    "14 | neum | NÓ neum | subst. | the utterance",
+    "15 | adonay | NÓ adonay | subst. | Lord",
+    "15 | adonay | pronome 'of [the]' = yechezqel",
+    "16 | YHWH | NÓ yehovih | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["yechezqel"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְשֶׂה־", "2 אַחַת", "3 מִן־", "4 הַצֹּאן", "5 מִן־", "6 הַמָּאתַיִם", "7 מִמַּשְׁקֵה", "8 יִשְׂרָאֵל", "9 לְמִנְחָה", "10 וּלְעוֹלָה", "11 וְלִשְׁלָמִים", "12 לְכַפֵּר", "13 עֲלֵיהֶם", "14 נְאֻם", "15 אֲדֹנָי", "16 יְהוִה"]
+morfologia = ["1 seh Ncbsa", "4 tson Ncbsa", "7 mashqeh Ncmsc", "8 yisrael Np", "9 minchah Ncfsa", "10 olah Ncfsa", "11 shelem Ncmpa", "12 kiper Vpc", "14 neum Ncmsc", "15 adonay Ncmpc sufixo", "16 yehovih Np"]
+
+[[ocorrencias]]
+verso = "Ez 45.15"
+palavra = 11
+forma_he = "וְלִשְׁלָמִים"
+translit = "velishlamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

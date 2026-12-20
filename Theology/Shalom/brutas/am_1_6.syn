@@ -1,0 +1,62 @@
+SOURCE @am_1_6
+END SOURCE
+
+ITEM @am_1_6
+    verso: Am 1.6
+    palavra: 15
+    lema: shalem
+    termo_kjv: whole
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Gaza deportou toda a população cativa para Edom
+    trecho_kjv: they carried away captive the whole captivity
+    evidencia: shelemah (שְׁלֵמָה) é adjetivo que qualifica galut (הַגְלוֹתָם, 'the captivity'), indicando que a deportação foi completa, sem restrição.
+    chain: shalem -> QUALIFICA -> galut
+    nota: O adjetivo shelemah (completa) qualifica galut (o exílio/deportação), indicando que a deportação foi total, sem que ninguém tenha ficado.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: הַגְלוֹתָם גָּלוּת שְׁלֵמָה
+    passage: Amo 1:6
+    contexto: Am 1.3-9
+    estado: proposed
+END ITEM
+
+ITEM @am_1_6
+    verso: Am 1.6
+    palavra: 15
+    lema: shalem
+    termo_kjv: whole
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Gaza deportou toda a população cativa para Edom
+    trecho_kjv: they carried away captive the whole captivity
+    evidencia: [implícito] galut (הַגְלוֹתָם) é o objeto da deportação praticada por azah (עַזָּה, Gaza); shelemah (שְׁלֵמָה) qualifica esse objeto como completo.
+    chain: azah -> EXERCE -> galut
+    nota: O sujeito da deportação é Gaza (azah), que carrega cativos; galut é o que foi levado completamente.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: עַל־הַגְלוֹתָם גָּלוּת שְׁלֵמָה
+    passage: Amo 1:6
+    contexto: Am 1.3-9
+    estado: proposed
+END ITEM
+
+ITEM @am_1_6
+    verso: Am 1.6
+    palavra: 15
+    lema: shalem
+    termo_kjv: whole
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Gaza deportou toda a população cativa para Edom
+    trecho_kjv: they carried away captive the whole captivity, to deliver them up to Edom
+    evidencia: [implícito] galut (הַגְלוֹתָם) é o objeto que azah (עַזָּה) deportou e entregou a edom (לֶאֱדוֹם); shelemah (שְׁלֵמָה) qualifica galut como completo.
+    chain: galut -> DIRIGE_SE_A -> edom
+    nota: A deportação completa (galut shelemah) teve como destinatário Edom, para onde os cativos foram entregues.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: גָּלוּת שְׁלֵמָה לְהַסְגִּיר לֶאֱדוֹם
+    passage: Amo 1:6
+    contexto: Am 1.3-9
+    estado: proposed
+END ITEM

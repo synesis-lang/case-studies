@@ -1,0 +1,51 @@
+# Recorte Gn 26.29 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_26_29"
+versos = "Gn 26.29"
+passage = "Gen 26:29"
+contexto = "Gn 26.26-32"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 26.29"
+kjv = "That thou wilt do us no hurt, as we have not touched thee, and as we have done unto thee nothing but good, and have sent thee away in peace: thou art now the blessed of the LORD."
+he = "אִם־תַּעֲשֵׂה עִמָּנוּ רָעָה כַּאֲשֶׁר לֹא נְגַעֲנוּךָ וְכַאֲשֶׁר עָשִׂינוּ עִמְּךָ רַק־טוֹב וַנְּשַׁלֵּחֲךָ בְּשָׁלוֹם אַתָּה עַתָּה בְּרוּךְ יְהוָה׃"
+translit = "im taaseh imanu raah kaasher lo negaanukha vekhaasher asinu imekha raq tov vaneshalechakha beshalom atah atah berukh YHWH"
+contexto_referencia = "Gn 26.26-32"
+contexto_kjv = "(26) Then Abimelech went to him from Gerar, and Ahuzzath one of his friends, and Phichol the chief captain of his army. (27) And Isaac said unto them, Wherefore come ye to me, seeing ye hate me, and have sent me away from you? (28) And they said, We saw certainly that the LORD was with thee: and we said, Let there be now an oath betwixt us, even betwixt us and thee, and let us make a covenant with thee; (29) That thou wilt do us no hurt, as we have not touched thee, and as we have done unto thee nothing but good, and have sent thee away in peace: thou art now the blessed of the LORD. (30) And he made them a feast, and they did eat and drink. (31) And they rose up betimes in the morning, and sware one to another: and Isaac sent them away, and they departed from him in peace. (32) And it came to pass the same day, that Isaac's servants came, and told him concerning the well which they had digged, and said unto him, We have found water."
+
+[palavras]
+lista = [
+    "2 | taaseh | NÓ asah | verbo | you will do | sujeito: yitschaq; objeto: raah_n",
+    "3 | imanu | pronome 'us' = avimelekh, achuzat, pikhol",
+    "4 | raah | NÓ raah_n | subst. | harm",
+    "7 | negaanukha | NÓ naga | verbo | we | sujeito: avimelekh, achuzat, pikhol",
+    "7 | negaanukha | pronome 'have touched you' = yitschaq",
+    "9 | asinu | NÓ asah | verbo | we have done | sujeito: avimelekh, achuzat, pikhol; objeto: tov_a",
+    "10 | imekha | pronome 'you' = yitschaq",
+    "12 | tov | NÓ tov_a | adj. | good",
+    "13 | vaneshalechakha | NÓ shalach | verbo | we | sujeito: avimelekh, achuzat, pikhol",
+    "13 | vaneshalechakha | pronome 'sent you away' = yitschaq",
+    "14 | beshalom | NÓ shalom | subst. | peace",
+    "15 | atah | pronome 'you' = yitschaq",
+    "17 | berukh | NÓ barakh | verbo | [are] (the) blessed | sujeito: yitschaq",
+    "18 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = ["achuzat", "avimelekh", "pikhol", "yitschaq"]
+nomes_no_contexto = ["gerar"]
+
+[analise]
+formas = ["1 אִם־", "2 תַּעֲשֵׂה", "3 עִמָּנוּ", "4 רָעָה", "5 כַּאֲשֶׁר", "6 לֹא", "7 נְגַעֲנוּךָ", "8 וְכַאֲשֶׁר", "9 עָשִׂינוּ", "10 עִמְּךָ", "11 רַק־", "12 טוֹב", "13 וַנְּשַׁלֵּחֲךָ", "14 בְּשָׁלוֹם", "15 אַתָּה", "16 עַתָּה", "17 בְּרוּךְ", "18 יְהוָה"]
+morfologia = ["2 asah Vqi2ms", "4 raah_n Ncfsa", "7 naga Vqp1cp sufixo", "9 asah Vqp1cp", "12 tov_a Aamsa", "13 shalach Vpw1cp sufixo", "14 shalom Ncmsa", "17 barakh Vqsmsc", "18 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Gn 26.29"
+palavra = 14
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

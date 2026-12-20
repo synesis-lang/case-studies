@@ -1,0 +1,63 @@
+SOURCE @ex_22_15
+END SOURCE
+
+ITEM @ex_22_15
+    verso: Ex 22.15
+    passage: Exo 22:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: aberto
+    situacao: quem tomou emprestado não paga se o dono estava junto
+    contexto: restituicao
+    trecho_kjv: But if the owner thereof be with it, he shall not make it good: if it be an hired thing, it came for his hire.
+    trecho_he: בְּעָלָיו עִמּוֹ לֹא יְשַׁלֵּם
+    evidencia: A direção está trocada: é a restituição que fica impedida porque 'o dono está com ela' (im bealayv imo lo yeshalem), não o dono bloqueado pela restituição.
+    chain: shalam -> IMPEDIDO_POR -> baal
+    estado: revised
+    revisao: Revisão automática: antes, baal IMPEDIDO_POR shalam
+END ITEM
+
+ITEM @ex_22_15
+    verso: Ex 22.15
+    passage: Exo 22:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: aberto
+    situacao: quem tomou emprestado não paga se o dono estava junto
+    contexto: restituicao
+    trecho_kjv: But if the owner thereof be with it, he shall not make it good
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] ish é o sujeito do verbo yeshalem; melekhet é o animal emprestado cuja perda o verbo cobre, e a oração nega a restituição.
+    chain: shalam -> INCIDE_SOBRE -> melekhet
+    nota: A cadeia registra o objeto da restituição negada: o animal que seria restaurado.
+    estado: to_confirm
+    revisao: Revisão automática: melekhet aparece aqui como 'imo' ligado a 'ba' ('se o dono está com ela'); como objeto de shalam ('fazer a restituição') é apenas implícito.
+END ITEM
+
+ITEM @ex_22_15
+    verso: Ex 22.15
+    passage: Exo 22:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: aberto
+    situacao: quem tomou emprestado não paga se o dono estava junto
+    contexto: restituicao
+    trecho_kjv: But if the owner thereof be with it, he shall not make it good: if it be an hired thing, it came for his hire.
+    trecho_he: בְּעָלָיו עִמּוֹ לֹא יְשַׁלֵּם
+    evidencia: a restituição é devida ao dono ('unto the owner thereof', cf. v. 12).
+    chain: shalam -> DIRIGE_SE_A -> baal
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

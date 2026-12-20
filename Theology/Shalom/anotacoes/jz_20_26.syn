@@ -1,0 +1,62 @@
+SOURCE @jz_20_26
+END SOURCE
+
+ITEM @jz_20_26
+    verso: Jz 20.26
+    passage: Jdg 20:26
+    palavra: 22
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo chora, jejua e sacrifica depois da derrota
+    contexto: oferta; falta
+    trecho_kjv: and offered burnt offerings and peace offerings before the LORD
+    trecho_he: וַיַּעֲלוּ עֹלוֹת וּשְׁלָמִים
+    evidencia: os filhos de Israel (ben_n, am) são o sujeito do verbo offered up (vayaalu, H7965); shelem (שֶׁלֶם) é objeto coordenado a olah (עֹלוֹת) sob esse mesmo verbo.
+    chain: alah_v -> INCIDE_SOBRE -> shelem
+    nota: A KJV traduz shelem apenas como "offerings"; o hebraico שְׁלָמִים distingue as ofertas pacíficas das burnt offerings (עֹלוֹת) coordenadas.
+    estado: proposed
+END ITEM
+
+ITEM @jz_20_26
+    verso: Jz 20.26
+    passage: Jdg 20:26
+    palavra: 22
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo chora, jejua e sacrifica depois da derrota
+    contexto: oferta; falta
+    trecho_kjv: and offered burnt offerings and peace offerings before the LORD
+    trecho_he: עֹלוֹת וּשְׁלָמִים
+    evidencia: os filhos de Israel (ben_n, am) são o sujeito do verbo offered up (vayaalu, H7965); shelem (שֶׁלֶם) é objeto coordenado a olah (עֹלוֹת) sob esse mesmo verbo.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem apenas como "offerings"; o hebraico שְׁלָמִים distingue as ofertas pacíficas das burnt offerings (עֹלוֹת) coordenadas.
+    estado: proposed
+END ITEM
+
+ITEM @jz_20_26
+    verso: Jz 20.26
+    passage: Jdg 20:26
+    palavra: 22
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo chora, jejua e sacrifica depois da derrota
+    contexto: oferta; falta
+    trecho_kjv: and offered burnt offerings and peace offerings before the LORD
+    trecho_he: וּשְׁלָמִים לִפְנֵי יְהוָה
+    evidencia: os filhos de Israel (ben_n, am) são o sujeito do verbo offered up (vayaalu, H7965); shelem (שֶׁלֶם) é objeto coordenado a olah (עֹלוֹת) sob esse mesmo verbo.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem apenas como "offerings"; o hebraico שְׁלָמִים distingue as ofertas pacíficas das burnt offerings (עֹלוֹת) coordenadas.
+    estado: proposed
+END ITEM

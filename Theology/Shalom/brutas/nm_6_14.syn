@@ -1,0 +1,61 @@
+SOURCE @nm_6_14
+END SOURCE
+
+ITEM @nm_6_14
+    verso: Nm 6.14
+    palavra: 20
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: nazir oferece um carneiro como oferta pacífica ao Senhor
+    trecho_kjv: And he shall offer his offering unto the LORD, one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings,
+    evidencia: O preposition lamed em lishlamim (shelem) marca a finalidade da oferta do carneiro (ayil) pelo nazir; a oferta é especificamente do tipo shelem, designada como 'peace offerings' na KJV.
+    chain: shelem -> ASSOCIA_SE_A -> ayil
+    nota: O plural hebraico lishlamim é traduzido no singular 'peace offerings' na KJV.
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: וְאַיִל־אֶחָד תָּמִים לִשְׁלָמִים
+    passage: Num 6:14
+    contexto: Nm 6.11-17
+    estado: proposed
+END ITEM
+
+ITEM @nm_6_14
+    verso: Nm 6.14
+    palavra: 20
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: nazir oferece um carneiro como oferta pacífica ao Senhor
+    trecho_kjv: And he shall offer his offering unto the LORD, one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings,
+    evidencia: O preposition lamed em lishlamim (shelem) indica a finalidade da oferta; o verbo qarav (trazer/aproximar) na forma hifil vehiqriv tem o nazir como sujeito implícito, e a oferta é dirigida a yhwh (layhvah).
+    chain: nazir -> EXERCE -> shelem
+    nota: O sujeito do verbo qarav é o nazir, mencionado fora do verso como aquele que completa os dias da sua separação.
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: וְהִקְרִיב אֶת־קָרְבָּנוֹ לַיהוָה [...] לִשְׁלָמִים
+    passage: Num 6:14
+    contexto: Nm 6.11-17
+    estado: proposed
+END ITEM
+
+ITEM @nm_6_14
+    verso: Nm 6.14
+    palavra: 20
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: nazir oferece um carneiro como oferta pacífica ao Senhor
+    trecho_kjv: And he shall offer his offering unto the LORD, one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings,
+    evidencia: O preposition lamed em lishlamim (shelem) marca a finalidade da oferta; a oferta é dirigida a yhwh (layhvah), indicada pela preposition lamed em layhvah.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: לִשְׁלָמִים [...] לַיהוָה
+    passage: Num 6:14
+    contexto: Nm 6.11-17
+    estado: proposed
+END ITEM

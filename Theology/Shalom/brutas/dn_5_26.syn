@@ -1,0 +1,23 @@
+SOURCE @dn_5_26
+END SOURCE
+
+ITEM @dn_5_26
+    verso: Dn 5.26
+    palavra: 8
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Daniel interpreta a escrita: Deus encerrou o reino do rei
+    trecho_kjv: God hath numbered thy kingdom, and finished it.
+    evidencia: [implícito] God (elah) é o sujeito do verbo shelem_ar (vehashlemah), que conclui o reino (malkhu) de bar_h1247; o objeto é o sufixo 'it' (= malkhu).
+    chain: elah -> CONCEDE -> shelem_ar -> INCIDE_SOBRE -> malkhu
+    chain: shelem_ar -> DIRIGE_SE_A -> bar_h1247
+    nota: O verbo aramaico shelem_ar aqui significa 'encerrou, completou' o reino, não desejar ou conceder paz.
+    forma_he: וְהַשְׁלְמַהּ
+    translit: vehashlemah
+    trecho_he: מְנָה־אֱלָהָא מַלְכוּתָךְ וְהַשְׁלְמַהּ
+    passage: Dan 5:26
+    contexto: Dn 5.23-29
+    estado: proposed
+END ITEM

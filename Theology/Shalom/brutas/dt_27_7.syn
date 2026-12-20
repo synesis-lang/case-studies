@@ -1,0 +1,62 @@
+SOURCE @dt_27_7
+END SOURCE
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel oferece sacrifícios no altar de pedras em Eval
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God.
+    evidencia: O sujeito oculto "am" (2ª pessoa singular do imperativo vezavachta) é quem oferece shelem (shelamim); o objeto é shelem.
+    chain: am -> EXERCE -> shelem
+    nota: A KJV traduz shelem como "offerings" e acrescenta "peace" como descritor; o hebraico traz apenas shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְזָבַחְתָּ שְׁלָמִים
+    passage: Deu 27:7
+    contexto: Dt 27.4-10
+    estado: proposed
+END ITEM
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel oferece sacrifícios no altar de pedras em Eval
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God.
+    evidencia: O verbo akhal (veakhalta, "thou shalt eat") toma shelem como objeto: o Israel comerá os sacrifícios oferecidos.
+    chain: shelem -> INCIDE_SOBRE -> akhal
+    nota: A KJV traduz akhal como "eat" sem objeto explícito; o hebraico implica shelem como objeto.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְזָבַחְתָּ שְׁלָמִים וְאָכַלְתָּ
+    passage: Deu 27:7
+    contexto: Dt 27.4-10
+    estado: proposed
+END ITEM
+
+ITEM @dt_27_7
+    verso: Dt 27.7
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel oferece sacrifícios no altar de pedras em Eval
+    trecho_kjv: And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God.
+    evidencia: A preposição lifne ("before") liga a cena do sacrifício a yhwh: os shelemim são oferecidos diante do SENHOR.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O hebraico não tem preposição explícita com shelem; a relação é sustentada pelo contexto da oração inteira.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים [...] לִפְנֵי יְהוָה
+    passage: Deu 27:7
+    contexto: Dt 27.4-10
+    estado: proposed
+END ITEM

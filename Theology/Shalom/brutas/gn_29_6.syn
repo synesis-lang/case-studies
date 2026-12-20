@@ -1,0 +1,82 @@
+SOURCE @gn_29_6
+END SOURCE
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    palavra: 3
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Laban está bem
+    trecho_kjv: And he said unto them, Is he well?
+    evidencia: [implícito] he é o sujeito de vayomer, que se refere a yaaqov (referente fora do verso); a pergunta hashalom (shalom) é dirigida a lavan pelo sufixo lo (pronome 'him' = lavan). A partícula interrogativa ha marca a pergunta aberta sobre o estado de Laban.
+    chain: yaaqov -> DESEJA -> shalom -> DIRIGE_SE_A -> lavan
+    nota: A pergunta pressupõe que a resposta é afirmativa (os pastores respondem 'He is well'), mas a forma gramatical é interrogativa.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וַיֹּאמֶר לָהֶם הֲשָׁלוֹם לוֹ
+    passage: Gen 29:6
+    contexto: Gn 29.3-9
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    palavra: 3
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Laban está bem
+    trecho_kjv: And he said unto them, Is he well?
+    evidencia: [implícito] he é o sujeito de vayomer, que se refere a yaaqov (referente fora do verso); o verbo amar (vayomer) é o meio pelo qual shalom é perguntado.
+    chain: shalom -> MEIO_DE -> yaaqov
+    nota: O verbo vayomer funciona como meio da pergunta; o sujeito é yaaqov.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וַיֹּאמֶר לָהֶם הֲשָׁלוֹם לוֹ
+    passage: Gen 29:6
+    contexto: Gn 29.3-9
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    palavra: 6
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Pastores respondem que Laban está bem
+    trecho_kjv: And they said, He is well
+    evidencia: [implícito] they é o sujeito de vayomru, que se refere aos pastores (charan, nomes_no_contexto); shalom é o que os pastores afirmam sobre lavan. O sujeito da resposta é implícito (ele = lavan), e a resposta confirma o estado de bem-estar.
+    chain: charan -> ANUNCIA -> shalom -> DIRIGE_SE_A -> lavan
+    nota: A resposta dos pastores confirma o estado de Laban; o referente implícito 'he' é lavan.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיֹּאמְרוּ שָׁלוֹם
+    passage: Gen 29:6
+    contexto: Gn 29.3-9
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    palavra: 6
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Pastores respondem que Laban está bem
+    trecho_kjv: And they said, He is well
+    evidencia: [implícito] they é o sujeito de vayomru, que se refere aos pastores (charan, nomes_no_contexto); o verbo amar (vayomru) é o meio pelo qual shalom é anunciado.
+    chain: shalom -> MEIO_DE -> charan
+    nota: O verbo vayomru funciona como meio do anúncio; o sujeito é charan.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיֹּאמְרוּ שָׁלוֹם
+    passage: Gen 29:6
+    contexto: Gn 29.3-9
+    estado: proposed
+END ITEM

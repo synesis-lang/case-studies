@@ -1,0 +1,63 @@
+SOURCE @jr_50_29
+END SOURCE
+
+ITEM @jr_50_29
+    verso: Jr 50.29
+    passage: Jer 50:29
+    palavra: 15
+    forma_he: שַׁלְּמוּ
+    translit: shalemu
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: arqueiros são chamados a pagar a Babilônia o que ela fez
+    contexto: retribuicao
+    trecho_kjv: recompense her according to her work
+    trecho_he: רַבִּים [...] שַׁלְּמוּ
+    evidencia: os arqueiros (rav) são o sujeito do imperativo shaleu (shalam), 'recompensai/pagai'; lah é o sufixo pronominal que se refere a bavel, destinatário da recompensa; kefaolah é a preposição ke + poal, indicando a medida da recompensa segundo as obras de bavel.
+    chain: rav -> EXERCE -> shalam
+    nota: O imperativo shalemu é traduzido 'recompense' na KJV; a forma hebraica é plural ('recompense ye'), dirigindo-se aos arqueiros convocados.
+    estado: proposed
+END ITEM
+
+ITEM @jr_50_29
+    verso: Jr 50.29
+    passage: Jer 50:29
+    palavra: 15
+    forma_he: שַׁלְּמוּ
+    translit: shalemu
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: arqueiros são chamados a pagar a Babilônia o que ela fez
+    contexto: retribuicao
+    trecho_kjv: recompense her according to her work
+    trecho_he: בָּבֶל [...] שַׁלְּמוּ
+    evidencia: os arqueiros (rav) são o sujeito do imperativo shaleu (shalam), 'recompensai/pagai'; lah é o sufixo pronominal que se refere a bavel, destinatário da recompensa; kefaolah é a preposição ke + poal, indicando a medida da recompensa segundo as obras de bavel.
+    chain: shalam -> DIRIGE_SE_A -> bavel
+    nota: O imperativo shalemu é traduzido 'recompense' na KJV; a forma hebraica é plural ('recompense ye'), dirigindo-se aos arqueiros convocados.
+    estado: proposed
+END ITEM
+
+ITEM @jr_50_29
+    verso: Jr 50.29
+    passage: Jer 50:29
+    palavra: 15
+    forma_he: שַׁלְּמוּ
+    translit: shalemu
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: arqueiros são chamados a pagar a Babilônia o que ela fez
+    contexto: retribuicao
+    trecho_kjv: recompense her according to her work
+    trecho_he: שַׁלְּמוּ־לָהּ כְּפָעֳלָהּ
+    evidencia: os arqueiros (rav) são o sujeito do imperativo shaleu (shalam), 'recompensai/pagai'; lah é o sufixo pronominal que se refere a bavel, destinatário da recompensa; kefaolah é a preposição ke + poal, indicando a medida da recompensa segundo as obras de bavel.
+    chain: shalam -> INCIDE_SOBRE -> poal
+    nota: O imperativo shalemu é traduzido 'recompense' na KJV; a forma hebraica é plural ('recompense ye'), dirigindo-se aos arqueiros convocados.
+    estado: to_confirm
+    revisao: Revisão automática: "kefaolah" (segundo a sua obra) é a medida/critério da recompensa, não claramente o objeto pago
+END ITEM

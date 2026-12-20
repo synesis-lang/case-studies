@@ -1,0 +1,50 @@
+# Recorte Sl 35.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_35_27"
+versos = "Sl 35.27"
+passage = "Psa 35:27"
+contexto = "Sl 35.24-36.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 35.27"
+kjv = "Let them shout for joy, and be glad, that favour my righteous cause: yea, let them say continually, Let the LORD be magnified, which hath pleasure in the prosperity of his servant."
+he = "יָרֹנּוּ וְיִשְׂמְחוּ חֲפֵצֵי צִדְקִי וְיֹאמְרוּ תָמִיד יִגְדַּל יְהוָה הֶחָפֵץ שְׁלוֹם עַבְדּוֹ׃"
+translit = "yaronu veyismechu chafetse tsidqi veyomru tamid yigdal YHWH hechafets shelom avdo"
+contexto_referencia = "Sl 35.24-36.1"
+contexto_kjv = "(24) Judge me, O LORD my God, according to thy righteousness; and let them not rejoice over me. (25) Let them not say in their hearts, Ah, so would we have it: let them not say, We have swallowed him up. (26) Let them be ashamed and brought to confusion together that rejoice at mine hurt: let them be clothed with shame and dishonour that magnify themselves against me. (27) Let them shout for joy, and be glad, that favour my righteous cause: yea, let them say continually, Let the LORD be magnified, which hath pleasure in the prosperity of his servant. (28) And my tongue shall speak of thy righteousness and of thy praise all the day long. (1) The transgression of the wicked saith within my heart, that there is no fear of God before his eyes."
+
+[palavras]
+lista = [
+    "1 | yaronu | NÓ ranan | verbo | may they shout for joy | sujeito: chafets_a",
+    "2 | veyismechu | NÓ samach | verbo | may they rejoice | sujeito: chafets_a",
+    "3 | chafetse | NÓ chafets_a | adj. | the [people] desirous",
+    "4 | tsidqi | NÓ tsedeq | subst. | my righteousness",
+    "4 | tsidqi | pronome 'my' = david",
+    "5 | veyomru | NÓ amar | verbo | may they say | sujeito: chafets_a; objeto: gadal",
+    "6 | tamid | NÓ tamid | subst. | continually",
+    "7 | yigdal | NÓ gadal | verbo | may he be great | sujeito: yhwh",
+    "8 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "9 | hechafets | NÓ chafets_a | adj. | desiring",
+    "10 | shelom | NÓ shalom | subst. | the welfare",
+    "11 | avdo | NÓ eved | subst. | his servant",
+    "11 | avdo | pronome 'his' = yhwh",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 יָרֹנּוּ", "2 וְיִשְׂמְחוּ", "3 חֲפֵצֵי", "4 צִדְקִי", "5 וְיֹאמְרוּ", "6 תָמִיד", "7 יִגְדַּל", "8 יְהוָה", "9 הֶחָפֵץ", "10 שְׁלוֹם", "11 עַבְדּוֹ"]
+morfologia = ["1 ranan Vqi3mp", "2 samach Vqi3mp", "3 chafets_a Aampc", "4 tsedeq Ncmsc sufixo", "5 amar Vqi3mp", "6 tamid Ncmsa", "7 gadal Vqi3ms", "8 yhwh Np", "9 chafets_a Aamsa", "10 shalom Ncmsc", "11 eved Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 35.27"
+palavra = 10
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "prosperity"
+glosa = "the welfare"

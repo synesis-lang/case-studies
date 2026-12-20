@@ -1,0 +1,46 @@
+# Recorte 1Sm 10.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_10_4"
+versos = "1Sm 10.4"
+passage = "1Sa 10:4"
+contexto = "1Sm 10.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 10.4"
+kjv = "And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands."
+he = "וְשָׁאֲלוּ לְךָ לְשָׁלוֹם וְנָתְנוּ לְךָ שְׁתֵּי־לֶחֶם וְלָקַחְתָּ מִיָּדָם׃"
+translit = "veshaalu lekha leshalom venatnu lekha shete lechem velaqachta miyadam"
+contexto_referencia = "1Sm 10.1-7"
+contexto_kjv = "(1) Then Samuel took a vial of oil, and poured it upon his head, and kissed him, and said, Is it not because the LORD hath anointed thee to be captain over his inheritance? (2) When thou art departed from me to day, then thou shalt find two men by Rachel's sepulchre in the border of Benjamin at Zelzah; and they will say unto thee, The asses which thou wentest to seek are found: and, lo, thy father hath left the care of the asses, and sorroweth for you, saying, What shall I do for my son? (3) Then shalt thou go on forward from thence, and thou shalt come to the plain of Tabor, and there shall meet thee three men going up to God to Beth-el, one carrying three kids, and another carrying three loaves of bread, and another carrying a bottle of wine: (4) And they will salute thee, and give thee two loaves of bread; which thou shalt receive of their hands. (5) After that thou shalt come to the hill of God, where is the garrison of the Philistines: and it shall come to pass, when thou art come thither to the city, that thou shalt meet a company of prophets coming down from the high place with a psaltery, and a tabret, and a pipe, and a harp, before them; and they shall prophesy: (6) And the Spirit of the LORD will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man. (7) And let it be, when these signs are come unto thee, that thou do as occasion serve thee; for God is with thee."
+
+[palavras]
+lista = [
+    "1 | veshaalu | NÓ shaal | verbo | they will ask | sujeito: ish",
+    "2 | lekha | pronome 'you' = shaul",
+    "3 | leshalom | NÓ shalom | subst. | welfare",
+    "4 | venatnu | NÓ natan_v | verbo | they will give | sujeito: ish; objeto: lechem",
+    "5 | lekha | pronome 'you' = shaul",
+    "7 | lechem | NÓ lechem | subst. | bread[s]",
+    "8 | velaqachta | NÓ laqach | verbo | you will take [them] | sujeito: shaul; objeto: lechem",
+    "9 | miyadam | NÓ yad | subst. | hand",
+    "9 | miyadam | pronome 'their' = ish",
+]
+referentes_fora_do_verso = ["ish", "shaul"]
+nomes_no_contexto = ["bet", "binyamin", "rachel_n", "shemuel", "tavor", "tseltsach", "yhwh"]
+
+[analise]
+formas = ["1 וְשָׁאֲלוּ", "2 לְךָ", "3 לְשָׁלוֹם", "4 וְנָתְנוּ", "5 לְךָ", "6 שְׁתֵּי־", "7 לֶחֶם", "8 וְלָקַחְתָּ", "9 מִיָּדָם"]
+morfologia = ["1 shaal Vqq3cp", "3 shalom Ncmsa", "4 natan_v Vqq3cp", "7 lechem Ncbsa", "8 laqach Vqq2ms", "9 yad Ncbsc sufixo"]
+
+[[ocorrencias]]
+verso = "1Sm 10.4"
+palavra = 3
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "salute"
+glosa = "welfare"

@@ -1,0 +1,22 @@
+SOURCE @pv_20_22
+END SOURCE
+
+ITEM @pv_20_22
+    verso: Pv 20.22
+    passage: Pro 20:22
+    palavra: 3
+    forma_he: אֲשַׁלְּמָה
+    translit: ashalemah
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: negada
+    alcance: aberto
+    situacao: sábio ensina a não se vingar e esperar por Deus
+    contexto: retribuicao; sabedoria
+    trecho_kjv: Say not thou, I will recompense evil
+    trecho_he: אֲשַׁלְּמָה־רָע
+    evidencia: ben_n é o sujeito do verbo ashalemah (shalam) em 1ª pessoa; ra é o objeto direto do verbo, o que será restituído. A negação al marca a proibição.
+    chain: shalam -> INCIDE_SOBRE -> ra
+    nota: A KJV traduz ashalemah como 'recompense' (verbo), enquanto o hebraico é o verbo pual שָׁלַם em 1ª pessoa singular ('pagarei/restaurarei'). O sujeito ben_n é implícito no hebraico (sufixo verbal) mas explícito na KJV ('thou').
+    estado: proposed
+END ITEM

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shalom no Antigo Testamento</title>
+<meta name="description" content="Em que contextos a Bíblia Hebraica diz shalom: as 481 ocorrências da raiz, com o hebraico, a transliteração e o texto que sustenta cada relação.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/NotoSerifHebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/cytoscape.min.js"></script>
+<script defer src="atlas.js"></script>
+<script defer src="estudos.js"></script>
+<script defer src="telas.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="pular" href="#principal">Ir para o conteúdo</a>
+<nav class="colecao" aria-label="Coleção de estudos de teologia com Synesis">
+  <a href="https://synesis-theology.srv1940185.hstgr.cloud/">Estudos de teologia</a>
+  <a href="https://synesis-nave.srv1940185.hstgr.cloud/">Nave’s Outline</a>
+  <a href="https://synesis-thompson.srv1940185.hstgr.cloud/">Chain Topics</a>
+  <a href="https://synesis-nt.srv1940185.hstgr.cloud/">Synesis NT</a>
+  <span aria-current="page">Shalom AT</span>
+  <a href="https://synesis-tsk.srv1940185.hstgr.cloud/">Treasury of Scripture Knowledge</a>
+</nav>
+
+<div class="casca">
+  <header class="trilho" id="trilho">
+    <div class="topo">
+      <a class="marca" href="#/contextos" aria-label="Shalom, início"><span lang="he" dir="rtl" style="color:#e8c786">שׁלם</span> Shalom</a>
+      <nav id="primaria" aria-label="Vistas principais"><a href="#/contextos" data-tela="contextos" data-icon="layers">Contextos</a><a href="#/mapa" data-tela="mapa" data-icon="map">Mapa semântico</a><a href="#/explorar" data-tela="explorar" data-icon="compass">Explorar</a><a href="#/comparar" data-tela="comparar" data-icon="grid">Comparar</a><a href="#/evidencias" data-tela="evidencias" data-icon="book">Evidências</a></nav>
+      <button id="guia" type="button" aria-label="Como ler o mapa"><span>Como ler</span></button>
+      <button class="menu-botao" id="menu-botao" type="button" aria-expanded="false" aria-controls="navegacao">Seções</button>
+    </div>
+    <nav id="navegacao" aria-label="Seções do painel"><div><a href="#/shalom" data-tela="shalom">O que é shalom</a><a href="#/aspectos" data-tela="aspectos">Aspectos</a><a href="#/panorama" data-tela="panorama">Panorama</a><a href="#/perguntas" data-tela="perguntas">Perguntas</a><a href="#/proposicoes" data-tela="proposicoes">Proposições</a><a href="#/estudos" data-tela="estudos">Estudos dirigidos</a><a href="#/matriz" data-tela="matriz">Matriz</a><a href="#/caminhos" data-tela="caminhos">Caminhos</a><a href="#/perfil" data-tela="perfil">Perfil</a><a href="#/lemas" data-tela="lemas">Lemas</a><a href="#/passagens" data-tela="passagens">Passagens</a><a href="#/metodo" data-tela="metodo">Método</a></div></nav>
+  </header>
+
+  <main id="principal" tabindex="-1">
+    <nav id="modos-explorar" aria-label="Modos de exploração" hidden>
+      <a href="#/explorar">Por lema</a><a href="#/explorar/rede">Rede livre</a>
+    </nav>
+    <section class="tela" id="tela-atlas" hidden></section>
+    <template id="modelo-atlas">
+      <link rel="stylesheet" href="atlas.css">
+      <div id="intro"></div>
+      <section id="workspace" aria-label="Estudo das relações">
+        <div id="visual"></div>
+        <aside id="evidence" aria-label="Evidência textual"></aside>
+      </section>
+      <dialog aria-labelledby="dialogTitle"><div id="dialogBody"></div></dialog>
+    </template>
+    <section class="tela" id="tela-contextos" hidden><div id="contextos"></div></section>
+    <section class="tela" id="tela-shalom" hidden><div class="ensaio" id="ensaio"></div></section>
+    <section class="tela" id="tela-aspectos" hidden><div class="texto-corrido" id="aspectos"></div></section>
+    <!-- PANORAMA -->
+    <section class="tela" id="tela-panorama" hidden>
+      <div class="abertura">
+        <div class="abertura-tese">
+          <h1>Panorama do corpus</h1>
+          <p class="lead">O estudo acompanha o substantivo <i>shalom</i>, o verbo <i>shalam</i>, o adjetivo <i>shalem</i>, a oferta <i>shelem</i> e as formas raras e aramaicas da mesma raiz.</p>
+          <p class="ressalva">O mapa representa uma leitura analítica. Consulte as <a href="#/metodo">decisões de método</a> que orientam a anotação.</p>
+          <div class="atalhos"><a class="botao" href="#/mapa">Abrir mapa semântico</a><a class="botao secundario" href="#/comparar/dupla">Comparar livros</a></div>
+        </div>
+        <dl class="medidas" id="medidas"></dl>
+      </div>
+      <div class="colunas">
+        <section class="bloco">
+          <h2>Ocorrências por lema e polaridade</h2>
+          <div id="graf-polaridade"></div>
+          <div class="legenda" id="legenda-polaridade"></div>
+          <details class="tabela-dados"><summary>Ver como tabela</summary><div id="tab-polaridade"></div></details>
+        </section>
+        <section class="bloco">
+          <h2>Como a King James traduz a raiz</h2>
+          <div id="traducoes"></div>
+          <p class="nota-bloco">Sem o hebraico, o leitor não ligaria “well”, “pay”, “perfect” e “peace offering” à mesma raiz. Contagem por ocorrência; aparecem as catorze traduções mais usadas de cada palavra.</p>
+        </section>
+      </div>
+      <section class="bloco">
+        <h2>Onde a raiz ocorre</h2>
+        <div id="graf-livros"></div>
+      </section>
+      <div id="pergunta-destaque"></div>
+    </section>
+
+    <!-- PERGUNTAS -->
+    <section class="tela" id="tela-perguntas" hidden>
+      <header class="tela-cab">
+        <h1>Perguntas ao texto</h1>
+        <p class="lead">Cada resposta é calculada a partir das relações anotadas e abre para os trechos que a sustentam.</p>
+      </header>
+      <div class="lista-detalhe">
+        <nav class="indice" aria-label="Perguntas"><ol id="lista-perguntas"></ol></nav>
+        <div id="detalhe-pergunta"></div>
+      </div>
+    </section>
+
+    <!-- PROPOSIÇÕES -->
+    <section class="tela" id="tela-proposicoes" hidden>
+      <header class="tela-cab">
+        <h1>Proposições de base</h1>
+        <p class="lead">Cada frase reúne uma mesma relação em diferentes passagens. Selecione uma proposição para conferir os trechos em que ela aparece.</p>
+      </header>
+      <div class="filtros" id="filtros-proposicoes"></div>
+      <div id="lista-proposicoes"></div>
+    </section>
+
+    <!-- ESTUDOS DIRIGIDOS -->
+    <section class="tela" id="tela-estudos" hidden>
+      <header class="tela-cab">
+        <h1>Estudos dirigidos</h1>
+        <p class="lead">Escolha uma pergunta, examine as relações de cada passagem e compare as evidências.</p>
+      </header>
+      <div class="lista-detalhe">
+        <nav class="indice" aria-label="Estudos dirigidos"><h2>Temas</h2><select id="tema-estudo" aria-label="Tema do estudo"></select><ol id="lista-configuracoes"></ol></nav>
+        <div id="detalhe-configuracao"></div>
+      </div>
+    </section>
+
+    <!-- MATRIZ -->
+    <section class="tela" id="tela-matriz" hidden>
+      <header class="tela-cab">
+        <h1>Matriz de relações</h1>
+        <p class="lead">Tipos de relação cruzados com os conjuntos de escritos, os livros ou as palavras da raiz. Cada célula abre as relações que conta.</p>
+      </header>
+      <div class="filtros" id="filtros-matriz"></div>
+      <div class="matriz-rolagem"><table class="matriz" id="matriz"></table></div>
+      <p class="nota-bloco" id="matriz-nota"></p>
+      <div id="matriz-detalhe" aria-live="polite"></div>
+    </section>
+
+    <!-- CAMINHOS -->
+    <section class="tela" id="tela-caminhos" hidden>
+      <header class="tela-cab">
+        <h1>Caminhos entre dois lemas</h1>
+        <p class="lead">Escolha dois lemas e veja os caminhos mais curtos que os ligam no mapa. Cada passo é uma relação anotada. Um caminho que atravessa passagens diferentes não está escrito em lugar nenhum: é uma ligação construída pela leitura, e o painel o marca assim.</p>
+      </header>
+      <form class="filtros" id="form-caminhos">
+        <label class="campo"><span>De</span><select id="caminho-de"></select></label>
+        <label class="campo"><span>Até</span><select id="caminho-ate"></select></label>
+        <button class="botao" type="submit">Procurar caminhos</button>
+      </form>
+      <div id="caminhos" aria-live="polite"></div>
+    </section>
+
+    <!-- EXPLORAR · REDE LIVRE -->
+    <section class="tela" id="tela-rede" hidden>
+      <header class="tela-cab">
+        <h1>Rede livre</h1>
+        <p class="lead">Arraste os lemas para reorganizar a rede. Selecione um termo para destacar seus vínculos ou toque duas vezes para abrir a ficha.</p>
+      </header>
+      <div class="filtros" id="filtros-mapa"></div>
+      <div class="mapa-area">
+        <div class="rede-quadro">
+          <div class="grafo grafo-grande" id="grafo-mapa" role="img" aria-label="Grafo das relações entre lemas"></div>
+          <div class="rede-zoom"><button class="chip" data-zoom="1.3" aria-label="Aproximar">+</button><button class="chip" data-zoom="0.77" aria-label="Afastar">−</button><button class="chip" data-zoom="0">Enquadrar</button></div>
+        </div>
+        <aside class="mapa-lado" id="mapa-lado" aria-live="polite"><p class="vazio">Selecione um nó.</p></aside>
+      </div>
+      <div class="legenda" id="legenda-mapa"></div>
+    </section>
+
+    <!-- PERFIL -->
+    <section class="tela" id="tela-perfil" hidden>
+      <header class="tela-cab">
+        <h1>Perfil da raiz</h1>
+        <p class="lead">O que o texto liga a estas palavras, por tipo de relação: quem dá, quem deseja, quem recebe, o que se paga, onde está, o que impede e o que produz.</p>
+      </header>
+      <div class="filtros" id="filtros-perfil"></div>
+      <div id="perfil"></div>
+    </section>
+
+    <!-- LEMAS -->
+    <section class="tela" id="tela-lemas" hidden>
+      <header class="tela-cab"><h1>Lemas do corpus</h1></header>
+      <div class="lista-detalhe">
+        <div class="indice">
+          <label class="campo busca"><span>Buscar lema</span>
+            <input type="search" id="busca-lemas" placeholder="transliteração, tradução ou hebraico"></label>
+          <ul id="lista-lemas"></ul>
+        </div>
+        <div id="detalhe-lema">
+          <div id="ficha-lema"></div>
+          <section id="grafo-lema" aria-label="Mapa semântico do lema"></section>
+          <div id="perfil-lema"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASSAGENS -->
+    <section class="tela" id="tela-passagens" hidden>
+      <header class="tela-cab"><h1>Versículos em inglês e hebraico</h1></header>
+      <nav class="seletor-passagem filtros" id="lista-passagens" aria-label="Passagens"></nav>
+      <div id="detalhe-passagem"></div>
+    </section>
+
+    <!-- MÉTODO -->
+    <section class="tela" id="tela-metodo" hidden>
+      <div class="texto-corrido" id="metodo"></div>
+    </section>
+
+    <footer class="rodape">
+      <div><p id="estado"></p>
+      <p id="rodape-fontes"></p>
+      <p id="rodape-versao"></p></div>
+    <a class="selo-synesis" href="https://synesis-lang.org" target="_blank" rel="noopener" aria-label="Made with Synesis (abre synesis-lang.org)">
+      <svg class="selo-marca" viewBox="323 236 377 377" aria-hidden="true"><path fill="#0b0b0b" d="M323 236H498V311H398V538H498V612H323Z"/><path fill="#0b0b0b" d="M525 236H700V612H525V538H625V311H525Z"/><rect x="458" y="371" width="108" height="108" fill="#f6f5f1"/></svg>
+      <span class="selo-texto"><span class="selo-de">Made with</span><span class="selo-nome">SYNESIS</span></span>
+    </a>
+
+    </footer>
+  </main>
+</div>
+
+<div class="dica-flutuante" id="dica" role="tooltip" hidden></div>
+<noscript><p class="aviso">Este painel precisa de JavaScript.</p></noscript>
+</body>
+</html>

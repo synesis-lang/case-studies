@@ -1,0 +1,65 @@
+SOURCE @nm_7_23
+END SOURCE
+
+ITEM @nm_7_23
+    verso: Nm 7.23
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois e animais como sacrifício do príncipe de Zaur
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nethaneel the son of Zuar.
+    evidencia: O texto lista os animais (baqar, ayil, atud, keves) que constituem o conteúdo dos shelem (sacrifícios pacíficos); os animais são o objeto oferecido pelo sacrifício.
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    nota: A KJV traduz shelem apenas como 'offerings' (em 'peace offerings'), sem correspondente direto para a raiz.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתּוּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה
+    passage: Num 7:23
+    contexto: Nm 7.20-26
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_23
+    verso: Nm 7.23
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois e animais como sacrifício do príncipe de Zaur
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nethaneel the son of Zuar.
+    evidencia: A preposição 'for' em 'for a sacrifice of peace offerings' liga shelem a zevach (sacrifício), indicando a categoria do sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem apenas como 'offerings' (em 'peace offerings'), sem correspondente direto para a raiz.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:23
+    contexto: Nm 7.20-26
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_23
+    verso: Nm 7.23
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois e animais como sacrifício do príncipe de Zaur
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nethaneel the son of Zuar.
+    evidencia: A frase 'this was the offering of Nethaneel' (zeh qarban netanel) identifica netanel como aquele que ofereceu os shelem; o sujeito da oferta é netanel.
+    chain: netanel -> EXERCE -> shelem
+    nota: A KJV traduz shelem apenas como 'offerings' (em 'peace offerings'), sem correspondente direto para a raiz.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים... זֶה קָרְבַּן נְתַנְאֵל
+    passage: Num 7:23
+    contexto: Nm 7.20-26
+    estado: proposed
+END ITEM

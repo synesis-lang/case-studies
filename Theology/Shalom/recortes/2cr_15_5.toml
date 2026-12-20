@@ -1,0 +1,46 @@
+# Recorte 2Cr 15.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_15_5"
+versos = "2Cr 15.5"
+passage = "2Ch 15:5"
+contexto = "2Cr 15.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 15.5"
+kjv = "And in those times there was no peace to him that went out, nor to him that came in, but great vexations were upon all the inhabitants of the countries."
+he = "וּבָעִתִּים הָהֵם אֵין שָׁלוֹם לַיּוֹצֵא וְלַבָּא כִּי מְהוּמֹת רַבּוֹת עַל כָּל־יוֹשְׁבֵי הָאֲרָצוֹת׃"
+translit = "uvaitim hahem en shalom layotse velaba ki mehumot rabot al kal yoshve haaratsot"
+contexto_referencia = "2Cr 15.2-8"
+contexto_kjv = "(2) And he went out to meet Asa, and said unto him, Hear ye me, Asa, and all Judah and Benjamin; The LORD is with you, while ye be with him; and if ye seek him, he will be found of you; but if ye forsake him, he will forsake you. (3) Now for a long season Israel hath been without the true God, and without a teaching priest, and without law. (4) But when they in their trouble did turn unto the LORD God of Israel, and sought him, he was found of them. (5) And in those times there was no peace to him that went out, nor to him that came in, but great vexations were upon all the inhabitants of the countries. (6) And nation was destroyed of nation, and city of city: for God did vex them with all adversity. (7) Be ye strong therefore, and let not your hands be weak: for your work shall be rewarded. (8) And when Asa heard these words, and the prophecy of Oded the prophet, he took courage, and put away the abominable idols out of all the land of Judah and Benjamin, and out of the cities which he had taken from mount Ephraim, and renewed the altar of the LORD, that was before the porch of the LORD."
+
+[palavras]
+lista = [
+    "1 | uvaitim | NÓ et_n | subst. | times",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "5 | layotse | NÓ yatsa | verbo | who] went out",
+    "6 | velaba | NÓ bo | verbo | who] came in",
+    "8 | mehumot | NÓ mehumah | subst. | disturbances",
+    "9 | rabot | NÓ rav_a | adj. | great",
+    "11 | kal | NÓ kol | subst. | all",
+    "12 | yoshve | NÓ yashav | verbo | the inhabitants",
+    "13 | haaratsot | NÓ erets | subst. | the lands",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asa", "binyamin", "efrayim", "oded", "yehudah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וּבָעִתִּים", "2 הָהֵם", "3 אֵין", "4 שָׁלוֹם", "5 לַיּוֹצֵא", "6 וְלַבָּא", "7 כִּי", "8 מְהוּמֹת", "9 רַבּוֹת", "10 עַל", "11 כָּל־", "12 יוֹשְׁבֵי", "13 הָאֲרָצוֹת"]
+morfologia = ["1 et_n Ncbpa", "4 shalom Ncmsa", "5 yatsa Vqrmsa", "6 bo Vqrmsa", "8 mehumah Ncfpa", "9 rav_a Aafpa", "11 kol Ncmsc", "12 yashav Vqrmpc", "13 erets Ncbpa"]
+
+[[ocorrencias]]
+verso = "2Cr 15.5"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

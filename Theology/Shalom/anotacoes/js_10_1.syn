@@ -1,0 +1,63 @@
+SOURCE @js_10_1
+END SOURCE
+
+ITEM @js_10_1
+    verso: Js 10.1
+    passage: Jos 10:1
+    palavra: 22
+    forma_he: הִשְׁלִימוּ
+    translit: hishlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei de Jerusalém teme o acordo de Gibeão com Israel
+    contexto: acordo
+    trecho_kjv: and how the inhabitants of Gibeon had made peace with Israel, and were among them
+    trecho_he: הִשְׁלִימוּ יֹשְׁבֵי
+    evidencia: the inhabitants (yoshve) of Gibeon (givon) são o sujeito do verbo hishlimu (shalam); yisrael é o objeto direto da preposição com quem se firmou o acordo; beqirbam (qerev) descreve a consequência: estarem entre Israel.
+    chain: yashav -> EXERCE -> shalam
+    nota: O verbo hishlimu (shalam) está no hifil; a KJV traduz "made peace", indicando a ação de firmar acordo.
+    estado: proposed
+END ITEM
+
+ITEM @js_10_1
+    verso: Js 10.1
+    passage: Jos 10:1
+    palavra: 22
+    forma_he: הִשְׁלִימוּ
+    translit: hishlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei de Jerusalém teme o acordo de Gibeão com Israel
+    contexto: acordo
+    trecho_kjv: and how the inhabitants of Gibeon had made peace with Israel, and were among them
+    trecho_he: הִשְׁלִימוּ יֹשְׁבֵי גִבְעוֹן אֶת־יִשְׂרָאֵל
+    evidencia: the inhabitants (yoshve) of Gibeon (givon) são o sujeito do verbo hishlimu (shalam); yisrael é o objeto direto da preposição com quem se firmou o acordo; beqirbam (qerev) descreve a consequência: estarem entre Israel.
+    chain: shalam -> DIRIGE_SE_A -> yisrael
+    nota: O verbo hishlimu (shalam) está no hifil; a KJV traduz "made peace", indicando a ação de firmar acordo.
+    estado: proposed
+END ITEM
+
+ITEM @js_10_1
+    verso: Js 10.1
+    passage: Jos 10:1
+    palavra: 22
+    forma_he: הִשְׁלִימוּ
+    translit: hishlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei de Jerusalém teme o acordo de Gibeão com Israel
+    contexto: acordo
+    trecho_kjv: and how the inhabitants of Gibeon had made peace with Israel, and were among them
+    trecho_he: הִשְׁלִימוּ יֹשְׁבֵי גִבְעוֹן אֶת־יִשְׂרָאֵל וַיִּהְיוּ בְּקִרְבָּם
+    evidencia: the inhabitants (yoshve) of Gibeon (givon) são o sujeito do verbo hishlimu (shalam); yisrael é o objeto direto da preposição com quem se firmou o acordo; beqirbam (qerev) descreve a consequência: estarem entre Israel.
+    chain: shalam -> RESULTA_EM -> qerev
+    nota: O verbo hishlimu (shalam) está no hifil; a KJV traduz "made peace", indicando a ação de firmar acordo.
+    estado: to_confirm
+    revisao: Revisão automática: "e foram meio deles" segue o relato da paz como sequência, não como resultado declarado
+END ITEM

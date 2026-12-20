@@ -1,0 +1,102 @@
+SOURCE @lv_3_1
+END SOURCE
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    passage: Lev 3:1
+    palavra: 3
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: lei da oferta de gado, macho ou fêmea sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: And if his oblation be a sacrifice of peace offering, if he offer it of the herd
+    trecho_he: זֶבַח שְׁלָמִים
+    evidencia: "zevach shelamim" é um genitivo: a paz determina que tipo de sacrifício é, não uma coordenação de termos.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A zevach
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    passage: Lev 3:1
+    palavra: 3
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: lei da oferta de gado, macho ou fêmea sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: And if his oblation be a sacrifice of peace offering
+    trecho_he: שְׁלָמִים
+    evidencia: [implícito] "his oblation" — o homem é o possuidor/ofertante da oferta, não o destinatário dela.
+    chain: nefesh -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem DIRIGE_SE_A nefesh
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    passage: Lev 3:1
+    palavra: 3
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: lei da oferta de gado, macho ou fêmea sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: And if his oblation be a sacrifice of peace offering, if he offer it of the herd
+    trecho_he: שְׁלָמִים קָרְבָּנוֹ אִם מִן־הַבָּקָר
+    evidencia: "im min habaqar" traz o rebanho como origem material com a preposição min; além disso INCIDE_SOBRE exige um verbo em A, e shelem é substantivo.
+    chain: shelem -> PROCEDE_DE -> baqar
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE baqar
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    passage: Lev 3:1
+    palavra: 3
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: lei da oferta de gado, macho ou fêmea sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: he shall offer it without blemish before the LORD
+    trecho_he: שְׁלָמִים [...] יְהוָה
+    evidencia: it é o pronome que se refere a shelem (shelem); o dono (nefesh, sujeito implícito) apresenta (qarav) a oferta sem defeito (tamim) diante de yhwh.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O verbo qarav (yaqrivenu) no versículo 15 retoma a oferta identificada como shelem no versículo 3; a direção é ao SENHOR (lifne yhwh).
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    passage: Lev 3:1
+    palavra: 3
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: lei da oferta de gado, macho ou fêmea sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: And if his oblation be a sacrifice of peace offering, if he offer it of the herd
+    trecho_he: שְׁלָמִים [...] תָּמִים
+    evidencia: "tamim yaqrivenu" — sem defeito é o que se diz da oferta apresentada.
+    chain: tamim -> QUALIFICA -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

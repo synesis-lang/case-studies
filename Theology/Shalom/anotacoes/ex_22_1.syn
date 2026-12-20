@@ -1,0 +1,62 @@
+SOURCE @ex_22_1
+END SOURCE
+
+ITEM @ex_22_1
+    verso: Ex 22.1
+    passage: Exo 22:1
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão de gado repõe cinco bois por um, quatro ovelhas por uma
+    contexto: restituicao
+    trecho_kjv: he shall restore five oxen for an ox
+    trecho_he: אִישׁ [...] יְשַׁלֵּם
+    evidencia: ish é o sujeito do verbo yeshalem (shalam), que repõe (yeshalem) o baqar (vaqar) como objeto direto; a lei ordena a reposição de cinco bois por um bo (baqar).
+    chain: ish -> EXERCE -> shalam
+    nota: O verbo yeshalem (shalam) aqui significa 'repor/restituir' o valor do animal subtraído, não desejar bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_1
+    verso: Ex 22.1
+    passage: Exo 22:1
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão de gado repõe cinco bois por um, quatro ovelhas por uma
+    contexto: restituicao
+    trecho_kjv: he shall restore five oxen for an ox
+    trecho_he: בָקָר יְשַׁלֵּם
+    evidencia: ish é o sujeito do verbo yeshalem (shalam), que repõe (yeshalem) o baqar (vaqar) como objeto direto; a lei ordena a reposição de cinco bois por um bo (baqar).
+    chain: shalam -> INCIDE_SOBRE -> baqar
+    nota: O verbo yeshalem (shalam) aqui significa 'repor/restituir' o valor do animal subtraído, não desejar bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_1
+    verso: Ex 22.1
+    passage: Exo 22:1
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão de gado repõe cinco bois por um, quatro ovelhas por uma
+    contexto: restituicao
+    trecho_kjv: If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep.
+    trecho_he: יְשַׁלֵּם תַּחַת הַשּׁוֹר וְאַרְבַּע־צֹאן
+    evidencia: "e quatro ovelhas por uma ovelha" — também se paga/restitui
+    chain: shalam -> INCIDE_SOBRE -> tson
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

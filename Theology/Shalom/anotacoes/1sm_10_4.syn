@@ -1,0 +1,43 @@
+SOURCE @1sm_10_4
+END SOURCE
+
+ITEM @1sm_10_4
+    verso: 1Sm 10.4
+    passage: 1Sa 10:4
+    palavra: 3
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: salute
+    polaridade: afirmada
+    alcance: aberto
+    situacao: três homens a caminho do santuário cumprimentarão Saul e lhe darão pão
+    contexto: saudacao
+    trecho_kjv: And they will salute thee
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] the (sujeito implícito, 'they' = os três homens de 10.3, [implícito] ish) é o sujeito do verbo ask (shaal, v.1), que usa leshalom como acusativo de modo: os homens perguntam pelo bem-estar de Saul (shaul).
+    chain: ish -> DESEJA -> shalom
+    nota: O hebraico usa shaal (perguntar) com leshalom, construção idiomática de saudação; a KJV traduz 'salute'.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_10_4
+    verso: 1Sm 10.4
+    passage: 1Sa 10:4
+    palavra: 3
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: salute
+    polaridade: afirmada
+    alcance: aberto
+    situacao: três homens a caminho do santuário cumprimentarão Saul e lhe darão pão
+    contexto: saudacao
+    trecho_kjv: And they will salute thee
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] the (sujeito implícito, 'they' = os três homens de 10.3, [implícito] ish) é o sujeito do verbo ask (shaal, v.1), que usa leshalom como acusativo de modo: os homens perguntam pelo bem-estar de Saul (shaul).
+    chain: shalom -> DIRIGE_SE_A -> shaul
+    nota: O hebraico usa shaal (perguntar) com leshalom, construção idiomática de saudação; a KJV traduz 'salute'.
+    estado: to_confirm
+    revisao: Revisão automática: O bem buscado é 'leshalom' dirigido a 'lekha', mas quem dirige a saudação é 'ish'; só cabe como destinatário do bem se 'shalom' for tomado como a saudação em si.
+END ITEM

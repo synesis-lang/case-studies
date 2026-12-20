@@ -1,0 +1,53 @@
+# Recorte Jz 4.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_4_17"
+versos = "Jz 4.17"
+passage = "Jdg 4:17"
+contexto = "Jz 4.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 4.17"
+kjv = "Howbeit Sisera fled away on his feet to the tent of Jael the wife of Heber the Kenite: for there was peace between Jabin the king of Hazor and the house of Heber the Kenite."
+he = "וְסִיסְרָא נָס בְּרַגְלָיו אֶל־אֹהֶל יָעֵל אֵשֶּׁת חֶבֶר הַקֵּינִי כִּי שָׁלוֹם בֵּין יָבִין מֶלֶךְ־חָצוֹר וּבֵין בֵּית חֶבֶר הַקֵּינִי׃"
+translit = "vesisra nas beraglayv el ohel yael eshet chever haqeni ki shalom ben yavin melekh chatsor uven bet chever haqeni"
+contexto_referencia = "Jz 4.14-20"
+contexto_kjv = "(14) And Deborah said unto Barak, Up; for this is the day in which the LORD hath delivered Sisera into thine hand: is not the LORD gone out before thee? So Barak went down from mount Tabor, and ten thousand men after him. (15) And the LORD discomfited Sisera, and all his chariots, and all his host, with the edge of the sword before Barak; so that Sisera lighted down off his chariot, and fled away on his feet. (16) But Barak pursued after the chariots, and after the host, unto Harosheth of the Gentiles: and all the host of Sisera fell upon the edge of the sword; and there was not a man left. (17) Howbeit Sisera fled away on his feet to the tent of Jael the wife of Heber the Kenite: for there was peace between Jabin the king of Hazor and the house of Heber the Kenite. (18) And Jael went out to meet Sisera, and said unto him, Turn in, my lord, turn in to me; fear not. And when he had turned in unto her into the tent, she covered him with a mantle. (19) And he said unto her, Give me, I pray thee, a little water to drink; for I am thirsty. And she opened a bottle of milk, and gave him drink, and covered him. (20) Again he said unto her, Stand in the door of the tent, and it shall be, when any man doth come and enquire of thee, and say, Is there any man here? that thou shalt say, No."
+
+[palavras]
+lista = [
+    "1 | vesisra | NÓ sisra | subst. | Sisera",
+    "2 | nas | NÓ nus | verbo | he fled | sujeito: sisra",
+    "3 | beraglayv | NÓ regel | subst. | feet",
+    "3 | beraglayv | pronome 'his' = sisra",
+    "5 | ohel | NÓ ohel | subst. | the tent",
+    "6 | yael | NÓ yael | subst. | of Jael",
+    "7 | eshet | NÓ ishah | subst. | the wife",
+    "8 | chever | NÓ chever_n | subst. | of Heber",
+    "9 | haqeni | NÓ qeni | subst. | Kenite",
+    "11 | shalom | NÓ shalom | subst. | peace",
+    "13 | yavin | NÓ yavin | subst. | Jabin",
+    "14 | melekh | NÓ melekh | subst. | the king",
+    "15 | chatsor | NÓ chatsor | subst. | of Hazor",
+    "17 | bet | NÓ bayit | subst. | the house",
+    "18 | chever | NÓ chever_n | subst. | of Heber",
+    "19 | haqeni | NÓ qeni | subst. | Kenite",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["baraq_n", "charoshet", "devorah", "tavor", "yhwh"]
+
+[analise]
+formas = ["1 וְסִיסְרָא", "2 נָס", "3 בְּרַגְלָיו", "4 אֶל־", "5 אֹהֶל", "6 יָעֵל", "7 אֵשֶּׁת", "8 חֶבֶר", "9 הַקֵּינִי", "10 כִּי", "11 שָׁלוֹם", "12 בֵּין", "13 יָבִין", "14 מֶלֶךְ־", "15 חָצוֹר", "16 וּבֵין", "17 בֵּית", "18 חֶבֶר", "19 הַקֵּינִי"]
+morfologia = ["1 sisra Np", "2 nus Vqp3ms", "3 regel Ncfdc sufixo", "5 ohel Ncmsc", "6 yael Np", "7 ishah Ncfsc", "8 chever_n Np", "9 qeni Ngmsa", "11 shalom Ncmsa", "13 yavin Np", "14 melekh Ncmsc", "15 chatsor Np", "17 bayit Ncmsc", "18 chever_n Np", "19 qeni Ngmsa"]
+
+[[ocorrencias]]
+verso = "Jz 4.17"
+palavra = 11
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

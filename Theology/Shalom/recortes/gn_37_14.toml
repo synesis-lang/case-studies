@@ -1,0 +1,66 @@
+# Recorte Gn 37.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_37_14"
+versos = "Gn 37.14"
+passage = "Gen 37:14"
+contexto = "Gn 37.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 37.14"
+kjv = "And he said to him, Go, I pray thee, see whether it be well with thy brethren, and well with the flocks; and bring me word again. So he sent him out of the vale of Hebron, and he came to Shechem."
+he = "וַיֹּאמֶר לוֹ לֶךְ־נָא רְאֵה אֶת־שְׁלוֹם אַחֶיךָ וְאֶת־שְׁלוֹם הַצֹּאן וַהֲשִׁבֵנִי דָּבָר וַיִּשְׁלָחֵהוּ מֵעֵמֶק חֶבְרוֹן וַיָּבֹא שְׁכֶמָה׃"
+translit = "vayomer lo lekh na reeh et shelom achekha veet shelom hatson vahashiveni davar vayishlachehu meemeq chevron vayavo shekhemah"
+contexto_referencia = "Gn 37.11-17"
+contexto_kjv = "(11) And his brethren envied him; but his father observed the saying. (12) And his brethren went to feed their father's flock in Shechem. (13) And Israel said unto Joseph, Do not thy brethren feed the flock in Shechem? come, and I will send thee unto them. And he said to him, Here am I. (14) And he said to him, Go, I pray thee, see whether it be well with thy brethren, and well with the flocks; and bring me word again. So he sent him out of the vale of Hebron, and he came to Shechem. (15) And a certain man found him, and, behold, he was wandering in the field: and the man asked him, saying, What seekest thou? (16) And he said, I seek my brethren: tell me, I pray thee, where they feed their flocks. (17) And the man said, They are departed hence; for I heard them say, Let us go to Dothan. And Joseph went after his brethren, and found them in Dothan."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: yisrael",
+    "2 | lo | pronome 'him' = yosef",
+    "3 | lekh | NÓ halakh_v | verbo | go | sujeito: yosef",
+    "5 | reeh | NÓ raah_v | verbo | see | sujeito: yosef; objeto: shalom",
+    "7 | shelom | NÓ shalom | subst. | the welfare",
+    "8 | achekha | NÓ ach | subst. | your brothers",
+    "8 | achekha | pronome 'your' = yosef",
+    "10 | shelom | NÓ shalom | subst. | the welfare",
+    "11 | hatson | NÓ tson | subst. | the flock",
+    "12 | vahashiveni | NÓ shuv | verbo | bring | sujeito: yosef; objeto: davar",
+    "12 | vahashiveni | pronome 'to me' = yisrael",
+    "13 | davar | NÓ davar | subst. | word",
+    "14 | vayishlachehu | NÓ shalach | verbo | he | sujeito: yisrael",
+    "14 | vayishlachehu | pronome 'sent him' = yosef",
+    "15 | meemeq | NÓ emeq_n | subst. | the valley",
+    "16 | chevron | NÓ chevron | subst. | of Hebron",
+    "17 | vayavo | NÓ bo | verbo | he came | sujeito: yosef",
+    "18 | shekhemah | NÓ shekhem_n | subst. | to",
+]
+referentes_fora_do_verso = ["yisrael", "yosef"]
+nomes_no_contexto = ["dotan"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 לוֹ", "3 לֶךְ־", "4 נָא", "5 רְאֵה", "6 אֶת־", "7 שְׁלוֹם", "8 אַחֶיךָ", "9 וְאֶת־", "10 שְׁלוֹם", "11 הַצֹּאן", "12 וַהֲשִׁבֵנִי", "13 דָּבָר", "14 וַיִּשְׁלָחֵהוּ", "15 מֵעֵמֶק", "16 חֶבְרוֹן", "17 וַיָּבֹא", "18 שְׁכֶמָה"]
+morfologia = ["1 amar Vqw3ms", "3 halakh_v Vqv2ms", "5 raah_v Vqv2ms", "7 shalom Ncmsc", "8 ach Ncmpc sufixo", "10 shalom Ncmsc", "11 tson Ncbsa", "12 shuv Vhv2ms sufixo", "13 davar Ncmsa", "14 shalach Vqw3ms sufixo", "15 emeq_n Ncmsc", "16 chevron Np", "17 bo Vqw3ms", "18 shekhem_n Np sufixo"]
+
+[[ocorrencias]]
+verso = "Gn 37.14"
+palavra = 7
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "well"
+glosa = "the welfare"
+
+[[ocorrencias]]
+verso = "Gn 37.14"
+palavra = 10
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "well"
+glosa = "the welfare"

@@ -1,0 +1,55 @@
+# Recorte Lv 6.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_6_5"
+versos = "Lv 6.5"
+passage = "Lev 6:5"
+contexto = "Lv 6.2-8"
+verso_hebraico = "5.24"
+observacao = ""
+
+[texto]
+referencia = "Lv 6.5"
+kjv = "Or all that about which he hath sworn falsely; he shall even restore it in the principal, and shall add the fifth part more thereto, and give it unto him to whom it appertaineth, in the day of his trespass offering."
+he = "אוֹ מִכֹּל אֲשֶׁר־יִשָּׁבַע עָלָיו לַשֶּׁקֶר וְשִׁלַּם אֹתוֹ בְּרֹאשׁוֹ וַחֲמִשִׁתָיו יֹסֵף עָלָיו לַאֲשֶׁר הוּא לוֹ יִתְּנֶנּוּ בְּיוֹם אַשְׁמָתוֹ׃"
+translit = "o mikol asher yishava alayv lasheqer veshilam oto berosho vachamishitayv yosef alayv laasher hu lo yitnenu beom ashmato"
+contexto_referencia = "Lv 6.2-8"
+contexto_kjv = "(2) If a soul sin, and commit a trespass against the LORD, and lie unto his neighbour in that which was delivered him to keep, or in fellowship, or in a thing taken away by violence, or hath deceived his neighbour; (3) Or have found that which was lost, and lieth concerning it, and sweareth falsely; in any of all these that a man doeth, sinning therein: (4) Then it shall be, because he hath sinned, and is guilty, that he shall restore that which he took violently away, or the thing which he hath deceitfully gotten, or that which was delivered him to keep, or the lost thing which he found, (5) Or all that about which he hath sworn falsely; he shall even restore it in the principal, and shall add the fifth part more thereto, and give it unto him to whom it appertaineth, in the day of his trespass offering. (6) And he shall bring his trespass offering unto the LORD, a ram without blemish out of the flock, with thy estimation, for a trespass offering, unto the priest: (7) And the priest shall make an atonement for him before the LORD: and it shall be forgiven him for any thing of all that he hath done in trespassing therein. (8) And the LORD spake unto Moses, saying,"
+
+[palavras]
+lista = [
+    "2 | mikol | NÓ kol | subst. | of all",
+    "4 | yishava | NÓ shava | verbo | he will swear an oath | sujeito: nefesh",
+    "5 | alayv | pronome 'it' = kol",
+    "6 | lasheqer | NÓ sheqer | subst. | falsehood",
+    "7 | veshilam | NÓ shalam | verbo | he will repay | sujeito: nefesh",
+    "8 | oto | pronome 'it' = kol",
+    "9 | berosho | NÓ rosh | subst. | head",
+    "9 | berosho | pronome 'its' = kol",
+    "10 | vachamishitayv | pronome 'fifth(s)' = kol",
+    "11 | yosef | NÓ yasaf | verbo | let him add | sujeito: nefesh",
+    "12 | alayv | pronome 'it' = kol",
+    "14 | hu | pronome 'it' = kol",
+    "15 | lo | pronome 'him' = nefesh",
+    "16 | yitnenu | NÓ natan_v | verbo | he | sujeito: nefesh",
+    "16 | yitnenu | pronome 'will give it' = kol",
+    "17 | beom | NÓ yom | subst. | the day",
+    "18 | ashmato | NÓ ashmah | subst. | his guilt",
+    "18 | ashmato | pronome 'his' = nefesh",
+]
+referentes_fora_do_verso = ["nefesh"]
+nomes_no_contexto = ["mosheh", "yhwh"]
+
+[analise]
+formas = ["1 אוֹ", "2 מִכֹּל", "3 אֲשֶׁר־", "4 יִשָּׁבַע", "5 עָלָיו", "6 לַשֶּׁקֶר", "7 וְשִׁלַּם", "8 אֹתוֹ", "9 בְּרֹאשׁוֹ", "10 וַחֲמִשִׁתָיו", "11 יֹסֵף", "12 עָלָיו", "13 לַאֲשֶׁר", "14 הוּא", "15 לוֹ", "16 יִתְּנֶנּוּ", "17 בְּיוֹם", "18 אַשְׁמָתוֹ"]
+morfologia = ["2 kol Ncmsa", "4 shava VNi3ms", "6 sheqer Ncmsa", "7 shalam Vpq3ms", "9 rosh Ncmsc sufixo", "11 yasaf Vhj3ms", "16 natan_v Vqi3ms sufixo", "17 yom Ncmsc", "18 ashmah Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 6.5"
+palavra = 7
+forma_he = "וְשִׁלַּם"
+translit = "veshilam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq3ms"
+termo_kjv = "restore"
+glosa = "he will repay"

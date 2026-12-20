@@ -1,0 +1,60 @@
+# Recorte 1Cr 22.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_22_9"
+versos = "1Cr 22.9"
+passage = "1Ch 22:9"
+contexto = "1Cr 22.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 22.9"
+kjv = "Behold, a son shall be born to thee, who shall be a man of rest; and I will give him rest from all his enemies round about: for his name shall be Solomon, and I will give peace and quietness unto Israel in his days."
+he = "הִנֵּה־בֵן נוֹלָד לָךְ הוּא יִהְיֶה אִישׁ מְנוּחָה וַהֲנִחוֹתִי לוֹ מִכָּל־אוֹיְבָיו מִסָּבִיב כִּי שְׁלֹמֹה יִהְיֶה שְׁמוֹ וְשָׁלוֹם וָשֶׁקֶט אֶתֵּן עַל־יִשְׂרָאֵל בְּיָמָיו׃"
+translit = "hineh ven nolad lakh hu yihyeh ish menuchah vahanichoti lo mikal oyvayv misaviv ki shelomoh yihyeh shemo veshalom vasheqet eten al yisrael beyamayv"
+contexto_referencia = "1Cr 22.6-12"
+contexto_kjv = "(6) Then he called for Solomon his son, and charged him to build an house for the LORD God of Israel. (7) And David said to Solomon, My son, as for me, it was in my mind to build an house unto the name of the LORD my God: (8) But the word of the LORD came to me, saying, Thou hast shed blood abundantly, and hast made great wars: thou shalt not build an house unto my name, because thou hast shed much blood upon the earth in my sight. (9) Behold, a son shall be born to thee, who shall be a man of rest; and I will give him rest from all his enemies round about: for his name shall be Solomon, and I will give peace and quietness unto Israel in his days. (10) He shall build an house for my name; and he shall be my son, and I will be his father; and I will establish the throne of his kingdom over Israel for ever. (11) Now, my son, the LORD be with thee; and prosper thou, and build the house of the LORD thy God, as he hath said of thee. (12) Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God."
+
+[palavras]
+lista = [
+    "2 | ven | NÓ ben_n | subst. | a son",
+    "3 | nolad | NÓ yalad | verbo | [is] about to be born | objeto: ben_n",
+    "4 | lakh | pronome 'you' = david",
+    "5 | hu | pronome 'he' = ben_n",
+    "6 | yihyeh | NÓ hayah | verbo | he will be",
+    "7 | ish | NÓ ish | subst. | a man",
+    "8 | menuchah | NÓ menuchah | subst. | of rest",
+    "9 | vahanichoti | NÓ nuach | verbo | I will give rest | sujeito: yhwh",
+    "10 | lo | pronome 'him' = ben_n",
+    "11 | mikal | NÓ kol | subst. | all",
+    "12 | oyvayv | NÓ ayav | verbo | enemies",
+    "12 | oyvayv | pronome 'his' = ben_n",
+    "13 | misaviv | NÓ saviv | subst. | round about",
+    "15 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "16 | yihyeh | NÓ hayah | verbo | it will be | sujeito: shem",
+    "17 | shemo | NÓ shem | subst. | name",
+    "17 | shemo | pronome 'his' = ben_n",
+    "18 | veshalom | NÓ shalom | subst. | peace",
+    "19 | vasheqet | NÓ sheqet | subst. | quietness",
+    "20 | eten | NÓ natan_v | verbo | I will give | sujeito: yhwh; objeto: shalom, sheqet",
+    "22 | yisrael | NÓ yisrael | subst. | Israel",
+    "23 | beyamayv | NÓ yom | subst. | days",
+    "23 | beyamayv | pronome 'his' = ben_n",
+]
+referentes_fora_do_verso = ["david", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 הִנֵּה־", "2 בֵן", "3 נוֹלָד", "4 לָךְ", "5 הוּא", "6 יִהְיֶה", "7 אִישׁ", "8 מְנוּחָה", "9 וַהֲנִחוֹתִי", "10 לוֹ", "11 מִכָּל־", "12 אוֹיְבָיו", "13 מִסָּבִיב", "14 כִּי", "15 שְׁלֹמֹה", "16 יִהְיֶה", "17 שְׁמוֹ", "18 וְשָׁלוֹם", "19 וָשֶׁקֶט", "20 אֶתֵּן", "21 עַל־", "22 יִשְׂרָאֵל", "23 בְּיָמָיו"]
+morfologia = ["2 ben_n Ncmsa", "3 yalad VNrmsa", "6 hayah Vqi3ms", "7 ish Ncmsc", "8 menuchah Ncbsa", "9 nuach Vhq1cs", "11 kol Ncmsc", "12 ayav Vqrmpc sufixo", "13 saviv Ncbsa", "15 shelomoh Np", "16 hayah Vqi3ms", "17 shem Ncmsc sufixo", "18 shalom Ncmsa", "19 sheqet Ncmsa", "20 natan_v Vqi1cs", "22 yisrael Np", "23 yom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "1Cr 22.9"
+palavra = 18
+forma_he = "וְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

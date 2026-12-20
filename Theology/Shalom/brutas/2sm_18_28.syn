@@ -1,0 +1,23 @@
+SOURCE @2sm_18_28
+END SOURCE
+
+ITEM @2sm_18_28
+    verso: 2Sm 18.28
+    palavra: 6
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Ahimaaz anuncia ao rei que tudo está bem
+    trecho_kjv: And Ahimaaz called, and said unto the king, All is well
+    evidencia: achimaats (achimaats) é o sujeito que fala shalom (shalom) ao rei (hamelekh); a fórmula é uma declaração afirmativa de que tudo está bem.
+    chain: achimaats -> ANUNCIA -> shalom
+    chain: achimaats -> DIRIGE_SE_A -> hamelekh
+    nota: A KJV traduz shalom como 'well' na expressão 'All is well'; o hebraico é o substantivo isolado shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיִּקְרָא אֲחִימַעַץ וַיֹּאמֶר אֶל־הַמֶּלֶךְ שָׁלוֹם
+    passage: 2Sa 18:28
+    contexto: 2Sm 18.25-31
+    estado: proposed
+END ITEM

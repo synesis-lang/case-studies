@@ -1,0 +1,82 @@
+SOURCE @gn_28_21
+END SOURCE
+
+ITEM @gn_28_21
+    verso: Gn 28.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jacó faz voto a Deus antes de voltar ao pai
+    trecho_kjv: So that I come again to my father's house in peace
+    evidencia: [implícito] I é o sujeito de veshavti (shuv) e de veshalom (shalom), referente a yaaqov, que deseja chegar em shalom (shalom) à casa do pai.
+    chain: yaaqov -> DESEJA -> shalom
+    nota: A KJV traduz 'So that I come again' como 'I come again', mas o hebraico é veshavti (shuv), 'e eu voltarei'; o voto de Jacó é condicional.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשַׁבְתִּי בְשָׁלוֹם
+    passage: Gen 28:21
+    contexto: Gn 28.18-29.2
+    estado: proposed
+END ITEM
+
+ITEM @gn_28_21
+    verso: Gn 28.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jacó faz voto a Deus antes de voltar ao pai
+    trecho_kjv: So that I come again to my father's house in peace
+    evidencia: A preposição b (em) liga shalom (shalom) ao retorno de yaaqov à casa do pai; shalom (shalom) é a maneira do retorno.
+    chain: shalom -> MEIO_DE -> shuv
+    nota: A KJV traduz 'So that I come again' como 'I come again', mas o hebraico é veshavti (shuv), 'e eu voltarei'; o voto de Jacó é condicional.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשַׁבְתִּי בְשָׁלוֹם
+    passage: Gen 28:21
+    contexto: Gn 28.18-29.2
+    estado: proposed
+END ITEM
+
+ITEM @gn_28_21
+    verso: Gn 28.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jacó faz voto a Deus antes de voltar ao pai
+    trecho_kjv: So that I come again to my father's house in peace
+    evidencia: A preposição l (a) liga o retorno ao destino bet (bayit), a casa do pai de yaaqov; shalom (shalom) qualifica esse retorno.
+    chain: shalom -> QUALIFICA -> shuv
+    nota: A KJV traduz 'So that I come again' como 'I come again', mas o hebraico é veshavti (shuv), 'e eu voltarei'; o voto de Jacó é condicional.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשַׁבְתִּי בְשָׁלוֹם
+    passage: Gen 28:21
+    contexto: Gn 28.18-29.2
+    estado: proposed
+END ITEM
+
+ITEM @gn_28_21
+    verso: Gn 28.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jacó faz voto a Deus antes de voltar ao pai
+    trecho_kjv: So that I come again to my father's house in peace
+    evidencia: A preposição l (a) liga o retorno ao destino bet (bayit), a casa do pai de yaaqov; shuv (shuv) dirige-se a bet (bayit).
+    chain: shuv -> DIRIGE_SE_A -> bayit
+    nota: A KJV traduz 'So that I come again' como 'I come again', mas o hebraico é veshavti (shuv), 'e eu voltarei'; o voto de Jacó é condicional.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשַׁבְתִּי בְשָׁלוֹם
+    passage: Gen 28:21
+    contexto: Gn 28.18-29.2
+    estado: proposed
+END ITEM

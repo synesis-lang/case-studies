@@ -1,0 +1,22 @@
+SOURCE @sl_65_1
+END SOURCE
+
+ITEM @sl_65_1
+    verso: Sl 65.1
+    palavra: 7
+    lema: shalam
+    termo_kjv: performed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: cantor afirma que o voto será cumprido diante de Deus
+    trecho_kjv: Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed.
+    evidencia: [implícito] o sujeito oculto da forma pual (passiva) de yeshulam é o próprio neder, que será cumprido; ulkha ("unto thee") é o destinatário a quem o voto é cumprido, e o sufixo 'thee' refere-se a elohim.
+    chain: neder -> DIRIGE_SE_A -> elohim
+    nota: O verbo yeshulam é pual (passivo), sem agente explícito; a KJV traduz "shall the vow be performed".
+    forma_he: יְשֻׁלַּם
+    translit: yeshulam
+    trecho_he: וּלְךָ יְשֻׁלַּם־נֶדֶר
+    passage: Psa 65:1
+    contexto: Sl 64.9-65.4
+    estado: proposed
+END ITEM

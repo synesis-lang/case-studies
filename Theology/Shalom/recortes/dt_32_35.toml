@@ -1,0 +1,50 @@
+# Recorte Dt 32.35 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_32_35"
+versos = "Dt 32.35"
+passage = "Deu 32:35"
+contexto = "Dt 32.32-38"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 32.35"
+kjv = "To me belongeth vengeance, and recompence; their foot shall slide in due time: for the day of their calamity is at hand, and the things that shall come upon them make haste."
+he = "לִי נָקָם וְשִׁלֵּם לְעֵת תָּמוּט רַגְלָם כִּי קָרוֹב יוֹם אֵידָם וְחָשׁ עֲתִדֹת לָמוֹ׃"
+translit = "li naqam veshilem leet tamut raglam ki qarov yom edam vechash atidot lamo"
+contexto_referencia = "Dt 32.32-38"
+contexto_kjv = "(32) For their vine is of the vine of Sodom, and of the fields of Gomorrah: their grapes are grapes of gall, their clusters are bitter: (33) Their wine is the poison of dragons, and the cruel venom of asps. (34) Is not this laid up in store with me, and sealed up among my treasures? (35) To me belongeth vengeance, and recompence; their foot shall slide in due time: for the day of their calamity is at hand, and the things that shall come upon them make haste. (36) For the LORD shall judge his people, and repent himself for his servants, when he seeth that their power is gone, and there is none shut up, or left. (37) And he shall say, Where are their gods, their rock in whom they trusted, (38) Which did eat the fat of their sacrifices, and drank the wine of their drink offerings? let them rise up and help you, and be your protection."
+
+[palavras]
+lista = [
+    "1 | li | pronome 'me' = yhwh",
+    "2 | naqam | NÓ naqam | subst. | vengeance",
+    "3 | veshilem | NÓ shillem | subst. | retribution",
+    "4 | leet | NÓ et_n | subst. | a time",
+    "5 | tamut | NÓ mot_v | verbo | [when] it will slip | sujeito: regel",
+    "6 | raglam | NÓ regel | subst. | foot",
+    "6 | raglam | pronome 'their' = ayav",
+    "8 | qarov | NÓ qarov | adj. | [is] near",
+    "9 | yom | NÓ yom | subst. | the day",
+    "10 | edam | NÓ ed | subst. | their disaster",
+    "10 | edam | pronome 'their' = ayav",
+    "11 | vechash | NÓ chush | verbo | it will make haste | sujeito: atid",
+    "12 | atidot | NÓ atid | adj. | impending [things]",
+]
+referentes_fora_do_verso = ["ayav", "yhwh"]
+nomes_no_contexto = ["amorah", "sedom"]
+
+[analise]
+formas = ["1 לִי", "2 נָקָם", "3 וְשִׁלֵּם", "4 לְעֵת", "5 תָּמוּט", "6 רַגְלָם", "7 כִּי", "8 קָרוֹב", "9 יוֹם", "10 אֵידָם", "11 וְחָשׁ", "12 עֲתִדֹת", "13 לָמוֹ"]
+morfologia = ["2 naqam Ncmsa", "3 shillem Ncmsa", "4 et_n Ncbsc", "5 mot_v Vqi3fs", "6 regel Ncfsc sufixo", "8 qarov Aamsa", "9 yom Ncmsc", "10 ed Ncmsc sufixo", "11 chush Vqq3ms", "12 atid Aafpa"]
+
+[[ocorrencias]]
+verso = "Dt 32.35"
+palavra = 3
+forma_he = "וְשִׁלֵּם"
+translit = "veshilem"
+lema = "shillem"
+strong = "H8005"
+morfologia = "Ncmsa"
+termo_kjv = "recompence"
+glosa = "retribution"

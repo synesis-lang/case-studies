@@ -1,0 +1,62 @@
+SOURCE @is_60_20
+END SOURCE
+
+ITEM @is_60_20
+    verso: Is 60.20
+    palavra: 14
+    lema: shalam
+    termo_kjv: ended
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Os dias de lamento de Sião serão completados
+    trecho_kjv: the days of thy mourning shall be ended
+    evidencia: [implícito] tsiyon é o beneficiário do fim dos dias de lamento, indicado pelo sufixo em thy (shimshekh, virechekh, evlekh) e pelo dativo lakh; yhwh é o sujeito da promessa que inclui o fim dos dias de lamento.
+    chain: tsiyon -> DIRIGE_SE_A -> shalam
+    nota: O verbo shalam é intransitivo aqui; o sujeito gramatical é yeme (dias), não tsiyon diretamente.
+    forma_he: וְשָׁלְמוּ
+    translit: veshalmu
+    trecho_he: וְשָׁלְמוּ יְמֵי אֶבְלֵךְ
+    passage: Isa 60:20
+    contexto: Is 60.17-61.1
+    estado: proposed
+END ITEM
+
+ITEM @is_60_20
+    verso: Is 60.20
+    palavra: 14
+    lema: shalam
+    termo_kjv: ended
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Os dias de lamento de Sião serão completados
+    trecho_kjv: the days of thy mourning shall be ended
+    evidencia: O sujeito do verbo shalam é yom (dia), em estado construto com evel (lamento); os dias de lamento são o que se completa.
+    chain: shalam -> INCIDE_SOBRE -> yom
+    nota: O verbo shalam é intransitivo aqui; o sujeito gramatical é yeme (dias), não tsiyon diretamente.
+    forma_he: וְשָׁלְמוּ
+    translit: veshalmu
+    trecho_he: וְשָׁלְמוּ יְמֵי אֶבְלֵךְ
+    passage: Isa 60:20
+    contexto: Is 60.17-61.1
+    estado: proposed
+END ITEM
+
+ITEM @is_60_20
+    verso: Is 60.20
+    palavra: 14
+    lema: shalam
+    termo_kjv: ended
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Os dias de lamento de Sião serão completados
+    trecho_kjv: the days of thy mourning shall be ended
+    evidencia: yom (dia) está em estado construto com evel (lamento); os dias são os dias de lamento.
+    chain: yom -> ASSOCIA_SE_A -> evel
+    nota: O verbo shalam é intransitivo aqui; o sujeito gramatical é yeme (dias), não tsiyon diretamente.
+    forma_he: וְשָׁלְמוּ
+    translit: veshalmu
+    trecho_he: וְשָׁלְמוּ יְמֵי אֶבְלֵךְ
+    passage: Isa 60:20
+    contexto: Is 60.17-61.1
+    estado: proposed
+END ITEM

@@ -1,0 +1,41 @@
+SOURCE @gn_41_16
+END SOURCE
+
+ITEM @gn_41_16
+    verso: Gn 41.16
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José declara que Deus dará a Faraó uma resposta
+    trecho_kjv: God shall give Pharaoh an answer of peace
+    evidencia: [implícito] God (elohim) é o sujeito do verbo future que dá (yaaneh) uma resposta de peace (shelom); peace (shelom) é o objeto direto do verbo, em estado construto com paroh (of Pharaoh).
+    chain: elohim -> CONCEDE -> shalom
+    nota: O verbo yaaneh (anah_v) tem shalom como objeto direto; a KJV traduz 'an answer of peace', sendo shelom o termo que qualifica a resposta.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: אֱלֹהִים יַעֲנֶה אֶת־שְׁלוֹם פַּרְעֹה
+    passage: Gen 41:16
+    contexto: Gn 41.13-19
+    estado: proposed
+END ITEM
+
+ITEM @gn_41_16
+    verso: Gn 41.16
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José declara que Deus dará a Faraó uma resposta
+    trecho_kjv: God shall give Pharaoh an answer of peace
+    evidencia: [implícito] paroh é o genitivo possessivo que especifica a quem se dirige a peace (shelom): 'of Pharaoh' em estado construto com shelom.
+    chain: shalom -> DIRIGE_SE_A -> paroh
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: שְׁלוֹם פַּרְעֹה
+    passage: Gen 41:16
+    contexto: Gn 41.13-19
+    estado: proposed
+END ITEM

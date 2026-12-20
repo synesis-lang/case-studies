@@ -1,0 +1,22 @@
+SOURCE @ed_9_12
+END SOURCE
+
+ITEM @ed_9_12
+    verso: Ed 9.12
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: comandante ordena que não se busque o bem dos povos misturados
+    trecho_kjv: nor seek their peace or their wealth for ever
+    evidencia: the people (am) é o referente do sufixo pronominal em shelomam (shelomam); o sujeito do verbo seek (darash) é rosh, yachas, ezra, kohen, levi_n, melekh, e o objeto é shalom (shelomam) coordenado com tovah (vetovatam). A negação al (velo tidreshu) torna a ordem uma proibição.
+    chain: am -> EXERCE -> shalom -> ASSOCIA_SE_A -> tov_a
+    nota: O imperativo negativo hebraico (velo tidreshu) é traduzido pela KJV como 'nor seek', mantendo a forma de ordem.
+    forma_he: שְׁלֹמָם
+    translit: shelomam
+    trecho_he: וְלֹא־תִדְרְשׁוּ שְׁלֹמָם וְטוֹבָתָם
+    passage: Ezr 9:12
+    contexto: Ed 9.9-15
+    estado: proposed
+END ITEM

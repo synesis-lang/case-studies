@@ -1,0 +1,42 @@
+SOURCE @sl_69_22
+END SOURCE
+
+ITEM @sl_69_22
+    verso: Sl 69.22
+    passage: Psa 69:22
+    palavra: 5
+    forma_he: וְלִשְׁלוֹמִים
+    translit: velishlomim
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: ordenada
+    alcance: aberto
+    situacao: salmista pede que a mesa farta dos inimigos vire armadilha
+    contexto: falta; convivio
+    trecho_kjv: Let their table become a snare before them: and that which should have been for their welfare, let it become a trap
+    trecho_he: וְלִשְׁלוֹמִים לְמוֹקֵשׁ
+    evidencia: O imperativo yehi (hayah) rege a coordenação: velishlomim (shalom) é o objeto que deveria existir como sustento da mesa (shulchan) dos inimigos (tsarar), mas que se torna lemoqesh (moqesh), armadilha.
+    chain: shalom -> RESULTA_EM -> moqesh
+    nota: O hebraico lishlomim ('para os aliados/sustento') é traduzido pela KJV como 'welfare'; a forma é plural (Ncmpa).
+    estado: proposed
+END ITEM
+
+ITEM @sl_69_22
+    verso: Sl 69.22
+    passage: Psa 69:22
+    palavra: 5
+    forma_he: וְלִשְׁלוֹמִים
+    translit: velishlomim
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: ordenada
+    alcance: aberto
+    situacao: salmista pede que a mesa farta dos inimigos vire armadilha
+    contexto: falta; convivio
+    trecho_kjv: Let their table become a snare before them: and that which should have been for their welfare, let it become a trap.
+    trecho_he: וְלִשְׁלוֹמִים
+    evidencia: [implícito] "leshlomim" é o bem-estar deles; o possessivo "their" = tsarar é o possuidor.
+    chain: tsarar -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

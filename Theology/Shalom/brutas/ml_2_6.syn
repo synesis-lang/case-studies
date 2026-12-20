@@ -1,0 +1,23 @@
+SOURCE @ml_2_6
+END SOURCE
+
+ITEM @ml_2_6
+    verso: Ml 2.6
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Levi anda com Deus acompanhado de equidade
+    trecho_kjv: he walked with me in peace and equity
+    evidencia: [implícito] he é Levi, o sacerdote do contexto (vv. 4-5), sujeito do verbo walked (halakh_v); beshalom é a preposição com o modo pelo qual ele anda com yhwh (iti), junto com mishor.
+    chain: levi -> EXERCE -> halakh_v -> MEIO_DE -> shalom -> ASSOCIA_SE_A -> mishor
+    chain: halakh_v -> DIRIGE_SE_A -> yhwh
+    nota: O advérbio hebraico bishlom é traduzido pelo advérbio 'in peace' na KJV; a forma é beshalom (preposição + substantivo).
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: בְּשָׁלוֹם וּבְמִישׁוֹר הָלַךְ אִתִּי
+    passage: Mal 2:6
+    contexto: Ml 2.3-9
+    estado: proposed
+END ITEM

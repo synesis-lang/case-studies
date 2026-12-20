@@ -1,0 +1,57 @@
+# Recorte 2Rs 9.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_26"
+versos = "2Rs 9.26"
+passage = "2Ki 9:26"
+contexto = "2Rs 9.23-29"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.26"
+kjv = "Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD. Now therefore take and cast him into the plat of ground, according to the word of the LORD."
+he = "אִם־לֹא אֶת־דְּמֵי נָבוֹת וְאֶת־דְּמֵי בָנָיו רָאִיתִי אֶמֶשׁ נְאֻם־יְהוָה וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה הַזֹּאת נְאֻם־יְהוָה וְעַתָּה שָׂא הַשְׁלִכֵהוּ בַּחֶלְקָה כִּדְבַר יְהוָה׃"
+translit = "im lo et deme navot veet deme vanayv raiti emesh neum YHWH veshilamti lekha bachelqah hazot neum YHWH veatah sa hashlikhehu bachelqah kidvar YHWH"
+contexto_referencia = "2Rs 9.23-29"
+contexto_kjv = "(23) And Joram turned his hands, and fled, and said to Ahaziah, There is treachery, O Ahaziah. (24) And Jehu drew a bow with his full strength, and smote Jehoram between his arms, and the arrow went out at his heart, and he sunk down in his chariot. (25) Then said Jehu to Bidkar his captain, Take up, and cast him in the portion of the field of Naboth the Jezreelite: for remember how that, when I and thou rode together after Ahab his father, the LORD laid this burden upon him; (26) Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD. Now therefore take and cast him into the plat of ground, according to the word of the LORD. (27) But when Ahaziah the king of Judah saw this, he fled by the way of the garden house. And Jehu followed after him, and said, Smite him also in the chariot. And they did so at the going up to Gur, which is by Ibleam. And he fled to Megiddo, and died there. (28) And his servants carried him in a chariot to Jerusalem, and buried him in his sepulchre with his fathers in the city of David. (29) And in the eleventh year of Joram the son of Ahab began Ahaziah to reign over Judah."
+
+[palavras]
+lista = [
+    "4 | deme | NÓ dam | subst. | the blood(s)",
+    "5 | navot | NÓ navot | subst. | of Naboth",
+    "7 | deme | NÓ dam | subst. | the blood(s)",
+    "8 | vanayv | NÓ ben_n | subst. | his sons",
+    "8 | vanayv | pronome 'his' = navot",
+    "9 | raiti | NÓ raah_v | verbo | I saw | sujeito: yhwh; objeto: dam",
+    "11 | neum | NÓ neum | subst. | the utterance",
+    "12 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "13 | veshilamti | NÓ shalam | verbo | I will repay | sujeito: yhwh",
+    "14 | lekha | pronome 'you' = achav",
+    "15 | bachelqah | NÓ chelqah | subst. | of land",
+    "16 | hazot | pronome 'this' = chelqah",
+    "17 | neum | NÓ neum | subst. | the utterance",
+    "18 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "20 | sa | NÓ nasa_v | verbo | pick [him] up | sujeito: bidqar; objeto: yehoram",
+    "21 | hashlikhehu | NÓ shalakh | verbo | throw | sujeito: bidqar",
+    "21 | hashlikhehu | pronome 'him' = yehoram",
+    "22 | bachelqah | NÓ chelqah | subst. | of land",
+    "23 | kidvar | NÓ davar | subst. | to the word",
+    "24 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = ["achav", "bidqar", "yehoram"]
+nomes_no_contexto = ["achazyah", "bet_n", "david", "gur", "megido", "yehu", "yehudah", "yerushalaim", "yivleam", "yoram"]
+
+[analise]
+formas = ["1 אִם־", "2 לֹא", "3 אֶת־", "4 דְּמֵי", "5 נָבוֹת", "6 וְאֶת־", "7 דְּמֵי", "8 בָנָיו", "9 רָאִיתִי", "10 אֶמֶשׁ", "11 נְאֻם־", "12 יְהוָה", "13 וְשִׁלַּמְתִּי", "14 לְךָ", "15 בַּחֶלְקָה", "16 הַזֹּאת", "17 נְאֻם־", "18 יְהוָה", "19 וְעַתָּה", "20 שָׂא", "21 הַשְׁלִכֵהוּ", "22 בַּחֶלְקָה", "23 כִּדְבַר", "24 יְהוָה"]
+morfologia = ["4 dam Ncmpc", "5 navot Np", "7 dam Ncmpc", "8 ben_n Ncmpc sufixo", "9 raah_v Vqp1cs", "11 neum Ncmsc", "12 yhwh Np", "13 shalam Vpq1cs", "15 chelqah Ncfsa", "17 neum Ncmsc", "18 yhwh Np", "20 nasa_v Vqv2ms", "21 shalakh Vhv2ms sufixo", "22 chelqah Ncfsa", "23 davar Ncmsc", "24 yhwh Np"]
+
+[[ocorrencias]]
+verso = "2Rs 9.26"
+palavra = 13
+forma_he = "וְשִׁלַּמְתִּי"
+translit = "veshilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq1cs"
+termo_kjv = "requite"
+glosa = "I will repay"

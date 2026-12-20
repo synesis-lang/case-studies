@@ -1,0 +1,22 @@
+SOURCE @is_52_7
+END SOURCE
+
+ITEM @is_52_7
+    verso: Is 52.7
+    palavra: 8
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro proclama o que anuncia nas montanhas
+    trecho_kjv: that publisheth peace
+    evidencia: shama (mashmia) é o verbo participial que proclama shalom (shalom) como conteúdo da announcement; o sujeito é basar (mevaser), o mesmo mensageiro das palavras anteriores.
+    chain: shama -> ANUNCIA -> shalom
+    nota: O verbo shama (mashmia) não pertence à raiz שׁלם; a relação é registrada a partir do nó shama.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: מַשְׁמִיעַ שָׁלוֹם
+    passage: Isa 52:7
+    contexto: Is 52.4-10
+    estado: proposed
+END ITEM

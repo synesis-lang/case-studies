@@ -1,0 +1,62 @@
+SOURCE @sl_91_8
+END SOURCE
+
+ITEM @sl_91_8
+    verso: Sl 91.8
+    passage: Psa 91:8
+    palavra: 4
+    forma_he: וְשִׁלֻּמַת
+    translit: veshilumat
+    lema: shillumah
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: justo só olhará e verá o que os maus recebem
+    contexto: retribuicao
+    trecho_kjv: Only with thine eyes shalt thou behold and see the reward of the wicked.
+    trecho_he: וְשִׁלֻּמַת רְשָׁעִים
+    evidencia: shillumah é substantivo ('retribution'), não verbo, logo não pode ser o agente de INCIDE_SOBRE; o que a gramática liga é o genitivo 'reshaim' ao alvo da retribuição.
+    chain: shillumah -> DIRIGE_SE_A -> rasha_a
+    estado: revised
+    revisao: Revisão automática: antes, shillumah INCIDE_SOBRE rasha_a
+END ITEM
+
+ITEM @sl_91_8
+    verso: Sl 91.8
+    passage: Psa 91:8
+    palavra: 4
+    forma_he: וְשִׁלֻּמַת
+    translit: veshilumat
+    lema: shillumah
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: justo só olhará e verá o que os maus recebem
+    contexto: retribuicao
+    trecho_kjv: Only with thine eyes shalt thou behold and see the reward of the wicked.
+    trecho_he: תַבִּיט וְשִׁלֻּמַת
+    evidencia: 'tabit ... veshilumat' — 'you will look ... the retribution'
+    chain: navat -> INCIDE_SOBRE -> shillumah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @sl_91_8
+    verso: Sl 91.8
+    passage: Psa 91:8
+    palavra: 4
+    forma_he: וְשִׁלֻּמַת
+    translit: veshilumat
+    lema: shillumah
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: justo só olhará e verá o que os maus recebem
+    contexto: retribuicao
+    trecho_kjv: Only with thine eyes shalt thou behold and see the reward of the wicked.
+    trecho_he: וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה
+    evidencia: 'veshilumat ... tireh' — objeto declarado de 'you will see'
+    chain: raah_v -> INCIDE_SOBRE -> shillumah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

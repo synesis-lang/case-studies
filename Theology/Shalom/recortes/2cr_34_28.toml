@@ -1,0 +1,60 @@
+# Recorte 2Cr 34.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_34_28"
+versos = "2Cr 34.28"
+passage = "2Ch 34:28"
+contexto = "2Cr 34.25-31"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 34.28"
+kjv = "Behold, I will gather thee to thy fathers, and thou shalt be gathered to thy grave in peace, neither shall thine eyes see all the evil that I will bring upon this place, and upon the inhabitants of the same. So they brought the king word again."
+he = "הִנְנִי אֹסִפְךָ אֶל־אֲבֹתֶיךָ וְנֶאֱסַפְתָּ אֶל־קִבְרֹתֶיךָ בְּשָׁלוֹם וְלֹא־תִרְאֶינָה עֵינֶיךָ בְּכֹל הָרָעָה אֲשֶׁר אֲנִי מֵבִיא עַל־הַמָּקוֹם הַזֶּה וְעַל־יֹשְׁבָיו וַיָּשִׁיבוּ אֶת־הַמֶּלֶךְ דָּבָר׃"
+translit = "hinni osifkha el avotekha veneesafta el qivrotekha beshalom velo tirenah enekha bekhol haraah asher ani mevi al hamaqom hazeh veal yoshvayv vayashivu et hamelekh davar"
+contexto_referencia = "2Cr 34.25-31"
+contexto_kjv = "(25) Because they have forsaken me, and have burned incense unto other gods, that they might provoke me to anger with all the works of their hands; therefore my wrath shall be poured out upon this place, and shall not be quenched. (26) And as for the king of Judah, who sent you to enquire of the LORD, so shall ye say unto him, Thus saith the LORD God of Israel concerning the words which thou hast heard; (27) Because thine heart was tender, and thou didst humble thyself before God, when thou heardest his words against this place, and against the inhabitants thereof, and humbledst thyself before me, and didst rend thy clothes, and weep before me; I have even heard thee also, saith the LORD. (28) Behold, I will gather thee to thy fathers, and thou shalt be gathered to thy grave in peace, neither shall thine eyes see all the evil that I will bring upon this place, and upon the inhabitants of the same. So they brought the king word again. (29) Then the king sent and gathered together all the elders of Judah and Jerusalem. (30) And the king went up into the house of the LORD, and all the men of Judah, and the inhabitants of Jerusalem, and the priests, and the Levites, and all the people, great and small: and he read in their ears all the words of the book of the covenant that was found in the house of the LORD. (31) And the king stood in his place, and made a covenant before the LORD, to walk after the LORD, and to keep his commandments, and his testimonies, and his statutes, with all his heart, and with all his soul, to perform the words of the covenant which are written in this book."
+
+[palavras]
+lista = [
+    "1 | hinni | pronome 'I' = yhwh",
+    "2 | osifkha | NÓ asaf_v | verbo | [will] gather",
+    "2 | osifkha | pronome 'you' = melekh",
+    "4 | avotekha | NÓ av | subst. | ancestors",
+    "4 | avotekha | pronome 'your' = melekh",
+    "5 | veneesafta | NÓ asaf_v | verbo | you will be gathered | sujeito: melekh; objeto: melekh",
+    "7 | qivrotekha | NÓ qever | subst. | grave(s)",
+    "7 | qivrotekha | pronome 'your' = melekh",
+    "8 | beshalom | NÓ shalom | subst. | peace",
+    "10 | tirenah | NÓ raah_v | verbo | they will look | sujeito: ayin",
+    "11 | enekha | NÓ ayin | subst. | eyes",
+    "11 | enekha | pronome 'your' = melekh",
+    "12 | bekhol | NÓ kol | subst. | all",
+    "13 | haraah | NÓ raah_n | subst. | distress",
+    "15 | ani | pronome 'I' = yhwh",
+    "16 | mevi | NÓ bo | verbo | [will] bring | sujeito: raah_n",
+    "18 | hamaqom | NÓ maqom | subst. | place",
+    "19 | hazeh | pronome 'this' = maqom",
+    "21 | yoshvayv | NÓ yashav | verbo | inhabitants",
+    "21 | yoshvayv | pronome 'its' = maqom",
+    "22 | vayashivu | NÓ shuv | verbo | they brought back | sujeito: chilqiyahu, melekh; objeto: davar",
+    "24 | hamelekh | NÓ melekh | subst. | king",
+    "25 | davar | NÓ davar | subst. | word",
+]
+referentes_fora_do_verso = ["chilqiyahu", "yhwh"]
+nomes_no_contexto = ["yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 הִנְנִי", "2 אֹסִפְךָ", "3 אֶל־", "4 אֲבֹתֶיךָ", "5 וְנֶאֱסַפְתָּ", "6 אֶל־", "7 קִבְרֹתֶיךָ", "8 בְּשָׁלוֹם", "9 וְלֹא־", "10 תִרְאֶינָה", "11 עֵינֶיךָ", "12 בְּכֹל", "13 הָרָעָה", "14 אֲשֶׁר", "15 אֲנִי", "16 מֵבִיא", "17 עַל־", "18 הַמָּקוֹם", "19 הַזֶּה", "20 וְעַל־", "21 יֹשְׁבָיו", "22 וַיָּשִׁיבוּ", "23 אֶת־", "24 הַמֶּלֶךְ", "25 דָּבָר"]
+morfologia = ["2 asaf_v Vqrmsc sufixo", "4 av Ncmpc sufixo", "5 asaf_v VNq2ms", "7 qever Ncmpc sufixo", "8 shalom Ncmsa", "10 raah_v Vqi3fp", "11 ayin Ncbdc sufixo", "12 kol Ncmsc", "13 raah_n Ncfsa", "16 bo Vhrmsa", "18 maqom Ncmsa", "21 yashav Vqrmpc sufixo", "22 shuv Vhw3mp", "24 melekh Ncmsa", "25 davar Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Cr 34.28"
+palavra = 8
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

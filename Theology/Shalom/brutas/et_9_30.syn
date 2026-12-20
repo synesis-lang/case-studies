@@ -1,0 +1,22 @@
+SOURCE @et_9_30
+END SOURCE
+
+ITEM @et_9_30
+    verso: Et 9.30
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu envia cartas a todos os judeus
+    trecho_kjv: with words of peace and truth
+    evidencia: divre (davar), forma construta de 'palavras', é o sujeito do qual shalom é genitivo: as palavras consistem de shalom e emet, coordenados por vav.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    nota: O genitivo divre shalom veemet qualifica o conteúdo das cartas enviadas; shalom e emet aparecem em paralelismo como os dois termos que descrevem essas palavras.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דִּבְרֵי שָׁלוֹם וֶאֱמֶת
+    passage: Est 9:30
+    contexto: Et 9.27-10.1
+    estado: proposed
+END ITEM

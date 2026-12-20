@@ -1,0 +1,62 @@
+SOURCE @jr_14_19
+END SOURCE
+
+ITEM @jr_14_19
+    verso: Jr 14.19
+    passage: Jer 14:19
+    palavra: 15
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e nada veio
+    contexto: falta; saude
+    trecho_kjv: we looked for peace, and there is no good
+    trecho_he: יְהוּדָה [...] לְשָׁלוֹם
+    evidencia: the (we) looked for peace (shalom) e o sujeito da espera é o povo ([implícito] yehudah, tsiyon, yirmeyahu, da lista de palavras: 'sujeito: yehudah, tsiyon, yirmeyahu' do verbo qavah). A preposição le (para) liga shalom ao verbo de esperar. A resposta pressuposta é negativa: não houve bom.
+    chain: yehudah -> DESEJA -> shalom
+    nota: O povo é o sujeito do verbo qavah ('we looked for'); o lema shalom é o objeto desejado dessa espera.
+    estado: proposed
+END ITEM
+
+ITEM @jr_14_19
+    verso: Jr 14.19
+    passage: Jer 14:19
+    palavra: 15
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e nada veio
+    contexto: falta; saude
+    trecho_kjv: we looked for peace, and there is no good
+    trecho_he: קַוֵּה לְשָׁלוֹם
+    evidencia: "qaveh leshalom" — esperaram ansiosamente pela paz
+    chain: qavah -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @jr_14_19
+    verso: Jr 14.19
+    passage: Jer 14:19
+    palavra: 15
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e nada veio
+    contexto: falta; saude
+    trecho_kjv: we looked for peace, and there is no good
+    trecho_he: מַרְפֵּא קַוֵּה לְשָׁלוֹם
+    evidencia: "leshalom ... ulet marpe" — paz e tempo de cura coordenados como objetos da espera
+    chain: shalom -> ASSOCIA_SE_A -> marpe
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @jr_34_5
+END SOURCE
+
+ITEM @jr_34_5
+    verso: Jr 34.5
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia que Zedequias morrerá sem violência
+    trecho_kjv: But thou shalt die in peace
+    evidencia: [implícito] thou é o sufixo do verbo tamut (you will die), que se refere a Zedequiah (tsidqiyahu), o sujeito da morte; beshalom (em peace) é a preposição b- + shalom que qualifica o modo como ele morrerá.
+    chain: tsidqiyahu -> EXERCE -> mut
+    chain: shalom -> QUALIFICA -> mut
+    nota: A KJV traduz 'in peace' como um adverbio; o hebraico tem a preposição b- com shalom como substantivo.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: בְּשָׁלוֹם תָּמוּת
+    passage: Jer 34:5
+    contexto: Jr 34.2-8
+    estado: proposed
+END ITEM

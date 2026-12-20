@@ -1,0 +1,42 @@
+SOURCE @is_1_23
+END SOURCE
+
+ITEM @is_1_23
+    verso: Is 1.23
+    passage: Isa 1:23
+    palavra: 9
+    forma_he: שַׁלְמֹנִים
+    translit: shalmonim
+    lema: shalmonim
+    termo_kjv: rewards
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: governantes correm atrás de presentes e não defendem o órfão
+    contexto: retribuicao; justica
+    trecho_kjv: every one loveth gifts, and followeth after rewards
+    trecho_he: וְרֹדֵף שַׁלְמֹנִים
+    evidencia: O verbo radaf (persegue) tem shalmonim (recompensas) como objeto direto; o sujeito é kol (todos), que retoma sar (príncipes). Os príncipes perseguem recompensas.
+    chain: radaf -> INCIDE_SOBRE -> shalmonim
+    nota: shalmonim é plural; a forma exata é שַׁלְמֹנִים. A raiz שׁלם aparece aqui em um substantivo raro traduzido como 'rewards' (recompensas), sem relação direta com o sentido de paz ou integridade.
+    estado: proposed
+END ITEM
+
+ITEM @is_1_23
+    verso: Is 1.23
+    passage: Isa 1:23
+    palavra: 9
+    forma_he: שַׁלְמֹנִים
+    translit: shalmonim
+    lema: shalmonim
+    termo_kjv: rewards
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: governantes correm atrás de presentes e não defendem o órfão
+    contexto: retribuicao; justica
+    trecho_kjv: every one loveth gifts, and followeth after rewards
+    trecho_he: שֹׁחַד וְרֹדֵף שַׁלְמֹנִים
+    evidencia: "ohev shochad verodef shalmonim" — "soborno" e "recompensas" em paralelismo
+    chain: shalmonim -> ASSOCIA_SE_A -> shochad
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

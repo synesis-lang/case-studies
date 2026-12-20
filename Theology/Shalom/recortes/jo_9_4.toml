@@ -1,0 +1,44 @@
+# Recorte Jó 9.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_9_4"
+versos = "Jó 9.4"
+passage = "Job 9:4"
+contexto = "Jó 9.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 9.4"
+kjv = "He is wise in heart, and mighty in strength: who hath hardened himself against him, and hath prospered?"
+he = "חֲכַם לֵבָב וְאַמִּיץ כֹּחַ מִי־הִקְשָׁה אֵלָיו וַיִּשְׁלָם׃"
+translit = "chakham levav veamits koach mi hiqshah elayv vayishlam"
+contexto_referencia = "Jó 9.1-7"
+contexto_kjv = "(1) Then Job answered and said, (2) I know it is so of a truth: but how should man be just with God? (3) If he will contend with him, he cannot answer him one of a thousand. (4) He is wise in heart, and mighty in strength: who hath hardened himself against him, and hath prospered? (5) Which removeth the mountains, and they know not: which overturneth them in his anger. (6) Which shaketh the earth out of her place, and the pillars thereof tremble. (7) Which commandeth the sun, and it riseth not; and sealeth up the stars."
+
+[palavras]
+lista = [
+    "1 | chakham | NÓ chakham_a | adj. | wise",
+    "2 | levav | NÓ levav | subst. | of heart",
+    "3 | veamits | NÓ amits | adj. | strong",
+    "4 | koach | NÓ koach | subst. | of power",
+    "6 | hiqshah | NÓ qashah | verbo | has he shown stubbornness",
+    "7 | elayv | pronome 'him' = el",
+    "8 | vayishlam | NÓ shalam | verbo | he has remained unharmed",
+]
+referentes_fora_do_verso = ["el"]
+nomes_no_contexto = ["iyov"]
+
+[analise]
+formas = ["1 חֲכַם", "2 לֵבָב", "3 וְאַמִּיץ", "4 כֹּחַ", "5 מִי־", "6 הִקְשָׁה", "7 אֵלָיו", "8 וַיִּשְׁלָם"]
+morfologia = ["1 chakham_a Aamsc", "2 levav Ncmsa", "3 amits Aamsc", "4 koach Ncmsa", "6 qashah Vhp3ms", "8 shalam Vqw3ms"]
+
+[[ocorrencias]]
+verso = "Jó 9.4"
+palavra = 8
+forma_he = "וַיִּשְׁלָם"
+translit = "vayishlam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqw3ms"
+termo_kjv = "prospered"
+glosa = "he has remained unharmed"

@@ -1,0 +1,23 @@
+SOURCE @jo_21_31
+END SOURCE
+
+ITEM @jo_21_31
+    verso: Jó 21.31
+    palavra: 9
+    lema: shalam
+    termo_kjv: repay
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Pergunta retórica sobre quem restituiria ao ímpio
+    trecho_kjv: and who shall repay him what he hath done?
+    evidencia: [implícito] who é o sujeito interrogativo do verbo repay (yeshalem); him é o sufixo pronominal que se refere a ra, o destinatário da restituição; asah é o objeto da ação de repay (yeshalem), o que foi feito.
+    chain: ra -> CONCEDE -> yeshalem -> INCIDE_SOBRE -> asah
+    chain: yeshalem -> DIRIGE_SE_A -> ra
+    nota: A pergunta retórica pressupõe resposta negativa: ninguém restituirá.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: וְהוּא־עָשָׂה מִי יְשַׁלֶּם־לוֹ
+    passage: Job 21:31
+    contexto: Jó 21.28-34
+    estado: proposed
+END ITEM

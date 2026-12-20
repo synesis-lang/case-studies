@@ -1,0 +1,22 @@
+SOURCE @2sm_19_24
+END SOURCE
+
+ITEM @2sm_19_24
+    verso: 2Sm 19.24
+    palavra: :
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mefibosete espera o retorno do rei ao palácio
+    trecho_kjv: until the day he came again in peace
+    evidencia: [implícito] he é o sujeito do verbo ba (bo), que se refere ao king (melekh); shalom (shalom) é qualificado pela preposição be (veshalom), indicando a maneira como o rei voltou.
+    chain: melekh -> EXERCE -> bo -> MEIO_DE -> shalom
+    nota: O sufixo vav em veshalom funciona como preposição 'em/na', indicando modo ou estado.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: הַיּוֹם אֲשֶׁר־בָּא בְשָׁלוֹם
+    passage: 2Sa 19:24
+    contexto: 2Sm 19.21-27
+    estado: proposed
+END ITEM

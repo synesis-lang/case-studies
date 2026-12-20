@@ -1,0 +1,52 @@
+# Recorte Mq 7.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "mq_7_3"
+versos = "Mq 7.3"
+passage = "Mic 7:3"
+contexto = "Mq 6.16-7.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Mq 7.3"
+kjv = "That they may do evil with both hands earnestly, the prince asketh, and the judge asketh for a reward; and the great man, he uttereth his mischievous desire: so they wrap it up."
+he = "עַל־הָרַע כַּפַּיִם לְהֵיטִיב הַשַּׂר שֹׁאֵל וְהַשֹּׁפֵט בַּשִׁלּוּם וְהַגָּדוֹל דֹּבֵר הַוַּת נַפְשׁוֹ הוּא וַיְעַבְּתוּהָ׃"
+translit = "al hara kapayim lehetiv hasar shoel vehashofet bashilum vehagadol dover havat nafsho hu vayabtuha"
+contexto_referencia = "Mq 6.16-7.6"
+contexto_kjv = "(16) For the statutes of Omri are kept, and all the works of the house of Ahab, and ye walk in their counsels; that I should make thee a desolation, and the inhabitants thereof an hissing: therefore ye shall bear the reproach of my people. (1) Woe is me! for I am as when they have gathered the summer fruits, as the grapegleanings of the vintage: there is no cluster to eat: my soul desired the firstripe fruit. (2) The good man is perished out of the earth: and there is none upright among men: they all lie in wait for blood; they hunt every man his brother with a net. (3) That they may do evil with both hands earnestly, the prince asketh, and the judge asketh for a reward; and the great man, he uttereth his mischievous desire: so they wrap it up. (4) The best of them is as a brier: the most upright is sharper than a thorn hedge: the day of thy watchmen and thy visitation cometh; now shall be their perplexity. (5) Trust ye not in a friend, put ye not confidence in a guide: keep the doors of thy mouth from her that lieth in thy bosom. (6) For the son dishonoureth the father, the daughter riseth up against her mother, the daughter in law against her mother in law; a man's enemies are the men of his own house."
+
+[palavras]
+lista = [
+    "2 | hara | NÓ ra | adj. | evil",
+    "3 | kapayim | NÓ kaf | subst. | both hands",
+    "4 | lehetiv | NÓ yatav | verbo | do [it] well | sujeito: kaf",
+    "5 | hasar | NÓ sar | subst. | official",
+    "6 | shoel | NÓ shaal | verbo | [is] asking | sujeito: sar",
+    "7 | vehashofet | NÓ shafat | verbo | judge",
+    "8 | bashilum | NÓ shillum | subst. | bribe",
+    "9 | vehagadol | NÓ gadol | adj. | [person]",
+    "10 | dover | NÓ davar_v | verbo | [is] speaking | objeto: havah",
+    "11 | havat | NÓ havah | subst. | the desire",
+    "12 | nafsho | NÓ nefesh | subst. | his self",
+    "12 | nafsho | pronome 'his' = gadol",
+    "13 | hu | pronome 'he' = gadol",
+    "14 | vayabtuha | NÓ avat | verbo | they | sujeito: sar, shafat, gadol",
+    "14 | vayabtuha | pronome 'weave it' = havah",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achav", "omri"]
+
+[analise]
+formas = ["1 עַל־", "2 הָרַע", "3 כַּפַּיִם", "4 לְהֵיטִיב", "5 הַשַּׂר", "6 שֹׁאֵל", "7 וְהַשֹּׁפֵט", "8 בַּשִׁלּוּם", "9 וְהַגָּדוֹל", "10 דֹּבֵר", "11 הַוַּת", "12 נַפְשׁוֹ", "13 הוּא", "14 וַיְעַבְּתוּהָ"]
+morfologia = ["2 ra Aamsa", "3 kaf Ncfda", "4 yatav Vhc", "5 sar Ncmsa", "6 shaal Vqrmsa", "7 shafat Vqrmsa", "8 shillum Ncmsa", "9 gadol Aamsa", "10 davar_v Vqrmsa", "11 havah Ncfsc", "12 nefesh Ncbsc sufixo", "14 avat Vpw3mp sufixo"]
+
+[[ocorrencias]]
+verso = "Mq 7.3"
+palavra = 8
+forma_he = "בַּשִׁלּוּם"
+translit = "bashilum"
+lema = "shillum"
+strong = "H7966"
+morfologia = "Ncmsa"
+termo_kjv = "reward"
+glosa = "bribe"

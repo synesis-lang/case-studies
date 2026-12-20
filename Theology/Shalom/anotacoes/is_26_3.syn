@@ -1,0 +1,123 @@
+SOURCE @is_26_3
+END SOURCE
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] thou é o sujeito do verbo keep (natsar), que guarda em peace (shalom)
+    chain: yhwh -> CONCEDE -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace
+    trecho_he: יֵצֶר סָמוּךְ תִּצֹּר שָׁלוֹם
+    evidencia: o objeto do verbo keep é a mind (yetser) firme, que recebe peace (shalom)
+    chain: shalom -> DIRIGE_SE_A -> yetser
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace
+    trecho_he: שָׁלוֹם שָׁלוֹם כִּי בְךָ בָּטוּחַ
+    evidencia: a oração because he trusteth (batach) dá a razão de peace (shalom)
+    chain: shalom -> PROCEDE_DE -> batach
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.
+    trecho_he: תִּצֹּר שָׁלוֹם
+    evidencia: 'titsor shalom' — a paz é a esfera/circunstância em que ele é guardado
+    chain: shalom -> MEIO_DE -> natsar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee
+    trecho_he: יֵצֶר סָמוּךְ תִּצֹּר שָׁלוֹם שָׁלוֹם
+    evidencia: O segundo shalom (shalom) é o objeto direto do verbo natsar (titsor), 'manter': yhwh mantém shalom para quem tem yetser samukh em yhwh.
+    chain: shalom -> DIRIGE_SE_A -> yetser
+    nota: O referente implícito 'him' é yetser, o objeto de natsar.
+    estado: proposed
+END ITEM
+
+ITEM @is_26_3
+    verso: Is 26.3
+    passage: Isa 26:3
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus guarda quem nele confia
+    contexto: seguranca; alianca
+    trecho_kjv: Thou wilt keep him in perfect peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] perfect peace traduz a repetição shalom shalom; a segunda palavra depende do mesmo verbo keep (natsar)
+    chain: yhwh -> CONCEDE -> shalom
+    nota: A KJV traduz a repetição da palavra por perfect peace.
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

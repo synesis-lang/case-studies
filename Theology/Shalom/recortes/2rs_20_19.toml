@@ -1,0 +1,50 @@
+# Recorte 2Rs 20.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_20_19"
+versos = "2Rs 20.19"
+passage = "2Ki 20:19"
+contexto = "2Rs 20.16-21.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 20.19"
+kjv = "Then said Hezekiah unto Isaiah, Good is the word of the LORD which thou hast spoken. And he said, Is it not good, if peace and truth be in my days?"
+he = "וַיֹּאמֶר חִזְקִיָּהוּ אֶל־יְשַׁעְיָהוּ טוֹב דְּבַר־יְהוָה אֲשֶׁר דִּבַּרְתָּ וַיֹּאמֶר הֲלוֹא אִם־שָׁלוֹם וֶאֱמֶת יִהְיֶה בְיָמָי׃"
+translit = "vayomer chizqiyahu el yeshayahu tov devar YHWH asher dibarta vayomer halo im shalom veemet yihyeh veyamay"
+contexto_referencia = "2Rs 20.16-21.1"
+contexto_kjv = "(16) And Isaiah said unto Hezekiah, Hear the word of the LORD. (17) Behold, the days come, that all that is in thine house, and that which thy fathers have laid up in store unto this day, shall be carried into Babylon: nothing shall be left, saith the LORD. (18) And of thy sons that shall issue from thee, which thou shalt beget, shall they take away; and they shall be eunuchs in the palace of the king of Babylon. (19) Then said Hezekiah unto Isaiah, Good is the word of the LORD which thou hast spoken. And he said, Is it not good, if peace and truth be in my days? (20) And the rest of the acts of Hezekiah, and all his might, and how he made a pool, and a conduit, and brought water into the city, are they not written in the book of the chronicles of the kings of Judah? (21) And Hezekiah slept with his fathers: and Manasseh his son reigned in his stead. (1) Manasseh was twelve years old when he began to reign, and reigned fifty and five years in Jerusalem. And his mother's name was Hephzi-bah."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: chizqiyahu",
+    "2 | chizqiyahu | NÓ chizqiyahu | subst. | Hezekiah",
+    "4 | yeshayahu | NÓ yeshayahu | subst. | Isaiah",
+    "5 | tov | NÓ tov_a | adj. | [is] good",
+    "6 | devar | NÓ davar | subst. | the word",
+    "7 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "9 | dibarta | NÓ davar_v | verbo | you have spoken | sujeito: yeshayahu; objeto: davar",
+    "10 | vayomer | NÓ amar | verbo | he said | sujeito: chizqiyahu",
+    "13 | shalom | NÓ shalom | subst. | peace",
+    "14 | veemet | NÓ emet | subst. | stability",
+    "15 | yihyeh | NÓ hayah | verbo | it will be | sujeito: shalom, emet",
+    "16 | veyamay | NÓ yom | subst. | days",
+    "16 | veyamay | pronome 'my' = chizqiyahu",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bavel", "cheftsi", "menasheh", "yehudah", "yerushalaim"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 חִזְקִיָּהוּ", "3 אֶל־", "4 יְשַׁעְיָהוּ", "5 טוֹב", "6 דְּבַר־", "7 יְהוָה", "8 אֲשֶׁר", "9 דִּבַּרְתָּ", "10 וַיֹּאמֶר", "11 הֲלוֹא", "12 אִם־", "13 שָׁלוֹם", "14 וֶאֱמֶת", "15 יִהְיֶה", "16 בְיָמָי"]
+morfologia = ["1 amar Vqw3ms", "2 chizqiyahu Np", "4 yeshayahu Np", "5 tov_a Aamsa", "6 davar Ncmsc", "7 yhwh Np", "9 davar_v Vpp2ms", "10 amar Vqw3ms", "13 shalom Ncmsa", "14 emet Ncfsa", "15 hayah Vqi3ms", "16 yom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "2Rs 20.19"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

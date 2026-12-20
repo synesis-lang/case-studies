@@ -1,0 +1,45 @@
+# Recorte Pv 3.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_3_17"
+versos = "Pv 3.17"
+passage = "Pro 3:17"
+contexto = "Pv 3.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 3.17"
+kjv = "Her ways are ways of pleasantness, and all her paths are peace."
+he = "דְּרָכֶיהָ דַרְכֵי־נֹעַם וְכָל־נְתִיבוֹתֶיהָ שָׁלוֹם׃"
+translit = "derakheha darkhe noam vekhal netivoteha shalom"
+contexto_referencia = "Pv 3.14-20"
+contexto_kjv = "(14) For the merchandise of it is better than the merchandise of silver, and the gain thereof than fine gold. (15) She is more precious than rubies: and all the things thou canst desire are not to be compared unto her. (16) Length of days is in her right hand; and in her left hand riches and honour. (17) Her ways are ways of pleasantness, and all her paths are peace. (18) She is a tree of life to them that lay hold upon her: and happy is every one that retaineth her. (19) The LORD by wisdom hath founded the earth; by understanding hath he established the heavens. (20) By his knowledge the depths are broken up, and the clouds drop down the dew."
+
+[palavras]
+lista = [
+    "1 | derakheha | NÓ derekh | subst. | ways",
+    "1 | derakheha | pronome 'her' = chokhmah, tevunah",
+    "2 | darkhe | NÓ derekh | subst. | [are] ways",
+    "3 | noam | NÓ noam | subst. | of kindness",
+    "4 | vekhal | NÓ kol | subst. | all",
+    "5 | netivoteha | NÓ netivah | subst. | pathways",
+    "5 | netivoteha | pronome 'her' = chokhmah, tevunah",
+    "6 | shalom | NÓ shalom | subst. | [are] well-being",
+]
+referentes_fora_do_verso = ["chokhmah", "tevunah"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 דְּרָכֶיהָ", "2 דַרְכֵי־", "3 נֹעַם", "4 וְכָל־", "5 נְתִיבוֹתֶיהָ", "6 שָׁלוֹם"]
+morfologia = ["1 derekh Ncbpc sufixo", "2 derekh Ncbsc", "3 noam Ncmsa", "4 kol Ncmsc", "5 netivah Ncbpc sufixo", "6 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Pv 3.17"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "[are] well-being"

@@ -1,0 +1,22 @@
+SOURCE @sl_137_8
+END SOURCE
+
+ITEM @sl_137_8
+    verso: Sl 137.8
+    palavra: 5
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: desejada
+    alcance: delimitado
+    situacao: Poeta deseja que alguém retribua a Babilônia
+    trecho_kjv: happy shall he be, that rewardeth thee as thou hast served us
+    evidencia: [implícito] he é o sujeito do piél (sheyshalem) que retribui (shalam); lakh é o dativo指向 bat (filha da Babilônia), destinatária da retribuição; gemulekh é o objeto direto da retribuição.
+    chain: bat -> DIRIGE_SE_A -> shalam -> INCIDE_SOBRE -> gemul
+    nota: Forma piél com shê de marca interrogativa/exclamativa dependente de ashre; a retribuição é desejada, não afirmada.
+    forma_he: שֶׁיְשַׁלֶּם
+    translit: sheyshalem
+    trecho_he: אַשְׁרֵי שֶׁיְשַׁלֶּם־לָךְ אֶת־גְּמוּלֵךְ
+    passage: Psa 137:8
+    contexto: Sl 137.5-138.2
+    estado: proposed
+END ITEM

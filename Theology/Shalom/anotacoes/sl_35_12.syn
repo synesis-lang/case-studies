@@ -1,0 +1,82 @@
+SOURCE @sl_35_12
+END SOURCE
+
+ITEM @sl_35_12
+    verso: Sl 35.12
+    passage: Psa 35:12
+    palavra: 1
+    forma_he: יְשַׁלְּמוּנִי
+    translit: yeshalemuni
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They rewarded me evil for good to the spoiling of my soul
+    trecho_he: יְשַׁלְּמוּנִי
+    evidencia: [implícito] the (ed_n) é o sujeito do verbo they rewarded (yeshalemuni), que age contra david (david) pelo sufixo -ni em yeshalemuni; o objeto direto é raah (raah_n), o mal pago no lugar de tovah (tovah), o bem recebido.
+    chain: ed_n -> EXERCE -> shalam
+    nota: O mal pago é delimitado pela preposição tachat ('for/instead of'), que marca a troca entre raah e tovah.
+    estado: proposed
+END ITEM
+
+ITEM @sl_35_12
+    verso: Sl 35.12
+    passage: Psa 35:12
+    palavra: 1
+    forma_he: יְשַׁלְּמוּנִי
+    translit: yeshalemuni
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They rewarded me evil for good to the spoiling of my soul
+    trecho_he: יְשַׁלְּמוּנִי רָעָה
+    evidencia: the (ed_n) é o sujeito do verbo they rewarded (yeshalemuni), que age contra david (david) pelo sufixo -ni em yeshalemuni; o objeto direto é raah (raah_n), o mal pago no lugar de tovah (tovah), o bem recebido.
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    nota: O mal pago é delimitado pela preposição tachat ('for/instead of'), que marca a troca entre raah e tovah.
+    estado: proposed
+END ITEM
+
+ITEM @sl_35_12
+    verso: Sl 35.12
+    passage: Psa 35:12
+    palavra: 1
+    forma_he: יְשַׁלְּמוּנִי
+    translit: yeshalemuni
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They rewarded me evil for good to the spoiling of my soul
+    trecho_he: יְשַׁלְּמוּנִי
+    evidencia: [implícito] ed_n é o sujeito do verbo they rewarded (yeshalemuni); o sufixo -ni em yeshalemuni indica david (david) como beneficiário da ação de pagar.
+    chain: shalam -> DIRIGE_SE_A -> david
+    nota: O mal pago é delimitado pela preposição tachat ('for/instead of'), que marca a troca entre raah e tovah.
+    estado: proposed
+END ITEM
+
+ITEM @sl_35_12
+    verso: Sl 35.12
+    passage: Psa 35:12
+    palavra: 1
+    forma_he: יְשַׁלְּמוּנִי
+    translit: yeshalemuni
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They rewarded me evil for good to the spoiling of my soul
+    trecho_he: יְשַׁלְּמוּנִי רָעָה תַּחַת טוֹבָה שְׁכוֹל
+    evidencia: ed_n é o sujeito do verbo they rewarded (yeshalemuni); a preposição shekhol le-' (to the spoiling of) liga o resultado do pagamento à destruição da nefesh (nefesh) de david.
+    chain: shalam -> RESULTA_EM -> shekhol
+    nota: O mal pago é delimitado pela preposição tachat ('for/instead of'), que marca a troca entre raah e tovah.
+    estado: proposed
+END ITEM

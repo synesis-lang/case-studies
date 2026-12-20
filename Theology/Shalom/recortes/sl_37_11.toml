@@ -1,0 +1,43 @@
+# Recorte Sl 37.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_37_11"
+versos = "Sl 37.11"
+passage = "Psa 37:11"
+contexto = "Sl 37.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 37.11"
+kjv = "But the meek shall inherit the earth; and shall delight themselves in the abundance of peace."
+he = "וַעֲנָוִים יִירְשׁוּ־אָרֶץ וְהִתְעַנְּגוּ עַל־רֹב שָׁלוֹם׃"
+translit = "vaanavim yirshu arets vehitanegu al rov shalom"
+contexto_referencia = "Sl 37.8-14"
+contexto_kjv = "(8) Cease from anger, and forsake wrath: fret not thyself in any wise to do evil. (9) For evildoers shall be cut off: but those that wait upon the LORD, they shall inherit the earth. (10) For yet a little while, and the wicked shall not be: yea, thou shalt diligently consider his place, and it shall not be. (11) But the meek shall inherit the earth; and shall delight themselves in the abundance of peace. (12) The wicked plotteth against the just, and gnasheth upon him with his teeth. (13) The Lord shall laugh at him: for he seeth that his day is coming. (14) The wicked have drawn out the sword, and have bent their bow, to cast down the poor and needy, and to slay such as be of upright conversation."
+
+[palavras]
+lista = [
+    "1 | vaanavim | NÓ anav_a | adj. | humble [people]",
+    "2 | yirshu | NÓ yarash | verbo | they will possess | sujeito: anav_a; objeto: erets",
+    "3 | arets | NÓ erets | subst. | [the] land",
+    "4 | vehitanegu | NÓ anog | verbo | they will take delight | sujeito: anav_a",
+    "6 | rov | NÓ rov | subst. | abundance",
+    "7 | shalom | NÓ shalom | subst. | of well-being",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וַעֲנָוִים", "2 יִירְשׁוּ־", "3 אָרֶץ", "4 וְהִתְעַנְּגוּ", "5 עַל־", "6 רֹב", "7 שָׁלוֹם"]
+morfologia = ["1 anav_a Aampa", "2 yarash Vqi3mp", "3 erets Ncbsa", "4 anog Vtq3cp", "6 rov Ncbsc", "7 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 37.11"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of well-being"

@@ -1,0 +1,22 @@
+SOURCE @2sm_10_19
+END SOURCE
+
+ITEM @2sm_10_19
+    verso: 2Sm 10.19
+    palavra: 10
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: reis servos de Hadadezer fazem acordo com Israel
+    trecho_kjv: they made peace with Israel, and served them
+    evidencia: the kings (melekh) são o sujeito do verbo shalam (vayashlimu); they made peace with Israel (yisrael), que é o destinatário do acordo; e depois served them (yisrael), indicando a natureza da relação de vassalagem.
+    chain: melekh -> EXERCE -> shalam -> DIRIGE_SE_A -> yisrael
+    nota: O objeto direto do verbo shalam é yisrael (palavra 12), não uma forma abstrata de 'paz'; a KJV traduz 'made peace with Israel'.
+    forma_he: וַיַּשְׁלִמוּ
+    translit: vayashlimu
+    trecho_he: וַיַּשְׁלִמוּ אֶת־יִשְׂרָאֵל
+    passage: 2Sa 10:19
+    contexto: 2Sm 10.16-11.3
+    estado: proposed
+END ITEM

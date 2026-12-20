@@ -1,0 +1,24 @@
+SOURCE @dn_4_1
+END SOURCE
+
+ITEM @dn_4_1
+    verso: Dn 4.1
+    palavra: 12
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei decreta bênção para todos os povos da terra
+    trecho_kjv: Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you.
+    evidencia: [implícito] Nebuchadnezzar (nevukhadnetsar) é o sujeito da fórmula de bênção; o sufixo -khon em shelamkhon refere-se aos destinatários am_n, umah_n e lishan, e o verbo yisge (segā) expressa o desejo de aumento de shelam.
+    chain: nevukhadnetsar -> DESEJA -> shelam -> DIRIGE_SE_A -> am_n
+    chain: shelam -> DIRIGE_SE_A -> umah_n
+    chain: shelam -> DIRIGE_SE_A -> lishan
+    nota: Forma aramaica shelam (H8001), não hebraica shalom (H7965). A fórmula é uma bênção epigráfica com desejo de multiplicação (yisge, 'may it increase').
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    trecho_he: שְׁלָמְכוֹן יִשְׂגֵּא
+    passage: Dan 4:1
+    contexto: Dn 3.28-4.4
+    estado: proposed
+END ITEM

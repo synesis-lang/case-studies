@@ -1,0 +1,122 @@
+SOURCE @is_9_7
+END SOURCE
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    evidencia: peace (shalom) aparece coordenado com the dominion (misrah) pela preposição l- de增 (lemarbeh ... ulshalom), formando um sujeito do predicado "there shall be no end" (en qets). O crescimento (marveh) qualifica ambos.
+    chain: shalom -> ASSOCIA_SE_A -> misrah
+    nota: O hebraico tem lamed na preposição (lemarbeh ... ulshalom), ligando o crescimento aos dois termos como o que os qualifica.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם אֵין־קֵץ
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    evidencia: [implícito] his é o pronome possessivo que se refere ao filho de 9.6 (ben_n), cujo governo e cuja paz crescem sem fim.
+    chain: shalom -> PROCEDE_DE -> ben_n
+    nota: O possessivo his não tem nó próprio; o referente é o filho anunciado em 9.6.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    evidencia: peace (shalom) é o sujeito do predicado en qets (there shall be no end), que afirma a continuidade sem limite.
+    chain: shalom -> EXERCE -> qets
+    nota: A negação (en = não há) não muda a relação; shalom é o termo de cujo fim não há.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end, upon the throne of David
+    evidencia: a preposição al (upon) liga o crescimento do governo e da paz ao throne (kise) de David (david), que é o lugar onde essa paz se establish.
+    chain: shalom -> RESIDE_EM -> kise
+    nota: O hebraico usa al (sobre) para ligar o crescimento ao trono e ao reino.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא דָוִד
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom
+    evidencia: a preposição al (upon) ligada ao reino (mamlekhet) pelo mesmo l- do crescimento, indicando que a paz reside também no reino.
+    chain: shalom -> RESIDE_EM -> mamlakhah
+    nota: O reino é de David (mamlakhto, com sufixo possessivo = david).
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא דָוִד וְעַל־מַמְלַכְתּוֹ
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia crescimento sem fim do governo do filho
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    evidencia: the increase (marveh) qualifica o governo (misrah) e a paz (shalom) como o que cresce, sendo o lamed de增 compartilhado entre os dois termos.
+    chain: marveh -> QUALIFICA -> shalom
+    nota: O crescimento é o que qualifica tanto o governo quanto a paz.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם
+    passage: Isa 9:7
+    contexto: Is 9.4-10
+    estado: proposed
+END ITEM

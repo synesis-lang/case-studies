@@ -1,0 +1,43 @@
+SOURCE @gn_15_15
+END SOURCE
+
+ITEM @gn_15_15
+    verso: Gn 15.15
+    passage: Gen 15:15
+    palavra: 5
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete a Abraão que morrerá em boa velhice
+    contexto: morte
+    trecho_kjv: And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age
+    trecho_he: בְּשָׁלוֹם
+    evidencia: [implícito] avram é o sujeito do verbo tavo (ir); beshalom é a circunstância da ação, ligada ao verbo por preposição b-.
+    chain: avram -> EXERCE -> shalom
+    nota: A promessa é proferida por yhwh no contexto (vv. 17-18), mas o pronome 'thou' refere-se a avram.
+    estado: to_confirm
+    revisao: Revisão automática: 'beshalom' é a circunstância de 'tavo' ('irás em paz'); só por largueza se diria que avram é quem 'tem' a paz.
+END ITEM
+
+ITEM @gn_15_15
+    verso: Gn 15.15
+    passage: Gen 15:15
+    palavra: 5
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete a Abraão que morrerá em boa velhice
+    contexto: morte
+    trecho_kjv: And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age
+    trecho_he: תָּבוֹא אֶל־אֲבֹתֶיךָ בְּשָׁלוֹם
+    evidencia: avram é o sujeito do verbo tavo; avotekha (pais/antepassados) é o destino da ação, regido pela preposição el-.
+    chain: shalom -> MEIO_DE -> bo
+    nota: O verbo tavo (ir) não pertence à raiz שׁלם mas é o verbo da oração em que shalom aparece como circunstância.
+    estado: proposed
+END ITEM

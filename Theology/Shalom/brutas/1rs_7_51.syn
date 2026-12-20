@@ -1,0 +1,24 @@
+SOURCE @1rs_7_51
+END SOURCE
+
+ITEM @1rs_7_51
+    verso: 1Rs 7.51
+    palavra: 1
+    lema: shalam
+    termo_kjv: ended
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão conclui toda a obra feita para o templo
+    trecho_kjv: So was ended all the work that king Solomon made for the house of the LORD
+    evidencia: O verbo shalam (vatishlam) tem como sujeito melakhah (hamelakhah), a obra que foi completada; kol (kal) é o quantificador que engloba toda a obra; melekh (hamelekh) é o título de shelomoh (palavra 7), o agente que fez a obra; yhwh (YHWH) é o possessivo de bayit (bet), a casa para a qual a obra foi feita.
+    chain: melekhet -> EXERCE -> shalam
+    chain: kol -> QUALIFICA -> melekhet
+    chain: shelomoh -> EXERCE -> melekhet -> DIRIGE_SE_A -> bayit -> ASSOCIA_SE_A -> yhwh
+    nota: O verbo shalam é em Qal, terceira pessoa feminina singular; a KJV traduz como 'ended', indicando conclusão da obra.
+    forma_he: וַתִּשְׁלַם
+    translit: vatishlam
+    trecho_he: וַתִּשְׁלַם כָּל־הַמְּלָאכָה
+    passage: 1Ki 7:51
+    contexto: 1Rs 7.48-8.3
+    estado: proposed
+END ITEM

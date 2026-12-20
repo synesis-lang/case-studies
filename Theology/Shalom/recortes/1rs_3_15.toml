@@ -1,0 +1,56 @@
+# Recorte 1Rs 3.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_3_15"
+versos = "1Rs 3.15"
+passage = "1Ki 3:15"
+contexto = "1Rs 3.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 3.15"
+kjv = "And Solomon awoke; and, behold, it was a dream. And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings, and made a feast to all his servants."
+he = "וַיִּקַץ שְׁלֹמֹה וְהִנֵּה חֲלוֹם וַיָּבוֹא יְרוּשָׁלִַם וַיַּעֲמֹד לִפְנֵי אֲרוֹן בְּרִית־אֲדֹנָי וַיַּעַל עֹלוֹת וַיַּעַשׂ שְׁלָמִים וַיַּעַשׂ מִשְׁתֶּה לְכָל־עֲבָדָיו׃"
+translit = "vayiqats shelomoh vehineh chalom vayavo yerushalaim vayaamod lifne aron berit adonay vayaal olot vayaas shelamim vayaas mishteh lekhal avadayv"
+contexto_referencia = "1Rs 3.12-18"
+contexto_kjv = "(12) Behold, I have done according to thy words: lo, I have given thee a wise and an understanding heart; so that there was none like thee before thee, neither after thee shall any arise like unto thee. (13) And I have also given thee that which thou hast not asked, both riches, and honour: so that there shall not be any among the kings like unto thee all thy days. (14) And if thou wilt walk in my ways, to keep my statutes and my commandments, as thy father David did walk, then I will lengthen thy days. (15) And Solomon awoke; and, behold, it was a dream. And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings, and made a feast to all his servants. (16) Then came there two women, that were harlots, unto the king, and stood before him. (17) And the one woman said, O my lord, I and this woman dwell in one house; and I was delivered of a child with her in the house. (18) And it came to pass the third day after that I was delivered, that this woman was delivered also: and we were together; there was no stranger with us in the house, save we two in the house."
+
+[palavras]
+lista = [
+    "1 | vayiqats | NÓ yaqats | verbo | he awoke | sujeito: shelomoh",
+    "2 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "4 | chalom | NÓ chalom | subst. | [it was] a dream",
+    "5 | vayavo | NÓ bo | verbo | he went | sujeito: shelomoh",
+    "6 | yerushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "7 | vayaamod | NÓ amad_v | verbo | he stood | sujeito: shelomoh",
+    "8 | lifne | NÓ paneh | subst. | ",
+    "9 | aron | NÓ aron | subst. | the ark",
+    "10 | berit | NÓ berit | subst. | of the covenant",
+    "11 | adonay | NÓ adonay | subst. | Lord",
+    "12 | vayaal | NÓ alah_v | verbo | he offered up | sujeito: shelomoh",
+    "13 | olot | NÓ olah | subst. | burnt offerings",
+    "14 | vayaas | NÓ asah | verbo | he made | sujeito: shelomoh; objeto: shelem",
+    "15 | shelamim | NÓ shelem | subst. | peace offerings",
+    "16 | vayaas | NÓ asah | verbo | he made | sujeito: shelomoh; objeto: mishteh",
+    "17 | mishteh | NÓ mishteh | subst. | a feast",
+    "18 | lekhal | NÓ kol | subst. | all",
+    "19 | avadayv | NÓ eved | subst. | servants",
+    "19 | avadayv | pronome 'his' = shelomoh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david"]
+
+[analise]
+formas = ["1 וַיִּקַץ", "2 שְׁלֹמֹה", "3 וְהִנֵּה", "4 חֲלוֹם", "5 וַיָּבוֹא", "6 יְרוּשָׁלִַם", "7 וַיַּעֲמֹד", "8 לִפְנֵי", "9 אֲרוֹן", "10 בְּרִית־", "11 אֲדֹנָי", "12 וַיַּעַל", "13 עֹלוֹת", "14 וַיַּעַשׂ", "15 שְׁלָמִים", "16 וַיַּעַשׂ", "17 מִשְׁתֶּה", "18 לְכָל־", "19 עֲבָדָיו"]
+morfologia = ["1 yaqats Vqw3ms", "2 shelomoh Np", "4 chalom Ncmsa", "5 bo Vqw3ms", "6 yerushalaim Np", "7 amad_v Vqw3ms", "8 paneh Ncbpc", "9 aron Ncbsc", "10 berit Ncfsc", "11 adonay Ncmpc sufixo", "12 alah_v Vhw3ms", "13 olah Ncfpa", "14 asah Vqw3ms", "15 shelem Ncmpa", "16 asah Vqw3ms", "17 mishteh Ncmsa", "18 kol Ncmsc", "19 eved Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 3.15"
+palavra = 15
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

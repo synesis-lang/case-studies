@@ -1,0 +1,123 @@
+SOURCE @1sm_20_7
+END SOURCE
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: If he say thus, It is well; thy servant shall have peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan, cujo consentimento é hipotético; shalom é o predicativo do que será de eved (David), chamado "thy servant"; a oração condicional afirma o resultado.
+    chain: av -> CONCEDE -> shalom
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: If he say thus, It is well; thy servant shall have peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan, cujo consentimento é hipotético; shalom é o predicativo do que será de eved (David), chamado "thy servant"; a oração condicional afirma o resultado.
+    chain: shalom -> DIRIGE_SE_A -> david
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: It is well; thy servant shall have peace
+    trecho_he: יֹאמַר טוֹב שָׁלוֹם
+    evidencia: he é av (Saul), o pai de Jonathan; yomar ("say") é o verbo da condicional que antecede shalom como predicativo do resultado; a resposta favorável do pai produz shalom.
+    chain: amar -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    estado: to_confirm
+    revisao: Revisão automática: o objeto marcado de 'yomar' é 'tov'; só sob leitura ampla o dito 'it is well' equivale a anunciar a paz.
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: It is well; thy servant shall have peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he é av (Saul), o pai de Jonathan; yomar ("say") é o verbo da condicional que antecede shalom como predicativo do resultado; a resposta favorável do pai produz shalom.
+    chain: av -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como "peace"; a glosa do texto hebraico é "safety".
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: If he say thus, It is well; thy servant shall have peace: but if he be very wroth, then be sure that evil is determined by him.
+    trecho_he: שָׁלוֹם לְעַבְדֶּךָ
+    evidencia: 'thy servant shall have peace' — o servo é quem tem a paz
+    chain: eved -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @1sm_20_7
+    verso: 1Sm 20.7
+    passage: 1Sa 20:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: resposta do rei dirá a Davi se ele está a salvo
+    contexto: seguranca
+    trecho_kjv: If he say thus, It is well; thy servant shall have peace: but if he be very wroth, then be sure that evil is determined by him.
+    trecho_he: יֹאמַר טוֹב שָׁלוֹם
+    evidencia: a paz depende da condição 'if he say thus, it is well'
+    chain: shalom -> PROCEDE_DE -> amar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

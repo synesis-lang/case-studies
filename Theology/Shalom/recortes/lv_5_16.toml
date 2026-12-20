@@ -1,0 +1,54 @@
+# Recorte Lv 5.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_5_16"
+versos = "Lv 5.16"
+passage = "Lev 5:16"
+contexto = "Lv 5.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 5.16"
+kjv = "And he shall make amends for the harm that he hath done in the holy thing, and shall add the fifth part thereto, and give it unto the priest: and the priest shall make an atonement for him with the ram of the trespass offering, and it shall be forgiven him."
+he = "וְאֵת אֲשֶׁר חָטָא מִן־הַקֹּדֶשׁ יְשַׁלֵּם וְאֶת־חֲמִישִׁתוֹ יוֹסֵף עָלָיו וְנָתַן אֹתוֹ לַכֹּהֵן וְהַכֹּהֵן יְכַפֵּר עָלָיו בְּאֵיל הָאָשָׁם וְנִסְלַח לוֹ׃"
+translit = "veet asher chata min haqodesh yeshalem veet chamishito yosef alayv venatan oto lakohen vehakohen yekhaper alayv beel haasham venislach lo"
+contexto_referencia = "Lv 5.13-19"
+contexto_kjv = "(13) And the priest shall make an atonement for him as touching his sin that he hath sinned in one of these, and it shall be forgiven him: and the remnant shall be the priest's, as a meat offering. (14) And the LORD spake unto Moses, saying, (15) If a soul commit a trespass, and sin through ignorance, in the holy things of the LORD; then he shall bring for his trespass unto the LORD a ram without blemish out of the flocks, with thy estimation by shekels of silver, after the shekel of the sanctuary, for a trespass offering: (16) And he shall make amends for the harm that he hath done in the holy thing, and shall add the fifth part thereto, and give it unto the priest: and the priest shall make an atonement for him with the ram of the trespass offering, and it shall be forgiven him. (17) And if a soul sin, and commit any of these things which are forbidden to be done by the commandments of the LORD; though he wist it not, yet is he guilty, and shall bear his iniquity. (18) And he shall bring a ram without blemish out of the flock, with thy estimation, for a trespass offering, unto the priest: and the priest shall make an atonement for him concerning his ignorance wherein he erred and wist it not, and it shall be forgiven him. (19) It is a trespass offering: he hath certainly trespassed against the LORD."
+
+[palavras]
+lista = [
+    "3 | chata | NÓ chata | verbo | he sinned | sujeito: nefesh",
+    "5 | haqodesh | NÓ qodesh | subst. | thing",
+    "6 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: nefesh; objeto: chata",
+    "8 | chamishito | NÓ chamishit | subst. | its",
+    "8 | chamishito | pronome 'fifth' = qodesh",
+    "9 | yosef | NÓ yasaf | verbo | let him add | sujeito: nefesh",
+    "10 | alayv | pronome 'it' = qodesh",
+    "11 | venatan | NÓ natan_v | verbo | he will give | sujeito: nefesh",
+    "12 | oto | pronome 'it' = qodesh",
+    "13 | lakohen | NÓ kohen | subst. | priest",
+    "14 | vehakohen | NÓ kohen | subst. | priest",
+    "15 | yekhaper | NÓ kiper | verbo | he will make atonement | sujeito: kohen",
+    "16 | alayv | pronome 'him' = nefesh",
+    "17 | beel | NÓ ayil | subst. | the ram",
+    "18 | haasham | NÓ asham | subst. | the guilt offering",
+    "19 | venislach | NÓ salach | verbo | it will be forgiven",
+    "20 | lo | pronome 'him' = nefesh",
+]
+referentes_fora_do_verso = ["nefesh"]
+nomes_no_contexto = ["mosheh", "yhwh"]
+
+[analise]
+formas = ["1 וְאֵת", "2 אֲשֶׁר", "3 חָטָא", "4 מִן־", "5 הַקֹּדֶשׁ", "6 יְשַׁלֵּם", "7 וְאֶת־", "8 חֲמִישִׁתוֹ", "9 יוֹסֵף", "10 עָלָיו", "11 וְנָתַן", "12 אֹתוֹ", "13 לַכֹּהֵן", "14 וְהַכֹּהֵן", "15 יְכַפֵּר", "16 עָלָיו", "17 בְּאֵיל", "18 הָאָשָׁם", "19 וְנִסְלַח", "20 לוֹ"]
+morfologia = ["3 chata Vqp3ms", "5 qodesh Ncmsa", "6 shalam Vpi3ms", "8 chamishit Ncfsc sufixo", "9 yasaf Vhj3ms", "11 natan_v Vqq3ms", "13 kohen Ncmsa", "14 kohen Ncmsa", "15 kiper Vpi3ms", "17 ayil Ncmsc", "18 asham Ncmsa", "19 salach VNq3ms"]
+
+[[ocorrencias]]
+verso = "Lv 5.16"
+palavra = 6
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "amends"
+glosa = "he will repay"

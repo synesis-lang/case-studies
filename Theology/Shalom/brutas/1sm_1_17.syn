@@ -1,0 +1,62 @@
+SOURCE @1sm_1_17
+END SOURCE
+
+ITEM @1sm_1_17
+    verso: 1Sm 1.17
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eli despede Haná com fórmula de bênção
+    trecho_kjv: Go in peace
+    evidencia: [implícito] Eli é o sujeito do verbo amar (amar) que profere a fórmula de despedida lekhi (hlkh_v) leshalom (shalom); a preposição le e a ausência de qualquer qualificação deixam o alcance aberto.
+    chain: eli -> ANUNCIA -> shalom
+    nota: Fórmula de despedida/benção sem qualificação; a KJV traduz 'Go in peace' como duas palavras, enquanto o hebraico usa lekhi (ir) + leshalom (preposição + shalom).
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיֹּאמֶר לְכִי לְשָׁלוֹם
+    passage: 1Sa 1:17
+    contexto: 1Sm 1.14-20
+    estado: proposed
+END ITEM
+
+ITEM @1sm_1_17
+    verso: 1Sm 1.17
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eli despede Haná com fórmula de bênção
+    trecho_kjv: Go in peace
+    evidencia: [implícito] Chaná é o beneficiário da despedida: o verbo lekhi (hlkh_v), sujeito dela, é seguido da preposição le com shalom, indicando a direção da bênção.
+    chain: shalom -> DIRIGE_SE_A -> chanah
+    nota: Fórmula de despedida/benção sem qualificação; a KJV traduz 'Go in peace' como duas palavras, enquanto o hebraico usa lekhi (ir) + leshalom (preposição + shalom).
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיֹּאמֶר לְכִי לְשָׁלוֹם
+    passage: 1Sa 1:17
+    contexto: 1Sm 1.14-20
+    estado: proposed
+END ITEM
+
+ITEM @1sm_1_17
+    verso: 1Sm 1.17
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eli despede Haná com fórmula de bênção
+    trecho_kjv: Go in peace
+    evidencia: O verbo lekhi (hlkh_v), 'go', é o meio pelo qual se deseja shalom (shalom) a Chaná; a preposição le liga o verbo de ir ao substantivo.
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida/benção sem qualificação; a KJV traduz 'Go in peace' como duas palavras, enquanto o hebraico usa lekhi (ir) + leshalom (preposição + shalom).
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיֹּאמֶר לְכִי לְשָׁלוֹם
+    passage: 1Sa 1:17
+    contexto: 1Sm 1.14-20
+    estado: proposed
+END ITEM

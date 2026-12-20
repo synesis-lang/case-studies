@@ -1,0 +1,43 @@
+# Recorte Sl 119.165 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_119_165"
+versos = "Sl 119.165"
+passage = "Psa 119:165"
+contexto = "Sl 119.162-168"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 119.165"
+kjv = "Great peace have they which love thy law: and nothing shall offend them."
+he = "שָׁלוֹם רָב לְאֹהֲבֵי תוֹרָתֶךָ וְאֵין־לָמוֹ מִכְשׁוֹל׃"
+translit = "shalom rav leohave toratekha veen lamo mikhshol"
+contexto_referencia = "Sl 119.162-168"
+contexto_kjv = "(162) I rejoice at thy word, as one that findeth great spoil. (163) I hate and abhor lying: but thy law do I love. (164) Seven times a day do I praise thee because of thy righteous judgments. (165) Great peace have they which love thy law: and nothing shall offend them. (166) LORD, I have hoped for thy salvation, and done thy commandments. (167) My soul hath kept thy testimonies; and I love them exceedingly. (168) I have kept thy precepts and thy testimonies: for all my ways are before thee."
+
+[palavras]
+lista = [
+    "1 | shalom | NÓ shalom | subst. | peace",
+    "2 | rav | NÓ rav_a | adj. | great",
+    "3 | leohave | NÓ ahev | verbo | [those who] love | objeto: torah",
+    "4 | toratekha | NÓ torah | subst. | law",
+    "4 | toratekha | pronome '(of) your' = yhwh",
+    "7 | mikhshol | NÓ mikhshol | subst. | a stumbling block",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 שָׁלוֹם", "2 רָב", "3 לְאֹהֲבֵי", "4 תוֹרָתֶךָ", "5 וְאֵין־", "6 לָמוֹ", "7 מִכְשׁוֹל"]
+morfologia = ["1 shalom Ncmsa", "2 rav_a Aamsa", "3 ahev Vqrmpc", "4 torah Ncfsc sufixo", "7 mikhshol Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 119.165"
+palavra = 1
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

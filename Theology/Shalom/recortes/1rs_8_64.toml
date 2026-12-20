@@ -1,0 +1,71 @@
+# Recorte 1Rs 8.64 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_8_64"
+versos = "1Rs 8.64"
+passage = "1Ki 8:64"
+contexto = "1Rs 8.61-9.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 8.64"
+kjv = "The same day did the king hallow the middle of the court that was before the house of the LORD: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings."
+he = "בַּיּוֹם הַהוּא קִדַּשׁ הַמֶּלֶךְ אֶת־תּוֹךְ הֶחָצֵר אֲשֶׁר לִפְנֵי בֵית־יְהוָה כִּי־עָשָׂה שָׁם אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים כִּי־מִזְבַּח הַנְּחֹשֶׁת אֲשֶׁר לִפְנֵי יְהוָה קָטֹן מֵהָכִיל אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים׃"
+translit = "bayom hahu qidash hamelekh et tokh hechatser asher lifne vet YHWH ki asah sham et haolah veet haminchah veet chelve hashelamim ki mizbach hanechoshet asher lifne YHWH qaton mehakhil et haolah veet haminchah veet chelve hashelamim"
+contexto_referencia = "1Rs 8.61-9.1"
+contexto_kjv = "(61) Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments, as at this day. (62) And the king, and all Israel with him, offered sacrifice before the LORD. (63) And Solomon offered a sacrifice of peace offerings, which he offered unto the LORD, two and twenty thousand oxen, and an hundred and twenty thousand sheep. So the king and all the children of Israel dedicated the house of the LORD. (64) The same day did the king hallow the middle of the court that was before the house of the LORD: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings. (65) And at that time Solomon held a feast, and all Israel with him, a great congregation, from the entering in of Hamath unto the river of Egypt, before the LORD our God, seven days and seven days, even fourteen days. (66) On the eighth day he sent the people away: and they blessed the king, and went unto their tents joyful and glad of heart for all the goodness that the LORD had done for David his servant, and for Israel his people. (1) And it came to pass, when Solomon had finished the building of the house of the LORD, and the king's house, and all Solomon's desire which he was pleased to do,"
+
+[palavras]
+lista = [
+    "1 | bayom | NÓ yom | subst. | day",
+    "3 | qidash | NÓ qadash | verbo | he consecrated | sujeito: melekh; objeto: tavekh",
+    "4 | hamelekh | NÓ melekh | subst. | king",
+    "6 | tokh | NÓ tavekh | subst. | the middle",
+    "7 | hechatser | NÓ chatser | subst. | the courtyard",
+    "9 | lifne | NÓ paneh | subst. | before",
+    "10 | vet | NÓ bayit | subst. | the house",
+    "11 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "13 | asah | NÓ asah | verbo | he offered | sujeito: melekh; objeto: olah, minchah, chelev",
+    "16 | haolah | NÓ olah | subst. | offering[s]",
+    "18 | haminchah | NÓ minchah | subst. | offering[s]",
+    "20 | chelve | NÓ chelev | subst. | the fat(s)",
+    "21 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "23 | mizbach | NÓ mizbeach | subst. | the altar",
+    "24 | hanechoshet | NÓ nechoshet | subst. | bronze",
+    "26 | lifne | NÓ paneh | subst. | before",
+    "27 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "28 | qaton | NÓ qaton | adj. | [was too] small",
+    "29 | mehakhil | NÓ kul | verbo | containing | sujeito: mizbeach",
+    "31 | haolah | NÓ olah | subst. | offering[s]",
+    "33 | haminchah | NÓ minchah | subst. | offering[s]",
+    "35 | chelve | NÓ chelev | subst. | the fat(s)",
+    "36 | hashelamim | NÓ shelem | subst. | the peace offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chamat", "david", "lev", "mitsrayim", "shelomoh", "yisrael"]
+
+[analise]
+formas = ["1 בַּיּוֹם", "2 הַהוּא", "3 קִדַּשׁ", "4 הַמֶּלֶךְ", "5 אֶת־", "6 תּוֹךְ", "7 הֶחָצֵר", "8 אֲשֶׁר", "9 לִפְנֵי", "10 בֵית־", "11 יְהוָה", "12 כִּי־", "13 עָשָׂה", "14 שָׁם", "15 אֶת־", "16 הָעֹלָה", "17 וְאֶת־", "18 הַמִּנְחָה", "19 וְאֵת", "20 חֶלְבֵי", "21 הַשְּׁלָמִים", "22 כִּי־", "23 מִזְבַּח", "24 הַנְּחֹשֶׁת", "25 אֲשֶׁר", "26 לִפְנֵי", "27 יְהוָה", "28 קָטֹן", "29 מֵהָכִיל", "30 אֶת־", "31 הָעֹלָה", "32 וְאֶת־", "33 הַמִּנְחָה", "34 וְאֵת", "35 חֶלְבֵי", "36 הַשְּׁלָמִים"]
+morfologia = ["1 yom Ncmsa", "3 qadash Vpp3ms", "4 melekh Ncmsa", "6 tavekh Ncmsc", "7 chatser Ncbsa", "9 paneh Ncbpc", "10 bayit Ncmsc", "11 yhwh Np", "13 asah Vqp3ms", "16 olah Ncfsa", "18 minchah Ncfsa", "20 chelev Ncmpc", "21 shelem Ncmpa", "23 mizbeach Ncmsc", "24 nechoshet Ncfsa", "26 paneh Ncbpc", "27 yhwh Np", "28 qaton Aamsa", "29 kul Vhc", "31 olah Ncfsa", "33 minchah Ncfsa", "35 chelev Ncmpc", "36 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "1Rs 8.64"
+palavra = 21
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"
+
+[[ocorrencias]]
+verso = "1Rs 8.64"
+palavra = 36
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

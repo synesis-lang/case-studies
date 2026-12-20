@@ -1,0 +1,22 @@
+SOURCE @is_33_7
+END SOURCE
+
+ITEM @is_33_7
+    verso: Is 33.7
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mensageiros de uma negociação de rendição choram amargamente
+    trecho_kjv: the ambassadors of peace shall weep bitterly
+    evidencia: O estado construto malakhe (mensageiros) tem shalom como qualificador: os mensageiros são mensageiros de paz, ou seja, de uma negociação. mar (amargo) qualifica o choro dos mensageiros.
+    chain: shalom -> QUALIFICA -> malakh
+    nota: A KJV traduz 'peace' como 'of peace' no genitivo hebraico; os mensageiros de shalom são mensageiros diplomáticos, não portadores de bem-estar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: מַלְאֲכֵי שָׁלוֹם מַר יִבְכָּיוּן
+    passage: Isa 33:7
+    contexto: Is 33.4-10
+    estado: proposed
+END ITEM

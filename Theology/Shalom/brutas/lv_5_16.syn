@@ -1,0 +1,23 @@
+SOURCE @lv_5_16
+END SOURCE
+
+ITEM @lv_5_16
+    verso: Lv 5.16
+    palavra: 6
+    lema: shalam
+    termo_kjv: amends
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: transgressor de santuário deve compensar o dano
+    trecho_kjv: he shall make amends for the harm that he hath done in the holy thing
+    evidencia: [implícito] he é o sujeito oculto de yeshalem (shalam), que se refere a nefesh do contexto; chata (harm) é o objeto do verbo shalam, o que deve ser compensado; qodesh (holy thing) é a esfera do dano, introduzida pela preposição min.
+    chain: nefesh -> EXERCE -> shalam -> INCIDE_SOBRE -> chata
+    chain: shalam -> MEIO_DE -> qodesh
+    nota: A KJV traduz yeshalem como 'amends' (substantivo), enquanto o hebraico é o verbo Piel 'ele compensará'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אֲשֶׁר חָטָא מִן־הַקֹּדֶשׁ יְשַׁלֵּם
+    passage: Lev 5:16
+    contexto: Lv 5.13-19
+    estado: proposed
+END ITEM

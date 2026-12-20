@@ -1,0 +1,62 @@
+SOURCE @1rs_15_3
+END SOURCE
+
+ITEM @1rs_15_3
+    verso: 1Rs 15.3
+    palavra: 11
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: delimitado
+    situacao: Abião não tinha coração íntegro com o Senhor
+    trecho_kjv: and his heart was not perfect with the LORD his God, as the heart of David his father.
+    evidencia: shalem é o predicado da oração negada (velo hayah levavo shalem); im (com) delimita a quem o coração não foi íntegro: yhwh; kilvav david (como o coração de David) é a comparação que o texto opõe ao estado negado de aviyam.
+    chain: shalem -> OPOE_SE_A -> david
+    nota: A negação (velo, "não") recai sobre toda a oração: o coração de Abião não foi shalem com yhwh, enquanto o coração de David serve de padrão comparado.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה כִּלְבַב דָּוִד
+    passage: 1Ki 15:3
+    contexto: 1Rs 14.31-15.6
+    estado: proposed
+END ITEM
+
+ITEM @1rs_15_3
+    verso: 1Rs 15.3
+    palavra: 11
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: delimitado
+    situacao: Abião não tinha coração íntegro com o Senhor
+    trecho_kjv: his heart was not perfect with the LORD
+    evidencia: levav (coração) é o sujeito da oração negada; shalem é o predicado; im (com) liga shalem a yhwh como a quem o coração não foi íntegro.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: A negação (velo, "não") recai sobre toda a oração: o coração de Abião não foi shalem com yhwh, enquanto o coração de David serve de padrão comparado.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה
+    passage: 1Ki 15:3
+    contexto: 1Rs 14.31-15.6
+    estado: proposed
+END ITEM
+
+ITEM @1rs_15_3
+    verso: 1Rs 15.3
+    palavra: 11
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: delimitado
+    situacao: Abião não tinha coração íntegro com o Senhor
+    trecho_kjv: his heart was not perfect with the LORD his God
+    evidencia: [implícito] levavo é o sujeito da oração negada (velo hayah levavo shalem); o sufixo pronominal indica que o coração é de aviyam, aquele cujo coração não foi shalem.
+    chain: shalem -> EXERCE -> aviyam
+    nota: A negação (velo, "não") recai sobre toda a oração: o coração de Abião não foi shalem com yhwh, enquanto o coração de David serve de padrão comparado.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם
+    passage: 1Ki 15:3
+    contexto: 1Rs 14.31-15.6
+    estado: proposed
+END ITEM

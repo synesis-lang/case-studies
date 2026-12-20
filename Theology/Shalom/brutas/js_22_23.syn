@@ -1,0 +1,24 @@
+SOURCE @js_22_23
+END SOURCE
+
+ITEM @js_22_23
+    verso: Js 22.23
+    palavra: 16
+    lema: shelem
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: tribos mencionam ofertas que poderiam ser feitas no altar
+    trecho_kjv: or if to offer peace offerings thereon
+    evidencia: [implícito] os filhos de Rúben e de Gade são o sujeito de laasot (fazer) e de lehaalot (ofertar), que se coordenam com a oferta de shelem (oferta pacífica) sobre o mizbeach (altar). A oração condicional ('or if') é hipotética.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    chain: shelem -> INCIDE_SOBRE -> mizbeach
+    nota: O hebraico traz shelamim (forma plural, Strong H8002), traduzido na KJV como 'peace offerings'; o termo_kjv registra apenas 'peace'.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְאִם־לַעֲשׂוֹת עָלָיו זִבְחֵי שְׁלָמִים
+    passage: Jos 22:23
+    contexto: Js 22.20-26
+    estado: proposed
+END ITEM

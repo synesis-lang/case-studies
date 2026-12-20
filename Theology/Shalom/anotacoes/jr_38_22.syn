@@ -1,0 +1,42 @@
+SOURCE @jr_38_22
+END SOURCE
+
+ITEM @jr_38_22
+    verso: Jr 38.22
+    passage: Jer 38:22
+    palavra: 20
+    forma_he: שְׁלֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigos de confiança enganaram o rei e o abandonaram
+    contexto: convivio; engano
+    trecho_kjv: Thy friends have set thee on, and have prevailed against thee
+    trecho_he: אַנְשֵׁי שְׁלֹמֶךָ
+    evidencia: «anshe shelomekha»: genitivo; são os homens da tua paz, os amigos.
+    chain: shalom -> QUALIFICA -> ish
+    estado: revised
+    revisao: Revisão automática: antes, yakhol INCIDE_SOBRE shalom
+END ITEM
+
+ITEM @jr_38_22
+    verso: Jr 38.22
+    passage: Jer 38:22
+    palavra: 20
+    forma_he: שְׁלֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigos de confiança enganaram o rei e o abandonaram
+    contexto: convivio; engano
+    trecho_kjv: Thy friends have set thee on, and have prevailed against thee
+    trecho_he: מֶלֶךְ בָּבֶל וְהֵנָּה אֹמְרוֹת הִסִּיתוּךָ וְיָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ
+    evidencia: "shelomekha" = 'a tua paz', o paz do rei como possuidor
+    chain: melekh -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

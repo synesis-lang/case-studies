@@ -1,0 +1,85 @@
+# Recorte 1Cr 12.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_12_18"
+versos = "1Cr 12.18"
+passage = "1Ch 12:18"
+contexto = "1Cr 12.15-21"
+verso_hebraico = "12.19"
+observacao = ""
+
+[texto]
+referencia = "1Cr 12.18"
+kjv = "Then the spirit came upon Amasai, who was chief of the captains, and he said, Thine are we, David, and on thy side, thou son of Jesse: peace, peace be unto thee, and peace be to thine helpers; for thy God helpeth thee. Then David received them, and made them captains of the band."
+he = "וְרוּחַ לָבְשָׁה אֶת־עֲמָשַׂי רֹאשׁ הַשָּׁלִישִׁים לְךָ דָוִיד וְעִמְּךָ בֶן־יִשַׁי שָׁלוֹם שָׁלוֹם לְךָ וְשָׁלוֹם לְעֹזְרֶךָ כִּי עֲזָרְךָ אֱלֹהֶיךָ וַיְקַבְּלֵם דָּוִיד וַיִּתְּנֵם בְּרָאשֵׁי הַגְּדוּד׃"
+translit = "veruach lavshah et amasay rosh hashalishim lekha david veimekha ven yishay shalom shalom lekha veshalom leozrekha ki azarkha elohekha vayqablem david vayitnem berashe hagdud"
+contexto_referencia = "1Cr 12.15-21"
+contexto_kjv = "(15) These are they that went over Jordan in the first month, when it had overflown all his banks; and they put to flight all them of the valleys, both toward the east, and toward the west. (16) And there came of the children of Benjamin and Judah to the hold unto David. (17) And David went out to meet them, and answered and said unto them, If ye be come peaceably unto me to help me, mine heart shall be knit unto you: but if ye be come to betray me to mine enemies, seeing there is no wrong in mine hands, the God of our fathers look thereon, and rebuke it. (18) Then the spirit came upon Amasai, who was chief of the captains, and he said, Thine are we, David, and on thy side, thou son of Jesse: peace, peace be unto thee, and peace be to thine helpers; for thy God helpeth thee. Then David received them, and made them captains of the band. (19) And there fell some of Manasseh to David, when he came with the Philistines against Saul to battle: but they helped them not: for the lords of the Philistines upon advisement sent him away, saying, He will fall to his master Saul to the jeopardy of our heads. (20) As he went to Ziklag, there fell to him of Manasseh, Adnah, and Jozabad, and Jediael, and Michael, and Jozabad, and Elihu, and Zilthai, captains of the thousands that were of Manasseh. (21) And they helped David against the band of the rovers: for they were all mighty men of valour, and were captains in the host."
+
+[palavras]
+lista = [
+    "1 | veruach | NÓ ruach | subst. | a spirit",
+    "2 | lavshah | NÓ lavesh | verbo | it clothed | sujeito: ruach; objeto: amasay",
+    "4 | amasay | NÓ amasay | subst. | Amasai",
+    "5 | rosh | NÓ rosh | subst. | the chief",
+    "8 | lekha | pronome 'yours' = david",
+    "9 | david | NÓ david | subst. | O David",
+    "10 | veimekha | pronome 'you' = ben_n",
+    "11 | ven | NÓ ben_n | subst. | O son",
+    "12 | yishay | NÓ yishay | subst. | of Jesse",
+    "13 | shalom | NÓ shalom | subst. | peace",
+    "14 | shalom | NÓ shalom | subst. | peace",
+    "15 | lekha | pronome 'you' = ben_n",
+    "16 | veshalom | NÓ shalom | subst. | peace",
+    "17 | leozrekha | NÓ azar_v | verbo | the [one",
+    "17 | leozrekha | pronome 'who] helps you' = ben_n",
+    "19 | azarkha | NÓ azar_v | verbo | he | sujeito: elohim",
+    "19 | azarkha | pronome 'has helped you' = ben_n",
+    "20 | elohekha | NÓ elohim | subst. | God",
+    "20 | elohekha | pronome 'your' = ben_n",
+    "21 | vayqablem | NÓ qaval | verbo | he | sujeito: david",
+    "21 | vayqablem | pronome 'accepted them' = amasay",
+    "22 | david | NÓ david | subst. | David",
+    "23 | vayitnem | NÓ natan_v | verbo | he | sujeito: david",
+    "23 | vayitnem | pronome 'appointed them' = amasay",
+    "24 | berashe | NÓ rosh | subst. | chiefs",
+    "25 | hagdud | NÓ gedud | subst. | the marauding band",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["adnach", "binyamin", "elihu", "menasheh", "mikhael", "shaul", "tsiletay", "tsiqlag", "yarden", "yediael", "yehudah", "yozavad"]
+
+[analise]
+formas = ["1 וְרוּחַ", "2 לָבְשָׁה", "3 אֶת־", "4 עֲמָשַׂי", "5 רֹאשׁ", "7 הַשָּׁלִישִׁים", "8 לְךָ", "9 דָוִיד", "10 וְעִמְּךָ", "11 בֶן־", "12 יִשַׁי", "13 שָׁלוֹם", "14 שָׁלוֹם", "15 לְךָ", "16 וְשָׁלוֹם", "17 לְעֹזְרֶךָ", "18 כִּי", "19 עֲזָרְךָ", "20 אֱלֹהֶיךָ", "21 וַיְקַבְּלֵם", "22 דָּוִיד", "23 וַיִּתְּנֵם", "24 בְּרָאשֵׁי", "25 הַגְּדוּד"]
+morfologia = ["1 ruach Ncbsa", "2 lavesh Vqp3fs", "4 amasay Np", "5 rosh Ncmsc", "9 david Np", "11 ben_n Ncmsc", "12 yishay Np", "13 shalom Ncmsa", "14 shalom Ncmsa", "16 shalom Ncmsa", "17 azar_v Vqrmsc sufixo", "19 azar_v Vqp3ms sufixo", "20 elohim Ncmpc sufixo", "21 qaval Vpw3ms sufixo", "22 david Np", "23 natan_v Vqw3ms sufixo", "24 rosh Ncmpc", "25 gedud Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Cr 12.18"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "1Cr 12.18"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "1Cr 12.18"
+palavra = 16
+forma_he = "וְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

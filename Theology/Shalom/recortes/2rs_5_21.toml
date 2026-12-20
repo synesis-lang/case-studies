@@ -1,0 +1,50 @@
+# Recorte 2Rs 5.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_5_21"
+versos = "2Rs 5.21"
+passage = "2Ki 5:21"
+contexto = "2Rs 5.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 5.21"
+kjv = "So Gehazi followed after Naaman. And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well?"
+he = "וַיִּרְדֹּף גֵּיחֲזִי אַחֲרֵי נַעֲמָן וַיִּרְאֶה נַעֲמָן רָץ אַחֲרָיו וַיִּפֹּל מֵעַל הַמֶּרְכָּבָה לִקְרָאתוֹ וַיֹּאמֶר הֲשָׁלוֹם׃"
+translit = "vayirdof gechazi achare naaman vayireh naaman rats acharayv vayipol meal hamerkavah liqrato vayomer hashalom"
+contexto_referencia = "2Rs 5.18-24"
+contexto_kjv = "(18) In this thing the LORD pardon thy servant, that when my master goeth into the house of Rimmon to worship there, and he leaneth on my hand, and I bow myself in the house of Rimmon: when I bow down myself in the house of Rimmon, the LORD pardon thy servant in this thing. (19) And he said unto him, Go in peace. So he departed from him a little way. (20) But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in not receiving at his hands that which he brought: but, as the LORD liveth, I will run after him, and take somewhat of him. (21) So Gehazi followed after Naaman. And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well? (22) And he said, All is well. My master hath sent me, saying, Behold, even now there be come to me from mount Ephraim two young men of the sons of the prophets: give them, I pray thee, a talent of silver, and two changes of garments. (23) And Naaman said, Be content, take two talents. And he urged him, and bound two talents of silver in two bags, with two changes of garments, and laid them upon two of his servants; and they bare them before him. (24) And when he came to the tower, he took them from their hand, and bestowed them in the house: and he let the men go, and they departed."
+
+[palavras]
+lista = [
+    "1 | vayirdof | NÓ radaf | verbo | he pursued | sujeito: gechazi",
+    "2 | gechazi | NÓ gechazi | subst. | Gehazi",
+    "4 | naaman | NÓ naaman | subst. | Naaman",
+    "5 | vayireh | NÓ raah_v | verbo | he saw | sujeito: naaman; objeto: ruts",
+    "6 | naaman | NÓ naaman | subst. | Naaman",
+    "7 | rats | NÓ ruts | verbo | [one who] ran | sujeito: gechazi",
+    "8 | acharayv | pronome 'him' = naaman",
+    "9 | vayipol | NÓ nafal | verbo | he fell | sujeito: naaman",
+    "11 | hamerkavah | NÓ merkavah | subst. | chariot",
+    "12 | liqrato | NÓ qara_v | verbo | meet | sujeito: naaman",
+    "12 | liqrato | pronome 'him' = gechazi",
+    "13 | vayomer | NÓ amar | verbo | he said | sujeito: naaman",
+    "14 | hashalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["efrayim", "elisha", "rimon", "yhwh"]
+
+[analise]
+formas = ["1 וַיִּרְדֹּף", "2 גֵּיחֲזִי", "3 אַחֲרֵי", "4 נַעֲמָן", "5 וַיִּרְאֶה", "6 נַעֲמָן", "7 רָץ", "8 אַחֲרָיו", "9 וַיִּפֹּל", "10 מֵעַל", "11 הַמֶּרְכָּבָה", "12 לִקְרָאתוֹ", "13 וַיֹּאמֶר", "14 הֲשָׁלוֹם"]
+morfologia = ["1 radaf Vqw3ms", "2 gechazi Np", "4 naaman Np", "5 raah_v Vqw3ms", "6 naaman Np", "7 ruts Vqrmsa", "9 nafal Vqw3ms", "11 merkavah Ncfsa", "12 qara_v Vqc sufixo", "13 amar Vqw3ms", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Rs 5.21"
+palavra = 14
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

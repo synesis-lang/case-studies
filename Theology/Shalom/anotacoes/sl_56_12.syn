@@ -1,0 +1,62 @@
+SOURCE @sl_56_12
+END SOURCE
+
+ITEM @sl_56_12
+    verso: Sl 56.12
+    passage: Psa 56:12
+    palavra: 4
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista oferece a Deus o agradecimento prometido
+    contexto: voto; oferta
+    trecho_kjv: I will render praises unto thee
+    trecho_he: אֲשַׁלֵּם
+    evidencia: [implícito] david é o sujeito do verbo ashalem (shalam, 'pagar'); neder (votos) é o sujeito que recai sobre ele (alay); todot (ofertas de gratificação) é o objeto do verbo, o que se paga; lakh é o sufixo pronominal que indica o destinatário de quem se paga, elohim.
+    chain: david -> EXERCE -> shalam
+    nota: O verbo shalam aqui significa 'pagar' (cumprir votos), não desejar bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_56_12
+    verso: Sl 56.12
+    passage: Psa 56:12
+    palavra: 4
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista oferece a Deus o agradecimento prometido
+    contexto: voto; oferta
+    trecho_kjv: I will render praises unto thee
+    trecho_he: אֲשַׁלֵּם תּוֹדֹת
+    evidencia: david é o sujeito do verbo ashalem (shalam, 'pagar'); neder (votos) é o sujeito que recai sobre ele (alay); todot (ofertas de gratificação) é o objeto do verbo, o que se paga; lakh é o sufixo pronominal que indica o destinatário de quem se paga, elohim.
+    chain: shalam -> INCIDE_SOBRE -> todah
+    nota: O verbo shalam aqui significa 'pagar' (cumprir votos), não desejar bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_56_12
+    verso: Sl 56.12
+    passage: Psa 56:12
+    palavra: 4
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista oferece a Deus o agradecimento prometido
+    contexto: voto; oferta
+    trecho_kjv: I will render praises unto thee
+    trecho_he: אֱלֹהִים נְדָרֶיךָ אֲשַׁלֵּם
+    evidencia: david é o sujeito do verbo ashalem (shalam, 'pagar'); neder (votos) é o sujeito que recai sobre ele (alay); todot (ofertas de gratificação) é o objeto do verbo, o que se paga; lakh é o sufixo pronominal que indica o destinatário de quem se paga, elohim.
+    chain: shalam -> DIRIGE_SE_A -> elohim
+    nota: O verbo shalam aqui significa 'pagar' (cumprir votos), não desejar bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM

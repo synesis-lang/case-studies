@@ -1,0 +1,42 @@
+SOURCE @1sm_16_5
+END SOURCE
+
+ITEM @1sm_16_5
+    verso: 1Sm 16.5
+    passage: 1Sa 16:5
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Samuel responde aos anciãos que vem para sacrificar
+    contexto: noticias; convivio
+    trecho_kjv: And he said, Peaceably
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he é o sujeito do verbo vayomer ('he said'), que é shemuel; shalom é o que ele diz em resposta à pergunta dos anciãos ('Comest thou peaceably?'), como afirmação de que veio.
+    chain: shemuel -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como advérbio 'Peaceably'; o hebraico é o substantivo shalom, usado como resposta.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_16_5
+    verso: 1Sm 16.5
+    passage: 1Sa 16:5
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Samuel responde aos anciãos que vem para sacrificar
+    contexto: noticias; convivio
+    trecho_kjv: And he said, Peaceably
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] "Peaceably: I am come" — a paz é a circunstância/modo da vinda
+    chain: shalom -> MEIO_DE -> bet_h1035
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

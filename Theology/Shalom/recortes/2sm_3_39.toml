@@ -1,0 +1,54 @@
+# Recorte 2Sm 3.39 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_3_39"
+versos = "2Sm 3.39"
+passage = "2Sa 3:39"
+contexto = "2Sm 3.36-4.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 3.39"
+kjv = "And I am this day weak, though anointed king; and these men the sons of Zeruiah be too hard for me: the LORD shall reward the doer of evil according to his wickedness."
+he = "וְאָנֹכִי הַיּוֹם רַךְ וּמָשׁוּחַ מֶלֶךְ וְהָאֲנָשִׁים הָאֵלֶּה בְּנֵי צְרוּיָה קָשִׁים מִמֶּנִּי יְשַׁלֵּם יְהוָה לְעֹשֵׂה הָרָעָה כְּרָעָתוֹ׃"
+translit = "veanokhi hayom rakh umashuach melekh vehaanashim haeleh bene tseruyah qashim mimeni yeshalem YHWH leoseh haraah keraato"
+contexto_referencia = "2Sm 3.36-4.3"
+contexto_kjv = "(36) And all the people took notice of it, and it pleased them: as whatsoever the king did pleased all the people. (37) For all the people and all Israel understood that day that it was not of the king to slay Abner the son of Ner. (38) And the king said unto his servants, Know ye not that there is a prince and a great man fallen this day in Israel? (39) And I am this day weak, though anointed king; and these men the sons of Zeruiah be too hard for me: the LORD shall reward the doer of evil according to his wickedness. (1) And when Saul's son heard that Abner was dead in Hebron, his hands were feeble, and all the Israelites were troubled. (2) And Saul's son had two men that were captains of bands: the name of the one was Baanah, and the name of the other Rechab, the sons of Rimmon a Beerothite, of the children of Benjamin: (for Beeroth also was reckoned to Benjamin: (3) And the Beerothites fled to Gittaim, and were sojourners there until this day.)"
+
+[palavras]
+lista = [
+    "1 | veanokhi | pronome 'I' = melekh",
+    "2 | hayom | NÓ yom | subst. | day",
+    "3 | rakh | NÓ rakh | adj. | [am] weak",
+    "4 | umashuach | NÓ mashach | verbo | [I am] anointed | objeto: melekh",
+    "5 | melekh | NÓ melekh | subst. | king",
+    "6 | vehaanashim | NÓ ish | subst. | men",
+    "7 | haeleh | pronome 'these' = ben_n",
+    "8 | bene | NÓ ben_n | subst. | the sons",
+    "9 | tseruyah | NÓ tseruyah | subst. | of Zeruiah",
+    "10 | qashim | NÓ qasheh | adj. | [are too] hard",
+    "11 | mimeni | pronome 'me' = melekh",
+    "12 | yeshalem | NÓ shalam | verbo | may he repay | sujeito: yhwh",
+    "13 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "14 | leoseh | NÓ asah | verbo | the [one who] does | objeto: raah_n",
+    "15 | haraah | NÓ raah_n | subst. | evil",
+    "16 | keraato | NÓ raah_n | subst. | to",
+    "16 | keraato | pronome 'his evil' = asah",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avner", "baanah", "beerot", "binyamin", "chevron", "gitayim", "ner_n", "rekhav", "rimon", "shaul", "yisrael"]
+
+[analise]
+formas = ["1 וְאָנֹכִי", "2 הַיּוֹם", "3 רַךְ", "4 וּמָשׁוּחַ", "5 מֶלֶךְ", "6 וְהָאֲנָשִׁים", "7 הָאֵלֶּה", "8 בְּנֵי", "9 צְרוּיָה", "10 קָשִׁים", "11 מִמֶּנִּי", "12 יְשַׁלֵּם", "13 יְהוָה", "14 לְעֹשֵׂה", "15 הָרָעָה", "16 כְּרָעָתוֹ"]
+morfologia = ["2 yom Ncmsa", "3 rakh Aamsa", "4 mashach Vqsmsa", "5 melekh Ncmsa", "6 ish Ncmpa", "8 ben_n Ncmpc", "9 tseruyah Np", "10 qasheh Aampa", "12 shalam Vpj3ms", "13 yhwh Np", "14 asah Vqrmsc", "15 raah_n Ncfsa", "16 raah_n Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "2Sm 3.39"
+palavra = 12
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpj3ms"
+termo_kjv = "reward"
+glosa = "may he repay"

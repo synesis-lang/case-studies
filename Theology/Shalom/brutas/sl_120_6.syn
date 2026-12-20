@@ -1,0 +1,22 @@
+SOURCE @sl_120_6
+END SOURCE
+
+ITEM @sl_120_6
+    verso: Sl 120.6
+    palavra: 7
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: poeta declara que sua alma habita entre o que odeia
+    trecho_kjv: My soul hath long dwelt with him that hateth peace.
+    evidencia: sone (sane) é o sujeito do verbo que odeia e shalom (shalom) é o objeto direto do verbo, como indica a marcação 'objeto: shalom' na lista de palavras.
+    chain: sane -> OPOE_SE_A -> shalom
+    nota: O ódio ao shalom é atribuído a um adversário não nomeado no versículo; o contexto (Sl 120.7) contrasta com 'I am for peace', mas o v. 6 não nomeia esse adversário.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: עִם שׂוֹנֵא שָׁלוֹם
+    passage: Psa 120:6
+    contexto: Sl 120.3-121.2
+    estado: proposed
+END ITEM

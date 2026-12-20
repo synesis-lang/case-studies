@@ -1,0 +1,52 @@
+# Recorte 1Rs 6.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_6_7"
+versos = "1Rs 6.7"
+passage = "1Ki 6:7"
+contexto = "1Rs 6.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 6.7"
+kjv = "And the house, when it was in building, was built of stone made ready before it was brought thither: so that there was neither hammer nor axe nor any tool of iron heard in the house, while it was in building."
+he = "וְהַבַּיִת בְּהִבָּנֹתוֹ אֶבֶן־שְׁלֵמָה מַסָּע נִבְנָה וּמַקָּבוֹת וְהַגַּרְזֶן כָּל־כְּלִי בַרְזֶל לֹא־נִשְׁמַע בַּבַּיִת בְּהִבָּנֹתוֹ׃"
+translit = "vehabayit behibanoto even shelemah masa nivnah umaqavot vehagarzen kal keli varzel lo nishma babayit behibanoto"
+contexto_referencia = "1Rs 6.4-10"
+contexto_kjv = "(4) And for the house he made windows of narrow lights. (5) And against the wall of the house he built chambers round about, against the walls of the house round about, both of the temple and of the oracle: and he made chambers round about: (6) The nethermost chamber was five cubits broad, and the middle was six cubits broad, and the third was seven cubits broad: for without in the wall of the house he made narrowed rests round about, that the beams should not be fastened in the walls of the house. (7) And the house, when it was in building, was built of stone made ready before it was brought thither: so that there was neither hammer nor axe nor any tool of iron heard in the house, while it was in building. (8) The door for the middle chamber was in the right side of the house: and they went up with winding stairs into the middle chamber, and out of the middle into the third. (9) So he built the house, and finished it; and covered the house with beams and boards of cedar. (10) And then he built chambers against all the house, five cubits high: and they rested on the house with timber of cedar."
+
+[palavras]
+lista = [
+    "1 | vehabayit | NÓ bayit | subst. | house",
+    "2 | behibanoto | NÓ banah | verbo | it",
+    "2 | behibanoto | pronome 'was built' = bayit",
+    "3 | even | NÓ even | subst. | stone",
+    "4 | shelemah | NÓ shalem | adj. | perfect",
+    "5 | masa | NÓ masa_n | subst. | quarry",
+    "6 | nivnah | NÓ banah | verbo | it was built | sujeito: bayit; objeto: bayit",
+    "7 | umaqavot | NÓ maqevet | subst. | hammers",
+    "8 | vehagarzen | NÓ garzen | subst. | axe",
+    "9 | kal | NÓ kol | subst. | any",
+    "10 | keli | NÓ keli | subst. | article",
+    "11 | varzel | NÓ barzel | subst. | of iron",
+    "13 | nishma | NÓ shama | verbo | it was heard | objeto: maqevet, garzen",
+    "14 | babayit | NÓ bayit | subst. | house",
+    "15 | behibanoto | NÓ banah | verbo | it",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְהַבַּיִת", "2 בְּהִבָּנֹתוֹ", "3 אֶבֶן־", "4 שְׁלֵמָה", "5 מַסָּע", "6 נִבְנָה", "7 וּמַקָּבוֹת", "8 וְהַגַּרְזֶן", "9 כָּל־", "10 כְּלִי", "11 בַרְזֶל", "12 לֹא־", "13 נִשְׁמַע", "14 בַּבַּיִת", "15 בְּהִבָּנֹתוֹ"]
+morfologia = ["1 bayit Ncmsa", "2 banah VNc sufixo", "3 even Ncfsa", "4 shalem Aafsa", "5 masa_n Ncmsa", "6 banah VNp3ms", "7 maqevet Ncfpa", "8 garzen Ncmsa", "9 kol Ncmsc", "10 keli Ncmsc", "11 barzel Ncmsa", "13 shama VNp3ms", "14 bayit Ncmsa", "15 banah VNc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 6.7"
+palavra = 4
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "ready"
+glosa = "perfect"

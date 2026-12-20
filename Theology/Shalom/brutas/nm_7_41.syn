@@ -1,0 +1,47 @@
+SOURCE @nm_7_41
+END SOURCE
+
+ITEM @nm_7_41
+    verso: Nm 7.41
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: O preposto l'm (para) liga shelem (shelem) a zevach (zevach), indicando que os shelemim são o sacrifício; os animais (baqar, ayil, atud, keves) são o conteúdo concreto da oferta.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    nota: O texto hebraico usa a forma plural hashelamim (os shelemim); a KJV traduz 'peace offerings'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים
+    passage: Num 7:41
+    contexto: Nm 7.38-44
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_41
+    verso: Nm 7.41
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Shelumiel
+    evidencia: O qerban (qorban) é o termo que resume a oferta; shelem (shelem) é qualificado como o tipo de qorban de Shelumiel (shelumiel), cujo nome deriva da mesma raiz.
+    chain: shelem -> QUALIFICA -> qorban
+    chain: shelem -> DIRIGE_SE_A -> shelumiel
+    nota: O nome shelumiel (shelumiel) compartilha a raiz שׁלם com shelem; o texto associa a oferta ao portador pelo nome.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים... זֶה קָרְבַּן שְׁלֻמִיאֵל
+    passage: Num 7:41
+    contexto: Nm 7.38-44
+    estado: proposed
+END ITEM

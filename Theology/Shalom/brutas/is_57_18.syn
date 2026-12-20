@@ -1,0 +1,24 @@
+SOURCE @is_57_18
+END SOURCE
+
+ITEM @is_57_18
+    verso: Is 57.18
+    palavra: 5
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que restaurará consolações ao povo e aos enlutados
+    trecho_kjv: I will lead him also, and restore comforts unto him and to his mourners.
+    evidencia: [implícito] I é o sujeito da primeira pessoa do verbo shalam (vaashalem), ação declarada por yhwh no contexto; nichumim (nichumim) é o objeto direto, o que é restaurado; lo é o sufixo pronominal referente a am, beneficiário da restauração; velaavelayv inclui os enlutados (avel_a) como segundo beneficiário.
+    chain: ramom -> CONCEDE -> shalam -> INCIDE_SOBRE -> nichumim
+    chain: shalam -> DIRIGE_SE_A -> am
+    chain: shalam -> DIRIGE_SE_A -> avel_a
+    nota: O verbo shalam em Hiphil significa 'restaurar, fazer voltar'; a KJV traduz 'restore'. O objeto nichumim ('consolações') é no plural, indicando consolações completas e renovadas.
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    trecho_he: וְאַנְחֵהוּ וַאֲשַׁלֵּם נִחֻמִים לוֹ וְלַאֲבֵלָיו
+    passage: Isa 57:18
+    contexto: Is 57.15-21
+    estado: proposed
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @1rs_2_6
+END SOURCE
+
+ITEM @1rs_2_6
+    verso: 1Rs 2.6
+    passage: 1Ki 2:6
+    palavra: 6
+    forma_he: בְּשָׁלֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Davi pede que Joabe não chegue à sepultura tranquilo
+    contexto: morte
+    trecho_kjv: Do therefore according to thy wisdom, and let not his hoar head go down to the grave in peace.
+    trecho_he: תוֹרֵד שֵׂיבָתוֹ בְּשָׁלֹם
+    evidencia: «velo tored sevato beshalom»: em paz é o modo de descer ao sheol, aqui negado.
+    chain: shalom -> MEIO_DE -> yarad
+    estado: revised
+    revisao: Revisão automática: antes, shalom OPOE_SE_A sheol
+END ITEM

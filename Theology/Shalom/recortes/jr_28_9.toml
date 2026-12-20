@@ -1,0 +1,49 @@
+# Recorte Jr 28.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_28_9"
+versos = "Jr 28.9"
+passage = "Jer 28:9"
+contexto = "Jr 28.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 28.9"
+kjv = "The prophet which prophesieth of peace, when the word of the prophet shall come to pass, then shall the prophet be known, that the LORD hath truly sent him."
+he = "הַנָּבִיא אֲשֶׁר יִנָּבֵא לְשָׁלוֹם בְּבֹא דְּבַר הַנָּבִיא יִוָּדַע הַנָּבִיא אֲשֶׁר־שְׁלָחוֹ יְהוָה בֶּאֱמֶת׃"
+translit = "hanavi asher yinave leshalom bevo devar hanavi yivada hanavi asher shelacho YHWH beemet"
+contexto_referencia = "Jr 28.6-12"
+contexto_kjv = "(6) Even the prophet Jeremiah said, Amen: the LORD do so: the LORD perform thy words which thou hast prophesied, to bring again the vessels of the LORD's house, and all that is carried away captive, from Babylon into this place. (7) Nevertheless hear thou now this word that I speak in thine ears, and in the ears of all the people; (8) The prophets that have been before me and before thee of old prophesied both against many countries, and against great kingdoms, of war, and of evil, and of pestilence. (9) The prophet which prophesieth of peace, when the word of the prophet shall come to pass, then shall the prophet be known, that the LORD hath truly sent him. (10) Then Hananiah the prophet took the yoke from off the prophet Jeremiah's neck, and brake it. (11) And Hananiah spake in the presence of all the people, saying, Thus saith the LORD; Even so will I break the yoke of Nebuchadnezzar king of Babylon from the neck of all nations within the space of two full years. And the prophet Jeremiah went his way. (12) Then the word of the LORD came unto Jeremiah the prophet, after that Hananiah the prophet had broken the yoke from off the neck of the prophet Jeremiah, saying,"
+
+[palavras]
+lista = [
+    "1 | hanavi | NÓ navi | subst. | prophet",
+    "3 | yinave | NÓ nava | verbo | he prophesies | sujeito: navi",
+    "4 | leshalom | NÓ shalom | subst. | peace",
+    "5 | bevo | NÓ bo | verbo | comes | sujeito: davar",
+    "6 | devar | NÓ davar | subst. | the word",
+    "7 | hanavi | NÓ navi | subst. | the prophet",
+    "8 | yivada | NÓ yada | verbo | he will be recognized | objeto: navi",
+    "9 | hanavi | NÓ navi | subst. | prophet",
+    "11 | shelacho | NÓ shalach | verbo | he | sujeito: yhwh",
+    "11 | shelacho | pronome 'sent him' = navi",
+    "12 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "13 | beemet | NÓ emet | subst. | truth",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bavel", "chananyah", "nevukhadnetsar", "yirmeyahu"]
+
+[analise]
+formas = ["1 הַנָּבִיא", "2 אֲשֶׁר", "3 יִנָּבֵא", "4 לְשָׁלוֹם", "5 בְּבֹא", "6 דְּבַר", "7 הַנָּבִיא", "8 יִוָּדַע", "9 הַנָּבִיא", "10 אֲשֶׁר־", "11 שְׁלָחוֹ", "12 יְהוָה", "13 בֶּאֱמֶת"]
+morfologia = ["1 navi Ncmsa", "3 nava VNi3ms", "4 shalom Ncmsa", "5 bo Vqc", "6 davar Ncmsc", "7 navi Ncmsa", "8 yada VNi3ms", "9 navi Ncmsa", "11 shalach Vqp3ms sufixo", "12 yhwh Np", "13 emet Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 28.9"
+palavra = 4
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

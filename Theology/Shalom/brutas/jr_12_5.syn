@@ -1,0 +1,23 @@
+SOURCE @jr_12_5
+END SOURCE
+
+ITEM @jr_12_5
+    verso: Jr 12.5
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeremias confia em terreno seguro onde vive sem guerra
+    trecho_kjv: in the land of peace, wherein thou trustedst
+    evidencia: a land (erets) é qualificada por shalom como genitivo descritivo do terreno; atah (pronominal = yirmeyahu) é o sujeito de batach (voteach), que confia nesse terreno. A frase afirma que o terreno é de shalom.
+    chain: erets -> QUALIFICA -> shalom
+    chain: yirmeyahu -> EXERCE -> batach -> DIRIGE_SE_A -> erets
+    nota: A KJV traduz shalom como 'peace' e erets como 'land'; a glosa do hebraico é 'of safety'. O termo descreve a condição do terreno onde Jeremias confia.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּבְאֶרֶץ שָׁלוֹם אַתָּה בוֹטֵחַ
+    passage: Jer 12:5
+    contexto: Jr 12.2-8
+    estado: proposed
+END ITEM

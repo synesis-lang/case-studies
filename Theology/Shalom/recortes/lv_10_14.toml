@@ -1,0 +1,60 @@
+# Recorte Lv 10.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_10_14"
+versos = "Lv 10.14"
+passage = "Lev 10:14"
+contexto = "Lv 10.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 10.14"
+kjv = "And the wave breast and heave shoulder shall ye eat in a clean place; thou, and thy sons, and thy daughters with thee: for they be thy due, and thy sons' due, which are given out of the sacrifices of peace offerings of the children of Israel."
+he = "וְאֵת חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה תֹּאכְלוּ בְּמָקוֹם טָהוֹר אַתָּה וּבָנֶיךָ וּבְנֹתֶיךָ אִתָּךְ כִּי־חָקְךָ וְחָק־בָּנֶיךָ נִתְּנוּ מִזִּבְחֵי שַׁלְמֵי בְּנֵי יִשְׂרָאֵל׃"
+translit = "veet chazeh hatnufah veet shoq hatrumah tokhlu bemaqom tahor atah uvanekha uvnotekha itakh ki chaqkha vechaq banekha nitnu mizivche shalme bene yisrael"
+contexto_referencia = "Lv 10.11-17"
+contexto_kjv = "(11) And that ye may teach the children of Israel all the statutes which the LORD hath spoken unto them by the hand of Moses. (12) And Moses spake unto Aaron, and unto Eleazar and unto Ithamar, his sons that were left, Take the meat offering that remaineth of the offerings of the LORD made by fire, and eat it without leaven beside the altar: for it is most holy: (13) And ye shall eat it in the holy place, because it is thy due, and thy sons' due, of the sacrifices of the LORD made by fire: for so I am commanded. (14) And the wave breast and heave shoulder shall ye eat in a clean place; thou, and thy sons, and thy daughters with thee: for they be thy due, and thy sons' due, which are given out of the sacrifices of peace offerings of the children of Israel. (15) The heave shoulder and the wave breast shall they bring with the offerings made by fire of the fat, to wave it for a wave offering before the LORD; and it shall be thine, and thy sons' with thee, by a statute for ever; as the LORD hath commanded. (16) And Moses diligently sought the goat of the sin offering, and, behold, it was burnt: and he was angry with Eleazar and Ithamar, the sons of Aaron which were left alive, saying, (17) Wherefore have ye not eaten the sin offering in the holy place, seeing it is most holy, and God hath given it you to bear the iniquity of the congregation, to make atonement for them before the LORD?"
+
+[palavras]
+lista = [
+    "2 | chazeh | NÓ chazeh | subst. | the breast",
+    "3 | hatnufah | NÓ tenufah | subst. | the wave-offering",
+    "5 | shoq | NÓ shoq | subst. | the thigh",
+    "6 | hatrumah | NÓ terumah | subst. | the contribution",
+    "7 | tokhlu | NÓ akhal | verbo | you will eat | sujeito: ben_n, bat; objeto: chazeh, shoq",
+    "8 | bemaqom | NÓ maqom | subst. | a place",
+    "9 | tahor | NÓ tahor | adj. | pure",
+    "10 | atah | pronome 'you' = aharon",
+    "11 | uvanekha | NÓ ben_n | subst. | sons",
+    "11 | uvanekha | pronome 'your' = aharon",
+    "12 | uvnotekha | NÓ bat | subst. | daughters",
+    "12 | uvnotekha | pronome 'your' = aharon",
+    "13 | itakh | pronome 'you' = aharon",
+    "15 | chaqkha | NÓ choq | subst. | portion",
+    "15 | chaqkha | pronome 'your prescribed' = aharon",
+    "16 | vechaq | NÓ choq | subst. | the prescribed portion",
+    "17 | banekha | NÓ ben_n | subst. | your children",
+    "17 | banekha | pronome 'your' = aharon",
+    "18 | nitnu | NÓ natan_v | verbo | they have been given | objeto: choq",
+    "19 | mizivche | NÓ zevach | subst. | the sacrifices",
+    "20 | shalme | NÓ shelem | subst. | of the peace offerings",
+    "21 | bene | NÓ ben_n | subst. | of the people",
+    "22 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = ["aharon"]
+nomes_no_contexto = ["elazar", "itamar", "mosheh", "yhwh"]
+
+[analise]
+formas = ["1 וְאֵת", "2 חֲזֵה", "3 הַתְּנוּפָה", "4 וְאֵת", "5 שׁוֹק", "6 הַתְּרוּמָה", "7 תֹּאכְלוּ", "8 בְּמָקוֹם", "9 טָהוֹר", "10 אַתָּה", "11 וּבָנֶיךָ", "12 וּבְנֹתֶיךָ", "13 אִתָּךְ", "14 כִּי־", "15 חָקְךָ", "16 וְחָק־", "17 בָּנֶיךָ", "18 נִתְּנוּ", "19 מִזִּבְחֵי", "20 שַׁלְמֵי", "21 בְּנֵי", "22 יִשְׂרָאֵל"]
+morfologia = ["2 chazeh Ncmsc", "3 tenufah Ncfsa", "5 shoq Ncfsc", "6 terumah Ncfsa", "7 akhal Vqi2mp", "8 maqom Ncmsa", "9 tahor Aamsa", "11 ben_n Ncmpc sufixo", "12 bat Ncfpc sufixo", "15 choq Ncmsc sufixo", "16 choq Ncmsc", "17 ben_n Ncmpc sufixo", "18 natan_v VNp3cp", "19 zevach Ncmpc", "20 shelem Ncmpc", "21 ben_n Ncmpc", "22 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Lv 10.14"
+palavra = 20
+forma_he = "שַׁלְמֵי"
+translit = "shalme"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "of the peace offerings"

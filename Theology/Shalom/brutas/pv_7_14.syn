@@ -1,0 +1,82 @@
+SOURCE @pv_7_14
+END SOURCE
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    palavra: 2
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher afirma que tem ofertas pacíficas consigo
+    trecho_kjv: I have peace offerings with me
+    evidencia: [implícito] I é o sujeito oculto da primeira pessoa (ishah, mulher da cena); shelem (shelamim) é o objeto do verbo ter (esh), com a preposição alay ('me') indicando posse.
+    chain: ishah -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: זִבְחֵי שְׁלָמִים עָלָי
+    passage: Pro 7:14
+    contexto: Pv 7.11-17
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    palavra: 2
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher afirma que tem ofertas pacíficas consigo
+    trecho_kjv: I have peace offerings with me
+    evidencia: shelem (shelamim) aparece em estado construto com zevach ('ofertas'), formando a expressão 'ofertas de shelem'.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: זִבְחֵי שְׁלָמִים
+    passage: Pro 7:14
+    contexto: Pv 7.11-17
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    palavra: 5
+    lema: shalam
+    termo_kjv: payed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher afirma ter pago seus votos hoje
+    trecho_kjv: this day have I payed my vows
+    evidencia: [implícito] I é o sujeito da primeira pessoa (ishah, mulher da cena); shalam (shilamti) tem neder (nedaray) como objeto direto — ela paga os votos.
+    chain: ishah -> EXERCE -> shalam
+    nota: O tempo 'hayom' ('this day') delimita a área: o pagamento dos votos ocorreu hoje.
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    trecho_he: הַיּוֹם שִׁלַּמְתִּי נְדָרָי
+    passage: Pro 7:14
+    contexto: Pv 7.11-17
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    palavra: 5
+    lema: shalam
+    termo_kjv: payed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher afirma ter pago seus votos hoje
+    trecho_kjv: this day have I payed my vows
+    evidencia: shalam (shilamti) tem neder (nedaray) como objeto direto; o sufixo pronominal 'my' (-ay) em nedaray indica posse da mulher (ishah).
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O tempo 'hayom' ('this day') delimita a área: o pagamento dos votos ocorreu hoje.
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    trecho_he: שִׁלַּמְתִּי נְדָרָי
+    passage: Pro 7:14
+    contexto: Pv 7.11-17
+    estado: proposed
+END ITEM

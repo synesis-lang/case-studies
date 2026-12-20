@@ -1,0 +1,63 @@
+SOURCE @1sm_20_21
+END SOURCE
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    passage: 1Sa 20:21
+    palavra: 20
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jônatas combina o sinal que dirá a Davi que não há perigo
+    contexto: seguranca
+    trecho_kjv: for there is peace to thee, and no hurt
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] ki (for) introduz a garantia de segurança: shalom é o predicado da oração que afirma que há segurança para david (lekha), e a negação ve-eyn davar (and no anything) delimita a área como ausência de perigo.
+    chain: shalom -> DIRIGE_SE_A -> david
+    nota: A KJV traduz shalom como 'safety'; a negação de davar delimita o sentido a ausência de mal.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    passage: 1Sa 20:21
+    palavra: 20
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jônatas combina o sinal que dirá a Davi que não há perigo
+    contexto: seguranca
+    trecho_kjv: for there is peace to thee, and no hurt
+    trecho_he: שָׁלוֹם לְךָ וְאֵין דָּבָר
+    evidencia: A negação ve-eyn davar (and no anything) funciona como antítese explícita: shalom é afirmado e davar (coisa, algo) é negado, delimitando a área como ausência de mal.
+    chain: shalom -> OPOE_SE_A -> davar
+    nota: A KJV traduz shalom como 'safety'; a negação de davar delimita o sentido a ausência de mal.
+    estado: to_confirm
+    revisao: Revisão automática: "veen davar" é negado e davar é genérico ("coisa"), logo a antítese com "shalom" só vale se davar aqui significar mal/dano.
+END ITEM
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    passage: 1Sa 20:21
+    palavra: 20
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jônatas combina o sinal que dirá a Davi que não há perigo
+    contexto: seguranca
+    trecho_kjv: for there is peace to thee, and no hurt
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] Jonathan diz "ki shalom lekha" — promete a paz a David.
+    chain: yehonatan -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

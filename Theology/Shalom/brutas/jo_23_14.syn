@@ -1,0 +1,22 @@
+SOURCE @jo_23_14
+END SOURCE
+
+ITEM @jo_23_14
+    verso: Jó 23.14
+    palavra: 2
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Ió afirma que Deus cumpre o decreto que lhe destinou
+    trecho_kjv: For he performeth the thing that is appointed for me
+    evidencia: O sujeito oculto do verbo he performeth (yashlim) é eloha, indicado pelo pronome he e pelo contexto do versículo anterior (v.13). O objeto direto é the thing (choq), o decreto que foi determinado para Ió (iyov), como mostra o sufixo pronominal my em appointed for me.
+    chain: eloha -> EXERCE -> shalam -> INCIDE_SOBRE -> choq -> DIRIGE_SE_A -> iyov
+    nota: O verbo yashlim aqui significa 'cumprir, executar' um decreto, não desejar paz no sentido comum.
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    trecho_he: כִּי יַשְׁלִים חֻקִּי
+    passage: Job 23:14
+    contexto: Jó 23.11-17
+    estado: proposed
+END ITEM

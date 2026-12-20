@@ -1,0 +1,25 @@
+SOURCE @js_22_27
+END SOURCE
+
+ITEM @js_22_27
+    verso: Js 22.27
+    palavra: 16
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: tribos descrevem sacrifícios que oferecerão diante do Senhor
+    trecho_kjv: that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings
+    evidencia: as três ofertas coordenadas por waw — olah (palavra 14), zevach (palavra 15) e shelem (palavra 16) — são o objeto instrumental da preposição be- ligada ao verbo laavod (palavra 9, 'serve'); shelem é a terceira de uma série de tipos de sacrifício que as tribos oferecerão diante de yhwh (palavra 12).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    chain: ben_n -> EXERCE -> avad_h5647 -> INCIDE_SOBRE -> shelem
+    chain: avad_h5647 -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como 'offerings' sem 'peace'; o hebraico שְׁלָמֵינוּ (uvishlamenu) traz a raiz שׁלם explícita.
+    forma_he: וּבִשְׁלָמֵינוּ
+    translit: uvishlamenu
+    trecho_he: לַעֲבֹד אֶת־עֲבֹדַת יְהוָה לְפָנָיו בְּעֹלוֹתֵינוּ וּבִזְבָחֵינוּ וּבִשְׁלָמֵינוּ
+    passage: Jos 22:27
+    contexto: Js 22.24-30
+    estado: proposed
+END ITEM

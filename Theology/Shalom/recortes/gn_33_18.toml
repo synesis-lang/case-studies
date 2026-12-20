@@ -1,0 +1,51 @@
+# Recorte Gn 33.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_33_18"
+versos = "Gn 33.18"
+passage = "Gen 33:18"
+contexto = "Gn 33.15-34.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 33.18"
+kjv = "And Jacob came to Shalem, a city of Shechem, which is in the land of Canaan, when he came from Padan-aram; and pitched his tent before the city."
+he = "וַיָּבֹא יַעֲקֹב שָׁלֵם עִיר שְׁכֶם אֲשֶׁר בְּאֶרֶץ כְּנַעַן בְּבֹאוֹ מִפַּדַּן אֲרָם וַיִּחַן אֶת־פְּנֵי הָעִיר׃"
+translit = "vayavo yaaqov shalem ir shekhem asher beerets kenaan bevoo mipadan aram vayichan et pene hair"
+contexto_referencia = "Gn 33.15-34.1"
+contexto_kjv = "(15) And Esau said, Let me now leave with thee some of the folk that are with me. And he said, What needeth it? let me find grace in the sight of my lord. (16) So Esau returned that day on his way unto Seir. (17) And Jacob journeyed to Succoth, and built him an house, and made booths for his cattle: therefore the name of the place is called Succoth. (18) And Jacob came to Shalem, a city of Shechem, which is in the land of Canaan, when he came from Padan-aram; and pitched his tent before the city. (19) And he bought a parcel of a field, where he had spread his tent, at the hand of the children of Hamor, Shechem's father, for an hundred pieces of money. (20) And he erected there an altar, and called it El-elohe-Israel. (1) And Dinah the daughter of Leah, which she bare unto Jacob, went out to see the daughters of the land."
+
+[palavras]
+lista = [
+    "1 | vayavo | NÓ bo | verbo | he came | sujeito: yaaqov",
+    "2 | yaaqov | NÓ yaaqov | subst. | Jacob",
+    "3 | shalem | NÓ shalem | adj. | safe",
+    "4 | ir | NÓ ir | subst. | the city",
+    "5 | shekhem | NÓ shekhem_n | subst. | of Shechem",
+    "7 | beerets | NÓ erets | subst. | the land",
+    "8 | kenaan | NÓ kenaan | subst. | of Canaan",
+    "9 | bevoo | NÓ bo | verbo | came",
+    "9 | bevoo | pronome 'he' = yaaqov",
+    "10 | mipadan | NÓ padan | subst. | Paddan",
+    "11 | aram | NÓ padan | subst. | Aram",
+    "12 | vayichan | NÓ chanah_v | verbo | he camped | sujeito: yaaqov",
+    "14 | pene | NÓ paneh | subst. | the face",
+    "15 | hair | NÓ ir | subst. | the city",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chamor_n", "dinah", "esav", "leah", "seir", "sukot", "yisrael"]
+
+[analise]
+formas = ["1 וַיָּבֹא", "2 יַעֲקֹב", "3 שָׁלֵם", "4 עִיר", "5 שְׁכֶם", "6 אֲשֶׁר", "7 בְּאֶרֶץ", "8 כְּנַעַן", "9 בְּבֹאוֹ", "10 מִפַּדַּן", "11 אֲרָם", "12 וַיִּחַן", "13 אֶת־", "14 פְּנֵי", "15 הָעִיר"]
+morfologia = ["1 bo Vqw3ms", "2 yaaqov Np", "3 shalem Aamsa", "4 ir Ncfsc", "5 shekhem_n Np", "7 erets Ncbsc", "8 kenaan Np", "9 bo Vqc sufixo", "10 padan Np", "11 padan Np", "12 chanah_v Vqw3ms", "14 paneh Ncbpc", "15 ir Ncfsa"]
+
+[[ocorrencias]]
+verso = "Gn 33.18"
+palavra = 3
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = ""
+glosa = "safe"

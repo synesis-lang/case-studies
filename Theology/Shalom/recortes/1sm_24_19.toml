@@ -1,0 +1,53 @@
+# Recorte 1Sm 24.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_24_19"
+versos = "1Sm 24.19"
+passage = "1Sa 24:19"
+contexto = "1Sm 24.16-22"
+verso_hebraico = "24.20"
+observacao = ""
+
+[texto]
+referencia = "1Sm 24.19"
+kjv = "For if a man find his enemy, will he let him go well away? wherefore the LORD reward thee good for that thou hast done unto me this day."
+he = "וְכִי־יִמְצָא אִישׁ אֶת־אֹיְבוֹ וְשִׁלְּחוֹ בְּדֶרֶךְ טוֹבָה וַיהוָה יְשַׁלֶּמְךָ טוֹבָה תַּחַת הַיּוֹם הַזֶּה אֲשֶׁר עָשִׂיתָה לִי׃"
+translit = "vekhi yimtsa ish et oyvo veshilecho bederekh tovah vayhvah yeshalemkha tovah tachat hayom hazeh asher asitah li"
+contexto_referencia = "1Sm 24.16-22"
+contexto_kjv = "(16) And it came to pass, when David had made an end of speaking these words unto Saul, that Saul said, Is this thy voice, my son David? And Saul lifted up his voice, and wept. (17) And he said to David, Thou art more righteous than I: for thou hast rewarded me good, whereas I have rewarded thee evil. (18) And thou hast shewed this day how that thou hast dealt well with me: forasmuch as when the LORD had delivered me into thine hand, thou killedst me not. (19) For if a man find his enemy, will he let him go well away? wherefore the LORD reward thee good for that thou hast done unto me this day. (20) And now, behold, I know well that thou shalt surely be king, and that the kingdom of Israel shall be established in thine hand. (21) Swear now therefore unto me by the LORD, that thou wilt not cut off my seed after me, and that thou wilt not destroy my name out of my father's house. (22) And David sware unto Saul. And Saul went home; but David and his men gat them up unto the hold."
+
+[palavras]
+lista = [
+    "2 | yimtsa | NÓ matsa | verbo | he will find | sujeito: ish; objeto: ayav",
+    "3 | ish | NÓ ish | subst. | anyone",
+    "5 | oyvo | NÓ ayav | verbo | enemy",
+    "5 | oyvo | pronome 'his' = ish",
+    "6 | veshilecho | NÓ shalach | verbo | will | sujeito: ish",
+    "6 | veshilecho | pronome 'he send him away?' = ayav",
+    "7 | bederekh | NÓ derekh | subst. | a journey",
+    "8 | tovah | NÓ tov_a | adj. | good",
+    "9 | vayhvah | NÓ yhwh | subst. | Yahweh",
+    "10 | yeshalemkha | NÓ shalam | verbo | may | sujeito: yhwh; objeto: tov_a",
+    "10 | yeshalemkha | pronome 'he reward you' = david",
+    "11 | tovah | NÓ tov_a | adj. | good",
+    "13 | hayom | NÓ yom | subst. | day",
+    "14 | hazeh | pronome 'this' = yom",
+    "16 | asitah | NÓ asah | verbo | you have done | sujeito: david",
+    "17 | li | pronome 'me' = shaul",
+]
+referentes_fora_do_verso = ["david", "shaul"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 וְכִי־", "2 יִמְצָא", "3 אִישׁ", "4 אֶת־", "5 אֹיְבוֹ", "6 וְשִׁלְּחוֹ", "7 בְּדֶרֶךְ", "8 טוֹבָה", "9 וַיהוָה", "10 יְשַׁלֶּמְךָ", "11 טוֹבָה", "12 תַּחַת", "13 הַיּוֹם", "14 הַזֶּה", "15 אֲשֶׁר", "16 עָשִׂיתָה", "17 לִי"]
+morfologia = ["2 matsa Vqi3ms", "3 ish Ncmsa", "5 ayav Vqrmsc sufixo", "6 shalach Vpq3ms sufixo", "7 derekh Ncbsa", "8 tov_a Aafsa", "9 yhwh Np", "10 shalam Vpi3ms sufixo", "11 tov_a Aafsa", "13 yom Ncmsa", "16 asah Vqp2ms"]
+
+[[ocorrencias]]
+verso = "1Sm 24.19"
+palavra = 10
+forma_he = "יְשַׁלֶּמְךָ"
+translit = "yeshalemkha"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "reward"
+glosa = "may"

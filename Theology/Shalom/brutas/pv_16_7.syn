@@ -1,0 +1,22 @@
+SOURCE @pv_16_7
+END SOURCE
+
+ITEM @pv_16_7
+    verso: Pv 16.7
+    palavra: 7
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus faz até inimigos de um homem ficarem em paz com ele
+    trecho_kjv: he maketh even his enemies to be at peace with him
+    evidencia: [implícito] he é o sujeito do verbo yashlim (shalam), identificado como yhwh pela primeira oração do versículo (birtsot yhwh); oyvayv (ayav) é o sujeito do causativo que pratica shalam; ito é o sufixo pronominal que se refere a ish, o beneficiário.
+    chain: ayav -> EXERCE -> shalam -> DIRIGE_SE_A -> ish
+    nota: O verbo hebraico yashlim é hifil (causativo): 'ele faz ficar em paz'. A KJV traduz 'maketh... to be at peace', mantendo o causativo.
+    forma_he: יַשְׁלִם
+    translit: yashlim
+    trecho_he: גַּם־אוֹיְבָיו יַשְׁלִם אִתּוֹ
+    passage: Pro 16:7
+    contexto: Pv 16.4-10
+    estado: proposed
+END ITEM

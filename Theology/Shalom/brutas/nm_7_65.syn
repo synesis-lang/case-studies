@@ -1,0 +1,27 @@
+SOURCE @nm_7_65
+END SOURCE
+
+ITEM @nm_7_65
+    verso: Nm 7.65
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year
+    evidencia: zevach (sacrifice) é o termo genérico que qualifica shelem (shelemim) como o tipo de sacrifício; os animais (baqar, ayil, atud, keves) são o conteúdo concreto da oferta.
+    chain: shelem -> QUALIFICA -> zevach
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    chain: avidan -> EXERCE -> qorban -> ASSOCIA_SE_A -> shelem
+    nota: A KJV traduz shelem (shelemim) como 'peace offerings' dentro da expressão 'sacrifice of peace offerings'; o hebraico usa a forma plural definida ha-shelemim.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:65
+    contexto: Nm 7.62-68
+    estado: proposed
+END ITEM

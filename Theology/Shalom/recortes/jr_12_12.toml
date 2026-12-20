@@ -1,0 +1,52 @@
+# Recorte Jr 12.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_12_12"
+versos = "Jr 12.12"
+passage = "Jer 12:12"
+contexto = "Jr 12.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 12.12"
+kjv = "The spoilers are come upon all high places through the wilderness: for the sword of the LORD shall devour from the one end of the land even to the other end of the land: no flesh shall have peace."
+he = "עַל־כָּל־שְׁפָיִם בַּמִּדְבָּר בָּאוּ שֹׁדְדִים כִּי חֶרֶב לַיהוָה אֹכְלָה מִקְצֵה־אֶרֶץ וְעַד־קְצֵה הָאָרֶץ אֵין שָׁלוֹם לְכָל־בָּשָׂר׃"
+translit = "al kal shefayim bamidbar bau shoddim ki cherev layhvah okhlah miqtseh erets vead qetseh haarets en shalom lekhal basar"
+contexto_referencia = "Jr 12.9-15"
+contexto_kjv = "(9) Mine heritage is unto me as a speckled bird, the birds round about are against her; come ye, assemble all the beasts of the field, come to devour. (10) Many pastors have destroyed my vineyard, they have trodden my portion under foot, they have made my pleasant portion a desolate wilderness. (11) They have made it desolate, and being desolate it mourneth unto me; the whole land is made desolate, because no man layeth it to heart. (12) The spoilers are come upon all high places through the wilderness: for the sword of the LORD shall devour from the one end of the land even to the other end of the land: no flesh shall have peace. (13) They have sown wheat, but shall reap thorns: they have put themselves to pain, but shall not profit: and they shall be ashamed of your revenues because of the fierce anger of the LORD. (14) Thus saith the LORD against all mine evil neighbours, that touch the inheritance which I have caused my people Israel to inherit; Behold, I will pluck them out of their land, and pluck out the house of Judah from among them. (15) And it shall come to pass, after that I have plucked them out I will return, and have compassion on them, and will bring them again, every man to his heritage, and every man to his land."
+
+[palavras]
+lista = [
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | shefayim | NÓ shefi | subst. | [the] bare heights",
+    "4 | bamidbar | NÓ midbar | subst. | wilderness",
+    "5 | bau | NÓ bo | verbo | they have come | sujeito: shadad",
+    "6 | shoddim | NÓ shadad | verbo | destroyers",
+    "8 | cherev | NÓ cherev | subst. | a sword",
+    "9 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "10 | okhlah | NÓ akhal | verbo | [is] devouring | sujeito: cherev",
+    "11 | miqtseh | NÓ qatseh | subst. | an end",
+    "12 | erets | NÓ erets | subst. | of [the] land",
+    "14 | qetseh | NÓ qatseh | subst. | the end",
+    "15 | haarets | NÓ erets | subst. | the land",
+    "17 | shalom | NÓ shalom | subst. | peace",
+    "18 | lekhal | NÓ kol | subst. | any",
+    "19 | basar | NÓ basar | subst. | flesh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yehudah", "yisrael"]
+
+[analise]
+formas = ["1 עַל־", "2 כָּל־", "3 שְׁפָיִם", "4 בַּמִּדְבָּר", "5 בָּאוּ", "6 שֹׁדְדִים", "7 כִּי", "8 חֶרֶב", "9 לַיהוָה", "10 אֹכְלָה", "11 מִקְצֵה־", "12 אֶרֶץ", "13 וְעַד־", "14 קְצֵה", "15 הָאָרֶץ", "16 אֵין", "17 שָׁלוֹם", "18 לְכָל־", "19 בָּשָׂר"]
+morfologia = ["2 kol Ncmsc", "3 shefi Ncmpa", "4 midbar Ncmsa", "5 bo Vqp3cp", "6 shadad Vqrmpa", "8 cherev Ncfsa", "9 yhwh Np", "10 akhal Vqrfsa", "11 qatseh Ncbsc", "12 erets Ncbsa", "14 qatseh Ncbsc", "15 erets Ncbsa", "17 shalom Ncmsa", "18 kol Ncmsc", "19 basar Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 12.12"
+palavra = 17
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

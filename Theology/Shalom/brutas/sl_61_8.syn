@@ -1,0 +1,22 @@
+SOURCE @sl_61_8
+END SOURCE
+
+ITEM @sl_61_8
+    verso: Sl 61.8
+    palavra: 5
+    lema: shalam
+    termo_kjv: perform
+    polaridade: desejada
+    alcance: delimitado
+    situacao: David deseja cumprir seus votos diariamente
+    trecho_kjv: that I may daily perform my vows
+    evidencia: [implícito] I é o sujeito oculto da primeira pessoa, David (david), que deseja cumprir (leshalemi, shalam) os votos (nedaray); a preposição lamed marca o propósito da ação de cantar (azamerah).
+    chain: david -> DESEJA -> shalam -> INCIDE_SOBRE -> neder
+    nota: O infinitivo constructivo leshalemi funciona como final de propósito da oração de cantar louvor.
+    forma_he: לְשַׁלְּמִי
+    translit: leshalemi
+    trecho_he: לְשַׁלְּמִי נְדָרַי
+    passage: Psa 61:8
+    contexto: Sl 61.5-62.2
+    estado: proposed
+END ITEM

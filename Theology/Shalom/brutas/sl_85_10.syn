@@ -1,0 +1,23 @@
+SOURCE @sl_85_10
+END SOURCE
+
+ITEM @sl_85_10
+    verso: Sl 85.10
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: poeta afirma que justiça e paz se beijam
+    trecho_kjv: righteousness and peace have kissed each other
+    evidencia: [implícito] shalom (veshalom) é o sujeito do verbo nashaq (they kiss), coordenado com tsedeq (righteousness) como sujeito do mesmo verbo.
+    chain: shalom -> ASSOCIA_SE_A -> tsedeq
+    chain: shalom -> EXERCE -> nashaq
+    nota: O verbo nashaq (Strong H5414) não pertence à raiz שׁלם; é registrado como nó por ser o verbo que shalom pratica.
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    trecho_he: צֶדֶק וְשָׁלוֹם נָשָׁקוּ
+    passage: Psa 85:10
+    contexto: Sl 85.7-13
+    estado: proposed
+END ITEM

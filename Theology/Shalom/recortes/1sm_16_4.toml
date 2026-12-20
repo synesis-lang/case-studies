@@ -1,0 +1,53 @@
+# Recorte 1Sm 16.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_16_4"
+versos = "1Sm 16.4"
+passage = "1Sa 16:4"
+contexto = "1Sm 16.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 16.4"
+kjv = "And Samuel did that which the LORD spake, and came to Beth-lehem. And the elders of the town trembled at his coming, and said, Comest thou peaceably?"
+he = "וַיַּעַשׂ שְׁמוּאֵל אֵת אֲשֶׁר דִּבֶּר יְהוָה וַיָּבֹא בֵּית לָחֶם וַיֶּחֶרְדוּ זִקְנֵי הָעִיר לִקְרָאתוֹ וַיֹּאמֶר שָׁלֹם בּוֹאֶךָ׃"
+translit = "vayaas shemuel et asher diber YHWH vayavo bet lachem vayecherdu ziqne hair liqrato vayomer shalom boekha"
+contexto_referencia = "1Sm 16.1-7"
+contexto_kjv = "(1) And the LORD said unto Samuel, How long wilt thou mourn for Saul, seeing I have rejected him from reigning over Israel? fill thine horn with oil, and go, I will send thee to Jesse the Beth-lehemite: for I have provided me a king among his sons. (2) And Samuel said, How can I go? if Saul hear it, he will kill me. And the LORD said, Take an heifer with thee, and say, I am come to sacrifice to the LORD. (3) And call Jesse to the sacrifice, and I will shew thee what thou shalt do: and thou shalt anoint unto me him whom I name unto thee. (4) And Samuel did that which the LORD spake, and came to Beth-lehem. And the elders of the town trembled at his coming, and said, Comest thou peaceably? (5) And he said, Peaceably: I am come to sacrifice unto the LORD: sanctify yourselves, and come with me to the sacrifice. And he sanctified Jesse and his sons, and called them to the sacrifice. (6) And it came to pass, when they were come, that he looked on Eliab, and said, Surely the LORD's anointed is before him. (7) But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the Lord seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart."
+
+[palavras]
+lista = [
+    "1 | vayaas | NÓ asah | verbo | he did | sujeito: shemuel; objeto: davar_v",
+    "2 | shemuel | NÓ shemuel | subst. | Samuel",
+    "5 | diber | NÓ davar_v | verbo | he said | sujeito: yhwh",
+    "6 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "7 | vayavo | NÓ bo | verbo | he came | sujeito: shemuel",
+    "8 | bet | NÓ bet_h1035 | subst. | Bethlehem",
+    "9 | lachem | NÓ bet_h1035 | subst. | Bethlehem",
+    "10 | vayecherdu | NÓ charad | verbo | they trembled",
+    "11 | ziqne | NÓ zaqen_a | adj. | the elders",
+    "12 | hair | NÓ ir | subst. | the city",
+    "13 | liqrato | NÓ qara_v | verbo | meet",
+    "13 | liqrato | pronome 'him' = shemuel",
+    "14 | vayomer | NÓ amar | verbo | someone said",
+    "15 | shalom | NÓ shalom | subst. | peace",
+    "16 | boekha | NÓ bo | verbo | [is] your",
+    "16 | boekha | pronome 'coming?' = shemuel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["eliav", "shaul", "yishay", "yisrael"]
+
+[analise]
+formas = ["1 וַיַּעַשׂ", "2 שְׁמוּאֵל", "3 אֵת", "4 אֲשֶׁר", "5 דִּבֶּר", "6 יְהוָה", "7 וַיָּבֹא", "8 בֵּית", "9 לָחֶם", "10 וַיֶּחֶרְדוּ", "11 זִקְנֵי", "12 הָעִיר", "13 לִקְרָאתוֹ", "14 וַיֹּאמֶר", "15 שָׁלֹם", "16 בּוֹאֶךָ"]
+morfologia = ["1 asah Vqw3ms", "2 shemuel Np", "5 davar_v Vpp3ms", "6 yhwh Np", "7 bo Vqw3ms", "8 bet_h1035 Np", "9 bet_h1035 Np", "10 charad Vqw3mp", "11 zaqen_a Aampc", "12 ir Ncfsa", "13 qara_v Vqc sufixo", "14 amar Vqw3ms", "15 shalom Ncmsa", "16 bo Vqc sufixo"]
+
+[[ocorrencias]]
+verso = "1Sm 16.4"
+palavra = 15
+forma_he = "שָׁלֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceably"
+glosa = "peace"

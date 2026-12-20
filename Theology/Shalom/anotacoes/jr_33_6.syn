@@ -1,0 +1,42 @@
+SOURCE @jr_33_6
+END SOURCE
+
+ITEM @jr_33_6
+    verso: Jr 33.6
+    passage: Jer 33:6
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete curar a cidade e dar-lhe fartura de paz
+    contexto: promessa; saude
+    trecho_kjv: Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth
+    trecho_he: עֲתֶרֶת שָׁלוֹם
+    evidencia: yhwh é o sujeito do verbo reveal (galah), que revela (unveils) a abundância (ateret) que contém shalom como genitivo; o povo (yehudah) é o destinatário da revelação.
+    chain: shalom -> QUALIFICA -> ateret_n
+    nota: A raiz שׁלם aparece aqui como substantivo em genitivo dependente de ateret ('abundância'), não como objeto direto de um verbo.
+    estado: proposed
+END ITEM
+
+ITEM @jr_33_6
+    verso: Jr 33.6
+    passage: Jer 33:6
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete curar a cidade e dar-lhe fartura de paz
+    contexto: promessa; saude
+    trecho_kjv: Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth
+    trecho_he: שָׁלוֹם וֶאֱמֶת
+    evidencia: yhwh é o sujeito do verbo reveal (galah), que revela (unveils) a abundância (ateret) que contém shalom como genitivo; o povo (yehudah) é o destinatário da revelação.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    nota: A raiz שׁלם aparece aqui como substantivo em genitivo dependente de ateret ('abundância'), não como objeto direto de um verbo.
+    estado: proposed
+END ITEM

@@ -1,0 +1,54 @@
+# Recorte Jr 51.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_51_6"
+versos = "Jr 51.6"
+passage = "Jer 51:6"
+contexto = "Jr 51.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 51.6"
+kjv = "Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the LORD's vengeance; he will render unto her a recompence."
+he = "נֻסוּ מִתּוֹךְ בָּבֶל וּמַלְּטוּ אִישׁ נַפְשׁוֹ אַל־תִּדַּמּוּ בַּעֲוֺנָהּ כִּי עֵת נְקָמָה הִיא לַיהוָה גְּמוּל הוּא מְשַׁלֵּם לָהּ׃"
+translit = "nusu mitokh bavel umaletu ish nafsho al tidamu baavonah ki et neqamah hi layhvah gemul hu meshalem lah"
+contexto_referencia = "Jr 51.3-9"
+contexto_kjv = "(3) Against him that bendeth let the archer bend his bow, and against him that lifteth himself up in his brigandine: and spare ye not her young men; destroy ye utterly all her host. (4) Thus the slain shall fall in the land of the Chaldeans, and they that are thrust through in her streets. (5) For Israel hath not been forsaken, nor Judah of his God, of the LORD of hosts; though their land was filled with sin against the Holy One of Israel. (6) Flee out of the midst of Babylon, and deliver every man his soul: be not cut off in her iniquity; for this is the time of the LORD's vengeance; he will render unto her a recompence. (7) Babylon hath been a golden cup in the LORD's hand, that made all the earth drunken: the nations have drunken of her wine; therefore the nations are mad. (8) Babylon is suddenly fallen and destroyed: howl for her; take balm for her pain, if so be she may be healed. (9) We would have healed Babylon, but she is not healed: forsake her, and let us go every one into his own country: for her judgment reacheth unto heaven, and is lifted up even to the skies."
+
+[palavras]
+lista = [
+    "1 | nusu | NÓ nus | verbo | flee | sujeito: yisrael, yehudah",
+    "2 | mitokh | NÓ tavekh | subst. | the midst",
+    "3 | bavel | NÓ bavel | subst. | of Babylon",
+    "4 | umaletu | NÓ malat | verbo | save | sujeito: yisrael, yehudah; objeto: nefesh",
+    "5 | ish | NÓ ish | subst. | everyone",
+    "6 | nafsho | NÓ nefesh | subst. | life",
+    "6 | nafsho | pronome 'his' = ish",
+    "8 | tidamu | NÓ damam | verbo | perish | sujeito: yisrael, yehudah; objeto: yisrael, yehudah",
+    "9 | baavonah | NÓ avon | subst. | iniquity",
+    "9 | baavonah | pronome 'its' = bavel",
+    "11 | et | NÓ et_n | subst. | [is] a time",
+    "12 | neqamah | NÓ neqamah | subst. | of vengeance",
+    "14 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "15 | gemul | NÓ gemul | subst. | recompense",
+    "16 | hu | pronome 'he' = yhwh",
+    "17 | meshalem | NÓ shalam | verbo | [is] about to repay | objeto: gemul",
+    "18 | lah | pronome 'it' = bavel",
+]
+referentes_fora_do_verso = ["yehudah", "yisrael"]
+nomes_no_contexto = ["kasdim"]
+
+[analise]
+formas = ["1 נֻסוּ", "2 מִתּוֹךְ", "3 בָּבֶל", "4 וּמַלְּטוּ", "5 אִישׁ", "6 נַפְשׁוֹ", "7 אַל־", "8 תִּדַּמּוּ", "9 בַּעֲוֺנָהּ", "10 כִּי", "11 עֵת", "12 נְקָמָה", "13 הִיא", "14 לַיהוָה", "15 גְּמוּל", "16 הוּא", "17 מְשַׁלֵּם", "18 לָהּ"]
+morfologia = ["1 nus Vqv2mp", "2 tavekh Ncmsc", "3 bavel Np", "4 malat Vpv2mp", "5 ish Ncmsa", "6 nefesh Ncbsc sufixo", "8 damam VNj2mp", "9 avon Ncbsc sufixo", "11 et_n Ncbsc", "12 neqamah Ncfsa", "14 yhwh Np", "15 gemul Ncmsa", "17 shalam Vprmsa"]
+
+[[ocorrencias]]
+verso = "Jr 51.6"
+palavra = 17
+forma_he = "מְשַׁלֵּם"
+translit = "meshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmsa"
+termo_kjv = "render"
+glosa = "[is] about to repay"

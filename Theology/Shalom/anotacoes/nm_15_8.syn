@@ -1,0 +1,62 @@
+SOURCE @nm_15_8
+END SOURCE
+
+ITEM @nm_15_8
+    verso: Nm 15.8
+    passage: Num 15:8
+    palavra: 11
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: novilho é oferecido para cumprir um voto
+    contexto: oferta; voto
+    trecho_kjv: And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD:
+    trecho_he: נֶדֶר אוֹ־שְׁלָמִים
+    evidencia: a série é 'olah o zavach'; 'shelamim' coordena-se com 'neder' ('lefale neder o shelamim')
+    chain: shelem -> ASSOCIA_SE_A -> neder
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A zevach
+END ITEM
+
+ITEM @nm_15_8
+    verso: Nm 15.8
+    passage: Num 15:8
+    palavra: 11
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: novilho é oferecido para cumprir um voto
+    contexto: oferta; voto
+    trecho_kjv: And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD:
+    trecho_he: שְׁלָמִים לַיהוָה
+    evidencia: 'shelamim layhvah' — as ofertas de paz são para o SENHOR
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @nm_15_8
+    verso: Nm 15.8
+    passage: Num 15:8
+    palavra: 11
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: novilho é oferecido para cumprir um voto
+    contexto: oferta; voto
+    trecho_kjv: And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD:
+    trecho_he: לְפַלֵּא־נֶדֶר אוֹ־שְׁלָמִים
+    evidencia: 'lefale neder o shelamim' — cumprir/ofertar as ofertas de paz
+    chain: pala -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

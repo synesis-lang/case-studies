@@ -1,0 +1,44 @@
+# Recorte Sl 72.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_72_7"
+versos = "Sl 72.7"
+passage = "Psa 72:7"
+contexto = "Sl 72.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 72.7"
+kjv = "In his days shall the righteous flourish; and abundance of peace so long as the moon endureth."
+he = "יִפְרַח־בְּיָמָיו צַדִּיק וְרֹב שָׁלוֹם עַד־בְּלִי יָרֵחַ׃"
+translit = "yifrach beyamayv tsadiq verov shalom ad beli yareach"
+contexto_referencia = "Sl 72.4-10"
+contexto_kjv = "(4) He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor. (5) They shall fear thee as long as the sun and moon endure, throughout all generations. (6) He shall come down like rain upon the mown grass: as showers that water the earth. (7) In his days shall the righteous flourish; and abundance of peace so long as the moon endureth. (8) He shall have dominion also from sea to sea, and from the river unto the ends of the earth. (9) They that dwell in the wilderness shall bow before him; and his enemies shall lick the dust. (10) The kings of Tarshish and of the isles shall bring presents: the kings of Sheba and Seba shall offer gifts."
+
+[palavras]
+lista = [
+    "1 | yifrach | NÓ parach | verbo | he will flourish | sujeito: tsadiq",
+    "2 | beyamayv | NÓ yom | subst. | days",
+    "2 | beyamayv | pronome 'his' = melekh, ben_n",
+    "3 | tsadiq | NÓ tsadiq | adj. | [the] righteous",
+    "4 | verov | NÓ rov | subst. | abundance",
+    "5 | shalom | NÓ shalom | subst. | of well-being",
+    "8 | yareach | NÓ yareach | subst. | [the] moon",
+]
+referentes_fora_do_verso = ["ben_n", "melekh"]
+nomes_no_contexto = ["seva", "sheva", "tarshish"]
+
+[analise]
+formas = ["1 יִפְרַח־", "2 בְּיָמָיו", "3 צַדִּיק", "4 וְרֹב", "5 שָׁלוֹם", "6 עַד־", "7 בְּלִי", "8 יָרֵחַ"]
+morfologia = ["1 parach Vqi3ms", "2 yom Ncmpc sufixo", "3 tsadiq Aamsa", "4 rov Ncbsc", "5 shalom Ncmsa", "8 yareach Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 72.7"
+palavra = 5
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of well-being"

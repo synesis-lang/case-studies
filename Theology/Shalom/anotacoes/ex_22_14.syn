@@ -1,0 +1,83 @@
+SOURCE @ex_22_14
+END SOURCE
+
+ITEM @ex_22_14
+    verso: Ex 22.14
+    passage: Exo 22:14
+    palavra: 12
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: surely
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tomou um animal emprestado paga se ele se fere ou morre
+    contexto: restituicao
+    trecho_kjv: he shall surely make it good
+    trecho_he: אִישׁ [...] שַׁלֵּם
+    evidencia: o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é a man (ish)
+    chain: ish -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @ex_22_14
+    verso: Ex 22.14
+    passage: Exo 22:14
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tomou um animal emprestado paga se ele se fere ou morre
+    contexto: restituicao
+    trecho_kjv: he shall surely make it good
+    trecho_he: אִישׁ [...] יְשַׁלֵּם
+    evidencia: O sujeito implícito é ish (ish), que emprestou o animal do vizinho (rea); o verbo yeshalem (yeshalem) tem como objeto implícito a restituição pelo animal danificado (melekhet).
+    chain: ish -> EXERCE -> shalam
+    nota: A KJV traduz shalem+yeshalem como 'make it good'; o objeto é o animal (melekhet) e o destinatário da restituição é o vizinho (rea).
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_14
+    verso: Ex 22.14
+    passage: Exo 22:14
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tomou um animal emprestado paga se ele se fere ou morre
+    contexto: restituicao
+    trecho_kjv: he shall surely make it good
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] O sujeito implícito é ish (ish), que emprestou o animal do vizinho (rea); o verbo yeshalem (yeshalem) tem como objeto implícito a restituição pelo animal danificado (melekhet).
+    chain: shalam -> INCIDE_SOBRE -> melekhet
+    nota: A KJV traduz shalem+yeshalem como 'make it good'; o objeto é o animal (melekhet) e o destinatário da restituição é o vizinho (rea).
+    estado: to_confirm
+    revisao: Revisão automática: "yeshalem" diz "fará boa/restituirá", mas o objeto direto não é nomeado; "melekhet" aparece só pelo pronome "imo", sendo a compensação ao dano interpretada, não declarada como objeto.
+END ITEM
+
+ITEM @ex_22_14
+    verso: Ex 22.14
+    passage: Exo 22:14
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tomou um animal emprestado paga se ele se fere ou morre
+    contexto: restituicao
+    trecho_kjv: he shall surely make it good
+    trecho_he: רֵעֵהוּ וְנִשְׁבַּר אוֹ־מֵת בְּעָלָיו אֵין־עִמּוֹ שַׁלֵּם יְשַׁלֵּם
+    evidencia: O sujeito implícito é ish (ish), que emprestou o animal do vizinho (rea); o verbo yeshalem (yeshalem) tem como objeto implícito a restituição pelo animal danificado (melekhet).
+    chain: shalam -> DIRIGE_SE_A -> rea
+    nota: A KJV traduz shalem+yeshalem como 'make it good'; o objeto é o animal (melekhet) e o destinatário da restituição é o vizinho (rea).
+    estado: proposed
+END ITEM

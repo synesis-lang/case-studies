@@ -1,0 +1,23 @@
+SOURCE @js_9_15
+END SOURCE
+
+ITEM @js_9_15
+    verso: Js 9.15
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué faz aliança com os gibeonitas para deixá-los viver
+    trecho_kjv: And Joshua made peace with them, and made a league with them, to let them live
+    evidencia: yehoshua é o sujeito do verbo asah ('made'), que tem shalom como objeto direto; lahem ('with them') indica o destinatário, e o pronome lahem refere-se a chivi (os gibeonitas). Berit ('a league') aparece em coordenação com shalom, descrevendo o mesmo ato.
+    chain: yehoshua -> EXERCE -> shalom -> DIRIGE_SE_A -> chivi
+    chain: shalom -> ASSOCIA_SE_A -> berit
+    nota: O verbo asah ('made') é genérico; shalom funciona como objeto direto, indicando o ato de fazer paz.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיַּעַשׂ לָהֶם יְהוֹשֻׁעַ שָׁלוֹם וַיִּכְרֹת לָהֶם בְּרִית
+    passage: Jos 9:15
+    contexto: Js 9.12-18
+    estado: proposed
+END ITEM

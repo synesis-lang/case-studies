@@ -1,0 +1,22 @@
+SOURCE @jo_22_27
+END SOURCE
+
+ITEM @jo_22_27
+    verso: Jó 22.27
+    palavra: 5
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Ió paga os votos que fez a Deus
+    trecho_kjv: thou shalt pay thy vows
+    evidencia: O sujeito oculto é iyov (2ª pessoa do imperfeito, confirmado pelo sufixo -kha em neder); o verbo teshalem (shalam) tem neder como objeto direto — o que se paga são os votos.
+    chain: iyov -> EXERCE -> shalam -> INCIDE_SOBRE -> neder
+    nota: O imperativo hebraico funciona como profecia dentro do discurso de Elifar; a KJV traduz com 'shalt' (forma de promessa), mas a gramática é imperativa.
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    trecho_he: וּנְדָרֶיךָ תְשַׁלֵּם
+    passage: Job 22:27
+    contexto: Jó 22.24-30
+    estado: proposed
+END ITEM

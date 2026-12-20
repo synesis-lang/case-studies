@@ -1,0 +1,44 @@
+SOURCE @ex_22_6
+END SOURCE
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    palavra: 12
+    lema: shalam
+    termo_kjv: surely
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Fogo em espinheiros consome a colheita do vizinho
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    evidencia: shalem é o infinitivo pausal que intensifica o verbo yeshalem (palavra 13), traduzido como 'surely' na KJV; a frase inteira é condicional legal ('If fire break out...'), e a compensação é delimitada pela perda material causada pelo fogo.
+    chain: shalem -> QUALIFICA -> yeshalem
+    nota: shalem é infinitivo pausal que funciona como intensificador do verbo finito yeshalem; a KJV traduz 'surely' sem verbo correspondente.
+    forma_he: שַׁלֵּם
+    translit: shalem
+    trecho_he: שַׁלֵּם יְשַׁלֵּם
+    passage: Exo 22:6
+    contexto: Ex 22.3-9
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    palavra: 13
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Quem ateou o fogo deve compensar a perda
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    evidencia: yeshalem é o verbo finito (pi3ms) cuja sujeito é hamavir (baar_v, 'quem ateou'); a compensação é delimitada pelo dano material: gadish, qamah ou sadeh consumidos pelo fogo.
+    chain: baar_v -> EXERCE -> yeshalem -> INCIDE_SOBRE -> gadish
+    chain: yeshalem -> INCIDE_SOBRE -> qamah
+    chain: yeshalem -> INCIDE_SOBRE -> sadeh
+    nota: A KJV traduz 'make restitution' apenas no verbo finito; o infinitivo shalem aparece como 'surely'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם הַמַּבְעִר
+    passage: Exo 22:6
+    contexto: Ex 22.3-9
+    estado: proposed
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @sl_91_8
+END SOURCE
+
+ITEM @sl_91_8
+    verso: Sl 91.8
+    palavra: 4
+    lema: shillumah
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: o justo vê com os próprios olhos o que acontece aos ímpios
+    trecho_kjv: Only with thine eyes shalt thou behold and see the reward of the wicked.
+    evidencia: the reward (shillumah) é o objeto direto de shall see (tireh); of the wicked (reshaim) é o complemento que especifica a quem se aplica a recompensa.
+    chain: shillumah -> INCIDE_SOBRE -> rasha_a
+    nota: A forma veshilumat é a conjunção waw + shillumah, traduzida por 'reward' na KJV; a glosa registra 'retribution'.
+    forma_he: וְשִׁלֻּמַת
+    translit: veshilumat
+    trecho_he: וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה
+    passage: Psa 91:8
+    contexto: Sl 91.5-11
+    estado: proposed
+END ITEM
+
+ITEM @sl_91_8
+    verso: Sl 91.8
+    palavra: 4
+    lema: shillumah
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: o justo vê com os próprios olhos o que acontece aos ímpios
+    trecho_kjv: Only with thine eyes shalt thou behold and see the reward of the wicked.
+    evidencia: [implícito] thine eyes (ayin) é o instrumento pelo qual o sujeito verá a recompensa (shillumah); a preposição 'with' marca o meio da visão.
+    chain: shillumah -> MEIO_DE -> ayin
+    nota: A preposição 'with' em 'Only with thine eyes' liga shillumah ao instrumento da visão; a cadeia MEIO_DE registra ayin como meio de ver (raah_v), não como relação direta com shillumah.
+    forma_he: וְשִׁלֻּמַת
+    translit: veshilumat
+    trecho_he: רַק בְּעֵינֶיךָ תַבִּיט וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה
+    passage: Psa 91:8
+    contexto: Sl 91.5-11
+    estado: proposed
+END ITEM

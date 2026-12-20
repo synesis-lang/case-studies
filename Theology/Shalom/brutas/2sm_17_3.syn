@@ -1,0 +1,22 @@
+SOURCE @2sm_17_3
+END SOURCE
+
+ITEM @2sm_17_3
+    verso: 2Sm 17.3
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Conselheiro promete que todo o povo voltará ao rei
+    trecho_kjv: so all the people shall be in peace
+    evidencia: [implícito] achitofel é o sujeito que pronuncia a promessa: a oração final declara que o povo (am) terá shalom (shalom), predicado do verbo yihyeh.
+    chain: achitofel -> ANUNCIA -> shalom -> EXERCE -> am
+    nota: A KJV traduz "shall be in peace" como uma única expressão; o hebraico tem shalom como predicado do verbo yihyeh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאָשִׁיבָה כָל־הָעָם אֵלֶיךָ כְּשׁוּב הַכֹּל הָאִישׁ אֲשֶׁר אַתָּה מְבַקֵּשׁ כָּל־הָעָם יִהְיֶה שָׁלוֹם׃
+    passage: 2Sa 17:3
+    contexto: 2Sm 16.23-17.6
+    estado: proposed
+END ITEM

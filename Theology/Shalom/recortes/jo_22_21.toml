@@ -1,0 +1,43 @@
+# Recorte Jó 22.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_22_21"
+versos = "Jó 22.21"
+passage = "Job 22:21"
+contexto = "Jó 22.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 22.21"
+kjv = "Acquaint now thyself with him, and be at peace: thereby good shall come unto thee."
+he = "הַסְכֶּן־נָא עִמּוֹ וּשְׁלם בָּהֶם תְּבוֹאַתְךָ טוֹבָה׃"
+translit = "hasken na imo ushlm bahem tevoatkha tovah"
+contexto_referencia = "Jó 22.18-24"
+contexto_kjv = "(18) Yet he filled their houses with good things: but the counsel of the wicked is far from me. (19) The righteous see it, and are glad: and the innocent laugh them to scorn. (20) Whereas our substance is not cut down, but the remnant of them the fire consumeth. (21) Acquaint now thyself with him, and be at peace: thereby good shall come unto thee. (22) Receive, I pray thee, the law from his mouth, and lay up his words in thine heart. (23) If thou return to the Almighty, thou shalt be built up, thou shalt put away iniquity far from thy tabernacles. (24) Then shalt thou lay up gold as dust, and the gold of Ophir as the stones of the brooks."
+
+[palavras]
+lista = [
+    "1 | hasken | NÓ sakhan | verbo | be reconciled | sujeito: iyov",
+    "4 | ushlm | NÓ shalam | verbo | be at peace | sujeito: iyov",
+    "5 | bahem | pronome 'them' = sakhan, shalam",
+    "6 | tevoatkha | NÓ bo | verbo | it | sujeito: tov_a",
+    "6 | tevoatkha | pronome 'will come to you' = iyov",
+    "7 | tovah | NÓ tov_a | adj. | good",
+]
+referentes_fora_do_verso = ["iyov"]
+nomes_no_contexto = ["ofir", "shaday"]
+
+[analise]
+formas = ["1 הַסְכֶּן־", "2 נָא", "3 עִמּוֹ", "4 וּשְׁלם", "5 בָּהֶם", "6 תְּבוֹאַתְךָ", "7 טוֹבָה"]
+morfologia = ["1 sakhan Vhv2ms", "4 shalam Vqv2ms", "6 bo Vqi3fs sufixo", "7 tov_a Aafsa"]
+
+[[ocorrencias]]
+verso = "Jó 22.21"
+palavra = 4
+forma_he = "וּשְׁלם"
+translit = "ushlm"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqv2ms"
+termo_kjv = "peace"
+glosa = "be at peace"

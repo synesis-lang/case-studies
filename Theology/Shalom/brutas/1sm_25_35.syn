@@ -1,0 +1,23 @@
+SOURCE @1sm_25_35
+END SOURCE
+
+ITEM @1sm_25_35
+    verso: 1Sm 25.35
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David despede Abigail enviando-a à casa dela
+    trecho_kjv: Go up in peace to thine house
+    evidencia: [implícito] david é o sujeito do verbo amar (amar) que deseja shalom (shalom) para avigayil; a preposição le com shalom indica a esfera do envio — 'em paz'; o verbo ali (go up) é o meio pelo qual ela retorna.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> avigayil
+    chain: shalom -> MEIO_DE -> ali
+    nota: A fórmula hebraica ali leshalom ('sobe em paz') é despedida; a KJV traduz 'Go up in peace'. O shalom funciona como circunstancial do verbo de ir, indicando a esfera do envio.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: עֲלִי לְשָׁלוֹם לְבֵיתֵךְ
+    passage: 1Sa 25:35
+    contexto: 1Sm 25.32-38
+    estado: proposed
+END ITEM

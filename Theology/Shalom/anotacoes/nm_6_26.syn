@@ -1,0 +1,62 @@
+SOURCE @nm_6_26
+END SOURCE
+
+ITEM @nm_6_26
+    verso: Nm 6.26
+    passage: Num 6:26
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: sacerdote abençoa o povo em nome de Deus
+    contexto: alianca
+    trecho_kjv: The LORD lift up his countenance upon thee, and give thee peace
+    trecho_he: יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם
+    evidencia: O verbo veyasem (sym) tem yhwh como sujeito e shalom como objeto direto; a forma verbal é imperativo (jussive), parte da fórmula de bênção ordenada em Nm 6.23-24. O objeto de shalom é o sufixo lekha, que se refere a benê Yisraél.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: A bênção é proferida por aharon e seus filhos sobre os filhos de Israel (Nm 6.23), mas o sujeito gramatical da frase é yhwh.
+    estado: proposed
+END ITEM
+
+ITEM @nm_6_26
+    verso: Nm 6.26
+    passage: Num 6:26
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: sacerdote abençoa o povo em nome de Deus
+    contexto: alianca
+    trecho_kjv: The LORD lift up his countenance upon thee, and give thee peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] O verbo veyasem (sym) tem yhwh como sujeito e shalom como objeto direto; a forma verbal é imperativo (jussive), parte da fórmula de bênção ordenada em Nm 6.23-24. O objeto de shalom é o sufixo lekha, que se refere a benê Yisraél.
+    chain: shalom -> DIRIGE_SE_A -> ben_n
+    nota: A bênção é proferida por aharon e seus filhos sobre os filhos de Israel (Nm 6.23), mas o sujeito gramatical da frase é yhwh.
+    estado: proposed
+END ITEM
+
+ITEM @nm_6_26
+    verso: Nm 6.26
+    passage: Num 6:26
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: sacerdote abençoa o povo em nome de Deus
+    contexto: alianca
+    trecho_kjv: The LORD lift up his countenance upon thee, and give thee peace.
+    trecho_he: פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם
+    evidencia: "yisa YHWH panayv ... veyasem lekha shalom" — as duas bênçãos coordenadas
+    chain: paneh -> ASSOCIA_SE_A -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

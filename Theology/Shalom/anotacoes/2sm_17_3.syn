@@ -1,0 +1,62 @@
+SOURCE @2sm_17_3
+END SOURCE
+
+ITEM @2sm_17_3
+    verso: 2Sm 17.3
+    passage: 2Sa 17:3
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: conselheiro propõe matar só o rei para o povo ficar em paz
+    contexto: acordo
+    trecho_kjv: so all the people shall be in peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] achitofel é o sujeito que pronuncia a promessa: a oração final declara que o povo (am) terá shalom (shalom), predicado do verbo yihyeh.
+    chain: achitofel -> ANUNCIA -> shalom
+    nota: A KJV traduz "shall be in peace" como uma única expressão; o hebraico tem shalom como predicado do verbo yihyeh.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_17_3
+    verso: 2Sm 17.3
+    passage: 2Sa 17:3
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: conselheiro propõe matar só o rei para o povo ficar em paz
+    contexto: acordo
+    trecho_kjv: so all the people shall be in peace
+    trecho_he: הָעָם יִהְיֶה שָׁלוֹם
+    evidencia: achitofel é o sujeito que pronuncia a promessa: a oração final declara que o povo (am) terá shalom (shalom), predicado do verbo yihyeh.
+    chain: am -> EXERCE -> shalom
+    nota: A KJV traduz "shall be in peace" como uma única expressão; o hebraico tem shalom como predicado do verbo yihyeh.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_17_3
+    verso: 2Sm 17.3
+    passage: 2Sa 17:3
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: conselheiro propõe matar só o rei para o povo ficar em paz
+    contexto: acordo
+    trecho_kjv: And I will bring back all the people unto thee: the man whom thou seekest is as if all returned: so all the people shall be in peace.
+    trecho_he: כְּשׁוּב [...] שָׁלוֹם
+    evidencia: "veashivah khal haam elekha ... kal haam yihyeh shalom" — o retorno do povo resulta em paz
+    chain: shuv -> RESULTA_EM -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

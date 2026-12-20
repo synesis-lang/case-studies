@@ -1,0 +1,24 @@
+SOURCE @1sm_11_15
+END SOURCE
+
+ITEM @1sm_11_15
+    verso: 1Sm 11.15
+    palavra: 15
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo sacrifica ofertas pacíficas diante do Senhor
+    trecho_kjv: they sacrificed sacrifices of peace offerings before the LORD
+    evidencia: O povo (am) é o sujeito do verbo sacrificar (zavach, vayizbechu) e o objeto direto é sacrifices (zevach); shelem (shelamim) é o substantivo que qualifica zevach como tipo de oferta; a oferta é feita before (lifne) yhwh.
+    chain: am -> EXERCE -> zavach
+    chain: shelem -> QUALIFICA -> zevach
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O hebraico usa shelamim (plural de shelem), traduzido na KJV como 'peace offerings'; a forma é plural, indicando múltiplas ofertas.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וַיִּזְבְּחוּ־שָׁם זְבָחִים שְׁלָמִים לִפְנֵי יְהוָה
+    passage: 1Sa 11:15
+    contexto: 1Sm 11.12-12.3
+    estado: proposed
+END ITEM

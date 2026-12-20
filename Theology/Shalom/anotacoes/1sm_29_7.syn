@@ -1,0 +1,22 @@
+SOURCE @1sm_29_7
+END SOURCE
+
+ITEM @1sm_29_7
+    verso: 1Sm 29.7
+    passage: 1Sa 29:7
+    palavra: 4
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei filisteu pede a Davi que volte sem criar conflito
+    contexto: despedida; ir_voltar
+    trecho_kjv: Wherefore now return, and go in peace, that thou displease not the lords of the Philistines.
+    trecho_he: וְלֵךְ בְּשָׁלוֹם
+    evidencia: "velekh beshalom" — o shalom é a circunstância/modo do ir, não o inverso; a direção da relação MEIO_DE está trocada.
+    chain: shalom -> MEIO_DE -> halakh_v
+    estado: revised
+    revisao: Revisão automática: antes, halakh_v MEIO_DE shalom
+END ITEM

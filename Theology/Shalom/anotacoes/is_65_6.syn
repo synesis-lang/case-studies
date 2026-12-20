@@ -1,0 +1,82 @@
+SOURCE @is_65_6
+END SOURCE
+
+ITEM @is_65_6
+    verso: Is 65.6
+    passage: Isa 65:6
+    palavra: 8
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará pelas culpas do povo
+    contexto: retribuicao
+    trecho_kjv: Behold, it is written before me: I will not keep silence, but will recompense, even recompense into their bosom
+    trecho_he: שִׁלַּמְתִּי
+    evidencia: [implícito] yhwh é o sujeito oculto do verbo shilam (shalam); a negação de chashah (lo echeseh) com ki im establishes que a ação de recompensar é o que substitui o silêncio; o objeto é [implícito] avon, vindo do v.7.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O objeto direto não está explícito nesta ocorrência; o que se paga é indicado no v.7 (avon).
+    estado: proposed
+END ITEM
+
+ITEM @is_65_6
+    verso: Is 65.6
+    passage: Isa 65:6
+    palavra: 9
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará pelas culpas do povo
+    contexto: retribuicao
+    trecho_kjv: Behold, it is written before me: I will not keep silence, but will recompense, even recompense into their bosom,
+    trecho_he: וְשִׁלַּמְתִּי עַל־חֵיקָם
+    evidencia: "al cheqam" é complemento de lugar (no seio deles), não objeto do verbo; o objeto anotado é avon
+    chain: shalam -> DIRIGE_SE_A -> cheq
+    estado: revised
+    revisao: Revisão automática: antes, shalam INCIDE_SOBRE cheq
+END ITEM
+
+ITEM @is_65_6
+    verso: Is 65.6
+    passage: Isa 65:6
+    palavra: 9
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará pelas culpas do povo
+    contexto: retribuicao
+    trecho_kjv: but will recompense, even recompense into their bosom
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] yhwh é o sujeito oculto do verbo veshilamti (shalam); al cheqam (preposição + substantivo) indica o lugar onde o pagamento recai; cheqam é o objeto do pagamento.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O objeto pago (avon) é nomeado no v.7.
+    estado: proposed
+END ITEM
+
+ITEM @is_65_6
+    verso: Is 65.6
+    passage: Isa 65:6
+    palavra: 9
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará pelas culpas do povo
+    contexto: retribuicao
+    trecho_kjv: Behold, it is written before me: I will not keep silence, but will recompense, even recompense into their bosom,
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] "veshilamti" leva avon como objeto ("medir o trabalho deles")
+    chain: shalam -> INCIDE_SOBRE -> avon
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

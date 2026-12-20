@@ -1,0 +1,58 @@
+# Recorte Gn 43.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_43_23"
+versos = "Gn 43.23"
+passage = "Gen 43:23"
+contexto = "Gn 43.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 43.23"
+kjv = "And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I had your money. And he brought Simeon out unto them."
+he = "וַיֹּאמֶר שָׁלוֹם לָכֶם אַל־תִּירָאוּ אֱלֹהֵיכֶם וֵאלֹהֵי אֲבִיכֶם נָתַן לָכֶם מַטְמוֹן בְּאַמְתְּחֹתֵיכֶם כַּסְפְּכֶם בָּא אֵלָי וַיּוֹצֵא אֲלֵהֶם אֶת־שִׁמְעוֹן׃"
+translit = "vayomer shalom lakhem al tirau elohekhem velohe avikhem natan lakhem matmon beamtechotekhem kaspekhem ba elay vayotse alehem et shimon"
+contexto_referencia = "Gn 43.20-26"
+contexto_kjv = "(20) And said, O sir, we came indeed down at the first time to buy food: (21) And it came to pass, when we came to the inn, that we opened our sacks, and, behold, every man's money was in the mouth of his sack, our money in full weight: and we have brought it again in our hand. (22) And other money have we brought down in our hands to buy food: we cannot tell who put our money in our sacks. (23) And he said, Peace be to you, fear not: your God, and the God of your father, hath given you treasure in your sacks: I had your money. And he brought Simeon out unto them. (24) And the man brought the men into Joseph's house, and gave them water, and they washed their feet; and he gave their asses provender. (25) And they made ready the present against Joseph came at noon: for they heard that they should eat bread there. (26) And when Joseph came home, they brought him the present which was in their hand into the house, and bowed themselves to him to the earth."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: ish",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | lakhem | pronome 'you' = ish",
+    "5 | tirau | NÓ yare | verbo | fear | sujeito: ish",
+    "6 | elohekhem | NÓ elohim | subst. | God",
+    "6 | elohekhem | pronome 'your' = ish",
+    "7 | velohe | NÓ elohim | subst. | the God",
+    "8 | avikhem | NÓ av | subst. | your father",
+    "8 | avikhem | pronome 'your' = ish",
+    "9 | natan | NÓ natan_v | verbo | he gave | sujeito: elohim; objeto: matmon",
+    "10 | lakhem | pronome 'you' = ish",
+    "11 | matmon | NÓ matmon | subst. | hidden treasure",
+    "12 | beamtechotekhem | NÓ amtachat | subst. | sacks",
+    "12 | beamtechotekhem | pronome 'your' = ish",
+    "13 | kaspekhem | NÓ kesef | subst. | silver",
+    "13 | kaspekhem | pronome 'your' = ish",
+    "14 | ba | NÓ bo | verbo | it came | sujeito: kesef",
+    "15 | elay | pronome 'me' = ish",
+    "16 | vayotse | NÓ yatsa | verbo | he brought out | sujeito: ish",
+    "17 | alehem | pronome 'them' = ish",
+    "19 | shimon | NÓ shimon | subst. | Simeon",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["yosef"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 שָׁלוֹם", "3 לָכֶם", "4 אַל־", "5 תִּירָאוּ", "6 אֱלֹהֵיכֶם", "7 וֵאלֹהֵי", "8 אֲבִיכֶם", "9 נָתַן", "10 לָכֶם", "11 מַטְמוֹן", "12 בְּאַמְתְּחֹתֵיכֶם", "13 כַּסְפְּכֶם", "14 בָּא", "15 אֵלָי", "16 וַיּוֹצֵא", "17 אֲלֵהֶם", "18 אֶת־", "19 שִׁמְעוֹן"]
+morfologia = ["1 amar Vqw3ms", "2 shalom Ncmsa", "5 yare Vqj2mp", "6 elohim Ncmpc sufixo", "7 elohim Ncmpc", "8 av Ncmsc sufixo", "9 natan_v Vqp3ms", "11 matmon Ncmsa", "12 amtachat Ncfpc sufixo", "13 kesef Ncmsc sufixo", "14 bo Vqp3ms", "16 yatsa Vhw3ms", "19 shimon Np"]
+
+[[ocorrencias]]
+verso = "Gn 43.23"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

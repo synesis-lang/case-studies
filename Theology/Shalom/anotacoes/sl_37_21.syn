@@ -1,0 +1,42 @@
+SOURCE @sl_37_21
+END SOURCE
+
+ITEM @sl_37_21
+    verso: Sl 37.21
+    passage: Psa 37:21
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: negada
+    alcance: aberto
+    situacao: mau toma emprestado e não devolve
+    contexto: restituicao
+    trecho_kjv: The wicked borroweth, and payeth not again
+    trecho_he: רָשָׁע וְלֹא יְשַׁלֵּם
+    evidencia: O sujeito do verbo yeshalem (shalam) é rasha_a (wicked), indicado pelo particípio loveh (borrowing) que descreve o mesmo agente; a partícula negativa lo nega a ação de pagar.
+    chain: rasha_a -> EXERCE -> shalam
+    nota: A KJV traduz yeshalem como 'payeth not again'; 'again' traduz a preposição אֶת, não o verbo.
+    estado: proposed
+END ITEM
+
+ITEM @sl_37_21
+    verso: Sl 37.21
+    passage: Psa 37:21
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: negada
+    alcance: aberto
+    situacao: mau toma emprestado e não devolve
+    contexto: restituicao
+    trecho_kjv: The wicked borroweth, and payeth not again: but the righteous sheweth mercy, and giveth.
+    trecho_he: לֹוֶה רָשָׁע וְלֹא יְשַׁלֵּם
+    evidencia: "loveh rasha velo yeshalem" — os dois verbos do mesmo sujeito em série
+    chain: lavah -> ASSOCIA_SE_A -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

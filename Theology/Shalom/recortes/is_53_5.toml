@@ -1,0 +1,52 @@
+# Recorte Is 53.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_53_5"
+versos = "Is 53.5"
+passage = "Isa 53:5"
+contexto = "Is 53.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 53.5"
+kjv = "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed."
+he = "וְהוּא מְחֹלָל מִפְּשָׁעֵנוּ מְדֻכָּא מֵעֲוֺנֹתֵינוּ מוּסַר שְׁלוֹמֵנוּ עָלָיו וּבַחֲבֻרָתוֹ נִרְפָּא־לָנוּ׃"
+translit = "vehu mecholal mipshaenu meduka meavonotenu musar shelomenu alayv uvachavurato nirpa lanu"
+contexto_referencia = "Is 53.2-8"
+contexto_kjv = "(2) For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him. (3) He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not. (4) Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted. (5) But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed. (6) All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all. (7) He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth. (8) He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken."
+
+[palavras]
+lista = [
+    "1 | vehu | pronome 'he' = eved",
+    "2 | mecholal | NÓ chalal | verbo | [was] pierced",
+    "3 | mipshaenu | NÓ pesha | subst. | transgressions",
+    "3 | mipshaenu | pronome 'our' = yeshayahu, basar_v, yisrael",
+    "4 | meduka | NÓ dakha | verbo | [he was] crushed | sujeito: eved; objeto: eved",
+    "5 | meavonotenu | NÓ avon | subst. | iniquities",
+    "5 | meavonotenu | pronome 'our' = yeshayahu, basar_v, yisrael",
+    "6 | musar | NÓ musar | subst. | the chastening",
+    "7 | shelomenu | NÓ shalom | subst. | our peace",
+    "7 | shelomenu | pronome 'our' = yeshayahu, basar_v, yisrael",
+    "8 | alayv | pronome 'him' = eved",
+    "9 | uvachavurato | NÓ chaburah | subst. | wound[s]",
+    "9 | uvachavurato | pronome 'his' = eved",
+    "10 | nirpa | NÓ rafa | verbo | it was healed",
+    "11 | lanu | pronome 'us' = yeshayahu, basar_v, yisrael",
+]
+referentes_fora_do_verso = ["basar_v", "eved", "yeshayahu", "yisrael"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְהוּא", "2 מְחֹלָל", "3 מִפְּשָׁעֵנוּ", "4 מְדֻכָּא", "5 מֵעֲוֺנֹתֵינוּ", "6 מוּסַר", "7 שְׁלוֹמֵנוּ", "8 עָלָיו", "9 וּבַחֲבֻרָתוֹ", "10 נִרְפָּא־", "11 לָנוּ"]
+morfologia = ["2 chalal VOsmsa", "3 pesha Ncmpc sufixo", "4 dakha VPsmsa", "5 avon Ncbpc sufixo", "6 musar Ncmsc", "7 shalom Ncmsc sufixo", "9 chaburah Ncfsc sufixo", "10 rafa VNp3ms"]
+
+[[ocorrencias]]
+verso = "Is 53.5"
+palavra = 7
+forma_he = "שְׁלוֹמֵנוּ"
+translit = "shelomenu"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "our peace"

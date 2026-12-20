@@ -1,0 +1,82 @@
+SOURCE @dn_4_1
+END SOURCE
+
+ITEM @dn_4_1
+    verso: Dn 4.1
+    passage: Dan 4:1
+    palavra: 12
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Nabucodonosor abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you
+    trecho_he: נְבוּכַדְנֶצַּר [...] שְׁלָמְכוֹן
+    evidencia: Nebuchadnezzar (nevukhadnetsar) é o sujeito da fórmula de bênção; o sufixo -khon em shelamkhon refere-se aos destinatários am_n, umah_n e lishan, e o verbo yisge (segā) expressa o desejo de aumento de shelam.
+    chain: nevukhadnetsar_n -> DESEJA -> shelam
+    nota: Forma aramaica shelam (H8001), não hebraica shalom (H7965). A fórmula é uma bênção epigráfica com desejo de multiplicação (yisge, 'may it increase').
+    estado: proposed
+END ITEM
+
+ITEM @dn_4_1
+    verso: Dn 4.1
+    passage: Dan 4:1
+    palavra: 12
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Nabucodonosor abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you
+    trecho_he: עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: Nebuchadnezzar (nevukhadnetsar) é o sujeito da fórmula de bênção; o sufixo -khon em shelamkhon refere-se aos destinatários am_n, umah_n e lishan, e o verbo yisge (segā) expressa o desejo de aumento de shelam.
+    chain: shelam -> DIRIGE_SE_A -> am_n
+    nota: Forma aramaica shelam (H8001), não hebraica shalom (H7965). A fórmula é uma bênção epigráfica com desejo de multiplicação (yisge, 'may it increase').
+    estado: proposed
+END ITEM
+
+ITEM @dn_4_1
+    verso: Dn 4.1
+    passage: Dan 4:1
+    palavra: 12
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Nabucodonosor abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you
+    trecho_he: אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: Nebuchadnezzar (nevukhadnetsar) é o sujeito da fórmula de bênção; o sufixo -khon em shelamkhon refere-se aos destinatários am_n, umah_n e lishan, e o verbo yisge (segā) expressa o desejo de aumento de shelam.
+    chain: shelam -> DIRIGE_SE_A -> umah_n
+    nota: Forma aramaica shelam (H8001), não hebraica shalom (H7965). A fórmula é uma bênção epigráfica com desejo de multiplicação (yisge, 'may it increase').
+    estado: proposed
+END ITEM
+
+ITEM @dn_4_1
+    verso: Dn 4.1
+    passage: Dan 4:1
+    palavra: 12
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Nabucodonosor abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you
+    trecho_he: וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: Nebuchadnezzar (nevukhadnetsar) é o sujeito da fórmula de bênção; o sufixo -khon em shelamkhon refere-se aos destinatários am_n, umah_n e lishan, e o verbo yisge (segā) expressa o desejo de aumento de shelam.
+    chain: shelam -> DIRIGE_SE_A -> lishan
+    nota: Forma aramaica shelam (H8001), não hebraica shalom (H7965). A fórmula é uma bênção epigráfica com desejo de multiplicação (yisge, 'may it increase').
+    estado: proposed
+END ITEM

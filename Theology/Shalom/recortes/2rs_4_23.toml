@@ -1,0 +1,46 @@
+# Recorte 2Rs 4.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_4_23"
+versos = "2Rs 4.23"
+passage = "2Ki 4:23"
+contexto = "2Rs 4.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 4.23"
+kjv = "And he said, Wherefore wilt thou go to him to day? it is neither new moon, nor sabbath. And she said, It shall be well."
+he = "וַיֹּאמֶר מַדּוּעַ אַתְּ הֹלֶכֶת אֵלָיו הַיּוֹם לֹא־חֹדֶשׁ וְלֹא שַׁבָּת וַתֹּאמֶר שָׁלוֹם׃"
+translit = "vayomer madua at holekhet elayv hayom lo chodesh velo shabat vatomer shalom"
+contexto_referencia = "2Rs 4.20-26"
+contexto_kjv = "(20) And when he had taken him, and brought him to his mother, he sat on her knees till noon, and then died. (21) And she went up, and laid him on the bed of the man of God, and shut the door upon him, and went out. (22) And she called unto her husband, and said, Send me, I pray thee, one of the young men, and one of the asses, that I may run to the man of God, and come again. (23) And he said, Wherefore wilt thou go to him to day? it is neither new moon, nor sabbath. And she said, It shall be well. (24) Then she saddled an ass, and said to her servant, Drive, and go forward; slack not thy riding for me, except I bid thee. (25) So she went and came unto the man of God to mount Carmel. And it came to pass, when the man of God saw her afar off, that he said to Gehazi his servant, Behold, yonder is that Shunammite: (26) Run now, I pray thee, to meet her, and say unto her, Is it well with thee? is it well with thy husband? is it well with the child? And she answered, It is well."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: ish",
+    "4 | at | pronome '[are] you' = em",
+    "6 | holekhet | NÓ halakh_v | verbo | going",
+    "7 | elayv | pronome 'him' = ish",
+    "8 | hayom | NÓ yom | subst. | day",
+    "10 | chodesh | NÓ chodesh | subst. | new moon",
+    "12 | shabat | NÓ shabat | subst. | sabbath",
+    "13 | vatomer | NÓ amar | verbo | she said | sujeito: em",
+    "14 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["em", "ish"]
+nomes_no_contexto = ["gechazi", "karmel_n"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 מַדּוּעַ", "4 אַתְּ", "6 הֹלֶכֶת", "7 אֵלָיו", "8 הַיּוֹם", "9 לֹא־", "10 חֹדֶשׁ", "11 וְלֹא", "12 שַׁבָּת", "13 וַתֹּאמֶר", "14 שָׁלוֹם"]
+morfologia = ["1 amar Vqw3ms", "6 halakh_v Vqrfsa", "8 yom Ncmsa", "10 chodesh Ncmsa", "12 shabat Ncbsa", "13 amar Vqw3fs", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Rs 4.23"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

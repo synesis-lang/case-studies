@@ -1,0 +1,43 @@
+SOURCE @lv_7_18
+END SOURCE
+
+ITEM @lv_7_18
+    verso: Lv 7.18
+    passage: Lev 7:18
+    palavra: 6
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne comida no terceiro dia invalida a oferta
+    contexto: oferta
+    trecho_kjv: the sacrifice of his peace offerings
+    trecho_he: זֶבַח שְׁלָמָיו
+    evidencia: zevach (sacrifice) é o genitivo que especifica a que tipo de sacrifice shelem pertence, em estado construto
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O termo KJV 'offerings' traduz a forma plural shelem; o hebraico tem singular em construto com sufixo possessivo.
+    estado: to_confirm
+    revisao: Revisão automática: 'zevach shelamayv' pode ler-se como aposição ('o sacrifício, a oferta de paz') ou como genitivo de qualidade, não série coordenada
+END ITEM
+
+ITEM @lv_7_18
+    verso: Lv 7.18
+    passage: Lev 7:18
+    palavra: 6
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne comida no terceiro dia invalida a oferta
+    contexto: oferta
+    trecho_kjv: the sacrifice of his peace offerings
+    trecho_he: שְׁלָמָיו
+    evidencia: [implícito] 'shelamayv' tem o pronome 'his' = ish como possuidor da oferta, não como destinatário ou beneficiário
+    chain: ish -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem DIRIGE_SE_A ish
+END ITEM

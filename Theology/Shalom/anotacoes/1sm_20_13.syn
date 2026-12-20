@@ -1,0 +1,22 @@
+SOURCE @1sm_20_13
+END SOURCE
+
+ITEM @1sm_20_13
+    verso: 1Sm 20.13
+    passage: 1Sa 20:13
+    palavra: 19
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jônatas promete deixar Davi partir a salvo
+    contexto: despedida; ir_voltar
+    trecho_kjv: I will shew it thee, and send thee away, that thou mayest go in peace
+    trecho_he: וְהָלַכְתָּ לְשָׁלוֹם
+    evidencia: Jonathan (yehonatan) é o sujeito do verbo send (shalach) que envia David; David (david) é o enviado; go (halakh) é a ação do enviado; peace (shalom) é o modo como ele vai, marcado pela preposição le.
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: O hebraico usa a preposição l- em leshalom, indicando modo ou esfera da ida de David.
+    estado: proposed
+END ITEM

@@ -1,0 +1,83 @@
+SOURCE @2rs_9_19
+END SOURCE
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    passage: 2Ki 9:19
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: segundo cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Thus saith the king, Is it peace
+    trecho_he: הַמֶּלֶךְ שָׁלוֹם
+    evidencia: the king (melekh) é o sujeito de "thus saith" (amar), que proclama shalom (shalom) como pergunta; o mensageiro (rakhav) transmite a mensagem do rei.
+    chain: melekh -> ANUNCIA -> shalom
+    nota: A pergunta "Is it peace?" pressupõe que a resposta esperada é não; classificada como interrogada.
+    estado: to_confirm
+    revisao: Revisão automática: o texto diz 'koh amar hamelekh shalom' — o rei fala, mas em forma de pergunta ('há paz?'), o que encaixa melhor em DESEJA do que em proclamação.
+END ITEM
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    passage: 2Ki 9:19
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: segundo cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Thus saith the king, Is it peace
+    trecho_he: רֹכֵב [...] שָׁלוֹם
+    evidencia: o mensageiro (rakhav) é quem transmite a pergunta do rei; ele dirige-se a yehu (Jehu) ao perguntar por shalom (shalom).
+    chain: rakhav -> DESEJA -> shalom
+    nota: A pergunta "Is it peace?" pressupõe que a resposta esperada é não; classificada como interrogada.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    passage: 2Ki 9:19
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: segundo cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Thus saith the king, Is it peace
+    trecho_he: הַמֶּלֶךְ שָׁלוֹם
+    evidencia: 'thus saith the king, Is it peace?' — o rei pergunta pela paz por meio do mensageiro.
+    chain: melekh -> DESEJA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    passage: 2Ki 9:19
+    palavra: 16
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Jeú recusa a pergunta do segundo cavaleiro
+    contexto: falta; acordo
+    trecho_kjv: What hast thou to do with peace?
+    trecho_he: רֹכֵב [...] וּלְשָׁלוֹם
+    evidencia: thee (lekha) é o cavaleiro (rakhav), a quem Jeú nega parte em peace (shalom)
+    chain: rakhav -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

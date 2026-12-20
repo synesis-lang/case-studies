@@ -1,0 +1,63 @@
+SOURCE @pv_16_7
+END SOURCE
+
+ITEM @pv_16_7
+    verso: Pv 16.7
+    passage: Pro 16:7
+    palavra: 7
+    forma_he: יַשְׁלִם
+    translit: yashlim
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: quem agrada a Deus tem paz até com os inimigos
+    contexto: convivio; alianca
+    trecho_kjv: he maketh even his enemies to be at peace with him
+    trecho_he: אוֹיְבָיו יַשְׁלִם
+    evidencia: he é o sujeito do verbo yashlim (shalam), identificado como yhwh pela primeira oração do versículo (birtsot yhwh); oyvayv (ayav) é o sujeito do causativo que pratica shalam; ito é o sufixo pronominal que se refere a ish, o beneficiário.
+    chain: ayav -> EXERCE -> shalam
+    nota: O verbo hebraico yashlim é hifil (causativo): 'ele faz ficar em paz'. A KJV traduz 'maketh... to be at peace', mantendo o causativo.
+    estado: to_confirm
+    revisao: Revisão automática: "yashlim" é anotado com "sujeito: yhwh" (ele faz os iniminos estarem em paz); os "oyvayv" só são os que têm a paz se ler-se o sujeito do hif'il como eles.
+END ITEM
+
+ITEM @pv_16_7
+    verso: Pv 16.7
+    passage: Pro 16:7
+    palavra: 7
+    forma_he: יַשְׁלִם
+    translit: yashlim
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: quem agrada a Deus tem paz até com os inimigos
+    contexto: convivio; alianca
+    trecho_kjv: he maketh even his enemies to be at peace with him
+    trecho_he: אִישׁ גַּם־אוֹיְבָיו יַשְׁלִם
+    evidencia: he é o sujeito do verbo yashlim (shalam), identificado como yhwh pela primeira oração do versículo (birtsot yhwh); oyvayv (ayav) é o sujeito do causativo que pratica shalam; ito é o sufixo pronominal que se refere a ish, o beneficiário.
+    chain: shalam -> DIRIGE_SE_A -> ish
+    nota: O verbo hebraico yashlim é hifil (causativo): 'ele faz ficar em paz'. A KJV traduz 'maketh... to be at peace', mantendo o causativo.
+    estado: proposed
+END ITEM
+
+ITEM @pv_16_7
+    verso: Pv 16.7
+    passage: Pro 16:7
+    palavra: 7
+    forma_he: יַשְׁלִם
+    translit: yashlim
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: quem agrada a Deus tem paz até com os inimigos
+    contexto: convivio; alianca
+    trecho_kjv: When a man's ways please the LORD, he maketh even his enemies to be at peace with him.
+    trecho_he: יְהוָה דַּרְכֵי־אִישׁ גַּם־אוֹיְבָיו יַשְׁלִם
+    evidencia: "he maketh even his enemies to be at peace with him" — YHWH é quem faz/establish a paz.
+    chain: yhwh -> CONCEDE -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

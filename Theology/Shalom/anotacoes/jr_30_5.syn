@@ -1,0 +1,22 @@
+SOURCE @jr_30_5
+END SOURCE
+
+ITEM @jr_30_5
+    verso: Jr 30.5
+    passage: Jer 30:5
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: só se ouve grito de terror
+    contexto: falta
+    trecho_kjv: For thus saith the LORD; We have heard a voice of trembling, of fear, and not of peace.
+    trecho_he: קוֹל חֲרָדָה שָׁמָעְנוּ פַּחַד וְאֵין שָׁלוֹם
+    evidencia: "qol ... veen shalom": shalom é genitivo dependente de qol ("voz ... de paz"), não antítese de qol; a oposição é com charadah/pachad.
+    chain: shalom -> QUALIFICA -> qol
+    estado: revised
+    revisao: Revisão automática: antes, shalom OPOE_SE_A qol
+END ITEM

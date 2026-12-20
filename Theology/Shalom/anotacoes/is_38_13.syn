@@ -1,0 +1,42 @@
+SOURCE @is_38_13
+END SOURCE
+
+ITEM @is_38_13
+    verso: Is 38.13
+    passage: Isa 38:13
+    palavra: 12
+    forma_he: תַּשְׁלִימֵנִי
+    translit: tashlimeni
+    lema: shalam
+    termo_kjv: end
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente sente que sua vida chega ao fim
+    contexto: saude; obra
+    trecho_kjv: from day even to night wilt thou make an end of me
+    trecho_he: תַּשְׁלִימֵנִי
+    evidencia: [implícito] thou é o sujeito do verbo tashlimeni (shalam), segunda pessoa feminina singular, referindo-se a yah (Deus); o sufixo -ni (chizqiyahu) é o objeto da ação.
+    chain: yah -> EXERCE -> shalam
+    nota: O verbo tashlimeni aqui significa 'farás um fim', não 'completar' em sentido positivo; a KJV traduz 'make an end of me'.
+    estado: proposed
+END ITEM
+
+ITEM @is_38_13
+    verso: Is 38.13
+    passage: Isa 38:13
+    palavra: 12
+    forma_he: תַּשְׁלִימֵנִי
+    translit: tashlimeni
+    lema: shalam
+    termo_kjv: end
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente sente que sua vida chega ao fim
+    contexto: saude; obra
+    trecho_kjv: I reckoned till morning, that, as a lion, so will he break all my bones: from day even to night wilt thou make an end of me.
+    trecho_he: תַּשְׁלִימֵנִי
+    evidencia: [implícito] o sufixo 'me' de 'tashlimeni' é o objeto completado por shalam ('make an end of me'), não destinatário ou parceiro da ação
+    chain: shalam -> INCIDE_SOBRE -> chizqiyahu
+    estado: revised
+    revisao: Revisão automática: antes, shalam DIRIGE_SE_A chizqiyahu
+END ITEM

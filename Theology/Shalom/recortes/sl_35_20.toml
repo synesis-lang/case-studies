@@ -1,0 +1,44 @@
+# Recorte Sl 35.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_35_20"
+versos = "Sl 35.20"
+passage = "Psa 35:20"
+contexto = "Sl 35.17-23"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 35.20"
+kjv = "For they speak not peace: but they devise deceitful matters against them that are quiet in the land."
+he = "כִּי לֹא שָׁלוֹם יְדַבֵּרוּ וְעַל רִגְעֵי־אֶרֶץ דִּבְרֵי מִרְמוֹת יַחֲשֹׁבוּן׃"
+translit = "ki lo shalom yedaberu veal rige erets divre mirmot yachashovun"
+contexto_referencia = "Sl 35.17-23"
+contexto_kjv = "(17) Lord, how long wilt thou look on? rescue my soul from their destructions, my darling from the lions. (18) I will give thee thanks in the great congregation: I will praise thee among much people. (19) Let not them that are mine enemies wrongfully rejoice over me: neither let them wink with the eye that hate me without a cause. (20) For they speak not peace: but they devise deceitful matters against them that are quiet in the land. (21) Yea, they opened their mouth wide against me, and said, Aha, aha, our eye hath seen it. (22) This thou hast seen, O LORD: keep not silence: O Lord, be not far from me. (23) Stir up thyself, and awake to my judgment, even unto my cause, my God and my Lord."
+
+[palavras]
+lista = [
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | yedaberu | NÓ davar_v | verbo | they speak | sujeito: ayav, sane; objeto: shalom",
+    "6 | rige | NÓ ragea | adj. | [the] quiet [people]",
+    "7 | erets | NÓ erets | subst. | of [the] land",
+    "8 | divre | NÓ davar | subst. | words",
+    "9 | mirmot | NÓ mirmah | subst. | of deceit(s)",
+    "10 | yachashovun | NÓ chashav | verbo | they | sujeito: ayav, sane; objeto: davar",
+]
+referentes_fora_do_verso = ["ayav", "sane"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 כִּי", "2 לֹא", "3 שָׁלוֹם", "4 יְדַבֵּרוּ", "5 וְעַל", "6 רִגְעֵי־", "7 אֶרֶץ", "8 דִּבְרֵי", "9 מִרְמוֹת", "10 יַחֲשֹׁבוּן"]
+morfologia = ["3 shalom Ncmsa", "4 davar_v Vpi3mp", "6 ragea Aampc", "7 erets Ncbsa", "8 davar Ncmpc", "9 mirmah Ncfpa", "10 chashav Vqi3mp sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 35.20"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

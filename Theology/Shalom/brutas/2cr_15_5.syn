@@ -1,0 +1,24 @@
+SOURCE @2cr_15_5
+END SOURCE
+
+ITEM @2cr_15_5
+    verso: 2Cr 15.5
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: ausência de sossego para quem sai e entra
+    trecho_kjv: there was no peace to him that went out, nor to him that came in
+    evidencia: en (אֵין) é a negação existencial que declara shalom (שָׁלוֹם) ausente; a preposição la (לַ) liga shalom a yatsa (יוֹצֵא) e bo (בָּא), os que saem e chegam.
+    chain: yatsa -> DIRIGE_SE_A -> shalom
+    chain: bo -> DIRIGE_SE_A -> shalom
+    chain: mehumah -> OPOE_SE_A -> shalom
+    nota: A negação en (אֵין) torna a oração existencial negativa: shalom não existe para ninguém naquele período.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֵין שָׁלוֹם לַיּוֹצֵא וְלַבָּא כִּי מְהוּמֹת רַבּוֹת
+    passage: 2Ch 15:5
+    contexto: 2Cr 15.2-8
+    estado: proposed
+END ITEM

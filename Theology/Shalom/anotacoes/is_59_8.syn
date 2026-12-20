@@ -1,0 +1,63 @@
+SOURCE @is_59_8
+END SOURCE
+
+ITEM @is_59_8
+    verso: Is 59.8
+    passage: Isa 59:8
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: quem derrama sangue não conhece o caminho da paz
+    contexto: falta; justica
+    trecho_kjv: The way of peace they know not
+    trecho_he: דֶּרֶךְ שָׁלוֹם
+    evidencia: derekh (derekh) qualifica shalom (shalom) como o caminho caracterizado por essa paz; o sujeito yadau (yada) não conhece esse caminho. A negação lo (lo) inverte a relação.
+    chain: shalom -> QUALIFICA -> derekh
+    nota: O sujeito da negação é coletivamente o povo descrito no contexto (bayit), não nomeado neste versículo.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_8
+    verso: Is 59.8
+    passage: Isa 59:8
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: quem derrama sangue não conhece o caminho da paz
+    contexto: falta; justica
+    trecho_kjv: The way of peace they know not
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] o sujeito de yadau (yada) é o povo (bayit), que não conhece (lo yadau) a via caracterizada por shalom (shalom).
+    chain: bayit -> REMOVE -> shalom
+    nota: O sujeito da negação é coletivamente o povo descrito no contexto (bayit), não nomeado neste versículo.
+    estado: to_confirm
+    revisao: Revisão automática: 'they have made them crooked paths' pode ser lido como tirar a paz dos seus caminhos, mas o texto diz diretamente apenas 'they know not' e 'there is no mishpat'
+END ITEM
+
+ITEM @is_59_8
+    verso: Is 59.8
+    passage: Isa 59:8
+    palavra: 16
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: quem anda por caminhos tortos não conhece a paz
+    contexto: falta; justica
+    trecho_kjv: whosoever goeth therein shall not know peace
+    trecho_he: יָדַע שָׁלוֹם
+    evidencia: o sujeito de yada (yada) é o dorekh (darakh); shalom (shalom) é o objeto do conhecimento negado pela partícula lo (lo).
+    chain: yada -> INCIDE_SOBRE -> shalom
+    nota: O sujeito da negação é o indivíduo genérico (darakh) que caminha nas estradas tortuosas.
+    estado: proposed
+END ITEM

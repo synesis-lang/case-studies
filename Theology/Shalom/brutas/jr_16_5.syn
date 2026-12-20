@@ -1,0 +1,79 @@
+SOURCE @jr_16_5
+END SOURCE
+
+ITEM @jr_16_5
+    verso: Jr 16.5
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que retirou sua paz deste povo
+    trecho_kjv: for I have taken away my peace from this people, saith the LORD, even lovingkindness and mercies
+    evidencia: I (asafti) é o verbo de retirar com yhwh como sujeito implícito; shelomi é o objeto direto do verbo, e o sufixo 'my' (= yhwh) indica que a paz é dele; meet (= min) marca a separação de am (povo).
+    chain: yhwh -> REMOVE -> shalom
+    nota: O sufixo pronominal 'my' em shelomi atribui a paz a yhwh; a KJV traduz 'my peace'.
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: אָסַפְתִּי אֶת־שְׁלוֹמִי מֵאֵת הָעָם
+    passage: Jer 16:5
+    contexto: Jr 16.2-8
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_5
+    verso: Jr 16.5
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que retirou sua paz deste povo
+    trecho_kjv: for I have taken away my peace from this people
+    evidencia: O verbo asaf_v (eu retirei) tem yhwh como sujeito implícito; shelomi é o objeto direto, e meet (= min) marca a separação de am (povo), a fonte de onde a paz foi retirada.
+    chain: shalom -> PROCEDE_DE -> am
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: שְׁלוֹמִי מֵאֵת הָעָם
+    passage: Jer 16:5
+    contexto: Jr 16.2-8
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_5
+    verso: Jr 16.5
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que retirou sua paz deste povo
+    trecho_kjv: for I have taken away my peace from this people, saith the LORD, even lovingkindness and mercies
+    evidencia: O objeto direto do verbo asaf_v inclui shelomi, chesed e rachamim, coordenados pelo artigo et... ve-eth; os três são o que yhwh retirou do povo.
+    chain: shalom -> ASSOCIA_SE_A -> chesed
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: אֶת־שְׁלוֹמִי מֵאֵת הָעָם־הַזֶּה נְאֻם־יְהוָה אֶת־הַחֶסֶד
+    passage: Jer 16:5
+    contexto: Jr 16.2-8
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_5
+    verso: Jr 16.5
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que retirou sua paz deste povo
+    trecho_kjv: for I have taken away my peace from this people, saith the LORD, even lovingkindness and mercies
+    evidencia: O objeto direto do verbo asaf_v inclui shelomi, chesed e rachamim, coordenados pelo artigo et... ve-eth; os três são o que yhwh retirou do povo.
+    chain: shalom -> ASSOCIA_SE_A -> rachamim
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: אֶת־הַחֶסֶד וְאֶת־הָרַחֲמִים
+    passage: Jer 16:5
+    contexto: Jr 16.2-8
+    estado: proposed
+END ITEM

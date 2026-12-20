@@ -1,0 +1,63 @@
+SOURCE @1sm_16_4
+END SOURCE
+
+ITEM @1sm_16_4
+    verso: 1Sm 16.4
+    passage: 1Sa 16:4
+    palavra: 15
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: anciãos de Belém, com medo, perguntam a Samuel se ele vem em boa hora
+    contexto: noticias; convivio
+    trecho_kjv: Comest thou peaceably
+    trecho_he: זִקְנֵי הָעִיר לִקְרָאתוֹ וַיֹּאמֶר שָׁלֹם
+    evidencia: os anciãos (ziqne) de Bethlehem são o sujeito não expresso do verbo que pergunta; shalom é o objeto da pergunta sobre a vinda de Samuel (shemuel), cujo 'coming' está no sufixo do verbo.
+    chain: zaqen_a -> DESEJA -> shalom
+    nota: A pergunta hebraica é 'שָׁלֹם בּוֹאֶךָ?' — shalom em posição proeminente antes do verbo, funcionando como saudação-interrogativa pelo bem-estar do visitante.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_16_4
+    verso: 1Sm 16.4
+    passage: 1Sa 16:4
+    palavra: 15
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: anciãos de Belém, com medo, perguntam a Samuel se ele vem em boa hora
+    contexto: noticias; convivio
+    trecho_kjv: Comest thou peaceably
+    trecho_he: שְׁמוּאֵל [...] שָׁלֹם
+    evidencia: os anciãos (ziqne) de Bethlehem são o sujeito não expresso do verbo que pergunta; shalom é o objeto da pergunta sobre a vinda de Samuel (shemuel), cujo 'coming' está no sufixo do verbo.
+    chain: shalom -> DIRIGE_SE_A -> shemuel
+    nota: A pergunta hebraica é 'שָׁלֹם בּוֹאֶךָ?' — shalom em posição proeminente antes do verbo, funcionando como saudação-interrogativa pelo bem-estar do visitante.
+    estado: to_confirm
+    revisao: Revisão automática: os ziqne perguntam 'shalom boekha' ('vi a paz na tua vinda?'); Samuel é o destinatário da pergunta, e não clareza que shalom lhe seja dirigido como beneficiário — depende de ler shalom como modo da vinda.
+END ITEM
+
+ITEM @1sm_16_4
+    verso: 1Sm 16.4
+    passage: 1Sa 16:4
+    palavra: 15
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: anciãos de Belém, com medo, perguntam a Samuel se ele vem em boa hora
+    contexto: noticias; convivio
+    trecho_kjv: And Samuel did that which the LORD spake, and came to Beth-lehem. And the elders of the town trembled at his coming, and said, Comest thou peaceably?
+    trecho_he: שָׁלֹם בּוֹאֶךָ
+    evidencia: 'Comest thou peaceably?' — shalom é a circunstância/modo do verbo bo ('vinda').
+    chain: shalom -> MEIO_DE -> bo
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

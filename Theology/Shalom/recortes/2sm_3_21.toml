@@ -1,0 +1,61 @@
+# Recorte 2Sm 3.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_3_21"
+versos = "2Sm 3.21"
+passage = "2Sa 3:21"
+contexto = "2Sm 3.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 3.21"
+kjv = "And Abner said unto David, I will arise and go, and will gather all Israel unto my lord the king, that they may make a league with thee, and that thou mayest reign over all that thine heart desireth. And David sent Abner away; and he went in peace."
+he = "וַיֹּאמֶר אַבְנֵר אֶל־דָּוִד אָקוּמָה וְאֵלֵכָה וְאֶקְבְּצָה אֶל־אֲדֹנִי הַמֶּלֶךְ אֶת־כָּל־יִשְׂרָאֵל וְיִכְרְתוּ אִתְּךָ בְּרִית וּמָלַכְתָּ בְּכֹל אֲשֶׁר־תְּאַוֶּה נַפְשֶׁךָ וַיְּשַׁלַּח דָּוִד אֶת־אַבְנֵר וַיֵּלֶךְ בְּשָׁלוֹם׃"
+translit = "vayomer avner el david aqumah veelekhah veeqbetsah el adoni hamelekh et kal yisrael veyikhretu itkha berit umalakhta bekhol asher teaveh nafshekha vayeshalach david et avner vayelekh beshalom"
+contexto_referencia = "2Sm 3.18-24"
+contexto_kjv = "(18) Now then do it: for the LORD hath spoken of David, saying, By the hand of my servant David I will save my people Israel out of the hand of the Philistines, and out of the hand of all their enemies. (19) And Abner also spake in the ears of Benjamin: and Abner went also to speak in the ears of David in Hebron all that seemed good to Israel, and that seemed good to the whole house of Benjamin. (20) So Abner came to David to Hebron, and twenty men with him. And David made Abner and the men that were with him a feast. (21) And Abner said unto David, I will arise and go, and will gather all Israel unto my lord the king, that they may make a league with thee, and that thou mayest reign over all that thine heart desireth. And David sent Abner away; and he went in peace. (22) And, behold, the servants of David and Joab came from pursuing a troop, and brought in a great spoil with them: but Abner was not with David in Hebron; for he had sent him away, and he was gone in peace. (23) When Joab and all the host that was with him were come, they told Joab, saying, Abner the son of Ner came to the king, and he hath sent him away, and he is gone in peace. (24) Then Joab came to the king, and said, What hast thou done? behold, Abner came unto thee; why is it that thou hast sent him away, and he is quite gone?"
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: avner",
+    "2 | avner | NÓ avner | subst. | Abner",
+    "4 | david | NÓ david | subst. | David",
+    "5 | aqumah | NÓ qum | verbo | let me arise | sujeito: avner",
+    "6 | veelekhah | NÓ halakh_v | verbo | let me go | sujeito: avner",
+    "7 | veeqbetsah | NÓ qavats | verbo | let me gather | sujeito: avner; objeto: yisrael",
+    "9 | adoni | NÓ adon | subst. | lord",
+    "9 | adoni | pronome 'my' = avner",
+    "10 | hamelekh | NÓ melekh | subst. | king",
+    "12 | kal | NÓ kol | subst. | all",
+    "13 | yisrael | NÓ yisrael | subst. | Israel",
+    "14 | veyikhretu | NÓ karat | verbo | that they may make | sujeito: yisrael; objeto: berit",
+    "15 | itkha | pronome 'you' = adon",
+    "16 | berit | NÓ berit | subst. | a covenant",
+    "17 | umalakhta | NÓ malakh_v | verbo | you will reign | sujeito: adon",
+    "18 | bekhol | NÓ kol | subst. | all",
+    "20 | teaveh | NÓ avah_v | verbo | it desires | sujeito: nefesh; objeto: kol",
+    "21 | nafshekha | NÓ nefesh | subst. | self",
+    "21 | nafshekha | pronome 'your' = adon",
+    "22 | vayeshalach | NÓ shalach | verbo | he sent away | sujeito: david; objeto: avner",
+    "23 | david | NÓ david | subst. | David",
+    "25 | avner | NÓ avner | subst. | Abner",
+    "26 | vayelekh | NÓ halakh_v | verbo | he went | sujeito: avner",
+    "27 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["binyamin", "chevron", "ner_n", "yhwh", "yoav"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 אַבְנֵר", "3 אֶל־", "4 דָּוִד", "5 אָקוּמָה", "6 וְאֵלֵכָה", "7 וְאֶקְבְּצָה", "8 אֶל־", "9 אֲדֹנִי", "10 הַמֶּלֶךְ", "11 אֶת־", "12 כָּל־", "13 יִשְׂרָאֵל", "14 וְיִכְרְתוּ", "15 אִתְּךָ", "16 בְּרִית", "17 וּמָלַכְתָּ", "18 בְּכֹל", "19 אֲשֶׁר־", "20 תְּאַוֶּה", "21 נַפְשֶׁךָ", "22 וַיְּשַׁלַּח", "23 דָּוִד", "24 אֶת־", "25 אַבְנֵר", "26 וַיֵּלֶךְ", "27 בְּשָׁלוֹם"]
+morfologia = ["1 amar Vqw3ms", "2 avner Np", "4 david Np", "5 qum Vqh1cs", "6 halakh_v Vqh1cs", "7 qavats Vqh1cs", "9 adon Ncmsc sufixo", "10 melekh Ncmsa", "12 kol Ncmsc", "13 yisrael Np", "14 karat Vqi3mp", "16 berit Ncfsa", "17 malakh_v Vqq2ms", "18 kol Ncmsa", "20 avah_v Vpi3fs", "21 nefesh Ncbsc sufixo", "22 shalach Vpw3ms", "23 david Np", "25 avner Np", "26 halakh_v Vqw3ms", "27 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 3.21"
+palavra = 27
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

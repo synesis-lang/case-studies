@@ -1,0 +1,46 @@
+# Recorte Sl 62.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_62_12"
+versos = "Sl 62.12"
+passage = "Psa 62:12"
+contexto = "Sl 62.9-63.2"
+verso_hebraico = "62.13"
+observacao = ""
+
+[texto]
+referencia = "Sl 62.12"
+kjv = "Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work."
+he = "וּלְךָ־אֲדֹנָי חָסֶד כִּי־אַתָּה תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ׃"
+translit = "ulkha adonay chased ki atah teshalem leish kemaasehu"
+contexto_referencia = "Sl 62.9-63.2"
+contexto_kjv = "(9) Surely men of low degree are vanity, and men of high degree are a lie: to be laid in the balance, they are altogether lighter than vanity. (10) Trust not in oppression, and become not vain in robbery: if riches increase, set not your heart upon them. (11) God hath spoken once; twice have I heard this; that power belongeth unto God. (12) Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work. (1) O God, thou art my God; early will I seek thee: my soul thirsteth for thee, my flesh longeth for thee in a dry and thirsty land, where no water is; (2) To see thy power and thy glory, so as I have seen thee in the sanctuary."
+
+[palavras]
+lista = [
+    "1 | ulkha | pronome 'you' = adonay",
+    "2 | adonay | NÓ adonay | subst. | Lord",
+    "2 | adonay | pronome 'my' = david",
+    "3 | chased | NÓ chesed | subst. | covenant loyalty",
+    "5 | atah | pronome 'you' = adonay",
+    "6 | teshalem | NÓ shalam | verbo | you repay",
+    "7 | leish | NÓ ish | subst. | a person",
+    "8 | kemaasehu | NÓ maaseh | subst. | to",
+    "8 | kemaasehu | pronome 'his work' = ish",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["yehudah"]
+
+[analise]
+formas = ["1 וּלְךָ־", "2 אֲדֹנָי", "3 חָסֶד", "4 כִּי־", "5 אַתָּה", "6 תְשַׁלֵּם", "7 לְאִישׁ", "8 כְּמַעֲשֵׂהוּ"]
+morfologia = ["2 adonay Ncmpc sufixo", "3 chesed Ncmsa", "6 shalam Vpi2ms", "7 ish Ncmsa", "8 maaseh Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 62.12"
+palavra = 6
+forma_he = "תְשַׁלֵּם"
+translit = "teshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi2ms"
+termo_kjv = "renderest"
+glosa = "you repay"

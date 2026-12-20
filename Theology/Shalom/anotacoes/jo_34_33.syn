@@ -1,0 +1,62 @@
+SOURCE @jo_34_33
+END SOURCE
+
+ITEM @jo_34_33
+    verso: Jó 34.33
+    passage: Job 34:33
+    palavra: 2
+    forma_he: יְשַׁלְמֶנָּה
+    translit: yeshalmenah
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Eliú pergunta a Jó se Deus deve retribuir como ele quer
+    contexto: retribuicao
+    trecho_kjv: Should it be according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I
+    trecho_he: יְשַׁלְמֶנָּה
+    evidencia: [implícito] he é o sujeito do verbo yeshalmenah (shalam), referindo-se a Deus (el), que recompensa; it é o sufixo pronominal que se refere à recompensa de Deus; thy mind é traduzido de hameimekha (pronome 'you' = iyov), indicando o critério da recompensa; maasta (maas) é a recusa de iyov e tivchar (bachar) é a escolha de iyov, ambas em paralelismo como as duas opções que Deus recompensa.
+    chain: el -> CONCEDE -> shalam
+    nota: A KJV traduz yeshalmenah como 'recompense'; o hebraico é o verbo shalam na forma piel, com sufixo pronominal feminina (a recompensa).
+    estado: proposed
+END ITEM
+
+ITEM @jo_34_33
+    verso: Jó 34.33
+    passage: Job 34:33
+    palavra: 2
+    forma_he: יְשַׁלְמֶנָּה
+    translit: yeshalmenah
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Eliú pergunta a Jó se Deus deve retribuir como ele quer
+    contexto: retribuicao
+    trecho_kjv: Should it be according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I
+    trecho_he: יְשַׁלְמֶנָּה
+    evidencia: [implícito] he é o sujeito do verbo yeshalmenah (shalam), referindo-se a Deus (el), que recompensa; it é o sufixo pronominal que se refere à recompensa de Deus; thy mind é traduzido de hameimekha (pronome 'you' = iyov), indicando o critério da recompensa; maasta (maas) é a recusa de iyov e tivchar (bachar) é a escolha de iyov, ambas em paralelismo como as duas opções que Deus recompensa.
+    chain: shalam -> DIRIGE_SE_A -> iyov
+    nota: A KJV traduz yeshalmenah como 'recompense'; o hebraico é o verbo shalam na forma piel, com sufixo pronominal feminina (a recompensa).
+    estado: proposed
+END ITEM
+
+ITEM @jo_34_33
+    verso: Jó 34.33
+    passage: Job 34:33
+    palavra: 2
+    forma_he: יְשַׁלְמֶנָּה
+    translit: yeshalmenah
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Eliú pergunta a Jó se Deus deve retribuir como ele quer
+    contexto: retribuicao
+    trecho_kjv: Should it be according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I: therefore speak what thou knowest.
+    trecho_he: יְשַׁלְמֶנָּה כִּי־מָאַסְתָּ
+    evidencia: "he will recompense it ... ki maasta" — a restituição depende do que ele rejeitou ou escolheu
+    chain: shalam -> PROCEDE_DE -> maas
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

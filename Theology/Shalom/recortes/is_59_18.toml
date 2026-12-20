@@ -1,0 +1,59 @@
+# Recorte Is 59.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_59_18"
+versos = "Is 59.18"
+passage = "Isa 59:18"
+contexto = "Is 59.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 59.18"
+kjv = "According to their deeds, accordingly he will repay, fury to his adversaries, recompence to his enemies; to the islands he will repay recompence."
+he = "כְּעַל גְּמֻלוֹת כְּעַל יְשַׁלֵּם חֵמָה לְצָרָיו גְּמוּל לְאֹיְבָיו לָאִיִּים גְּמוּל יְשַׁלֵּם׃"
+translit = "keal gemulot keal yeshalem chemah letsarayv gemul leoyvayv laiyim gemul yeshalem"
+contexto_referencia = "Is 59.15-21"
+contexto_kjv = "(15) Yea, truth faileth; and he that departeth from evil maketh himself a prey: and the LORD saw it, and it displeased him that there was no judgment. (16) And he saw that there was no man, and wondered that there was no intercessor: therefore his arm brought salvation unto him; and his righteousness, it sustained him. (17) For he put on righteousness as a breastplate, and an helmet of salvation upon his head; and he put on the garments of vengeance for clothing, and was clad with zeal as a cloke. (18) According to their deeds, accordingly he will repay, fury to his adversaries, recompence to his enemies; to the islands he will repay recompence. (19) So shall they fear the name of the LORD from the west, and his glory from the rising of the sun. When the enemy shall come in like a flood, the Spirit of the LORD shall lift up a standard against him. (20) And the Redeemer shall come to Zion, and unto them that turn from transgression in Jacob, saith the LORD. (21) As for me, this is my covenant with them, saith the LORD; My spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed's seed, saith the LORD, from henceforth and for ever."
+
+[palavras]
+lista = [
+    "2 | gemulot | NÓ gemulah | subst. | deeds",
+    "4 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: yhwh",
+    "5 | chemah | NÓ chemah | subst. | rage",
+    "6 | letsarayv | NÓ tsar | subst. | foes",
+    "6 | letsarayv | pronome 'his' = yhwh",
+    "7 | gemul | NÓ gemul | subst. | recompense",
+    "8 | leoyvayv | NÓ ayav | verbo | enemies",
+    "8 | leoyvayv | pronome 'his' = yhwh",
+    "9 | laiyim | NÓ i | subst. | islands",
+    "10 | gemul | NÓ gemul | subst. | recompense",
+    "11 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: yhwh; objeto: gemul",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["tsiyon", "yaaqov"]
+
+[analise]
+formas = ["1 כְּעַל", "2 גְּמֻלוֹת", "3 כְּעַל", "4 יְשַׁלֵּם", "5 חֵמָה", "6 לְצָרָיו", "7 גְּמוּל", "8 לְאֹיְבָיו", "9 לָאִיִּים", "10 גְּמוּל", "11 יְשַׁלֵּם"]
+morfologia = ["2 gemulah Ncfpa", "4 shalam Vpi3ms", "5 chemah Ncfsa", "6 tsar Ncmpc sufixo", "7 gemul Ncmsa", "8 ayav Vqrmpc sufixo", "9 i Ncmpa", "10 gemul Ncmsa", "11 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Is 59.18"
+palavra = 4
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "repay"
+glosa = "he will repay"
+
+[[ocorrencias]]
+verso = "Is 59.18"
+palavra = 11
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "repay"
+glosa = "he will repay"

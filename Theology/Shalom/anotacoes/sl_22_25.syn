@@ -1,0 +1,63 @@
+SOURCE @sl_22_25
+END SOURCE
+
+ITEM @sl_22_25
+    verso: Sl 22.25
+    passage: Psa 22:25
+    palavra: 6
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante da assembleia
+    contexto: voto
+    trecho_kjv: I will pay my vows before them that fear him
+    trecho_he: אֲשַׁלֵּם
+    evidencia: [implícito] david é o sujeito do verbo ashalem (pay); nedaray (vows) é o objeto direto que se paga; neged yereayv (before them that fear him) é a preposição que delimita a diante de quem.
+    chain: david -> EXERCE -> shalam
+    nota: yare_a é o participio de yare (temer), não o lema yere (medo); o referente do sufixo '-av' é yhwh.
+    estado: proposed
+END ITEM
+
+ITEM @sl_22_25
+    verso: Sl 22.25
+    passage: Psa 22:25
+    palavra: 6
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante da assembleia
+    contexto: voto
+    trecho_kjv: I will pay my vows before them that fear him
+    trecho_he: נְדָרַי אֲשַׁלֵּם
+    evidencia: david é o sujeito do verbo ashalem (pay); nedaray (vows) é o objeto direto que se paga; neged yereayv (before them that fear him) é a preposição que delimita a diante de quem.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: yare_a é o participio de yare (temer), não o lema yere (medo); o referente do sufixo '-av' é yhwh.
+    estado: proposed
+END ITEM
+
+ITEM @sl_22_25
+    verso: Sl 22.25
+    passage: Psa 22:25
+    palavra: 6
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante da assembleia
+    contexto: voto
+    trecho_kjv: I will pay my vows before them that fear him
+    trecho_he: אֲשַׁלֵּם נֶגֶד יְרֵאָיו
+    evidencia: david é o sujeito do verbo ashalem (pay); nedaray (vows) é o objeto direto que se paga; neged yereayv (before them that fear him) é a preposição que delimita a diante de quem.
+    chain: shalam -> DIRIGE_SE_A -> yare_a
+    nota: yare_a é o participio de yare (temer), não o lema yere (medo); o referente do sufixo '-av' é yhwh.
+    estado: to_confirm
+    revisao: Revisão automática: 'neged yereayv' ('diante dos que o temem') marca a presença/testemunhas do pagamento, não propriamente o destinatário ou beneficiário de 'ashalem'.
+END ITEM

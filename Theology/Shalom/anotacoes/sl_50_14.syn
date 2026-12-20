@@ -1,0 +1,62 @@
+SOURCE @sl_50_14
+END SOURCE
+
+ITEM @sl_50_14
+    verso: Sl 50.14
+    passage: Psa 50:14
+    palavra: 4
+    forma_he: וְשַׁלֵּם
+    translit: veshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede gratidão e votos cumpridos, mais que bois
+    contexto: voto; oferta
+    trecho_kjv: pay thy vows unto the most High
+    trecho_he: וְשַׁלֵּם
+    evidencia: [implícito] yisrael é o sujeito do verbo pay (veshalem), no imperativo; vows (neder) é o objeto que se paga; leelyon (elyon) é o destinatário com a preposição le.
+    chain: yisrael -> EXERCE -> shalam
+    nota: O sujeito é o segundo pessoa do imperativo, não escrito no hebraico; yisrael vem do referente fora do verso.
+    estado: proposed
+END ITEM
+
+ITEM @sl_50_14
+    verso: Sl 50.14
+    passage: Psa 50:14
+    palavra: 4
+    forma_he: וְשַׁלֵּם
+    translit: veshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede gratidão e votos cumpridos, mais que bois
+    contexto: voto; oferta
+    trecho_kjv: pay thy vows unto the most High
+    trecho_he: וְשַׁלֵּם לְעֶלְיוֹן נְדָרֶיךָ
+    evidencia: yisrael é o sujeito do verbo pay (veshalem), no imperativo; vows (neder) é o objeto que se paga; leelyon (elyon) é o destinatário com a preposição le.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O sujeito é o segundo pessoa do imperativo, não escrito no hebraico; yisrael vem do referente fora do verso.
+    estado: proposed
+END ITEM
+
+ITEM @sl_50_14
+    verso: Sl 50.14
+    passage: Psa 50:14
+    palavra: 4
+    forma_he: וְשַׁלֵּם
+    translit: veshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede gratidão e votos cumpridos, mais que bois
+    contexto: voto; oferta
+    trecho_kjv: pay thy vows unto the most High
+    trecho_he: וְשַׁלֵּם לְעֶלְיוֹן
+    evidencia: yisrael é o sujeito do verbo pay (veshalem), no imperativo; vows (neder) é o objeto que se paga; leelyon (elyon) é o destinatário com a preposição le.
+    chain: shalam -> DIRIGE_SE_A -> elyon
+    nota: O sujeito é o segundo pessoa do imperativo, não escrito no hebraico; yisrael vem do referente fora do verso.
+    estado: proposed
+END ITEM

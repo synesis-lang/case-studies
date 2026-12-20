@@ -1,0 +1,48 @@
+# Recorte Is 38.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_38_13"
+versos = "Is 38.13"
+passage = "Isa 38:13"
+contexto = "Is 38.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 38.13"
+kjv = "I reckoned till morning, that, as a lion, so will he break all my bones: from day even to night wilt thou make an end of me."
+he = "שִׁוִּיתִי עַד־בֹּקֶר כָּאֲרִי כֵּן יְשַׁבֵּר כָּל־עַצְמוֹתָי מִיּוֹם עַד־לַיְלָה תַּשְׁלִימֵנִי׃"
+translit = "shiviti ad boqer kaari ken yeshaber kal atsmotay miyom ad laylah tashlimeni"
+contexto_referencia = "Is 38.10-16"
+contexto_kjv = "(10) I said in the cutting off of my days, I shall go to the gates of the grave: I am deprived of the residue of my years. (11) I said, I shall not see the LORD, even the LORD, in the land of the living: I shall behold man no more with the inhabitants of the world. (12) Mine age is departed, and is removed from me as a shepherd's tent: I have cut off like a weaver my life: he will cut me off with pining sickness: from day even to night wilt thou make an end of me. (13) I reckoned till morning, that, as a lion, so will he break all my bones: from day even to night wilt thou make an end of me. (14) Like a crane or a swallow, so did I chatter: I did mourn as a dove: mine eyes fail with looking upward: O LORD, I am oppressed; undertake for me. (15) What shall I say? he hath both spoken unto me, and himself hath done it: I shall go softly all my years in the bitterness of my soul. (16) O Lord, by these things men live, and in all these things is the life of my spirit: so wilt thou recover me, and make me to live."
+
+[palavras]
+lista = [
+    "1 | shiviti | NÓ shavah_h7737 | verbo | I have lain down | sujeito: chizqiyahu",
+    "3 | boqer | NÓ boqer | subst. | morning",
+    "4 | kaari | NÓ aryeh | subst. | lion",
+    "6 | yeshaber | NÓ shavar | verbo | he breaks | sujeito: yah; objeto: etsem",
+    "7 | kal | NÓ kol | subst. | all",
+    "8 | atsmotay | NÓ etsem | subst. | bones",
+    "8 | atsmotay | pronome 'my' = chizqiyahu",
+    "9 | miyom | NÓ yom | subst. | day",
+    "11 | laylah | NÓ laylah | subst. | night",
+    "12 | tashlimeni | NÓ shalam | verbo | you | sujeito: yah",
+    "12 | tashlimeni | pronome 'make an end of me' = chizqiyahu",
+]
+referentes_fora_do_verso = ["chizqiyahu", "yah"]
+nomes_no_contexto = ["sheol"]
+
+[analise]
+formas = ["1 שִׁוִּיתִי", "2 עַד־", "3 בֹּקֶר", "4 כָּאֲרִי", "5 כֵּן", "6 יְשַׁבֵּר", "7 כָּל־", "8 עַצְמוֹתָי", "9 מִיּוֹם", "10 עַד־", "11 לַיְלָה", "12 תַּשְׁלִימֵנִי"]
+morfologia = ["1 shavah_h7737 Vpp1cs", "3 boqer Ncmsa", "4 aryeh Ncmsa", "6 shavar Vpi3ms", "7 kol Ncmsc", "8 etsem Ncfpc sufixo", "9 yom Ncmsa", "11 laylah Ncmsa", "12 shalam Vhi2ms sufixo"]
+
+[[ocorrencias]]
+verso = "Is 38.13"
+palavra = 12
+forma_he = "תַּשְׁלִימֵנִי"
+translit = "tashlimeni"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi2ms"
+termo_kjv = "end"
+glosa = "you"

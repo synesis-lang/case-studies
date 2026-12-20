@@ -1,0 +1,62 @@
+SOURCE @lv_9_22
+END SOURCE
+
+ITEM @lv_9_22
+    verso: Lv 9.22
+    passage: Lev 9:22
+    palavra: 13
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão termina as ofertas e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: and came down from offering of the sin offering, and the burnt offering, and peace offerings
+    trecho_he: הַחַטָּאת וְהָעֹלָה וְהַשְּׁלָמִים
+    evidencia: shelem (shelemim) é o terceiro termo coordenado com chatat (hachatat) e olah (vehaholah) na série de ofertas das quais Aaron (aharon) desceu (vayered) ao fazer (asah, measot).
+    chain: shelem -> ASSOCIA_SE_A -> chatat
+    nota: A forma hebraica é o plural shelemim (שְׁלָמִים), traduzido na KJV como 'peace offerings' no plural.
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_22
+    verso: Lv 9.22
+    passage: Lev 9:22
+    palavra: 13
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão termina as ofertas e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: and came down from offering of the sin offering, and the burnt offering, and peace offerings
+    trecho_he: וְהָעֹלָה וְהַשְּׁלָמִים
+    evidencia: shelem (shelemim) é o terceiro termo coordenado com chatat (hachatat) e olah (vehaholah) na série de ofertas das quais Aaron (aharon) desceu (vayered) ao fazer (asah, measot).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A forma hebraica é o plural shelemim (שְׁלָמִים), traduzido na KJV como 'peace offerings' no plural.
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_22
+    verso: Lv 9.22
+    passage: Lev 9:22
+    palavra: 13
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão termina as ofertas e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: And Aaron lifted up his hand toward the people, and blessed them, and came down from offering of the sin offering, and the burnt offering, and peace offerings.
+    trecho_he: מֵעֲשֹׂת הַחַטָּאת וְהָעֹלָה וְהַשְּׁלָמִים
+    evidencia: asah tem por objeto 'chatat, olah, shelem' — os quais foram oferecidos
+    chain: asah -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

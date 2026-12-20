@@ -1,0 +1,79 @@
+SOURCE @2rs_20_19
+END SOURCE
+
+ITEM @2rs_20_19
+    verso: 2Rs 20.19
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Ezequias pergunta se haverá paz em seus dias
+    trecho_kjv: Is it not good, if peace and truth be in my days?
+    evidencia: [implícito] he é o sujeito oculto da pergunta retórica de chizqiyahu; shalom é o sujeito de yihyeh (haverá), coordenado com emet (verdade), e a pergunta pressupõe que a resposta é afirmativa.
+    chain: chizqiyahu -> DESEJA -> shalom
+    nota: A pergunta retórica é formulada por chizqiyahu em resposta à profecia de yeshayahu sobre a queda de Jerusalém; a resposta pressuposta é que a paz durante sua vida é desejável.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: הֲלוֹא אִם־שָׁלוֹם וֶאֱמֶת יִהְיֶה בְיָמָי
+    passage: 2Ki 20:19
+    contexto: 2Rs 20.16-21.1
+    estado: proposed
+END ITEM
+
+ITEM @2rs_20_19
+    verso: 2Rs 20.19
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Ezequias pergunta se haverá paz em seus dias
+    trecho_kjv: Is it not good, if peace and truth be in my days?
+    evidencia: shalom e emet são coordenados pela conjunção ve como sujeitos duplos de yihyeh (haverá); paralelismo entre os dois termos.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם וֶאֱמֶת יִהְיֶה
+    passage: 2Ki 20:19
+    contexto: 2Rs 20.16-21.1
+    estado: proposed
+END ITEM
+
+ITEM @2rs_20_19
+    verso: 2Rs 20.19
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Ezequias pergunta se haverá paz em seus dias
+    trecho_kjv: Is it not good, if peace and truth be in my days?
+    evidencia: shalom é o sujeito de yihyeh (haverá); o verbo hayah liga o sujeito à sua existência futura.
+    chain: shalom -> EXERCE -> hayah
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם ... יִהְיֶה
+    passage: 2Ki 20:19
+    contexto: 2Rs 20.16-21.1
+    estado: proposed
+END ITEM
+
+ITEM @2rs_20_19
+    verso: 2Rs 20.19
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Ezequias pergunta se haverá paz em seus dias
+    trecho_kjv: Is it not good, if peace and truth be in my days?
+    evidencia: shalom é o que há de existir em veyamay (meus dias); a preposição be liga shalom ao período temporal da vida de chizqiyahu.
+    chain: shalom -> RESIDE_EM -> yom
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם ... יִהְיֶה בְיָמָי
+    passage: 2Ki 20:19
+    contexto: 2Rs 20.16-21.1
+    estado: proposed
+END ITEM

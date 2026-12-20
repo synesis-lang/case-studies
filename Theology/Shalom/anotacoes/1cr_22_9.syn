@@ -1,0 +1,62 @@
+SOURCE @1cr_22_9
+END SOURCE
+
+ITEM @1cr_22_9
+    verso: 1Cr 22.9
+    passage: 1Ch 22:9
+    palavra: 18
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete descanso a Israel no reinado de Salomão
+    contexto: acordo; seguranca
+    trecho_kjv: I will give peace and quietness unto Israel in his days
+    trecho_he: וְשָׁלוֹם
+    evidencia: [implícito] I é o sujeito do verbo give (natan_v), yhwh; shalom é objeto direto de give (natan_v), coordenado com sheqet (quietness); al (unto) liga shalom a yisrael, destinatário; beyamayv (in his days) delimita o período.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: O verbo natan_v (dar) não é nó do recorte; yhwh é o agente da concessão.
+    estado: proposed
+END ITEM
+
+ITEM @1cr_22_9
+    verso: 1Cr 22.9
+    passage: 1Ch 22:9
+    palavra: 18
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete descanso a Israel no reinado de Salomão
+    contexto: acordo; seguranca
+    trecho_kjv: I will give peace and quietness unto Israel in his days
+    trecho_he: וְשָׁלוֹם וָשֶׁקֶט
+    evidencia: I é o sujeito do verbo give (natan_v), yhwh; shalom é objeto direto de give (natan_v), coordenado com sheqet (quietness); al (unto) liga shalom a yisrael, destinatário; beyamayv (in his days) delimita o período.
+    chain: shalom -> ASSOCIA_SE_A -> sheqet
+    nota: O verbo natan_v (dar) não é nó do recorte; yhwh é o agente da concessão.
+    estado: proposed
+END ITEM
+
+ITEM @1cr_22_9
+    verso: 1Cr 22.9
+    passage: 1Ch 22:9
+    palavra: 18
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete descanso a Israel no reinado de Salomão
+    contexto: acordo; seguranca
+    trecho_kjv: I will give peace and quietness unto Israel in his days
+    trecho_he: וְשָׁלוֹם וָשֶׁקֶט אֶתֵּן עַל־יִשְׂרָאֵל
+    evidencia: I é o sujeito do verbo give (natan_v), yhwh; shalom é objeto direto de give (natan_v), coordenado com sheqet (quietness); al (unto) liga shalom a yisrael, destinatário; beyamayv (in his days) delimita o período.
+    chain: shalom -> DIRIGE_SE_A -> yisrael
+    nota: O verbo natan_v (dar) não é nó do recorte; yhwh é o agente da concessão.
+    estado: proposed
+END ITEM

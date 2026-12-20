@@ -1,0 +1,43 @@
+SOURCE @jr_43_12
+END SOURCE
+
+ITEM @jr_43_12
+    verso: Jr 43.12
+    passage: Jer 43:12
+    palavra: 19
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei da Babilônia sairá do Egito ileso
+    contexto: ir_voltar; acordo
+    trecho_kjv: he shall go forth from thence in peace
+    trecho_he: וְיָצָא מִשָּׁם בְּשָׁלוֹם
+    evidencia: Em "veyatsa misham beshalom" é "shalom" (beshalom) quem funciona como circunstância do verbo "yatsa"; a direção está trocada.
+    chain: shalom -> MEIO_DE -> yatsa
+    estado: revised
+    revisao: Revisão automática: antes, yatsa MEIO_DE shalom
+END ITEM
+
+ITEM @jr_43_12
+    verso: Jr 43.12
+    passage: Jer 43:12
+    palavra: 19
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei da Babilônia sairá do Egito ileso
+    contexto: ir_voltar; acordo
+    trecho_kjv: he shall go forth from thence in peace
+    trecho_he: וְיָצָא מִשָּׁם בְּשָׁלוֹם
+    evidencia: he é o sujeito de veyatsa (yatsa), cujo agente é nevukhadretsar; shalom qualifica a manner do sair, descrevendo como ele sai.
+    chain: shalom -> QUALIFICA -> yatsa
+    nota: Shalom como circunstância modal qualifica o modo do verbo sair.
+    estado: to_confirm
+    revisao: Revisão automática: "beshalom" é substantivo em uso adverbial, não adjetivo, aposto ou genitivo de qualidade; só numa leitura larga se diria que qualifica o sair.
+END ITEM

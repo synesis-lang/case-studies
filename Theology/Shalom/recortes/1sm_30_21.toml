@@ -1,0 +1,59 @@
+# Recorte 1Sm 30.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_30_21"
+versos = "1Sm 30.21"
+passage = "1Sa 30:21"
+contexto = "1Sm 30.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 30.21"
+kjv = "And David came to the two hundred men, which were so faint that they could not follow David, whom they had made also to abide at the brook Besor: and they went forth to meet David, and to meet the people that were with him: and when David came near to the people, he saluted them."
+he = "וַיָּבֹא דָוִד אֶל־מָאתַיִם הָאֲנָשִׁים אֲשֶׁר־פִּגְּרוּ מִלֶּכֶת אַחֲרֵי דָוִד וַיֹּשִׁיבֻם בְּנַחַל הַבְּשׂוֹר וַיֵּצְאוּ לִקְרַאת דָּוִד וְלִקְרַאת הָעָם אֲשֶׁר־אִתּוֹ וַיִּגַּשׁ דָּוִד אֶת־הָעָם וַיִּשְׁאַל לָהֶם לְשָׁלוֹם׃"
+translit = "vayavo david el matayim haanashim asher pigru milekhet achare david vayoshivum benachal habsor vayetsu liqrat david veliqrat haam asher ito vayigash david et haam vayishal lahem leshalom"
+contexto_referencia = "1Sm 30.18-24"
+contexto_kjv = "(18) And David recovered all that the Amalekites had carried away: and David rescued his two wives. (19) And there was nothing lacking to them, neither small nor great, neither sons nor daughters, neither spoil, nor any thing that they had taken to them: David recovered all. (20) And David took all the flocks and the herds, which they drave before those other cattle, and said, This is David's spoil. (21) And David came to the two hundred men, which were so faint that they could not follow David, whom they had made also to abide at the brook Besor: and they went forth to meet David, and to meet the people that were with him: and when David came near to the people, he saluted them. (22) Then answered all the wicked men and men of Belial, of those that went with David, and said, Because they went not with us, we will not give them ought of the spoil that we have recovered, save to every man his wife and his children, that they may lead them away, and depart. (23) Then said David, Ye shall not do so, my brethren, with that which the LORD hath given us, who hath preserved us, and delivered the company that came against us into our hand. (24) For who will hearken unto you in this matter? but as his part is that goeth down to the battle, so shall his part be that tarrieth by the stuff: they shall part alike."
+
+[palavras]
+lista = [
+    "1 | vayavo | NÓ bo | verbo | he came | sujeito: david",
+    "2 | david | NÓ david | subst. | David",
+    "5 | haanashim | NÓ ish | subst. | men",
+    "7 | pigru | NÓ pagar | verbo | they had been [too] exhausted | sujeito: ish",
+    "8 | milekhet | NÓ halakh_v | verbo | going | sujeito: ish",
+    "10 | david | NÓ david | subst. | David",
+    "11 | vayoshivum | NÓ yashav | verbo | they | sujeito: david, ish",
+    "11 | vayoshivum | pronome 'had left them behind' = ish",
+    "12 | benachal | NÓ nachal | subst. | the wadi",
+    "13 | habsor | NÓ besor | subst. | Besor",
+    "14 | vayetsu | NÓ yatsa | verbo | they went out | sujeito: ish",
+    "15 | liqrat | NÓ qara_v | verbo | meet | sujeito: ish; objeto: david",
+    "16 | david | NÓ david | subst. | David",
+    "17 | veliqrat | NÓ qara_v | verbo | meet | sujeito: ish; objeto: am",
+    "18 | haam | NÓ am | subst. | people",
+    "20 | ito | pronome 'him' = david",
+    "21 | vayigash | NÓ nagash | verbo | he approached | sujeito: david; objeto: am",
+    "22 | david | NÓ david | subst. | David",
+    "24 | haam | NÓ am | subst. | people",
+    "25 | vayishal | NÓ shaal | verbo | he asked | sujeito: david",
+    "26 | lahem | pronome 'them' = am",
+    "27 | leshalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["amaleq", "yhwh"]
+
+[analise]
+formas = ["1 וַיָּבֹא", "2 דָוִד", "3 אֶל־", "4 מָאתַיִם", "5 הָאֲנָשִׁים", "6 אֲשֶׁר־", "7 פִּגְּרוּ", "8 מִלֶּכֶת", "9 אַחֲרֵי", "10 דָוִד", "11 וַיֹּשִׁיבֻם", "12 בְּנַחַל", "13 הַבְּשׂוֹר", "14 וַיֵּצְאוּ", "15 לִקְרַאת", "16 דָּוִד", "17 וְלִקְרַאת", "18 הָעָם", "19 אֲשֶׁר־", "20 אִתּוֹ", "21 וַיִּגַּשׁ", "22 דָּוִד", "23 אֶת־", "24 הָעָם", "25 וַיִּשְׁאַל", "26 לָהֶם", "27 לְשָׁלוֹם"]
+morfologia = ["1 bo Vqw3ms", "2 david Np", "5 ish Ncmpa", "7 pagar Vpp3cp", "8 halakh_v Vqc", "10 david Np", "11 yashav Vhw3mp sufixo", "12 nachal Ncmsc", "13 besor Np", "14 yatsa Vqw3mp", "15 qara_v Vqc", "16 david Np", "17 qara_v Vqc", "18 am Ncmsa", "21 nagash Vqw3ms", "22 david Np", "24 am Ncmsa", "25 shaal Vqw3ms", "27 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 30.21"
+palavra = 27
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "welfare"

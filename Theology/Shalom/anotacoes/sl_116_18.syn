@@ -1,0 +1,63 @@
+SOURCE @sl_116_18
+END SOURCE
+
+ITEM @sl_116_18
+    verso: Sl 116.18
+    passage: Psa 116:18
+    palavra: 3
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante do povo
+    contexto: voto
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people,
+    trecho_he: נְדָרַי לַיהוָה אֲשַׁלֵּם
+    evidencia: INCIDE_SOBRE parte do verbo, e aqui 'neder' (votos) está como objeto de 'ashalem' (pagarei), ou seja, a direção está trocada.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    estado: revised
+    revisao: Revisão automática: antes, neder INCIDE_SOBRE shalam
+END ITEM
+
+ITEM @sl_116_18
+    verso: Sl 116.18
+    passage: Psa 116:18
+    palavra: 3
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante do povo
+    contexto: voto
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people
+    trecho_he: לַיהוָה אֲשַׁלֵּם
+    evidencia: I (sujeito implícito, o cantor) é o sujeito do verbo ashalem (shalam); nedaray (neder) é o objeto direto do verbo, o que se paga; layhvah (yhwh) é o destinatário introduzido pela preposição lamed; negdah na (preposição) marca a presença diante de kol (kol) e amo (am), a esfera pública do pagamento.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: O verbo hebraico ashalem (H7999) é Hifil de shalam; a KJV traduz 'pay', sem correspondente para a noção de completude.
+    estado: proposed
+END ITEM
+
+ITEM @sl_116_18
+    verso: Sl 116.18
+    passage: Psa 116:18
+    palavra: 3
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante do povo
+    contexto: voto
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people
+    trecho_he: אֲשַׁלֵּם נֶגְדָה־נָּא לְכָל־עַמּוֹ
+    evidencia: I (sujeito implícito, o cantor) é o sujeito do verbo ashalem (shalam); nedaray (neder) é o objeto direto do verbo, o que se paga; layhvah (yhwh) é o destinatário introduzido pela preposição lamed; negdah na (preposição) marca a presença diante de kol (kol) e amo (am), a esfera pública do pagamento.
+    chain: shalam -> MEIO_DE -> am
+    nota: O verbo hebraico ashalem (H7999) é Hifil de shalam; a KJV traduz 'pay', sem correspondente para a noção de completude.
+    estado: to_confirm
+    revisao: Revisão automática: 'na lekhal amo' ('na presença de todo o seu povo') pode ser lido como circunstância do pagar, mas é mais testemunho/lugar do que modo ou instrumento do verbo.
+END ITEM

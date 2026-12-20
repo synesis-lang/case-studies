@@ -1,0 +1,52 @@
+# Recorte Dt 32.41 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_32_41"
+versos = "Dt 32.41"
+passage = "Deu 32:41"
+contexto = "Dt 32.38-44"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 32.41"
+kjv = "If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me."
+he = "אִם־שַׁנּוֹתִי בְּרַק חַרְבִּי וְתֹאחֵז בְּמִשְׁפָּט יָדִי אָשִׁיב נָקָם לְצָרָי וְלִמְשַׂנְאַי אֲשַׁלֵּם׃"
+translit = "im shanoti beraq charbi vetochez bemishpat yadi ashiv naqam letsaray velimsanay ashalem"
+contexto_referencia = "Dt 32.38-44"
+contexto_kjv = "(38) Which did eat the fat of their sacrifices, and drank the wine of their drink offerings? let them rise up and help you, and be your protection. (39) See now that I, even I, am he, and there is no god with me: I kill, and I make alive; I wound, and I heal: neither is there any that can deliver out of my hand. (40) For I lift up my hand to heaven, and say, I live for ever. (41) If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me. (42) I will make mine arrows drunk with blood, and my sword shall devour flesh; and that with the blood of the slain and of the captives, from the beginning of revenges upon the enemy. (43) Rejoice, O ye nations, with his people: for he will avenge the blood of his servants, and will render vengeance to his adversaries, and will be merciful unto his land, and to his people. (44) And Moses came and spake all the words of this song in the ears of the people, he, and Hoshea the son of Nun."
+
+[palavras]
+lista = [
+    "2 | shanoti | NÓ shanan | verbo | I sharpen | sujeito: yhwh; objeto: baraq",
+    "3 | beraq | NÓ baraq | subst. | the lightning",
+    "4 | charbi | NÓ cherev | subst. | my sword",
+    "4 | charbi | pronome 'my' = yhwh",
+    "5 | vetochez | NÓ achaz_v | verbo | it will take hold | sujeito: yad",
+    "6 | bemishpat | NÓ mishpat | subst. | judgment",
+    "7 | yadi | NÓ yad | subst. | hand",
+    "7 | yadi | pronome 'my' = yhwh",
+    "8 | ashiv | NÓ shuv | verbo | I will return | sujeito: yhwh",
+    "9 | naqam | NÓ naqam | subst. | vengeance",
+    "10 | letsaray | NÓ tsar | subst. | foes",
+    "10 | letsaray | pronome 'my' = yhwh",
+    "11 | velimsanay | NÓ sane | verbo | [those",
+    "11 | velimsanay | pronome 'who] hate me' = yhwh",
+    "12 | ashalem | NÓ shalam | verbo | I will repay | sujeito: yhwh",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["hoshea", "mosheh", "nun"]
+
+[analise]
+formas = ["1 אִם־", "2 שַׁנּוֹתִי", "3 בְּרַק", "4 חַרְבִּי", "5 וְתֹאחֵז", "6 בְּמִשְׁפָּט", "7 יָדִי", "8 אָשִׁיב", "9 נָקָם", "10 לְצָרָי", "11 וְלִמְשַׂנְאַי", "12 אֲשַׁלֵּם"]
+morfologia = ["2 shanan Vqp1cs", "3 baraq Ncmsc", "4 cherev Ncfsc sufixo", "5 achaz_v Vqi3fs", "6 mishpat Ncmsa", "7 yad Ncbsc sufixo", "8 shuv Vhi1cs", "9 naqam Ncmsa", "10 tsar Ncmpc sufixo", "11 sane Vprmpc sufixo", "12 shalam Vpi1cs"]
+
+[[ocorrencias]]
+verso = "Dt 32.41"
+palavra = 12
+forma_he = "אֲשַׁלֵּם"
+translit = "ashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "reward"
+glosa = "I will repay"

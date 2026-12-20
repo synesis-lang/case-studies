@@ -1,0 +1,42 @@
+# Recorte Gn 15.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_15_16"
+versos = "Gn 15.16"
+passage = "Gen 15:16"
+contexto = "Gn 15.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 15.16"
+kjv = "But in the fourth generation they shall come hither again: for the iniquity of the Amorites is not yet full."
+he = "וְדוֹר רְבִיעִי יָשׁוּבוּ הֵנָּה כִּי לֹא־שָׁלֵם עֲוֺן הָאֱמֹרִי עַד־הֵנָּה׃"
+translit = "vedor revii yashuvu henah ki lo shalem avon haemori ad henah"
+contexto_referencia = "Gn 15.13-19"
+contexto_kjv = "(13) And he said unto Abram, Know of a surety that thy seed shall be a stranger in a land that is not theirs, and shall serve them; and they shall afflict them four hundred years; (14) And also that nation, whom they shall serve, will I judge: and afterward shall they come out with great substance. (15) And thou shalt go to thy fathers in peace; thou shalt be buried in a good old age. (16) But in the fourth generation they shall come hither again: for the iniquity of the Amorites is not yet full. (17) And it came to pass, that, when the sun went down, and it was dark, behold a smoking furnace, and a burning lamp that passed between those pieces. (18) In the same day the LORD made a covenant with Abram, saying, Unto thy seed have I given this land, from the river of Egypt unto the great river, the river Euphrates: (19) The Kenites, and the Kenizzites, and the Kadmonites,"
+
+[palavras]
+lista = [
+    "1 | vedor | NÓ dor | subst. | generation",
+    "3 | yashuvu | NÓ shuv | verbo | they will return | sujeito: zera",
+    "7 | shalem | NÓ shalem | adj. | [is] complete",
+    "8 | avon | NÓ avon | subst. | the iniquity",
+    "9 | haemori | NÓ emori | subst. | the Amorite[s]",
+]
+referentes_fora_do_verso = ["zera"]
+nomes_no_contexto = ["avram", "mitsrayim", "perat", "yhwh"]
+
+[analise]
+formas = ["1 וְדוֹר", "2 רְבִיעִי", "3 יָשׁוּבוּ", "4 הֵנָּה", "5 כִּי", "6 לֹא־", "7 שָׁלֵם", "8 עֲוֺן", "9 הָאֱמֹרִי", "10 עַד־", "11 הֵנָּה"]
+morfologia = ["1 dor Ncmsa", "3 shuv Vqi3mp", "7 shalem Aamsa", "8 avon Ncbsc", "9 emori Ngmsa"]
+
+[[ocorrencias]]
+verso = "Gn 15.16"
+palavra = 7
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "full"
+glosa = "[is] complete"

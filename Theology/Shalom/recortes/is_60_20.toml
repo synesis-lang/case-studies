@@ -1,0 +1,52 @@
+# Recorte Is 60.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_60_20"
+versos = "Is 60.20"
+passage = "Isa 60:20"
+contexto = "Is 60.17-61.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 60.20"
+kjv = "Thy sun shall no more go down; neither shall thy moon withdraw itself: for the LORD shall be thine everlasting light, and the days of thy mourning shall be ended."
+he = "לֹא־יָבוֹא עוֹד שִׁמְשֵׁךְ וִירֵחֵךְ לֹא יֵאָסֵף כִּי יְהוָה יִהְיֶה־לָּךְ לְאוֹר עוֹלָם וְשָׁלְמוּ יְמֵי אֶבְלֵךְ׃"
+translit = "lo yavo od shimshekh virechekh lo yeasef ki YHWH yihyeh lakh leor olam veshalmu yeme evlekh"
+contexto_referencia = "Is 60.17-61.1"
+contexto_kjv = "(17) For brass I will bring gold, and for iron I will bring silver, and for wood brass, and for stones iron: I will also make thy officers peace, and thine exactors righteousness. (18) Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls Salvation, and thy gates Praise. (19) The sun shall be no more thy light by day; neither for brightness shall the moon give light unto thee: but the LORD shall be unto thee an everlasting light, and thy God thy glory. (20) Thy sun shall no more go down; neither shall thy moon withdraw itself: for the LORD shall be thine everlasting light, and the days of thy mourning shall be ended. (21) Thy people also shall be all righteous: they shall inherit the land for ever, the branch of my planting, the work of my hands, that I may be glorified. (22) A little one shall become a thousand, and a small one a strong nation: I the LORD will hasten it in his time. (1) The Spirit of the Lord GOD is upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to them that are bound;"
+
+[palavras]
+lista = [
+    "2 | yavo | NÓ bo | verbo | it will go | sujeito: shemesh",
+    "4 | shimshekh | NÓ shemesh | subst. | sun",
+    "4 | shimshekh | pronome 'your' = tsiyon",
+    "5 | virechekh | NÓ yareach | subst. | moon",
+    "5 | virechekh | pronome 'your' = tsiyon",
+    "7 | yeasef | NÓ asaf_v | verbo | it will be removed | objeto: yareach",
+    "9 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "10 | yihyeh | NÓ hayah | verbo | he will become | sujeito: yhwh",
+    "11 | lakh | pronome 'your' = tsiyon",
+    "12 | leor | NÓ or | subst. | light",
+    "13 | olam | NÓ olam | subst. | of perpetuity",
+    "14 | veshalmu | NÓ shalam | verbo | they will be complete | sujeito: yom",
+    "15 | yeme | NÓ yom | subst. | the days",
+    "16 | evlekh | NÓ evel | subst. | your mourning",
+    "16 | evlekh | pronome 'your' = tsiyon",
+]
+referentes_fora_do_verso = ["tsiyon"]
+nomes_no_contexto = ["yehovih"]
+
+[analise]
+formas = ["1 לֹא־", "2 יָבוֹא", "3 עוֹד", "4 שִׁמְשֵׁךְ", "5 וִירֵחֵךְ", "6 לֹא", "7 יֵאָסֵף", "8 כִּי", "9 יְהוָה", "10 יִהְיֶה־", "11 לָּךְ", "12 לְאוֹר", "13 עוֹלָם", "14 וְשָׁלְמוּ", "15 יְמֵי", "16 אֶבְלֵךְ"]
+morfologia = ["2 bo Vqi3ms", "4 shemesh Ncbsc sufixo", "5 yareach Ncmsc sufixo", "7 asaf_v VNi3ms", "9 yhwh Np", "10 hayah Vqi3ms", "12 or Ncbsc", "13 olam Ncmsa", "14 shalam Vqq3cp", "15 yom Ncmpc", "16 evel Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 60.20"
+palavra = 14
+forma_he = "וְשָׁלְמוּ"
+translit = "veshalmu"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqq3cp"
+termo_kjv = "ended"
+glosa = "they will be complete"

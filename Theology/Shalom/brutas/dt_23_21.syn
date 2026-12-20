@@ -1,0 +1,62 @@
+SOURCE @dt_23_21
+END SOURCE
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    palavra: 8
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel deve pagar o voto que fez ao Senhor
+    trecho_kjv: thou shalt not slack to pay it
+    evidencia: [implícito] you é o sujeito do infinitivo construct leshalemo (pay); o objeto é o sufixo 'it' = neder (voto). A negação lo (não) torna a ordem negativa: não retardar o pagamento.
+    chain: yisrael -> EXERCE -> shalam
+    nota: O infinitivo construct leshalemo carrega o sufixo pronominal que se refere a neder; a KJV traduz 'pay it'.
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    trecho_he: לֹא תְאַחֵר לְשַׁלְּמוֹ כִּי־דָּרֹשׁ יִדְרְשֶׁנּוּ יְהוָה
+    passage: Deu 23:21
+    contexto: Dt 23.18-24
+    estado: proposed
+END ITEM
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    palavra: 8
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel deve pagar o voto que fez ao Senhor
+    trecho_kjv: thou shalt not slack to pay it
+    evidencia: O sufixo pronominal 'it' em leshalemo (pay) refere-se a neder (voto): o que se paga é o voto.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O sufixo 'o' em leshalemo corresponde ao 'it' da KJV, referindo-se ao neder.
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    trecho_he: לְשַׁלְּמוֹ
+    passage: Deu 23:21
+    contexto: Dt 23.18-24
+    estado: proposed
+END ITEM
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    palavra: 8
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Israel deve pagar o voto que fez ao Senhor
+    trecho_kjv: When thou shalt vow a vow unto the LORD thy God, thou shalt not slack to pay it
+    evidencia: [implícito] o voto (neder) é feito a yhwh (o Senhor): tidor (vow) tem como destinatário layhvah; o pagamento do voto dirige-se ao mesmo destinatário.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: O destinatário do voto é yhwh; o pagamento do voto dirige-se a ele.
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    trecho_he: כִּי־תִדֹּר נֶדֶר לַיהוָה [...] לְשַׁלְּמוֹ
+    passage: Deu 23:21
+    contexto: Dt 23.18-24
+    estado: proposed
+END ITEM

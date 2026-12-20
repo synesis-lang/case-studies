@@ -1,0 +1,82 @@
+SOURCE @sl_76_11
+END SOURCE
+
+ITEM @sl_76_11
+    verso: Sl 76.11
+    passage: Psa 76:11
+    palavra: 2
+    forma_he: וְשַׁלְּמוּ
+    translit: veshalemu
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: aberto
+    situacao: povo é chamado a fazer votos e cumpri-los
+    contexto: voto
+    trecho_kjv: Vow, and pay unto the LORD your God
+    trecho_he: וְשַׁלְּמוּ
+    evidencia: [implícito] o sujeito do verbo shalam (veshalemu) é yaaqov, indicado pelo contexto (Sl 76.8-77.1); yhwh (layhvah) é a preposição 'unto' que indica a quem se paga.
+    chain: yaaqov -> EXERCE -> shalam
+    nota: O verbo shalam é usado com objeto implícito ('them' = os votos), sem substantivo expresso no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @sl_76_11
+    verso: Sl 76.11
+    passage: Psa 76:11
+    palavra: 2
+    forma_he: וְשַׁלְּמוּ
+    translit: veshalemu
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: aberto
+    situacao: povo é chamado a fazer votos e cumpri-los
+    contexto: voto
+    trecho_kjv: Vow, and pay unto the LORD your God
+    trecho_he: וְשַׁלְּמוּ לַיהוָה
+    evidencia: o sujeito do verbo shalam (veshalemu) é yaaqov, indicado pelo contexto (Sl 76.8-77.1); yhwh (layhvah) é a preposição 'unto' que indica a quem se paga.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: O verbo shalam é usado com objeto implícito ('them' = os votos), sem substantivo expresso no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @sl_76_11
+    verso: Sl 76.11
+    passage: Psa 76:11
+    palavra: 2
+    forma_he: וְשַׁלְּמוּ
+    translit: veshalemu
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: aberto
+    situacao: povo é chamado a fazer votos e cumpri-los
+    contexto: voto
+    trecho_kjv: Vow, and pay unto the LORD your God: let all that be round about him bring presents unto him that ought to be feared.
+    trecho_he: נִדֲרוּ וְשַׁלְּמוּ
+    evidencia: "Vow, and pay" — paga-se os votos (nidaru) anunciados
+    chain: shalam -> INCIDE_SOBRE -> nadar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @sl_76_11
+    verso: Sl 76.11
+    passage: Psa 76:11
+    palavra: 2
+    forma_he: וְשַׁלְּמוּ
+    translit: veshalemu
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: aberto
+    situacao: povo é chamado a fazer votos e cumpri-los
+    contexto: voto
+    trecho_kjv: Vow, and pay unto the LORD your God: let all that be round about him bring presents unto him that ought to be feared.
+    trecho_he: נִדֲרוּ וְשַׁלְּמוּ
+    evidencia: "nidaru veshalemu" — 'vow, and pay' em série coordenada
+    chain: nadar -> ASSOCIA_SE_A -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

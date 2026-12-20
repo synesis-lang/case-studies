@@ -1,0 +1,104 @@
+SOURCE @is_9_7
+END SOURCE
+
+ITEM @is_9_7
+    verso: Is 9.7
+    passage: Isa 9:7
+    palavra: 4
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: reino do filho prometido cresce sem fim, com justiça
+    contexto: reino; justica
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    trecho_he: הַמִּשְׂרָה וּלְשָׁלוֹם
+    evidencia: peace (shalom) aparece coordenado com the dominion (misrah) pela preposição l- de增 (lemarbeh ... ulshalom), formando um sujeito do predicado "there shall be no end" (en qets). O crescimento (marveh) qualifica ambos.
+    chain: shalom -> ASSOCIA_SE_A -> misrah
+    nota: O hebraico tem lamed na preposição (lemarbeh ... ulshalom), ligando o crescimento aos dois termos como o que os qualifica.
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    passage: Isa 9:7
+    palavra: 4
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: reino do filho prometido cresce sem fim, com justiça
+    contexto: reino; justica
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    trecho_he: וּלְשָׁלוֹם
+    evidencia: [implícito] his é o pronome possessivo que se refere ao filho de 9.6 (ben_n), cujo governo e cuja paz crescem sem fim.
+    chain: shalom -> PROCEDE_DE -> ben_n
+    nota: O possessivo his não tem nó próprio; o referente é o filho anunciado em 9.6.
+    estado: to_confirm
+    revisao: Revisão automática: 'lemarbeh hamisrah ulshalom' — o possessivo 'seu' (domínio sobre o ombro do filho, v.6) pode ou não estender-se a 'ulshalom'; se for posse, a relação seria ben_n EXERCE shalom, não PROCEDE_DE.
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    passage: Isa 9:7
+    palavra: 4
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: reino do filho prometido cresce sem fim, com justiça
+    contexto: reino; justica
+    trecho_kjv: Of the increase of his government and peace there shall be no end, upon the throne of David
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא
+    evidencia: a preposição al (upon) liga o crescimento do governo e da paz ao throne (kise) de David (david), que é o lugar onde essa paz se establish.
+    chain: shalom -> RESIDE_EM -> kise
+    nota: O hebraico usa al (sobre) para ligar o crescimento ao trono e ao reino.
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    passage: Isa 9:7
+    palavra: 4
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: reino do filho prometido cresce sem fim, com justiça
+    contexto: reino; justica
+    trecho_kjv: Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom
+    trecho_he: וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא דָוִד וְעַל־מַמְלַכְתּוֹ
+    evidencia: a preposição al (upon) ligada ao reino (mamlekhet) pelo mesmo l- do crescimento, indicando que a paz reside também no reino.
+    chain: shalom -> RESIDE_EM -> mamlakhah
+    nota: O reino é de David (mamlakhto, com sufixo possessivo = david).
+    estado: proposed
+END ITEM
+
+ITEM @is_9_7
+    verso: Is 9.7
+    passage: Isa 9:7
+    palavra: 4
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: reino do filho prometido cresce sem fim, com justiça
+    contexto: reino; justica
+    trecho_kjv: Of the increase of his government and peace there shall be no end
+    trecho_he: לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם
+    evidencia: the increase (marveh) qualifica o governo (misrah) e a paz (shalom) como o que cresce, sendo o lamed de增 compartilhado entre os dois termos.
+    chain: shalom -> QUALIFICA -> marveh
+    nota: O crescimento é o que qualifica tanto o governo quanto a paz.
+    estado: to_confirm
+    revisao: Revisão automática: 'lemarbeh hamisrah ulshalom': shalom é genitivo coordenado a misrah (o que aumenta), não claramente um genitivo de qualidade de marveh.
+END ITEM

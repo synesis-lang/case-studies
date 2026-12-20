@@ -1,0 +1,82 @@
+SOURCE @zc_8_19
+END SOURCE
+
+ITEM @zc_8_19
+    verso: Zc 8.19
+    passage: Zec 8:19
+    palavra: 21
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: dias de jejum virarão festa; o povo deve amar a verdade e a paz
+    contexto: justica; promessa
+    trecho_kjv: therefore love the truth and peace
+    trecho_he: יְהוָה [...] וְהַשָּׁלוֹם
+    evidencia: o sujeito da ordem ehavu (ahev) é bayit (a casa de Judá), conforme a lista de palavras; shalom (vehashalom) é objeto coordenado de emet (vehaemet) sob o verbo ahev, e a ordem é introduzida por yhwh (YHWH tsevaot) em discurso direto.
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: O hebraico diz 'e a verdade e a paz amareis' (veh ha'emet ve'ha shalom ehavu); a KJV traduz 'therefore love the truth and peace', inserindo 'therefore' que não corresponde a uma palavra no hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @zc_8_19
+    verso: Zc 8.19
+    passage: Zec 8:19
+    palavra: 21
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: dias de jejum virarão festa; o povo deve amar a verdade e a paz
+    contexto: justica; promessa
+    trecho_kjv: therefore love the truth and peace
+    trecho_he: וְהָאֱמֶת וְהַשָּׁלוֹם
+    evidencia: o sujeito da ordem ehavu (ahev) é bayit (a casa de Judá), conforme a lista de palavras; shalom (vehashalom) é objeto coordenado de emet (vehaemet) sob o verbo ahev, e a ordem é introduzida por yhwh (YHWH tsevaot) em discurso direto.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    nota: O hebraico diz 'e a verdade e a paz amareis' (veh ha'emet ve'ha shalom ehavu); a KJV traduz 'therefore love the truth and peace', inserindo 'therefore' que não corresponde a uma palavra no hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @zc_8_19
+    verso: Zc 8.19
+    passage: Zec 8:19
+    palavra: 21
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: dias de jejum virarão festa; o povo deve amar a verdade e a paz
+    contexto: justica; promessa
+    trecho_kjv: therefore love the truth and peace
+    trecho_he: לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה וּלְמֹעֲדִים טוֹבִים וְהָאֱמֶת וְהַשָּׁלוֹם
+    evidencia: o sujeito da ordem ehavu (ahev) é bayit (a casa de Judá), conforme a lista de palavras; shalom (vehashalom) é objeto coordenado de emet (vehaemet) sob o verbo ahev, e a ordem é introduzida por yhwh (YHWH tsevaot) em discurso direto.
+    chain: bayit -> DESEJA -> shalom
+    nota: O hebraico diz 'e a verdade e a paz amareis' (veh ha'emet ve'ha shalom ehavu); a KJV traduz 'therefore love the truth and peace', inserindo 'therefore' que não corresponde a uma palavra no hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @zc_8_19
+    verso: Zc 8.19
+    passage: Zec 8:19
+    palavra: 21
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: dias de jejum virarão festa; o povo deve amar a verdade e a paz
+    contexto: justica; promessa
+    trecho_kjv: therefore love the truth and peace
+    trecho_he: וְהַשָּׁלוֹם אֱהָבוּ
+    evidencia: o verbo 'ehavu' (amem) tem 'emet' e 'shalom' como objeto
+    chain: ahev -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

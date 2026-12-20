@@ -1,0 +1,52 @@
+# Recorte Is 38.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_38_17"
+versos = "Is 38.17"
+passage = "Isa 38:17"
+contexto = "Is 38.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 38.17"
+kjv = "Behold, for peace I had great bitterness: but thou hast in love to my soul delivered it from the pit of corruption: for thou hast cast all my sins behind thy back."
+he = "הִנֵּה לְשָׁלוֹם מַר־לִי מָר וְאַתָּה חָשַׁקְתָּ נַפְשִׁי מִשַּׁחַת בְּלִי כִּי הִשְׁלַכְתָּ אַחֲרֵי גֵוְךָ כָּל־חֲטָאָי׃"
+translit = "hineh leshalom mar li mar veatah chashaqta nafshi mishachat beli ki hishlakhta achare gevkha kal chataay"
+contexto_referencia = "Is 38.14-20"
+contexto_kjv = "(14) Like a crane or a swallow, so did I chatter: I did mourn as a dove: mine eyes fail with looking upward: O LORD, I am oppressed; undertake for me. (15) What shall I say? he hath both spoken unto me, and himself hath done it: I shall go softly all my years in the bitterness of my soul. (16) O Lord, by these things men live, and in all these things is the life of my spirit: so wilt thou recover me, and make me to live. (17) Behold, for peace I had great bitterness: but thou hast in love to my soul delivered it from the pit of corruption: for thou hast cast all my sins behind thy back. (18) For the grave cannot praise thee, death can not celebrate thee: they that go down into the pit cannot hope for thy truth. (19) The living, the living, he shall praise thee, as I do this day: the father to the children shall make known thy truth. (20) The LORD was ready to save me: therefore we will sing my songs to the stringed instruments all the days of our life in the house of the LORD."
+
+[palavras]
+lista = [
+    "2 | leshalom | NÓ shalom | subst. | welfare",
+    "3 | mar | NÓ mar | adj. | bitterness",
+    "4 | li | pronome 'me' = chizqiyahu",
+    "5 | mar | NÓ marar | verbo | it was bitter | sujeito: mar",
+    "6 | veatah | pronome 'you' = adonay",
+    "7 | chashaqta | NÓ chashaq | verbo | you loved | objeto: nefesh",
+    "8 | nafshi | NÓ nefesh | subst. | life",
+    "8 | nafshi | pronome 'my' = chizqiyahu",
+    "9 | mishachat | NÓ shachat | subst. | pit",
+    "12 | hishlakhta | NÓ shalakh | verbo | you threw away | sujeito: adonay",
+    "14 | gevkha | NÓ gev_n | subst. | back",
+    "14 | gevkha | pronome 'your' = adonay",
+    "15 | kal | NÓ kol | subst. | all",
+    "16 | chataay | NÓ chet | subst. | sins",
+    "16 | chataay | pronome 'my' = chizqiyahu",
+]
+referentes_fora_do_verso = ["adonay", "chizqiyahu"]
+nomes_no_contexto = ["sheol", "yhwh"]
+
+[analise]
+formas = ["1 הִנֵּה", "2 לְשָׁלוֹם", "3 מַר־", "4 לִי", "5 מָר", "6 וְאַתָּה", "7 חָשַׁקְתָּ", "8 נַפְשִׁי", "9 מִשַּׁחַת", "10 בְּלִי", "11 כִּי", "12 הִשְׁלַכְתָּ", "13 אַחֲרֵי", "14 גֵוְךָ", "15 כָּל־", "16 חֲטָאָי"]
+morfologia = ["2 shalom Ncmsa", "3 mar Aamsa", "5 marar Vqp3ms", "7 chashaq Vqp2ms", "8 nefesh Ncbsc sufixo", "9 shachat Ncfsc", "12 shalakh Vhp2ms", "14 gev_n Ncmsc sufixo", "15 kol Ncmsc", "16 chet Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 38.17"
+palavra = 2
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "welfare"

@@ -1,0 +1,45 @@
+# Recorte Pv 13.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_13_13"
+versos = "Pv 13.13"
+passage = "Pro 13:13"
+contexto = "Pv 13.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 13.13"
+kjv = "Whoso despiseth the word shall be destroyed: but he that feareth the commandment shall be rewarded."
+he = "בָּז לְדָבָר יֵחָבֶל לוֹ וִירֵא מִצְוָה הוּא יְשֻׁלָּם׃"
+translit = "baz ledavar yechavel lo vire mitsvah hu yeshulam"
+contexto_referencia = "Pv 13.10-16"
+contexto_kjv = "(10) Only by pride cometh contention: but with the well advised is wisdom. (11) Wealth gotten by vanity shall be diminished: but he that gathereth by labour shall increase. (12) Hope deferred maketh the heart sick: but when the desire cometh, it is a tree of life. (13) Whoso despiseth the word shall be destroyed: but he that feareth the commandment shall be rewarded. (14) The law of the wise is a fountain of life, to depart from the snares of death. (15) Good understanding giveth favour: but the way of transgressors is hard. (16) Every prudent man dealeth with knowledge: but a fool layeth open his folly."
+
+[palavras]
+lista = [
+    "1 | baz | NÓ buz | verbo | [one who] despises",
+    "2 | ledavar | NÓ davar | subst. | word",
+    "3 | yechavel | NÓ chaval_v | verbo | he will be pledged | sujeito: buz",
+    "4 | lo | pronome 'it' = buz",
+    "5 | vire | NÓ yare_a | adj. | fearing",
+    "6 | mitsvah | NÓ mitsvah | subst. | (of) a commandment",
+    "7 | hu | pronome 'he' = yare_a",
+    "8 | yeshulam | NÓ shalam | verbo | he will be rewarded",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 בָּז", "2 לְדָבָר", "3 יֵחָבֶל", "4 לוֹ", "5 וִירֵא", "6 מִצְוָה", "7 הוּא", "8 יְשֻׁלָּם"]
+morfologia = ["1 buz Vqrmsa", "2 davar Ncmsa", "3 chaval_v VNi3ms", "5 yare_a Aamsc", "6 mitsvah Ncfsa", "8 shalam VPi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 13.13"
+palavra = 8
+forma_he = "יְשֻׁלָּם"
+translit = "yeshulam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "VPi3ms"
+termo_kjv = "rewarded"
+glosa = "he will be rewarded"

@@ -1,0 +1,42 @@
+SOURCE @is_45_7
+END SOURCE
+
+ITEM @is_45_7
+    verso: Is 45.7
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH declara que forma a luz e cria a calamidade
+    trecho_kjv: I make peace, and create evil
+    evidencia: oseh (asah) é o verbo que yhwh pratica sobre shalom; o particípio ativo marca yhwh como sujeito e shalom como objeto direto da ação de trazer ao mundo.
+    chain: yhwh -> EXERCE -> asah -> INCIDE_SOBRE -> shalom
+    nota: O particípio oseh (asah) é o mesmo verbo da palavra 11 do versículo; shalom é o objeto do primeiro, não do segundo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: עֹשֶׂה שָׁלוֹם
+    passage: Isa 45:7
+    contexto: Is 45.4-10
+    estado: proposed
+END ITEM
+
+ITEM @is_45_7
+    verso: Is 45.7
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH declara que forma a luz e cria a calamidade
+    trecho_kjv: I make peace, and create evil
+    evidencia: oseh (asah) ... uvore (bara) coordenam shalom como objeto do primeiro verbo e ra como objeto do segundo; o paralelismo sintático opõe os dois objetos da criação de yhwh.
+    chain: shalom -> OPOE_SE_A -> ra
+    nota: O particípio oseh (asah) é o mesmo verbo da palavra 11 do versículo; shalom é o objeto do primeiro, não do segundo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע
+    passage: Isa 45:7
+    contexto: Is 45.4-10
+    estado: proposed
+END ITEM

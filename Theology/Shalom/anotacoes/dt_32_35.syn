@@ -1,0 +1,42 @@
+SOURCE @dt_32_35
+END SOURCE
+
+ITEM @dt_32_35
+    verso: Dt 32.35
+    passage: Deu 32:35
+    palavra: 3
+    forma_he: וְשִׁלֵּם
+    translit: veshilem
+    lema: shillem
+    termo_kjv: recompence
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus diz que é dele a vingança e a paga
+    contexto: retribuicao
+    trecho_kjv: To me belongeth vengeance, and recompence
+    trecho_he: וְשִׁלֵּם
+    evidencia: [implícito] yhwh é o sujeito da declaração de posse: 'To me belongeth' (li) liga vengeance (naqam) e recompense (shillem) como coordenados, ambos pertencem a yhwh.
+    chain: yhwh -> EXERCE -> shillem
+    nota: shillem é substantivo (H8005), traduzido 'recompence' na KJV; o hebraico liga vengeance e recompense como posse de Deus.
+    estado: proposed
+END ITEM
+
+ITEM @dt_32_35
+    verso: Dt 32.35
+    passage: Deu 32:35
+    palavra: 3
+    forma_he: וְשִׁלֵּם
+    translit: veshilem
+    lema: shillem
+    termo_kjv: recompence
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus diz que é dele a vingança e a paga
+    contexto: retribuicao
+    trecho_kjv: To me belongeth vengeance, and recompence
+    trecho_he: נָקָם וְשִׁלֵּם
+    evidencia: "naqam veshilem" — "vengeance and recompence" coordenados
+    chain: shillem -> ASSOCIA_SE_A -> naqam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

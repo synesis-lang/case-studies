@@ -2,7 +2,7 @@
 :root {
   --preto: #0b0b0b; --papel: #f6f5f1; --branco: #fffefb; --vermelho: #ef3b24; --vermelho-t: #c52a15;
   --cinza: #55534d; --cinza-c: #b3b0a6; --claro: #dcd9cf; --fio: #d7d4ca; --fio-p: #3a3936;
-  --nt: #1d2b57; --ct: #143d33; --nv: #4a1c22; --tk: #2a1636;
+  --nt: #1d2b57; --ct: #143d33; --nv: #4a1c22; --tk: #2a1636; --sh: #12423f;
   --titulo: Archivo, "Arial Nova", sans-serif; --corpo: "Source Serif 4", Georgia, serif;
   --palavra: Cardo, Georgia, serif; --codigo: "JetBrains Mono", Consolas, monospace;
   --lado: clamp(1.2rem, 4.5vw, 4.5rem); --sai: cubic-bezier(.16, 1, .3, 1);
@@ -123,7 +123,9 @@ pre b { font-weight: 700; color: #ffd9a8; }
 .projeto.ct { --cor: var(--ct); }
 .projeto.nv { --cor: var(--nv); }
 .projeto.tk { --cor: var(--tk); }
-.projeto.grande.tk { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+.projeto.sh { --cor: var(--sh); }
+.hebraico { font-family: "SBL Hebrew", "Noto Serif Hebrew", "Times New Roman", serif; font-size: 1.12em; }
+.projeto.grande:is(.tk, .sh) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
 .projeto .tela { display: block; overflow: hidden; border: 1px solid var(--cor); }
 .projeto img { display: block; width: 100%; height: auto; transition: transform .7s var(--sai); }
 .projeto .tela:hover img { transform: scale(1.025); }
@@ -241,8 +243,8 @@ summary { cursor: pointer; font: 600 1rem var(--titulo); }
   .abertura { min-height: 0; }
   .tese, .versiculo, .formas-topo, .par, .leitura, .projeto.grande, .dupla, .tese-caso, .perguntas li, .saidas, dl, .rodape, .achado { grid-template-columns: minmax(0, 1fr); }
   .linha { grid-template-columns: minmax(0, 1fr); }
-  .projeto.grande.tk { grid-template-columns: minmax(0, 1fr); }
-  .projeto.tk .tela { order: -1; }
+  .projeto.grande:is(.tk, .sh) { grid-template-columns: minmax(0, 1fr); }
+  .projeto:is(.tk, .sh) .tela { order: -1; }
   .linha li, .linha li:first-child { display: grid; grid-template-columns: 4.6rem minmax(0, 1fr); column-gap: 1.2rem; border-right: 0; padding: 1.1rem 0; }
   .linha li > svg { grid-row: 1 / 5; margin: 0; }
   .linha h2 { font-size: 1.15rem; }

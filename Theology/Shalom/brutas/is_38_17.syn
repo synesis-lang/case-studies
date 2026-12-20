@@ -1,0 +1,22 @@
+SOURCE @is_38_17
+END SOURCE
+
+ITEM @is_38_17
+    verso: Is 38.17
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Hezekiah lamenta amargura em vez do esperado
+    trecho_kjv: Behold, for peace I had great bitterness
+    evidencia: A preposição le (lê) liga shalom (shalom) a mar (mrr) como o que era esperado em lugar da amargura real; a frase declara que o que veio foi bitterness (mar) em vez de shalom.
+    chain: shalom -> OPOE_SE_A -> mar
+    nota: A preposição le marca shalom como o esperado e mar como o recebido; a antítese é estrutural na frase.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: הִנֵּה לְשָׁלוֹם מַר־לִי מָר
+    passage: Isa 38:17
+    contexto: Is 38.14-20
+    estado: proposed
+END ITEM

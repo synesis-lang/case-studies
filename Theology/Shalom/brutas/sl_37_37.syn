@@ -1,0 +1,22 @@
+SOURCE @sl_37_37
+END SOURCE
+
+ITEM @sl_37_37
+    verso: Sl 37.37
+    palavra: 8
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o fim do homem reto é descrito como desfecho bom
+    trecho_kjv: for the end of that man is peace
+    evidencia: [implícito] é a cópula entre o sujeito "the end of that man" (acharit leish) e o predicado "peace" (shalom); shalom é o predicado que descreve o desfecho do homem.
+    chain: acharit -> ASSOCIA_SE_A -> shalom
+    nota: O hebraico não tem verbo ser; a cópula é implícita.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כִּי־אַחֲרִית לְאִישׁ שָׁלוֹם
+    passage: Psa 37:37
+    contexto: Sl 37.34-40
+    estado: proposed
+END ITEM

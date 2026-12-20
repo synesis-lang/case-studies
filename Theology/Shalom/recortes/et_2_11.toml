@@ -1,0 +1,51 @@
+# Recorte Et 2.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "et_2_11"
+versos = "Et 2.11"
+passage = "Est 2:11"
+contexto = "Et 2.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Et 2.11"
+kjv = "And Mordecai walked every day before the court of the women's house, to know how Esther did, and what should become of her."
+he = "וּבְכָל־יוֹם וָיוֹם מָרְדֳּכַי מִתְהַלֵּךְ לִפְנֵי חֲצַר בֵּית־הַנָּשִׁים לָדַעַת אֶת־שְׁלוֹם אֶסְתֵּר וּמַה־יֵּעָשֶׂה בָּהּ׃"
+translit = "uvkhal yom vayom mardokhay mithalekh lifne chatsar bet hanashim ladaat et shelom ester umah yeaseh bah"
+contexto_referencia = "Et 2.8-14"
+contexto_kjv = "(8) So it came to pass, when the king's commandment and his decree was heard, and when many maidens were gathered together unto Shushan the palace, to the custody of Hegai, that Esther was brought also unto the king's house, to the custody of Hegai, keeper of the women. (9) And the maiden pleased him, and she obtained kindness of him; and he speedily gave her her things for purification, with such things as belonged to her, and seven maidens, which were meet to be given her, out of the king's house: and he preferred her and her maids unto the best place of the house of the women. (10) Esther had not shewed her people nor her kindred: for Mordecai had charged her that she should not shew it. (11) And Mordecai walked every day before the court of the women's house, to know how Esther did, and what should become of her. (12) Now when every maid's turn was come to go in to king Ahasuerus, after that she had been twelve months, according to the manner of the women, (for so were the days of their purifications accomplished, to wit, six months with oil of myrrh, and six months with sweet odours, and with other things for the purifying of the women;) (13) Then thus came every maiden unto the king; whatsoever she desired was given her to go with her out of the house of the women unto the king's house. (14) In the evening she went, and on the morrow she returned into the second house of the women, to the custody of Shaashgaz, the king's chamberlain, which kept the concubines: she came in unto the king no more, except the king delighted in her, and that she were called by name."
+
+[palavras]
+lista = [
+    "1 | uvkhal | NÓ kol | subst. | every",
+    "2 | yom | NÓ yom | subst. | day",
+    "3 | vayom | NÓ yom | subst. | day",
+    "4 | mardokhay | NÓ mordokhay | subst. | Mordecai",
+    "5 | mithalekh | NÓ halakh_v | verbo | [was] walking about | sujeito: mordokhay",
+    "6 | lifne | NÓ paneh | subst. | front",
+    "7 | chatsar | NÓ chatser | subst. | the courtyard",
+    "8 | bet | NÓ bayit | subst. | of the house",
+    "9 | hanashim | NÓ ishah | subst. | the women",
+    "10 | ladaat | NÓ yada | verbo | know | sujeito: mordokhay; objeto: shalom, asah",
+    "12 | shelom | NÓ shalom | subst. | the welfare",
+    "13 | ester | NÓ ester | subst. | of Esther",
+    "15 | yeaseh | NÓ asah | verbo | was it done",
+    "16 | bah | pronome 'her' = ester",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achashverosh", "hegay", "shaashgaz", "shushan_n"]
+
+[analise]
+formas = ["1 וּבְכָל־", "2 יוֹם", "3 וָיוֹם", "4 מָרְדֳּכַי", "5 מִתְהַלֵּךְ", "6 לִפְנֵי", "7 חֲצַר", "8 בֵּית־", "9 הַנָּשִׁים", "10 לָדַעַת", "11 אֶת־", "12 שְׁלוֹם", "13 אֶסְתֵּר", "14 וּמַה־", "15 יֵּעָשֶׂה", "16 בָּהּ"]
+morfologia = ["1 kol Ncmsc", "2 yom Ncmsa", "3 yom Ncmsa", "4 mordokhay Np", "5 halakh_v Vtrmsa", "6 paneh Ncbpc", "7 chatser Ncbsc", "8 bayit Ncmsc", "9 ishah Ncfpa", "10 yada Vqc", "12 shalom Ncmsc", "13 ester Np", "15 asah VNi3ms"]
+
+[[ocorrencias]]
+verso = "Et 2.11"
+palavra = 12
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "did"
+glosa = "the welfare"

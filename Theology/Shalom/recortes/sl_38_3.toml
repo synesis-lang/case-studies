@@ -1,0 +1,49 @@
+# Recorte Sl 38.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_38_3"
+versos = "Sl 38.3"
+passage = "Psa 38:3"
+contexto = "Sl 38.1-6"
+verso_hebraico = "38.4"
+observacao = ""
+
+[texto]
+referencia = "Sl 38.3"
+kjv = "There is no soundness in my flesh because of thine anger; neither is there any rest in my bones because of my sin."
+he = "אֵין־מְתֹם בִּבְשָׂרִי מִפְּנֵי זַעְמֶךָ אֵין־שָׁלוֹם בַּעֲצָמַי מִפְּנֵי חַטָּאתִי׃"
+translit = "en metom bivsari mipne zamekha en shalom baatsamay mipne chatati"
+contexto_referencia = "Sl 38.1-6"
+contexto_kjv = "(1) O LORD, rebuke me not in thy wrath: neither chasten me in thy hot displeasure. (2) For thine arrows stick fast in me, and thy hand presseth me sore. (3) There is no soundness in my flesh because of thine anger; neither is there any rest in my bones because of my sin. (4) For mine iniquities are gone over mine head: as an heavy burden they are too heavy for me. (5) My wounds stink and are corrupt because of my foolishness. (6) I am troubled; I am bowed down greatly; I go mourning all the day long."
+
+[palavras]
+lista = [
+    "2 | metom | NÓ metom | subst. | soundness",
+    "3 | bivsari | NÓ basar | subst. | flesh",
+    "3 | bivsari | pronome 'my' = david",
+    "4 | mipne | NÓ paneh | subst. | of",
+    "5 | zamekha | NÓ zaam | subst. | indignation",
+    "5 | zamekha | pronome 'your' = yhwh",
+    "7 | shalom | NÓ shalom | subst. | health",
+    "8 | baatsamay | NÓ etsem | subst. | bones",
+    "8 | baatsamay | pronome 'my' = david",
+    "9 | mipne | NÓ paneh | subst. | of",
+    "10 | chatati | NÓ chatat | subst. | sin",
+    "10 | chatati | pronome 'my' = david",
+]
+referentes_fora_do_verso = ["david", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אֵין־", "2 מְתֹם", "3 בִּבְשָׂרִי", "4 מִפְּנֵי", "5 זַעְמֶךָ", "6 אֵין־", "7 שָׁלוֹם", "8 בַּעֲצָמַי", "9 מִפְּנֵי", "10 חַטָּאתִי"]
+morfologia = ["2 metom Ncmsa", "3 basar Ncmsc sufixo", "4 paneh Ncbpc", "5 zaam Ncmsc sufixo", "7 shalom Ncmsa", "8 etsem Ncfpc sufixo", "9 paneh Ncbpc", "10 chatat Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 38.3"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "rest"
+glosa = "health"

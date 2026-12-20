@@ -1,0 +1,23 @@
+SOURCE @jl_3_4
+END SOURCE
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    palavra: 12
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidon se já pagou o que deve
+    trecho_kjv: will ye render me a recompence?
+    evidencia: O sujeito do verbo participle meshalemim é atem, que se refere a tsor, tsidon e gelilah (palavras 5, 6, 8); o objeto da ação é gemul (palavra 10, hagmul); o destinatário é yhwh, indicado pelo pronome alay (palavra 13). A pergunta pressupõe que ainda não houve pagamento.
+    chain: tsor -> EXERCE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: A pergunta retórica pressupõe que o pagamento ainda não foi feito; a polaridade interrogada reflete a forma, mas a resposta pressuposta é negativa.
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    trecho_he: הַגְּמוּל אַתֶּם מְשַׁלְּמִים עָלָי
+    passage: Jol 3:4
+    contexto: Jl 3.1-7
+    estado: proposed
+END ITEM

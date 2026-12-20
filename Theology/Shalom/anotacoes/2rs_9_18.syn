@@ -1,0 +1,64 @@
+SOURCE @2rs_9_18
+END SOURCE
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    passage: 2Ki 9:18
+    palavra: 9
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Thus saith the king, Is it peace
+    trecho_he: הַמֶּלֶךְ הֲשָׁלוֹם
+    evidencia: O rei diz 'hashalom' como pergunta ('Is it peace?'), ou seja, indaga sobre a paz, não a proclama.
+    chain: melekh -> DESEJA -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, melekh ANUNCIA shalom
+END ITEM
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    passage: 2Ki 9:18
+    palavra: 9
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Thus saith the king, Is it peace
+    trecho_he: הֲשָׁלוֹם וַיֹּאמֶר יֵהוּא
+    evidencia: o mensageiro (rakhav) é o sujeito da pergunta; ele dirige-se a Jehu (yehu) ao perguntar hashalom (shalom) em nome do rei.
+    chain: shalom -> DIRIGE_SE_A -> yehu
+    nota: A pergunta pressupõe que a resposta é negativa; Jehu recusa responder.
+    estado: to_confirm
+    revisao: Revisão automática: 'hashalom' é o assunto perguntado ao cavaleiro em nome do rei; só sob leitura larga ('com quem se faz a paz') a paz pode ser tomada como dirigida a Jehu, pois o destinatário formal da pergunta é o mensageiro.
+END ITEM
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    passage: 2Ki 9:18
+    palavra: 14
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jeú recusa a pergunta do cavaleiro
+    contexto: falta; acordo
+    trecho_kjv: What hast thou to do with peace
+    trecho_he: רֹכֵב [...] וּלְשָׁלוֹם
+    evidencia: a preposição le em ulshalom liga shalom (shalom) ao mensageiro (rakhav), que é o destinatário da pergunta retórica de Jehu (yehu).
+    chain: shalom -> DIRIGE_SE_A -> rakhav
+    nota: Pergunta retórica que pressupõe recusa: Jehu não tem nada em comum com a paz.
+    estado: to_confirm
+    revisao: Revisão automática: Em 'ulshalom' a paz é o tema da recusa de Jehu ao cavaleiro; só por leitura larga se pode dizer que a paz é dirigida ao rakhav, já que o destinatário das palavras de Jehu é ele.
+END ITEM

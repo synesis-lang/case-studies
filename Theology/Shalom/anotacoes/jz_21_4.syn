@@ -1,0 +1,62 @@
+SOURCE @jz_21_4
+END SOURCE
+
+ITEM @jz_21_4
+    verso: Jz 21.4
+    passage: Jdg 21:4
+    palavra: 10
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo constrói um altar e sacrifica
+    contexto: oferta
+    trecho_kjv: the people rose early, and built there an altar, and offered burnt offerings and peace offerings
+    trecho_he: הָעָם וַיִּבְנוּ־שָׁם מִזְבֵּחַ וַיַּעֲלוּ עֹלוֹת וּשְׁלָמִים
+    evidencia: O povo (am) é o sujeito do verbo que oferece (alah_v, vayalu) as shelem (ushlamim), coordenadas com olah (olot) pela conjunção waw.
+    chain: am -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural שְׁלָמִים.
+    estado: proposed
+END ITEM
+
+ITEM @jz_21_4
+    verso: Jz 21.4
+    passage: Jdg 21:4
+    palavra: 10
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo constrói um altar e sacrifica
+    contexto: oferta
+    trecho_kjv: offered burnt offerings and peace offerings
+    trecho_he: עֹלוֹת וּשְׁלָמִים
+    evidencia: As shelem (ushlamim) e as olah (olot) são coordenadas pelo waw como objetos do mesmo verbo que oferece (alah_v, vayalu).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural שְׁלָמִים.
+    estado: proposed
+END ITEM
+
+ITEM @jz_21_4
+    verso: Jz 21.4
+    passage: Jdg 21:4
+    palavra: 10
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo constrói um altar e sacrifica
+    contexto: oferta
+    trecho_kjv: And it came to pass on the morrow, that the people rose early, and built there an altar, and offered burnt offerings and peace offerings.
+    trecho_he: וַיַּעֲלוּ עֹלוֹת וּשְׁלָמִים
+    evidencia: 'e ofereceram holocaustos e ofertas de paz': o verbo oferecer é o que toma shelem como objeto
+    chain: alah_v -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

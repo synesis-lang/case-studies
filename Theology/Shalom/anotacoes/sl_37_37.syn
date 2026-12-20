@@ -1,0 +1,42 @@
+SOURCE @sl_37_37
+END SOURCE
+
+ITEM @sl_37_37
+    verso: Sl 37.37
+    passage: Psa 37:37
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem reto tem futuro
+    contexto: sabedoria; justica
+    trecho_kjv: Mark the perfect man, and behold the upright: for the end of that man is peace.
+    trecho_he: אַחֲרִית לְאִישׁ שָׁלוֹם
+    evidencia: "acharit leish shalom" — "acharit" é o sujeito ("o fim") e "shalom" o que se diz dele, não termos coordenados em série.
+    chain: shalom -> QUALIFICA -> acharit
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A acharit
+END ITEM
+
+ITEM @sl_37_37
+    verso: Sl 37.37
+    passage: Psa 37:37
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem reto tem futuro
+    contexto: sabedoria; justica
+    trecho_kjv: Mark the perfect man, and behold the upright: for the end of that man is peace.
+    trecho_he: לְאִישׁ שָׁלוֹם
+    evidencia: "acharit leish shalom" — o fim daquele homem resulta em "shalom"
+    chain: ish -> RESULTA_EM -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

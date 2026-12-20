@@ -1,0 +1,43 @@
+SOURCE @zc_6_13
+END SOURCE
+
+ITEM @zc_6_13
+    verso: Zc 6.13
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Conselho entre o rei e o sacerdote será entre ambos
+    trecho_kjv: the counsel of peace shall be between them both
+    evidencia: counsel (etsah) é o substantivo regido pelo construto de shalom ("vaatsat shalom"), indicando a qualidade do conselho.
+    chain: shalom -> QUALIFICA -> etsah
+    nota: O hebraico diz "vaatsat shalom" (conselho de paz); a KJV traduz "the counsel of peace".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַעֲצַת שָׁלוֹם
+    passage: Zec 6:13
+    contexto: Zc 6.10-7.1
+    estado: proposed
+END ITEM
+
+ITEM @zc_6_13
+    verso: Zc 6.13
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Conselho entre o rei e o sacerdote será entre ambos
+    trecho_kjv: the counsel of peace shall be between them both
+    evidencia: [implícito] shenehem é o pronome que se refere a ish e kohen; o verbo tihyeh (hayah) indica que o conselho de shalom estará entre eles dois.
+    chain: shalom -> ASSOCIA_SE_A -> ish
+    chain: shalom -> ASSOCIA_SE_A -> kohen
+    nota: O hebraico diz "vaatsat shalom tihyeh ben shenehem" (e o conselho de paz será entre ambos); a KJV traduz "the counsel of peace shall be between them both".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַעֲצַת שָׁלוֹם תִּהְיֶה בֵּין שְׁנֵיהֶם
+    passage: Zec 6:13
+    contexto: Zc 6.10-7.1
+    estado: proposed
+END ITEM

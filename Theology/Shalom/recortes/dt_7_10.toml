@@ -1,0 +1,62 @@
+# Recorte Dt 7.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_7_10"
+versos = "Dt 7.10"
+passage = "Deu 7:10"
+contexto = "Dt 7.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 7.10"
+kjv = "And repayeth them that hate him to their face, to destroy them: he will not be slack to him that hateth him, he will repay him to his face."
+he = "וּמְשַׁלֵּם לְשֹׂנְאָיו אֶל־פָּנָיו לְהַאֲבִידוֹ לֹא יְאַחֵר לְשֹׂנְאוֹ אֶל־פָּנָיו יְשַׁלֶּם־לוֹ׃"
+translit = "umshalem lesonayv el panayv lehaavido lo yeacher lesono el panayv yeshalem lo"
+contexto_referencia = "Dt 7.7-13"
+contexto_kjv = "(7) The LORD did not set his love upon you, nor choose you, because ye were more in number than any people; for ye were the fewest of all people: (8) But because the LORD loved you, and because he would keep the oath which he had sworn unto your fathers, hath the LORD brought you out with a mighty hand, and redeemed you out of the house of bondmen, from the hand of Pharaoh king of Egypt. (9) Know therefore that the LORD thy God, he is God, the faithful God, which keepeth covenant and mercy with them that love him and keep his commandments to a thousand generations; (10) And repayeth them that hate him to their face, to destroy them: he will not be slack to him that hateth him, he will repay him to his face. (11) Thou shalt therefore keep the commandments, and the statutes, and the judgments, which I command thee this day, to do them. (12) Wherefore it shall come to pass, if ye hearken to these judgments, and keep, and do them, that the LORD thy God shall keep unto thee the covenant and the mercy which he sware unto thy fathers: (13) And he will love thee, and bless thee, and multiply thee: he will also bless the fruit of thy womb, and the fruit of thy land, thy corn, and thy wine, and thine oil, the increase of thy kine, and the flocks of thy sheep, in the land which he sware unto thy fathers to give thee."
+
+[palavras]
+lista = [
+    "1 | umshalem | NÓ shalam | verbo | repays | sujeito: yhwh",
+    "2 | lesonayv | NÓ sane | verbo | [those",
+    "2 | lesonayv | pronome 'who] hate him' = yhwh",
+    "4 | panayv | NÓ paneh | subst. | face",
+    "4 | panayv | pronome 'his' = sane",
+    "5 | lehaavido | NÓ avad_v | verbo | destroying | sujeito: yhwh",
+    "5 | lehaavido | pronome 'him' = sane",
+    "7 | yeacher | NÓ achar | verbo | he delays | sujeito: yhwh",
+    "8 | lesono | NÓ sane | verbo | the [one",
+    "8 | lesono | pronome 'who] hates him' = yhwh",
+    "10 | panayv | NÓ paneh | subst. | face",
+    "10 | panayv | pronome 'his' = sane",
+    "11 | yeshalem | NÓ shalam | verbo | he repays | sujeito: yhwh",
+    "12 | lo | pronome 'him' = sane",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["ashteret", "mitsrayim", "paroh"]
+
+[analise]
+formas = ["1 וּמְשַׁלֵּם", "2 לְשֹׂנְאָיו", "3 אֶל־", "4 פָּנָיו", "5 לְהַאֲבִידוֹ", "6 לֹא", "7 יְאַחֵר", "8 לְשֹׂנְאוֹ", "9 אֶל־", "10 פָּנָיו", "11 יְשַׁלֶּם־", "12 לוֹ"]
+morfologia = ["1 shalam Vprmsa", "2 sane Vqrmpc sufixo", "4 paneh Ncbpc sufixo", "5 avad_v Vhc sufixo", "7 achar Vpi3ms", "8 sane Vqrmsc sufixo", "10 paneh Ncbpc sufixo", "11 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Dt 7.10"
+palavra = 1
+forma_he = "וּמְשַׁלֵּם"
+translit = "umshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmsa"
+termo_kjv = "repayeth"
+glosa = "repays"
+
+[[ocorrencias]]
+verso = "Dt 7.10"
+palavra = 11
+forma_he = "יְשַׁלֶּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "repay"
+glosa = "he repays"

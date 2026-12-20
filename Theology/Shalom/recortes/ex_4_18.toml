@@ -1,0 +1,58 @@
+# Recorte Ex 4.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_4_18"
+versos = "Ex 4.18"
+passage = "Exo 4:18"
+contexto = "Ex 4.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 4.18"
+kjv = "And Moses went and returned to Jethro his father in law, and said unto him, Let me go, I pray thee, and return unto my brethren which are in Egypt, and see whether they be yet alive. And Jethro said to Moses, Go in peace."
+he = "וַיֵּלֶךְ מֹשֶׁה וַיָּשָׁב אֶל־יֶתֶר חֹתְנוֹ וַיֹּאמֶר לוֹ אֵלֲכָה נָּא וְאָשׁוּבָה אֶל־אַחַי אֲשֶׁר־בְּמִצְרַיִם וְאֶרְאֶה הַעוֹדָם חַיִּים וַיֹּאמֶר יִתְרוֹ לְמֹשֶׁה לֵךְ לְשָׁלוֹם׃"
+translit = "vayelekh mosheh vayashav el yeter chotno vayomer lo elakhah na veashuvah el achay asher bemitsrayim veereh haodam chayim vayomer yitro lemosheh lekh leshalom"
+contexto_referencia = "Ex 4.15-21"
+contexto_kjv = "(15) And thou shalt speak unto him, and put words in his mouth: and I will be with thy mouth, and with his mouth, and will teach you what ye shall do. (16) And he shall be thy spokesman unto the people: and he shall be, even he shall be to thee instead of a mouth, and thou shalt be to him instead of God. (17) And thou shalt take this rod in thine hand, wherewith thou shalt do signs. (18) And Moses went and returned to Jethro his father in law, and said unto him, Let me go, I pray thee, and return unto my brethren which are in Egypt, and see whether they be yet alive. And Jethro said to Moses, Go in peace. (19) And the LORD said unto Moses in Midian, Go, return into Egypt: for all the men are dead which sought thy life. (20) And Moses took his wife and his sons, and set them upon an ass, and he returned to the land of Egypt: and Moses took the rod of God in his hand. (21) And the LORD said unto Moses, When thou goest to return into Egypt, see that thou do all those wonders before Pharaoh, which I have put in thine hand: but I will harden his heart, that he shall not let the people go."
+
+[palavras]
+lista = [
+    "1 | vayelekh | NÓ halakh_v | verbo | he went | sujeito: mosheh",
+    "2 | mosheh | NÓ mosheh | subst. | Moses",
+    "3 | vayashav | NÓ shuv | verbo | he returned | sujeito: mosheh",
+    "5 | yeter | NÓ yeter_n | subst. | Jethro",
+    "6 | chotno | NÓ choten | verbo | father-in-law",
+    "6 | chotno | pronome 'his' = mosheh",
+    "7 | vayomer | NÓ amar | verbo | he said | sujeito: mosheh",
+    "8 | lo | pronome 'him' = yeter_n",
+    "9 | elakhah | NÓ halakh_v | verbo | let me go | sujeito: mosheh",
+    "11 | veashuvah | NÓ shuv | verbo | that I may return | sujeito: mosheh",
+    "13 | achay | NÓ ach | subst. | relatives",
+    "13 | achay | pronome 'my' = mosheh",
+    "15 | bemitsrayim | NÓ mitsrayim | subst. | Egypt",
+    "16 | veereh | NÓ raah_v | verbo | so that I may see | sujeito: mosheh; objeto: chay",
+    "17 | haodam | pronome 'they?' = ach",
+    "18 | chayim | NÓ chay | adj. | living",
+    "19 | vayomer | NÓ amar | verbo | he said | sujeito: yitro",
+    "20 | yitro | NÓ yitro | subst. | Jethro",
+    "21 | lemosheh | NÓ mosheh | subst. | Moses",
+    "22 | lekh | NÓ halakh_v | verbo | go | sujeito: mosheh",
+    "23 | leshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["midyan_n", "paroh", "yhwh"]
+
+[analise]
+formas = ["1 וַיֵּלֶךְ", "2 מֹשֶׁה", "3 וַיָּשָׁב", "4 אֶל־", "5 יֶתֶר", "6 חֹתְנוֹ", "7 וַיֹּאמֶר", "8 לוֹ", "9 אֵלֲכָה", "10 נָּא", "11 וְאָשׁוּבָה", "12 אֶל־", "13 אַחַי", "14 אֲשֶׁר־", "15 בְּמִצְרַיִם", "16 וְאֶרְאֶה", "17 הַעוֹדָם", "18 חַיִּים", "19 וַיֹּאמֶר", "20 יִתְרוֹ", "21 לְמֹשֶׁה", "22 לֵךְ", "23 לְשָׁלוֹם"]
+morfologia = ["1 halakh_v Vqw3ms", "2 mosheh Np", "3 shuv Vqw3ms", "5 yeter_n Np", "6 choten Vqrmsc sufixo", "7 amar Vqw3ms", "9 halakh_v Vqh1cs", "11 shuv Vqh1cs", "13 ach Ncmpc sufixo", "15 mitsrayim Np", "16 raah_v Vqi1cs", "18 chay Aampa", "19 amar Vqw3ms", "20 yitro Np", "21 mosheh Np", "22 halakh_v Vqv2ms", "23 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ex 4.18"
+palavra = 23
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

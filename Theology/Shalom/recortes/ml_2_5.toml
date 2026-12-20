@@ -1,0 +1,54 @@
+# Recorte Ml 2.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ml_2_5"
+versos = "Ml 2.5"
+passage = "Mal 2:5"
+contexto = "Ml 2.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ml 2.5"
+kjv = "My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name."
+he = "בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם וָאֶתְּנֵם־לוֹ מוֹרָא וַיִּירָאֵנִי וּמִפְּנֵי שְׁמִי נִחַת הוּא׃"
+translit = "beriti haytah ito hachayim vehashalom vaetnem lo mora vayiraeni umipne shemi nichat hu"
+contexto_referencia = "Ml 2.2-8"
+contexto_kjv = "(2) If ye will not hear, and if ye will not lay it to heart, to give glory unto my name, saith the LORD of hosts, I will even send a curse upon you, and I will curse your blessings: yea, I have cursed them already, because ye do not lay it to heart. (3) Behold, I will corrupt your seed, and spread dung upon your faces, even the dung of your solemn feasts; and one shall take you away with it. (4) And ye shall know that I have sent this commandment unto you, that my covenant might be with Levi, saith the LORD of hosts. (5) My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name. (6) The law of truth was in his mouth, and iniquity was not found in his lips: he walked with me in peace and equity, and did turn many away from iniquity. (7) For the priest's lips should keep knowledge, and they should seek the law at his mouth: for he is the messenger of the LORD of hosts. (8) But ye are departed out of the way; ye have caused many to stumble at the law; ye have corrupted the covenant of Levi, saith the LORD of hosts."
+
+[palavras]
+lista = [
+    "1 | beriti | NÓ berit | subst. | covenant",
+    "1 | beriti | pronome 'my' = yhwh",
+    "2 | haytah | NÓ hayah | verbo | it was | sujeito: berit",
+    "3 | ito | pronome 'him' = levi",
+    "4 | hachayim | NÓ chayim | subst. | life",
+    "5 | vehashalom | NÓ shalom | subst. | well-being",
+    "6 | vaetnem | NÓ natan_v | verbo | I | sujeito: yhwh",
+    "6 | vaetnem | pronome 'gave them' = chayim, shalom",
+    "7 | lo | pronome 'him' = levi",
+    "8 | mora | NÓ mora | subst. | fear",
+    "9 | vayiraeni | NÓ yare | verbo | he | sujeito: levi",
+    "9 | vayiraeni | pronome 'feared me' = yhwh",
+    "10 | umipne | NÓ paneh | subst. | of",
+    "11 | shemi | NÓ shem | subst. | name",
+    "11 | shemi | pronome 'my' = yhwh",
+    "12 | nichat | NÓ chatat_v | verbo | he was in awe",
+    "13 | hu | pronome 'he' = levi",
+]
+referentes_fora_do_verso = ["levi", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 בְּרִיתִי", "2 הָיְתָה", "3 אִתּוֹ", "4 הַחַיִּים", "5 וְהַשָּׁלוֹם", "6 וָאֶתְּנֵם־", "7 לוֹ", "8 מוֹרָא", "9 וַיִּירָאֵנִי", "10 וּמִפְּנֵי", "11 שְׁמִי", "12 נִחַת", "13 הוּא"]
+morfologia = ["1 berit Ncfsc sufixo", "2 hayah Vqp3fs", "4 chayim Ncmpa", "5 shalom Ncmsa", "6 natan_v Vqw1cs sufixo", "8 mora Ncmsa", "9 yare Vqw3ms sufixo", "10 paneh Ncbpc", "11 shem Ncmsc sufixo", "12 chatat_v VNp3ms"]
+
+[[ocorrencias]]
+verso = "Ml 2.5"
+palavra = 5
+forma_he = "וְהַשָּׁלוֹם"
+translit = "vehashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "well-being"

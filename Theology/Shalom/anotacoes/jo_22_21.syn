@@ -1,0 +1,83 @@
+SOURCE @jo_22_21
+END SOURCE
+
+ITEM @jo_22_21
+    verso: Jó 22.21
+    passage: Job 22:21
+    palavra: 4
+    forma_he: וּשְׁלם
+    translit: ushlm
+    lema: shalam
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Elifaz aconselha Jó a fazer as pazes com Deus
+    contexto: alianca
+    trecho_kjv: Acquaint now thyself with him, and be at peace: thereby good shall come unto thee
+    trecho_he: וּשְׁלם
+    evidencia: [implícito] thy é o sujeito do imperativo shalam (ushlm), dirigido a iyov, que deve praticar a reconciliação; him é o destinatário da reconciliação, identificado pelo contexto como shaday.
+    chain: iyov -> EXERCE -> shalam
+    nota: O imperativo וּשְׁלם (ushlm) é traduzido pela KJV como 'be at peace', sem verbo correspondente em inglês; a raiz שׁלם aqui tem o sentido de reconciliar-se.
+    estado: proposed
+END ITEM
+
+ITEM @jo_22_21
+    verso: Jó 22.21
+    passage: Job 22:21
+    palavra: 4
+    forma_he: וּשְׁלם
+    translit: ushlm
+    lema: shalam
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Elifaz aconselha Jó a fazer as pazes com Deus
+    contexto: alianca
+    trecho_kjv: Acquaint now thyself with him, and be at peace: thereby good shall come unto thee
+    trecho_he: וּשְׁלם
+    evidencia: [implícito] thy é o sujeito do imperativo shalam (ushlm), dirigido a iyov, que deve praticar a reconciliação; him é o destinatário da reconciliação, identificado pelo contexto como shaday.
+    chain: shalam -> DIRIGE_SE_A -> shaday
+    nota: O imperativo וּשְׁלם (ushlm) é traduzido pela KJV como 'be at peace', sem verbo correspondente em inglês; a raiz שׁלם aqui tem o sentido de reconciliar-se.
+    estado: to_confirm
+    revisao: Revisão automática: o sufixo 'bahem' está anotado como ligado a 'sakhan, shalam'; o parceiro da paz pode ser sakhan (aquele com quem se reconcilia) ou, pelo contexto, shaday (v.23), o que depende da identificação do 'him'.
+END ITEM
+
+ITEM @jo_22_21
+    verso: Jó 22.21
+    passage: Job 22:21
+    palavra: 4
+    forma_he: וּשְׁלם
+    translit: ushlm
+    lema: shalam
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Elifaz aconselha Jó a fazer as pazes com Deus
+    contexto: alianca
+    trecho_kjv: Acquaint now thyself with him, and be at peace: thereby good shall come unto thee.
+    trecho_he: הַסְכֶּן־נָא עִמּוֹ וּשְׁלם
+    evidencia: os imperativos 'hasken' ('acquaint thyself') e 'ushlm' ('be at peace') aparecem coordenados na mesma série.
+    chain: shalam -> ASSOCIA_SE_A -> sakhan
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @jo_22_21
+    verso: Jó 22.21
+    passage: Job 22:21
+    palavra: 4
+    forma_he: וּשְׁלם
+    translit: ushlm
+    lema: shalam
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Elifaz aconselha Jó a fazer as pazes com Deus
+    contexto: alianca
+    trecho_kjv: Acquaint now thyself with him, and be at peace: thereby good shall come unto thee.
+    trecho_he: וּשְׁלם בָּהֶם תְּבוֹאַתְךָ
+    evidencia: 'ushlm ... tevoatkha tovah': estar em paz é a circunstância pela qual o bem 'vem' sobre ti.
+    chain: shalam -> MEIO_DE -> bo
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

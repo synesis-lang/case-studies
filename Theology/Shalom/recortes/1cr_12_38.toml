@@ -1,0 +1,56 @@
+# Recorte 1Cr 12.38 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_12_38"
+versos = "1Cr 12.38"
+passage = "1Ch 12:38"
+contexto = "1Cr 12.35-13.1"
+verso_hebraico = "12.39"
+observacao = ""
+
+[texto]
+referencia = "1Cr 12.38"
+kjv = "All these men of war, that could keep rank, came with a perfect heart to Hebron, to make David king over all Israel: and all the rest also of Israel were of one heart to make David king."
+he = "כָּל־אֵלֶּה אַנְשֵׁי מִלְחָמָה עֹדְרֵי מַעֲרָכָה בְּלֵבָב שָׁלֵם בָּאוּ חֶבְרוֹנָה לְהַמְלִיךְ אֶת־דָּוִיד עַל־כָּל־יִשְׂרָאֵל וְגַם כָּל־שֵׁרִית יִשְׂרָאֵל לֵב אֶחָד לְהַמְלִיךְ אֶת־דָּוִיד׃"
+translit = "kal eleh anshe milchamah odre maarakhah belevav shalem bau chevronah lehamlikh et david al kal yisrael vegam kal sherit yisrael lev echad lehamlikh et david"
+contexto_referencia = "1Cr 12.35-13.1"
+contexto_kjv = "(35) And of the Danites expert in war twenty and eight thousand and six hundred. (36) And of Asher, such as went forth to battle, expert in war, forty thousand. (37) And on the other side of Jordan, of the Reubenites, and the Gadites, and of the half tribe of Manasseh, with all manner of instruments of war for the battle, an hundred and twenty thousand. (38) All these men of war, that could keep rank, came with a perfect heart to Hebron, to make David king over all Israel: and all the rest also of Israel were of one heart to make David king. (39) And there they were with David three days, eating and drinking: for their brethren had prepared for them. (40) Moreover they that were nigh them, even unto Issachar and Zebulun and Naphtali, brought bread on asses, and on camels, and on mules, and on oxen, and meat, meal, cakes of figs, and bunches of raisins, and wine, and oil, and oxen, and sheep abundantly: for there was joy in Israel. (1) And David consulted with the captains of thousands and hundreds, and with every leader."
+
+[palavras]
+lista = [
+    "1 | kal | NÓ kol | subst. | all",
+    "3 | anshe | NÓ ish | subst. | men",
+    "4 | milchamah | NÓ milchamah | subst. | of war",
+    "5 | odre | NÓ adar_v | verbo | [who] helped | sujeito: ish; objeto: maarakhah",
+    "6 | maarakhah | NÓ maarakhah | subst. | of a battle line",
+    "7 | belevav | NÓ levav | subst. | a heart",
+    "8 | shalem | NÓ shalem | adj. | complete",
+    "9 | bau | NÓ bo | verbo | they came | sujeito: ish",
+    "10 | chevronah | NÓ chevron | subst. | to",
+    "11 | lehamlikh | NÓ malakh_v | verbo | make king | sujeito: ish",
+    "13 | david | NÓ david | subst. | David",
+    "15 | kal | NÓ kol | subst. | all",
+    "16 | yisrael | NÓ yisrael | subst. | Israel",
+    "18 | kal | NÓ kol | subst. | all",
+    "19 | sherit | NÓ sheerit | subst. | the remainder",
+    "20 | yisrael | NÓ yisrael | subst. | of Israel",
+    "21 | lev | NÓ lev | subst. | a heart",
+    "23 | lehamlikh | NÓ malakh_v | verbo | make king | sujeito: sheerit",
+    "25 | david | NÓ david | subst. | David",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asher", "menasheh", "naftali", "yarden", "yisashkhar", "zevulun"]
+
+[analise]
+formas = ["1 כָּל־", "2 אֵלֶּה", "3 אַנְשֵׁי", "4 מִלְחָמָה", "5 עֹדְרֵי", "6 מַעֲרָכָה", "7 בְּלֵבָב", "8 שָׁלֵם", "9 בָּאוּ", "10 חֶבְרוֹנָה", "11 לְהַמְלִיךְ", "12 אֶת־", "13 דָּוִיד", "14 עַל־", "15 כָּל־", "16 יִשְׂרָאֵל", "17 וְגַם", "18 כָּל־", "19 שֵׁרִית", "20 יִשְׂרָאֵל", "21 לֵב", "22 אֶחָד", "23 לְהַמְלִיךְ", "24 אֶת־", "25 דָּוִיד"]
+morfologia = ["1 kol Ncmsc", "3 ish Ncmpc", "4 milchamah Ncfsa", "5 adar_v Vqrmpc", "6 maarakhah Ncfsa", "7 levav Ncmsa", "8 shalem Aamsa", "9 bo Vqp3cp", "10 chevron Np sufixo", "11 malakh_v Vhc", "13 david Np", "15 kol Ncmsc", "16 yisrael Np", "18 kol Ncmsc", "19 sheerit Ncfsc", "20 yisrael Np", "21 lev Ncmsa", "23 malakh_v Vhc", "25 david Np"]
+
+[[ocorrencias]]
+verso = "1Cr 12.38"
+palavra = 8
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

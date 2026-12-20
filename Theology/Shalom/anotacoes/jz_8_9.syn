@@ -1,0 +1,22 @@
+SOURCE @jz_8_9
+END SOURCE
+
+ITEM @jz_8_9
+    verso: Jz 8.9
+    passage: Jdg 8:9
+    palavra: 7
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Gideão ameaça derrubar a torre quando voltar vitorioso
+    contexto: ir_voltar
+    trecho_kjv: And he spake also unto the men of Penuel, saying, When I come again in peace, I will break down this tower.
+    trecho_he: בְּשׁוּבִי בְשָׁלוֹם
+    evidencia: Em 'beshuvi veshalom' ('quando voltar em paz'), a paz é a circunstância do retorno, e não o retorno como meio da paz; a direção está trocada.
+    chain: shalom -> MEIO_DE -> shuv
+    estado: revised
+    revisao: Revisão automática: antes, shuv MEIO_DE shalom
+END ITEM

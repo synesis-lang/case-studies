@@ -1,0 +1,83 @@
+SOURCE @lv_3_6
+END SOURCE
+
+ITEM @lv_3_6
+    verso: Lv 3.6
+    passage: Lev 3:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei da oferta de ovelha ou cabra sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: And if his offering for a sacrifice of peace offering unto the LORD be of the flock; male or female, he shall offer it without blemish.
+    trecho_he: לְזֶבַח שְׁלָמִים
+    evidencia: «lezevach shelamim»: genitivo; diz o tipo de sacrifício.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A zevach
+END ITEM
+
+ITEM @lv_3_6
+    verso: Lv 3.6
+    passage: Lev 3:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei da oferta de ovelha ou cabra sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: his offering for a sacrifice of peace offering unto the LORD be of the flock
+    trecho_he: שְׁלָמִים לַיהוָה
+    evidencia: shelem (shelem) é dirigido a yhwh pela preposição le (layhvah, 'unto the LORD'), indicando o destinatário do sacrifício.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O plural shelamim é usado como designação técnica do tipo de sacrifício (zevach shelamim), traduzido na KJV como 'peace offering'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_6
+    verso: Lv 3.6
+    passage: Lev 3:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei da oferta de ovelha ou cabra sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: his offering for a sacrifice of peace offering unto the LORD be of the flock
+    trecho_he: שְׁלָמִים
+    evidencia: [implícito] his é o sufixo pronominal que se refere a nefesh (referente fora do verso), possuidor da oferta shelem (shelem) trazida ao sacrifício.
+    chain: nefesh -> EXERCE -> shelem
+    nota: O plural shelamim é usado como designação técnica do tipo de sacrifício (zevach shelamim), traduzido na KJV como 'peace offering'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_6
+    verso: Lv 3.6
+    passage: Lev 3:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei da oferta de ovelha ou cabra sem defeito
+    contexto: oferta; inteireza
+    trecho_kjv: his offering for a sacrifice of peace offering unto the LORD be of the flock
+    trecho_he: הַצֹּאן קָרְבָּנוֹ לְזֶבַח שְׁלָמִים
+    evidencia: shelem (shelem) é apresentado como oferta do rebanho: min hatson ('of the flock') indica a fonte material da oferta, ligada pela preposição min.
+    chain: shelem -> PROCEDE_DE -> tson
+    nota: O plural shelamim é usado como designação técnica do tipo de sacrifício (zevach shelamim), traduzido na KJV como 'peace offering'.
+    estado: to_confirm
+    revisao: Revisão automática: "min hatson" (= "da congregação/de rebanho") liga-se a qarbano, a oferta; só indiretamente se diz do shelem.
+END ITEM

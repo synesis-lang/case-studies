@@ -1,0 +1,82 @@
+SOURCE @ez_46_2
+END SOURCE
+
+ITEM @ez_46_2
+    verso: Ez 46.2
+    passage: Ezk 46:2
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe assiste à oferta junto à porta
+    contexto: oferta
+    trecho_kjv: the priests shall prepare his burnt offering and his peace offerings
+    trecho_he: הַכֹּהֲנִים אֶת־עוֹלָתוֹ וְאֶת־שְׁלָמָיו
+    evidencia: os sacerdotes (kohen) são o sujeito do verbo asah ('they will offer'), que tem shelem como objeto direto coordenado a olah ('his burnt offering'). O sufixo pronominal 'his' (= nasi) indica que as ofertas pertencem ao príncipe.
+    chain: kohen -> CONCEDE -> shelem
+    nota: A KJV traduz shelem como 'peace offerings', mas o hebraico é o plural de shelem (oferta pacífica), com sufixo possessivo que indica pertencimento ao príncipe.
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_2
+    verso: Ez 46.2
+    passage: Ezk 46:2
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe assiste à oferta junto à porta
+    contexto: oferta
+    trecho_kjv: the priests shall prepare his burnt offering and his peace offerings
+    trecho_he: עוֹלָתוֹ וְאֶת־שְׁלָמָיו
+    evidencia: os sacerdotes (kohen) são o sujeito do verbo asah ('they will offer'), que tem shelem como objeto direto coordenado a olah ('his burnt offering'). O sufixo pronominal 'his' (= nasi) indica que as ofertas pertencem ao príncipe.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'peace offerings', mas o hebraico é o plural de shelem (oferta pacífica), com sufixo possessivo que indica pertencimento ao príncipe.
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_2
+    verso: Ez 46.2
+    passage: Ezk 46:2
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe assiste à oferta junto à porta
+    contexto: oferta
+    trecho_kjv: the priests shall prepare his burnt offering and his peace offerings
+    trecho_he: הַנָּשִׂיא [...] שְׁלָמָיו
+    evidencia: o sufixo 'seus' de 'shelamayv' marca posse do príncipe ('A paz de X'), não destinatário
+    chain: nasi -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem DIRIGE_SE_A nasi
+END ITEM
+
+ITEM @ez_46_2
+    verso: Ez 46.2
+    passage: Ezk 46:2
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe assiste à oferta junto à porta
+    contexto: oferta
+    trecho_kjv: the priests shall prepare his burnt offering and his peace offerings
+    trecho_he: וְעָשׂוּ הַכֹּהֲנִים אֶת־עוֹלָתוֹ וְאֶת־שְׁלָמָיו
+    evidencia: 'veasu ... veet shelamayv' — os sacerdotes oferecem as ofertas de paz
+    chain: asah -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @1cr_29_19
+END SOURCE
+
+ITEM @1cr_29_19
+    verso: 1Cr 29.19
+    passage: 1Ch 29:19
+    palavra: 5
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi pede a Deus um coração inteiro para Salomão
+    contexto: coracao
+    trecho_kjv: give unto Solomon my son a perfect heart
+    trecho_he: שָׁלֵם
+    evidencia: [implícito] yhwh é o sujeito do verbo give (natan_v), que pede para Salomão (shelomoh) ter um coração (levav) completo (shalem); a oração é pedido dirigido a Deus.
+    chain: yhwh -> CONCEDE -> shalem
+    nota: O adjetivo shalem qualifica levav (coração), mas o texto não restringe a área da integridade.
+    estado: to_confirm
+    revisao: Revisão automática: O objeto de 'ten' (dar) é 'levav' (coração); 'shalem' só o qualifica, e o vínculo direto com yhwh é ao coração, não à completude.
+END ITEM
+
+ITEM @1cr_29_19
+    verso: 1Cr 29.19
+    passage: 1Ch 29:19
+    palavra: 5
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi pede a Deus um coração inteiro para Salomão
+    contexto: coracao
+    trecho_kjv: give unto Solomon my son a perfect heart
+    trecho_he: לֵבָב שָׁלֵם
+    evidencia: shalem (adjetivo) qualifica levav (coração), descrevendo-o como completo ou íntegro.
+    chain: shalem -> QUALIFICA -> levav
+    estado: proposed
+END ITEM

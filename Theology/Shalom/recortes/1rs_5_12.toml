@@ -1,0 +1,50 @@
+# Recorte 1Rs 5.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_5_12"
+versos = "1Rs 5.12"
+passage = "1Ki 5:12"
+contexto = "1Rs 5.9-15"
+verso_hebraico = "5.26"
+observacao = ""
+
+[texto]
+referencia = "1Rs 5.12"
+kjv = "And the LORD gave Solomon wisdom, as he promised him: and there was peace between Hiram and Solomon; and they two made a league together."
+he = "וַיהוָה נָתַן חָכְמָה לִשְׁלֹמֹה כַּאֲשֶׁר דִּבֶּר־לוֹ וַיְהִי שָׁלֹם בֵּין חִירָם וּבֵין שְׁלֹמֹה וַיִּכְרְתוּ בְרִית שְׁנֵיהֶם׃"
+translit = "vayhvah natan chakhmah lishlomoh kaasher diber lo vayhi shalom ben chiram uven shelomoh vayikhretu verit shenehem"
+contexto_referencia = "1Rs 5.9-15"
+contexto_kjv = "(9) My servants shall bring them down from Lebanon unto the sea: and I will convey them by sea in floats unto the place that thou shalt appoint me, and will cause them to be discharged there, and thou shalt receive them: and thou shalt accomplish my desire, in giving food for my household. (10) So Hiram gave Solomon cedar trees and fir trees according to all his desire. (11) And Solomon gave Hiram twenty thousand measures of wheat for food to his household, and twenty measures of pure oil: thus gave Solomon to Hiram year by year. (12) And the LORD gave Solomon wisdom, as he promised him: and there was peace between Hiram and Solomon; and they two made a league together. (13) And king Solomon raised a levy out of all Israel; and the levy was thirty thousand men. (14) And he sent them to Lebanon, ten thousand a month by courses: a month they were in Lebanon, and two months at home: and Adoniram was over the levy. (15) And Solomon had threescore and ten thousand that bare burdens, and fourscore thousand hewers in the mountains;"
+
+[palavras]
+lista = [
+    "1 | vayhvah | NÓ yhwh | subst. | Yahweh",
+    "2 | natan | NÓ natan_v | verbo | he gave | sujeito: yhwh; objeto: chokhmah",
+    "3 | chakhmah | NÓ chokhmah | subst. | wisdom",
+    "4 | lishlomoh | NÓ shelomoh | subst. | Solomon",
+    "6 | diber | NÓ davar_v | verbo | he had spoken | sujeito: yhwh",
+    "7 | lo | pronome 'him' = shelomoh",
+    "8 | vayhi | NÓ hayah | verbo | it was | sujeito: shalom",
+    "9 | shalom | NÓ shalom | subst. | peace",
+    "11 | chiram | NÓ chiram_n | subst. | Hiram",
+    "13 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "14 | vayikhretu | NÓ karat | verbo | they made | objeto: berit",
+    "15 | verit | NÓ berit | subst. | a covenant",
+    "16 | shenehem | pronome 'of them' = chiram_n, shelomoh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["adoniram", "levanon", "yisrael"]
+
+[analise]
+formas = ["1 וַיהוָה", "2 נָתַן", "3 חָכְמָה", "4 לִשְׁלֹמֹה", "5 כַּאֲשֶׁר", "6 דִּבֶּר־", "7 לוֹ", "8 וַיְהִי", "9 שָׁלֹם", "10 בֵּין", "11 חִירָם", "12 וּבֵין", "13 שְׁלֹמֹה", "14 וַיִּכְרְתוּ", "15 בְרִית", "16 שְׁנֵיהֶם"]
+morfologia = ["1 yhwh Np", "2 natan_v Vqp3ms", "3 chokhmah Ncfsa", "4 shelomoh Np", "6 davar_v Vpp3ms", "8 hayah Vqw3ms", "9 shalom Ncmsa", "11 chiram_n Np", "13 shelomoh Np", "14 karat Vqw3mp", "15 berit Ncfsa"]
+
+[[ocorrencias]]
+verso = "1Rs 5.12"
+palavra = 9
+forma_he = "שָׁלֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,47 @@
+# Recorte 2Sm 6.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_6_18"
+versos = "2Sm 6.18"
+passage = "2Sa 6:18"
+contexto = "2Sm 6.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 6.18"
+kjv = "And as soon as David had made an end of offering burnt offerings and peace offerings, he blessed the people in the name of the LORD of hosts."
+he = "וַיְכַל דָּוִד מֵהַעֲלוֹת הָעוֹלָה וְהַשְּׁלָמִים וַיְבָרֶךְ אֶת־הָעָם בְּשֵׁם יְהוָה צְבָאוֹת׃"
+translit = "vaykhal david mehaalot haolah vehashelamim vayvarekh et haam beshem YHWH tsevaot"
+contexto_referencia = "2Sm 6.15-21"
+contexto_kjv = "(15) So David and all the house of Israel brought up the ark of the LORD with shouting, and with the sound of the trumpet. (16) And as the ark of the LORD came into the city of David, Michal Saul's daughter looked through a window, and saw king David leaping and dancing before the LORD; and she despised him in her heart. (17) And they brought in the ark of the LORD, and set it in his place, in the midst of the tabernacle that David had pitched for it: and David offered burnt offerings and peace offerings before the LORD. (18) And as soon as David had made an end of offering burnt offerings and peace offerings, he blessed the people in the name of the LORD of hosts. (19) And he dealt among all the people, even among the whole multitude of Israel, as well to the women as men, to every one a cake of bread, and a good piece of flesh, and a flagon of wine. So all the people departed every one to his house. (20) Then David returned to bless his household. And Michal the daughter of Saul came out to meet David, and said, How glorious was the king of Israel to day, who uncovered himself to day in the eyes of the handmaids of his servants, as one of the vain fellows shamelessly uncovereth himself! (21) And David said unto Michal, It was before the LORD, which chose me before thy father, and before all his house, to appoint me ruler over the people of the LORD, over Israel: therefore will I play before the LORD."
+
+[palavras]
+lista = [
+    "1 | vaykhal | NÓ kalah_v | verbo | he finished | sujeito: david",
+    "2 | david | NÓ david | subst. | David",
+    "3 | mehaalot | NÓ alah_v | verbo | offering up | sujeito: david",
+    "4 | haolah | NÓ olah | subst. | offering",
+    "5 | vehashelamim | NÓ shelem | subst. | offerings",
+    "6 | vayvarekh | NÓ barakh | verbo | he blessed | sujeito: david; objeto: am",
+    "8 | haam | NÓ am | subst. | people",
+    "9 | beshem | NÓ shem | subst. | the name",
+    "10 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "11 | tsevaot | NÓ tsava | subst. | of hosts",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["mikhal", "shaul", "yisrael"]
+
+[analise]
+formas = ["1 וַיְכַל", "2 דָּוִד", "3 מֵהַעֲלוֹת", "4 הָעוֹלָה", "5 וְהַשְּׁלָמִים", "6 וַיְבָרֶךְ", "7 אֶת־", "8 הָעָם", "9 בְּשֵׁם", "10 יְהוָה", "11 צְבָאוֹת"]
+morfologia = ["1 kalah_v Vpw3ms", "2 david Np", "3 alah_v Vhc", "4 olah Ncfsa", "5 shelem Ncmpa", "6 barakh Vpw3ms", "8 am Ncmsa", "9 shem Ncmsc", "10 yhwh Np", "11 tsava Ncbpa"]
+
+[[ocorrencias]]
+verso = "2Sm 6.18"
+palavra = 5
+forma_he = "וְהַשְּׁלָמִים"
+translit = "vehashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "offerings"

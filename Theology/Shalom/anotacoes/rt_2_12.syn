@@ -1,0 +1,82 @@
+SOURCE @rt_2_12
+END SOURCE
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    passage: Rut 2:12
+    palavra: 1
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que Deus recompense Rute por inteiro
+    contexto: retribuicao; inteireza
+    trecho_kjv: The LORD recompense thy work
+    trecho_he: יְשַׁלֵּם יְהוָה
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalem (shalam), no imperativo de desejo; thy work (poal) é o objeto direto da retribuição.
+    chain: yhwh -> CONCEDE -> shalam
+    nota: O sujeito yhwh é o Senhor citado por Boaz; o objeto poal é o trabalho de Rut, indicado pelo sufixo 'your' (paolekh). O imperativo expressa desejo, não ordem.
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    passage: Rut 2:12
+    palavra: 1
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que Deus recompense Rute por inteiro
+    contexto: retribuicao; inteireza
+    trecho_kjv: The LORD recompense thy work
+    trecho_he: יְשַׁלֵּם יְהוָה פָּעֳלֵךְ
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalem (shalam), no imperativo de desejo; thy work (poal) é o objeto direto da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> poal
+    nota: O sujeito yhwh é o Senhor citado por Boaz; o objeto poal é o trabalho de Rut, indicado pelo sufixo 'your' (paolekh). O imperativo expressa desejo, não ordem.
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    passage: Rut 2:12
+    palavra: 1
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que Deus recompense Rute por inteiro
+    contexto: retribuicao; inteireza
+    trecho_kjv: The LORD recompense thy work
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] the LORD (yhwh) é o sujeito do verbo yeshalem (shalam), no imperativo de desejo; thy work (poal) é o objeto direto da retribuição.
+    chain: shalam -> DIRIGE_SE_A -> rut
+    nota: O sujeito yhwh é o Senhor citado por Boaz; o objeto poal é o trabalho de Rut, indicado pelo sufixo 'your' (paolekh). O imperativo expressa desejo, não ordem.
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    passage: Rut 2:12
+    palavra: 6
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: full
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que Deus recompense Rute por inteiro
+    contexto: retribuicao; inteireza
+    trecho_kjv: and a full reward be given thee of the LORD God of Israel
+    trecho_he: מַשְׂכֻּרְתֵּךְ שְׁלֵמָה
+    evidencia: a full (shelem) qualifica a recompensa (maskoret), que é o objeto desejado; a frase completa expressa o desejo de que a recompensa seja completa.
+    chain: shalem -> QUALIFICA -> maskoret
+    nota: O adjetivo shelemah qualifica maskoret (recompensa), indicando integralidade.
+    estado: proposed
+END ITEM

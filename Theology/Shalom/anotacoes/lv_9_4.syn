@@ -1,0 +1,62 @@
+SOURCE @lv_9_4
+END SOURCE
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    passage: Lev 9:4
+    palavra: 3
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo prepara ofertas porque Deus vai aparecer
+    contexto: oferta
+    trecho_kjv: Also a bullock and a ram for peace offerings, to sacrifice before the LORD
+    trecho_he: לִשְׁלָמִים לִזְבֹּחַ
+    evidencia: A preposição l (lishlamim) liga shelem ao verbo zavach (lizboach), que indica o destino do sacrifício; o sujeito implícito é ben_n (os filhos de Israel), a quem Moisés se dirige.
+    chain: shelem -> MEIO_DE -> zavach
+    nota: O plural (Ncmpa) indica múltiplas ofertas pacíficas; a KJV traduz 'offerings' sem 'peace', que vem da glosa.
+    estado: to_confirm
+    revisao: Revisão automática: "lishlamim lizboach": a oferta de paz é o que se sacrifica (objeto de zavach), e só em sentido largo pode ler-se como finalidade do sacrifício.
+END ITEM
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    passage: Lev 9:4
+    palavra: 3
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo prepara ofertas porque Deus vai aparecer
+    contexto: oferta
+    trecho_kjv: Also a bullock and a ram for peace offerings, to sacrifice before the LORD
+    trecho_he: לִשְׁלָמִים לִזְבֹּחַ לִפְנֵי יְהוָה
+    evidencia: A preposição l (l) liga shelem à expressão lifne yhwh (lifne YHWH), indicando diante de quem o sacrifício é oferecido.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    passage: Lev 9:4
+    palavra: 3
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: povo prepara ofertas porque Deus vai aparecer
+    contexto: oferta
+    trecho_kjv: Also a bullock and a ram for peace offerings, to sacrifice before the LORD; and a meat offering mingled with oil: for to day the LORD will appear unto you.
+    trecho_he: לִשְׁלָמִים לִזְבֹּחַ
+    evidencia: "lishlamim lizboach" — o verbo "sacrificar" tem as ofertas de paz como objeto.
+    chain: zavach -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

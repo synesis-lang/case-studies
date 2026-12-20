@@ -1,0 +1,83 @@
+SOURCE @1cr_21_26
+END SOURCE
+
+ITEM @1cr_21_26
+    verso: 1Cr 21.26
+    passage: 1Ch 21:26
+    palavra: 8
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi constrói um altar, e a praga cessa
+    contexto: oferta
+    trecho_kjv: David built there an altar unto the LORD, and offered burnt offerings and peace offerings
+    trecho_he: דָּוִיד מִזְבֵּחַ לַיהוָה וַיַּעַל עֹלוֹת וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo offered (vayaal) que oferece shelem (ushlamim) junto com olah (olot); a coordenação com olah mostra que shelem é um dos tipos de oferta oferecidos ao altar.
+    chain: david -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural ushlamim.
+    estado: proposed
+END ITEM
+
+ITEM @1cr_21_26
+    verso: 1Cr 21.26
+    passage: 1Ch 21:26
+    palavra: 8
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi constrói um altar, e a praga cessa
+    contexto: oferta
+    trecho_kjv: David built there an altar unto the LORD, and offered burnt offerings and peace offerings
+    trecho_he: עֹלוֹת וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo offered (vayaal) que oferece shelem (ushlamim) junto com olah (olot); a coordenação com olah mostra que shelem é um dos tipos de oferta oferecidos ao altar.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural ushlamim.
+    estado: proposed
+END ITEM
+
+ITEM @1cr_21_26
+    verso: 1Cr 21.26
+    passage: 1Ch 21:26
+    palavra: 8
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi constrói um altar, e a praga cessa
+    contexto: oferta
+    trecho_kjv: David built there an altar unto the LORD, and offered burnt offerings and peace offerings
+    trecho_he: וַיַּעַל עֹלוֹת וּשְׁלָמִים
+    evidencia: INCIDE_SOBRE exige verbo em A; 'shelem' é o objeto do verbo 'vayaal' (alah), não objeto de 'mizbeach'
+    chain: alah_v -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE mizbeach
+END ITEM
+
+ITEM @1cr_21_26
+    verso: 1Cr 21.26
+    passage: 1Ch 21:26
+    palavra: 8
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi constrói um altar, e a praga cessa
+    contexto: oferta
+    trecho_kjv: David built there an altar unto the LORD, and offered burnt offerings and peace offerings
+    trecho_he: לַיהוָה וַיַּעַל עֹלוֹת וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo offered (vayaal) que oferece shelem (ushlamim) junto com olah (olot); a coordenação com olah mostra que shelem é um dos tipos de oferta oferecidos ao altar.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural ushlamim.
+    estado: to_confirm
+    revisao: Revisão automática: 'layhvah' ('para YHWH') gramaticalmente liga-se a 'vayiven' (altar); o destinatário das 'olot ushlamim' é apenas implícito
+END ITEM

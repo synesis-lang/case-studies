@@ -1,0 +1,82 @@
+SOURCE @1sm_24_19
+END SOURCE
+
+ITEM @1sm_24_19
+    verso: 1Sm 24.19
+    passage: 1Sa 24:19
+    palavra: 10
+    forma_he: יְשַׁלֶּמְךָ
+    translit: yeshalemkha
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: aberto
+    situacao: Saul pede que Deus recompense Davi, que lhe poupou a vida
+    contexto: retribuicao
+    trecho_kjv: wherefore the LORD reward thee good for that thou hast done unto me this day
+    trecho_he: וַיהוָה יְשַׁלֶּמְךָ
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalemkha (shalam); o sufixo 'kha' (-kha) refere-se a david, o beneficiário da recompensa boa (tovah). O verbo está em forma volitiva ("may reward"), expressando desejo de que a recompensa aconteça.
+    chain: yhwh -> CONCEDE -> shalam
+    nota: O sufixo pronominal -kha em yeshalemkha refere-se a david, não a shaul, o que indica que a frase é de david falando ao Saul sobre o que Deus fará por david.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_24_19
+    verso: 1Sm 24.19
+    passage: 1Sa 24:19
+    palavra: 10
+    forma_he: יְשַׁלֶּמְךָ
+    translit: yeshalemkha
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: aberto
+    situacao: Saul pede que Deus recompense Davi, que lhe poupou a vida
+    contexto: retribuicao
+    trecho_kjv: wherefore the LORD reward thee good for that thou hast done unto me this day
+    trecho_he: יְשַׁלֶּמְךָ
+    evidencia: [implícito] the LORD (yhwh) é o sujeito do verbo yeshalemkha (shalam); o sufixo 'kha' (-kha) refere-se a david, o beneficiário da recompensa boa (tovah). O verbo está em forma volitiva ("may reward"), expressando desejo de que a recompensa aconteça.
+    chain: shalam -> DIRIGE_SE_A -> david
+    nota: O sufixo pronominal -kha em yeshalemkha refere-se a david, não a shaul, o que indica que a frase é de david falando ao Saul sobre o que Deus fará por david.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_24_19
+    verso: 1Sm 24.19
+    passage: 1Sa 24:19
+    palavra: 10
+    forma_he: יְשַׁלֶּמְךָ
+    translit: yeshalemkha
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: aberto
+    situacao: Saul pede que Deus recompense Davi, que lhe poupou a vida
+    contexto: retribuicao
+    trecho_kjv: wherefore the LORD reward thee good for that thou hast done unto me this day
+    trecho_he: יְשַׁלֶּמְךָ טוֹבָה
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalemkha (shalam); o sufixo 'kha' (-kha) refere-se a david, o beneficiário da recompensa boa (tovah). O verbo está em forma volitiva ("may reward"), expressando desejo de que a recompensa aconteça.
+    chain: shalam -> INCIDE_SOBRE -> tov_a
+    nota: O sufixo pronominal -kha em yeshalemkha refere-se a david, não a shaul, o que indica que a frase é de david falando ao Saul sobre o que Deus fará por david.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_24_19
+    verso: 1Sm 24.19
+    passage: 1Sa 24:19
+    palavra: 10
+    forma_he: יְשַׁלֶּמְךָ
+    translit: yeshalemkha
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: aberto
+    situacao: Saul pede que Deus recompense Davi, que lhe poupou a vida
+    contexto: retribuicao
+    trecho_kjv: For if a man find his enemy, will he let him go well away? wherefore the LORD reward thee good for that thou hast done unto me this day.
+    trecho_he: יְשַׁלֶּמְךָ טוֹבָה תַּחַת הַיּוֹם הַזֶּה אֲשֶׁר עָשִׂיתָה
+    evidencia: 'vayhvah yeshalemkha tovah ... asher asitah li' - a retribuição tem por causa o que David fez
+    chain: shalam -> PROCEDE_DE -> asah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

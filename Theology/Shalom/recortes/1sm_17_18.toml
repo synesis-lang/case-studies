@@ -1,0 +1,48 @@
+# Recorte 1Sm 17.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_17_18"
+versos = "1Sm 17.18"
+passage = "1Sa 17:18"
+contexto = "1Sm 17.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 17.18"
+kjv = "And carry these ten cheeses unto the captain of their thousand, and look how thy brethren fare, and take their pledge."
+he = "וְאֵת עֲשֶׂרֶת חֲרִצֵי הֶחָלָב הָאֵלֶּה תָּבִיא לְשַׂר־הָאָלֶף וְאֶת־אַחֶיךָ תִּפְקֹד לְשָׁלוֹם וְאֶת־עֲרֻבָּתָם תִּקָּח׃"
+translit = "veet aseret charitse hechalav haeleh tavi lesar haalef veet achekha tifqod leshalom veet arubatam tiqach"
+contexto_referencia = "1Sm 17.15-21"
+contexto_kjv = "(15) But David went and returned from Saul to feed his father's sheep at Beth-lehem. (16) And the Philistine drew near morning and evening, and presented himself forty days. (17) And Jesse said unto David his son, Take now for thy brethren an ephah of this parched corn, and these ten loaves, and run to the camp to thy brethren; (18) And carry these ten cheeses unto the captain of their thousand, and look how thy brethren fare, and take their pledge. (19) Now Saul, and they, and all the men of Israel, were in the valley of Elah, fighting with the Philistines. (20) And David rose up early in the morning, and left the sheep with a keeper, and took, and went, as Jesse had commanded him; and he came to the trench, as the host was going forth to the fight, and shouted for the battle. (21) For Israel and the Philistines had put the battle in array, army against army."
+
+[palavras]
+lista = [
+    "3 | charitse | NÓ charits | subst. | the portions",
+    "4 | hechalav | NÓ chalav | subst. | milk",
+    "6 | tavi | NÓ bo | verbo | you will bring | sujeito: david",
+    "7 | lesar | NÓ sar | subst. | the commander",
+    "10 | achekha | NÓ ach | subst. | brothers",
+    "10 | achekha | pronome 'your' = david",
+    "11 | tifqod | NÓ paqad | verbo | you will pay attention | sujeito: david; objeto: ach",
+    "12 | leshalom | NÓ shalom | subst. | welfare",
+    "14 | arubatam | NÓ arubah | subst. | pledge",
+    "14 | arubatam | pronome 'their' = ach",
+    "15 | tiqach | NÓ laqach | verbo | you will take | sujeito: david; objeto: arubah",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["bet_h1035", "emeq", "shaul", "yishay", "yisrael"]
+
+[analise]
+formas = ["1 וְאֵת", "2 עֲשֶׂרֶת", "3 חֲרִצֵי", "4 הֶחָלָב", "5 הָאֵלֶּה", "6 תָּבִיא", "7 לְשַׂר־", "8 הָאָלֶף", "9 וְאֶת־", "10 אַחֶיךָ", "11 תִּפְקֹד", "12 לְשָׁלוֹם", "13 וְאֶת־", "14 עֲרֻבָּתָם", "15 תִּקָּח"]
+morfologia = ["3 charits Ncmpc", "4 chalav Ncmsa", "6 bo Vhi2ms", "7 sar Ncmsc", "10 ach Ncmpc sufixo", "11 paqad Vqi2ms", "12 shalom Ncmsa", "14 arubah Ncfsc sufixo", "15 laqach Vqi2ms"]
+
+[[ocorrencias]]
+verso = "1Sm 17.18"
+palavra = 12
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "fare"
+glosa = "welfare"

@@ -1,0 +1,63 @@
+SOURCE @1sm_7_14
+END SOURCE
+
+ITEM @1sm_7_14
+    verso: 1Sm 7.14
+    passage: 1Sa 7:14
+    palavra: 19
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel e os amorreus ficam sem guerra
+    contexto: acordo
+    trecho_kjv: And there was peace between Israel and the Amorites
+    trecho_he: שָׁלוֹם בֵּין יִשְׂרָאֵל
+    evidencia: vayhi (hayah) é o verbo impessoal existencial que introduz shalom (shalom) como fato consumado; ben yisrael e uven haemori indicam os dois lados entre os quais o shalom existe.
+    chain: yisrael -> EXERCE -> shalom
+    nota: O shalom é entre Israel e os amorreus, não entre Israel e os filistinos mencionados na primeira metade do versículo.
+    estado: to_confirm
+    revisao: Revisão automática: "shalom ben yisrael" — Israel é parte da paz, mas não claramente seu possuidor; pode ser DIRIGE_SE_A.
+END ITEM
+
+ITEM @1sm_7_14
+    verso: 1Sm 7.14
+    passage: 1Sa 7:14
+    palavra: 19
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel e os amorreus ficam sem guerra
+    contexto: acordo
+    trecho_kjv: And there was peace between Israel and the Amorites
+    trecho_he: שָׁלוֹם בֵּין יִשְׂרָאֵל וּבֵין הָאֱמֹרִי
+    evidencia: vayhi (hayah) é o verbo impessoal existencial que introduz shalom (shalom) como fato consumado; ben yisrael e uven haemori indicam os dois lados entre os quais o shalom existe.
+    chain: shalom -> DIRIGE_SE_A -> emori
+    nota: O shalom é entre Israel e os amorreus, não entre Israel e os filistinos mencionados na primeira metade do versículo.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_7_14
+    verso: 1Sm 7.14
+    passage: 1Sa 7:14
+    palavra: 19
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel e os amorreus ficam sem guerra
+    contexto: acordo
+    trecho_kjv: And there was peace between Israel and the Amorites
+    trecho_he: שָׁלוֹם בֵּין יִשְׂרָאֵל
+    evidencia: "peace between Israel" — a paz é feita com Israel
+    chain: shalom -> DIRIGE_SE_A -> yisrael
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

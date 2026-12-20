@@ -1,0 +1,24 @@
+SOURCE @pv_3_2
+END SOURCE
+
+ITEM @pv_3_2
+    verso: Pv 3.2
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: A torah e as ordenanças acrescentam dias, anos e shalom ao filho
+    trecho_kjv: For length of days, and long life, and peace, shall they add to thee.
+    evidencia: peace (shalom) é o terceiro item de uma série coordenada com length (orekh) e years (shanah), todos objetos de yosifu (yasaf), o verbo que acrescenta; o sujeito é [implícito] torah e mitsvah, referidos em 1.1–2.
+    chain: torah -> CONCEDE -> shalom -> ASSOCIA_SE_A -> orekh
+    chain: shalom -> ASSOCIA_SE_A -> shanah
+    chain: shalom -> DIRIGE_SE_A -> ben_n
+    nota: O sujeito do verbo yosifu não está escrito no versículo; a KJV usa o pronome 'they', que remete às palavras do versículo anterior (torah e mitsvah).
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשָׁלוֹם יוֹסִיפוּ לָךְ
+    passage: Pro 3:2
+    contexto: Pv 2.21-3.5
+    estado: proposed
+END ITEM

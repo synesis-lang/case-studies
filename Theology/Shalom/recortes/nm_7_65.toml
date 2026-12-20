@@ -1,0 +1,49 @@
+# Recorte Nm 7.65 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_7_65"
+versos = "Nm 7.65"
+passage = "Num 7:65"
+contexto = "Nm 7.62-68"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 7.65"
+kjv = "And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Abidan the son of Gideoni."
+he = "וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲבִידָן בֶּן־גִּדְעֹנִי׃"
+translit = "ulzevach hashelamim baqar shenayim elim chamishah atudim chamishah kevasim bene shanah chamishah zeh qarban avidan ben gidoni"
+contexto_referencia = "Nm 7.62-68"
+contexto_kjv = "(62) One golden spoon of ten shekels, full of incense: (63) One young bullock, one ram, one lamb of the first year, for a burnt offering: (64) One kid of the goats for a sin offering: (65) And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Abidan the son of Gideoni. (66) On the tenth day Ahiezer the son of Ammishaddai, prince of the children of Dan, offered: (67) His offering was one silver charger, the weight whereof was an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: (68) One golden spoon of ten shekels, full of incense:"
+
+[palavras]
+lista = [
+    "1 | ulzevach | NÓ zevach | subst. | the sacrifice",
+    "2 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "3 | baqar | NÓ baqar | subst. | ox[en]",
+    "5 | elim | NÓ ayil | subst. | rams",
+    "7 | atudim | NÓ atud | subst. | goats",
+    "9 | kevasim | NÓ keves | subst. | lambs",
+    "10 | bene | NÓ ben_n | subst. | sons",
+    "11 | shanah | NÓ shanah | subst. | of a year",
+    "14 | qarban | NÓ qorban | subst. | [was] the offering",
+    "15 | avidan | NÓ avidan | subst. | of Abidan",
+    "16 | ben | NÓ ben_n | subst. | the son",
+    "17 | gidoni | NÓ gidoni | subst. | of Gideoni",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achiezer", "amishaday", "dan"]
+
+[analise]
+formas = ["1 וּלְזֶבַח", "2 הַשְּׁלָמִים", "3 בָּקָר", "4 שְׁנַיִם", "5 אֵילִם", "6 חֲמִשָּׁה", "7 עַתֻּדִים", "8 חֲמִשָּׁה", "9 כְּבָשִׂים", "10 בְּנֵי־", "11 שָׁנָה", "12 חֲמִשָּׁה", "13 זֶה", "14 קָרְבַּן", "15 אֲבִידָן", "16 בֶּן־", "17 גִּדְעֹנִי"]
+morfologia = ["1 zevach Ncmsc", "2 shelem Ncmpa", "3 baqar Ncbsa", "5 ayil Ncmpa", "7 atud Ncmpa", "9 keves Ncmpa", "10 ben_n Ncmpc", "11 shanah Ncfsa", "14 qorban Ncmsc", "15 avidan Np", "16 ben_n Ncmsc", "17 gidoni Np"]
+
+[[ocorrencias]]
+verso = "Nm 7.65"
+palavra = 2
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

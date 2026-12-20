@@ -1,0 +1,49 @@
+# Recorte Nm 7.71 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_7_71"
+versos = "Nm 7.71"
+passage = "Num 7:71"
+contexto = "Nm 7.68-74"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 7.71"
+kjv = "And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai."
+he = "וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן אֲחִיעֶזֶר בֶּן־עַמִּישַׁדָּי׃"
+translit = "ulzevach hashelamim baqar shenayim elim chamishah atudim chamishah kevasim bene shanah chamishah zeh qarban achiezer ben amishaday"
+contexto_referencia = "Nm 7.68-74"
+contexto_kjv = "(68) One golden spoon of ten shekels, full of incense: (69) One young bullock, one ram, one lamb of the first year, for a burnt offering: (70) One kid of the goats for a sin offering: (71) And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai. (72) On the eleventh day Pagiel the son of Ocran, prince of the children of Asher, offered: (73) His offering was one silver charger, the weight whereof was an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: (74) One golden spoon of ten shekels, full of incense:"
+
+[palavras]
+lista = [
+    "1 | ulzevach | NÓ zevach | subst. | the sacrifice",
+    "2 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "3 | baqar | NÓ baqar | subst. | ox[en]",
+    "5 | elim | NÓ ayil | subst. | rams",
+    "7 | atudim | NÓ atud | subst. | goats",
+    "9 | kevasim | NÓ keves | subst. | lambs",
+    "10 | bene | NÓ ben_n | subst. | sons",
+    "11 | shanah | NÓ shanah | subst. | of a year",
+    "14 | qarban | NÓ qorban | subst. | [was] the offering",
+    "15 | achiezer | NÓ achiezer | subst. | of Ahiezer",
+    "16 | ben | NÓ ben_n | subst. | the son",
+    "17 | amishaday | NÓ amishaday | subst. | of Ammishaddai",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asher", "okhran", "pagiel"]
+
+[analise]
+formas = ["1 וּלְזֶבַח", "2 הַשְּׁלָמִים", "3 בָּקָר", "4 שְׁנַיִם", "5 אֵילִם", "6 חֲמִשָּׁה", "7 עַתֻּדִים", "8 חֲמִשָּׁה", "9 כְּבָשִׂים", "10 בְּנֵי־", "11 שָׁנָה", "12 חֲמִשָּׁה", "13 זֶה", "14 קָרְבַּן", "15 אֲחִיעֶזֶר", "16 בֶּן־", "17 עַמִּישַׁדָּי"]
+morfologia = ["1 zevach Ncmsc", "2 shelem Ncmpa", "3 baqar Ncbsa", "5 ayil Ncmpa", "7 atud Ncmpa", "9 keves Ncmpa", "10 ben_n Ncmpc", "11 shanah Ncfsa", "14 qorban Ncmsc", "15 achiezer Np", "16 ben_n Ncmsc", "17 amishaday Np"]
+
+[[ocorrencias]]
+verso = "Nm 7.71"
+palavra = 2
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

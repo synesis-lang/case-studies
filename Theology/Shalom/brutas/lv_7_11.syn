@@ -1,0 +1,24 @@
+SOURCE @lv_7_11
+END SOURCE
+
+ITEM @lv_7_11
+    verso: Lv 7.11
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei do sacrifício de oferta pacional a Yahweh
+    trecho_kjv: this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD
+    evidencia: torah (torat) é o aposto que define a lei de shelem (hashelamim); zevach (zevach) é o genitivo que especifica o tipo de shelem como sacrifício; yaqriv (qarav) é o verbo que indica quem apresenta shelem; yhwh (layhvah) é o destinatário da apresentação com a preposição le.
+    chain: torah -> QUALIFICA -> shelem -> ASSOCIA_SE_A -> zevach
+    chain: ish -> EXERCE -> qarav -> INCIDE_SOBRE -> shelem
+    chain: qarav -> DIRIGE_SE_A -> yhwh
+    nota: KJV traduz shelem como 'peace offerings' e qarav como 'shall offer'; o hebraico usa qarav (apresentar), não o verbo shalam.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְזֹאת תּוֹרַת זֶבַח הַשְּׁלָמִים אֲשֶׁר יַקְרִיב לַיהוָה
+    passage: Lev 7:11
+    contexto: Lv 7.8-14
+    estado: proposed
+END ITEM

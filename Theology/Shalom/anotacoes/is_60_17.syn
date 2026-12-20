@@ -1,0 +1,83 @@
+SOURCE @is_60_17
+END SOURCE
+
+ITEM @is_60_17
+    verso: Is 60.17
+    passage: Isa 60:17
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: paz e justiça governarão a cidade restaurada
+    contexto: promessa; justica; cidade
+    trecho_kjv: I will also make thy officers peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] I (qadosh) é o sujeito implícito do verbo make (sym); thy officers (fequdatekh) é o destinatário a quem shalom é aplicado; shalom (shalom) é o objeto direto do verbo, o que Deus coloca sobre os supervisores.
+    chain: qadosh -> CONCEDE -> shalom
+    nota: O sujeito 'I' não está escrito no hebraico; a lista de palavras atribui o sujeito como qadosh, mas o contexto (Is 60.16) identifica yhwh como o que fala.
+    estado: proposed
+END ITEM
+
+ITEM @is_60_17
+    verso: Is 60.17
+    passage: Isa 60:17
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: paz e justiça governarão a cidade restaurada
+    contexto: promessa; justica; cidade
+    trecho_kjv: I will also make thy officers peace
+    trecho_he: פְקֻדָּתֵךְ שָׁלוֹם
+    evidencia: I (qadosh) é o sujeito implícito do verbo make (sym); thy officers (fequdatekh) é o destinatário a quem shalom é aplicado; shalom (shalom) é o objeto direto do verbo, o que Deus coloca sobre os supervisores.
+    chain: shalom -> DIRIGE_SE_A -> pequdah
+    nota: O sujeito 'I' não está escrito no hebraico; a lista de palavras atribui o sujeito como qadosh, mas o contexto (Is 60.16) identifica yhwh como o que fala.
+    estado: to_confirm
+    revisao: Revisão automática: "vesamti fequdatekh shalom" pode ler-se como paz dada aos teus magistrados (beneficiário), mas também como paz sendo a qualidade desses magistrados (QUALIFICA), em paralelo com "tsedaqah".
+END ITEM
+
+ITEM @is_60_17
+    verso: Is 60.17
+    passage: Isa 60:17
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: paz e justiça governarão a cidade restaurada
+    contexto: promessa; justica; cidade
+    trecho_kjv: I will also make thy officers peace
+    trecho_he: וְשַׂמְתִּי פְקֻדָּתֵךְ שָׁלוֹם
+    evidencia: "vesamti ... shalom" — o verbo 'fazer/estabelecer' tem shalom como objeto marcado.
+    chain: sym -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_60_17
+    verso: Is 60.17
+    passage: Isa 60:17
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: paz e justiça governarão a cidade restaurada
+    contexto: promessa; justica; cidade
+    trecho_kjv: I will also make thy officers peace
+    trecho_he: שָׁלוֹם וְנֹגְשַׂיִךְ צְדָקָה
+    evidencia: "fequdatekh shalom venogsayikh tsedaqah" — paralelismo entre paz e justiça.
+    chain: shalom -> ASSOCIA_SE_A -> tsedaqah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

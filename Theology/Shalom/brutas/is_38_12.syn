@@ -1,0 +1,22 @@
+SOURCE @is_38_12
+END SOURCE
+
+ITEM @is_38_12
+    verso: Is 38.12
+    palavra: 15
+    lema: shalam
+    termo_kjv: end
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Hezekiah diz que Deus acabará sua vida
+    trecho_kjv: from day even to night wilt thou make an end of me
+    evidencia: [implícito] thou é o sujeito do verbo shalam (tashlimeni), segunda pessoa, referindo-se a yah (Deus), que declara acabar com a vida de chizqiyahu; o sufixo -ni é o objeto, chizqiyahu.
+    chain: yah -> EXERCE -> shalam -> DIRIGE_SE_A -> chizqiyahu
+    nota: A KJV traduz shalam como 'make an end', sem correspondente direto com a raiz.
+    forma_he: תַּשְׁלִימֵנִי
+    translit: tashlimeni
+    trecho_he: תַּשְׁלִימֵנִי
+    passage: Isa 38:12
+    contexto: Is 38.9-15
+    estado: proposed
+END ITEM

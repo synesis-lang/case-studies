@@ -1,0 +1,54 @@
+# Recorte Nm 6.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_6_18"
+versos = "Nm 6.18"
+passage = "Num 6:18"
+contexto = "Nm 6.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 6.18"
+kjv = "And the Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation, and shall take the hair of the head of his separation, and put it in the fire which is under the sacrifice of the peace offerings."
+he = "וְגִלַּח הַנָּזִיר פֶּתַח אֹהֶל מוֹעֵד אֶת־רֹאשׁ נִזְרוֹ וְלָקַח אֶת־שְׂעַר רֹאשׁ נִזְרוֹ וְנָתַן עַל־הָאֵשׁ אֲשֶׁר־תַּחַת זֶבַח הַשְּׁלָמִים׃"
+translit = "vegilach hanazir petach ohel moed et rosh nizro velaqach et sear rosh nizro venatan al haesh asher tachat zevach hashelamim"
+contexto_referencia = "Nm 6.15-21"
+contexto_kjv = "(15) And a basket of unleavened bread, cakes of fine flour mingled with oil, and wafers of unleavened bread anointed with oil, and their meat offering, and their drink offerings. (16) And the priest shall bring them before the LORD, and shall offer his sin offering, and his burnt offering: (17) And he shall offer the ram for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread: the priest shall offer also his meat offering, and his drink offering. (18) And the Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation, and shall take the hair of the head of his separation, and put it in the fire which is under the sacrifice of the peace offerings. (19) And the priest shall take the sodden shoulder of the ram, and one unleavened cake out of the basket, and one unleavened wafer, and shall put them upon the hands of the Nazarite, after the hair of his separation is shaven: (20) And the priest shall wave them for a wave offering before the LORD: this is holy for the priest, with the wave breast and heave shoulder: and after that the Nazarite may drink wine. (21) This is the law of the Nazarite who hath vowed, and of his offering unto the LORD for his separation, beside that that his hand shall get: according to the vow which he vowed, so he must do after the law of his separation."
+
+[palavras]
+lista = [
+    "1 | vegilach | NÓ galach | verbo | he will shave | sujeito: nazir; objeto: rosh",
+    "2 | hanazir | NÓ nazir | subst. | Nazirite",
+    "3 | petach | NÓ petach | subst. | the entrance",
+    "4 | ohel | NÓ ohel | subst. | of the tent",
+    "5 | moed | NÓ moed | subst. | of meeting",
+    "7 | rosh | NÓ rosh | subst. | the head",
+    "8 | nizro | NÓ nezer | subst. | his consecration",
+    "8 | nizro | pronome 'his' = nazir",
+    "9 | velaqach | NÓ laqach | verbo | he will take | sujeito: nazir; objeto: sear",
+    "11 | sear | NÓ sear | subst. | the hair",
+    "12 | rosh | NÓ rosh | subst. | of the head",
+    "13 | nizro | NÓ nezer | subst. | his consecration",
+    "13 | nizro | pronome 'his' = nazir",
+    "14 | venatan | NÓ natan_v | verbo | he will put [it] | sujeito: nazir; objeto: sear",
+    "16 | haesh | NÓ esh | subst. | fire",
+    "19 | zevach | NÓ zevach | subst. | the sacrifice",
+    "20 | hashelamim | NÓ shelem | subst. | the peace offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְגִלַּח", "2 הַנָּזִיר", "3 פֶּתַח", "4 אֹהֶל", "5 מוֹעֵד", "6 אֶת־", "7 רֹאשׁ", "8 נִזְרוֹ", "9 וְלָקַח", "10 אֶת־", "11 שְׂעַר", "12 רֹאשׁ", "13 נִזְרוֹ", "14 וְנָתַן", "15 עַל־", "16 הָאֵשׁ", "17 אֲשֶׁר־", "18 תַּחַת", "19 זֶבַח", "20 הַשְּׁלָמִים"]
+morfologia = ["1 galach Vpq3ms", "2 nazir Ncmsa", "3 petach Ncmsc", "4 ohel Ncmsc", "5 moed Ncmsa", "7 rosh Ncmsc", "8 nezer Ncmsc sufixo", "9 laqach Vqq3ms", "11 sear Ncmsc", "12 rosh Ncmsc", "13 nezer Ncmsc sufixo", "14 natan_v Vqq3ms", "16 esh Ncbsa", "19 zevach Ncmsc", "20 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Nm 6.18"
+palavra = 20
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

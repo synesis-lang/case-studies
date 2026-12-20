@@ -1,0 +1,22 @@
+SOURCE @1cr_18_10
+END SOURCE
+
+ITEM @1cr_18_10
+    verso: 1Cr 18.10
+    palavra: 11
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Tou envia Hadoram a David para perguntar pelo bem-estar
+    trecho_kjv: He sent Hadoram his son to king David, to enquire of his welfare
+    evidencia: [implícito] hadoram é o sujeito da preposição de propósito lishal (shaal) 'para perguntar'; shalom (shalom) é o objeto da pergunta, o que se quer saber sobre david (david).
+    chain: david -> DIRIGE_SE_A -> shalom
+    nota: A KJV traduz leshalom como 'welfare' ligada ao verbo 'enquire'; a preposição lamed de propósito marca shalom como objeto da pergunta.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: לִשְׁאָל־לוֹ לְשָׁלוֹם
+    passage: 1Ch 18:10
+    contexto: 1Cr 18.7-13
+    estado: proposed
+END ITEM

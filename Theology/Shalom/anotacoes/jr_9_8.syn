@@ -1,0 +1,62 @@
+SOURCE @jr_9_8
+END SOURCE
+
+ITEM @jr_9_8
+    verso: Jr 9.8
+    passage: Jer 9:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: alguém fala amigavelmente ao vizinho e por dentro lhe arma cilada
+    contexto: convivio; engano
+    trecho_kjv: one speaketh peaceably to his neighbour with his mouth
+    trecho_he: דִבֵּר בְּפִיו שָׁלוֹם
+    evidencia: yedaber é o verbo que fala e shalom é o objeto direto da fala; befiv (peh) é a esfera por onde a fala sai; reehu é o destinatário da fala; uvqirbo (qerev) é a esfera interior que contrasta com a boca.
+    chain: davar_v -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz shalom como advérbio "peaceably"; o hebraico é o substantivo shalom como objeto do verbo davar.
+    estado: proposed
+END ITEM
+
+ITEM @jr_9_8
+    verso: Jr 9.8
+    passage: Jer 9:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: alguém fala amigavelmente ao vizinho e por dentro lhe arma cilada
+    contexto: convivio; engano
+    trecho_kjv: one speaketh peaceably to his neighbour with his mouth
+    trecho_he: שָׁלוֹם אֶת־רֵעֵהוּ
+    evidencia: yedaber é o verbo que fala e shalom é o objeto direto da fala; befiv (peh) é a esfera por onde a fala sai; reehu é o destinatário da fala; uvqirbo (qerev) é a esfera interior que contrasta com a boca.
+    chain: shalom -> DIRIGE_SE_A -> rea
+    nota: A KJV traduz shalom como advérbio "peaceably"; o hebraico é o substantivo shalom como objeto do verbo davar.
+    estado: proposed
+END ITEM
+
+ITEM @jr_9_8
+    verso: Jr 9.8
+    passage: Jer 9:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: alguém fala amigavelmente ao vizinho e por dentro lhe arma cilada
+    contexto: convivio; engano
+    trecho_kjv: Their tongue is as an arrow shot out; it speaketh deceit: one speaketh peaceably to his neighbour with his mouth, but in heart he layeth his wait.
+    trecho_he: שָׁלוֹם אֶת־רֵעֵהוּ יְדַבֵּר וּבְקִרְבּוֹ יָשִׂים אָרְבּוֹ
+    evidencia: "speaketh peaceably ... with his mouth, but in heart he layeth his wait" — a paz da boca opõe-se à armadilha no coração.
+    chain: shalom -> OPOE_SE_A -> orev
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

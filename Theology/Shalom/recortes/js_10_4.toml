@@ -1,0 +1,47 @@
+# Recorte Js 10.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_10_4"
+versos = "Js 10.4"
+passage = "Jos 10:4"
+contexto = "Js 10.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 10.4"
+kjv = "Come up unto me, and help me, that we may smite Gibeon: for it hath made peace with Joshua and with the children of Israel."
+he = "עֲלוּ־אֵלַי וְעִזְרֻנִי וְנַכֶּה אֶת־גִּבְעוֹן כִּי־הִשְׁלִימָה אֶת־יְהוֹשֻׁעַ וְאֶת־בְּנֵי יִשְׂרָאֵל׃"
+translit = "alu elay veizruni venakeh et givon ki hishlimah et yehoshua veet bene yisrael"
+contexto_referencia = "Js 10.1-7"
+contexto_kjv = "(1) Now it came to pass, when Adoni-zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them; (2) That they feared greatly, because Gibeon was a great city, as one of the royal cities, and because it was greater than Ai, and all the men thereof were mighty. (3) Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying, (4) Come up unto me, and help me, that we may smite Gibeon: for it hath made peace with Joshua and with the children of Israel. (5) Therefore the five kings of the Amorites, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish, the king of Eglon, gathered themselves together, and went up, they and all their hosts, and encamped before Gibeon, and made war against it. (6) And the men of Gibeon sent unto Joshua to the camp to Gilgal, saying, Slack not thy hand from thy servants; come up to us quickly, and save us, and help us: for all the kings of the Amorites that dwell in the mountains are gathered together against us. (7) So Joshua ascended from Gilgal, he, and all the people of war with him, and all the mighty men of valour."
+
+[palavras]
+lista = [
+    "1 | alu | NÓ alah_v | verbo | come up",
+    "2 | elay | pronome 'me' = adoni_n",
+    "3 | veizruni | NÓ azar_v | verbo | help",
+    "3 | veizruni | pronome 'me' = adoni_n",
+    "4 | venakeh | NÓ nakhah | verbo | let us attack | sujeito: adoni_n",
+    "6 | givon | NÓ givon | subst. | Gibeon",
+    "8 | hishlimah | NÓ shalam | verbo | it has made peace | sujeito: givon",
+    "10 | yehoshua | NÓ yehoshua | subst. | Joshua",
+    "12 | bene | NÓ ben_n | subst. | the people",
+    "13 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = ["adoni_n"]
+nomes_no_contexto = ["ay", "chevron", "devir_n", "eglon", "gilgal", "hoham", "lakhish", "piram", "yafia", "yarmut", "yericho", "yerushalaim"]
+
+[analise]
+formas = ["1 עֲלוּ־", "2 אֵלַי", "3 וְעִזְרֻנִי", "4 וְנַכֶּה", "5 אֶת־", "6 גִּבְעוֹן", "7 כִּי־", "8 הִשְׁלִימָה", "9 אֶת־", "10 יְהוֹשֻׁעַ", "11 וְאֶת־", "12 בְּנֵי", "13 יִשְׂרָאֵל"]
+morfologia = ["1 alah_v Vqv2mp", "3 azar_v Vqv2mp sufixo", "4 nakhah Vhi1cp", "6 givon Np", "8 shalam Vhp3fs", "10 yehoshua Np", "12 ben_n Ncmpc", "13 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Js 10.4"
+palavra = 8
+forma_he = "הִשְׁלִימָה"
+translit = "hishlimah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhp3fs"
+termo_kjv = "peace"
+glosa = "it has made peace"

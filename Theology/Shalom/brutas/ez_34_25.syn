@@ -1,0 +1,62 @@
+SOURCE @ez_34_25
+END SOURCE
+
+ITEM @ez_34_25
+    verso: Ez 34.25
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia aliança com o rebanho
+    trecho_kjv: I will make with them a covenant of peace
+    evidencia: I (yhwh) é o sujeito do verbo make (karat) que estabelece berit (covenant) qualificado por shalom (peace); lahem (them) é o pronome que se refere a tson, o destinatário da aliança.
+    chain: berit -> QUALIFICA -> shalom
+    nota: A KJV traduz shalom como parte de 'covenant of peace'; o hebraico tem berit shalom, aliança de shalom como genitivo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם
+    passage: Ezk 34:25
+    contexto: Ez 34.22-28
+    estado: proposed
+END ITEM
+
+ITEM @ez_34_25
+    verso: Ez 34.25
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia aliança com o rebanho
+    trecho_kjv: I will make with them a covenant of peace
+    evidencia: I (yhwh) é o sujeito do verbo make (karat) que estabelece berit (covenant) com shalom (peace); lahem (them) é o pronome que se refere a tson, beneficiário da aliança.
+    chain: berit -> DIRIGE_SE_A -> tson
+    nota: A KJV traduz shalom como parte de 'covenant of peace'; o hebraico tem berit shalom, aliança de shalom como genitivo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם
+    passage: Ezk 34:25
+    contexto: Ez 34.22-28
+    estado: proposed
+END ITEM
+
+ITEM @ez_34_25
+    verso: Ez 34.25
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia aliança com o rebanho
+    trecho_kjv: I will make with them a covenant of peace
+    evidencia: I (yhwh) é o sujeito do verbo make (karat) que estabelece berit (covenant) de shalom (peace); yhwh é o agente que faz a aliança existir.
+    chain: yhwh -> CONCEDE -> berit
+    nota: A KJV traduz shalom como parte de 'covenant of peace'; o hebraico tem berit shalom, aliança de shalom como genitivo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם
+    passage: Ezk 34:25
+    contexto: Ez 34.22-28
+    estado: proposed
+END ITEM

@@ -1,0 +1,62 @@
+SOURCE @1rs_4_24
+END SOURCE
+
+ITEM @1rs_4_24
+    verso: 1Rs 4.24
+    passage: 1Ki 4:24
+    palavra: 14
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão reina sem guerra com os vizinhos de todos os lados
+    contexto: acordo; seguranca
+    trecho_kjv: he had peace on all sides round about him
+    trecho_he: וְשָׁלוֹם
+    evidencia: [implícito] he é o sujeito do verbo radah (radah_v) que governa; shalom é o sujeito do verbo hayah (hayah) que indica posse; lo é o sufixo pronominal que se refere a shelomoh, aquele que tinha shalom; mikal avarayv misaviv delimita a extensão dos vizinhos com quem havia shalom.
+    chain: shelomoh -> EXERCE -> shalom
+    nota: O hebraico veshalom hayah lo usa shalom como sujeito de hayah ('e paz tinha ele'), indicando posse; a KJV traduz 'he had peace'. O alcance é aberto porque o texto não restringe a área da paz além dos vizinhos.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_4_24
+    verso: 1Rs 4.24
+    passage: 1Ki 4:24
+    palavra: 14
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão reina sem guerra com os vizinhos de todos os lados
+    contexto: acordo; seguranca
+    trecho_kjv: he had peace on all sides round about him
+    trecho_he: וְשָׁלוֹם
+    evidencia: [implícito] "veshalom hayah lo" — a paz era/lhes pertencia a ele, estava ao redor dele
+    chain: shelomoh -> RESIDE_EM -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @1rs_4_24
+    verso: 1Rs 4.24
+    passage: 1Ki 4:24
+    palavra: 14
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão reina sem guerra com os vizinhos de todos os lados
+    contexto: acordo; seguranca
+    trecho_kjv: he had peace on all sides round about him
+    trecho_he: רֹדֶה [...] וְשָׁלוֹם
+    evidencia: "ro deh ... veshalom hayah lo" — domínio e paz, dois atributos do mesmo reinado em série
+    chain: radah -> ASSOCIA_SE_A -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

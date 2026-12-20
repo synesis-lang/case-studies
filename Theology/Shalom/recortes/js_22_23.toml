@@ -1,0 +1,53 @@
+# Recorte Js 22.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_22_23"
+versos = "Js 22.23"
+passage = "Jos 22:23"
+contexto = "Js 22.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 22.23"
+kjv = "That we have built us an altar to turn from following the LORD, or if to offer thereon burnt offering or meat offering, or if to offer peace offerings thereon, let the LORD himself require it;"
+he = "לִבְנוֹת לָנוּ מִזְבֵּחַ לָשׁוּב מֵאַחֲרֵי יְהוָה וְאִם־לְהַעֲלוֹת עָלָיו עוֹלָה וּמִנְחָה וְאִם־לַעֲשׂוֹת עָלָיו זִבְחֵי שְׁלָמִים יְהוָה הוּא יְבַקֵּשׁ׃"
+translit = "livnot lanu mizbeach lashuv meachare YHWH veim lehaalot alayv olah uminchah veim laasot alayv zivche shelamim YHWH hu yevaqesh"
+contexto_referencia = "Js 22.20-26"
+contexto_kjv = "(20) Did not Achan the son of Zerah commit a trespass in the accursed thing, and wrath fell on all the congregation of Israel? and that man perished not alone in his iniquity. (21) Then the children of Reuben and the children of Gad and the half tribe of Manasseh answered, and said unto the heads of the thousands of Israel, (22) The LORD God of gods, the LORD God of gods, he knoweth, and Israel he shall know; if it be in rebellion, or if in transgression against the LORD, (save us not this day,) (23) That we have built us an altar to turn from following the LORD, or if to offer thereon burnt offering or meat offering, or if to offer peace offerings thereon, let the LORD himself require it; (24) And if we have not rather done it for fear of this thing, saying, In time to come your children might speak unto our children, saying, What have ye to do with the LORD God of Israel? (25) For the LORD hath made Jordan a border between us and you, ye children of Reuben and children of Gad; ye have no part in the LORD: so shall your children make our children cease from fearing the LORD. (26) Therefore we said, Let us now prepare to build us an altar, not for burnt offering, nor for sacrifice:"
+
+[palavras]
+lista = [
+    "1 | livnot | NÓ banah | verbo | build | sujeito: ben_n, chatsi; objeto: mizbeach",
+    "2 | lanu | pronome 'ourselves' = ben_n, chatsi",
+    "3 | mizbeach | NÓ mizbeach | subst. | an altar",
+    "4 | lashuv | NÓ shuv | verbo | turn back | sujeito: ben_n, chatsi",
+    "6 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "8 | lehaalot | NÓ alah_v | verbo | offer up | sujeito: ben_n, chatsi",
+    "9 | alayv | pronome 'it' = mizbeach",
+    "10 | olah | NÓ olah | subst. | a burnt offering",
+    "11 | uminchah | NÓ minchah | subst. | a grain offering",
+    "13 | laasot | NÓ asah | verbo | make | sujeito: ben_n, chatsi; objeto: zevach",
+    "14 | alayv | pronome 'it' = mizbeach",
+    "15 | zivche | NÓ zevach | subst. | sacrifices",
+    "16 | shelamim | NÓ shelem | subst. | of peace offerings",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | hu | pronome 'he' = yhwh",
+    "19 | yevaqesh | NÓ baqash | verbo | may he require",
+]
+referentes_fora_do_verso = ["ben_n", "chatsi"]
+nomes_no_contexto = ["akhan", "gad", "menasheh", "reuven", "yarden", "yisrael", "zerach"]
+
+[analise]
+formas = ["1 לִבְנוֹת", "2 לָנוּ", "3 מִזְבֵּחַ", "4 לָשׁוּב", "5 מֵאַחֲרֵי", "6 יְהוָה", "7 וְאִם־", "8 לְהַעֲלוֹת", "9 עָלָיו", "10 עוֹלָה", "11 וּמִנְחָה", "12 וְאִם־", "13 לַעֲשׂוֹת", "14 עָלָיו", "15 זִבְחֵי", "16 שְׁלָמִים", "17 יְהוָה", "18 הוּא", "19 יְבַקֵּשׁ"]
+morfologia = ["1 banah Vqc", "3 mizbeach Ncmsa", "4 shuv Vqc", "6 yhwh Np", "8 alah_v Vhc", "10 olah Ncfsa", "11 minchah Ncfsa", "13 asah Vqc", "15 zevach Ncmpc", "16 shelem Ncmpa", "17 yhwh Np", "19 baqash Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Js 22.23"
+palavra = 16
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "peace"
+glosa = "of peace offerings"

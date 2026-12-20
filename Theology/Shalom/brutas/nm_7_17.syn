@@ -1,0 +1,81 @@
+SOURCE @nm_7_17
+END SOURCE
+
+ITEM @nm_7_17
+    verso: Nm 7.17
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais no tributo de Nahshon, príncipe de Judá
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab.
+    evidencia: A preposição 'l' (le) liga shelem (shelem) a zevach (zevach), indicando a categoria do sacrifício; a frase declara a oferta com o verbo implícito 'did offer'.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O verbo implícito 'did offer' não tem correspondente hebraico no versículo; a oferta é atribuída a Nahshon pelo contexto (v. 5).
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:17
+    contexto: Nm 7.14-20
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_17
+    verso: Nm 7.17
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais no tributo de Nahshon, príncipe de Judá
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab.
+    evidencia: shelem (shelem) é seguido pelo enumerado de animais (baqar, ayil, atud, keves) que descrevem o conteúdo da oferta; os animais são o objeto que compõe shelem.
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    nota: Os quatro tipos de animal (baqar, ayil, atud, keves) compõem a oferta; registrei apenas baqar como nó, pois os demais não são palavras do recorte.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר
+    passage: Num 7:17
+    contexto: Nm 7.14-20
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_17
+    verso: Nm 7.17
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais no tributo de Nahshon, príncipe de Judá
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab.
+    evidencia: qarban (qorban) é o substantivo que resume a oferta de shelem (shelem); 'this was the offering' identifica qarban como sinônimo de shelem no versículo.
+    chain: shelem -> ASSOCIA_SE_A -> qorban
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים...זֶה קָרְבַּן
+    passage: Num 7:17
+    contexto: Nm 7.14-20
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_17
+    verso: Nm 7.17
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de animais no tributo de Nahshon, príncipe de Judá
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab.
+    evidencia: [implícito] nachshon é o sujeito da oferta de shelem (shelem); o texto atribui a oferta ('this was the offering of Nahshon') ao tributo dele.
+    chain: nachshon -> CONCEDE -> shelem
+    nota: O verbo de ofertar é implícito no hebraico; nachshon é o agente da oferta pelo contexto do capítulo.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים...זֶה קָרְבַּן נַחְשׁוֹן
+    passage: Num 7:17
+    contexto: Nm 7.14-20
+    estado: proposed
+END ITEM

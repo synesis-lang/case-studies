@@ -1,0 +1,62 @@
+SOURCE @is_48_18
+END SOURCE
+
+ITEM @is_48_18
+    verso: Is 48.18
+    passage: Isa 48:18
+    palavra: 6
+    forma_he: שְׁלוֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: paz de Israel seria como um rio, se tivesse obedecido
+    contexto: justica; falta
+    trecho_kjv: O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea:
+    trecho_he: שְׁלוֹמֶךָ
+    evidencia: [implícito] o desejo é do que fala ('O that thou hadst hearkened'), não de yisrael; o que a gramática liga a 'shalomekha' é o possessivo 'your' = yisrael, ou seja, possuidor, não desejante.
+    chain: yisrael -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, yisrael DESEJA shalom
+END ITEM
+
+ITEM @is_48_18
+    verso: Is 48.18
+    passage: Isa 48:18
+    palavra: 6
+    forma_he: שְׁלוֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: paz de Israel seria como um rio, se tivesse obedecido
+    contexto: justica; falta
+    trecho_kjv: O that thou hadst hearkened to my commandments! then had thy peace been as a river
+    trecho_he: לְמִצְוֺתָי וַיְהִי כַנָּהָר שְׁלוֹמֶךָ
+    evidencia: O que follows with the past tense expresses a wish (desiderative): [implícito] yisrael would have peace (shalom) if he had hearkened. The conditional clause with hearkened (qashav) to commandments (mitsvah) is the condition; peace (shalom) is the wished result.
+    chain: shalom -> PROCEDE_DE -> mitsvah
+    nota: A oração é contrafactual: o resultado não se realizou porque Israel não atendeu aos mandamentos.
+    estado: proposed
+END ITEM
+
+ITEM @is_48_18
+    verso: Is 48.18
+    passage: Isa 48:18
+    palavra: 6
+    forma_he: שְׁלוֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: paz de Israel seria como um rio, se tivesse obedecido
+    contexto: justica; falta
+    trecho_kjv: O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea:
+    trecho_he: שְׁלוֹמֶךָ וְצִדְקָתְךָ
+    evidencia: 'thy peace ... and thy righteousness' — 'vetsidqatkha' coordenado a 'shelomekha' no paralelismo.
+    chain: shalom -> ASSOCIA_SE_A -> tsedaqah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

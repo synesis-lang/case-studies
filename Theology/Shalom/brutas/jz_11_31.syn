@@ -1,0 +1,22 @@
+SOURCE @jz_11_31
+END SOURCE
+
+ITEM @jz_11_31
+    verso: Jz 11.31
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jiftah promete o que sair de sua casa ao voltar
+    trecho_kjv: when I return in peace from the children of Ammon
+    evidencia: [implícito] I é o pronome que se refere a Jiftah (yiftach), aquele que retorna; shuv (beshuvi) é o verbo de voltar, e shalom (veshalom) qualifica esse retorno como a circunstância em que ele voltará dos filhos de Amom.
+    chain: yiftach -> EXERCE -> shuv -> MEIO_DE -> shalom
+    nota: A KJV traduz "in peace" como advérbio (adverbially), mas o hebraico é a forma preposicional do substantivo shalom.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: בְּשׁוּבִי בְשָׁלוֹם
+    passage: Jdg 11:31
+    contexto: Jz 11.28-34
+    estado: proposed
+END ITEM

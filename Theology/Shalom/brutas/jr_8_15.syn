@@ -1,0 +1,22 @@
+SOURCE @jr_8_15
+END SOURCE
+
+ITEM @jr_8_15
+    verso: Jr 8.15
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Povo espera paz mas nada bom chega
+    trecho_kjv: We looked for peace, but no good came
+    evidencia: the subject (bat) é o sujeito do verbo qavah (esperar ansiosamente) regido pela preposição le, que liga shalom (paz) como objeto da espera do povo.
+    chain: bat -> DESEJA -> shalom
+    nota: O povo espera paz mas nada bom chega; a expectativa é frustrada.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: קַוֵּה לְשָׁלוֹם וְאֵין טוֹב
+    passage: Jer 8:15
+    contexto: Jr 8.12-18
+    estado: proposed
+END ITEM

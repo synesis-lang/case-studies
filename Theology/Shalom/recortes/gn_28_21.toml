@@ -1,0 +1,46 @@
+# Recorte Gn 28.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_28_21"
+versos = "Gn 28.21"
+passage = "Gen 28:21"
+contexto = "Gn 28.18-29.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 28.21"
+kjv = "So that I come again to my father's house in peace; then shall the LORD be my God:"
+he = "וְשַׁבְתִּי בְשָׁלוֹם אֶל־בֵּית אָבִי וְהָיָה יְהוָה לִי לֵאלֹהִים׃"
+translit = "veshavti veshalom el bet avi vehayah YHWH li lelohim"
+contexto_referencia = "Gn 28.18-29.2"
+contexto_kjv = "(18) And Jacob rose up early in the morning, and took the stone that he had put for his pillows, and set it up for a pillar, and poured oil upon the top of it. (19) And he called the name of that place Beth-el: but the name of that city was called Luz at the first. (20) And Jacob vowed a vow, saying, If God will be with me, and will keep me in this way that I go, and will give me bread to eat, and raiment to put on, (21) So that I come again to my father's house in peace; then shall the LORD be my God: (22) And this stone, which I have set for a pillar, shall be God's house: and of all that thou shalt give me I will surely give the tenth unto thee. (1) Then Jacob went on his journey, and came into the land of the people of the east. (2) And he looked, and behold a well in the field, and, lo, there were three flocks of sheep lying by it; for out of that well they watered the flocks: and a great stone was upon the well's mouth."
+
+[palavras]
+lista = [
+    "1 | veshavti | NÓ shuv | verbo | I will return | sujeito: yaaqov",
+    "2 | veshalom | NÓ shalom | subst. | peace",
+    "4 | bet | NÓ bayit | subst. | the house",
+    "5 | avi | NÓ av | subst. | my father",
+    "5 | avi | pronome 'my' = yaaqov",
+    "6 | vehayah | NÓ hayah | verbo | he will become | sujeito: yhwh",
+    "7 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "8 | li | pronome 'me' = yaaqov",
+    "9 | lelohim | NÓ elohim | subst. | God",
+]
+referentes_fora_do_verso = ["yaaqov"]
+nomes_no_contexto = ["bet", "luz"]
+
+[analise]
+formas = ["1 וְשַׁבְתִּי", "2 בְשָׁלוֹם", "3 אֶל־", "4 בֵּית", "5 אָבִי", "6 וְהָיָה", "7 יְהוָה", "8 לִי", "9 לֵאלֹהִים"]
+morfologia = ["1 shuv Vqq1cs", "2 shalom Ncmsa", "4 bayit Ncmsc", "5 av Ncmsc sufixo", "6 hayah Vqq3ms", "7 yhwh Np", "9 elohim Ncmpa"]
+
+[[ocorrencias]]
+verso = "Gn 28.21"
+palavra = 2
+forma_he = "בְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

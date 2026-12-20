@@ -1,0 +1,102 @@
+SOURCE @jr_16_18
+END SOURCE
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    passage: Jer 16:18
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará em dobro a culpa do povo
+    contexto: retribuicao
+    trecho_kjv: And first I will recompense their iniquity and their sin double
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] yhwh é o sujeito do verbo shalam ('recompensarei'), logo a relação é EXERCE, não concessão de algo.
+    chain: yhwh -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, yhwh CONCEDE shalam
+END ITEM
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    passage: Jer 16:18
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará em dobro a culpa do povo
+    contexto: retribuicao
+    trecho_kjv: And first I will recompense their iniquity and their sin double
+    trecho_he: וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה עֲוֺנָם
+    evidencia: yhwh é o sujeito oculto da primeira pessoa do verbo shillem (veshilamti), que declara retribuir avon (iniquity) e chatat (sin) em mishneh (double); mishneh é o objeto direto da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> avon
+    nota: shillem no Pielim com sentido de retribuir ou pagar, não de restaurar relações; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    passage: Jer 16:18
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará em dobro a culpa do povo
+    contexto: retribuicao
+    trecho_kjv: And first I will recompense their iniquity and their sin double
+    trecho_he: וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה עֲוֺנָם וְחַטָּאתָם
+    evidencia: yhwh é o sujeito oculto da primeira pessoa do verbo shillem (veshilamti), que declara retribuir avon (iniquity) e chatat (sin) em mishneh (double); mishneh é o objeto direto da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> chatat
+    nota: shillem no Pielim com sentido de retribuir ou pagar, não de restaurar relações; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    passage: Jer 16:18
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará em dobro a culpa do povo
+    contexto: retribuicao
+    trecho_kjv: And first I will recompense their iniquity and their sin double
+    trecho_he: וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה
+    evidencia: yhwh é o sujeito oculto da primeira pessoa do verbo shillem (veshilamti), que declara retribuir avon (iniquity) e chatat (sin) em mishneh (double); mishneh é o objeto direto da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> mishneh
+    nota: shillem no Pielim com sentido de retribuir ou pagar, não de restaurar relações; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    passage: Jer 16:18
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará em dobro a culpa do povo
+    contexto: retribuicao
+    trecho_kjv: And first I will recompense their iniquity and their sin double; because they have defiled my land
+    trecho_he: וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה עֲוֺנָם וְחַטָּאתָם עַל חַלְּלָם
+    evidencia: yhwh é o sujeito do verbo shillem (veshilamti); a preposição al liga a retribuição ao ato de chalal (defiled) sobre erets (land), indicando a causa da retribuição.
+    chain: shalam -> PROCEDE_DE -> chalal
+    nota: A preposição 'al' em hebraico marca a causa: a retribuição ocorre sobre ou por causa da profanação da terra.
+    estado: proposed
+END ITEM

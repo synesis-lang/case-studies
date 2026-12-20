@@ -1,0 +1,23 @@
+SOURCE @jo_34_11
+END SOURCE
+
+ITEM @jo_34_11
+    verso: Jó 34.11
+    palavra: 4
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus recompensa cada um segundo a sua obra
+    trecho_kjv: For the work of a man shall he render unto him
+    evidencia: he (shaday) é o sujeito do verbo yeshalem (shalam), que repara; poal (work) é o objeto direto da reparação; lo é o sufixo pronominal que se refere a adam, o destinatário da reparação.
+    chain: shaday -> CONCEDE -> shalam -> INCIDE_SOBRE -> poal
+    chain: shalam -> DIRIGE_SE_A -> adam
+    nota: O verbo yeshalem é pi'el (intensivo), traduzido 'render' na KJV.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: פֹעַל אָדָם יְשַׁלֶּם־לוֹ
+    passage: Job 34:11
+    contexto: Jó 34.8-14
+    estado: proposed
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @1cr_22_9
+END SOURCE
+
+ITEM @1cr_22_9
+    verso: 1Cr 22.9
+    palavra: 18
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete dar paz e quietude a Israel
+    trecho_kjv: I will give peace and quietness unto Israel in his days
+    evidencia: [implícito] I é o sujeito do verbo give (natan_v), yhwh; shalom é objeto direto de give (natan_v), coordenado com sheqet (quietness); al (unto) liga shalom a yisrael, destinatário; beyamayv (in his days) delimita o período.
+    chain: yhwh -> CONCEDE -> shalom -> ASSOCIA_SE_A -> sheqet
+    chain: shalom -> DIRIGE_SE_A -> yisrael
+    nota: O verbo natan_v (dar) não é nó do recorte; yhwh é o agente da concessão.
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשָׁלוֹם וָשֶׁקֶט אֶתֵּן עַל־יִשְׂרָאֵל
+    passage: 1Ch 22:9
+    contexto: 1Cr 22.6-12
+    estado: proposed
+END ITEM

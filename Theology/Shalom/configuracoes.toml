@@ -1,0 +1,111 @@
+# Estudos dirigidos: padrões de relações que o pesquisador quer examinar juntos.
+# Uma configuração é uma hipótese de leitura, não um resultado. Campos como no synesis_nt:
+#   rel, de, para ("familia" = qualquer palavra da raiz), polaridade, nucleo.
+
+[[configuracao]]
+id = "justica"
+nome = "Justiça e paz"
+pergunta = "Onde o texto liga a paz à justiça, à verdade e à retidão? Ela nasce da justiça, acompanha a justiça ou falta por causa da injustiça?"
+pista = "Compare Is 32.17, onde a paz é fruto da justiça, com Sl 85.10, onde as duas se encontram."
+status = "proposta na revisão assistida (Claude, 2026-12-20); a confirmar pelo pesquisador"
+  [[configuracao.elemento]]
+  rotulo = "ao lado da justiça e da verdade"
+  nucleo = true
+  rel = "ASSOCIA_SE_A"
+  de = "familia"
+  para = ["tsedaqah", "tsedeq", "emet", "mishpat", "chesed", "mishor", "yosher", "yashar_a", "emunah"]
+  [[configuracao.elemento]]
+  rotulo = "vem da justiça"
+  nucleo = true
+  rel = "PROCEDE_DE"
+  de = "familia"
+  para = ["tsedaqah", "tsedeq", "mishpat", "maaseh"]
+  [[configuracao.elemento]]
+  rotulo = "a justiça a qualifica ou a produz"
+  nucleo = true
+  rel = "RESULTA_EM"
+  de = ["tsedaqah", "tsedeq", "mishpat", "maaseh"]
+  para = "familia"
+
+[[configuracao]]
+id = "dom"
+nome = "Deus dá e Deus retira"
+pergunta = "Quando a paz é dada, quem a dá? E quando é retirada?"
+pista = "Compare a bênção de Nm 6.26 com Jr 16.5, onde Deus retira a sua paz."
+status = "proposta na revisão assistida (Claude, 2026-12-20); a confirmar pelo pesquisador"
+  [[configuracao.elemento]]
+  rotulo = "Deus dá"
+  nucleo = true
+  rel = "CONCEDE"
+  de = ["yhwh", "elohim", "adonay", "el", "shaday"]
+  para = "familia"
+  [[configuracao.elemento]]
+  rotulo = "Deus retira"
+  nucleo = true
+  rel = "REMOVE"
+  de = ["yhwh", "elohim", "adonay", "el", "shaday"]
+  para = "familia"
+  [[configuracao.elemento]]
+  rotulo = "a quem"
+  rel = "DIRIGE_SE_A"
+  de = "familia"
+
+[[configuracao]]
+id = "guerra"
+nome = "Paz e guerra"
+pergunta = "Quando a palavra aparece ao lado da guerra, ela é só o contrário dela?"
+pista = "Em 2Sm 11.7 Davi pergunta pelo shalom da guerra. Compare com Ec 3.8."
+status = "proposta na revisão assistida (Claude, 2026-12-20); a confirmar pelo pesquisador"
+  [[configuracao.elemento]]
+  rotulo = "oposta à guerra ou ao mal"
+  nucleo = true
+  rel = "OPOE_SE_A"
+  de = "familia"
+  para = ["milchamah", "raah_n", "ra", "cherev", "qerav"]
+  [[configuracao.elemento]]
+  rotulo = "a guerra a tem"
+  nucleo = true
+  rel = "EXERCE"
+  de = ["milchamah"]
+  para = "familia"
+
+[[configuracao]]
+id = "ida"
+nome = "Ir e voltar em paz"
+pergunta = "Que verbos de movimento a palavra acompanha, e quem parte?"
+pista = "Veja quem despede e quem volta: o general curado, o espião, o rei que não voltará."
+status = "proposta na revisão assistida (Claude, 2026-12-20); a confirmar pelo pesquisador"
+  [[configuracao.elemento]]
+  rotulo = "modo de ir, voltar, sair ou chegar"
+  nucleo = true
+  rel = "MEIO_DE"
+  de = "familia"
+  para = ["halakh_v", "shuv", "bo", "yatsa", "shalach", "alah_v", "yarad", "avar"]
+  [[configuracao.elemento]]
+  rotulo = "quem deseja"
+  rel = "DESEJA"
+  para = "familia"
+  [[configuracao.elemento]]
+  rotulo = "a quem"
+  rel = "DIRIGE_SE_A"
+  de = "familia"
+
+[[configuracao]]
+id = "repor"
+nome = "O que se paga e se cumpre"
+pergunta = "O verbo da raiz incide sobre quê? Dívidas, votos, animais, obras?"
+pista = "Compare Êx 22, onde se repõe um animal, com os Salmos, onde se cumpre um voto."
+status = "proposta na revisão assistida (Claude, 2026-12-20); a confirmar pelo pesquisador"
+  [[configuracao.elemento]]
+  rotulo = "o que se paga, cumpre ou completa"
+  nucleo = true
+  rel = "INCIDE_SOBRE"
+  de = ["shalam", "shelem_ar"]
+  [[configuracao.elemento]]
+  rotulo = "quem paga"
+  rel = "EXERCE"
+  para = "familia"
+  [[configuracao.elemento]]
+  rotulo = "a quem"
+  rel = "DIRIGE_SE_A"
+  de = "familia"

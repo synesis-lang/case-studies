@@ -1,0 +1,22 @@
+SOURCE @2cr_34_28
+END SOURCE
+
+ITEM @2cr_34_28
+    verso: 2Cr 34.28
+    palavra: 8
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia ao rei que morrerá em segurança
+    trecho_kjv: thou shalt be gathered to thy grave in peace
+    evidencia: [implícito] o sujeito de veneesafta (asaf_v) é melekh, indicado pelo sufixo verbal; beshalom (shalom) é a circunstância da Gathering, ligada ao verbo por preposição b-.
+    chain: melekh -> EXERCE -> asaf_v -> MEIO_DE -> shalom
+    nota: A preposição b- marca shalom como circunstância do verbo asaf_v, sem delimitar a área da vida.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וְנֶאֱסַפְתָּ אֶל־קִבְרֹתֶיךָ בְּשָׁלוֹם
+    passage: 2Ch 34:28
+    contexto: 2Cr 34.25-31
+    estado: proposed
+END ITEM

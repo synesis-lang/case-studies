@@ -1,0 +1,22 @@
+SOURCE @2rs_9_31
+END SOURCE
+
+ITEM @2rs_9_31
+    verso: 2Rs 9.31
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Isabel pergunta se Zimri teve paz ao ver Jeú entrar
+    trecho_kjv: Had Zimri peace, who slew his master?
+    evidencia: [implícito] she é o sujeito oculto da pergunta, referindo-se a Isabel (izevel), que pergunta por shalom (hashalom) de Zimri (zimri); a partícula interrogativa ha marca a pergunta aberta, cuja resposta pressupõe que Zimri não teve paz.
+    chain: izevel -> DESEJA -> shalom -> DIRIGE_SE_A -> zimri
+    nota: A pergunta é retórica e sarcástica: pressupõe que Zimri não teve paz, pois foi morto.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם זִמְרִי
+    passage: 2Ki 9:31
+    contexto: 2Rs 9.28-34
+    estado: proposed
+END ITEM

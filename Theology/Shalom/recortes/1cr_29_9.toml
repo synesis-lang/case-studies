@@ -1,0 +1,50 @@
+# Recorte 1Cr 29.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_29_9"
+versos = "1Cr 29.9"
+passage = "1Ch 29:9"
+contexto = "1Cr 29.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 29.9"
+kjv = "Then the people rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD: and David the king also rejoiced with great joy."
+he = "וַיִּשְׂמְחוּ הָעָם עַל־הִתְנַדְּבָם כִּי בְּלֵב שָׁלֵם הִתְנַדְּבוּ לַיהוָה וְגַם דָּוִיד הַמֶּלֶךְ שָׂמַח שִׂמְחָה גְדוֹלָה׃"
+translit = "vayismechu haam al hitnadvam ki belev shalem hitnadvu layhvah vegam david hamelekh samach simchah gedolah"
+contexto_referencia = "1Cr 29.6-12"
+contexto_kjv = "(6) Then the chief of the fathers and princes of the tribes of Israel, and the captains of thousands and of hundreds, with the rulers of the king's work, offered willingly, (7) And gave for the service of the house of God of gold five thousand talents and ten thousand drams, and of silver ten thousand talents, and of brass eighteen thousand talents, and one hundred thousand talents of iron. (8) And they with whom precious stones were found gave them to the treasure of the house of the LORD, by the hand of Jehiel the Gershonite. (9) Then the people rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD: and David the king also rejoiced with great joy. (10) Wherefore David blessed the LORD before all the congregation: and David said, Blessed be thou, LORD God of Israel our father, for ever and ever. (11) Thine, O LORD, is the greatness, and the power, and the glory, and the victory, and the majesty: for all that is in the heaven and in the earth is thine; thine is the kingdom, O LORD, and thou art exalted as head above all. (12) Both riches and honour come of thee, and thou reignest over all; and in thine hand is power and might; and in thine hand it is to make great, and to give strength unto all."
+
+[palavras]
+lista = [
+    "1 | vayismechu | NÓ samach | verbo | they rejoiced | sujeito: am",
+    "2 | haam | NÓ am | subst. | people",
+    "4 | hitnadvam | NÓ nadav_v | verbo | they",
+    "4 | hitnadvam | pronome 'had made a contribution' = am",
+    "6 | belev | NÓ lev | subst. | a heart",
+    "7 | shalem | NÓ shalem | adj. | complete",
+    "8 | hitnadvu | NÓ nadav_v | verbo | they had made a contribution | sujeito: am",
+    "9 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "11 | david | NÓ david | subst. | David",
+    "12 | hamelekh | NÓ melekh | subst. | king",
+    "13 | samach | NÓ samach | verbo | he rejoiced | sujeito: david",
+    "14 | simchah | NÓ simchah | subst. | joy",
+    "15 | gedolah | NÓ gadol | adj. | great",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yechiel", "yisrael"]
+
+[analise]
+formas = ["1 וַיִּשְׂמְחוּ", "2 הָעָם", "3 עַל־", "4 הִתְנַדְּבָם", "5 כִּי", "6 בְּלֵב", "7 שָׁלֵם", "8 הִתְנַדְּבוּ", "9 לַיהוָה", "10 וְגַם", "11 דָּוִיד", "12 הַמֶּלֶךְ", "13 שָׂמַח", "14 שִׂמְחָה", "15 גְדוֹלָה"]
+morfologia = ["1 samach Vqw3mp", "2 am Ncmsa", "4 nadav_v Vtc sufixo", "6 lev Ncmsa", "7 shalem Aamsa", "8 nadav_v Vtp3cp", "9 yhwh Np", "11 david Np", "12 melekh Ncmsa", "13 samach Vqp3ms", "14 simchah Ncfsa", "15 gadol Aafsa"]
+
+[[ocorrencias]]
+verso = "1Cr 29.9"
+palavra = 7
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

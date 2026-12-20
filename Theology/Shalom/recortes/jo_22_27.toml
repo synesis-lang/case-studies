@@ -1,0 +1,44 @@
+# Recorte Jó 22.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_22_27"
+versos = "Jó 22.27"
+passage = "Job 22:27"
+contexto = "Jó 22.24-30"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 22.27"
+kjv = "Thou shalt make thy prayer unto him, and he shall hear thee, and thou shalt pay thy vows."
+he = "תַּעְתִּיר אֵלָיו וְיִשְׁמָעֶךָּ וּנְדָרֶיךָ תְשַׁלֵּם׃"
+translit = "tatir elayv veyishmaeka undarekha teshalem"
+contexto_referencia = "Jó 22.24-30"
+contexto_kjv = "(24) Then shalt thou lay up gold as dust, and the gold of Ophir as the stones of the brooks. (25) Yea, the Almighty shall be thy defence, and thou shalt have plenty of silver. (26) For then shalt thou have thy delight in the Almighty, and shalt lift up thy face unto God. (27) Thou shalt make thy prayer unto him, and he shall hear thee, and thou shalt pay thy vows. (28) Thou shalt also decree a thing, and it shall be established unto thee: and the light shall shine upon thy ways. (29) When men are cast down, then thou shalt say, There is lifting up; and he shall save the humble person. (30) He shall deliver the island of the innocent: and it is delivered by the pureness of thine hands."
+
+[palavras]
+lista = [
+    "1 | tatir | NÓ atar_v | verbo | you will pray | sujeito: iyov",
+    "2 | elayv | pronome 'him' = eloha",
+    "3 | veyishmaeka | NÓ shama | verbo | he | sujeito: eloha",
+    "3 | veyishmaeka | pronome 'will hear you' = iyov",
+    "4 | undarekha | NÓ neder | subst. | vows",
+    "4 | undarekha | pronome 'your' = iyov",
+    "5 | teshalem | NÓ shalam | verbo | you will pay | sujeito: iyov; objeto: neder",
+]
+referentes_fora_do_verso = ["eloha", "iyov"]
+nomes_no_contexto = ["ofir", "shaday"]
+
+[analise]
+formas = ["1 תַּעְתִּיר", "2 אֵלָיו", "3 וְיִשְׁמָעֶךָּ", "4 וּנְדָרֶיךָ", "5 תְשַׁלֵּם"]
+morfologia = ["1 atar_v Vhi2ms", "3 shama Vqi3ms sufixo", "4 neder Ncmpc sufixo", "5 shalam Vpi2ms"]
+
+[[ocorrencias]]
+verso = "Jó 22.27"
+palavra = 5
+forma_he = "תְשַׁלֵּם"
+translit = "teshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi2ms"
+termo_kjv = "pay"
+glosa = "you will pay"

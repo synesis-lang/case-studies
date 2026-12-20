@@ -1,0 +1,57 @@
+# Recorte Zc 8.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_8_12"
+versos = "Zc 8.12"
+passage = "Zec 8:12"
+contexto = "Zc 8.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 8.12"
+kjv = "For the seed shall be prosperous; the vine shall give her fruit, and the ground shall give her increase, and the heavens shall give their dew; and I will cause the remnant of this people to possess all these things."
+he = "כִּי־זֶרַע הַשָּׁלוֹם הַגֶּפֶן תִּתֵּן פִּרְיָהּ וְהָאָרֶץ תִּתֵּן אֶת־יְבוּלָהּ וְהַשָּׁמַיִם יִתְּנוּ טַלָּם וְהִנְחַלְתִּי אֶת־שְׁאֵרִית הָעָם הַזֶּה אֶת־כָּל־אֵלֶּה׃"
+translit = "ki zera hashalom hagefen titen piryah vehaarets titen et yevulah vehashamayim yitnu talam vehinchalti et sheerit haam hazeh et kal eleh"
+contexto_referencia = "Zc 8.9-15"
+contexto_kjv = "(9) Thus saith the LORD of hosts; Let your hands be strong, ye that hear in these days these words by the mouth of the prophets, which were in the day that the foundation of the house of the LORD of hosts was laid, that the temple might be built. (10) For before these days there was no hire for man, nor any hire for beast; neither was there any peace to him that went out or came in because of the affliction: for I set all men every one against his neighbour. (11) But now I will not be unto the residue of this people as in the former days, saith the LORD of hosts. (12) For the seed shall be prosperous; the vine shall give her fruit, and the ground shall give her increase, and the heavens shall give their dew; and I will cause the remnant of this people to possess all these things. (13) And it shall come to pass, that as ye were a curse among the heathen, O house of Judah, and house of Israel; so will I save you, and ye shall be a blessing: fear not, but let your hands be strong. (14) For thus saith the LORD of hosts; As I thought to punish you, when your fathers provoked me to wrath, saith the LORD of hosts, and I repented not: (15) So again have I thought in these days to do well unto Jerusalem and to the house of Judah: fear ye not."
+
+[palavras]
+lista = [
+    "2 | zera | NÓ zera | subst. | the seed",
+    "3 | hashalom | NÓ shalom | subst. | peace",
+    "4 | hagefen | NÓ gefen | subst. | vine",
+    "5 | titen | NÓ natan_v | verbo | it will give | sujeito: gefen; objeto: peri",
+    "6 | piryah | NÓ peri | subst. | fruit",
+    "6 | piryah | pronome 'its' = gefen",
+    "7 | vehaarets | NÓ erets | subst. | land",
+    "8 | titen | NÓ natan_v | verbo | it will give | sujeito: erets; objeto: yevul",
+    "10 | yevulah | NÓ yevul | subst. | produce",
+    "10 | yevulah | pronome 'its' = erets",
+    "11 | vehashamayim | NÓ shamayim | subst. | heavens",
+    "12 | yitnu | NÓ natan_v | verbo | they will give | sujeito: shamayim; objeto: tal",
+    "13 | talam | NÓ tal | subst. | dew",
+    "13 | talam | pronome 'their' = shamayim",
+    "14 | vehinchalti | NÓ nachal_v | verbo | I will give as an inheritance | sujeito: yhwh",
+    "16 | sheerit | NÓ sheerit | subst. | the remnant",
+    "17 | haam | NÓ am | subst. | the people",
+    "18 | hazeh | pronome 'this' = am",
+    "20 | kal | NÓ kol | subst. | all",
+    "21 | eleh | pronome 'these [things]' = zera, natan_v",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 כִּי־", "2 זֶרַע", "3 הַשָּׁלוֹם", "4 הַגֶּפֶן", "5 תִּתֵּן", "6 פִּרְיָהּ", "7 וְהָאָרֶץ", "8 תִּתֵּן", "9 אֶת־", "10 יְבוּלָהּ", "11 וְהַשָּׁמַיִם", "12 יִתְּנוּ", "13 טַלָּם", "14 וְהִנְחַלְתִּי", "15 אֶת־", "16 שְׁאֵרִית", "17 הָעָם", "18 הַזֶּה", "19 אֶת־", "20 כָּל־", "21 אֵלֶּה"]
+morfologia = ["2 zera Ncmsc", "3 shalom Ncmsa", "4 gefen Ncbsa", "5 natan_v Vqi3fs", "6 peri Ncmsc sufixo", "7 erets Ncbsa", "8 natan_v Vqi3fs", "10 yevul Ncmsc sufixo", "11 shamayim Ncmpa", "12 natan_v Vqi3mp", "13 tal Ncmsc sufixo", "14 nachal_v Vhp1cs", "16 sheerit Ncfsc", "17 am Ncmsa", "20 kol Ncmsc"]
+
+[[ocorrencias]]
+verso = "Zc 8.12"
+palavra = 3
+forma_he = "הַשָּׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "prosperous"
+glosa = "peace"

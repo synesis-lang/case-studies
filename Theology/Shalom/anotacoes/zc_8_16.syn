@@ -1,0 +1,42 @@
+SOURCE @zc_8_16
+END SOURCE
+
+ITEM @zc_8_16
+    verso: Zc 8.16
+    passage: Zec 8:16
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: juízes devem julgar com verdade nas portas da cidade
+    contexto: justica
+    trecho_kjv: These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates:
+    trecho_he: וּמִשְׁפַּט שָׁלוֹם
+    evidencia: O objeto do verbo 'shiftu' é 'emet, mishpat'; 'shalom' é genitivo de qualidade de 'mishpat' ('o juízo de verdade e de paz'), não objeto do verbo.
+    chain: shalom -> QUALIFICA -> mishpat
+    estado: revised
+    revisao: Revisão automática: antes, shafat INCIDE_SOBRE shalom
+END ITEM
+
+ITEM @zc_8_16
+    verso: Zc 8.16
+    passage: Zec 8:16
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: juízes devem julgar com verdade nas portas da cidade
+    contexto: justica
+    trecho_kjv: execute the judgment of truth and peace in your gates
+    trecho_he: אֱמֶת וּמִשְׁפַּט שָׁלוֹם
+    evidencia: o sujeito de shafat (palavra 13) é o povo (yerushalaim, bayit), que deve executar mishpat (palavra 11) de emet (palavra 10) e shalom (palavra 12); shalom é coordenado a emet pelo waw, formando o conteúdo do juízo ordenado.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    nota: O imperativo shiftu (palavra 13) governa mishpat de emet e shalom; shalom qualifica o juízo ordenado, não é objeto separado.
+    estado: proposed
+END ITEM

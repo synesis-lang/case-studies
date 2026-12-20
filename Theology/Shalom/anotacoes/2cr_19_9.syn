@@ -1,0 +1,62 @@
+SOURCE @2cr_19_9
+END SOURCE
+
+ITEM @2cr_19_9
+    verso: 2Cr 19.9
+    passage: 2Ch 19:9
+    palavra: 10
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei manda os juízes agirem de coração inteiro
+    contexto: coracao; justica
+    trecho_kjv: Thus shall ye do in the fear of the LORD, faithfully, and with a perfect heart
+    trecho_he: וּבְלֵבָב שָׁלֵם
+    evidencia: shalem (שָׁלֵם) é adjetivo que qualifica heart (levav) na construção prepositiva be- (uvlevav shalem, 'com um coração completo'). O sujeito da ação é [implícito] levi_n, kohen, rosh — os juizes a quem Jehoshafat (yehoshafat) ordena (tsavah). A instrução é imperativa ('shall ye do'), portanto polaridade ordenada.
+    chain: shalem -> QUALIFICA -> levav
+    nota: A KJV traduz shalem como 'perfect' no advérbio implícito do coração; o hebraico é adjetivo modificando levav (coração).
+    estado: proposed
+END ITEM
+
+ITEM @2cr_19_9
+    verso: 2Cr 19.9
+    passage: 2Ch 19:9
+    palavra: 10
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei manda os juízes agirem de coração inteiro
+    contexto: coracao; justica
+    trecho_kjv: And he charged them, saying, Thus shall ye do in the fear of the LORD, faithfully, and with a perfect heart.
+    trecho_he: בֶּאֱמוּנָה וּבְלֵבָב שָׁלֵם
+    evidencia: "beemunah uvlevav shalem" — fidelidade e coração completo em série
+    chain: shalem -> ASSOCIA_SE_A -> emunah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2cr_19_9
+    verso: 2Cr 19.9
+    passage: 2Ch 19:9
+    palavra: 10
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei manda os juízes agirem de coração inteiro
+    contexto: coracao; justica
+    trecho_kjv: And he charged them, saying, Thus shall ye do in the fear of the LORD, faithfully, and with a perfect heart.
+    trecho_he: בְּיִרְאַת יְהוָה בֶּאֱמוּנָה וּבְלֵבָב שָׁלֵם
+    evidencia: "beyirat YHWH beemunah uvlevav shalem" — o temor, a fidelidade e o coração completo coordenados
+    chain: shalem -> ASSOCIA_SE_A -> yirah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

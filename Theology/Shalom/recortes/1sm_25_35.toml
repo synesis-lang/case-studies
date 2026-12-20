@@ -1,0 +1,56 @@
+# Recorte 1Sm 25.35 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_25_35"
+versos = "1Sm 25.35"
+passage = "1Sa 25:35"
+contexto = "1Sm 25.32-38"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 25.35"
+kjv = "So David received of her hand that which she had brought him, and said unto her, Go up in peace to thine house; see, I have hearkened to thy voice, and have accepted thy person."
+he = "וַיִּקַּח דָּוִד מִיָּדָהּ אֵת אֲשֶׁר־הֵבִיאָה לוֹ וְלָהּ אָמַר עֲלִי לְשָׁלוֹם לְבֵיתֵךְ רְאִי שָׁמַעְתִּי בְקוֹלֵךְ וָאֶשָּׂא פָּנָיִךְ׃"
+translit = "vayiqach david miyadah et asher heviah lo velah amar ali leshalom levetekh rei shamati veqolekh vaesa panayikh"
+contexto_referencia = "1Sm 25.32-38"
+contexto_kjv = "(32) And David said to Abigail, Blessed be the LORD God of Israel, which sent thee this day to meet me: (33) And blessed be thy advice, and blessed be thou, which hast kept me this day from coming to shed blood, and from avenging myself with mine own hand. (34) For in very deed, as the LORD God of Israel liveth, which hath kept me back from hurting thee, except thou hadst hasted and come to meet me, surely there had not been left unto Nabal by the morning light any that pisseth against the wall. (35) So David received of her hand that which she had brought him, and said unto her, Go up in peace to thine house; see, I have hearkened to thy voice, and have accepted thy person. (36) And Abigail came to Nabal; and, behold, he held a feast in his house, like the feast of a king; and Nabal's heart was merry within him, for he was very drunken: wherefore she told him nothing, less or more, until the morning light. (37) But it came to pass in the morning, when the wine was gone out of Nabal, and his wife had told him these things, that his heart died within him, and he became as a stone. (38) And it came to pass about ten days after, that the LORD smote Nabal, that he died."
+
+[palavras]
+lista = [
+    "1 | vayiqach | NÓ laqach | verbo | he took | sujeito: david; objeto: bo",
+    "2 | david | NÓ david | subst. | David",
+    "3 | miyadah | NÓ yad | subst. | hand",
+    "3 | miyadah | pronome 'her' = avigayil",
+    "6 | heviah | NÓ bo | verbo | she had brought | sujeito: avigayil",
+    "7 | lo | pronome 'him' = david",
+    "8 | velah | pronome 'her' = avigayil",
+    "9 | amar | NÓ amar | verbo | he said | sujeito: david",
+    "10 | ali | NÓ alah_v | verbo | go up | sujeito: avigayil",
+    "11 | leshalom | NÓ shalom | subst. | peace",
+    "12 | levetekh | NÓ bayit | subst. | house",
+    "12 | levetekh | pronome 'your' = avigayil",
+    "13 | rei | NÓ raah_v | verbo | see | sujeito: avigayil",
+    "14 | shamati | NÓ shama | verbo | I have listened | sujeito: david",
+    "15 | veqolekh | NÓ qol | subst. | voice",
+    "15 | veqolekh | pronome 'your' = avigayil",
+    "16 | vaesa | NÓ nasa_v | verbo | I have lifted up | sujeito: david; objeto: paneh",
+    "17 | panayikh | NÓ paneh | subst. | face",
+    "17 | panayikh | pronome 'your' = avigayil",
+]
+referentes_fora_do_verso = ["avigayil"]
+nomes_no_contexto = ["naval", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיִּקַּח", "2 דָּוִד", "3 מִיָּדָהּ", "4 אֵת", "5 אֲשֶׁר־", "6 הֵבִיאָה", "7 לוֹ", "8 וְלָהּ", "9 אָמַר", "10 עֲלִי", "11 לְשָׁלוֹם", "12 לְבֵיתֵךְ", "13 רְאִי", "14 שָׁמַעְתִּי", "15 בְקוֹלֵךְ", "16 וָאֶשָּׂא", "17 פָּנָיִךְ"]
+morfologia = ["1 laqach Vqw3ms", "2 david Np", "3 yad Ncbsc sufixo", "6 bo Vhp3fs", "9 amar Vqp3ms", "10 alah_v Vqv2fs", "11 shalom Ncmsa", "12 bayit Ncmsc sufixo", "13 raah_v Vqv2fs", "14 shama Vqp1cs", "15 qol Ncmsc sufixo", "16 nasa_v Vqw1cs", "17 paneh Ncbpc sufixo"]
+
+[[ocorrencias]]
+verso = "1Sm 25.35"
+palavra = 11
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,23 @@
+SOURCE @ec_3_8
+END SOURCE
+
+ITEM @ec_3_8
+    verso: Ec 3.8
+    palavra: 8
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Poesia afirma tempos de amor, ódio, guerra e paz
+    trecho_kjv: A time to love, and a time to hate; a time of war, and a time of peace.
+    evidencia: peace (shalom) é coordenado por veet (conjunção vav) a milchamah (guerra), em paralelismo antitético dentro da série de pares opostos do verso.
+    chain: shalom -> ASSOCIA_SE_A -> et_n
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: O paralelismo com milchamah (guerra) delimita shalom como o polo antitético da guerra, mas o verso não restringe a área da vida a que se aplica.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְעֵת שָׁלוֹם
+    passage: Ecc 3:8
+    contexto: Ec 3.5-11
+    estado: proposed
+END ITEM

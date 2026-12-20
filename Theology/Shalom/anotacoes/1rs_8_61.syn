@@ -1,0 +1,104 @@
+SOURCE @1rs_8_61
+END SOURCE
+
+ITEM @1rs_8_61
+    verso: 1Rs 8.61
+    passage: 1Ki 8:61
+    palavra: 3
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Salomão pede ao povo um coração inteiro com Deus
+    contexto: coracao
+    trecho_kjv: Let your heart therefore be perfect with the LORD our God
+    trecho_he: לְבַבְכֶם שָׁלֵם
+    evidencia: O adjetivo shalem (שָׁלֵם) qualifica levav (coração), o sujeito da oração desejada; yhwh é o com quem o coração deve estar shalem, introduzido pela preposição im (with).
+    chain: shalem -> QUALIFICA -> levav
+    nota: A KJV traduz shalem como "perfect"; o hebraico significa inteiro, completo.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_61
+    verso: 1Rs 8.61
+    passage: 1Ki 8:61
+    palavra: 3
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Salomão pede ao povo um coração inteiro com Deus
+    contexto: coracao
+    trecho_kjv: Let your heart therefore be perfect with the LORD our God
+    trecho_he: שָׁלֵם עִם יְהוָה
+    evidencia: O adjetivo shalem (שָׁלֵם) qualifica levav (coração), o sujeito da oração desejada; yhwh é o com quem o coração deve estar shalem, introduzido pela preposição im (with).
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shalem como "perfect"; o hebraico significa inteiro, completo.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_61
+    verso: 1Rs 8.61
+    passage: 1Ki 8:61
+    palavra: 3
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Salomão pede ao povo um coração inteiro com Deus
+    contexto: coracao
+    trecho_kjv: Let your heart therefore be perfect with the LORD our God, to walk in his statutes
+    trecho_he: שָׁלֵם עִם יְהוָה אֱלֹהֵינוּ לָלֶכֶת
+    evidencia: O infinitivo lalekhet (caminhar) explica o conteúdo de shalem: o coração completo caminha nos estatutos (choq). A oração final em infinitivo liga o estado desejado ao modo de realizá-lo.
+    chain: shalem -> MEIO_DE -> halakh_v
+    nota: A KJV traduz shalem como "perfect"; o hebraico significa inteiro, completo.
+    estado: to_confirm
+    revisao: Revisão automática: 'lalekhet bechuqayv' é infinitivo de finalidade/expressão do 'shalem'; pode ler-se como meio pelo qual o coração é completo (direção inversa) ou como a finalidade buscada.
+END ITEM
+
+ITEM @1rs_8_61
+    verso: 1Rs 8.61
+    passage: 1Ki 8:61
+    palavra: 3
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Salomão pede ao povo um coração inteiro com Deus
+    contexto: coracao
+    trecho_kjv: Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments
+    trecho_he: שָׁלֵם עִם יְהוָה אֱלֹהֵינוּ לָלֶכֶת בְּחֻקָּיו וְלִשְׁמֹר
+    evidencia: O segundo infinitivo velishmor (guardar) coordena-se com lalekhet e explica o conteúdo de shalem: o coração completo guarda os mandamentos (mitsvah). A oração final em infinitivo coordena os dois modos de realizar o estado desejado.
+    chain: shalem -> MEIO_DE -> shamar
+    nota: A KJV traduz shalem como "perfect"; o hebraico significa inteiro, completo.
+    estado: to_confirm
+    revisao: Revisão automática: 'lishmor mitsvotayv' é o mesmo infinitivo explicativo: ou é o meio em que se realiza o 'shalem', ou sua finalidade.
+END ITEM
+
+ITEM @1rs_8_61
+    verso: 1Rs 8.61
+    passage: 1Ki 8:61
+    palavra: 3
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: Salomão pede ao povo um coração inteiro com Deus
+    contexto: coracao
+    trecho_kjv: Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments, as at this day
+    trecho_he: שָׁלֵם
+    evidencia: [implícito] O sujeito da oração desejada é levav (coração), que deve estar shalem; o povo (am) é o destinatário da fala de Salomão, indicado pelo sufixo "your" em levavkhem.
+    chain: am -> EXERCE -> shalem
+    nota: A KJV traduz shalem como "perfect"; o hebraico significa inteiro, completo.
+    estado: proposed
+END ITEM

@@ -1,0 +1,24 @@
+SOURCE @jr_51_24
+END SOURCE
+
+ITEM @jr_51_24
+    verso: Jr 51.24
+    palavra: 1
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara retribuir o mal feito a Sião
+    trecho_kjv: I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD.
+    evidencia: O sujeito do verbo shalam (veshilamti) é [implícito] cheleq, referente fora do verso; o objeto direto é evil (raah_n), o que se paga. Babylon (bavel) e os habitantes (yashav) são os destinatários da retribuição.
+    chain: cheleq -> EXERCE -> shalam -> INCIDE_SOBRE -> raah_n
+    chain: shalam -> DIRIGE_SE_A -> bavel
+    chain: shalam -> DIRIGE_SE_A -> yashav
+    nota: O verbo shalam aqui significa 'retribuir/pagar' o mal, não conceder bem-estar; a KJV traduz 'render'.
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    trecho_he: וְשִׁלַּמְתִּי לְבָבֶל וּלְכֹל יוֹשְׁבֵי כַשְׂדִּים אֵת כָּל־רָעָתָם
+    passage: Jer 51:24
+    contexto: Jr 51.21-27
+    estado: proposed
+END ITEM

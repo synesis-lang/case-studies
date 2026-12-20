@@ -1,0 +1,62 @@
+SOURCE @1cr_12_17
+END SOURCE
+
+ITEM @1cr_12_17
+    verso: 1Cr 12.17
+    palavra: ,
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: David pergunta se os mensageiros vieram auxiliá-lo
+    trecho_kjv: If ye be come peaceably unto me to help me
+    evidencia: peaceably (leshalom) é a forma com preposição lamed que qualifica o verbo you have come (batem), indicando o modo como ben_n veio até david.
+    chain: shalom -> MEIO_DE -> bo
+    nota: Condicional introduzida por im ('if'), sem resposta pressuposta explícita; a polaridade interrogada reflete a incerteza de David quanto à intenção dos mensageiros.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: אִם־לְשָׁלוֹם בָּאתֶם אֵלַי
+    passage: 1Ch 12:17
+    contexto: 1Cr 12.14-20
+    estado: proposed
+END ITEM
+
+ITEM @1cr_12_17
+    verso: 1Cr 12.17
+    palavra: 8
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: David pergunta se os mensageiros vieram auxiliá-lo
+    trecho_kjv: If ye be come peaceably unto me to help me
+    evidencia: [implícito] ben_n é o sujeito do verbo you have come (batem), qualificado por leshalom como o modo da vinda até david.
+    chain: ben_n -> DESEJA -> shalom
+    nota: O sujeito ben_n (os mensageiros) está implícito na segunda pessoa do verbo batem; a cadeia expressa o que os mensageiros desejam ao vir até david.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: אִם־לְשָׁלוֹם בָּאתֶם אֵלַי
+    passage: 1Ch 12:17
+    contexto: 1Cr 12.14-20
+    estado: proposed
+END ITEM
+
+ITEM @1cr_12_17
+    verso: 1Cr 12.17
+    palavra: 8
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: David pergunta se os mensageiros vieram auxiliá-lo
+    trecho_kjv: If ye be come peaceably unto me to help me
+    evidencia: unto me (elay) é a preposição com a primeira pessoa que indica o destinatário da vinda qualificada por leshalom; [implícito] david é o referente do pronome.
+    chain: shalom -> DIRIGE_SE_A -> david
+    nota: O modo pacífico da vinda é dirigido a david, o destinatário dos mensageiros.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: אִם־לְשָׁלוֹם בָּאתֶם אֵלַי
+    passage: 1Ch 12:17
+    contexto: 1Cr 12.14-20
+    estado: proposed
+END ITEM

@@ -1,0 +1,45 @@
+# Recorte Sl 65.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_65_1"
+versos = "Sl 65.1"
+passage = "Psa 65:1"
+contexto = "Sl 64.9-65.4"
+verso_hebraico = "65.2"
+observacao = ""
+
+[texto]
+referencia = "Sl 65.1"
+kjv = "Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed."
+he = "לְךָ דֻמִיָּה תְהִלָּה אֱלֹהִים בְּצִיּוֹן וּלְךָ יְשֻׁלַּם־נֶדֶר׃"
+translit = "lekha dumiyah tehilah elohim betsiyon ulkha yeshulam neder"
+contexto_referencia = "Sl 64.9-65.4"
+contexto_kjv = "(9) And all men shall fear, and shall declare the work of God; for they shall wisely consider of his doing. (10) The righteous shall be glad in the LORD, and shall trust in him; and all the upright in heart shall glory. (1) Praise waiteth for thee, O God, in Sion: and unto thee shall the vow be performed. (2) O thou that hearest prayer, unto thee shall all flesh come. (3) Iniquities prevail against me: as for our transgressions, thou shalt purge them away. (4) Blessed is the man whom thou choosest, and causest to approach unto thee, that he may dwell in thy courts: we shall be satisfied with the goodness of thy house, even of thy holy temple."
+
+[palavras]
+lista = [
+    "1 | lekha | pronome 'you' = elohim",
+    "2 | dumiyah | NÓ dumiyah | subst. | silence",
+    "3 | tehilah | NÓ tehilah | subst. | [is] praise",
+    "4 | elohim | NÓ elohim | subst. | O God",
+    "5 | betsiyon | NÓ tsiyon | subst. | Zion",
+    "6 | ulkha | pronome 'you' = elohim",
+    "7 | yeshulam | NÓ shalam | verbo | it will be paid | objeto: neder",
+    "8 | neder | NÓ neder | subst. | a vow",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david", "yhwh"]
+
+[analise]
+formas = ["1 לְךָ", "2 דֻמִיָּה", "3 תְהִלָּה", "4 אֱלֹהִים", "5 בְּצִיּוֹן", "6 וּלְךָ", "7 יְשֻׁלַּם־", "8 נֶדֶר"]
+morfologia = ["2 dumiyah Ncfsa", "3 tehilah Ncfsa", "4 elohim Ncmpa", "5 tsiyon Np", "7 shalam VPi3ms", "8 neder Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 65.1"
+palavra = 7
+forma_he = "יְשֻׁלַּם"
+translit = "yeshulam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "VPi3ms"
+termo_kjv = "performed"
+glosa = "it will be paid"

@@ -1,0 +1,25 @@
+SOURCE @ez_45_15
+END SOURCE
+
+ITEM @ez_45_15
+    verso: Ez 45.15
+    palavra: 11
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Um cordeiro é designado para três tipos de oferta
+    trecho_kjv: And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD.
+    evidencia: O preposition l'm (leminchah ulolah velishlamim) liga shelem (shelem) a minchah (minchah) e olah (olah) como tipos de oferta coordenados; a preposição 'for' marca a finalidade do cordeiro.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> PROCEDE_DE -> seh
+    chain: shelem -> DIRIGE_SE_A -> yisrael
+    nota: A KJV traduz 'peace offerings' como duas palavras; o campo termo_kjv registra apenas 'offerings' conforme a entrada de ocorrências.
+    forma_he: וְלִשְׁלָמִים
+    translit: velishlamim
+    trecho_he: וְשֶׂה־אַחַת מִן־הַצֹּאן מִן־הַמָּאתַיִם מִמַּשְׁקֵה יִשְׂרָאֵל לְמִנְחָה וּלְעוֹלָה וְלִשְׁלָמִים
+    passage: Ezk 45:15
+    contexto: Ez 45.12-18
+    estado: proposed
+END ITEM

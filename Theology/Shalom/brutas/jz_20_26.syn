@@ -1,0 +1,23 @@
+SOURCE @jz_20_26
+END SOURCE
+
+ITEM @jz_20_26
+    verso: Jz 20.26
+    palavra: 22
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel oferece holocaustos e ofertas pacíficas diante do Senhor
+    trecho_kjv: and offered burnt offerings and peace offerings before the LORD
+    evidencia: [implícito] os filhos de Israel (ben_n, am) são o sujeito do verbo offered up (vayaalu, H7965); shelem (שֶׁלֶם) é objeto coordenado a olah (עֹלוֹת) sob esse mesmo verbo.
+    chain: ben_n -> EXERCE -> vayaalu -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem apenas como "offerings"; o hebraico שְׁלָמִים distingue as ofertas pacíficas das burnt offerings (עֹלוֹת) coordenadas.
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    trecho_he: וַיַּעֲלוּ עֹלוֹת וּשְׁלָמִים לִפְנֵי יְהוָה
+    passage: Jdg 20:26
+    contexto: Jz 20.23-29
+    estado: proposed
+END ITEM

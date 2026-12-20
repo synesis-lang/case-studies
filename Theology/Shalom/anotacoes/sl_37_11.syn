@@ -1,0 +1,42 @@
+SOURCE @sl_37_11
+END SOURCE
+
+ITEM @sl_37_11
+    verso: Sl 37.11
+    passage: Psa 37:11
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: humildes herdam a terra e têm paz com fartura
+    contexto: fartura; justica
+    trecho_kjv: shall delight themselves in the abundance of peace
+    trecho_he: רֹב שָׁלוֹם
+    evidencia: the meek (anav_a) é o sujeito do verbo anog (delight); shalom é o objeto da preposição al (upon), o que os humildes se deleitam; rov qualifica shalom como abundância.
+    chain: shalom -> QUALIFICA -> rov
+    nota: O verbo anog (H5931) não pertence à raiz שׁלם; a preposição al liga o deleite ao shalom.
+    estado: proposed
+END ITEM
+
+ITEM @sl_37_11
+    verso: Sl 37.11
+    passage: Psa 37:11
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: humildes herdam a terra e têm paz com fartura
+    contexto: fartura; justica
+    trecho_kjv: But the meek shall inherit the earth; and shall delight themselves in the abundance of peace.
+    trecho_he: וְהִתְעַנְּגוּ עַל־רֹב שָׁלוֹם
+    evidencia: "vehitanegu al rov shalom" — o verbo 'tomar deleite' tem a abundância de paz como objeto
+    chain: anog -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

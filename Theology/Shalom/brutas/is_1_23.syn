@@ -1,0 +1,22 @@
+SOURCE @is_1_23
+END SOURCE
+
+ITEM @is_1_23
+    verso: Is 1.23
+    palavra: 9
+    lema: shalmonim
+    termo_kjv: rewards
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipes amam subornos e perseguem recompensas
+    trecho_kjv: every one loveth gifts, and followeth after rewards
+    evidencia: O verbo radaf (persegue) tem shalmonim (recompensas) como objeto direto; o sujeito é kol (todos), que retoma sar (príncipes). Os príncipes perseguem recompensas.
+    chain: sar -> EXERCE -> radaf -> INCIDE_SOBRE -> shalmonim
+    nota: shalmonim é plural; a forma exata é שַׁלְמֹנִים. A raiz שׁלם aparece aqui em um substantivo raro traduzido como 'rewards' (recompensas), sem relação direta com o sentido de paz ou integridade.
+    forma_he: שַׁלְמֹנִים
+    translit: shalmonim
+    trecho_he: וְרֹדֵף שַׁלְמֹנִים
+    passage: Isa 1:23
+    contexto: Is 1.20-26
+    estado: proposed
+END ITEM

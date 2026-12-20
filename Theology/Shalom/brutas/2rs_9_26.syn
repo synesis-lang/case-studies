@@ -1,0 +1,23 @@
+SOURCE @2rs_9_26
+END SOURCE
+
+ITEM @2rs_9_26
+    verso: 2Rs 9.26
+    palavra: 13
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeu declara a Jeézabel que vai pagar o sangue de Nabote
+    trecho_kjv: Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD.
+    evidencia: [implícito] I é o sujeito da primeira pessoa da forma intentiva shilam (veshilamti), identificado como yhwh pelas fórmulas neum yhwh que emolduram a declaração; thee é o sufixo pronominal que se refere a achav, o destinatário da retribuição; in this plat (bachelqah hazot) é a expressão de lugar que delimita onde a retribuição ocorre.
+    chain: yhwh -> EXERCE -> shalam -> DIRIGE_SE_A -> achav
+    chain: shalam -> RESIDE_EM -> chelqah
+    nota: O verbo shilam (H7999) nesta forma intentiva é traduzido por 'requite' na KJV, indicando retribuição ou pagamento, não saudação ou bem-estar.
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    trecho_he: וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה הַזֹּאת
+    passage: 2Ki 9:26
+    contexto: 2Rs 9.23-29
+    estado: proposed
+END ITEM

@@ -1,0 +1,50 @@
+# Recorte Dt 27.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_27_6"
+versos = "Dt 27.6"
+passage = "Deu 27:6"
+contexto = "Dt 27.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 27.6"
+kjv = "Thou shalt build the altar of the LORD thy God of whole stones: and thou shalt offer burnt offerings thereon unto the LORD thy God:"
+he = "אֲבָנִים שְׁלֵמוֹת תִּבְנֶה אֶת־מִזְבַּח יְהוָה אֱלֹהֶיךָ וְהַעֲלִיתָ עָלָיו עוֹלֹת לַיהוָה אֱלֹהֶיךָ׃"
+translit = "avanim shelemot tivneh et mizbach YHWH elohekha vehaalita alayv olot layhvah elohekha"
+contexto_referencia = "Dt 27.3-9"
+contexto_kjv = "(3) And thou shalt write upon them all the words of this law, when thou art passed over, that thou mayest go in unto the land which the LORD thy God giveth thee, a land that floweth with milk and honey; as the LORD God of thy fathers hath promised thee. (4) Therefore it shall be when ye be gone over Jordan, that ye shall set up these stones, which I command you this day, in mount Ebal, and thou shalt plaister them with plaister. (5) And there shalt thou build an altar unto the LORD thy God, an altar of stones: thou shalt not lift up any iron tool upon them. (6) Thou shalt build the altar of the LORD thy God of whole stones: and thou shalt offer burnt offerings thereon unto the LORD thy God: (7) And thou shalt offer peace offerings, and shalt eat there, and rejoice before the LORD thy God. (8) And thou shalt write upon the stones all the words of this law very plainly. (9) And Moses and the priests the Levites spake unto all Israel, saying, Take heed, and hearken, O Israel; this day thou art become the people of the LORD thy God."
+
+[palavras]
+lista = [
+    "1 | avanim | NÓ even | subst. | stones",
+    "2 | shelemot | NÓ shalem | adj. | complete",
+    "3 | tivneh | NÓ banah | verbo | you will build | sujeito: am; objeto: mizbeach",
+    "5 | mizbach | NÓ mizbeach | subst. | the altar",
+    "6 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "7 | elohekha | NÓ elohim | subst. | God",
+    "7 | elohekha | pronome 'your' = am",
+    "8 | vehaalita | NÓ alah_v | verbo | you will offer up | sujeito: am",
+    "9 | alayv | pronome 'it' = mizbeach",
+    "10 | olot | NÓ olah | subst. | burnt offerings",
+    "11 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "12 | elohekha | NÓ elohim | subst. | God",
+    "12 | elohekha | pronome 'your' = am",
+]
+referentes_fora_do_verso = ["am"]
+nomes_no_contexto = ["eval", "mosheh", "yarden", "yisrael"]
+
+[analise]
+formas = ["1 אֲבָנִים", "2 שְׁלֵמוֹת", "3 תִּבְנֶה", "4 אֶת־", "5 מִזְבַּח", "6 יְהוָה", "7 אֱלֹהֶיךָ", "8 וְהַעֲלִיתָ", "9 עָלָיו", "10 עוֹלֹת", "11 לַיהוָה", "12 אֱלֹהֶיךָ"]
+morfologia = ["1 even Ncfpa", "2 shalem Aafpa", "3 banah Vqi2ms", "5 mizbeach Ncmsc", "6 yhwh Np", "7 elohim Ncmpc sufixo", "8 alah_v Vhq2ms", "10 olah Ncfpa", "11 yhwh Np", "12 elohim Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Dt 27.6"
+palavra = 2
+forma_he = "שְׁלֵמוֹת"
+translit = "shelemot"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafpa"
+termo_kjv = "whole"
+glosa = "complete"

@@ -1,0 +1,55 @@
+# Recorte Zc 9.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_9_10"
+versos = "Zc 9.10"
+passage = "Zec 9:10"
+contexto = "Zc 9.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 9.10"
+kjv = "And I will cut off the chariot from Ephraim, and the horse from Jerusalem, and the battle bow shall be cut off: and he shall speak peace unto the heathen: and his dominion shall be from sea even to sea, and from the river even to the ends of the earth."
+he = "וְהִכְרַתִּי־רֶכֶב מֵאֶפְרַיִם וְסוּס מִירוּשָׁלִַם וְנִכְרְתָה קֶשֶׁת מִלְחָמָה וְדִבֶּר שָׁלוֹם לַגּוֹיִם וּמָשְׁלוֹ מִיָּם עַד־יָם וּמִנָּהָר עַד־אַפְסֵי־אָרֶץ׃"
+translit = "vehikhrati rekhev meefrayim vesus mirushalaim venikhretah qeshet milchamah vediber shalom lagoyim umashlo miyam ad yam uminahar ad afse arets"
+contexto_referencia = "Zc 9.7-13"
+contexto_kjv = "(7) And I will take away his blood out of his mouth, and his abominations from between his teeth: but he that remaineth, even he, shall be for our God, and he shall be as a governor in Judah, and Ekron as a Jebusite. (8) And I will encamp about mine house because of the army, because of him that passeth by, and because of him that returneth: and no oppressor shall pass through them any more: for now have I seen with mine eyes. (9) Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass. (10) And I will cut off the chariot from Ephraim, and the horse from Jerusalem, and the battle bow shall be cut off: and he shall speak peace unto the heathen: and his dominion shall be from sea even to sea, and from the river even to the ends of the earth. (11) As for thee also, by the blood of thy covenant I have sent forth thy prisoners out of the pit wherein is no water. (12) Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee; (13) When I have bent Judah for me, filled the bow with Ephraim, and raised up thy sons, O Zion, against thy sons, O Greece, and made thee as the sword of a mighty man."
+
+[palavras]
+lista = [
+    "1 | vehikhrati | NÓ karat | verbo | I will cut off | sujeito: elohim",
+    "2 | rekhev | NÓ rekhev | subst. | chariotry",
+    "3 | meefrayim | NÓ efrayim | subst. | Ephraim",
+    "4 | vesus | NÓ sus | subst. | horse[s]",
+    "5 | mirushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "6 | venikhretah | NÓ karat | verbo | it will be cut off | objeto: qeshet",
+    "7 | qeshet | NÓ qeshet | subst. | bow",
+    "8 | milchamah | NÓ milchamah | subst. | of war",
+    "9 | vediber | NÓ davar_v | verbo | he will speak | sujeito: melekh; objeto: shalom",
+    "10 | shalom | NÓ shalom | subst. | peace",
+    "11 | lagoyim | NÓ goy | subst. | nations",
+    "12 | umashlo | NÓ moshel | subst. | dominion",
+    "12 | umashlo | pronome 'his' = melekh",
+    "13 | miyam | NÓ yam | subst. | be] from sea",
+    "15 | yam | NÓ yam | subst. | sea",
+    "16 | uminahar | NÓ nahar | subst. | river",
+    "18 | afse | NÓ efes | subst. | [the] ends",
+    "19 | arets | NÓ erets | subst. | of [the] earth",
+]
+referentes_fora_do_verso = ["elohim", "melekh"]
+nomes_no_contexto = ["eqron", "tsiyon", "yavan", "yehudah", "yevusi"]
+
+[analise]
+formas = ["1 וְהִכְרַתִּי־", "2 רֶכֶב", "3 מֵאֶפְרַיִם", "4 וְסוּס", "5 מִירוּשָׁלִַם", "6 וְנִכְרְתָה", "7 קֶשֶׁת", "8 מִלְחָמָה", "9 וְדִבֶּר", "10 שָׁלוֹם", "11 לַגּוֹיִם", "12 וּמָשְׁלוֹ", "13 מִיָּם", "14 עַד־", "15 יָם", "16 וּמִנָּהָר", "17 עַד־", "18 אַפְסֵי־", "19 אָרֶץ"]
+morfologia = ["1 karat Vhp1cs", "2 rekhev Ncmsa", "3 efrayim Np", "4 sus Ncmsa", "5 yerushalaim Np", "6 karat VNp3fs", "7 qeshet Ncfsc", "8 milchamah Ncfsa", "9 davar_v Vpp3ms", "10 shalom Ncmsa", "11 goy Ncmpa", "12 moshel Ncmsc sufixo", "13 yam Ncmsa", "15 yam Ncmsa", "16 nahar Ncmsa", "18 efes Ncmpc", "19 erets Ncbsa"]
+
+[[ocorrencias]]
+verso = "Zc 9.10"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

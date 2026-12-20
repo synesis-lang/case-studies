@@ -1,0 +1,23 @@
+SOURCE @2sm_6_18
+END SOURCE
+
+ITEM @2sm_6_18
+    verso: 2Sm 6.18
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: David termina de oferecer holocaustos e ofertas pacíficas
+    trecho_kjv: David had made an end of offering burnt offerings and peace offerings
+    evidencia: David (david) é o sujeito do verbo alah (oferecer) cuja segunda objeto é shelem (shelem), coordenada com olah (holocausto) pela conjunção ve; as duas ofertas são o que David ofereceu.
+    chain: david -> EXERCE -> olah
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como "peace offerings" (palavra 5) e olah como "burnt offerings" (palavra 4); o termo_kjv registrado como "offerings" corresponde à tradução de vehashelamim.
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    trecho_he: מֵהַעֲלוֹת הָעוֹלָה וְהַשְּׁלָמִים
+    passage: 2Sa 6:18
+    contexto: 2Sm 6.15-21
+    estado: proposed
+END ITEM

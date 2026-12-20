@@ -1,0 +1,23 @@
+SOURCE @ex_22_9
+END SOURCE
+
+ITEM @ex_22_9
+    verso: Ex 22.9
+    palavra: 29
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: juiz condena o réu e manda pagar ao vizinho
+    trecho_kjv: whom the judges shall condemn, he shall pay double unto his neighbour
+    evidencia: O sujeito de yeshalem (shalam) é [implícito] rasha, o réu condenado pelo juiz (elohim); o verbo INCIDE_SOBRE em shenayim (double), o valor pago; DIRIGE_SE_A em rea (lereehu), o vizinho que recebe. A frase é uma lei com imperativo de futuro.
+    chain: elohim -> CONCEDE -> shalam -> INCIDE_SOBRE -> shenayim
+    chain: shalam -> DIRIGE_SE_A -> rea
+    nota: O nó shenayim não consta na lista de palavras do recorte; aparece como objeto do verbo shalam (shenayim, 'duplo').
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אֲשֶׁר יַרְשִׁיעֻן אֱלֹהִים יְשַׁלֵּם שְׁנַיִם לְרֵעֵהוּ
+    passage: Exo 22:9
+    contexto: Ex 22.6-12
+    estado: proposed
+END ITEM

@@ -1,0 +1,46 @@
+# Recorte Dn 5.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dn_5_26"
+versos = "Dn 5.26"
+passage = "Dan 5:26"
+contexto = "Dn 5.23-29"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dn 5.26"
+kjv = "This is the interpretation of the thing: MENE; God hath numbered thy kingdom, and finished it."
+he = "דְּנָה פְּשַׁר־מִלְּתָא מְנֵא מְנָה־אֱלָהָא מַלְכוּתָךְ וְהַשְׁלְמַהּ׃"
+translit = "denah peshar mileta mene menah elaha malkhutakh vehashlemah"
+contexto_referencia = "Dn 5.23-29"
+contexto_kjv = "(23) But hast lifted up thyself against the Lord of heaven; and they have brought the vessels of his house before thee, and thou, and thy lords, thy wives, and thy concubines, have drunk wine in them; and thou hast praised the gods of silver, and gold, of brass, iron, wood, and stone, which see not, nor hear, nor know: and the God in whose hand thy breath is, and whose are all thy ways, hast thou not glorified: (24) Then was the part of the hand sent from him; and this writing was written. (25) And this is the writing that was written, MENE, MENE, TEKEL, UPHARSIN. (26) This is the interpretation of the thing: MENE; God hath numbered thy kingdom, and finished it. (27) TEKEL; Thou art weighed in the balances, and art found wanting. (28) PERES; Thy kingdom is divided, and given to the Medes and Persians. (29) Then commanded Belshazzar, and they clothed Daniel with scarlet, and put a chain of gold about his neck, and made a proclamation concerning him, that he should be the third ruler in the kingdom."
+
+[palavras]
+lista = [
+    "2 | peshar | NÓ peshar | subst. | [is] the interpretation",
+    "3 | mileta | NÓ milah_n | subst. | of",
+    "4 | mene | NÓ mene | subst. | mene",
+    "5 | menah | NÓ menah | verbo | he has numbered | sujeito: elah; objeto: malkhu",
+    "6 | elaha | NÓ elah | subst. | (the)",
+    "7 | malkhutakh | NÓ malkhu | subst. | kingdom",
+    "7 | malkhutakh | pronome 'your' = bar_h1247",
+    "8 | vehashlemah | NÓ shelem_ar | verbo | he | sujeito: elah",
+    "8 | vehashlemah | pronome 'has finished it' = malkhu",
+]
+referentes_fora_do_verso = ["bar_h1247"]
+nomes_no_contexto = ["belshatsar", "daniyel"]
+
+[analise]
+formas = ["1 דְּנָה", "2 פְּשַׁר־", "3 מִלְּתָא", "4 מְנֵא", "5 מְנָה־", "6 אֱלָהָא", "7 מַלְכוּתָךְ", "8 וְהַשְׁלְמַהּ"]
+morfologia = ["2 peshar Ncmsc", "3 milah_n Ncfsd", "4 mene Nxxxa", "5 menah Vqp3ms", "6 elah Ncmsd", "7 malkhu Ncfsc sufixo", "8 shelem_ar Vhp3ms sufixo"]
+
+[[ocorrencias]]
+verso = "Dn 5.26"
+palavra = 8
+forma_he = "וְהַשְׁלְמַהּ"
+translit = "vehashlemah"
+lema = "shelem_ar"
+strong = "H8000"
+morfologia = "Vhp3ms"
+termo_kjv = "finished"
+glosa = "he"

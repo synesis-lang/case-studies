@@ -1,0 +1,124 @@
+SOURCE @gn_37_14
+END SOURCE
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 7
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como estão os irmãos
+    contexto: noticias
+    trecho_kjv: Go, I pray thee, see whether it be well with thy brethren
+    trecho_he: רְאֵה אֶת־שְׁלוֹם
+    evidencia: o sujeito de reeh (raah_v) é yosef, enviado por yisrael para verificar o estado dos irmãos; shelom (shalom) é o objeto do verbo ver, delimitado por achekha (ach), os irmãos de José.
+    chain: raah_v -> INCIDE_SOBRE -> shalom
+    nota: A forma hebraica é shelom (שְׁלוֹם), variante de shelommi; a KJV traduz 'well'. A frase 'see whether it be well' é uma instrução de verificação, não um voto.
+    estado: proposed
+END ITEM
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 7
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como estão os irmãos
+    contexto: noticias
+    trecho_kjv: Go, I pray thee, see whether it be well with thy brethren
+    trecho_he: שְׁלוֹם אַחֶיךָ
+    evidencia: "shelom achekha" é o bem-estar dos irmãos como possuidor, não destinatário do shalom
+    chain: ach -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ach
+END ITEM
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 7
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como estão os irmãos
+    contexto: noticias
+    trecho_kjv: Go, I pray thee, see whether it be well with thy brethren
+    trecho_he: שְׁלוֹם
+    evidencia: [implícito] yisrael é o sujeito de vayomer (amar) que ordena a verificação do estado dos irmãos; shelom (shalom) é o conteúdo da ordem transmitida por yisrael a yosef.
+    chain: yisrael -> ANUNCIA -> shalom
+    nota: A ordem de Israel contém a verificação do shelom dos irmãos; ANUNCIA registra a transmissão da instrução.
+    estado: to_confirm
+    revisao: Revisão automática: Israel diz "go, see whether it be well", mas o shalom é o objeto da consulta, não o que ele proclama
+END ITEM
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como está o rebanho
+    contexto: noticias; fartura
+    trecho_kjv: and well with the flocks
+    trecho_he: רְאֵה אֶת־שְׁלוֹם אַחֶיךָ וְאֶת־שְׁלוֹם
+    evidencia: o sujeito de reeh (raah_v) é yosef, enviado para verificar o estado dos rebanhos; shelom (shalom) é o objeto do verbo ver, delimitado por hatson (tson), os rebanhos.
+    chain: raah_v -> INCIDE_SOBRE -> shalom
+    nota: A segunda ocorrência de shelom no versículo refere-se ao estado dos rebanhos, em paralelo com a primeira (irmãos).
+    estado: proposed
+END ITEM
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como está o rebanho
+    contexto: noticias; fartura
+    trecho_kjv: and well with the flocks
+    trecho_he: שְׁלוֹם הַצֹּאן
+    evidencia: "shelom hatson" — o rebanho é o possuidor do bem-estar, não o destinatário
+    chain: tson -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A tson
+END ITEM
+
+ITEM @gn_37_14
+    verso: Gn 37.14
+    passage: Gen 37:14
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: well
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Jacó manda José ver como está o rebanho
+    contexto: noticias; fartura
+    trecho_kjv: and well with the flocks
+    trecho_he: שְׁלוֹם
+    evidencia: [implícito] yisrael é o sujeito de vayomer (amar) que ordena a verificação do estado dos rebanhos; shelom (shalom) é o conteúdo da ordem transmitida por yisrael a yosef.
+    chain: yisrael -> ANUNCIA -> shalom
+    nota: A segunda ordem de Israel contém a verificação do shelom dos rebanhos; ANUNCIA registra a transmissão da instrução.
+    estado: to_confirm
+    revisao: Revisão automática: Israel menciona o bem-estar do rebanho na ordem enviada, mas não o anuncia como conteúdo
+END ITEM

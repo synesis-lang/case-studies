@@ -1,0 +1,84 @@
+# Recorte 2Rs 4.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_4_26"
+versos = "2Rs 4.26"
+passage = "2Ki 4:26"
+contexto = "2Rs 4.23-29"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 4.26"
+kjv = "Run now, I pray thee, to meet her, and say unto her, Is it well with thee? is it well with thy husband? is it well with the child? And she answered, It is well."
+he = "עַתָּה רוּץ־נָא לִקְרָאתָהּ וֶאֱמָר־לָהּ הֲשָׁלוֹם לָךְ הֲשָׁלוֹם לְאִישֵׁךְ הֲשָׁלוֹם לַיָּלֶד וַתֹּאמֶר שָׁלוֹם׃"
+translit = "atah ruts na liqratah veemar lah hashalom lakh hashalom leishekh hashalom layaled vatomer shalom"
+contexto_referencia = "2Rs 4.23-29"
+contexto_kjv = "(23) And he said, Wherefore wilt thou go to him to day? it is neither new moon, nor sabbath. And she said, It shall be well. (24) Then she saddled an ass, and said to her servant, Drive, and go forward; slack not thy riding for me, except I bid thee. (25) So she went and came unto the man of God to mount Carmel. And it came to pass, when the man of God saw her afar off, that he said to Gehazi his servant, Behold, yonder is that Shunammite: (26) Run now, I pray thee, to meet her, and say unto her, Is it well with thee? is it well with thy husband? is it well with the child? And she answered, It is well. (27) And when she came to the man of God to the hill, she caught him by the feet: but Gehazi came near to thrust her away. And the man of God said, Let her alone; for her soul is vexed within her: and the LORD hath hid it from me, and hath not told me. (28) Then she said, Did I desire a son of my lord? did I not say, Do not deceive me? (29) Then he said to Gehazi, Gird up thy loins, and take my staff in thine hand, and go thy way: if thou meet any man, salute him not; and if any salute thee, answer him not again: and lay my staff upon the face of the child."
+
+[palavras]
+lista = [
+    "2 | ruts | NÓ ruts | verbo | run | sujeito: gechazi",
+    "4 | liqratah | NÓ qara_v | verbo | meet | sujeito: gechazi",
+    "4 | liqratah | pronome 'her' = em",
+    "5 | veemar | NÓ amar | verbo | say | sujeito: gechazi",
+    "6 | lah | pronome 'her' = em",
+    "7 | hashalom | NÓ shalom | subst. | peace?",
+    "8 | lakh | pronome 'you' = em",
+    "9 | hashalom | NÓ shalom | subst. | peace?",
+    "10 | leishekh | NÓ ish | subst. | husband",
+    "10 | leishekh | pronome 'your' = em",
+    "11 | hashalom | NÓ shalom | subst. | peace?",
+    "12 | layaled | NÓ yeled | subst. | child",
+    "13 | vatomer | NÓ amar | verbo | she said | sujeito: em",
+    "14 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["em", "gechazi"]
+nomes_no_contexto = ["karmel_n", "yhwh"]
+
+[analise]
+formas = ["1 עַתָּה", "2 רוּץ־", "3 נָא", "4 לִקְרָאתָהּ", "5 וֶאֱמָר־", "6 לָהּ", "7 הֲשָׁלוֹם", "8 לָךְ", "9 הֲשָׁלוֹם", "10 לְאִישֵׁךְ", "11 הֲשָׁלוֹם", "12 לַיָּלֶד", "13 וַתֹּאמֶר", "14 שָׁלוֹם"]
+morfologia = ["2 ruts Vqv2ms", "4 qara_v Vqc sufixo", "5 amar Vqv2ms", "7 shalom Ncmsa", "9 shalom Ncmsa", "10 ish Ncmsc sufixo", "11 shalom Ncmsa", "12 yeled Ncmsa", "13 amar Vqw3fs", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Rs 4.26"
+palavra = 7
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace?"
+
+[[ocorrencias]]
+verso = "2Rs 4.26"
+palavra = 9
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace?"
+
+[[ocorrencias]]
+verso = "2Rs 4.26"
+palavra = 11
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace?"
+
+[[ocorrencias]]
+verso = "2Rs 4.26"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

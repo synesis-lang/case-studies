@@ -1,0 +1,42 @@
+SOURCE @sl_35_20
+END SOURCE
+
+ITEM @sl_35_20
+    verso: Sl 35.20
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: inimigos não falam e inventam tramas contra os calmos
+    trecho_kjv: For they speak not peace
+    evidencia: Negativa: they (ayav, [implícito]) speak (davar_v) not peace (shalom); shalom é o objeto do verbo yedaberu em oração negada com lo.
+    chain: ayav -> EXERCE -> davar_v -> INCIDE_SOBRE -> shalom
+    nota: O sujeito ayav é implícito no hebraico (verbo na 3ª pessoa plural); a KJV completa com 'they'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כִּי לֹא שָׁלוֹם יְדַבֵּרוּ
+    passage: Psa 35:20
+    contexto: Sl 35.17-23
+    estado: proposed
+END ITEM
+
+ITEM @sl_35_20
+    verso: Sl 35.20
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: inimigos não falam e inventam tramas contra os calmos
+    trecho_kjv: For they speak not peace: but they devise deceitful matters against them that are quiet in the land.
+    evidencia: Oposição explícita: as tramas (mirmah) dos inimigos (ayav, [implícito]) se opõem ao que eles não falam (shalom); a segunda metade da frase contrasta o que dizem com o que não dizem.
+    chain: shalom -> OPOE_SE_A -> mirmah
+    nota: O sujeito ayav é implícito no hebraico; a KJV completa com 'they'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לֹא שָׁלוֹם יְדַבֵּרוּ וְעַל רִגְעֵי־אֶרֶץ דִּבְרֵי מִרְמוֹת יַחֲשֹׁבוּן
+    passage: Psa 35:20
+    contexto: Sl 35.17-23
+    estado: proposed
+END ITEM

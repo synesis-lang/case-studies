@@ -1,0 +1,62 @@
+SOURCE @lv_7_32
+END SOURCE
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    passage: Lev 7:32
+    palavra: 8
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: coxa direita é dada ao sacerdote
+    contexto: oferta
+    trecho_kjv: And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings.
+    trecho_he: מִזִּבְחֵי שַׁלְמֵיכֶם
+    evidencia: "mizvḥê šalmêkem" é genitivo: as "sacrifices" são qualificadas como "of your peace offerings", não coordenadas com elas.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A zevach
+END ITEM
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    passage: Lev 7:32
+    palavra: 8
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: coxa direita é dada ao sacerdote
+    contexto: oferta
+    trecho_kjv: And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings.
+    trecho_he: שׁוֹק הַיָּמִין תִּתְּנוּ תְרוּמָה לַכֹּהֵן מִזִּבְחֵי שַׁלְמֵיכֶם
+    evidencia: O ombro não procede das ofertas de paz; é o ombro que vem das "sacrifices of your peace offerings".
+    chain: shoq -> PROCEDE_DE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem PROCEDE_DE shoq
+END ITEM
+
+ITEM @lv_7_32
+    verso: Lv 7.32
+    passage: Lev 7:32
+    palavra: 8
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: coxa direita é dada ao sacerdote
+    contexto: oferta
+    trecho_kjv: And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings.
+    trecho_he: שַׁלְמֵיכֶם
+    evidencia: [implícito] "your" (= ben_n) é o possuidor das ofertas de paz, não destinatário; possuidor é EXERCE.
+    chain: ben_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem DIRIGE_SE_A ben_n
+END ITEM

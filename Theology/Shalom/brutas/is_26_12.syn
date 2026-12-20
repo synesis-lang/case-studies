@@ -1,0 +1,43 @@
+SOURCE @is_26_12
+END SOURCE
+
+ITEM @is_26_12
+    verso: Is 26.12
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O povo afirma que o SENHOR estabelecerá o bem-estar para eles
+    trecho_kjv: LORD, thou wilt ordain peace for us
+    evidencia: the LORD (yhwh) é o sujeito do verbo tishpot (shafat_v), que estabelece shalom (shalom) para o povo; a oração afirma que isso acontecerá.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: O verbo hebraico é tishpot (shafat_v, 'estabelecer'), não da raiz שׁלם; a KJV traduz 'ordain'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יְהוָה תִּשְׁפֹּת שָׁלוֹם לָנוּ
+    passage: Isa 26:12
+    contexto: Is 26.9-15
+    estado: proposed
+END ITEM
+
+ITEM @is_26_12
+    verso: Is 26.12
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O povo afirma que o SENHOR estabelecerá o bem-estar para eles
+    trecho_kjv: LORD, thou wilt ordain peace for us
+    evidencia: [implícito] us é o pronome lanu, referente a yeshayahu e yehudah, beneficiário do shalom (shalom) estabelecido pelo verbo tishpot (shafat_v).
+    chain: shalom -> DIRIGE_SE_A -> yeshayahu
+    chain: shalom -> DIRIGE_SE_A -> yehudah
+    nota: O pronome lanu inclui tanto o profeta quanto o povo de Judá.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לָנוּ
+    passage: Isa 26:12
+    contexto: Is 26.9-15
+    estado: proposed
+END ITEM

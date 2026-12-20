@@ -1,0 +1,50 @@
+# Recorte Nm 6.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_6_17"
+versos = "Nm 6.17"
+passage = "Num 6:17"
+contexto = "Nm 6.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 6.17"
+kjv = "And he shall offer the ram for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread: the priest shall offer also his meat offering, and his drink offering."
+he = "וְאֶת־הָאַיִל יַעֲשֶׂה זֶבַח שְׁלָמִים לַיהוָה עַל סַל הַמַּצּוֹת וְעָשָׂה הַכֹּהֵן אֶת־מִנְחָתוֹ וְאֶת־נִסְכּוֹ׃"
+translit = "veet haayil yaaseh zevach shelamim layhvah al sal hamatsot veasah hakohen et minchato veet nisko"
+contexto_referencia = "Nm 6.14-20"
+contexto_kjv = "(14) And he shall offer his offering unto the LORD, one he lamb of the first year without blemish for a burnt offering, and one ewe lamb of the first year without blemish for a sin offering, and one ram without blemish for peace offerings, (15) And a basket of unleavened bread, cakes of fine flour mingled with oil, and wafers of unleavened bread anointed with oil, and their meat offering, and their drink offerings. (16) And the priest shall bring them before the LORD, and shall offer his sin offering, and his burnt offering: (17) And he shall offer the ram for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread: the priest shall offer also his meat offering, and his drink offering. (18) And the Nazarite shall shave the head of his separation at the door of the tabernacle of the congregation, and shall take the hair of the head of his separation, and put it in the fire which is under the sacrifice of the peace offerings. (19) And the priest shall take the sodden shoulder of the ram, and one unleavened cake out of the basket, and one unleavened wafer, and shall put them upon the hands of the Nazarite, after the hair of his separation is shaven: (20) And the priest shall wave them for a wave offering before the LORD: this is holy for the priest, with the wave breast and heave shoulder: and after that the Nazarite may drink wine."
+
+[palavras]
+lista = [
+    "2 | haayil | NÓ ayil | subst. | ram",
+    "3 | yaaseh | NÓ asah | verbo | he will offer | sujeito: kohen; objeto: ayil",
+    "4 | zevach | NÓ zevach | subst. | a sacrifice",
+    "5 | shelamim | NÓ shelem | subst. | of peace offerings",
+    "6 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "8 | sal | NÓ sal | subst. | the basket",
+    "9 | hamatsot | NÓ matsah | subst. | the unleavened bread(s)",
+    "10 | veasah | NÓ asah | verbo | he will offer | sujeito: kohen; objeto: minchah, nesekh",
+    "11 | hakohen | NÓ kohen | subst. | priest",
+    "13 | minchato | NÓ minchah | subst. | offering",
+    "13 | minchato | pronome 'its grain' = ayil",
+    "15 | nisko | NÓ nesekh | subst. | offering",
+    "15 | nisko | pronome 'its drink' = ayil",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְאֶת־", "2 הָאַיִל", "3 יַעֲשֶׂה", "4 זֶבַח", "5 שְׁלָמִים", "6 לַיהוָה", "7 עַל", "8 סַל", "9 הַמַּצּוֹת", "10 וְעָשָׂה", "11 הַכֹּהֵן", "12 אֶת־", "13 מִנְחָתוֹ", "14 וְאֶת־", "15 נִסְכּוֹ"]
+morfologia = ["2 ayil Ncmsa", "3 asah Vqi3ms", "4 zevach Ncmsc", "5 shelem Ncmpa", "6 yhwh Np", "8 sal Ncmsc", "9 matsah Ncfpa", "10 asah Vqq3ms", "11 kohen Ncmsa", "13 minchah Ncfsc sufixo", "15 nesekh Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Nm 6.17"
+palavra = 5
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "of peace offerings"

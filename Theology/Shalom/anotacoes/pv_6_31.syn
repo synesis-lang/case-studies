@@ -1,0 +1,42 @@
+SOURCE @pv_6_31
+END SOURCE
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    passage: Pro 6:31
+    palavra: 2
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto paga sete vezes
+    contexto: restituicao
+    trecho_kjv: But if he be found, he shall restore sevenfold; he shall give all the substance of his house.
+    trecho_he: וְנִמְצָא יְשַׁלֵּם
+    evidencia: "if he be found, he shall restore" — a restituição procede de ser encontrado, e não o contrário; a direção está trocada.
+    chain: shalam -> PROCEDE_DE -> matsa
+    estado: revised
+    revisao: Revisão automática: antes, matsa PROCEDE_DE shalam
+END ITEM
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    passage: Pro 6:31
+    palavra: 2
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto paga sete vezes
+    contexto: restituicao
+    trecho_kjv: he shall restore sevenfold; he shall give all the substance of his house
+    trecho_he: יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן
+    evidencia: he é o sujeito de yeshalem (shalam) e de yiten (natan_v); hon (wealth) é o objeto de yiten, e kol (all) o quantifica integralmente.
+    chain: shalam -> ASSOCIA_SE_A -> natan_v
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    estado: proposed
+END ITEM

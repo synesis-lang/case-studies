@@ -1,0 +1,82 @@
+SOURCE @lv_3_1
+END SOURCE
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    palavra: 3
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta do rebanho trazida como sacrifício ao SENHOR
+    trecho_kjv: And if his oblation be a sacrifice of peace offering, if he offer it of the herd
+    evidencia: shelem (shelem) é o complemento de zevach (zevach) no estado construto, especificando o tipo de sacrifício; a frase condicional afirma a oferta como sacrifício de shelem.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O termo_kjv 'offering' traduz a expressão 'sacrifice of peace offering', que corresponde ao hebraico zevach shelamim.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: אִם־זֶבַח שְׁלָמִים
+    passage: Lev 3:1
+    contexto: Lv 2.14-3.4
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    palavra: 3
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta do rebanho trazida como sacrifício ao SENHOR
+    trecho_kjv: And if his oblation be a sacrifice of peace offering
+    evidencia: [implícito] his é o sufixo pronominal que se refere a nefesh, possuidor da oblação (qorban) identificada como shelem (shelem).
+    chain: shelem -> DIRIGE_SE_A -> nefesh
+    nota: O possessivo 'his' em 'his oblation' liga a oferta ao dono; a KJV usa 'his oblation' para hebraico qorban, que é qualificado por shelem.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְאִם־זֶבַח שְׁלָמִים קָרְבָּנוֹ
+    passage: Lev 3:1
+    contexto: Lv 2.14-3.4
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    palavra: 3
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta do rebanho trazida como sacrifício ao SENHOR
+    trecho_kjv: And if his oblation be a sacrifice of peace offering, if he offer it of the herd
+    evidencia: shelem (shelem) é a oblação (qorban) que nefesh (sujeito implícito, o dono) apresenta (qarav) como sacrifício do rebanho (baqar).
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    nota: O rebanho (baqar) é a fonte do animal oferecido como shelem; o texto delimita a área da oferta.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים קָרְבָּנוֹ אִם מִן־הַבָּקָר
+    passage: Lev 3:1
+    contexto: Lv 2.14-3.4
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_1
+    verso: Lv 3.1
+    palavra: 3
+    lema: shelem
+    termo_kjv: offering
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta do rebanho trazida como sacrifício ao SENHOR
+    trecho_kjv: he shall offer it without blemish before the LORD
+    evidencia: [implícito] it é o pronome que se refere a shelem (shelem); o dono (nefesh, sujeito implícito) apresenta (qarav) a oferta sem defeito (tamim) diante de yhwh.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O verbo qarav (yaqrivenu) no versículo 15 retoma a oferta identificada como shelem no versículo 3; a direção é ao SENHOR (lifne yhwh).
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים [...] תָּמִים יַקְרִיבֶנּוּ לִפְנֵי יְהוָה
+    passage: Lev 3:1
+    contexto: Lv 2.14-3.4
+    estado: proposed
+END ITEM

@@ -1,0 +1,56 @@
+# Recorte Ex 22.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_9"
+versos = "Ex 22.9"
+passage = "Exo 22:9"
+contexto = "Ex 22.6-12"
+verso_hebraico = "22.8"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.9"
+kjv = "For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing, which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour."
+he = "עַל־כָּל־דְּבַר־פֶּשַׁע עַל־שׁוֹר עַל־חֲמוֹר עַל־שֶׂה עַל־שַׂלְמָה עַל־כָּל־אֲבֵדָה אֲשֶׁר יֹאמַר כִּי־הוּא זֶה עַד הָאֱלֹהִים יָבֹא דְּבַר־שְׁנֵיהֶם אֲשֶׁר יַרְשִׁיעֻן אֱלֹהִים יְשַׁלֵּם שְׁנַיִם לְרֵעֵהוּ׃"
+translit = "al kal devar pesha al shor al chamor al seh al salmah al kal avedah asher yomar ki hu zeh ad haelohim yavo devar shenehem asher yarshiun elohim yeshalem shenayim lereehu"
+contexto_referencia = "Ex 22.6-12"
+contexto_kjv = "(6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution. (7) If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double. (8) If the thief be not found, then the master of the house shall be brought unto the judges, to see whether he have put his hand unto his neighbour's goods. (9) For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing, which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour. (10) If a man deliver unto his neighbour an ass, or an ox, or a sheep, or any beast, to keep; and it die, or be hurt, or driven away, no man seeing it: (11) Then shall an oath of the LORD be between them both, that he hath not put his hand unto his neighbour's goods; and the owner of it shall accept thereof, and he shall not make it good. (12) And if it be stolen from him, he shall make restitution unto the owner thereof."
+
+[palavras]
+lista = [
+    "2 | kal | NÓ kol | subst. | every",
+    "3 | devar | NÓ davar | subst. | matter",
+    "4 | pesha | NÓ pesha | subst. | of transgression",
+    "6 | shor | NÓ shor | subst. | an ox",
+    "8 | chamor | NÓ chamor | subst. | a donkey",
+    "10 | seh | NÓ seh | subst. | a sheep",
+    "12 | salmah | NÓ salmah | subst. | a garment",
+    "14 | kal | NÓ kol | subst. | every",
+    "15 | avedah | NÓ avedah | subst. | thing lost",
+    "17 | yomar | NÓ amar | verbo | anyone will say",
+    "20 | zeh | pronome 'this' = shor, chamor, seh, salmah, avedah",
+    "22 | haelohim | NÓ elohim | subst. | judges",
+    "23 | yavo | NÓ bo | verbo | it will come | sujeito: davar",
+    "24 | devar | NÓ davar | subst. | the case",
+    "27 | yarshiun | NÓ rasha | verbo | they | sujeito: elohim",
+    "28 | elohim | NÓ elohim | subst. | [the] judges",
+    "29 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: rasha",
+    "31 | lereehu | NÓ rea | subst. | neighbor",
+    "31 | lereehu | pronome 'his' = rasha",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 עַל־", "2 כָּל־", "3 דְּבַר־", "4 פֶּשַׁע", "5 עַל־", "6 שׁוֹר", "7 עַל־", "8 חֲמוֹר", "9 עַל־", "10 שֶׂה", "11 עַל־", "12 שַׂלְמָה", "13 עַל־", "14 כָּל־", "15 אֲבֵדָה", "16 אֲשֶׁר", "17 יֹאמַר", "18 כִּי־", "19 הוּא", "20 זֶה", "21 עַד", "22 הָאֱלֹהִים", "23 יָבֹא", "24 דְּבַר־", "25 שְׁנֵיהֶם", "26 אֲשֶׁר", "27 יַרְשִׁיעֻן", "28 אֱלֹהִים", "29 יְשַׁלֵּם", "30 שְׁנַיִם", "31 לְרֵעֵהוּ"]
+morfologia = ["2 kol Ncmsc", "3 davar Ncmsc", "4 pesha Ncmsa", "6 shor Ncmsa", "8 chamor Ncbsa", "10 seh Ncbsa", "12 salmah Ncfsa", "14 kol Ncmsc", "15 avedah Ncfsa", "17 amar Vqi3ms", "22 elohim Ncmpa", "23 bo Vqi3ms", "24 davar Ncmsc", "27 rasha Vhi3mp sufixo", "28 elohim Ncmpa", "29 shalam Vpi3ms", "31 rea Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Ex 22.9"
+palavra = 29
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "pay"
+glosa = "he will make restitution"

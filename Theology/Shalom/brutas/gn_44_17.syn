@@ -1,0 +1,23 @@
+SOURCE @gn_44_17
+END SOURCE
+
+ITEM @gn_44_17
+    verso: Gn 44.17
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: José ordena que os irmãos subam ao pai
+    trecho_kjv: and as for you, get you up in peace unto your father.
+    evidencia: [implícito] yosef é o sujeito do verbo alah (ir) que as palavras veatem (vós) e leshalom (com paz) acompanham; a frase ordena que os irmãos subam ao pai (av), e shalom funciona como modo dessa subida.
+    chain: yosef -> DESEJA -> shalom -> MEIO_DE -> alah_v
+    chain: shalom -> DIRIGE_SE_A -> yehudah
+    nota: A preposição le- (leshalom) indica modo ou qualidade da ação de subir; a KJV traduz com o advérbio 'in peace'.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וְאַתֶּם עֲלוּ לְשָׁלוֹם אֶל־אֲבִיכֶם
+    passage: Gen 44:17
+    contexto: Gn 44.14-20
+    estado: proposed
+END ITEM

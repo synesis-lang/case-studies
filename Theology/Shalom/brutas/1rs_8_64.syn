@@ -1,0 +1,45 @@
+SOURCE @1rs_8_64
+END SOURCE
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    palavra: 21
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: oferta de gordura das ofertas pacíficas no pátio
+    trecho_kjv: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings
+    evidencia: the king (melekh) é o sujeito do verbo asah (oferecer), e shelem (oferta pacífica) aparece como objeto junto com olah e minchah; chelev (gordura) é o que se oferece de shelem.
+    chain: melekh -> EXERCE -> asah -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    chain: chelev -> ASSOCIA_SE_A -> shelem
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: כִּי־עָשָׂה שָׁם אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    passage: 1Ki 8:64
+    contexto: 1Rs 8.61-9.1
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    palavra: 36
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: o altar de bronze era pequeno para as ofertas
+    trecho_kjv: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings
+    evidencia: mizbeach (altar) é o sujeito do verbo kul (contar, conter), e shelem (oferta pacífica) é o objeto junto com olah e minchah; o altar não era grande o bastante para conter as ofertas.
+    chain: mizbeach -> EXERCE -> kul -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: קָטֹן מֵהָכִיל אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    passage: 1Ki 8:64
+    contexto: 1Rs 8.61-9.1
+    estado: proposed
+END ITEM

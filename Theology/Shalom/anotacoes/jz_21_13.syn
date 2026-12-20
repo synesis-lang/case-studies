@@ -1,0 +1,42 @@
+SOURCE @jz_21_13
+END SOURCE
+
+ITEM @jz_21_13
+    verso: Jz 21.13
+    passage: Jdg 21:13
+    palavra: 13
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: assembleia manda oferecer paz aos benjamitas escondidos na rocha
+    contexto: acordo
+    trecho_kjv: And the whole congregation sent some to speak to the children of Benjamin that were in the rock Rimmon, and to call peaceably unto them
+    trecho_he: הָעֵדָה [...] שָׁלוֹם
+    evidencia: the congregation (edah) é o sujeito do verbo qara (vayiqreu), que proclama shalom como objeto direto; lahem (pronom 'them' = ben_n) indica o destinatário da proclamação.
+    chain: edah -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como advérbio 'peaceably', enquanto o hebraico é o substantivo shalom, objeto do verbo qara ('proclamaram-lhes shalom').
+    estado: proposed
+END ITEM
+
+ITEM @jz_21_13
+    verso: Jz 21.13
+    passage: Jdg 21:13
+    palavra: 13
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: assembleia manda oferecer paz aos benjamitas escondidos na rocha
+    contexto: acordo
+    trecho_kjv: And the whole congregation sent some to speak to the children of Benjamin that were in the rock Rimmon, and to call peaceably unto them.
+    trecho_he: וַיִּקְרְאוּ לָהֶם שָׁלוֹם
+    evidencia: Em 'vayiqreu lahem shalom' o shalom é o objeto chamado ('they proclaimed peace'), não quem dirige; o destinatário ('lahem' = ben_n) é de edah/qara.
+    chain: qara -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ben_n
+END ITEM

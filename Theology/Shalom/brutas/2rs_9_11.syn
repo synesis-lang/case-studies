@@ -1,0 +1,22 @@
+SOURCE @2rs_9_11
+END SOURCE
+
+ITEM @2rs_9_11
+    verso: 2Rs 9.11
+    palavra: 8
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: servo pergunta a Jehu se tudo está bem
+    trecho_kjv: Is all well?
+    evidencia: [implícito] o servo (eved) que pergunta é o sujeito oculto da pergunta; ele dirige a pergunta pelo bem-estar (shalom) a Jehu (yehu), a quem se dirige o sufixo 'him' (lo) no início da frase.
+    chain: yehu -> DESEJA -> shalom -> DIRIGE_SE_A -> yehu
+    nota: A KJV traduz hashalom como 'well' em 'Is all well?', fórmula de saudação interrogativa.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וַיֹּאמֶר לוֹ הֲשָׁלוֹם
+    passage: 2Ki 9:11
+    contexto: 2Rs 9.8-14
+    estado: proposed
+END ITEM

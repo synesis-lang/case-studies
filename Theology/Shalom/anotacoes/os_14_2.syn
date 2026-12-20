@@ -1,0 +1,62 @@
+SOURCE @os_14_2
+END SOURCE
+
+ITEM @os_14_2
+    verso: Os 14.2
+    passage: Hos 14:2
+    palavra: 14
+    forma_he: וּנְשַׁלְּמָה
+    translit: unshalemah
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo promete a Deus, no lugar de bois, o louvor dos lábios
+    contexto: voto; alianca
+    trecho_kjv: so will we render the calves of our lips
+    trecho_he: וּנְשַׁלְּמָה
+    evidencia: [implícito] will we render (unshalemah) é verbo em pi'el, primeira pessoa plural, sujeito [implícito] yisrael; o objeto é bulls (par), o que se paga; calves of our lips (farim sefatenu) é genitivo que qualifica o que se paga
+    chain: yisrael -> EXERCE -> shalam
+    nota: O pi'el de unshalemah indica o pagamento de um valor ou restituição; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @os_14_2
+    verso: Os 14.2
+    passage: Hos 14:2
+    palavra: 14
+    forma_he: וּנְשַׁלְּמָה
+    translit: unshalemah
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo promete a Deus, no lugar de bois, o louvor dos lábios
+    contexto: voto; alianca
+    trecho_kjv: so will we render the calves of our lips
+    trecho_he: וּנְשַׁלְּמָה פָרִים
+    evidencia: will we render (unshalemah) é verbo em pi'el, primeira pessoa plural, sujeito [implícito] yisrael; o objeto é bulls (par), o que se paga; calves of our lips (farim sefatenu) é genitivo que qualifica o que se paga
+    chain: shalam -> INCIDE_SOBRE -> par
+    nota: O pi'el de unshalemah indica o pagamento de um valor ou restituição; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @os_14_2
+    verso: Os 14.2
+    passage: Hos 14:2
+    palavra: 14
+    forma_he: וּנְשַׁלְּמָה
+    translit: unshalemah
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: povo promete a Deus, no lugar de bois, o louvor dos lábios
+    contexto: voto; alianca
+    trecho_kjv: Take with you words, and turn to the LORD: say unto him, Take away all iniquity, and receive us graciously: so will we render the calves of our lips.
+    trecho_he: יְהוָה אִמְרוּ אֵלָיו כָּל־תִּשָּׂא עָוֺן וְקַח־טוֹב וּנְשַׁלְּמָה
+    evidencia: "say unto him... receive us graciously: so will we render" — a oferta é feita a YHWH
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

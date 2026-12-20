@@ -1,0 +1,22 @@
+SOURCE @js_11_19
+END SOURCE
+
+ITEM @js_11_19
+    verso: Js 11.19
+    palavra: 5
+    lema: shalam
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Nenhuma cidade fez acordo com Israel, salvo Gibeon
+    trecho_kjv: There was not a city that made peace with the children of Israel
+    evidencia: [implícito] a cidade (ir) é o sujeito do verbo hishlimah (shalam), negado por lo (não); el (a/para) liga o verbo a bene yisrael (filhos de Israel), o destinatário do acordo.
+    chain: ir -> EXERCE -> shalam -> DIRIGE_SE_A -> yisrael
+    nota: A negação (lo) indica que nenhuma cidade fez acordo com Israel, exceto os hiveus de Gibeon.
+    forma_he: הִשְׁלִימָה
+    translit: hishlimah
+    trecho_he: לֹא־הָיְתָה עִיר אֲשֶׁר הִשְׁלִימָה אֶל־בְּנֵי יִשְׂרָאֵל
+    passage: Jos 11:19
+    contexto: Js 11.16-22
+    estado: proposed
+END ITEM

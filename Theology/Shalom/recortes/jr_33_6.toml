@@ -1,0 +1,49 @@
+# Recorte Jr 33.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_33_6"
+versos = "Jr 33.6"
+passage = "Jer 33:6"
+contexto = "Jr 33.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 33.6"
+kjv = "Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth."
+he = "הִנְנִי מַעֲלֶה־לָּהּ אֲרֻכָה וּמַרְפֵּא וּרְפָאתִים וְגִלֵּיתִי לָהֶם עֲתֶרֶת שָׁלוֹם וֶאֱמֶת׃"
+translit = "hinni maaleh lah arukhah umarpe urfatim vegileti lahem ateret shalom veemet"
+contexto_referencia = "Jr 33.3-9"
+contexto_kjv = "(3) Call unto me, and I will answer thee, and shew thee great and mighty things, which thou knowest not. (4) For thus saith the LORD, the God of Israel, concerning the houses of this city, and concerning the houses of the kings of Judah, which are thrown down by the mounts, and by the sword; (5) They come to fight with the Chaldeans, but it is to fill them with the dead bodies of men, whom I have slain in mine anger and in my fury, and for all whose wickedness I have hid my face from this city. (6) Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth. (7) And I will cause the captivity of Judah and the captivity of Israel to return, and will build them, as at the first. (8) And I will cleanse them from all their iniquity, whereby they have sinned against me; and I will pardon all their iniquities, whereby they have sinned, and whereby they have transgressed against me. (9) And it shall be to me a name of joy, a praise and an honour before all the nations of the earth, which shall hear all the good that I do unto them: and they shall fear and tremble for all the goodness and for all the prosperity that I procure unto it."
+
+[palavras]
+lista = [
+    "1 | hinni | pronome 'I' = yhwh",
+    "2 | maaleh | NÓ alah_v | verbo | [will] bring up | sujeito: arukhah, marpe",
+    "3 | lah | pronome 'it' = ir",
+    "4 | arukhah | NÓ arukhah | subst. | healing",
+    "5 | umarpe | NÓ marpe | subst. | healing",
+    "6 | urfatim | NÓ rafa | verbo | I | sujeito: yhwh",
+    "6 | urfatim | pronome 'will heal them' = yehudah",
+    "7 | vegileti | NÓ galah | verbo | I will uncover | sujeito: yhwh; objeto: ateret_n",
+    "8 | lahem | pronome 'them' = yehudah",
+    "9 | ateret | NÓ ateret_n | subst. | an abundance",
+    "10 | shalom | NÓ shalom | subst. | of well-being",
+    "11 | veemet | NÓ emet | subst. | faithfulness",
+]
+referentes_fora_do_verso = ["ir", "yehudah", "yhwh"]
+nomes_no_contexto = ["kasdim", "yisrael"]
+
+[analise]
+formas = ["1 הִנְנִי", "2 מַעֲלֶה־", "3 לָּהּ", "4 אֲרֻכָה", "5 וּמַרְפֵּא", "6 וּרְפָאתִים", "7 וְגִלֵּיתִי", "8 לָהֶם", "9 עֲתֶרֶת", "10 שָׁלוֹם", "11 וֶאֱמֶת"]
+morfologia = ["2 alah_v Vhrmsa", "4 arukhah Ncfsa", "5 marpe Ncmsa", "6 rafa Vqq1cs sufixo", "7 galah Vpq1cs", "9 ateret_n Ncfsc", "10 shalom Ncmsa", "11 emet Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 33.6"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of well-being"

@@ -1,0 +1,63 @@
+SOURCE @ex_4_18
+END SOURCE
+
+ITEM @ex_4_18
+    verso: Ex 4.18
+    passage: Exo 4:18
+    palavra: 23
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jetro deixa Moisés voltar ao Egito
+    contexto: despedida
+    trecho_kjv: And Jethro said to Moses, Go in peace
+    trecho_he: יִתְרוֹ לְמֹשֶׁה לֵךְ לְשָׁלוֹם
+    evidencia: yitro é o sujeito do verbo amar (vayomer, "said") e, como parte de uma fórmula de despedida, deseja shalom (leshalom) a mosheh (lemosheh). A preposição le ("in peace") qualifica o verbo lekh ("go"), indicando a maneira como Mosé deve ir.
+    chain: yitro -> DESEJA -> shalom
+    nota: Fórmula de despedida: "Go in peace" traduz lekh leshalom, literalmente "vai [em/para] shalom". A preposição le com o substantivo shalom funciona como qualificador do verbo de ir.
+    estado: to_confirm
+    revisao: Revisão automática: "Go in peace" pode ser apenas fórmula de despedida/bênção, não desejo explícito de paz por parte de Jethro.
+END ITEM
+
+ITEM @ex_4_18
+    verso: Ex 4.18
+    passage: Exo 4:18
+    palavra: 23
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jetro deixa Moisés voltar ao Egito
+    contexto: despedida
+    trecho_kjv: And Jethro said to Moses, Go in peace
+    trecho_he: לְמֹשֶׁה לֵךְ לְשָׁלוֹם
+    evidencia: yitro é o sujeito do verbo amar (vayomer, "said") e, como parte de uma fórmula de despedida, deseja shalom (leshalom) a mosheh (lemosheh). A preposição le ("in peace") qualifica o verbo lekh ("go"), indicando a maneira como Mosé deve ir.
+    chain: shalom -> DIRIGE_SE_A -> mosheh
+    nota: Fórmula de despedida: "Go in peace" traduz lekh leshalom, literalmente "vai [em/para] shalom". A preposição le com o substantivo shalom funciona como qualificador do verbo de ir.
+    estado: proposed
+END ITEM
+
+ITEM @ex_4_18
+    verso: Ex 4.18
+    passage: Exo 4:18
+    palavra: 23
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jetro deixa Moisés voltar ao Egito
+    contexto: despedida
+    trecho_kjv: And Jethro said to Moses, Go in peace
+    trecho_he: לֵךְ לְשָׁלוֹם
+    evidencia: yitro é o sujeito do verbo amar (vayomer, "said") e, como parte de uma fórmula de despedida, deseja shalom (leshalom) a mosheh (lemosheh). A preposição le ("in peace") qualifica o verbo lekh ("go"), indicando a maneira como Mosé deve ir.
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida: "Go in peace" traduz lekh leshalom, literalmente "vai [em/para] shalom". A preposição le com o substantivo shalom funciona como qualificador do verbo de ir.
+    estado: proposed
+END ITEM

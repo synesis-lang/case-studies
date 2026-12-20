@@ -1,0 +1,122 @@
+SOURCE @ez_46_12
+END SOURCE
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 7
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD
+    trecho_he: הַנָּשִׂיא נְדָבָה עוֹלָה אוֹ־שְׁלָמִים
+    evidencia: he (yaaseh, [implícito] = nasi) é o sujeito que prepara shelem (shelamim) como oferta voluntária (nedavah) para yhwh (layhvah); a preposição le denomina o destinatário do sacrifício.
+    chain: nasi -> CONCEDE -> shelem
+    nota: O verbo yaaseh (palavra 2) é traduzido por 'shall prepare' na KJV; a primeira ocorrência de shelem aparece coordenada a olah por 'o' (ou).
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 7
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD
+    trecho_he: שְׁלָמִים נְדָבָה לַיהוָה
+    evidencia: he (yaaseh, [implícito] = nasi) é o sujeito que prepara shelem (shelamim) como oferta voluntária (nedavah) para yhwh (layhvah); a preposição le denomina o destinatário do sacrifício.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O verbo yaaseh (palavra 2) é traduzido por 'shall prepare' na KJV; a primeira ocorrência de shelem aparece coordenada a olah por 'o' (ou).
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 7
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD
+    trecho_he: עוֹלָה אוֹ־שְׁלָמִים
+    evidencia: he (yaaseh, [implícito] = nasi) é o sujeito que prepara shelem (shelamim) como oferta voluntária (nedavah) para yhwh (layhvah); a preposição le denomina o destinatário do sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: O verbo yaaseh (palavra 2) é traduzido por 'shall prepare' na KJV; a primeira ocorrência de shelem aparece coordenada a olah por 'o' (ou).
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 7
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: Now when the prince shall prepare a voluntary burnt offering or peace offerings voluntarily unto the LORD
+    trecho_he: שְׁלָמִים נְדָבָה
+    evidencia: "nedavah olah o shelamim nedavah" — a oferta de livre vontade qualifica e acompanha asOLO e asOF
+    chain: shelem -> ASSOCIA_SE_A -> nedavah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 20
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: and he shall prepare his burnt offering and his peace offerings
+    trecho_he: הַנָּשִׂיא [...] שְׁלָמָיו
+    evidencia: he (veasah, [implícito] = nasi) é o sujeito que oferece shelem (shelamayv) junto com olah (olato); o sufixo possessivo -av marca nasi como o oferecedor dos sacrifícios.
+    chain: nasi -> CONCEDE -> shelem
+    nota: O sufixo possessivo shelamayv (= 'his peace offerings') liga a ocorrência a nasi como oferecedor.
+    estado: proposed
+END ITEM
+
+ITEM @ez_46_12
+    verso: Ez 46.12
+    passage: Ezk 46:12
+    palavra: 20
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe traz uma oferta voluntária
+    contexto: oferta
+    trecho_kjv: and he shall prepare his burnt offering and his peace offerings
+    trecho_he: עֹלָתוֹ וְאֶת־שְׁלָמָיו
+    evidencia: he (veasah, [implícito] = nasi) é o sujeito que oferece shelem (shelamayv) junto com olah (olato); o sufixo possessivo -av marca nasi como o oferecedor dos sacrifícios.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: O sufixo possessivo shelamayv (= 'his peace offerings') liga a ocorrência a nasi como oferecedor.
+    estado: proposed
+END ITEM

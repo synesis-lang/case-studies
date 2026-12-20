@@ -1,0 +1,42 @@
+SOURCE @sl_116_14
+END SOURCE
+
+ITEM @sl_116_14
+    verso: Sl 116.14
+    passage: Psa 116:14
+    palavra: 3
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante do povo
+    contexto: voto
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people.
+    trecho_he: נְדָרַי לַיהוָה אֲשַׁלֵּם
+    evidencia: "pay my vows": neder é o objeto do verbo, não o agente; a direção está invertida.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    estado: revised
+    revisao: Revisão automática: antes, neder INCIDE_SOBRE shalam
+END ITEM
+
+ITEM @sl_116_14
+    verso: Sl 116.14
+    passage: Psa 116:14
+    palavra: 3
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista cumpre os votos diante do povo
+    contexto: voto
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people
+    trecho_he: לַיהוָה אֲשַׁלֵּם
+    evidencia: I (implícito, o salmista) é o sujeito do verbo ashalem (shalam) na primeira pessoa; o objeto direto é nedaray (neder), o que se paga; o destinatário é layhvah (yhwh), introduzido pela preposição lamed.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: O objeto direto (nedaray) aparece antes do verbo em hebraico; a preposição lamed marca yhwh como destinatário do pagamento.
+    estado: proposed
+END ITEM

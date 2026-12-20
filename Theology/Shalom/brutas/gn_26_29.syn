@@ -1,0 +1,22 @@
+SOURCE @gn_26_29
+END SOURCE
+
+ITEM @gn_26_29
+    verso: Gn 26.29
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Abimeleque e comitiva afirmam ter despedido Isaque em paz
+    trecho_kjv: and have sent thee away in peace
+    evidencia: [implícito] we é o sujeito da primeira pessoa plural do verbo shalach (vaneshalechakha), que envia yitschaq; beshalom (shalom) é a circunstância do envio, marcada pela preposição be-. O texto afirma que o despedimento ocorreu em shalom.
+    chain: avimelekh -> EXERCE -> shalach -> MEIO_DE -> shalom
+    nota: O verbo hebraico é shalach (H7978), não da raiz שׁלם; shalom funciona como circunstância do envio.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וַנְּשַׁלֵּחֲךָ בְּשָׁלוֹם
+    passage: Gen 26:29
+    contexto: Gn 26.26-32
+    estado: proposed
+END ITEM

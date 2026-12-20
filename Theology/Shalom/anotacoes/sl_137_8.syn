@@ -1,0 +1,42 @@
+SOURCE @sl_137_8
+END SOURCE
+
+ITEM @sl_137_8
+    verso: Sl 137.8
+    passage: Psa 137:8
+    palavra: 5
+    forma_he: שֶׁיְשַׁלֶּם
+    translit: sheyshalem
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: desejada
+    alcance: delimitado
+    situacao: exilados desejam que a Babilônia receba o que fez
+    contexto: retribuicao
+    trecho_kjv: happy shall he be, that rewardeth thee as thou hast served us
+    trecho_he: בַּת־בָּבֶל הַשְּׁדוּדָה אַשְׁרֵי שֶׁיְשַׁלֶּם
+    evidencia: he é o sujeito do piél (sheyshalem) que retribui (shalam); lakh é o dativo指向 bat (filha da Babilônia), destinatária da retribuição; gemulekh é o objeto direto da retribuição.
+    chain: shalam -> DIRIGE_SE_A -> bat
+    nota: Forma piél com shê de marca interrogativa/exclamativa dependente de ashre; a retribuição é desejada, não afirmada.
+    estado: proposed
+END ITEM
+
+ITEM @sl_137_8
+    verso: Sl 137.8
+    passage: Psa 137:8
+    palavra: 5
+    forma_he: שֶׁיְשַׁלֶּם
+    translit: sheyshalem
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: desejada
+    alcance: delimitado
+    situacao: exilados desejam que a Babilônia receba o que fez
+    contexto: retribuicao
+    trecho_kjv: happy shall he be, that rewardeth thee as thou hast served us
+    trecho_he: שֶׁיְשַׁלֶּם־לָךְ אֶת־גְּמוּלֵךְ
+    evidencia: he é o sujeito do piél (sheyshalem) que retribui (shalam); lakh é o dativo指向 bat (filha da Babilônia), destinatária da retribuição; gemulekh é o objeto direto da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: Forma piél com shê de marca interrogativa/exclamativa dependente de ashre; a retribuição é desejada, não afirmada.
+    estado: proposed
+END ITEM

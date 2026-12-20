@@ -1,0 +1,64 @@
+SOURCE @js_22_23
+END SOURCE
+
+ITEM @js_22_23
+    verso: Js 22.23
+    passage: Jos 22:23
+    palavra: 16
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: tribos do leste negam ter feito altar para sacrificar
+    contexto: oferta
+    trecho_kjv: or if to offer peace offerings thereon
+    trecho_he: עוֹלָה וּמִנְחָה וְאִם־לַעֲשׂוֹת עָלָיו זִבְחֵי שְׁלָמִים
+    evidencia: os filhos de Rúben e de Gade são o sujeito de laasot (fazer) e de lehaalot (ofertar), que se coordenam com a oferta de shelem (oferta pacífica) sobre o mizbeach (altar). A oração condicional ('or if') é hipotética.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: O hebraico traz shelamim (forma plural, Strong H8002), traduzido na KJV como 'peace offerings'; o termo_kjv registra apenas 'peace'.
+    estado: to_confirm
+    revisao: Revisão automática: 'olah uminchah' e 'zivche shelamim' formam uma série de ofertas sobre o altar, mas shelem liga-se gramaticalmente a zevach, não diretamente a olah.
+END ITEM
+
+ITEM @js_22_23
+    verso: Js 22.23
+    passage: Jos 22:23
+    palavra: 16
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: tribos do leste negam ter feito altar para sacrificar
+    contexto: oferta
+    trecho_kjv: or if to offer peace offerings thereon
+    trecho_he: וּמִנְחָה וְאִם־לַעֲשׂוֹת עָלָיו זִבְחֵי שְׁלָמִים
+    evidencia: os filhos de Rúben e de Gade são o sujeito de laasot (fazer) e de lehaalot (ofertar), que se coordenam com a oferta de shelem (oferta pacífica) sobre o mizbeach (altar). A oração condicional ('or if') é hipotética.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: O hebraico traz shelamim (forma plural, Strong H8002), traduzido na KJV como 'peace offerings'; o termo_kjv registra apenas 'peace'.
+    estado: to_confirm
+    revisao: Revisão automática: minchah e shelamim pertencem à mesma enumeração de ofertas ('olah uminchah... zivche shelamim'), mas a coordenação direta é entre olah e minchah.
+END ITEM
+
+ITEM @js_22_23
+    verso: Js 22.23
+    passage: Jos 22:23
+    palavra: 16
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: tribos do leste negam ter feito altar para sacrificar
+    contexto: oferta
+    trecho_kjv: or if to offer peace offerings thereon
+    trecho_he: זִבְחֵי שְׁלָמִים
+    evidencia: shelem não é verbo e não tem mizbeach como objeto; 'alayv' é o objeto de 'laasot', e shelem é genitivo de 'zivche'.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE mizbeach
+END ITEM

@@ -1,0 +1,57 @@
+# Recorte 1Sm 10.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_10_8"
+versos = "1Sm 10.8"
+passage = "1Sa 10:8"
+contexto = "1Sm 10.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 10.8"
+kjv = "And thou shalt go down before me to Gilgal; and, behold, I will come down unto thee, to offer burnt offerings, and to sacrifice sacrifices of peace offerings: seven days shalt thou tarry, till I come to thee, and shew thee what thou shalt do."
+he = "וְיָרַדְתָּ לְפָנַי הַגִּלְגָּל וְהִנֵּה אָנֹכִי יֹרֵד אֵלֶיךָ לְהַעֲלוֹת עֹלוֹת לִזְבֹּחַ זִבְחֵי שְׁלָמִים שִׁבְעַת יָמִים תּוֹחֵל עַד־בּוֹאִי אֵלֶיךָ וְהוֹדַעְתִּי לְךָ אֵת אֲשֶׁר תַּעֲשֶׂה׃"
+translit = "veyaradta lefanay hagilgal vehineh anokhi yored elekha lehaalot olot lizboach zivche shelamim shivat yamim tochel ad boi elekha vehodati lekha et asher taaseh"
+contexto_referencia = "1Sm 10.5-11"
+contexto_kjv = "(5) After that thou shalt come to the hill of God, where is the garrison of the Philistines: and it shall come to pass, when thou art come thither to the city, that thou shalt meet a company of prophets coming down from the high place with a psaltery, and a tabret, and a pipe, and a harp, before them; and they shall prophesy: (6) And the Spirit of the LORD will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man. (7) And let it be, when these signs are come unto thee, that thou do as occasion serve thee; for God is with thee. (8) And thou shalt go down before me to Gilgal; and, behold, I will come down unto thee, to offer burnt offerings, and to sacrifice sacrifices of peace offerings: seven days shalt thou tarry, till I come to thee, and shew thee what thou shalt do. (9) And it was so, that when he had turned his back to go from Samuel, God gave him another heart: and all those signs came to pass that day. (10) And when they came thither to the hill, behold, a company of prophets met him; and the Spirit of God came upon him, and he prophesied among them. (11) And it came to pass, when all that knew him beforetime saw that, behold, he prophesied among the prophets, then the people said one to another, What is this that is come unto the son of Kish? Is Saul also among the prophets?"
+
+[palavras]
+lista = [
+    "1 | veyaradta | NÓ yarad | verbo | you will go down | sujeito: shaul",
+    "2 | lefanay | NÓ paneh | subst. | ahead of",
+    "2 | lefanay | pronome 'me' = shemuel",
+    "3 | hagilgal | NÓ gilgal | subst. | Gilgal",
+    "5 | anokhi | pronome 'I' = shemuel",
+    "6 | yored | NÓ yarad | verbo | [am] about to come down",
+    "7 | elekha | pronome 'you' = shaul",
+    "8 | lehaalot | NÓ alah_v | verbo | offer up | sujeito: shemuel",
+    "9 | olot | NÓ olah | subst. | burnt offerings",
+    "10 | lizboach | NÓ zavach | verbo | sacrifice | sujeito: shemuel; objeto: zevach",
+    "11 | zivche | NÓ zevach | subst. | sacrifices",
+    "12 | shelamim | NÓ shelem | subst. | of peace offerings",
+    "14 | yamim | NÓ yom | subst. | days",
+    "15 | tochel | NÓ yachal | verbo | you will wait | sujeito: shaul",
+    "17 | boi | NÓ bo | verbo | come",
+    "17 | boi | pronome 'I' = shemuel",
+    "18 | elekha | pronome 'you' = shaul",
+    "19 | vehodati | NÓ yada | verbo | I will make known | sujeito: shemuel",
+    "20 | lekha | pronome 'you' = shaul",
+    "23 | taaseh | NÓ asah | verbo | you will do | sujeito: shaul",
+]
+referentes_fora_do_verso = ["shaul", "shemuel"]
+nomes_no_contexto = ["givah", "qish", "yhwh"]
+
+[analise]
+formas = ["1 וְיָרַדְתָּ", "2 לְפָנַי", "3 הַגִּלְגָּל", "4 וְהִנֵּה", "5 אָנֹכִי", "6 יֹרֵד", "7 אֵלֶיךָ", "8 לְהַעֲלוֹת", "9 עֹלוֹת", "10 לִזְבֹּחַ", "11 זִבְחֵי", "12 שְׁלָמִים", "13 שִׁבְעַת", "14 יָמִים", "15 תּוֹחֵל", "16 עַד־", "17 בּוֹאִי", "18 אֵלֶיךָ", "19 וְהוֹדַעְתִּי", "20 לְךָ", "21 אֵת", "22 אֲשֶׁר", "23 תַּעֲשֶׂה"]
+morfologia = ["1 yarad Vqq2ms", "2 paneh Ncbpc sufixo", "3 gilgal Np", "6 yarad Vqrmsa", "8 alah_v Vhc", "9 olah Ncfpa", "10 zavach Vqc", "11 zevach Ncmpc", "12 shelem Ncmpa", "14 yom Ncmpa", "15 yachal Vhj2ms", "17 bo Vqc sufixo", "19 yada Vhq1cs", "23 asah Vqi2ms"]
+
+[[ocorrencias]]
+verso = "1Sm 10.8"
+palavra = 12
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "of peace offerings"

@@ -1,0 +1,42 @@
+SOURCE @jo_23_14
+END SOURCE
+
+ITEM @jo_23_14
+    verso: Jó 23.14
+    passage: Job 23:14
+    palavra: 2
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jó diz que Deus leva a cabo o que decidiu para ele
+    contexto: obra
+    trecho_kjv: For he performeth the thing that is appointed for me
+    trecho_he: יַשְׁלִים
+    evidencia: [implícito] O sujeito oculto do verbo he performeth (yashlim) é eloha, indicado pelo pronome he e pelo contexto do versículo anterior (v.13). O objeto direto é the thing (choq), o decreto que foi determinado para Ió (iyov), como mostra o sufixo pronominal my em appointed for me.
+    chain: eloha -> EXERCE -> shalam
+    nota: O verbo yashlim aqui significa 'cumprir, executar' um decreto, não desejar paz no sentido comum.
+    estado: proposed
+END ITEM
+
+ITEM @jo_23_14
+    verso: Jó 23.14
+    passage: Job 23:14
+    palavra: 2
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jó diz que Deus leva a cabo o que decidiu para ele
+    contexto: obra
+    trecho_kjv: For he performeth the thing that is appointed for me
+    trecho_he: יַשְׁלִים חֻקִּי
+    evidencia: O sujeito oculto do verbo he performeth (yashlim) é eloha, indicado pelo pronome he e pelo contexto do versículo anterior (v.13). O objeto direto é the thing (choq), o decreto que foi determinado para Ió (iyov), como mostra o sufixo pronominal my em appointed for me.
+    chain: shalam -> INCIDE_SOBRE -> choq
+    nota: O verbo yashlim aqui significa 'cumprir, executar' um decreto, não desejar paz no sentido comum.
+    estado: proposed
+END ITEM

@@ -1,0 +1,44 @@
+# Recorte Pv 20.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_20_22"
+versos = "Pv 20.22"
+passage = "Pro 20:22"
+contexto = "Pv 20.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 20.22"
+kjv = "Say not thou, I will recompense evil; but wait on the LORD, and he shall save thee."
+he = "אַל־תֹּאמַר אֲשַׁלְּמָה־רָע קַוֵּה לַיהוָה וְיֹשַׁע לָךְ׃"
+translit = "al tomar ashalemah ra qaveh layhvah veyosha lakh"
+contexto_referencia = "Pv 20.19-25"
+contexto_kjv = "(19) He that goeth about as a talebearer revealeth secrets: therefore meddle not with him that flattereth with his lips. (20) Whoso curseth his father or his mother, his lamp shall be put out in obscure darkness. (21) An inheritance may be gotten hastily at the beginning; but the end thereof shall not be blessed. (22) Say not thou, I will recompense evil; but wait on the LORD, and he shall save thee. (23) Divers weights are an abomination unto the LORD; and a false balance is not good. (24) Man's goings are of the LORD; how can a man then understand his own way? (25) It is a snare to the man who devoureth that which is holy, and after vows to make enquiry."
+
+[palavras]
+lista = [
+    "2 | tomar | NÓ amar | verbo | say | sujeito: ben_n",
+    "3 | ashalemah | NÓ shalam | verbo | I will repay | sujeito: ben_n; objeto: ra",
+    "4 | ra | NÓ ra | adj. | evil",
+    "5 | qaveh | NÓ qavah | verbo | wait | sujeito: ben_n",
+    "6 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "7 | veyosha | NÓ yasha | verbo | that he may deliver | sujeito: yhwh",
+    "8 | lakh | pronome 'you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אַל־", "2 תֹּאמַר", "3 אֲשַׁלְּמָה־", "4 רָע", "5 קַוֵּה", "6 לַיהוָה", "7 וְיֹשַׁע", "8 לָךְ"]
+morfologia = ["2 amar Vqj2ms", "3 shalam Vph1cs", "4 ra Aamsa", "5 qavah Vpv2ms", "6 yhwh Np", "7 yasha Vhi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 20.22"
+palavra = 3
+forma_he = "אֲשַׁלְּמָה"
+translit = "ashalemah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vph1cs"
+termo_kjv = "recompense"
+glosa = "I will repay"

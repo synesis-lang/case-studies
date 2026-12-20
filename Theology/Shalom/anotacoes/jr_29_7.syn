@@ -1,0 +1,103 @@
+SOURCE @jr_29_7
+END SOURCE
+
+ITEM @jr_29_7
+    verso: Jr 29.7
+    passage: Jer 29:7
+    palavra: 3
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+    contexto: cidade
+    trecho_kjv: And seek the peace of the city whither I have caused you to be carried away captives
+    trecho_he: שְׁלוֹם
+    evidencia: [implícito] golah é o sujeito do verbo seek (darash), que tem shalom (shelom) como objeto direto; shalom está em estado construto ligado a ir (hair) pela construção de regência direta.
+    chain: golah -> DESEJA -> shalom
+    nota: O verbo darash (buscar, procurar) marca o objeto direto sem preposição; a KJV traduz 'seek the peace of the city'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_29_7
+    verso: Jr 29.7
+    passage: Jer 29:7
+    palavra: 3
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+    contexto: cidade
+    trecho_kjv: And seek the peace of the city whither I have caused you to be carried away captives
+    trecho_he: שְׁלוֹם הָעִיר
+    evidencia: "the peace of the city": a cidade é quem tem a paz, não a paz residindo na cidade
+    chain: ir -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom RESIDE_EM ir
+END ITEM
+
+ITEM @jr_29_7
+    verso: Jr 29.7
+    passage: Jer 29:7
+    palavra: 14
+    forma_he: בִשְׁלוֹמָהּ
+    translit: vishlomah
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+    contexto: cidade
+    trecho_kjv: for in the peace thereof shall ye have peace
+    trecho_he: הָעִיר [...] בִשְׁלוֹמָהּ
+    evidencia: "vishlomah" = "its peace": o sufixo liga a paz à cidade como sua possuidora
+    chain: ir -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom RESIDE_EM ir
+END ITEM
+
+ITEM @jr_29_7
+    verso: Jr 29.7
+    passage: Jer 29:7
+    palavra: 14
+    forma_he: בִשְׁלוֹמָהּ
+    translit: vishlomah
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+    contexto: cidade
+    trecho_kjv: for in the peace thereof shall ye have peace
+    trecho_he: בִשְׁלוֹמָהּ
+    evidencia: [implícito] golah é o beneficiário do bem-estar futuro: o sufixo pronominal lakhem (= golah) indica a quem pertence o shalom que virá com o bem-estar da cidade.
+    chain: shalom -> DIRIGE_SE_A -> golah
+    nota: O pronome lakhem marca o destinatário do bem-estar futuro.
+    estado: to_confirm
+    revisao: Revisão automática: "in its peace shall ye have peace": o sufixo liga shalom à cidade; o destino a golah é leitura interpretativa
+END ITEM
+
+ITEM @jr_29_7
+    verso: Jr 29.7
+    passage: Jer 29:7
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+    contexto: cidade
+    trecho_kjv: shall ye have peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] golah é o sujeito do verbo hayah (ser, pertencer); shalom (shalom) é o sujeito de yihyeh, indicando que o bem-estar pertencerá aos exilados; o sufixo lakhem (= golah) marca o beneficiário.
+    chain: golah -> EXERCE -> shalom
+    nota: O verbo yihyeh com sujeito shalom e sufixo lakhem indica posse futura do bem-estar pelos exilados.
+    estado: proposed
+END ITEM

@@ -1,0 +1,53 @@
+# Recorte 1Sm 16.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_16_5"
+versos = "1Sm 16.5"
+passage = "1Sa 16:5"
+contexto = "1Sm 16.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 16.5"
+kjv = "And he said, Peaceably: I am come to sacrifice unto the LORD: sanctify yourselves, and come with me to the sacrifice. And he sanctified Jesse and his sons, and called them to the sacrifice."
+he = "וַיֹּאמֶר שָׁלוֹם לִזְבֹּחַ לַיהוָה בָּאתִי הִתְקַדְּשׁוּ וּבָאתֶם אִתִּי בַּזָּבַח וַיְקַדֵּשׁ אֶת־יִשַׁי וְאֶת־בָּנָיו וַיִּקְרָא לָהֶם לַזָּבַח׃"
+translit = "vayomer shalom lizboach layhvah bati hitqadshu uvatem iti bazavach vayqadesh et yishay veet banayv vayiqra lahem lazavach"
+contexto_referencia = "1Sm 16.2-8"
+contexto_kjv = "(2) And Samuel said, How can I go? if Saul hear it, he will kill me. And the LORD said, Take an heifer with thee, and say, I am come to sacrifice to the LORD. (3) And call Jesse to the sacrifice, and I will shew thee what thou shalt do: and thou shalt anoint unto me him whom I name unto thee. (4) And Samuel did that which the LORD spake, and came to Beth-lehem. And the elders of the town trembled at his coming, and said, Comest thou peaceably? (5) And he said, Peaceably: I am come to sacrifice unto the LORD: sanctify yourselves, and come with me to the sacrifice. And he sanctified Jesse and his sons, and called them to the sacrifice. (6) And it came to pass, when they were come, that he looked on Eliab, and said, Surely the LORD's anointed is before him. (7) But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for the Lord seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart. (8) Then Jesse called Abinadab, and made him pass before Samuel. And he said, Neither hath the LORD chosen this."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: shemuel",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | lizboach | NÓ zavach | verbo | sacrifice | sujeito: shemuel",
+    "4 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "5 | bati | NÓ bo | verbo | I have come | sujeito: shemuel",
+    "6 | hitqadshu | NÓ qadash | verbo | consecrate yourselves",
+    "7 | uvatem | NÓ bo | verbo | you will come",
+    "8 | iti | pronome 'me' = shemuel",
+    "9 | bazavach | NÓ zevach | subst. | sacrifice",
+    "10 | vayqadesh | NÓ qadash | verbo | he consecrated | sujeito: shemuel; objeto: yishay, ben_n",
+    "12 | yishay | NÓ yishay | subst. | Jesse",
+    "14 | banayv | NÓ ben_n | subst. | sons",
+    "14 | banayv | pronome 'his' = yishay",
+    "15 | vayiqra | NÓ qara | verbo | he invited | sujeito: shemuel",
+    "16 | lahem | pronome 'them' = yishay, ben_n",
+    "17 | lazavach | NÓ zevach | subst. | sacrifice",
+]
+referentes_fora_do_verso = ["shemuel"]
+nomes_no_contexto = ["avinadav", "bet_h1035", "eliav", "shaul"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 שָׁלוֹם", "3 לִזְבֹּחַ", "4 לַיהוָה", "5 בָּאתִי", "6 הִתְקַדְּשׁוּ", "7 וּבָאתֶם", "8 אִתִּי", "9 בַּזָּבַח", "10 וַיְקַדֵּשׁ", "11 אֶת־", "12 יִשַׁי", "13 וְאֶת־", "14 בָּנָיו", "15 וַיִּקְרָא", "16 לָהֶם", "17 לַזָּבַח"]
+morfologia = ["1 amar Vqw3ms", "2 shalom Ncmsa", "3 zavach Vqc", "4 yhwh Np", "5 bo Vqp1cs", "6 qadash Vtv2mp", "7 bo Vqq2mp", "9 zevach Ncmsa", "10 qadash Vpw3ms", "12 yishay Np", "14 ben_n Ncmpc sufixo", "15 qara Vqw3ms", "17 zevach Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 16.5"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peaceably"
+glosa = "peace"

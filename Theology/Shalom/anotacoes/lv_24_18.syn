@@ -1,0 +1,42 @@
+SOURCE @lv_24_18
+END SOURCE
+
+ITEM @lv_24_18
+    verso: Lv 24.18
+    passage: Lev 24:18
+    palavra: 4
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem mata um animal alheio paga vida por vida
+    contexto: restituicao
+    trecho_kjv: And he that killeth a beast shall make it good; beast for beast
+    trecho_he: וּמַכֵּה נֶפֶשׁ־בְּהֵמָה יְשַׁלְּמֶנָּה
+    evidencia: he é o sujeito do verbo shalam (yeshalemenah), retomando o sujeito de killeth (nakhah); o objeto é o animal (behemah), indicado pelo sufixo -ah em yeshalemenah.
+    chain: nakhah -> EXERCE -> shalam
+    nota: A KJV traduz shalam como 'make it good', sem correspondente direto com a raiz.
+    estado: proposed
+END ITEM
+
+ITEM @lv_24_18
+    verso: Lv 24.18
+    passage: Lev 24:18
+    palavra: 4
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem mata um animal alheio paga vida por vida
+    contexto: restituicao
+    trecho_kjv: And he that killeth a beast shall make it good; beast for beast.
+    trecho_he: בְּהֵמָה יְשַׁלְּמֶנָּה
+    evidencia: O sufixo de 'yeshalemenah' retoma 'behemah' (o animal), que é o que se paga; 'nefesh' é objeto de 'nakhah'.
+    chain: shalam -> INCIDE_SOBRE -> behemah
+    estado: revised
+    revisao: Revisão automática: antes, shalam INCIDE_SOBRE nefesh
+END ITEM

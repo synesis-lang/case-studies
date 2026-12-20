@@ -1,0 +1,82 @@
+SOURCE @ex_21_36
+END SOURCE
+
+ITEM @ex_21_36
+    verso: Ex 21.36
+    passage: Exo 21:36
+    palavra: 12
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: surely
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de boi bravo, avisado, paga boi por boi
+    contexto: restituicao
+    trecho_kjv: he shall surely pay ox for ox
+    trecho_he: בְּעָלָיו שַׁלֵּם
+    evidencia: shalem é o pa'ual (intensivo) que funciona como adverbio da certeza da compensação; o sujeito da oração é baal (dono), implícito no verbo yeshalem da sequência.
+    chain: baal -> EXERCE -> shalam
+    nota: O pa'ual shalem funciona como intensivo adverbial ('certamente'), sem sujeito explícito; a KJV traduz apenas 'surely', sem verbo.
+    estado: to_confirm
+    revisao: Revisão automática: shalem (12) é aqui o adverbial 'surely'; o sujeito 'baal' só está anotado em yeshalem (13), embora seja o agente implícito do mesmo verbo.
+END ITEM
+
+ITEM @ex_21_36
+    verso: Ex 21.36
+    passage: Exo 21:36
+    palavra: 12
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: surely
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de boi bravo, avisado, paga boi por boi
+    contexto: restituicao
+    trecho_kjv: surely pay ox for ox
+    trecho_he: שַׁלֵּם יְשַׁלֵּם שׁוֹר
+    evidencia: shor (touro) aparece como objeto da compensação intensiva shalem; a frase diz ox for ox (shor tachat hashor), delimitando o que se paga.
+    chain: shalam -> INCIDE_SOBRE -> shor
+    nota: O pa'ual shalem funciona como intensivo adverbial; o objeto shor é compartilhado com o verbo finito yeshalem.
+    estado: to_confirm
+    revisao: Revisão automática: o objeto 'shor' está anotado para yeshalem (13); não é claro que shalem (12) governe diretamente 'shor'.
+END ITEM
+
+ITEM @ex_21_36
+    verso: Ex 21.36
+    passage: Exo 21:36
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de boi bravo, avisado, paga boi por boi
+    contexto: restituicao
+    trecho_kjv: he shall surely pay ox for ox
+    trecho_he: בְּעָלָיו שַׁלֵּם יְשַׁלֵּם
+    evidencia: baal (dono) é o sujeito do verbo yeshalem (pi'el, 'fará compensação'); shor é o objeto da compensação.
+    chain: baal -> EXERCE -> shalam
+    estado: proposed
+END ITEM
+
+ITEM @ex_21_36
+    verso: Ex 21.36
+    passage: Exo 21:36
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de boi bravo, avisado, paga boi por boi
+    contexto: restituicao
+    trecho_kjv: pay ox for ox
+    trecho_he: יְשַׁלֵּם שׁוֹר
+    evidencia: shor (touro) é o objeto do verbo yeshalem; a frase delimita o pagamento como ox for ox (shor tachat hashor).
+    chain: shalam -> INCIDE_SOBRE -> shor
+    estado: proposed
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @is_39_8
+END SOURCE
+
+ITEM @is_39_8
+    verso: Is 39.8
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Ezequias comenta a palavra do Senhor recebida de Isaías
+    trecho_kjv: For there shall be peace and truth in my days
+    evidencia: [implícito] my é o sufixo pronominal que se refere a chizqiyahu, o sujeito que fala; shalom é o sujeito do verbo yihyeh (haya), 'haverá', em oração declarativa introduzida por ki.
+    chain: chizqiyahu -> EXERCE -> shalom -> ASSOCIA_SE_A -> emet
+    chain: shalom -> RESIDE_EM -> yom
+    nota: O hebraico diz literalmente 'haverá shalom e emet em meus dias'; a KJV acrescenta o pronome 'my' que o hebraico não tem explicitamente.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כִּי יִהְיֶה שָׁלוֹם וֶאֱמֶת בְּיָמָי
+    passage: Isa 39:8
+    contexto: Is 39.5-40.3
+    estado: proposed
+END ITEM

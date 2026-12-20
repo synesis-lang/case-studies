@@ -1,0 +1,62 @@
+SOURCE @sl_120_7
+END SOURCE
+
+ITEM @sl_120_7
+    verso: Sl 120.7
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salmista declara-se defensor da paz diante de opositores belicosos
+    trecho_kjv: I am for peace: but when I speak, they are for war.
+    evidencia: [implícito] I é o sujeito da elipse verbal que liga shalom (peace) ao salmista: a frase afirma que ele é para a paz.
+    chain: salmista -> EXERCE -> shalom
+    nota: O salmista não é o autor do verso; o referente implícito é o eu da primeira pessoa.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֲנִי־שָׁלוֹם
+    passage: Psa 120:7
+    contexto: Sl 120.4-121.3
+    estado: proposed
+END ITEM
+
+ITEM @sl_120_7
+    verso: Sl 120.7
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Salmista opõe sua posição pela paz à dos opositores belicosos
+    trecho_kjv: I am for peace: but when I speak, they are for war.
+    evidencia: A partícula adversativa ve (but) opõe shalom (peace) a milchamah (war), antítese explícita entre as duas posições.
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: O salmista não é o autor do verso; o referente implícito é o eu da primeira pessoa.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם וְכִי אֲדַבֵּר הֵמָּה לַמִּלְחָמָה
+    passage: Psa 120:7
+    contexto: Sl 120.4-121.3
+    estado: proposed
+END ITEM
+
+ITEM @sl_120_7
+    verso: Sl 120.7
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Falar do salmista provoca reação belicosa dos opositores
+    trecho_kjv: I am for peace: but when I speak, they are for war.
+    evidencia: [implícito] they é hemah, pronome que se refere a sane; o verbo davar (adaber, I speak) é a condição que antecede a reação deles pela guerra.
+    chain: davar_v -> PROCEDE_DE -> shalom
+    nota: O salmista não é o autor do verso; o referente implícito é o eu da primeira pessoa.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם וְכִי אֲדַבֵּר
+    passage: Psa 120:7
+    contexto: Sl 120.4-121.3
+    estado: proposed
+END ITEM

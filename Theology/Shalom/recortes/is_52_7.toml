@@ -1,0 +1,52 @@
+# Recorte Is 52.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_52_7"
+versos = "Is 52.7"
+passage = "Isa 52:7"
+contexto = "Is 52.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 52.7"
+kjv = "How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!"
+he = "מַה־נָּאווּ עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם מְבַשֵּׂר טוֹב מַשְׁמִיעַ יְשׁוּעָה אֹמֵר לְצִיּוֹן מָלַךְ אֱלֹהָיִךְ׃"
+translit = "mah navu al heharim ragle mevaser mashmia shalom mevaser tov mashmia yeshuah omer letsiyon malakh elohayikh"
+contexto_referencia = "Is 52.4-10"
+contexto_kjv = "(4) For thus saith the Lord GOD, My people went down aforetime into Egypt to sojourn there; and the Assyrian oppressed them without cause. (5) Now therefore, what have I here, saith the LORD, that my people is taken away for nought? they that rule over them make them to howl, saith the LORD; and my name continually every day is blasphemed. (6) Therefore my people shall know my name: therefore they shall know in that day that I am he that doth speak: behold, it is I. (7) How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth! (8) Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion. (9) Break forth into joy, sing together, ye waste places of Jerusalem: for the LORD hath comforted his people, he hath redeemed Jerusalem. (10) The LORD hath made bare his holy arm in the eyes of all the nations; and all the ends of the earth shall see the salvation of our God."
+
+[palavras]
+lista = [
+    "2 | navu | NÓ naah | verbo | they are delightful | sujeito: regel",
+    "4 | heharim | NÓ har | subst. | mountains",
+    "5 | ragle | NÓ regel | subst. | [the] feet",
+    "6 | mevaser | NÓ basar_v | verbo | of [one who] bears news",
+    "7 | mashmia | NÓ shama | verbo | [one who] proclaims | sujeito: basar_v",
+    "8 | shalom | NÓ shalom | subst. | peace",
+    "9 | mevaser | NÓ basar_v | verbo | [one who] bears news | sujeito: basar_v; objeto: tov_a",
+    "10 | tov | NÓ tov_a | adj. | good",
+    "11 | mashmia | NÓ shama | verbo | [one who] proclaims | sujeito: basar_v",
+    "12 | yeshuah | NÓ yeshuah | subst. | salvation",
+    "13 | omer | NÓ amar | verbo | [one who] says | sujeito: basar_v; objeto: malakh_v",
+    "14 | letsiyon | NÓ tsiyon | subst. | Zion",
+    "15 | malakh | NÓ malakh_v | verbo | he reigns | sujeito: elohim",
+    "16 | elohayikh | NÓ elohim | subst. | God",
+    "16 | elohayikh | pronome 'your' = tsiyon",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["ashur", "mitsrayim", "yehovih", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 מַה־", "2 נָּאווּ", "3 עַל־", "4 הֶהָרִים", "5 רַגְלֵי", "6 מְבַשֵּׂר", "7 מַשְׁמִיעַ", "8 שָׁלוֹם", "9 מְבַשֵּׂר", "10 טוֹב", "11 מַשְׁמִיעַ", "12 יְשׁוּעָה", "13 אֹמֵר", "14 לְצִיּוֹן", "15 מָלַךְ", "16 אֱלֹהָיִךְ"]
+morfologia = ["2 naah Vqp3cp", "4 har Ncmpa", "5 regel Ncfdc", "6 basar_v Vprmsa", "7 shama Vhrmsa", "8 shalom Ncmsa", "9 basar_v Vprmsa", "10 tov_a Aamsa", "11 shama Vhrmsa", "12 yeshuah Ncfsa", "13 amar Vqrmsa", "14 tsiyon Np", "15 malakh_v Vqp3ms", "16 elohim Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 52.7"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

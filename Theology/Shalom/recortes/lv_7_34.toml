@@ -1,0 +1,57 @@
+# Recorte Lv 7.34 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_34"
+versos = "Lv 7.34"
+passage = "Lev 7:34"
+contexto = "Lv 7.31-37"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.34"
+kjv = "For the wave breast and the heave shoulder have I taken of the children of Israel from off the sacrifices of their peace offerings, and have given them unto Aaron the priest and unto his sons by a statute for ever from among the children of Israel."
+he = "כִּי אֶת־חֲזֵה הַתְּנוּפָה וְאֵת שׁוֹק הַתְּרוּמָה לָקַחְתִּי מֵאֵת בְּנֵי־יִשְׂרָאֵל מִזִּבְחֵי שַׁלְמֵיהֶם וָאֶתֵּן אֹתָם לְאַהֲרֹן הַכֹּהֵן וּלְבָנָיו לְחָק־עוֹלָם מֵאֵת בְּנֵי יִשְׂרָאֵל׃"
+translit = "ki et chazeh hatnufah veet shoq hatrumah laqachti meet bene yisrael mizivche shalmehem vaeten otam leaharon hakohen ulvanayv lechaq olam meet bene yisrael"
+contexto_referencia = "Lv 7.31-37"
+contexto_kjv = "(31) And the priest shall burn the fat upon the altar: but the breast shall be Aaron's and his sons'. (32) And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings. (33) He among the sons of Aaron, that offereth the blood of the peace offerings, and the fat, shall have the right shoulder for his part. (34) For the wave breast and the heave shoulder have I taken of the children of Israel from off the sacrifices of their peace offerings, and have given them unto Aaron the priest and unto his sons by a statute for ever from among the children of Israel. (35) This is the portion of the anointing of Aaron, and of the anointing of his sons, out of the offerings of the LORD made by fire, in the day when he presented them to minister unto the LORD in the priest's office; (36) Which the LORD commanded to be given them of the children of Israel, in the day that he anointed them, by a statute for ever throughout their generations. (37) This is the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings;"
+
+[palavras]
+lista = [
+    "3 | chazeh | NÓ chazeh | subst. | the breast",
+    "4 | hatnufah | NÓ tenufah | subst. | the wave-offering",
+    "6 | shoq | NÓ shoq | subst. | the thigh",
+    "7 | hatrumah | NÓ terumah | subst. | the contribution",
+    "8 | laqachti | NÓ laqach | verbo | I have taken | sujeito: yhwh; objeto: chazeh, shoq",
+    "10 | bene | NÓ ben_n | subst. | the people",
+    "11 | yisrael | NÓ yisrael | subst. | of Israel",
+    "12 | mizivche | NÓ zevach | subst. | the sacrifices",
+    "13 | shalmehem | NÓ shelem | subst. | their peace offerings",
+    "13 | shalmehem | pronome 'their' = ben_n",
+    "14 | vaeten | NÓ natan_v | verbo | I have given | sujeito: yhwh",
+    "15 | otam | pronome 'them' = chazeh, shoq",
+    "16 | leaharon | NÓ aharon | subst. | Aaron",
+    "17 | hakohen | NÓ kohen | subst. | priest",
+    "18 | ulvanayv | NÓ ben_n | subst. | sons",
+    "18 | ulvanayv | pronome 'his' = aharon",
+    "19 | lechaq | NÓ choq | subst. | a prescribed portion",
+    "20 | olam | NÓ olam | subst. | of perpetuity",
+    "22 | bene | NÓ ben_n | subst. | the people",
+    "23 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 אֶת־", "3 חֲזֵה", "4 הַתְּנוּפָה", "5 וְאֵת", "6 שׁוֹק", "7 הַתְּרוּמָה", "8 לָקַחְתִּי", "9 מֵאֵת", "10 בְּנֵי־", "11 יִשְׂרָאֵל", "12 מִזִּבְחֵי", "13 שַׁלְמֵיהֶם", "14 וָאֶתֵּן", "15 אֹתָם", "16 לְאַהֲרֹן", "17 הַכֹּהֵן", "18 וּלְבָנָיו", "19 לְחָק־", "20 עוֹלָם", "21 מֵאֵת", "22 בְּנֵי", "23 יִשְׂרָאֵל"]
+morfologia = ["3 chazeh Ncmsc", "4 tenufah Ncfsa", "6 shoq Ncfsc", "7 terumah Ncfsa", "8 laqach Vqp1cs", "10 ben_n Ncmpc", "11 yisrael Np", "12 zevach Ncmpc", "13 shelem Ncmpc sufixo", "14 natan_v Vqw1cs", "16 aharon Np", "17 kohen Ncmsa", "18 ben_n Ncmpc sufixo", "19 choq Ncmsc", "20 olam Ncmsa", "22 ben_n Ncmpc", "23 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Lv 7.34"
+palavra = 13
+forma_he = "שַׁלְמֵיהֶם"
+translit = "shalmehem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "their peace offerings"

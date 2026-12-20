@@ -1,0 +1,48 @@
+# Recorte Is 48.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_48_18"
+versos = "Is 48.18"
+passage = "Isa 48:18"
+contexto = "Is 48.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 48.18"
+kjv = "O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea:"
+he = "לוּא הִקְשַׁבְתָּ לְמִצְוֺתָי וַיְהִי כַנָּהָר שְׁלוֹמֶךָ וְצִדְקָתְךָ כְּגַלֵּי הַיָּם׃"
+translit = "lu hiqshavta lemitsvotay vayhi khanahar shelomekha vetsidqatkha kegale hayam"
+contexto_referencia = "Is 48.15-21"
+contexto_kjv = "(15) I, even I, have spoken; yea, I have called him: I have brought him, and he shall make his way prosperous. (16) Come ye near unto me, hear ye this; I have not spoken in secret from the beginning; from the time that it was, there am I: and now the Lord GOD, and his Spirit, hath sent me. (17) Thus saith the LORD, thy Redeemer, the Holy One of Israel; I am the LORD thy God which teacheth thee to profit, which leadeth thee by the way that thou shouldest go. (18) O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea: (19) Thy seed also had been as the sand, and the offspring of thy bowels like the gravel thereof; his name should not have been cut off nor destroyed from before me. (20) Go ye forth of Babylon, flee ye from the Chaldeans, with a voice of singing declare ye, tell this, utter it even to the end of the earth; say ye, The LORD hath redeemed his servant Jacob. (21) And they thirsted not when he led them through the deserts: he caused the waters to flow out of the rock for them: he clave the rock also, and the waters gushed out."
+
+[palavras]
+lista = [
+    "2 | hiqshavta | NÓ qashav | verbo | you had paid attention | sujeito: yisrael",
+    "3 | lemitsvotay | NÓ mitsvah | subst. | commandments",
+    "3 | lemitsvotay | pronome 'my' = yhwh",
+    "4 | vayhi | NÓ hayah | verbo | it was | sujeito: shalom",
+    "5 | khanahar | NÓ nahar | subst. | river",
+    "6 | shelomekha | NÓ shalom | subst. | peace",
+    "6 | shelomekha | pronome 'your' = yisrael",
+    "7 | vetsidqatkha | NÓ tsedaqah | subst. | righteousness",
+    "7 | vetsidqatkha | pronome 'your' = yisrael",
+    "8 | kegale | NÓ gal | subst. | the waves",
+    "9 | hayam | NÓ yam | subst. | the sea",
+]
+referentes_fora_do_verso = ["yhwh", "yisrael"]
+nomes_no_contexto = ["bavel", "kasdim", "yaaqov", "yehovih"]
+
+[analise]
+formas = ["1 לוּא", "2 הִקְשַׁבְתָּ", "3 לְמִצְוֺתָי", "4 וַיְהִי", "5 כַנָּהָר", "6 שְׁלוֹמֶךָ", "7 וְצִדְקָתְךָ", "8 כְּגַלֵּי", "9 הַיָּם"]
+morfologia = ["2 qashav Vhp2ms", "3 mitsvah Ncfpc sufixo", "4 hayah Vqw3ms", "5 nahar Ncmsa", "6 shalom Ncmsc sufixo", "7 tsedaqah Ncfsc sufixo", "8 gal Ncmpc", "9 yam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Is 48.18"
+palavra = 6
+forma_he = "שְׁלוֹמֶךָ"
+translit = "shelomekha"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "peace"

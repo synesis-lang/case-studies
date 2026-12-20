@@ -1,0 +1,62 @@
+# Recorte Jr 38.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_38_22"
+versos = "Jr 38.22"
+passage = "Jer 38:22"
+contexto = "Jr 38.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 38.22"
+kjv = "And, behold, all the women that are left in the king of Judah's house shall be brought forth to the king of Babylon's princes, and those women shall say, Thy friends have set thee on, and have prevailed against thee: thy feet are sunk in the mire, and they are turned away back."
+he = "וְהִנֵּה כָל־הַנָּשִׁים אֲשֶׁר נִשְׁאֲרוּ בְּבֵית מֶלֶךְ־יְהוּדָה מוּצָאוֹת אֶל־שָׂרֵי מֶלֶךְ בָּבֶל וְהֵנָּה אֹמְרוֹת הִסִּיתוּךָ וְיָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ הָטְבְּעוּ בַבֹּץ רַגְלֶךָ נָסֹגוּ אָחוֹר׃"
+translit = "vehineh khal hanashim asher nisharu bevet melekh yehudah mutsaot el sare melekh bavel vehenah omrot hisitukha veyakhlu lekha anshe shelomekha hatbeu vabots raglekha nasogu achor"
+contexto_referencia = "Jr 38.19-25"
+contexto_kjv = "(19) And Zedekiah the king said unto Jeremiah, I am afraid of the Jews that are fallen to the Chaldeans, lest they deliver me into their hand, and they mock me. (20) But Jeremiah said, They shall not deliver thee. Obey, I beseech thee, the voice of the LORD, which I speak unto thee: so it shall be well unto thee, and thy soul shall live. (21) But if thou refuse to go forth, this is the word that the LORD hath shewed me: (22) And, behold, all the women that are left in the king of Judah's house shall be brought forth to the king of Babylon's princes, and those women shall say, Thy friends have set thee on, and have prevailed against thee: thy feet are sunk in the mire, and they are turned away back. (23) So they shall bring out all thy wives and thy children to the Chaldeans: and thou shalt not escape out of their hand, but shalt be taken by the hand of the king of Babylon: and thou shalt cause this city to be burned with fire. (24) Then said Zedekiah unto Jeremiah, Let no man know of these words, and thou shalt not die. (25) But if the princes hear that I have talked with thee, and they come unto thee, and say unto thee, Declare unto us now what thou hast said unto the king, hide it not from us, and we will not put thee to death; also what the king said unto thee:"
+
+[palavras]
+lista = [
+    "2 | khal | NÓ kol | subst. | all",
+    "3 | hanashim | NÓ ishah | subst. | women",
+    "5 | nisharu | NÓ shaar_v | verbo | they are left | sujeito: ishah; objeto: ishah",
+    "6 | bevet | NÓ bayit | subst. | the house",
+    "7 | melekh | NÓ melekh | subst. | of the king",
+    "8 | yehudah | NÓ yehudah | subst. | of Judah",
+    "9 | mutsaot | NÓ yatsa | verbo | [are] about to be brought out | objeto: ishah",
+    "11 | sare | NÓ sar | subst. | the commanders",
+    "12 | melekh | NÓ melekh | subst. | of the king",
+    "13 | bavel | NÓ bavel | subst. | of Babylon",
+    "14 | vehenah | pronome 'they' = ishah",
+    "15 | omrot | NÓ amar | verbo | [will be] saying",
+    "16 | hisitukha | NÓ sut | verbo | they | sujeito: ish",
+    "16 | hisitukha | pronome 'misled you' = melekh",
+    "17 | veyakhlu | NÓ yakhol | verbo | they prevailed | sujeito: ish",
+    "18 | lekha | pronome 'you' = melekh",
+    "19 | anshe | NÓ ish | subst. | the people",
+    "20 | shelomekha | NÓ shalom | subst. | your peace",
+    "20 | shelomekha | pronome 'your' = melekh",
+    "21 | hatbeu | NÓ tava | verbo | they are sunk | objeto: regel",
+    "22 | vabots | NÓ bots | subst. | mire",
+    "23 | raglekha | NÓ regel | subst. | feet",
+    "23 | raglekha | pronome 'your' = melekh",
+    "24 | nasogu | NÓ sug | verbo | they have turned | sujeito: ish; objeto: ish",
+    "25 | achor | NÓ achor | subst. | backwards",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["kasdim", "tsidqiyahu", "yhwh", "yirmeyahu"]
+
+[analise]
+formas = ["1 וְהִנֵּה", "2 כָל־", "3 הַנָּשִׁים", "4 אֲשֶׁר", "5 נִשְׁאֲרוּ", "6 בְּבֵית", "7 מֶלֶךְ־", "8 יְהוּדָה", "9 מוּצָאוֹת", "10 אֶל־", "11 שָׂרֵי", "12 מֶלֶךְ", "13 בָּבֶל", "14 וְהֵנָּה", "15 אֹמְרוֹת", "16 הִסִּיתוּךָ", "17 וְיָכְלוּ", "18 לְךָ", "19 אַנְשֵׁי", "20 שְׁלֹמֶךָ", "21 הָטְבְּעוּ", "22 בַבֹּץ", "23 רַגְלֶךָ", "24 נָסֹגוּ", "25 אָחוֹר"]
+morfologia = ["2 kol Ncmsc", "3 ishah Ncfpa", "5 shaar_v VNp3cp", "6 bayit Ncmsc", "7 melekh Ncmsc", "8 yehudah Np", "9 yatsa VHsfpa", "11 sar Ncmpc", "12 melekh Ncmsc", "13 bavel Np", "15 amar Vqrfpa", "16 sut Vhp3cp sufixo", "17 yakhol Vqp3cp", "19 ish Ncmpc", "20 shalom Ncmsc sufixo", "21 tava VHp3cp", "22 bots Ncmsa", "23 regel Ncfdc sufixo", "24 sug VNp3cp", "25 achor Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 38.22"
+palavra = 20
+forma_he = "שְׁלֹמֶךָ"
+translit = "shelomekha"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = ""
+glosa = "your peace"

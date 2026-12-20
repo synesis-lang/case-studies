@@ -1,0 +1,42 @@
+SOURCE @os_9_7
+END SOURCE
+
+ITEM @os_9_7
+    verso: Os 9.7
+    passage: Hos 9:7
+    palavra: 6
+    forma_he: הַשִׁלֻּם
+    translit: hashilum
+    lema: shillum
+    termo_kjv: recompence
+    polaridade: afirmada
+    alcance: aberto
+    situacao: chegam os dias do acerto de contas
+    contexto: retribuicao
+    trecho_kjv: the days of recompence are come
+    trecho_he: יְמֵי הַשִׁלֻּם
+    evidencia: os dias (yom) são o sujeito do verbo que declara a chegada de shillum (retribuição); a frase afirma que os dias de retribuição já vieram.
+    chain: shillum -> QUALIFICA -> yom
+    nota: O termo KJV 'recompence' traduz o hebraico shillum (H7966), substantivo raro; a forma no texto é hashilum, com artigo definido.
+    estado: proposed
+END ITEM
+
+ITEM @os_9_7
+    verso: Os 9.7
+    passage: Hos 9:7
+    palavra: 6
+    forma_he: הַשִׁלֻּם
+    translit: hashilum
+    lema: shillum
+    termo_kjv: recompence
+    polaridade: afirmada
+    alcance: aberto
+    situacao: chegam os dias do acerto de contas
+    contexto: retribuicao
+    trecho_kjv: the days of recompence are come
+    trecho_he: הַפְּקֻדָּה בָּאוּ יְמֵי הַשִׁלֻּם
+    evidencia: "dias da visitação ... dias da recompensa" em paralelo
+    chain: shillum -> ASSOCIA_SE_A -> pequdah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

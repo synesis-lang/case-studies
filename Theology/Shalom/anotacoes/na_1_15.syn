@@ -1,0 +1,62 @@
+SOURCE @na_1_15
+END SOURCE
+
+ITEM @na_1_15
+    verso: Na 1.15
+    passage: Nam 1:15
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro chega pelos montes com boa notícia
+    contexto: promessa; noticias
+    trecho_kjv: Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace
+    trecho_he: מַשְׁמִיעַ שָׁלוֹם
+    evidencia: the feet (ragle) do him that publisheth (mashmia) shalom (shalom); shalom é o objeto do verbo proclamar, e ragle é o meio de basar (mevaser), o mensageiro que anuncia.
+    chain: shama -> INCIDE_SOBRE -> shalom
+    nota: O mensageiro que anuncia (mevaser) não é nó da raiz שׁלם; a cadeia registra shalom como objeto de mashmia e ragle como meio de mevaser.
+    estado: proposed
+END ITEM
+
+ITEM @na_1_15
+    verso: Na 1.15
+    passage: Nam 1:15
+    palavra: 11
+    forma_he: שַׁלְּמִי
+    translit: shalemi
+    lema: shalam
+    termo_kjv: perform
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Judá é chamado a celebrar as festas e cumprir os votos
+    contexto: voto
+    trecho_kjv: O Judah, keep thy solemn feasts, perform thy vows
+    trecho_he: יְהוּדָה חַגַּיִךְ שַׁלְּמִי
+    evidencia: tu (Judá, yehudah) é o sujeito do verbo shalemi (pagar); o objeto é nedarayikh (teus votos). O imperativo ordena Judá a cumprir o que prometeu.
+    chain: yehudah -> EXERCE -> shalam
+    nota: A KJV traduz shalam como 'perform', sem correspondente direto com 'pagar' ou 'cumprir'.
+    estado: proposed
+END ITEM
+
+ITEM @na_1_15
+    verso: Na 1.15
+    passage: Nam 1:15
+    palavra: 11
+    forma_he: שַׁלְּמִי
+    translit: shalemi
+    lema: shalam
+    termo_kjv: perform
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Judá é chamado a celebrar as festas e cumprir os votos
+    contexto: voto
+    trecho_kjv: O Judah, keep thy solemn feasts, perform thy vows
+    trecho_he: שַׁלְּמִי נְדָרָיִךְ
+    evidencia: tu (Judá, yehudah) é o sujeito do verbo shalemi (pagar); o objeto é nedarayikh (teus votos). O imperativo ordena Judá a cumprir o que prometeu.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: A KJV traduz shalam como 'perform', sem correspondente direto com 'pagar' ou 'cumprir'.
+    estado: proposed
+END ITEM

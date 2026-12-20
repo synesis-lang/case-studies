@@ -1,0 +1,41 @@
+SOURCE @sl_85_8
+END SOURCE
+
+ITEM @sl_85_8
+    verso: Sl 85.8
+    passage: Psa 85:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus fala de paz ao seu povo
+    contexto: alianca
+    trecho_kjv: for he will speak peace unto his people, and to his saints
+    trecho_he: יְדַבֵּר שָׁלוֹם
+    evidencia: O verbo speak (davar_v, yedaber) tem shalom como objeto direto; o sujeito é [implícito] ele, o mesmo de el (hael) e yhwh, que fala ao povo (am) e aos fiéis (chasid).
+    chain: davar_v -> INCIDE_SOBRE -> shalom
+    nota: O objeto direto de speak (davar_v) é shalom; a cadeia registra o verbo como alvo da palavra.
+    estado: proposed
+END ITEM
+
+ITEM @sl_85_8
+    verso: Sl 85.8
+    passage: Psa 85:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus fala de paz ao seu povo
+    contexto: alianca
+    trecho_kjv: for he will speak peace unto his people, and to his saints
+    trecho_he: יְהוָה כִּי יְדַבֵּר שָׁלוֹם
+    evidencia: O sujeito do verbo speak (davar_v) é [implícito] ele, o mesmo de yhwh, que proclama shalom como conteúdo da sua fala.
+    chain: yhwh -> ANUNCIA -> shalom
+    estado: proposed
+END ITEM

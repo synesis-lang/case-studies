@@ -1,0 +1,42 @@
+SOURCE @1rs_8_63
+END SOURCE
+
+ITEM @1rs_8_63
+    verso: 1Rs 8.63
+    passage: 1Ki 8:63
+    palavra: 5
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: templo é dedicado com milhares de animais
+    contexto: oferta; obra
+    trecho_kjv: And Solomon offered a sacrifice of peace offerings, which he offered unto the LORD
+    trecho_he: זֶבַח הַשְּׁלָמִים
+    evidencia: O objeto anotado do verbo zavach é zevach ('zevach hashelamim'); shelem é apenas o genitivo que qualifica zevach, não o objeto direto do verbo.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, zavach INCIDE_SOBRE shelem
+END ITEM
+
+ITEM @1rs_8_63
+    verso: 1Rs 8.63
+    passage: 1Ki 8:63
+    palavra: 5
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: templo é dedicado com milhares de animais
+    contexto: oferta; obra
+    trecho_kjv: And Solomon offered a sacrifice of peace offerings, which he offered unto the LORD
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר זָבַח לַיהוָה
+    evidencia: hashelamim é o complemento do verbo zavach (v.7), que tem shelomoh como sujeito e yhwh como destinatário (layhvah); a oferta é delimitada como shelem pelo próprio substantivo.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'sacrifice of peace offerings'; o hebraico usa o plural hashelamim como objeto do verbo sacrificar.
+    estado: proposed
+END ITEM

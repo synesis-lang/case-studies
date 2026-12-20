@@ -1,0 +1,55 @@
+# Recorte Jr 43.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_43_12"
+versos = "Jr 43.12"
+passage = "Jer 43:12"
+contexto = "Jr 43.9-44.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 43.12"
+kjv = "And I will kindle a fire in the houses of the gods of Egypt; and he shall burn them, and carry them away captives: and he shall array himself with the land of Egypt, as a shepherd putteth on his garment; and he shall go forth from thence in peace."
+he = "וְהִצַּתִּי אֵשׁ בְּבָתֵּי אֱלֹהֵי מִצְרַיִם וּשְׂרָפָם וְשָׁבָם וְעָטָה אֶת־אֶרֶץ מִצְרַיִם כַּאֲשֶׁר־יַעְטֶה הָרֹעֶה אֶת־בִּגְדוֹ וְיָצָא מִשָּׁם בְּשָׁלוֹם׃"
+translit = "vehitsati esh bevate elohe mitsrayim usrafam veshavam veatah et erets mitsrayim kaasher yateh haroeh et bigdo veyatsa misham beshalom"
+contexto_referencia = "Jr 43.9-44.2"
+contexto_kjv = "(9) Take great stones in thine hand, and hide them in the clay in the brickkiln, which is at the entry of Pharaoh's house in Tahpanhes, in the sight of the men of Judah; (10) And say unto them, Thus saith the LORD of hosts, the God of Israel; Behold, I will send and take Nebuchadrezzar the king of Babylon, my servant, and will set his throne upon these stones that I have hid; and he shall spread his royal pavilion over them. (11) And when he cometh, he shall smite the land of Egypt, and deliver such as are for death to death; and such as are for captivity to captivity; and such as are for the sword to the sword. (12) And I will kindle a fire in the houses of the gods of Egypt; and he shall burn them, and carry them away captives: and he shall array himself with the land of Egypt, as a shepherd putteth on his garment; and he shall go forth from thence in peace. (13) He shall break also the images of Beth-shemesh, that is in the land of Egypt; and the houses of the gods of the Egyptians shall he burn with fire. (1) The word that came to Jeremiah concerning all the Jews which dwell in the land of Egypt, which dwell at Migdol, and at Tahpanhes, and at Noph, and in the country of Pathros, saying, (2) Thus saith the LORD of hosts, the God of Israel; Ye have seen all the evil that I have brought upon Jerusalem, and upon all the cities of Judah; and, behold, this day they are a desolation, and no man dwelleth therein,"
+
+[palavras]
+lista = [
+    "1 | vehitsati | NÓ yatsat | verbo | I will kindle | sujeito: yhwh",
+    "2 | esh | NÓ esh | subst. | fire",
+    "3 | bevate | NÓ bayit | subst. | the houses",
+    "4 | elohe | NÓ elohim | subst. | of the gods",
+    "5 | mitsrayim | NÓ mitsrayim | subst. | of Egypt",
+    "6 | usrafam | NÓ saraf | verbo | he | sujeito: nevukhadnetsar",
+    "6 | usrafam | pronome 'will burn them' = bayit",
+    "7 | veshavam | NÓ shavah_v | verbo | he | sujeito: nevukhadnetsar",
+    "7 | veshavam | pronome 'will take them captive' = elohim",
+    "8 | veatah | NÓ atah_h5844 | verbo | he will delouse | sujeito: nevukhadnetsar; objeto: erets",
+    "10 | erets | NÓ erets | subst. | the land",
+    "11 | mitsrayim | NÓ mitsrayim | subst. | of Egypt",
+    "13 | yateh | NÓ atah_h5844 | verbo | he delouses | sujeito: raah_h7473; objeto: beged",
+    "14 | haroeh | NÓ raah_h7473 | verbo | shepherd",
+    "16 | bigdo | NÓ beged | subst. | garment",
+    "16 | bigdo | pronome 'his' = raah_h7473",
+    "17 | veyatsa | NÓ yatsa | verbo | he will go out | sujeito: nevukhadnetsar",
+    "19 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["nevukhadnetsar", "yhwh"]
+nomes_no_contexto = ["bavel", "bayit_h1053", "migdol", "nof", "paroh", "patros", "tachpanches", "yehudah", "yerushalaim", "yirmeyahu", "yisrael"]
+
+[analise]
+formas = ["1 וְהִצַּתִּי", "2 אֵשׁ", "3 בְּבָתֵּי", "4 אֱלֹהֵי", "5 מִצְרַיִם", "6 וּשְׂרָפָם", "7 וְשָׁבָם", "8 וְעָטָה", "9 אֶת־", "10 אֶרֶץ", "11 מִצְרַיִם", "12 כַּאֲשֶׁר־", "13 יַעְטֶה", "14 הָרֹעֶה", "15 אֶת־", "16 בִּגְדוֹ", "17 וְיָצָא", "18 מִשָּׁם", "19 בְּשָׁלוֹם"]
+morfologia = ["1 yatsat Vhq1cs", "2 esh Ncbsa", "3 bayit Ncmpc", "4 elohim Ncmpc", "5 mitsrayim Np", "6 saraf Vqq3ms sufixo", "7 shavah_v Vqq3ms sufixo", "8 atah_h5844 Vqq3ms", "10 erets Ncbsc", "11 mitsrayim Np", "13 atah_h5844 Vqi3ms", "14 raah_h7473 Vqrmsa", "16 beged Ncmsc sufixo", "17 yatsa Vqq3ms", "19 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 43.12"
+palavra = 19
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

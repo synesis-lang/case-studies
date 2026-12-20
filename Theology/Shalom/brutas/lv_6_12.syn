@@ -1,0 +1,22 @@
+SOURCE @lv_6_12
+END SOURCE
+
+ITEM @lv_6_12
+    verso: Lv 6.12
+    palavra: 20
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: sacerdote queima a gordura das ofertas sobre o altar
+    trecho_kjv: he shall burn thereon the fat of the peace offerings
+    evidencia: O verbo qatar (vehiqtir), cuja forma completa é hikiqtir, tem como objeto a expressão chelev (chelve) hashelamim — a gordura das shelem. O kohen (hakohen) é o sujeito do verbo, e o pronome aleha (palavra 18) refere-se ao esh (fogo) sobre o altar, onde a queima ocorre. A preposição 'on' traduz aleha, indicando o lugar da ação.
+    chain: shelem -> INCIDE_SOBRE -> qatar
+    nota: O termo kjv 'offerings' traduz apenas hashelamim; a gordura (chelev) é o objeto direto junto com shelem na frase.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְהִקְטִיר עָלֶיהָ חֶלְבֵי הַשְּׁלָמִים
+    passage: Lev 6:12
+    contexto: Lv 6.9-15
+    estado: proposed
+END ITEM

@@ -1,0 +1,62 @@
+SOURCE @ex_20_24
+END SOURCE
+
+ITEM @ex_20_24
+    verso: Ex 20.24
+    passage: Exo 20:24
+    palavra: 10
+    forma_he: שְׁלָמֶיךָ
+    translit: shelamekha
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede um altar de terra para os sacrifícios
+    contexto: oferta
+    trecho_kjv: thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings
+    trecho_he: וְזָבַחְתָּ עָלָיו אֶת־עֹלֹתֶיךָ וְאֶת־שְׁלָמֶיךָ
+    evidencia: you é o sujeito do verbo sacrifice (zavach) que oferece shelem; o altar (mizbach) é o lugar onde o sacrifício é oferecido; as ovelas (tson) são o animal que fornece a oferta.
+    chain: zavach -> INCIDE_SOBRE -> shelem
+    nota: A KJV traduz shelem como 'peace offerings'; o hebraico é shelamekha ('as tuas ofertas pacíficas'), junto com olah ('burnt offerings').
+    estado: proposed
+END ITEM
+
+ITEM @ex_20_24
+    verso: Ex 20.24
+    passage: Exo 20:24
+    palavra: 10
+    forma_he: שְׁלָמֶיךָ
+    translit: shelamekha
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede um altar de terra para os sacrifícios
+    contexto: oferta
+    trecho_kjv: thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings
+    trecho_he: עֹלֹתֶיךָ וְאֶת־שְׁלָמֶיךָ
+    evidencia: olotekha veet shelamekha — as ofertas são coordenadas em série
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @ex_20_24
+    verso: Ex 20.24
+    passage: Exo 20:24
+    palavra: 10
+    forma_he: שְׁלָמֶיךָ
+    translit: shelamekha
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus pede um altar de terra para os sacrifícios
+    contexto: oferta
+    trecho_kjv: thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings
+    trecho_he: שְׁלָמֶיךָ
+    evidencia: [implícito] shelamekha, o possessivo 'your' indica que as ofertas são do povo
+    chain: ben_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

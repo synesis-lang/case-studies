@@ -1,0 +1,50 @@
+# Recorte Ez 33.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_33_15"
+versos = "Ez 33.15"
+passage = "Ezk 33:15"
+contexto = "Ez 33.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 33.15"
+kjv = "If the wicked restore the pledge, give again that he had robbed, walk in the statutes of life, without committing iniquity; he shall surely live, he shall not die."
+he = "חֲבֹל יָשִׁיב רָשָׁע גְּזֵלָה יְשַׁלֵּם בְּחֻקּוֹת הַחַיִּים הָלַךְ לְבִלְתִּי עֲשׂוֹת עָוֶל חָיוֹ יִחְיֶה לֹא יָמוּת׃"
+translit = "chavol yashiv rasha gezelah yeshalem bechuqot hachayim halakh levilti asot avel chayo yichyeh lo yamut"
+contexto_referencia = "Ez 33.12-18"
+contexto_kjv = "(12) Therefore, thou son of man, say unto the children of thy people, The righteousness of the righteous shall not deliver him in the day of his transgression: as for the wickedness of the wicked, he shall not fall thereby in the day that he turneth from his wickedness; neither shall the righteous be able to live for his righteousness in the day that he sinneth. (13) When I shall say to the righteous, that he shall surely live; if he trust to his own righteousness, and commit iniquity, all his righteousnesses shall not be remembered; but for his iniquity that he hath committed, he shall die for it. (14) Again, when I say unto the wicked, Thou shalt surely die; if he turn from his sin, and do that which is lawful and right; (15) If the wicked restore the pledge, give again that he had robbed, walk in the statutes of life, without committing iniquity; he shall surely live, he shall not die. (16) None of his sins that he hath committed shall be mentioned unto him: he hath done that which is lawful and right; he shall surely live. (17) Yet the children of thy people say, The way of the Lord is not equal: but as for them, their way is not equal. (18) When the righteous turneth from his righteousness, and committeth iniquity, he shall even die thereby."
+
+[palavras]
+lista = [
+    "1 | chavol | NÓ chavol | subst. | a pledge",
+    "2 | yashiv | NÓ shuv | verbo | he will return | sujeito: chavol",
+    "3 | rasha | NÓ rasha_a | adj. | a wicked [person]",
+    "4 | gezelah | NÓ gezelah | subst. | robbery",
+    "5 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: rasha_a; objeto: gezelah",
+    "6 | bechuqot | NÓ chuqah | subst. | the statutes",
+    "7 | hachayim | NÓ chayim | subst. | life",
+    "8 | halakh | NÓ halakh_v | verbo | he walks | sujeito: rasha_a",
+    "10 | asot | NÓ asah | verbo | to do | sujeito: rasha_a; objeto: avel_h5766",
+    "11 | avel | NÓ avel_h5766 | subst. | unrighteousness",
+    "12 | chayo | NÓ chayah | verbo | certainly (live)",
+    "13 | yichyeh | NÓ chayah | verbo | he will live | sujeito: rasha_a",
+    "15 | yamut | NÓ mut | verbo | he will die | sujeito: rasha_a",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 חֲבֹל", "2 יָשִׁיב", "3 רָשָׁע", "4 גְּזֵלָה", "5 יְשַׁלֵּם", "6 בְּחֻקּוֹת", "7 הַחַיִּים", "8 הָלַךְ", "9 לְבִלְתִּי", "10 עֲשׂוֹת", "11 עָוֶל", "12 חָיוֹ", "13 יִחְיֶה", "14 לֹא", "15 יָמוּת"]
+morfologia = ["1 chavol Ncmsa", "2 shuv Vhi3ms", "3 rasha_a Aamsa", "4 gezelah Ncfsa", "5 shalam Vpi3ms", "6 chuqah Ncbpc", "7 chayim Ncmpa", "8 halakh_v Vqp3ms", "10 asah Vqc", "11 avel_h5766 Ncbsa", "12 chayah Vqa", "13 chayah Vqi3ms", "15 mut Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Ez 33.15"
+palavra = 5
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "again"
+glosa = "he will repay"

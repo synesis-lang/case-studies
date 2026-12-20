@@ -1,0 +1,42 @@
+SOURCE @js_10_21
+END SOURCE
+
+ITEM @js_10_21
+    verso: Js 10.21
+    passage: Jos 10:21
+    palavra: 9
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo volta da batalha ao acampamento sem perdas
+    contexto: ir_voltar; acordo
+    trecho_kjv: And all the people returned to the camp to Joshua at Makkedah in peace
+    trecho_he: הָעָם אֶל־הַמַּחֲנֶה אֶל־יְהוֹשֻׁעַ מַקֵּדָה בְּשָׁלוֹם
+    evidencia: the people (am) é o sujeito do verbo returned (shuv); in peace (beshalom) é a circunstância do retorno, sem verbo de ação próprio — [implícito] o povo vive shalom no retorno
+    chain: am -> EXERCE -> shalom
+    nota: beshalom é preposição + shalom, funcionando como circunstância do retorno; a KJV traduz como 'in peace'
+    estado: proposed
+END ITEM
+
+ITEM @js_10_21
+    verso: Js 10.21
+    passage: Jos 10:21
+    palavra: 9
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo volta da batalha ao acampamento sem perdas
+    contexto: ir_voltar; acordo
+    trecho_kjv: And all the people returned to the camp to Joshua at Makkedah in peace
+    trecho_he: וַיָּשֻׁבוּ כָל־הָעָם אֶל־הַמַּחֲנֶה אֶל־יְהוֹשֻׁעַ מַקֵּדָה בְּשָׁלוֹם
+    evidencia: returned (shuv) é o verbo pelo qual o povo retorna; in peace (beshalom) qualifica a maneira do retorno — [implícito] shalom é o modo do retorno
+    chain: shalom -> MEIO_DE -> shuv
+    nota: beshalom como circunstância modal do verbo shuv
+    estado: proposed
+END ITEM

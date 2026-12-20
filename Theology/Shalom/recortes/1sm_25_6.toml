@@ -1,0 +1,69 @@
+# Recorte 1Sm 25.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_25_6"
+versos = "1Sm 25.6"
+passage = "1Sa 25:6"
+contexto = "1Sm 25.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 25.6"
+kjv = "And thus shall ye say to him that liveth in prosperity, Peace be both to thee, and peace be to thine house, and peace be unto all that thou hast."
+he = "וַאֲמַרְתֶּם כֹּה לֶחָי וְאַתָּה שָׁלוֹם וּבֵיתְךָ שָׁלוֹם וְכֹל אֲשֶׁר־לְךָ שָׁלוֹם׃"
+translit = "vaamartem koh lechay veatah shalom uvetkha shalom vekhol asher lekha shalom"
+contexto_referencia = "1Sm 25.3-9"
+contexto_kjv = "(3) Now the name of the man was Nabal; and the name of his wife Abigail: and she was a woman of good understanding, and of a beautiful countenance: but the man was churlish and evil in his doings; and he was of the house of Caleb. (4) And David heard in the wilderness that Nabal did shear his sheep. (5) And David sent out ten young men, and David said unto the young men, Get you up to Carmel, and go to Nabal, and greet him in my name: (6) And thus shall ye say to him that liveth in prosperity, Peace be both to thee, and peace be to thine house, and peace be unto all that thou hast. (7) And now I have heard that thou hast shearers: now thy shepherds which were with us, we hurt them not, neither was there ought missing unto them, all the while they were in Carmel. (8) Ask thy young men, and they will shew thee. Wherefore let the young men find favour in thine eyes: for we come in a good day: give, I pray thee, whatsoever cometh to thine hand unto thy servants, and to thy son David. (9) And when David's young men came, they spake to Nabal according to all those words in the name of David, and ceased."
+
+[palavras]
+lista = [
+    "1 | vaamartem | NÓ amar | verbo | you will say",
+    "3 | lechay | NÓ chay | adj. | [one]",
+    "4 | veatah | pronome 'you' = naval",
+    "5 | shalom | NÓ shalom | subst. | peace",
+    "6 | uvetkha | NÓ bayit | subst. | house",
+    "6 | uvetkha | pronome 'your' = naval",
+    "7 | shalom | NÓ shalom | subst. | peace",
+    "8 | vekhol | NÓ kol | subst. | all",
+    "10 | lekha | pronome 'you' = naval",
+    "11 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["naval"]
+nomes_no_contexto = ["avigayil", "david", "karmel_n"]
+
+[analise]
+formas = ["1 וַאֲמַרְתֶּם", "2 כֹּה", "3 לֶחָי", "4 וְאַתָּה", "5 שָׁלוֹם", "6 וּבֵיתְךָ", "7 שָׁלוֹם", "8 וְכֹל", "9 אֲשֶׁר־", "10 לְךָ", "11 שָׁלוֹם"]
+morfologia = ["1 amar Vqq2mp", "3 chay Aamsa", "5 shalom Ncmsa", "6 bayit Ncmsc sufixo", "7 shalom Ncmsa", "8 kol Ncmsa", "11 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 25.6"
+palavra = 5
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "1Sm 25.6"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "1Sm 25.6"
+palavra = 11
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

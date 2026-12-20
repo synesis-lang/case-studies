@@ -1,0 +1,63 @@
+SOURCE @lv_7_11
+END SOURCE
+
+ITEM @lv_7_11
+    verso: Lv 7.11
+    passage: Lev 7:11
+    palavra: 4
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: começa a lei da oferta pacífica
+    contexto: oferta
+    trecho_kjv: this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD
+    trecho_he: תּוֹרַת זֶבַח הַשְּׁלָמִים
+    evidencia: torah (torat) é o aposto que define a lei de shelem (hashelamim); zevach (zevach) é o genitivo que especifica o tipo de shelem como sacrifício; yaqriv (qarav) é o verbo que indica quem apresenta shelem; yhwh (layhvah) é o destinatário da apresentação com a preposição le.
+    chain: shelem -> QUALIFICA -> torah
+    nota: KJV traduz shelem como 'peace offerings' e qarav como 'shall offer'; o hebraico usa qarav (apresentar), não o verbo shalam.
+    estado: to_confirm
+    revisao: Revisão automática: Em "torat zevach hashelamim" o genitivo direto de torah é zevach; shelem só alcança torah pela cadeia, o que depende de leitura.
+END ITEM
+
+ITEM @lv_7_11
+    verso: Lv 7.11
+    passage: Lev 7:11
+    palavra: 4
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: começa a lei da oferta pacífica
+    contexto: oferta
+    trecho_kjv: And this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD.
+    trecho_he: זֶבַח הַשְּׁלָמִים
+    evidencia: "zevach hashelamim" é cadeia de genitivo (o sacrifício das ofertas de paz), não coordenação ou paralelismo.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A zevach
+END ITEM
+
+ITEM @lv_7_11
+    verso: Lv 7.11
+    passage: Lev 7:11
+    palavra: 4
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: começa a lei da oferta pacífica
+    contexto: oferta
+    trecho_kjv: this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר יַקְרִיב
+    evidencia: torah (torat) é o aposto que define a lei de shelem (hashelamim); zevach (zevach) é o genitivo que especifica o tipo de shelem como sacrifício; yaqriv (qarav) é o verbo que indica quem apresenta shelem; yhwh (layhvah) é o destinatário da apresentação com a preposição le.
+    chain: qarav -> INCIDE_SOBRE -> shelem
+    nota: KJV traduz shelem como 'peace offerings' e qarav como 'shall offer'; o hebraico usa qarav (apresentar), não o verbo shalam.
+    estado: proposed
+END ITEM

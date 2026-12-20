@@ -1,0 +1,46 @@
+# Recorte Lv 4.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_4_10"
+versos = "Lv 4.10"
+passage = "Lev 4:10"
+contexto = "Lv 4.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 4.10"
+kjv = "As it was taken off from the bullock of the sacrifice of peace offerings: and the priest shall burn them upon the altar of the burnt offering."
+he = "כַּאֲשֶׁר יוּרַם מִשּׁוֹר זֶבַח הַשְּׁלָמִים וְהִקְטִירָם הַכֹּהֵן עַל מִזְבַּח הָעֹלָה׃"
+translit = "kaasher yuram mishor zevach hashelamim vehiqtiram hakohen al mizbach haolah"
+contexto_referencia = "Lv 4.7-13"
+contexto_kjv = "(7) And the priest shall put some of the blood upon the horns of the altar of sweet incense before the LORD, which is in the tabernacle of the congregation; and shall pour all the blood of the bullock at the bottom of the altar of the burnt offering, which is at the door of the tabernacle of the congregation. (8) And he shall take off from it all the fat of the bullock for the sin offering; the fat that covereth the inwards, and all the fat that is upon the inwards, (9) And the two kidneys, and the fat that is upon them, which is by the flanks, and the caul above the liver, with the kidneys, it shall he take away, (10) As it was taken off from the bullock of the sacrifice of peace offerings: and the priest shall burn them upon the altar of the burnt offering. (11) And the skin of the bullock, and all his flesh, with his head, and with his legs, and his inwards, and his dung, (12) Even the whole bullock shall he carry forth without the camp unto a clean place, where the ashes are poured out, and burn him on the wood with fire: where the ashes are poured out shall he be burnt. (13) And if the whole congregation of Israel sin through ignorance, and the thing be hid from the eyes of the assembly, and they have done somewhat against any of the commandments of the LORD concerning things which should not be done, and are guilty;"
+
+[palavras]
+lista = [
+    "2 | yuram | NÓ ramom | verbo | it is lifted up | sujeito: chelev; objeto: chelev",
+    "3 | mishor | NÓ shor | subst. | the ox",
+    "4 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "5 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "6 | vehiqtiram | NÓ qatar | verbo | he",
+    "6 | vehiqtiram | pronome 'will make them smoke' = chelev, kilyah, yoteret",
+    "7 | hakohen | NÓ kohen | subst. | priest",
+    "9 | mizbach | NÓ mizbeach | subst. | the altar",
+    "10 | haolah | NÓ olah | subst. | burnt offering",
+]
+referentes_fora_do_verso = ["chelev", "kilyah", "yoteret"]
+nomes_no_contexto = ["yhwh", "yisrael"]
+
+[analise]
+formas = ["1 כַּאֲשֶׁר", "2 יוּרַם", "3 מִשּׁוֹר", "4 זֶבַח", "5 הַשְּׁלָמִים", "6 וְהִקְטִירָם", "7 הַכֹּהֵן", "8 עַל", "9 מִזְבַּח", "10 הָעֹלָה"]
+morfologia = ["2 ramom VHi3ms", "3 shor Ncmsc", "4 zevach Ncmsc", "5 shelem Ncmpa", "6 qatar Vhq3ms sufixo", "7 kohen Ncmsa", "9 mizbeach Ncmsc", "10 olah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Lv 4.10"
+palavra = 5
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

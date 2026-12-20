@@ -1,0 +1,62 @@
+SOURCE @ne_6_15
+END SOURCE
+
+ITEM @ne_6_15
+    verso: Ne 6.15
+    passage: Neh 6:15
+    palavra: 1
+    forma_he: וַתִּשְׁלַם
+    translit: vatishlam
+    lema: shalam
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: muralha de Jerusalém fica pronta em cinquenta e dois dias
+    contexto: obra
+    trecho_kjv: So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days
+    trecho_he: וַתִּשְׁלַם הַחוֹמָה
+    evidencia: the wall (chomah) é o sujeito do verbo que registra a conclusão (shalam); a frase delimita a área com o prazo de cinquenta e dois dias (yom).
+    chain: chomah -> EXERCE -> shalam
+    nota: O verbo passivo em hebraico (Vqw3fs) é traduzido pela KJV como participio ativo 'finished'; o sujeito hebraico é a muralha (hachomah).
+    estado: proposed
+END ITEM
+
+ITEM @ne_6_15
+    verso: Ne 6.15
+    passage: Neh 6:15
+    palavra: 1
+    forma_he: וַתִּשְׁלַם
+    translit: vatishlam
+    lema: shalam
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: muralha de Jerusalém fica pronta em cinquenta e dois dias
+    contexto: obra
+    trecho_kjv: So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.
+    trecho_he: וַתִּשְׁלַם הַחוֹמָה בְּעֶשְׂרִים וַחֲמִשָּׁה לֶאֱלוּל לַחֲמִשִּׁים וּשְׁנַיִם יוֹם
+    evidencia: "lachamishim ushnayim yom" ('cinquenta e dois dias') é a circunstância temporal do verbo shalam, e não o verbo de yom; a direção está trocada.
+    chain: yom -> MEIO_DE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shalam MEIO_DE yom
+END ITEM
+
+ITEM @ne_6_15
+    verso: Ne 6.15
+    passage: Neh 6:15
+    palavra: 1
+    forma_he: וַתִּשְׁלַם
+    translit: vatishlam
+    lema: shalam
+    termo_kjv: finished
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: muralha de Jerusalém fica pronta em cinquenta e dois dias
+    contexto: obra
+    trecho_kjv: So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.
+    trecho_he: וַתִּשְׁלַם הַחוֹמָה בְּעֶשְׂרִים וַחֲמִשָּׁה לֶאֱלוּל
+    evidencia: "beesrim vachamishah leelul" — a conclusão da muralha ocorreu em Elul, marco temporal do verbo.
+    chain: shalam -> MEIO_DE -> elul
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,83 @@
+SOURCE @gn_43_27
+END SOURCE
+
+ITEM @gn_43_27
+    verso: Gn 43.27
+    passage: Gen 43:27
+    palavra: 3
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José pergunta aos irmãos como eles estão
+    contexto: noticias; saudacao
+    trecho_kjv: And he asked them of their welfare
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] yosef é o sujeito do verbo shaal (vayishal, 'he asked'); welfare (leshalom) é o objeto da pergunta, regido pela preposição le-.
+    chain: yosef -> DESEJA -> shalom
+    nota: A preposição le- marca welfare como objeto da pergunta; a KJV traduz 'asked... of their welfare'.
+    estado: proposed
+END ITEM
+
+ITEM @gn_43_27
+    verso: Gn 43.27
+    passage: Gen 43:27
+    palavra: 3
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José pergunta aos irmãos como eles estão
+    contexto: noticias; saudacao
+    trecho_kjv: And he asked them of their welfare
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] them é o objeto do verbo shaal (vayishal); welfare (leshalom) é perguntado a respeito dos irmãos de José.
+    chain: shalom -> DIRIGE_SE_A -> ish
+    nota: A preposição le- com sufixo pronominal indica a quem se dirige a pergunta.
+    estado: to_confirm
+    revisao: Revisão automática: 'lahem' ('he asked them') é o destinatário da pergunta, mas o nó A é 'shalom', não o agente que pergunta; só por interpretação o bem estar se volta para eles
+END ITEM
+
+ITEM @gn_43_27
+    verso: Gn 43.27
+    passage: Gen 43:27
+    palavra: 3
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: José pergunta aos irmãos como eles estão
+    contexto: noticias; saudacao
+    trecho_kjv: And he asked them of their welfare, and said, Is your father well, the old man of whom ye spake? Is he yet alive?
+    trecho_he: וַיִּשְׁאַל לָהֶם לְשָׁלוֹם
+    evidencia: 'vayishal ... leshalom' — o verbo pergunta busca o bem estar
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @gn_43_27
+    verso: Gn 43.27
+    passage: Gen 43:27
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: José pergunta se o velho pai está bem
+    contexto: noticias; saude
+    trecho_kjv: Is your father well
+    trecho_he: הֲשָׁלוֹם אֲבִיכֶם
+    evidencia: av é o sujeito da pergunta sobre health (hashalom); o estado do pai é o que se questiona.
+    chain: av -> EXERCE -> shalom
+    nota: O pai é quem tem o estado de bem-estar; hashalom descreve a condição dele.
+    estado: proposed
+END ITEM

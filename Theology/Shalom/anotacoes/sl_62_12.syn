@@ -1,0 +1,62 @@
+SOURCE @sl_62_12
+END SOURCE
+
+ITEM @sl_62_12
+    verso: Sl 62.12
+    passage: Psa 62:12
+    palavra: 6
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: renderest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: for thou renderest to every man according to his work
+    trecho_he: אֲדֹנָי חָסֶד כִּי־אַתָּה תְשַׁלֵּם
+    evidencia: thou (atah) é o sujeito do verbo teshalem (shalam); him (leish) é o destinatário da restituição; his work (maaseh) é o objeto segundo o qual se paga, introduzido pela preposição ke.
+    chain: adonay -> EXERCE -> shalam
+    nota: O verbo teshalem é Hiphil (Vpi2ms), causativo: 'fazer pagar, restituir'. A KJV traduz 'renderest'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_62_12
+    verso: Sl 62.12
+    passage: Psa 62:12
+    palavra: 6
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: renderest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: for thou renderest to every man according to his work
+    trecho_he: תְשַׁלֵּם לְאִישׁ
+    evidencia: thou (atah) é o sujeito do verbo teshalem (shalam); him (leish) é o destinatário da restituição; his work (maaseh) é o objeto segundo o qual se paga, introduzido pela preposição ke.
+    chain: shalam -> DIRIGE_SE_A -> ish
+    nota: O verbo teshalem é Hiphil (Vpi2ms), causativo: 'fazer pagar, restituir'. A KJV traduz 'renderest'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_62_12
+    verso: Sl 62.12
+    passage: Psa 62:12
+    palavra: 6
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: renderest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: Also unto thee, O Lord, belongeth mercy: for thou renderest to every man according to his work.
+    trecho_he: תְשַׁלֵּם לְאִישׁ כְּמַעֲשֵׂהוּ
+    evidencia: "kemaasehu" é a preposição "l-" ('segundo/segundo a medida da'), critério da restituição, não objeto do verbo.
+    chain: maaseh -> MEIO_DE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shalam INCIDE_SOBRE maaseh
+END ITEM

@@ -1,0 +1,50 @@
+# Recorte Am 1.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "am_1_9"
+versos = "Am 1.9"
+passage = "Amo 1:9"
+contexto = "Am 1.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Am 1.9"
+kjv = "Thus saith the LORD; For three transgressions of Tyrus, and for four, I will not turn away the punishment thereof; because they delivered up the whole captivity to Edom, and remembered not the brotherly covenant:"
+he = "כֹּה אָמַר יְהוָה עַל־שְׁלֹשָׁה פִּשְׁעֵי־צֹר וְעַל־אַרְבָּעָה לֹא אֲשִׁיבֶנּוּ עַל־הַסְגִּירָם גָּלוּת שְׁלֵמָה לֶאֱדוֹם וְלֹא זָכְרוּ בְּרִית אַחִים׃"
+translit = "koh amar YHWH al sheloshah pishe tsor veal arbaah lo ashivenu al hasgiram galut shelemah leedom velo zakhru berit achim"
+contexto_referencia = "Am 1.6-12"
+contexto_kjv = "(6) Thus saith the LORD; For three transgressions of Gaza, and for four, I will not turn away the punishment thereof; because they carried away captive the whole captivity, to deliver them up to Edom: (7) But I will send a fire on the wall of Gaza, which shall devour the palaces thereof: (8) And I will cut off the inhabitant from Ashdod, and him that holdeth the sceptre from Ashkelon, and I will turn mine hand against Ekron: and the remnant of the Philistines shall perish, saith the Lord GOD. (9) Thus saith the LORD; For three transgressions of Tyrus, and for four, I will not turn away the punishment thereof; because they delivered up the whole captivity to Edom, and remembered not the brotherly covenant: (10) But I will send a fire on the wall of Tyrus, which shall devour the palaces thereof. (11) Thus saith the LORD; For three transgressions of Edom, and for four, I will not turn away the punishment thereof; because he did pursue his brother with the sword, and did cast off all pity, and his anger did tear perpetually, and he kept his wrath for ever: (12) But I will send a fire upon Teman, which shall devour the palaces of Bozrah."
+
+[palavras]
+lista = [
+    "2 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | pishe | NÓ pesha | subst. | (the) transgressions",
+    "7 | tsor | NÓ tsor | subst. | of Tyre",
+    "11 | ashivenu | NÓ shuv | verbo | I | sujeito: yhwh",
+    "13 | hasgiram | NÓ sagar | verbo | they | sujeito: galut",
+    "13 | hasgiram | pronome 'delivered up' = tsor",
+    "14 | galut | NÓ galut | subst. | exile",
+    "15 | shelemah | NÓ shalem | adj. | complete",
+    "16 | leedom | NÓ edom | subst. | Edom",
+    "18 | zakhru | NÓ zakhar | verbo | they remembered | sujeito: tsor; objeto: berit",
+    "19 | berit | NÓ berit | subst. | [the] covenant",
+    "20 | achim | NÓ ach | subst. | of brothers",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["ashdod", "ashqelon", "azah", "botsrah", "eqron", "teman", "yehovih"]
+
+[analise]
+formas = ["1 כֹּה", "2 אָמַר", "3 יְהוָה", "4 עַל־", "5 שְׁלֹשָׁה", "6 פִּשְׁעֵי־", "7 צֹר", "8 וְעַל־", "9 אַרְבָּעָה", "10 לֹא", "11 אֲשִׁיבֶנּוּ", "12 עַל־", "13 הַסְגִּירָם", "14 גָּלוּת", "15 שְׁלֵמָה", "16 לֶאֱדוֹם", "17 וְלֹא", "18 זָכְרוּ", "19 בְּרִית", "20 אַחִים"]
+morfologia = ["2 amar Vqp3ms", "3 yhwh Np", "6 pesha Ncmpc", "7 tsor Np", "11 shuv Vhi1cs sufixo", "13 sagar Vhc sufixo", "14 galut Ncfsa", "15 shalem Aafsa", "16 edom Np", "18 zakhar Vqp3cp", "19 berit Ncfsc", "20 ach Ncmpa"]
+
+[[ocorrencias]]
+verso = "Am 1.9"
+palavra = 15
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "whole"
+glosa = "complete"

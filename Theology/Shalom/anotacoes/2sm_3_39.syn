@@ -1,0 +1,62 @@
+SOURCE @2sm_3_39
+END SOURCE
+
+ITEM @2sm_3_39
+    verso: 2Sm 3.39
+    passage: 2Sa 3:39
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: delimitado
+    situacao: Davi pede que Deus retribua a quem matou Abner
+    contexto: retribuicao
+    trecho_kjv: the LORD shall reward the doer of evil according to his wickedness
+    trecho_he: יְשַׁלֵּם יְהוָה
+    evidencia: YHWH é o sujeito do verbo 'yeshalem' ('YHWH shall repay'), não quem deseja o pagamento.
+    chain: yhwh -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, yhwh DESEJA shalam
+END ITEM
+
+ITEM @2sm_3_39
+    verso: 2Sm 3.39
+    passage: 2Sa 3:39
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: delimitado
+    situacao: Davi pede que Deus retribua a quem matou Abner
+    contexto: retribuicao
+    trecho_kjv: the LORD shall reward the doer of evil according to his wickedness
+    trecho_he: יְשַׁלֵּם יְהוָה לְעֹשֵׂה
+    evidencia: 'raah' é objeto de 'leoseh' ('the doer of evil') e genitivo em 'keraato', não objeto de 'yeshalem'.
+    chain: shalam -> DIRIGE_SE_A -> asah
+    estado: revised
+    revisao: Revisão automática: antes, shalam INCIDE_SOBRE raah_n
+END ITEM
+
+ITEM @2sm_3_39
+    verso: 2Sm 3.39
+    passage: 2Sa 3:39
+    palavra: 12
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: delimitado
+    situacao: Davi pede que Deus retribua a quem matou Abner
+    contexto: retribuicao
+    trecho_kjv: the LORD shall reward the doer of evil according to his wickedness
+    trecho_he: יְשַׁלֵּם יְהוָה לְעֹשֵׂה הָרָעָה
+    evidencia: 'keraato' — o pagamento é feito 'segundo a sua maldade'.
+    chain: raah_n -> MEIO_DE -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

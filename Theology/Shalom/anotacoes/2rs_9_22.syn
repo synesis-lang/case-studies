@@ -1,0 +1,102 @@
+SOURCE @2rs_9_22
+END SOURCE
+
+ITEM @2rs_9_22
+    verso: 2Rs 9.22
+    passage: 2Ki 9:22
+    palavra: 7
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: rei Jorão encontra Jeú e pergunta se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Is it peace, Jehu
+    trecho_he: יְהוֹרָם אֶת־יֵהוּא וַיֹּאמֶר הֲשָׁלוֹם
+    evidencia: Joram (yehoram) é o sujeito de he said (amar) e pergunta por shalom (shalom); a pergunta é retórica e pressupõe a resposta negativa de Jehu, que nega a existência de paz.
+    chain: yehoram -> DESEJA -> shalom
+    nota: A partícula interrogativa ha- marca a pergunta; a resposta de Jehu pressupõe negação.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_22
+    verso: 2Rs 9.22
+    passage: 2Ki 9:22
+    palavra: 7
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: rei Jorão encontra Jeú e pergunta se ele vem em paz
+    contexto: noticias; acordo
+    trecho_kjv: Is it peace, Jehu
+    trecho_he: הֲשָׁלוֹם יֵהוּא
+    evidencia: Joram (yehoram) é o sujeito de he said (amar) e pergunta por shalom (shalom); a pergunta é retórica e pressupõe a resposta negativa de Jehu, que nega a existência de paz.
+    chain: shalom -> DIRIGE_SE_A -> yehu
+    nota: A partícula interrogativa ha- marca a pergunta; a resposta de Jehu pressupõe negação.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_22
+    verso: 2Rs 9.22
+    passage: 2Ki 9:22
+    palavra: 11
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: delimitado
+    situacao: Jeú responde que não há paz enquanto durarem as idolatrias de Jezabel
+    contexto: falta; justica
+    trecho_kjv: What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many
+    trecho_he: וַיֹּאמֶר מָה הַשָּׁלוֹם
+    evidencia: Jehu responde 'mah ha-shalom' ('que paz?'), negando a paz; ele não a pede nem a busca, apenas a toma como tema de seu discurso.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, yehu DESEJA shalom
+END ITEM
+
+ITEM @2rs_9_22
+    verso: 2Rs 9.22
+    passage: 2Ki 9:22
+    palavra: 11
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: delimitado
+    situacao: Jeú responde que não há paz enquanto durarem as idolatrias de Jezabel
+    contexto: falta; justica
+    trecho_kjv: What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many
+    trecho_he: הַשָּׁלוֹם עַד־זְנוּנֵי
+    evidencia: Jehu (yehu) é o sujeito de he said (amar) e responde com pergunta retórica negando shalom (shalom); a preposição ad- (até, enquanto) liga a negação à presença de zenunim (prostituição) e keshef (feitiçarias) como causa.
+    chain: shalom -> IMPEDIDO_POR -> zenunim
+    nota: A pergunta retórica mah (what) pressupõe negação; a preposição ad- marca a causa do impedimento.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_22
+    verso: 2Rs 9.22
+    passage: 2Ki 9:22
+    palavra: 11
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: delimitado
+    situacao: Jeú responde que não há paz enquanto durarem as idolatrias de Jezabel
+    contexto: falta; justica
+    trecho_kjv: What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many
+    trecho_he: הַשָּׁלוֹם עַד־זְנוּנֵי אִיזֶבֶל אִמְּךָ וּכְשָׁפֶיהָ
+    evidencia: 'as whoredoms ... and her sorceries are so many' — as feitiçarias de Jezebel também são dadas como a causa que impede a paz.
+    chain: shalom -> IMPEDIDO_POR -> keshef
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

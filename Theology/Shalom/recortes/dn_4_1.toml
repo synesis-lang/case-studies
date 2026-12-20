@@ -1,0 +1,49 @@
+# Recorte Dn 4.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dn_4_1"
+versos = "Dn 4.1"
+passage = "Dan 4:1"
+contexto = "Dn 3.28-4.4"
+verso_hebraico = "3.31"
+observacao = ""
+
+[texto]
+referencia = "Dn 4.1"
+kjv = "Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you."
+he = "נְבוּכַדְנֶצַּר מַלְכָּא לְכָל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן יִשְׂגֵּא׃"
+translit = "nevukhadnetsar malka lekhal ammaya umaya velishanaya di dayrin bekhal ara shelamkhon yisge"
+contexto_referencia = "Dn 3.28-4.4"
+contexto_kjv = "(28) Then Nebuchadnezzar spake, and said, Blessed be the God of Shadrach, Meshach, and Abed-nego, who hath sent his angel, and delivered his servants that trusted in him, and have changed the king's word, and yielded their bodies, that they might not serve nor worship any god, except their own God. (29) Therefore I make a decree, That every people, nation, and language, which speak any thing amiss against the God of Shadrach, Meshach, and Abed-nego, shall be cut in pieces, and their houses shall be made a dunghill: because there is no other God that can deliver after this sort. (30) Then the king promoted Shadrach, Meshach, and Abed-nego, in the province of Babylon. (1) Nebuchadnezzar the king, unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you. (2) I thought it good to shew the signs and wonders that the high God hath wrought toward me. (3) How great are his signs! and how mighty are his wonders! his kingdom is an everlasting kingdom, and his dominion is from generation to generation. (4) I Nebuchadnezzar was at rest in mine house, and flourishing in my palace:"
+
+[palavras]
+lista = [
+    "1 | nevukhadnetsar | NÓ nevukhadnetsar_n | subst. | Nebuchadnezzar",
+    "2 | malka | NÓ melekh_n | subst. | the",
+    "3 | lekhal | NÓ kol_n | subst. | all",
+    "4 | ammaya | NÓ am_n | subst. | the",
+    "5 | umaya | NÓ umah_n | subst. | the",
+    "6 | velishanaya | NÓ lishan | subst. | the",
+    "9 | dayrin | NÓ dur | verbo | [are] dwelling | sujeito: am_n, umah_n, lishan",
+    "10 | bekhal | NÓ kol_n | subst. | all",
+    "11 | ara | NÓ ara | subst. | the",
+    "12 | shelamkhon | NÓ shelam | subst. | peace",
+    "12 | shelamkhon | pronome 'your' = am_n, umah_n, lishan",
+    "13 | yisge | NÓ sega | verbo | may it increase | sujeito: shelam",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aved", "bavel_n", "meshakh", "shadrakh"]
+
+[analise]
+formas = ["1 נְבוּכַדְנֶצַּר", "2 מַלְכָּא", "3 לְכָל־", "4 עַמְמַיָּא", "5 אֻמַיָּא", "6 וְלִשָּׁנַיָּא", "7 דִּי־", "9 דָיְרִין", "10 בְּכָל־", "11 אַרְעָא", "12 שְׁלָמְכוֹן", "13 יִשְׂגֵּא"]
+morfologia = ["1 nevukhadnetsar_n Np", "2 melekh_n Ncmsd", "3 kol_n Ncmsc", "4 am_n Ncmpd", "5 umah_n Ncfpd", "6 lishan Ncmpd", "9 dur Vqrmpa", "10 kol_n Ncmsc", "11 ara Ncfsd", "12 shelam Ncmsc sufixo", "13 sega Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Dn 4.1"
+palavra = 12
+forma_he = "שְׁלָמְכוֹן"
+translit = "shelamkhon"
+lema = "shelam"
+strong = "H8001"
+morfologia = "Ncmsc"
+termo_kjv = "Peace"
+glosa = "peace"

@@ -1,0 +1,48 @@
+# Recorte Ex 24.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_24_5"
+versos = "Ex 24.5"
+passage = "Exo 24:5"
+contexto = "Ex 24.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 24.5"
+kjv = "And he sent young men of the children of Israel, which offered burnt offerings, and sacrificed peace offerings of oxen unto the LORD."
+he = "וַיִּשְׁלַח אֶת־נַעֲרֵי בְּנֵי יִשְׂרָאֵל וַיַּעֲלוּ עֹלֹת וַיִּזְבְּחוּ זְבָחִים שְׁלָמִים לַיהוָה פָּרִים׃"
+translit = "vayishlach et naare bene yisrael vayaalu olot vayizbechu zevachim shelamim layhvah parim"
+contexto_referencia = "Ex 24.2-8"
+contexto_kjv = "(2) And Moses alone shall come near the LORD: but they shall not come nigh; neither shall the people go up with him. (3) And Moses came and told the people all the words of the LORD, and all the judgments: and all the people answered with one voice, and said, All the words which the LORD hath said will we do. (4) And Moses wrote all the words of the LORD, and rose up early in the morning, and builded an altar under the hill, and twelve pillars, according to the twelve tribes of Israel. (5) And he sent young men of the children of Israel, which offered burnt offerings, and sacrificed peace offerings of oxen unto the LORD. (6) And Moses took half of the blood, and put it in basons; and half of the blood he sprinkled on the altar. (7) And he took the book of the covenant, and read in the audience of the people: and they said, All that the LORD hath said will we do, and be obedient. (8) And Moses took the blood, and sprinkled it on the people, and said, Behold the blood of the covenant, which the LORD hath made with you concerning all these words."
+
+[palavras]
+lista = [
+    "1 | vayishlach | NÓ shalach | verbo | he sent | sujeito: mosheh; objeto: naar",
+    "3 | naare | NÓ naar | subst. | the young men",
+    "4 | bene | NÓ ben_n | subst. | of the people",
+    "5 | yisrael | NÓ yisrael | subst. | of Israel",
+    "6 | vayaalu | NÓ alah_v | verbo | they offered up | sujeito: naar",
+    "7 | olot | NÓ olah | subst. | burnt offerings",
+    "8 | vayizbechu | NÓ zavach | verbo | they sacrificed | sujeito: naar; objeto: par",
+    "9 | zevachim | NÓ zevach | subst. | sacrifices",
+    "10 | shelamim | NÓ shelem | subst. | peace offerings",
+    "11 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "12 | parim | NÓ par | subst. | young bulls",
+]
+referentes_fora_do_verso = ["mosheh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וַיִּשְׁלַח", "2 אֶת־", "3 נַעֲרֵי", "4 בְּנֵי", "5 יִשְׂרָאֵל", "6 וַיַּעֲלוּ", "7 עֹלֹת", "8 וַיִּזְבְּחוּ", "9 זְבָחִים", "10 שְׁלָמִים", "11 לַיהוָה", "12 פָּרִים"]
+morfologia = ["1 shalach Vqw3ms", "3 naar Ncmpc", "4 ben_n Ncmpc", "5 yisrael Np", "6 alah_v Vhw3mp", "7 olah Ncfpa", "8 zavach Vqw3mp", "9 zevach Ncmpa", "10 shelem Ncmpa", "11 yhwh Np", "12 par Ncmpa"]
+
+[[ocorrencias]]
+verso = "Ex 24.5"
+palavra = 10
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "peace"
+glosa = "peace offerings"

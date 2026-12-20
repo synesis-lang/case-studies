@@ -1,0 +1,42 @@
+SOURCE @lv_24_18
+END SOURCE
+
+ITEM @lv_24_18
+    verso: Lv 24.18
+    palavra: 4
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei sobre quem mata um animal deve indenizar
+    trecho_kjv: And he that killeth a beast shall make it good; beast for beast.
+    evidencia: [implícito] he é o sujeito do verbo shalam (yeshalemenah), retomando o sujeito de killeth (nakhah); o objeto é o animal (behemah), indicado pelo sufixo -ah em yeshalemenah.
+    chain: nakhah -> EXERCE -> shalam
+    nota: A KJV traduz shalam como 'make it good', sem correspondente direto com a raiz.
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    trecho_he: וּמַכֵּה נֶפֶשׁ־בְּהֵמָה יְשַׁלְּמֶנָּה
+    passage: Lev 24:18
+    contexto: Lv 24.15-21
+    estado: proposed
+END ITEM
+
+ITEM @lv_24_18
+    verso: Lv 24.18
+    palavra: 4
+    lema: shalam
+    termo_kjv: good
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei sobre quem mata um animal deve indenizar
+    trecho_kjv: shall make it good; beast for beast.
+    evidencia: O objeto do verbo shalam (yeshalemenah) é a vida (nefesh, palavra 5), que recebe a indenização; a expressão 'beast for beast' (nefesh tachat nefesh) indica a equivalência da compensação.
+    chain: shalam -> INCIDE_SOBRE -> nefesh
+    nota: A KJV traduz shalam como 'make it good', sem correspondente direto com a raiz.
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    trecho_he: יְשַׁלְּמֶנָּה נֶפֶשׁ תַּחַת נָפֶשׁ
+    passage: Lev 24:18
+    contexto: Lv 24.15-21
+    estado: proposed
+END ITEM

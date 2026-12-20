@@ -1,0 +1,22 @@
+SOURCE @is_60_17
+END SOURCE
+
+ITEM @is_60_17
+    verso: Is 60.17
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete colocar os supervisores de Sião sob shalom
+    trecho_kjv: I will also make thy officers peace
+    evidencia: I (qadosh) é o sujeito implícito do verbo make (sym); thy officers (fequdatekh) é o destinatário a quem shalom é aplicado; shalom (shalom) é o objeto direto do verbo, o que Deus coloca sobre os supervisores.
+    chain: qadosh -> CONCEDE -> shalom -> DIRIGE_SE_A -> pequdah
+    nota: O sujeito 'I' não está escrito no hebraico; a lista de palavras atribui o sujeito como qadosh, mas o contexto (Is 60.16) identifica yhwh como o que fala.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְשַׂמְתִּי פְקֻדָּתֵךְ שָׁלוֹם
+    passage: Isa 60:17
+    contexto: Is 60.14-20
+    estado: proposed
+END ITEM

@@ -1,0 +1,63 @@
+# Recorte Jr 51.56 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_51_56"
+versos = "Jr 51.56"
+passage = "Jer 51:56"
+contexto = "Jr 51.53-59"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 51.56"
+kjv = "Because the spoiler is come upon her, even upon Babylon, and her mighty men are taken, every one of their bows is broken: for the LORD God of recompences shall surely requite."
+he = "כִּי בָא עָלֶיהָ עַל־בָּבֶל שׁוֹדֵד וְנִלְכְּדוּ גִּבּוֹרֶיהָ חִתְּתָה קַשְּׁתוֹתָם כִּי אֵל גְּמֻלוֹת יְהוָה שַׁלֵּם יְשַׁלֵּם׃"
+translit = "ki va aleha al bavel shoded venilkedu giboreha chittah qashetotam ki el gemulot YHWH shalem yeshalem"
+contexto_referencia = "Jr 51.53-59"
+contexto_kjv = "(53) Though Babylon should mount up to heaven, and though she should fortify the height of her strength, yet from me shall spoilers come unto her, saith the LORD. (54) A sound of a cry cometh from Babylon, and great destruction from the land of the Chaldeans: (55) Because the LORD hath spoiled Babylon, and destroyed out of her the great voice; when her waves do roar like great waters, a noise of their voice is uttered: (56) Because the spoiler is come upon her, even upon Babylon, and her mighty men are taken, every one of their bows is broken: for the LORD God of recompences shall surely requite. (57) And I will make drunk her princes, and her wise men, her captains, and her rulers, and her mighty men: and they shall sleep a perpetual sleep, and not wake, saith the King, whose name is the LORD of hosts. (58) Thus saith the LORD of hosts; The broad walls of Babylon shall be utterly broken, and her high gates shall be burned with fire; and the people shall labour in vain, and the folk in the fire, and they shall be weary. (59) The word which Jeremiah the prophet commanded Seraiah the son of Neriah, the son of Maaseiah, when he went with Zedekiah the king of Judah into Babylon in the fourth year of his reign. And this Seraiah was a quiet prince."
+
+[palavras]
+lista = [
+    "2 | va | NÓ bo | verbo | [is] about to come | sujeito: shadad",
+    "3 | aleha | pronome 'it' = bavel",
+    "5 | bavel | NÓ bavel | subst. | Babylon",
+    "6 | shoded | NÓ shadad | verbo | a destroyer",
+    "7 | venilkedu | NÓ lakhad | verbo | they will be captured | objeto: gibor",
+    "8 | giboreha | NÓ gibor | adj. | its",
+    "8 | giboreha | pronome 'warriors' = bavel",
+    "9 | chittah | NÓ chatat_v | verbo | it will be shattered | sujeito: qeshet",
+    "10 | qashetotam | NÓ qeshet | subst. | bows",
+    "10 | qashetotam | pronome 'their' = gibor",
+    "12 | el | NÓ el | subst. | [is] a God",
+    "13 | gemulot | NÓ gemulah | subst. | of recompense(s)",
+    "14 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "15 | shalem | NÓ shalam | verbo | fully (repay)",
+    "16 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: el",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["kasdim", "machseyah", "neriyah", "serayah", "tsidqiyahu", "yehudah", "yirmeyahu"]
+
+[analise]
+formas = ["1 כִּי", "2 בָא", "3 עָלֶיהָ", "4 עַל־", "5 בָּבֶל", "6 שׁוֹדֵד", "7 וְנִלְכְּדוּ", "8 גִּבּוֹרֶיהָ", "9 חִתְּתָה", "10 קַשְּׁתוֹתָם", "11 כִּי", "12 אֵל", "13 גְּמֻלוֹת", "14 יְהוָה", "15 שַׁלֵּם", "16 יְשַׁלֵּם"]
+morfologia = ["2 bo Vqp3ms", "5 bavel Np", "6 shadad Vqrmsa", "7 lakhad VNq3cp", "8 gibor Aampc sufixo", "9 chatat_v Vpp3fs", "10 qeshet Ncfpc sufixo", "12 el Ncmsc", "13 gemulah Ncfpa", "14 yhwh Np", "15 shalam Vpa", "16 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Jr 51.56"
+palavra = 15
+forma_he = "שַׁלֵּם"
+translit = "shalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpa"
+termo_kjv = "surely"
+glosa = "fully (repay)"
+
+[[ocorrencias]]
+verso = "Jr 51.56"
+palavra = 16
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "requite"
+glosa = "he will repay"

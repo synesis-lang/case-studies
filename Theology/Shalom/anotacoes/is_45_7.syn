@@ -1,0 +1,62 @@
+SOURCE @is_45_7
+END SOURCE
+
+ITEM @is_45_7
+    verso: Is 45.7
+    passage: Isa 45:7
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus diz que faz a paz e cria a desgraça
+    contexto: alianca
+    trecho_kjv: I make peace, and create evil
+    trecho_he: עֹשֶׂה שָׁלוֹם
+    evidencia: oseh (asah) é o verbo que yhwh pratica sobre shalom; o particípio ativo marca yhwh como sujeito e shalom como objeto direto da ação de trazer ao mundo.
+    chain: asah -> INCIDE_SOBRE -> shalom
+    nota: O particípio oseh (asah) é o mesmo verbo da palavra 11 do versículo; shalom é o objeto do primeiro, não do segundo.
+    estado: proposed
+END ITEM
+
+ITEM @is_45_7
+    verso: Is 45.7
+    passage: Isa 45:7
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus diz que faz a paz e cria a desgraça
+    contexto: alianca
+    trecho_kjv: I make peace, and create evil
+    trecho_he: שָׁלוֹם וּבוֹרֵא רָע
+    evidencia: oseh (asah) ... uvore (bara) coordenam shalom como objeto do primeiro verbo e ra como objeto do segundo; o paralelismo sintático opõe os dois objetos da criação de yhwh.
+    chain: shalom -> OPOE_SE_A -> ra
+    nota: O particípio oseh (asah) é o mesmo verbo da palavra 11 do versículo; shalom é o objeto do primeiro, não do segundo.
+    estado: proposed
+END ITEM
+
+ITEM @is_45_7
+    verso: Is 45.7
+    passage: Isa 45:7
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus diz que faz a paz e cria a desgraça
+    contexto: alianca
+    trecho_kjv: I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things.
+    trecho_he: שָׁלוֹם וּבוֹרֵא רָע אֲנִי יְהוָה
+    evidencia: "oseh shalom" — YHWH é o sujeito que traz a paz
+    chain: yhwh -> CONCEDE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

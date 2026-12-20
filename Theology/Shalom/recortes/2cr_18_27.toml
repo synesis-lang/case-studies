@@ -1,0 +1,50 @@
+# Recorte 2Cr 18.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_18_27"
+versos = "2Cr 18.27"
+passage = "2Ch 18:27"
+contexto = "2Cr 18.24-30"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 18.27"
+kjv = "And Micaiah said, If thou certainly return in peace, then hath not the LORD spoken by me. And he said, Hearken, all ye people."
+he = "וַיֹּאמֶר מִיכָיְהוּ אִם־שׁוֹב תָּשׁוּב בְּשָׁלוֹם לֹא־דִבֶּר יְהוָה בִּי וַיֹּאמֶר שִׁמְעוּ עַמִּים כֻּלָּם׃"
+translit = "vayomer mikhayhu im shov tashuv beshalom lo diber YHWH bi vayomer shimu amim kulam"
+contexto_referencia = "2Cr 18.24-30"
+contexto_kjv = "(24) And Micaiah said, Behold, thou shalt see on that day when thou shalt go into an inner chamber to hide thyself. (25) Then the king of Israel said, Take ye Micaiah, and carry him back to Amon the governor of the city, and to Joash the king's son; (26) And say, Thus saith the king, Put this fellow in the prison, and feed him with bread of affliction and with water of affliction, until I return in peace. (27) And Micaiah said, If thou certainly return in peace, then hath not the LORD spoken by me. And he said, Hearken, all ye people. (28) So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth-gilead. (29) And the king of Israel said unto Jehoshaphat, I will disguise myself, and will go to the battle; but put thou on thy robes. So the king of Israel disguised himself; and they went to the battle. (30) Now the king of Syria had commanded the captains of the chariots that were with him, saying, Fight ye not with small or great, save only with the king of Israel."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: mikhayhu",
+    "2 | mikhayhu | NÓ mikhayhu | subst. | Micaiah",
+    "4 | shov | NÓ shuv | verbo | ever (return)",
+    "5 | tashuv | NÓ shuv | verbo | you will return | sujeito: melekh",
+    "6 | beshalom | NÓ shalom | subst. | peace",
+    "8 | diber | NÓ davar_v | verbo | he has spoken | sujeito: yhwh",
+    "9 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "10 | bi | pronome 'me' = mikhayhu",
+    "11 | vayomer | NÓ amar | verbo | he said | sujeito: mikhayhu",
+    "12 | shimu | NÓ shama | verbo | listen | sujeito: am",
+    "13 | amim | NÓ am | subst. | O peoples",
+    "14 | kulam | NÓ kol | subst. | of them",
+    "14 | kulam | pronome 'all' = am",
+]
+referentes_fora_do_verso = ["melekh"]
+nomes_no_contexto = ["amon", "aram", "ramot", "yehoshafat", "yehudah", "yisrael", "yoash"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 מִיכָיְהוּ", "3 אִם־", "4 שׁוֹב", "5 תָּשׁוּב", "6 בְּשָׁלוֹם", "7 לֹא־", "8 דִבֶּר", "9 יְהוָה", "10 בִּי", "11 וַיֹּאמֶר", "12 שִׁמְעוּ", "13 עַמִּים", "14 כֻּלָּם"]
+morfologia = ["1 amar Vqw3ms", "2 mikhayhu Np", "4 shuv Vqa", "5 shuv Vqi2ms", "6 shalom Ncmsa", "8 davar_v Vpp3ms", "9 yhwh Np", "11 amar Vqw3ms", "12 shama Vqv2mp", "13 am Ncmpa", "14 kol Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "2Cr 18.27"
+palavra = 6
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

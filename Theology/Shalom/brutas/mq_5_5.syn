@@ -1,0 +1,42 @@
+SOURCE @mq_5_5
+END SOURCE
+
+ITEM @mq_5_5
+    verso: Mq 5.5
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o homem será a paz quando a Assíria invadir
+    trecho_kjv: And this man shall be the peace, when the Assyrian shall come into our land
+    evidencia: this man (zeh) é o sujeito do verbo hayah ("shall be") que liga diretamente a shalom; a frase declara que o homem será shalom, sem qualificação ou restrição de área.
+    chain: hayah -> EXERCE -> shalom
+    nota: O KJV traduz "the peace" com artigo definido, mas o hebraico não tem artigo; a forma é Ncmsa sem artigo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהָיָה זֶה שָׁלוֹם
+    passage: Mic 5:5
+    contexto: Mq 5.2-8
+    estado: proposed
+END ITEM
+
+ITEM @mq_5_5
+    verso: Mq 5.5
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o homem será a paz quando a Assíria invadir
+    trecho_kjv: And this man shall be the peace
+    evidencia: [implícito] this man (zeh) é o pronome demonstrativo que se refere ao governante anunciado em Mq 5.2-4; a frase o identifica como shalom por meio do verbo hayah.
+    chain: ben_n -> EXERCE -> shalom
+    nota: O referente de "this man" é o governante de Belém anunciado no contexto (Mq 5.2-4), identificado como ben_n (filho do homem / o homem).
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהָיָה זֶה שָׁלוֹם
+    passage: Mic 5:5
+    contexto: Mq 5.2-8
+    estado: proposed
+END ITEM

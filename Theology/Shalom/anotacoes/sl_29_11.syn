@@ -1,0 +1,62 @@
+SOURCE @sl_29_11
+END SOURCE
+
+ITEM @sl_29_11
+    verso: Sl 29.11
+    passage: Psa 29:11
+    palavra: 9
+    forma_he: בַשָּׁלוֹם
+    translit: vashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus abençoa o seu povo
+    contexto: alianca
+    trecho_kjv: the LORD will bless his people with peace
+    trecho_he: יְהוָה יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם
+    evidencia: the LORD (yhwh) é o sujeito do verbo bless (barakh), que abençoa his people (am) com peace (shalom); a preposição 'with' (be-) liga shalom ao ato de abençoar.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: A preposição be- (vashalom) pode ser lida como instrumento ('por meio da paz') ou como esfera ('na paz'); a KJV traduz 'with peace'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_29_11
+    verso: Sl 29.11
+    passage: Psa 29:11
+    palavra: 9
+    forma_he: בַשָּׁלוֹם
+    translit: vashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus abençoa o seu povo
+    contexto: alianca
+    trecho_kjv: The LORD will give strength unto his people; the LORD will bless his people with peace.
+    trecho_he: יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם
+    evidencia: 'vashalom' ('with peace') é a circunstância/instrumento da bênção de 'yevarekh', não o destinatário de shalom; a direção de DIRIGE_SE_A está invertida
+    chain: shalom -> MEIO_DE -> barakh
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A am
+END ITEM
+
+ITEM @sl_29_11
+    verso: Sl 29.11
+    passage: Psa 29:11
+    palavra: 9
+    forma_he: בַשָּׁלוֹם
+    translit: vashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus abençoa o seu povo
+    contexto: alianca
+    trecho_kjv: The LORD will give strength unto his people; the LORD will bless his people with peace.
+    trecho_he: עֹז לְעַמּוֹ יִתֵּן יְהוָה יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם
+    evidencia: 'oz' (strength) e 'shalom' (peace) aparecem em paralelismo nos dois membros do verso
+    chain: oz -> ASSOCIA_SE_A -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

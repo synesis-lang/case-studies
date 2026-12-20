@@ -1,0 +1,56 @@
+# Recorte Jr 16.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_16_18"
+versos = "Jr 16.18"
+passage = "Jer 16:18"
+contexto = "Jr 16.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 16.18"
+kjv = "And first I will recompense their iniquity and their sin double; because they have defiled my land, they have filled mine inheritance with the carcases of their detestable and abominable things."
+he = "וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה עֲוֺנָם וְחַטָּאתָם עַל חַלְּלָם אֶת־אַרְצִי בְּנִבְלַת שִׁקּוּצֵיהֶם וְתוֹעֲבוֹתֵיהֶם מָלְאוּ אֶת־נַחֲלָתִי׃"
+translit = "veshilamti rishonah mishneh avonam vechatatam al chalelam et artsi benivlat shiqutsehem vetoavotehem malu et nachalati"
+contexto_referencia = "Jr 16.15-21"
+contexto_kjv = "(15) But, The LORD liveth, that brought up the children of Israel from the land of the north, and from all the lands whither he had driven them: and I will bring them again into their land that I gave unto their fathers. (16) Behold, I will send for many fishers, saith the LORD, and they shall fish them; and after will I send for many hunters, and they shall hunt them from every mountain, and from every hill, and out of the holes of the rocks. (17) For mine eyes are upon all their ways: they are not hid from my face, neither is their iniquity hid from mine eyes. (18) And first I will recompense their iniquity and their sin double; because they have defiled my land, they have filled mine inheritance with the carcases of their detestable and abominable things. (19) O LORD, my strength, and my fortress, and my refuge in the day of affliction, the Gentiles shall come unto thee from the ends of the earth, and shall say, Surely our fathers have inherited lies, vanity, and things wherein there is no profit. (20) Shall a man make gods unto himself, and they are no gods? (21) Therefore, behold, I will this once cause them to know, I will cause them to know mine hand and my might; and they shall know that my name is The LORD."
+
+[palavras]
+lista = [
+    "1 | veshilamti | NÓ shalam | verbo | I will repay | sujeito: yhwh; objeto: mishneh",
+    "2 | rishonah | NÓ rishon | adj. | first",
+    "3 | mishneh | NÓ mishneh | subst. | the double",
+    "4 | avonam | NÓ avon | subst. | their iniquity",
+    "4 | avonam | pronome 'their' = ben_n",
+    "5 | vechatatam | NÓ chatat | subst. | sin",
+    "5 | vechatatam | pronome 'their' = ben_n",
+    "7 | chalelam | NÓ chalal | verbo | they | objeto: erets",
+    "7 | chalelam | pronome 'have profaned' = ben_n",
+    "9 | artsi | NÓ erets | subst. | land",
+    "9 | artsi | pronome 'my' = yhwh",
+    "10 | benivlat | NÓ nevelah | subst. | the corpse[s]",
+    "11 | shiqutsehem | NÓ shiquts | subst. | their detestable things",
+    "11 | shiqutsehem | pronome 'their' = ben_n",
+    "12 | vetoavotehem | NÓ toevah | subst. | abominations",
+    "12 | vetoavotehem | pronome 'their' = ben_n",
+    "13 | malu | NÓ male | verbo | they have filled | sujeito: ben_n; objeto: nachalah",
+    "15 | nachalati | NÓ nachalah | subst. | inheritance",
+    "15 | nachalati | pronome 'my' = yhwh",
+]
+referentes_fora_do_verso = ["ben_n", "yhwh"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 וְשִׁלַּמְתִּי", "2 רִאשׁוֹנָה", "3 מִשְׁנֵה", "4 עֲוֺנָם", "5 וְחַטָּאתָם", "6 עַל", "7 חַלְּלָם", "8 אֶת־", "9 אַרְצִי", "10 בְּנִבְלַת", "11 שִׁקּוּצֵיהֶם", "12 וְתוֹעֲבוֹתֵיהֶם", "13 מָלְאוּ", "14 אֶת־", "15 נַחֲלָתִי"]
+morfologia = ["1 shalam Vpq1cs", "2 rishon Aafsa", "3 mishneh Ncmsc", "4 avon Ncbsc sufixo", "5 chatat Ncfsc sufixo", "7 chalal Vpc sufixo", "9 erets Ncbsc sufixo", "10 nevelah Ncfsc", "11 shiquts Ncmpc sufixo", "12 toevah Ncfpc sufixo", "13 male Vqp3cp", "15 nachalah Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jr 16.18"
+palavra = 1
+forma_he = "וְשִׁלַּמְתִּי"
+translit = "veshilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq1cs"
+termo_kjv = "recompense"
+glosa = "I will repay"

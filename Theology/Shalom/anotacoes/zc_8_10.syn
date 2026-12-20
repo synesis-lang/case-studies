@@ -1,0 +1,62 @@
+SOURCE @zc_8_10
+END SOURCE
+
+ITEM @zc_8_10
+    verso: Zc 8.10
+    passage: Zec 8:10
+    palavra: 15
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: não havia salário nem segurança para sair e entrar
+    contexto: falta; seguranca
+    trecho_kjv: neither was there any peace to him that went out or came in because of the affliction
+    trecho_he: וְלַיּוֹצֵא וְלַבָּא אֵין־שָׁלוֹם
+    evidencia: him é o sufixo pronominal que se refere a quem sai (yatsa) ou entra (bo); shalom é negado por en (sem correspondente na KJV: 'neither was there any') para esse sujeito; min (min) marca hatsar (foe) como causa da ausência.
+    chain: shalom -> DIRIGE_SE_A -> yatsa
+    nota: A negação de shalom é dupla: 'neither was there any peace' nega a existência; a preposição min (min) atribui a causa ao adversário (hatsar).
+    estado: proposed
+END ITEM
+
+ITEM @zc_8_10
+    verso: Zc 8.10
+    passage: Zec 8:10
+    palavra: 15
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: não havia salário nem segurança para sair e entrar
+    contexto: falta; seguranca
+    trecho_kjv: neither was there any peace to him that went out or came in because of the affliction
+    trecho_he: וְלַבָּא אֵין־שָׁלוֹם
+    evidencia: him é o sufixo pronominal que se refere a quem sai (yatsa) ou entra (bo); shalom é negado por en (sem correspondente na KJV: 'neither was there any') para esse sujeito; min (min) marca hatsar (foe) como causa da ausência.
+    chain: shalom -> DIRIGE_SE_A -> bo
+    nota: A negação de shalom é dupla: 'neither was there any peace' nega a existência; a preposição min (min) atribui a causa ao adversário (hatsar).
+    estado: proposed
+END ITEM
+
+ITEM @zc_8_10
+    verso: Zc 8.10
+    passage: Zec 8:10
+    palavra: 15
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: não havia salário nem segurança para sair e entrar
+    contexto: falta; seguranca
+    trecho_kjv: neither was there any peace to him that went out or came in because of the affliction
+    trecho_he: שָׁלוֹם מִן־הַצָּר
+    evidencia: him é o sufixo pronominal que se refere a quem sai (yatsa) ou entra (bo); shalom é negado por en (sem correspondente na KJV: 'neither was there any') para esse sujeito; min (min) marca hatsar (foe) como causa da ausência.
+    chain: shalom -> IMPEDIDO_POR -> tsar
+    nota: A negação de shalom é dupla: 'neither was there any peace' nega a existência; a preposição min (min) atribui a causa ao adversário (hatsar).
+    estado: proposed
+END ITEM

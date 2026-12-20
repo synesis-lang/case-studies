@@ -1,0 +1,23 @@
+SOURCE @dt_2_26
+END SOURCE
+
+ITEM @dt_2_26
+    verso: Dt 2.26
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Moisés envia mensageiros a Siom com proposta de passagem
+    trecho_kjv: I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying,
+    evidencia: [implícito] mosheh é o sujeito do verbo shalach (enviar); shalom é genitivo que qualifica davar (palavras), indicando a natureza das palavras enviadas; sichon é o destinatário da mensagem.
+    chain: mosheh -> CONCEDE -> shalom
+    chain: davar -> QUALIFICA -> shalom -> DIRIGE_SE_A -> sichon
+    nota: O hebraico usa o genitivo divre shalom (palavras de paz); a KJV traduz 'words of peace'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דִּבְרֵי שָׁלוֹם לֵאמֹר
+    passage: Deu 2:26
+    contexto: Dt 2.23-29
+    estado: proposed
+END ITEM

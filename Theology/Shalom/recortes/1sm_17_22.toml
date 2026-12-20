@@ -1,0 +1,51 @@
+# Recorte 1Sm 17.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_17_22"
+versos = "1Sm 17.22"
+passage = "1Sa 17:22"
+contexto = "1Sm 17.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 17.22"
+kjv = "And David left his carriage in the hand of the keeper of the carriage, and ran into the army, and came and saluted his brethren."
+he = "וַיִּטֹּשׁ דָּוִד אֶת־הַכֵּלִים מֵעָלָיו עַל־יַד שׁוֹמֵר הַכֵּלִים וַיָּרָץ הַמַּעֲרָכָה וַיָּבֹא וַיִּשְׁאַל לְאֶחָיו לְשָׁלוֹם׃"
+translit = "vayitosh david et hakelim mealayv al yad shomer hakelim vayarats hamaarakhah vayavo vayishal leechayv leshalom"
+contexto_referencia = "1Sm 17.19-25"
+contexto_kjv = "(19) Now Saul, and they, and all the men of Israel, were in the valley of Elah, fighting with the Philistines. (20) And David rose up early in the morning, and left the sheep with a keeper, and took, and went, as Jesse had commanded him; and he came to the trench, as the host was going forth to the fight, and shouted for the battle. (21) For Israel and the Philistines had put the battle in array, army against army. (22) And David left his carriage in the hand of the keeper of the carriage, and ran into the army, and came and saluted his brethren. (23) And as he talked with them, behold, there came up the champion, the Philistine of Gath, Goliath by name, out of the armies of the Philistines, and spake according to the same words: and David heard them. (24) And all the men of Israel, when they saw the man, fled from him, and were sore afraid. (25) And the men of Israel said, Have ye seen this man that is come up? surely to defy Israel is he come up: and it shall be, that the man who killeth him, the king will enrich him with great riches, and will give him his daughter, and make his father's house free in Israel."
+
+[palavras]
+lista = [
+    "1 | vayitosh | NÓ natash | verbo | he left | sujeito: david; objeto: keli",
+    "2 | david | NÓ david | subst. | David",
+    "4 | hakelim | NÓ keli | subst. | baggage(s)",
+    "5 | mealayv | pronome 'him' = david",
+    "7 | yad | NÓ yad | subst. | the hand",
+    "8 | shomer | NÓ shamar | verbo | of the keeper | objeto: keli",
+    "9 | hakelim | NÓ keli | subst. | the baggage(s)",
+    "10 | vayarats | NÓ ruts | verbo | he ran | sujeito: david",
+    "11 | hamaarakhah | NÓ maarakhah | subst. | line",
+    "12 | vayavo | NÓ bo | verbo | he came | sujeito: david",
+    "13 | vayishal | NÓ shaal | verbo | he asked | sujeito: david",
+    "14 | leechayv | NÓ ach | subst. | brothers",
+    "14 | leechayv | pronome 'his' = david",
+    "15 | leshalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["emeq", "gat", "golyat", "shaul", "yishay", "yisrael"]
+
+[analise]
+formas = ["1 וַיִּטֹּשׁ", "2 דָּוִד", "3 אֶת־", "4 הַכֵּלִים", "5 מֵעָלָיו", "6 עַל־", "7 יַד", "8 שׁוֹמֵר", "9 הַכֵּלִים", "10 וַיָּרָץ", "11 הַמַּעֲרָכָה", "12 וַיָּבֹא", "13 וַיִּשְׁאַל", "14 לְאֶחָיו", "15 לְשָׁלוֹם"]
+morfologia = ["1 natash Vqw3ms", "2 david Np", "4 keli Ncmpa", "7 yad Ncbsc", "8 shamar Vqrmsc", "9 keli Ncmpa", "10 ruts Vqw3ms", "11 maarakhah Ncfsa", "12 bo Vqw3ms", "13 shaal Vqw3ms", "14 ach Ncmpc sufixo", "15 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 17.22"
+palavra = 15
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "welfare"

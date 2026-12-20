@@ -1,0 +1,22 @@
+SOURCE @2sm_18_32
+END SOURCE
+
+ITEM @2sm_18_32
+    verso: 2Sm 18.32
+    palavra: 5
+    lema: shalom
+    termo_kjv: safe
+    polaridade: interrogada
+    alcance: aberto
+    situacao: rei pergunta a Cushi sobre Absalom
+    trecho_kjv: Is the young man Absalom safe?
+    evidencia: A pergunta é formulada com shalom (shalom) como predicativo da oração, sem verbo; o rei (melekh) é o sujeito implícito da pergunta. [implícito] o rei pergunta sobre o estado do jovem (naar), a quem se dirige a pergunta.
+    chain: melekh -> DESEJA -> shalom -> DIRIGE_SE_A -> naar -> ASSOCIA_SE_A -> avshalom
+    nota: A partícula interrogativa ha precede shalom, configurando pergunta pelo estado do jovem; a KJV traduz 'safe' em vez de 'peace'.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם לַנַּעַר לְאַבְשָׁלוֹם
+    passage: 2Sa 18:32
+    contexto: 2Sm 18.29-19.2
+    estado: proposed
+END ITEM

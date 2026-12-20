@@ -1,0 +1,102 @@
+SOURCE @jl_3_4
+END SOURCE
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    passage: Jol 3:4
+    palavra: 12
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidom se querem vingar-se dele
+    contexto: retribuicao
+    trecho_kjv: will ye render me a recompence
+    trecho_he: צֹר וְצִידוֹן וְכֹל גְּלִילוֹת פְּלָשֶׁת הַגְּמוּל אַתֶּם מְשַׁלְּמִים
+    evidencia: O sujeito do verbo participle meshalemim é atem, que se refere a tsor, tsidon e gelilah (palavras 5, 6, 8); o objeto da ação é gemul (palavra 10, hagmul); o destinatário é yhwh, indicado pelo pronome alay (palavra 13). A pergunta pressupõe que ainda não houve pagamento.
+    chain: tsor -> EXERCE -> shalam
+    nota: A pergunta retórica pressupõe que o pagamento ainda não foi feito; a polaridade interrogada reflete a forma, mas a resposta pressuposta é negativa.
+    estado: proposed
+END ITEM
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    passage: Jol 3:4
+    palavra: 12
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidom se querem vingar-se dele
+    contexto: retribuicao
+    trecho_kjv: will ye render me a recompence
+    trecho_he: הַגְּמוּל אַתֶּם מְשַׁלְּמִים
+    evidencia: O sujeito do verbo participle meshalemim é atem, que se refere a tsor, tsidon e gelilah (palavras 5, 6, 8); o objeto da ação é gemul (palavra 10, hagmul); o destinatário é yhwh, indicado pelo pronome alay (palavra 13). A pergunta pressupõe que ainda não houve pagamento.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: A pergunta retórica pressupõe que o pagamento ainda não foi feito; a polaridade interrogada reflete a forma, mas a resposta pressuposta é negativa.
+    estado: proposed
+END ITEM
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    passage: Jol 3:4
+    palavra: 12
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidom se querem vingar-se dele
+    contexto: retribuicao
+    trecho_kjv: will ye render me a recompence
+    trecho_he: מְשַׁלְּמִים
+    evidencia: [implícito] O sujeito do verbo participle meshalemim é atem, que se refere a tsor, tsidon e gelilah (palavras 5, 6, 8); o objeto da ação é gemul (palavra 10, hagmul); o destinatário é yhwh, indicado pelo pronome alay (palavra 13). A pergunta pressupõe que ainda não houve pagamento.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: A pergunta retórica pressupõe que o pagamento ainda não foi feito; a polaridade interrogada reflete a forma, mas a resposta pressuposta é negativa.
+    estado: proposed
+END ITEM
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    passage: Jol 3:4
+    palavra: 12
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidom se querem vingar-se dele
+    contexto: retribuicao
+    trecho_kjv: will ye render me a recompence
+    trecho_he: וְצִידוֹן וְכֹל גְּלִילוֹת פְּלָשֶׁת הַגְּמוּל אַתֶּם מְשַׁלְּמִים
+    evidencia: "vetsidon ... atem meshalemim" — Sidon é um dos sujeitos do verbo "repaying".
+    chain: tsidon -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @jl_3_4
+    verso: Jl 3.4
+    passage: Jol 3:4
+    palavra: 12
+    forma_he: מְשַׁלְּמִים
+    translit: meshalemim
+    lema: shalam
+    termo_kjv: render
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Deus pergunta a Tiro e Sidom se querem vingar-se dele
+    contexto: retribuicao
+    trecho_kjv: will ye render me a recompence
+    trecho_he: גְּלִילוֹת פְּלָשֶׁת הַגְּמוּל אַתֶּם מְשַׁלְּמִים
+    evidencia: "vekhol gelilot ... atem meshalemim" — as "territories" também são o sujeito de "repaying".
+    chain: gelilah -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

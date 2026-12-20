@@ -1,0 +1,62 @@
+SOURCE @ez_33_15
+END SOURCE
+
+ITEM @ez_33_15
+    verso: Ez 33.15
+    passage: Ezk 33:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mau que devolve o penhor e o que roubou viverá
+    contexto: restituicao; justica
+    trecho_kjv: give again that he had robbed
+    trecho_he: רָשָׁע גְּזֵלָה יְשַׁלֵּם
+    evidencia: O sujeito do verbo yeshalem (shalam) é rasha_a, indicado pelo sujeito do verbo anterior halakh (rasha); o objeto direto é gezelah, o subtraído que será restituído.
+    chain: rasha_a -> EXERCE -> shalam
+    nota: A KJV traduz yeshalem como 'give again', sem correspondente direto de 'restituir' ou 'pagar'.
+    estado: proposed
+END ITEM
+
+ITEM @ez_33_15
+    verso: Ez 33.15
+    passage: Ezk 33:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mau que devolve o penhor e o que roubou viverá
+    contexto: restituicao; justica
+    trecho_kjv: give again that he had robbed
+    trecho_he: גְּזֵלָה יְשַׁלֵּם
+    evidencia: O sujeito do verbo yeshalem (shalam) é rasha_a, indicado pelo sujeito do verbo anterior halakh (rasha); o objeto direto é gezelah, o subtraído que será restituído.
+    chain: shalam -> INCIDE_SOBRE -> gezelah
+    nota: A KJV traduz yeshalem como 'give again', sem correspondente direto de 'restituir' ou 'pagar'.
+    estado: proposed
+END ITEM
+
+ITEM @ez_33_15
+    verso: Ez 33.15
+    passage: Ezk 33:15
+    palavra: 5
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mau que devolve o penhor e o que roubou viverá
+    contexto: restituicao; justica
+    trecho_kjv: give again that he had robbed
+    trecho_he: יְשַׁלֵּם בְּחֻקּוֹת הַחַיִּים הָלַךְ לְבִלְתִּי עֲשׂוֹת עָוֶל חָיוֹ
+    evidencia: quem devolve o penhor e paga o roubo 'he shall surely live'
+    chain: shalam -> RESULTA_EM -> chayah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,44 @@
+# Recorte Sl 56.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_56_12"
+versos = "Sl 56.12"
+passage = "Psa 56:12"
+contexto = "Sl 56.9-57.1"
+verso_hebraico = "56.13"
+observacao = ""
+
+[texto]
+referencia = "Sl 56.12"
+kjv = "Thy vows are upon me, O God: I will render praises unto thee."
+he = "עָלַי אֱלֹהִים נְדָרֶיךָ אֲשַׁלֵּם תּוֹדֹת לָךְ׃"
+translit = "alay elohim nedarekha ashalem todot lakh"
+contexto_referencia = "Sl 56.9-57.1"
+contexto_kjv = "(9) When I cry unto thee, then shall mine enemies turn back: this I know; for God is for me. (10) In God will I praise his word: in the LORD will I praise his word. (11) In God have I put my trust: I will not be afraid what man can do unto me. (12) Thy vows are upon me, O God: I will render praises unto thee. (13) For thou hast delivered my soul from death: wilt not thou deliver my feet from falling, that I may walk before God in the light of the living? (1) Be merciful unto me, O God, be merciful unto me: for my soul trusteth in thee: yea, in the shadow of thy wings will I make my refuge, until these calamities be overpast."
+
+[palavras]
+lista = [
+    "1 | alay | pronome 'me' = david",
+    "2 | elohim | NÓ elohim | subst. | O God",
+    "3 | nedarekha | NÓ neder | subst. | vows",
+    "3 | nedarekha | pronome 'your' = elohim",
+    "4 | ashalem | NÓ shalam | verbo | I will pay | sujeito: david; objeto: todah",
+    "5 | todot | NÓ todah | subst. | thank-offerings",
+    "6 | lakh | pronome 'you' = elohim",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["shaul", "yhwh"]
+
+[analise]
+formas = ["1 עָלַי", "2 אֱלֹהִים", "3 נְדָרֶיךָ", "4 אֲשַׁלֵּם", "5 תּוֹדֹת", "6 לָךְ"]
+morfologia = ["2 elohim Ncmpa", "3 neder Ncmpc sufixo", "4 shalam Vpi1cs", "5 todah Ncfpa"]
+
+[[ocorrencias]]
+verso = "Sl 56.12"
+palavra = 4
+forma_he = "אֲשַׁלֵּם"
+translit = "ashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "render"
+glosa = "I will pay"

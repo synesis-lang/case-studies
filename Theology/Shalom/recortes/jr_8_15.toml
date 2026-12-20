@@ -1,0 +1,43 @@
+# Recorte Jr 8.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_8_15"
+versos = "Jr 8.15"
+passage = "Jer 8:15"
+contexto = "Jr 8.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 8.15"
+kjv = "We looked for peace, but no good came; and for a time of health, and behold trouble!"
+he = "קַוֵּה לְשָׁלוֹם וְאֵין טוֹב לְעֵת מַרְפֵּה וְהִנֵּה בְעָתָה׃"
+translit = "qaveh leshalom veen tov leet marpeh vehineh veatah"
+contexto_referencia = "Jr 8.12-18"
+contexto_kjv = "(12) Were they ashamed when they had committed abomination? nay, they were not at all ashamed, neither could they blush: therefore shall they fall among them that fall: in the time of their visitation they shall be cast down, saith the LORD. (13) I will surely consume them, saith the LORD: there shall be no grapes on the vine, nor figs on the fig tree, and the leaf shall fade; and the things that I have given them shall pass away from them. (14) Why do we sit still? assemble yourselves, and let us enter into the defenced cities, and let us be silent there: for the LORD our God hath put us to silence, and given us water of gall to drink, because we have sinned against the LORD. (15) We looked for peace, but no good came; and for a time of health, and behold trouble! (16) The snorting of his horses was heard from Dan: the whole land trembled at the sound of the neighing of his strong ones; for they are come, and have devoured the land, and all that is in it; the city, and those that dwell therein. (17) For, behold, I will send serpents, cockatrices, among you, which will not be charmed, and they shall bite you, saith the LORD. (18) When I would comfort myself against sorrow, my heart is faint in me."
+
+[palavras]
+lista = [
+    "1 | qaveh | NÓ qavah | verbo | we waited eagerly | sujeito: bat",
+    "2 | leshalom | NÓ shalom | subst. | peace",
+    "4 | tov | NÓ tov_a | adj. | good",
+    "5 | leet | NÓ et_n | subst. | a time",
+    "6 | marpeh | NÓ marpe | subst. | of healing",
+    "8 | veatah | NÓ beatah | subst. | terror",
+]
+referentes_fora_do_verso = ["bat"]
+nomes_no_contexto = ["dan", "yhwh"]
+
+[analise]
+formas = ["1 קַוֵּה", "2 לְשָׁלוֹם", "3 וְאֵין", "4 טוֹב", "5 לְעֵת", "6 מַרְפֵּה", "7 וְהִנֵּה", "8 בְעָתָה"]
+morfologia = ["1 qavah Vpv2ms", "2 shalom Ncmsa", "4 tov_a Aamsa", "5 et_n Ncbsc", "6 marpe Ncmsa", "8 beatah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 8.15"
+palavra = 2
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

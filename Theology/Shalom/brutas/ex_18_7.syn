@@ -1,0 +1,24 @@
+SOURCE @ex_18_7
+END SOURCE
+
+ITEM @ex_18_7
+    verso: Ex 18.7
+    palavra: 11
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Moisés e Jetro perguntam bem-estar um ao outro
+    trecho_kjv: they asked each other of their welfare
+    evidencia: O preposition lamed marca leshalom como o assunto da pergunta do verbo shaal (vayishalu); ish (palavra 9) e rea (lereehu, palavra 10) indicam que cada um pergunta pelo outro, e o sujeito do verbo é mosheh e choten.
+    chain: mosheh -> DESEJA -> shalom
+    chain: mosheh -> DIRIGE_SE_A -> yitro
+    chain: shalom -> PROCEDE_DE -> shaal
+    nota: O sujeito do verbo shaal (vayishalu) é composto: mosheh e choten; a reciprocidade vem de ish lereehu ('cada um ao seu próximo'). O preposition lamed de leshalom marca o objeto da pergunta.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיִּשְׁאֲלוּ אִישׁ־לְרֵעֵהוּ לְשָׁלוֹם
+    passage: Exo 18:7
+    contexto: Ex 18.4-10
+    estado: proposed
+END ITEM

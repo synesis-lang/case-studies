@@ -1,0 +1,44 @@
+# Recorte Jó 25.2 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_25_2"
+versos = "Jó 25.2"
+passage = "Job 25:2"
+contexto = "Jó 24.24-25.5"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 25.2"
+kjv = "Dominion and fear are with him, he maketh peace in his high places."
+he = "הַמְשֵׁל וָפַחַד עִמּוֹ עֹשֶׂה שָׁלוֹם בִּמְרוֹמָיו׃"
+translit = "hamshel vafachad imo oseh shalom bimromayv"
+contexto_referencia = "Jó 24.24-25.5"
+contexto_kjv = "(24) They are exalted for a little while, but are gone and brought low; they are taken out of the way as all other, and cut off as the tops of the ears of corn. (25) And if it be not so now, who will make me a liar, and make my speech nothing worth? (1) Then answered Bildad the Shuhite, and said, (2) Dominion and fear are with him, he maketh peace in his high places. (3) Is there any number of his armies? and upon whom doth not his light arise? (4) How then can man be justified with God? or how can he be clean that is born of a woman? (5) Behold even to the moon, and it shineth not; yea, the stars are not pure in his sight."
+
+[palavras]
+lista = [
+    "1 | hamshel | NÓ mashal | verbo | dominion",
+    "2 | vafachad | NÓ pachad | subst. | dread",
+    "3 | imo | pronome 'him' = eloha",
+    "4 | oseh | NÓ asah | verbo | [he is] making | sujeito: eloha; objeto: shalom",
+    "5 | shalom | NÓ shalom | subst. | peace",
+    "6 | bimromayv | NÓ marom | subst. | heights",
+    "6 | bimromayv | pronome 'his' = eloha",
+]
+referentes_fora_do_verso = ["eloha"]
+nomes_no_contexto = ["bildad"]
+
+[analise]
+formas = ["1 הַמְשֵׁל", "2 וָפַחַד", "3 עִמּוֹ", "4 עֹשֶׂה", "5 שָׁלוֹם", "6 בִּמְרוֹמָיו"]
+morfologia = ["1 mashal Vha", "2 pachad Ncmsa", "4 asah Vqrmsa", "5 shalom Ncmsa", "6 marom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Jó 25.2"
+palavra = 5
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

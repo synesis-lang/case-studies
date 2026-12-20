@@ -1,0 +1,64 @@
+SOURCE @lv_3_3
+END SOURCE
+
+ITEM @lv_3_3
+    verso: Lv 3.3
+    passage: Lev 3:3
+    palavra: 3
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: gordura do animal é queimada para Deus
+    contexto: oferta
+    trecho_kjv: he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD
+    trecho_he: מִזֶּבַח הַשְּׁלָמִים
+    evidencia: he é o sujeito oculto do verbo offer (qarav), que age sobre o sacrifício (zevach) da oferta pacífica (shelem); shelem é genitivo de zevach, especificando qual sacrifício.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offering'; o termo_kjv registra apenas 'offering'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_3_3
+    verso: Lv 3.3
+    passage: Lev 3:3
+    palavra: 3
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: gordura do animal é queimada para Deus
+    contexto: oferta
+    trecho_kjv: of the sacrifice of the peace offering an offering made by fire unto the LORD
+    trecho_he: הַשְּׁלָמִים אִשֶּׁה
+    evidencia: shelem é genitivo de zevach, que por sua vez é genitivo de isheh ('an offering made by fire'); a cadeia completa especifica a oferta pacífica como o sacrifício da oferta feita pelo fogo.
+    chain: shelem -> ASSOCIA_SE_A -> isheh
+    nota: A cadeia associa shelem a isheh pelo genitivo encadeado de zevach.
+    estado: to_confirm
+    revisao: Revisão automática: "mizevach hashelamim ... isheh" — a oferta feita pelo fogo é o que se oferece do sacrifício da paz, mas não há coordenação ou série entre shelem e isheh; o vínculo é de proveniência/designação, não de paralelismo.
+END ITEM
+
+ITEM @lv_3_3
+    verso: Lv 3.3
+    passage: Lev 3:3
+    palavra: 3
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: gordura do animal é queimada para Deus
+    contexto: oferta
+    trecho_kjv: an offering made by fire unto the LORD
+    trecho_he: הַשְּׁלָמִים אִשֶּׁה לַיהוָה
+    evidencia: o sacrifício (zevach) da oferta pacífica (shelem) é dirigido a yhwh como oferta feita pelo fogo (isheh layhvah); a preposição la marca o destinatário.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A direção a yhwh é mediada pelo genitivo encadeado shelem > zevach > isheh.
+    estado: to_confirm
+    revisao: Revisão automática: "isheh layhvah" liga gramaticalmente a oferta feita pelo fogo a yhwh; o shelem é o sacrifício do qual se tira, embora também apresentado a yhwh (v.1 "before the LORD").
+END ITEM

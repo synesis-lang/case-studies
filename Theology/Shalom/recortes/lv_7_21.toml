@@ -1,0 +1,58 @@
+# Recorte Lv 7.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_21"
+versos = "Lv 7.21"
+passage = "Lev 7:21"
+contexto = "Lv 7.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.21"
+kjv = "Moreover the soul that shall touch any unclean thing, as the uncleanness of man, or any unclean beast, or any abominable unclean thing, and eat of the flesh of the sacrifice of peace offerings, which pertain unto the LORD, even that soul shall be cut off from his people."
+he = "וְנֶפֶשׁ כִּי־תִגַּע בְּכָל־טָמֵא בְּטֻמְאַת אָדָם אוֹ בִּבְהֵמָה טְמֵאָה אוֹ בְּכָל־שֶׁקֶץ טָמֵא וְאָכַל מִבְּשַׂר־זֶבַח הַשְּׁלָמִים אֲשֶׁר לַיהוָה וְנִכְרְתָה הַנֶּפֶשׁ הַהִוא מֵעַמֶּיהָ׃"
+translit = "venefesh ki tiga bekhal tame betumat adam o bivhemah temeah o bekhal sheqets tame veakhal mibsar zevach hashelamim asher layhvah venikhretah hanefesh hahiv meameha"
+contexto_referencia = "Lv 7.18-24"
+contexto_kjv = "(18) And if any of the flesh of the sacrifice of his peace offerings be eaten at all on the third day, it shall not be accepted, neither shall it be imputed unto him that offereth it: it shall be an abomination, and the soul that eateth of it shall bear his iniquity. (19) And the flesh that toucheth any unclean thing shall not be eaten; it shall be burnt with fire: and as for the flesh, all that be clean shall eat thereof. (20) But the soul that eateth of the flesh of the sacrifice of peace offerings, that pertain unto the LORD, having his uncleanness upon him, even that soul shall be cut off from his people. (21) Moreover the soul that shall touch any unclean thing, as the uncleanness of man, or any unclean beast, or any abominable unclean thing, and eat of the flesh of the sacrifice of peace offerings, which pertain unto the LORD, even that soul shall be cut off from his people. (22) And the LORD spake unto Moses, saying, (23) Speak unto the children of Israel, saying, Ye shall eat no manner of fat, of ox, or of sheep, or of goat. (24) And the fat of the beast that dieth of itself, and the fat of that which is torn with beasts, may be used in any other use: but ye shall in no wise eat of it."
+
+[palavras]
+lista = [
+    "1 | venefesh | NÓ nefesh | subst. | anyone",
+    "3 | tiga | NÓ naga | verbo | it will touch | sujeito: nefesh",
+    "4 | bekhal | NÓ kol | subst. | any",
+    "5 | tame | NÓ tame_a | adj. | unclean [thing]",
+    "6 | betumat | NÓ tumah | subst. | uncleanness",
+    "7 | adam | NÓ adam | subst. | of humankind",
+    "9 | bivhemah | NÓ behemah | subst. | livestock",
+    "10 | temeah | NÓ tame_a | adj. | unclean",
+    "12 | bekhal | NÓ kol | subst. | any",
+    "13 | sheqets | NÓ sheqets | subst. | detestable thing",
+    "14 | tame | NÓ tame_a | adj. | unclean",
+    "15 | veakhal | NÓ akhal | verbo | he will eat | sujeito: nefesh",
+    "16 | mibsar | NÓ basar | subst. | of the meat",
+    "17 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "18 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "20 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "21 | venikhretah | NÓ karat | verbo | it will be cut off | objeto: nefesh",
+    "22 | hanefesh | NÓ nefesh | subst. | person",
+    "23 | hahiv | pronome 'that' = nefesh",
+    "24 | meameha | NÓ am | subst. | kinspeople(s)",
+    "24 | meameha | pronome 'its' = nefesh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["mosheh", "yisrael"]
+
+[analise]
+formas = ["1 וְנֶפֶשׁ", "2 כִּי־", "3 תִגַּע", "4 בְּכָל־", "5 טָמֵא", "6 בְּטֻמְאַת", "7 אָדָם", "8 אוֹ", "9 בִּבְהֵמָה", "10 טְמֵאָה", "11 אוֹ", "12 בְּכָל־", "13 שֶׁקֶץ", "14 טָמֵא", "15 וְאָכַל", "16 מִבְּשַׂר־", "17 זֶבַח", "18 הַשְּׁלָמִים", "19 אֲשֶׁר", "20 לַיהוָה", "21 וְנִכְרְתָה", "22 הַנֶּפֶשׁ", "23 הַהִוא", "24 מֵעַמֶּיהָ"]
+morfologia = ["1 nefesh Ncbsa", "3 naga Vqi3fs", "4 kol Ncmsc", "5 tame_a Aamsa", "6 tumah Ncfsc", "7 adam Ncmsa", "9 behemah Ncfsa", "10 tame_a Aafsa", "12 kol Ncmsc", "13 sheqets Ncmsa", "14 tame_a Aamsa", "15 akhal Vqq3ms", "16 basar Ncmsc", "17 zevach Ncmsc", "18 shelem Ncmpa", "20 yhwh Np", "21 karat VNq3fs", "22 nefesh Ncbsa", "24 am Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 7.21"
+palavra = 18
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

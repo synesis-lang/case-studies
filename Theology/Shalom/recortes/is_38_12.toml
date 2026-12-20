@@ -1,0 +1,56 @@
+# Recorte Is 38.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_38_12"
+versos = "Is 38.12"
+passage = "Isa 38:12"
+contexto = "Is 38.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 38.12"
+kjv = "Mine age is departed, and is removed from me as a shepherd's tent: I have cut off like a weaver my life: he will cut me off with pining sickness: from day even to night wilt thou make an end of me."
+he = "דּוֹרִי נִסַּע וְנִגְלָה מִנִּי כְּאֹהֶל רֹעִי קִפַּדְתִּי כָאֹרֵג חַיַּי מִדַּלָּה יְבַצְּעֵנִי מִיּוֹם עַד־לַיְלָה תַּשְׁלִימֵנִי׃"
+translit = "dori nisa veniglah mini keohel roi qipadti khaoreg chayay midalah yevatseeni miyom ad laylah tashlimeni"
+contexto_referencia = "Is 38.9-15"
+contexto_kjv = "(9) The writing of Hezekiah king of Judah, when he had been sick, and was recovered of his sickness: (10) I said in the cutting off of my days, I shall go to the gates of the grave: I am deprived of the residue of my years. (11) I said, I shall not see the LORD, even the LORD, in the land of the living: I shall behold man no more with the inhabitants of the world. (12) Mine age is departed, and is removed from me as a shepherd's tent: I have cut off like a weaver my life: he will cut me off with pining sickness: from day even to night wilt thou make an end of me. (13) I reckoned till morning, that, as a lion, so will he break all my bones: from day even to night wilt thou make an end of me. (14) Like a crane or a swallow, so did I chatter: I did mourn as a dove: mine eyes fail with looking upward: O LORD, I am oppressed; undertake for me. (15) What shall I say? he hath both spoken unto me, and himself hath done it: I shall go softly all my years in the bitterness of my soul."
+
+[palavras]
+lista = [
+    "1 | dori | NÓ dor | subst. | dwelling-place",
+    "1 | dori | pronome 'my' = chizqiyahu",
+    "2 | nisa | NÓ nasa | verbo | it has been pulled up | objeto: dor",
+    "3 | veniglah | NÓ galah | verbo | it has been removed | objeto: dor",
+    "4 | mini | pronome 'me' = chizqiyahu",
+    "5 | keohel | NÓ ohel | subst. | the tent",
+    "6 | roi | NÓ raah_h7473 | verbo | of",
+    "6 | roi | pronome 'my shepherd' = chizqiyahu",
+    "7 | qipadti | NÓ qafad | verbo | I have rolled up | sujeito: chizqiyahu; objeto: chayim",
+    "8 | khaoreg | NÓ arag | verbo | weaver",
+    "9 | chayay | NÓ chayim | subst. | life",
+    "9 | chayay | pronome 'my' = chizqiyahu",
+    "10 | midalah | NÓ dalah | subst. | loom",
+    "11 | yevatseeni | NÓ batsa | verbo | he | sujeito: yah",
+    "11 | yevatseeni | pronome 'cuts me off' = chizqiyahu",
+    "12 | miyom | NÓ yom | subst. | day",
+    "14 | laylah | NÓ laylah | subst. | night",
+    "15 | tashlimeni | NÓ shalam | verbo | you | sujeito: yah",
+    "15 | tashlimeni | pronome 'make an end of me' = chizqiyahu",
+]
+referentes_fora_do_verso = ["chizqiyahu", "yah"]
+nomes_no_contexto = ["sheol", "yehudah"]
+
+[analise]
+formas = ["1 דּוֹרִי", "2 נִסַּע", "3 וְנִגְלָה", "4 מִנִּי", "5 כְּאֹהֶל", "6 רֹעִי", "7 קִפַּדְתִּי", "8 כָאֹרֵג", "9 חַיַּי", "10 מִדַּלָּה", "11 יְבַצְּעֵנִי", "12 מִיּוֹם", "13 עַד־", "14 לַיְלָה", "15 תַּשְׁלִימֵנִי"]
+morfologia = ["1 dor Ncmsc sufixo", "2 nasa VNp3ms", "3 galah VNp3ms", "5 ohel Ncmsc", "6 raah_h7473 Vqrmsc sufixo", "7 qafad Vpp1cs", "8 arag Vqrmsa", "9 chayim Ncmpc sufixo", "10 dalah Ncfsa", "11 batsa Vpi3ms sufixo", "12 yom Ncmsa", "14 laylah Ncmsa", "15 shalam Vhi2ms sufixo"]
+
+[[ocorrencias]]
+verso = "Is 38.12"
+palavra = 15
+forma_he = "תַּשְׁלִימֵנִי"
+translit = "tashlimeni"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi2ms"
+termo_kjv = "end"
+glosa = "you"

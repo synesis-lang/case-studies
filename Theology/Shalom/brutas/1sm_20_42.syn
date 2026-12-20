@@ -1,0 +1,62 @@
+SOURCE @1sm_20_42
+END SOURCE
+
+ITEM @1sm_20_42
+    verso: 1Sm 20.42
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jonathan despide David com fórmula de despedida
+    trecho_kjv: Go in peace
+    evidencia: [implícito] david é o sujeito do verbo go (halakh_v) e shalom (leshalom) qualifica esse ato de ir como a esfera da despedida; a fórmula lekh leshalom é saudação/despedida sem restrição de área.
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida: 'Go in peace' traduz a preposição le + shalom (leshalom), que funciona como circunstancial do verbo halakh_v.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: לֵךְ לְשָׁלוֹם
+    passage: 1Sa 20:42
+    contexto: 1Sm 20.39-21.2
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_42
+    verso: 1Sm 20.42
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Jonathan deseja a David bem-estar na despedida
+    trecho_kjv: And Jonathan said to David, Go in peace
+    evidencia: [implícito] yehonatan é o sujeito do verbo said (amar_v) que pronuncia a fórmula lekh leshalom; shalom é o que Jonathan deseja a david ao despedi-lo.
+    chain: yehonatan -> DESEJA -> shalom
+    nota: Fórmula de despedida: 'Go in peace' traduz a preposição le + shalom (leshalom), que funciona como circunstancial do verbo halakh_v.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: לֵךְ לְשָׁלוֹם
+    passage: 1Sa 20:42
+    contexto: 1Sm 20.39-21.2
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_42
+    verso: 1Sm 20.42
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Despedida é dirigida a David especificamente
+    trecho_kjv: And Jonathan said to David, Go in peace
+    evidencia: ledavid é a preposição le + david, o destinatário a quem Jonathan dirige a fórmula lekh leshalom; shalom é desejado a david.
+    chain: shalom -> DIRIGE_SE_A -> david
+    nota: Fórmula de despedida: 'Go in peace' traduz a preposição le + shalom (leshalom), que funciona como circunstancial do verbo halakh_v.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: לֵךְ לְשָׁלוֹם
+    passage: 1Sa 20:42
+    contexto: 1Sm 20.39-21.2
+    estado: proposed
+END ITEM

@@ -1,0 +1,63 @@
+SOURCE @gn_43_28
+END SOURCE
+
+ITEM @gn_43_28
+    verso: Gn 43.28
+    passage: Gen 43:28
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: health
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: irmãos respondem que o pai está bem e ainda vive
+    contexto: noticias; saude
+    trecho_kjv: And they answered, Thy servant our father is in good health, he is yet alive
+    trecho_he: שָׁלוֹם לְעַבְדְּךָ
+    evidencia: the brothers (amar) respondem saying shalom; shalom é o conteúdo da resposta sobre o estado do pai. [implícito] he (odenu) é o pronome que se refere a eved, e chay (alive) confirma que shalom descreve seu estado.
+    chain: shalom -> DIRIGE_SE_A -> eved
+    nota: A preposição le (para) indica que os irmãos transmitem a resposta ao interrogativo de José (v. 27), mas o nó yosef não tem relação sintática direta com shalom neste versículo.
+    estado: proposed
+END ITEM
+
+ITEM @gn_43_28
+    verso: Gn 43.28
+    passage: Gen 43:28
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: health
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: irmãos respondem que o pai está bem e ainda vive
+    contexto: noticias; saude
+    trecho_kjv: And they answered, Thy servant our father is in good health, he is yet alive
+    trecho_he: שָׁלוֹם לְעַבְדְּךָ לְאָבִינוּ עוֹדֶנּוּ חָי
+    evidencia: the brothers (amar) respondem saying shalom; shalom é o conteúdo da resposta sobre o estado do pai. [implícito] he (odenu) é o pronome que se refere a eved, e chay (alive) confirma que shalom descreve seu estado.
+    chain: shalom -> ASSOCIA_SE_A -> chay
+    nota: A preposição le (para) indica que os irmãos transmitem a resposta ao interrogativo de José (v. 27), mas o nó yosef não tem relação sintática direta com shalom neste versículo.
+    estado: to_confirm
+    revisao: Revisão automática: 'shalom' e 'chay' vêm em orações distintas ('...é bem, ele ainda vive'), o que pode ler-se como paralelismo, mas não há coordenação explícita.
+END ITEM
+
+ITEM @gn_43_28
+    verso: Gn 43.28
+    passage: Gen 43:28
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: health
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: irmãos respondem que o pai está bem e ainda vive
+    contexto: noticias; saude
+    trecho_kjv: And they answered, Thy servant our father is in good health, he is yet alive. And they bowed down their heads, and made obeisance.
+    trecho_he: וַיֹּאמְרוּ שָׁלוֹם
+    evidencia: 'vayomru shalom' — dizem 'shalom', que é o objeto do verbo falar.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

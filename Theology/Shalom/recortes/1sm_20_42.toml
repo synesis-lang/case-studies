@@ -1,0 +1,57 @@
+# Recorte 1Sm 20.42 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_20_42"
+versos = "1Sm 20.42"
+passage = "1Sa 20:42"
+contexto = "1Sm 20.39-21.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 20.42"
+kjv = "And Jonathan said to David, Go in peace, forasmuch as we have sworn both of us in the name of the LORD, saying, The LORD be between me and thee, and between my seed and thy seed for ever. And he arose and departed: and Jonathan went into the city."
+he = "וַיֹּאמֶר יְהוֹנָתָן לְדָוִד לֵךְ לְשָׁלוֹם אֲשֶׁר נִשְׁבַּעְנוּ שְׁנֵינוּ אֲנַחְנוּ בְּשֵׁם יְהוָה לֵאמֹר יְהוָה יִהְיֶה בֵּינִי וּבֵינֶךָ וּבֵין זַרְעִי וּבֵין זַרְעֲךָ עַד־עוֹלָם׃"
+translit = "vayomer yehonatan ledavid lekh leshalom asher nishbanu shenenu anachnu beshem YHWH lemor YHWH yihyeh beni uvenekha uven zari uven zarakha ad olam"
+contexto_referencia = "1Sm 20.39-21.2"
+contexto_kjv = "(39) But the lad knew not any thing: only Jonathan and David knew the matter. (40) And Jonathan gave his artillery unto his lad, and said unto him, Go, carry them to the city. (41) And as soon as the lad was gone, David arose out of a place toward the south, and fell on his face to the ground, and bowed himself three times: and they kissed one another, and wept one with another, until David exceeded. (42) And Jonathan said to David, Go in peace, forasmuch as we have sworn both of us in the name of the LORD, saying, The LORD be between me and thee, and between my seed and thy seed for ever. And he arose and departed: and Jonathan went into the city. (1) Then came David to Nob to Ahimelech the priest: and Ahimelech was afraid at the meeting of David, and said unto him, Why art thou alone, and no man with thee? (2) And David said unto Ahimelech the priest, The king hath commanded me a business, and hath said unto me, Let no man know any thing of the business whereabout I send thee, and what I have commanded thee: and I have appointed my servants to such and such a place."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: yehonatan",
+    "2 | yehonatan | NÓ yehonatan | subst. | Jonathan",
+    "3 | ledavid | NÓ david | subst. | David",
+    "4 | lekh | NÓ halakh_v | verbo | go | sujeito: david",
+    "5 | leshalom | NÓ shalom | subst. | peace",
+    "7 | nishbanu | NÓ shava | verbo | we have sworn an oath",
+    "8 | shenenu | pronome 'of us' = david, yehonatan",
+    "9 | anachnu | pronome 'we' = david, yehonatan",
+    "10 | beshem | NÓ shem | subst. | the name",
+    "11 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "12 | lemor | NÓ amar | verbo | saying | sujeito: david, yehonatan; objeto: hayah",
+    "13 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "14 | yihyeh | NÓ hayah | verbo | he will be | sujeito: yhwh",
+    "15 | beni | pronome 'me' = yehonatan",
+    "16 | uvenekha | pronome 'you' = david",
+    "18 | zari | NÓ zera | subst. | offspring",
+    "18 | zari | pronome 'my' = yehonatan",
+    "20 | zarakha | NÓ zera | subst. | offspring",
+    "20 | zarakha | pronome 'your' = david",
+    "22 | olam | NÓ olam | subst. | perpetuity",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achimelekh", "nov"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 יְהוֹנָתָן", "3 לְדָוִד", "4 לֵךְ", "5 לְשָׁלוֹם", "6 אֲשֶׁר", "7 נִשְׁבַּעְנוּ", "8 שְׁנֵינוּ", "9 אֲנַחְנוּ", "10 בְּשֵׁם", "11 יְהוָה", "12 לֵאמֹר", "13 יְהוָה", "14 יִהְיֶה", "15 בֵּינִי", "16 וּבֵינֶךָ", "17 וּבֵין", "18 זַרְעִי", "19 וּבֵין", "20 זַרְעֲךָ", "21 עַד־", "22 עוֹלָם"]
+morfologia = ["1 amar Vqw3ms", "2 yehonatan Np", "3 david Np", "4 halakh_v Vqv2ms", "5 shalom Ncmsa", "7 shava VNp1cp", "10 shem Ncmsc", "11 yhwh Np", "12 amar Vqc", "13 yhwh Np", "14 hayah Vqi3ms", "18 zera Ncmsc sufixo", "20 zera Ncmsc sufixo", "22 olam Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 20.42"
+palavra = 5
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

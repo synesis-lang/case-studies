@@ -1,0 +1,49 @@
+# Recorte Sl 31.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_31_23"
+versos = "Sl 31.23"
+passage = "Psa 31:23"
+contexto = "Sl 31.20-32.2"
+verso_hebraico = "31.24"
+observacao = ""
+
+[texto]
+referencia = "Sl 31.23"
+kjv = "O love the LORD, all ye his saints: for the LORD preserveth the faithful, and plentifully rewardeth the proud doer."
+he = "אֶהֱבוּ אֶת־יְהוָה כָּל־חֲסִידָיו אֱמוּנִים נֹצֵר יְהוָה וּמְשַׁלֵּם עַל־יֶתֶר עֹשֵׂה גַאֲוָה׃"
+translit = "ehevu et YHWH kal chasidayv emunim notser YHWH umshalem al yeter oseh gaavah"
+contexto_referencia = "Sl 31.20-32.2"
+contexto_kjv = "(20) Thou shalt hide them in the secret of thy presence from the pride of man: thou shalt keep them secretly in a pavilion from the strife of tongues. (21) Blessed be the LORD: for he hath shewed me his marvellous kindness in a strong city. (22) For I said in my haste, I am cut off from before thine eyes: nevertheless thou heardest the voice of my supplications when I cried unto thee. (23) O love the LORD, all ye his saints: for the LORD preserveth the faithful, and plentifully rewardeth the proud doer. (24) Be of good courage, and he shall strengthen your heart, all ye that hope in the LORD. (1) Blessed is he whose transgression is forgiven, whose sin is covered. (2) Blessed is the man unto whom the LORD imputeth not iniquity, and in whose spirit there is no guile."
+
+[palavras]
+lista = [
+    "1 | ehevu | NÓ ahev | verbo | love | sujeito: chasid; objeto: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "4 | kal | NÓ kol | subst. | O all",
+    "5 | chasidayv | NÓ chasid | adj. | his faithful",
+    "5 | chasidayv | pronome '[people]' = yhwh",
+    "6 | emunim | NÓ emun_a | adj. | faithful [people]",
+    "7 | notser | NÓ natsar | verbo | [is] preserving | sujeito: yhwh; objeto: emun_a",
+    "8 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "9 | umshalem | NÓ shalam | verbo | [he is] repaying | sujeito: yhwh; objeto: asah",
+    "11 | yeter | NÓ yeter | subst. | excess",
+    "12 | oseh | NÓ asah | verbo | [one who] does",
+    "13 | gaavah | NÓ gaavah | subst. | (of) pride",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david"]
+
+[analise]
+formas = ["1 אֶהֱבוּ", "2 אֶת־", "3 יְהוָה", "4 כָּל־", "5 חֲסִידָיו", "6 אֱמוּנִים", "7 נֹצֵר", "8 יְהוָה", "9 וּמְשַׁלֵּם", "10 עַל־", "11 יֶתֶר", "12 עֹשֵׂה", "13 גַאֲוָה"]
+morfologia = ["1 ahev Vqv2mp", "3 yhwh Np", "4 kol Ncmsc", "5 chasid Aampc sufixo", "6 emun_a Aampa", "7 natsar Vqrmsa", "8 yhwh Np", "9 shalam Vprmsa", "11 yeter Ncmsa", "12 asah Vqrmsc", "13 gaavah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Sl 31.23"
+palavra = 9
+forma_he = "וּמְשַׁלֵּם"
+translit = "umshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmsa"
+termo_kjv = "rewardeth"
+glosa = "[he is] repaying"

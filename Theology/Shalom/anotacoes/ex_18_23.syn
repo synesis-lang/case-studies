@@ -1,0 +1,22 @@
+SOURCE @ex_18_23
+END SOURCE
+
+ITEM @ex_18_23
+    verso: Ex 18.23
+    passage: Exo 18:23
+    palavra: 17
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: com juízes para ajudar, o povo irá para casa atendido
+    contexto: ir_voltar; cidade
+    trecho_kjv: If thou shalt do this thing, and God command thee so, then thou shalt be able to endure, and all this people shall also go to their place in peace.
+    trecho_he: בְשָׁלוֹם
+    evidencia: [implícito] 'veshalom' é a circunstância do verbo 'yavo' ('ir ao seu lugar em paz'), não o povo como meio de 'shalom'
+    chain: shalom -> MEIO_DE -> yisrael
+    estado: revised
+    revisao: Revisão automática: antes, am MEIO_DE shalom
+END ITEM

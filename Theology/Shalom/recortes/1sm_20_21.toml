@@ -1,0 +1,54 @@
+# Recorte 1Sm 20.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_20_21"
+versos = "1Sm 20.21"
+passage = "1Sa 20:21"
+contexto = "1Sm 20.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 20.21"
+kjv = "And, behold, I will send a lad, saying, Go, find out the arrows. If I expressly say unto the lad, Behold, the arrows are on this side of thee, take them; then come thou: for there is peace to thee, and no hurt; as the LORD liveth."
+he = "וְהִנֵּה אֶשְׁלַח אֶת־הַנַּעַר לֵךְ מְצָא אֶת־הַחִצִּים אִם־אָמֹר אֹמַר לַנַּעַר הִנֵּה הַחִצִּים מִמְּךָ וָהֵנָּה קָחֶנּוּ וָבֹאָה כִּי־שָׁלוֹם לְךָ וְאֵין דָּבָר חַי־יְהוָה׃"
+translit = "vehineh eshlach et hanaar lekh metsa et hachitsim im amor omar lanaar hineh hachitsim mimekha vahenah qachenu vavoah ki shalom lekha veen davar chay YHWH"
+contexto_referencia = "1Sm 20.18-24"
+contexto_kjv = "(18) Then Jonathan said to David, To morrow is the new moon: and thou shalt be missed, because thy seat will be empty. (19) And when thou hast stayed three days, then thou shalt go down quickly, and come to the place where thou didst hide thyself when the business was in hand, and shalt remain by the stone Ezel. (20) And I will shoot three arrows on the side thereof, as though I shot at a mark. (21) And, behold, I will send a lad, saying, Go, find out the arrows. If I expressly say unto the lad, Behold, the arrows are on this side of thee, take them; then come thou: for there is peace to thee, and no hurt; as the LORD liveth. (22) But if I say thus unto the young man, Behold, the arrows are beyond thee; go thy way: for the LORD hath sent thee away. (23) And as touching the matter which thou and I have spoken of, behold, the LORD be between thee and me for ever. (24) So David hid himself in the field: and when the new moon was come, the king sat him down to eat meat."
+
+[palavras]
+lista = [
+    "2 | eshlach | NÓ shalach | verbo | I will send | sujeito: yehonatan; objeto: naar",
+    "4 | hanaar | NÓ naar | subst. | lad",
+    "5 | lekh | NÓ halakh_v | verbo | go | sujeito: naar",
+    "6 | metsa | NÓ matsa | verbo | find | sujeito: naar; objeto: chets",
+    "8 | hachitsim | NÓ chets | subst. | arrows",
+    "10 | amor | NÓ amar | verbo | explicitly (say)",
+    "11 | omar | NÓ amar | verbo | I will say | sujeito: yehonatan; objeto: laqach",
+    "12 | lanaar | NÓ naar | subst. | lad",
+    "14 | hachitsim | NÓ chets | subst. | arrows",
+    "17 | qachenu | NÓ laqach | verbo | fetch",
+    "17 | qachenu | pronome 'it' = chets",
+    "18 | vavoah | NÓ bo | verbo | come | sujeito: david",
+    "20 | shalom | NÓ shalom | subst. | safety",
+    "21 | lekha | pronome 'you' = david",
+    "23 | davar | NÓ davar | subst. | anything",
+    "24 | chay | NÓ chay | adj. | [by] the life",
+    "25 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = ["david", "yehonatan"]
+nomes_no_contexto = ["ezel"]
+
+[analise]
+formas = ["1 וְהִנֵּה", "2 אֶשְׁלַח", "3 אֶת־", "4 הַנַּעַר", "5 לֵךְ", "6 מְצָא", "7 אֶת־", "8 הַחִצִּים", "9 אִם־", "10 אָמֹר", "11 אֹמַר", "12 לַנַּעַר", "13 הִנֵּה", "14 הַחִצִּים", "15 מִמְּךָ", "16 וָהֵנָּה", "17 קָחֶנּוּ", "18 וָבֹאָה", "19 כִּי־", "20 שָׁלוֹם", "21 לְךָ", "22 וְאֵין", "23 דָּבָר", "24 חַי־", "25 יְהוָה"]
+morfologia = ["2 shalach Vqi1cs", "4 naar Ncmsa", "5 halakh_v Vqv2ms", "6 matsa Vqv2ms", "8 chets Ncmpa", "10 amar Vqa", "11 amar Vqi1cs", "12 naar Ncmsa", "14 chets Ncmpa", "17 laqach Vqv2ms sufixo", "18 bo Vqv2ms sufixo", "20 shalom Ncmsa", "23 davar Ncmsa", "24 chay Aamsa", "25 yhwh Np"]
+
+[[ocorrencias]]
+verso = "1Sm 20.21"
+palavra = 20
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "safety"

@@ -1,0 +1,41 @@
+# Recorte Ec 5.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ec_5_5"
+versos = "Ec 5.5"
+passage = "Ecc 5:5"
+contexto = "Ec 5.2-8"
+verso_hebraico = "5.4"
+observacao = ""
+
+[texto]
+referencia = "Ec 5.5"
+kjv = "Better is it that thou shouldest not vow, than that thou shouldest vow and not pay."
+he = "טוֹב אֲשֶׁר לֹא־תִדֹּר מִשֶׁתִּדּוֹר וְלֹא תְשַׁלֵּם׃"
+translit = "tov asher lo tidor mishetidor velo teshalem"
+contexto_referencia = "Ec 5.2-8"
+contexto_kjv = "(2) Be not rash with thy mouth, and let not thine heart be hasty to utter any thing before God: for God is in heaven, and thou upon earth: therefore let thy words be few. (3) For a dream cometh through the multitude of business; and a fool's voice is known by multitude of words. (4) When thou vowest a vow unto God, defer not to pay it; for he hath no pleasure in fools: pay that which thou hast vowed. (5) Better is it that thou shouldest not vow, than that thou shouldest vow and not pay. (6) Suffer not thy mouth to cause thy flesh to sin; neither say thou before the angel, that it was an error: wherefore should God be angry at thy voice, and destroy the work of thine hands? (7) For in the multitude of dreams and many words there are also divers vanities: but fear thou God. (8) If thou seest the oppression of the poor, and violent perverting of judgment and justice in a province, marvel not at the matter: for he that is higher than the highest regardeth; and there be higher than they."
+
+[palavras]
+lista = [
+    "1 | tov | NÓ tov_a | adj. | [is] good",
+    "4 | tidor | NÓ nadar | verbo | you will vow | sujeito: ben_n",
+    "5 | mishetidor | NÓ nadar | verbo | you will vow | sujeito: ben_n",
+    "7 | teshalem | NÓ shalam | verbo | you will pay | sujeito: ben_n",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 טוֹב", "2 אֲשֶׁר", "3 לֹא־", "4 תִדֹּר", "5 מִשֶׁתִּדּוֹר", "6 וְלֹא", "7 תְשַׁלֵּם"]
+morfologia = ["1 tov_a Aamsa", "4 nadar Vqi2ms", "5 nadar Vqi2ms", "7 shalam Vpi2ms"]
+
+[[ocorrencias]]
+verso = "Ec 5.5"
+palavra = 7
+forma_he = "תְשַׁלֵּם"
+translit = "teshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi2ms"
+termo_kjv = "pay"
+glosa = "you will pay"

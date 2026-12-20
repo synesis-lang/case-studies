@@ -1,0 +1,24 @@
+SOURCE @is_34_8
+END SOURCE
+
+ITEM @is_34_8
+    verso: Is 34.8
+    palavra: 6
+    lema: shillum
+    termo_kjv: recompences
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Dia da vingança do Senhor como ano de retribuição
+    trecho_kjv: For it is the day of the LORD's vengeance, and the year of recompences for the controversy of Zion.
+    evidencia: shenat (shanah) é o substantivo que qualifica shillum (shilumim) como 'ano de retribuições'; riv (leriv) é o genitivo que delimita a que shillum se aplica — a causa/contenda de Zion; yhwh (layhvah) é o genitivo que atribui a vengeance (naqam) ao Senhor, e shillum é coordenado a naqam pela mesma preposição e o mesmo sujeito implícito.
+    chain: shillum -> ASSOCIA_SE_A -> naqam
+    chain: shillum -> DIRIGE_SE_A -> riv
+    chain: shillum -> QUALIFICA -> shanah
+    nota: shillum é raro (Strong H7966); KJV traduz 'recompences'. Forma plural (Ncmpa).
+    forma_he: שִׁלּוּמִים
+    translit: shilumim
+    trecho_he: כִּי יוֹם נָקָם לַיהוָה שְׁנַת שִׁלּוּמִים לְרִיב צִיּוֹן
+    passage: Isa 34:8
+    contexto: Is 34.5-11
+    estado: proposed
+END ITEM

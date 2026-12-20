@@ -1,0 +1,46 @@
+# Recorte Ed 5.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ed_5_7"
+versos = "Ed 5.7"
+passage = "Ezr 5:7"
+contexto = "Ed 5.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ed 5.7"
+kjv = "They sent a letter unto him, wherein was written thus; Unto Darius the king, all peace."
+he = "פִּתְגָמָא שְׁלַחוּ עֲלוֹהִי וְכִדְנָה כְּתִיב בְּגַוֵּהּ לְדָרְיָוֶשׁ מַלְכָּא שְׁלָמָא כֹלָּא׃"
+translit = "pitgama shelachu alohi vekhidnah ketiv begaveh ledaryavesh malka shelama khola"
+contexto_referencia = "Ed 5.4-10"
+contexto_kjv = "(4) Then said we unto them after this manner, What are the names of the men that make this building? (5) But the eye of their God was upon the elders of the Jews, that they could not cause them to cease, till the matter came to Darius: and then they returned answer by letter concerning this matter. (6) The copy of the letter that Tatnai, governor on this side the river, and Shethar-boznai, and his companions the Apharsachites, which were on this side the river, sent unto Darius the king: (7) They sent a letter unto him, wherein was written thus; Unto Darius the king, all peace. (8) Be it known unto the king, that we went into the province of Judea, to the house of the great God, which is builded with great stones, and timber is laid in the walls, and this work goeth fast on, and prospereth in their hands. (9) Then asked we those elders, and said unto them thus, Who commanded you to build this house, and to make up these walls? (10) We asked their names also, to certify thee, that we might write the names of the men that were the chief of them."
+
+[palavras]
+lista = [
+    "1 | pitgama | NÓ pitgam | subst. | the",
+    "2 | shelachu | NÓ shelach | verbo | they sent | sujeito: tatnay, shetar; objeto: pitgam",
+    "5 | ketiv | NÓ ketav_v | verbo | it was written",
+    "6 | begaveh | NÓ go | subst. | midst",
+    "6 | begaveh | pronome 'its' = pitgam",
+    "7 | ledaryavesh | NÓ daryavesh_n | subst. | Darius",
+    "8 | malka | NÓ melekh_n | subst. | the",
+    "9 | shelama | NÓ shelam | subst. | the",
+    "10 | khola | NÓ kol_n | subst. | (the)",
+]
+referentes_fora_do_verso = ["shetar", "tatnay"]
+nomes_no_contexto = ["avar", "nehar", "yehud"]
+
+[analise]
+formas = ["1 פִּתְגָמָא", "2 שְׁלַחוּ", "3 עֲלוֹהִי", "4 וְכִדְנָה", "5 כְּתִיב", "6 בְּגַוֵּהּ", "7 לְדָרְיָוֶשׁ", "8 מַלְכָּא", "9 שְׁלָמָא", "10 כֹלָּא"]
+morfologia = ["1 pitgam Ncmsd", "2 shelach Vqp3mp", "5 ketav_v VQp3ms", "6 go Ncmsc sufixo", "7 daryavesh_n Np", "8 melekh_n Ncmsd", "9 shelam Ncmsd", "10 kol_n Ncmsd"]
+
+[[ocorrencias]]
+verso = "Ed 5.7"
+palavra = 9
+forma_he = "שְׁלָמָא"
+translit = "shelama"
+lema = "shelam"
+strong = "H8001"
+morfologia = "Ncmsd"
+termo_kjv = "peace"
+glosa = "the"

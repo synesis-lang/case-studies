@@ -1,0 +1,84 @@
+SOURCE @pv_11_31
+END SOURCE
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    passage: Pro 11:31
+    palavra: 4
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: justo recebe na terra o que lhe cabe
+    contexto: retribuicao
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth
+    trecho_he: צַדִּיק בָּאָרֶץ יְשֻׁלָּם
+    evidencia: Behold introduz a afirmação; the righteous (tsadiq) é o sujeito do verbo passivo he is rewarded (yeshulam), que declara o que acontecerá ao justo.
+    chain: tsadiq -> EXERCE -> shalam
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    passage: Pro 11:31
+    palavra: 4
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: justo recebe na terra o que lhe cabe
+    contexto: retribuicao
+    trecho_kjv: the righteous shall be recompensed in the earth
+    trecho_he: בָּאָרֶץ יְשֻׁלָּם
+    evidencia: baarets (em erets) é a preposição de lugar que delimita onde o justo (tsadiq) é recompensado (yeshulam).
+    chain: shalam -> RESIDE_EM -> erets
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    passage: Pro 11:31
+    palavra: 4
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: justo recebe na terra o que lhe cabe
+    contexto: retribuicao
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner
+    trecho_he: יְשֻׁלָּם אַף כִּי־רָשָׁע
+    evidencia: much more (af ki) é a partícula comparativa que estende a recompensa (yeshulam) do justo (tsadiq) ao ímpio (rasha_a) e ao pecador (vechote), que também serão recompensados.
+    chain: shalam -> DIRIGE_SE_A -> rasha_a
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    estado: to_confirm
+    revisao: Revisão automática: "af ki rasha vechote" elide o verbo: o rasha funciona como sujeito do mesmo shalam (EXERCE) ou como quem recebe o pagamento (DIRIGE_SE_A)
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    passage: Pro 11:31
+    palavra: 4
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: justo recebe na terra o que lhe cabe
+    contexto: retribuicao
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner
+    trecho_he: יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא
+    evidencia: much more (af ki) é a partícula comparativa que estende a recompensa (yeshulam) do justo (tsadiq) ao ímpio (rasha_a) e ao pecador (vechote), que também serão recompensados.
+    chain: shalam -> DIRIGE_SE_A -> chata
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    estado: to_confirm
+    revisao: Revisão automática: idem para "vechote": o pecador é o sujeito subentendido de yeshulam ou o destinatário da recompensa
+END ITEM

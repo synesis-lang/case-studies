@@ -1,0 +1,53 @@
+# Recorte 2Rs 4.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_4_7"
+versos = "2Rs 4.7"
+passage = "2Ki 4:7"
+contexto = "2Rs 4.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 4.7"
+kjv = "Then she came and told the man of God. And he said, Go, sell the oil, and pay thy debt, and live thou and thy children of the rest."
+he = "וַתָּבֹא וַתַּגֵּד לְאִישׁ הָאֱלֹהִים וַיֹּאמֶר לְכִי מִכְרִי אֶת־הַשֶּׁמֶן וְשַׁלְּמִי אֶת־נִשְׁיֵךְ וְאַתְּ וּבָנַיִךְ תִחְיִי בַּנּוֹתָר׃"
+translit = "vatavo vataged leish haelohim vayomer lekhi mikhri et hashemen veshalemi et nishyekh veat uvanayikh tichyi banotar"
+contexto_referencia = "2Rs 4.4-10"
+contexto_kjv = "(4) And when thou art come in, thou shalt shut the door upon thee and upon thy sons, and shalt pour out into all those vessels, and thou shalt set aside that which is full. (5) So she went from him, and shut the door upon her and upon her sons, who brought the vessels to her; and she poured out. (6) And it came to pass, when the vessels were full, that she said unto her son, Bring me yet a vessel. And he said unto her, There is not a vessel more. And the oil stayed. (7) Then she came and told the man of God. And he said, Go, sell the oil, and pay thy debt, and live thou and thy children of the rest. (8) And it fell on a day, that Elisha passed to Shunem, where was a great woman; and she constrained him to eat bread. And so it was, that as oft as he passed by, he turned in thither to eat bread. (9) And she said unto her husband, Behold now, I perceive that this is an holy man of God, which passeth by us continually. (10) Let us make a little chamber, I pray thee, on the wall; and let us set for him there a bed, and a table, and a stool, and a candlestick: and it shall be, when he cometh to us, that he shall turn in thither."
+
+[palavras]
+lista = [
+    "1 | vatavo | NÓ bo | verbo | she came | sujeito: ishah",
+    "2 | vataged | NÓ nagad | verbo | she told | sujeito: ishah",
+    "3 | leish | NÓ ish | subst. | the man",
+    "4 | haelohim | NÓ elohim | subst. | God",
+    "5 | vayomer | NÓ amar | verbo | he said | sujeito: ish",
+    "6 | lekhi | NÓ halakh_v | verbo | go | sujeito: ishah",
+    "7 | mikhri | NÓ makhar | verbo | sell | sujeito: ishah; objeto: shemen",
+    "9 | hashemen | NÓ shemen | subst. | oil",
+    "10 | veshalemi | NÓ shalam | verbo | pay | sujeito: ishah; objeto: neshi",
+    "13 | nishyekh | NÓ neshi | subst. | debt",
+    "13 | nishyekh | pronome 'your' = ishah",
+    "14 | veat | pronome 'you' = ishah",
+    "16 | uvanayikh | NÓ ben_n | subst. | children",
+    "16 | uvanayikh | pronome 'your' = ishah",
+    "17 | tichyi | NÓ chayah | verbo | you will live | sujeito: ben_n",
+    "18 | banotar | NÓ yatar | verbo | remainder",
+]
+referentes_fora_do_verso = ["ishah"]
+nomes_no_contexto = ["elisha", "shunem"]
+
+[analise]
+formas = ["1 וַתָּבֹא", "2 וַתַּגֵּד", "3 לְאִישׁ", "4 הָאֱלֹהִים", "5 וַיֹּאמֶר", "6 לְכִי", "7 מִכְרִי", "8 אֶת־", "9 הַשֶּׁמֶן", "10 וְשַׁלְּמִי", "11 אֶת־", "13 נִשְׁיֵךְ", "14 וְאַתְּ", "16 וּבָנַיִךְ", "17 תִחְיִי", "18 בַּנּוֹתָר"]
+morfologia = ["1 bo Vqw3fs", "2 nagad Vhw3fs", "3 ish Ncmsc", "4 elohim Ncmpa", "5 amar Vqw3ms", "6 halakh_v Vqv2fs", "7 makhar Vqv2fs", "9 shemen Ncmsa", "10 shalam Vpv2fs", "13 neshi Ncmsc sufixo", "16 ben_n Ncmpc sufixo", "17 chayah Vqi2fs", "18 yatar VNrmsa"]
+
+[[ocorrencias]]
+verso = "2Rs 4.7"
+palavra = 10
+forma_he = "וְשַׁלְּמִי"
+translit = "veshalemi"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpv2fs"
+termo_kjv = "pay"
+glosa = "pay"

@@ -1,0 +1,42 @@
+SOURCE @2cr_29_35
+END SOURCE
+
+ITEM @2cr_29_35
+    verso: 2Cr 29.35
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ofertas sacrificiais abundantes na renovação do templo
+    trecho_kjv: with the fat of the peace offerings
+    evidencia: the fat (chelev) é especificado como pertencente às ofertas pacíficas (shelem) pelo sufixo possessivo; a frase afirma que as ofertas pacíficas tinham a gordura oferecida sobre o altar.
+    chain: shelem -> ASSOCIA_SE_A -> chelev
+    nota: A KJV traduz shelem como 'offerings' sem 'peace', mas o hebraico hashelamim designa especificamente as ofertas pacíficas.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: בְּחֶלְבֵי הַשְּׁלָמִים
+    passage: 2Ch 29:35
+    contexto: 2Cr 29.32-30.2
+    estado: proposed
+END ITEM
+
+ITEM @2cr_29_35
+    verso: 2Cr 29.35
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ofertas sacrificiais abundantes na renovação do templo
+    trecho_kjv: the burnt offerings were in abundance, with the fat of the peace offerings
+    evidencia: as burnt offerings (olah) são ditas em abundância (rov) junto com as ofertas pacíficas (shelem); a preposição 'with' liga olah e shelem como itens coordenados da lista de ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'offerings' sem 'peace', mas o hebraico hashelamim designa especificamente as ofertas pacíficas.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לָרֹב בְּחֶלְבֵי הַשְּׁלָמִים
+    passage: 2Ch 29:35
+    contexto: 2Cr 29.32-30.2
+    estado: proposed
+END ITEM

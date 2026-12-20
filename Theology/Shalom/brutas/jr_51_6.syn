@@ -1,0 +1,23 @@
+SOURCE @jr_51_6
+END SOURCE
+
+ITEM @jr_51_6
+    verso: Jr 51.6
+    palavra: 17
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara que pagará a Babilônia a recompensa de sua iniquidade
+    trecho_kjv: he will render unto her a recompence
+    evidencia: O pronome 'he' (hu) refere-se a yhwh, que é o sujeito do verbo meshalem (shalam); o objeto é gemul (recompensa), e o destinatário do pagamento é bavel, indicada pelo pronome 'it' (lah). A delimitação pelo objeto gemul e pelo objeto avon (iniquidade) de Babilônia.
+    chain: yhwh -> EXERCE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> DIRIGE_SE_A -> bavel
+    nota: A forma meshalem é particípio (Vprmsa), indicando ação iminente; a KJV traduz como 'will render', futuro.
+    forma_he: מְשַׁלֵּם
+    translit: meshalem
+    trecho_he: הוּא מְשַׁלֵּם לָהּ
+    passage: Jer 51:6
+    contexto: Jr 51.3-9
+    estado: proposed
+END ITEM

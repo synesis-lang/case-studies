@@ -1,0 +1,70 @@
+# Recorte Js 8.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_8_31"
+versos = "Js 8.31"
+passage = "Jos 8:31"
+contexto = "Js 8.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 8.31"
+kjv = "As Moses the servant of the LORD commanded the children of Israel, as it is written in the book of the law of Moses, an altar of whole stones, over which no man hath lift up any iron: and they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings."
+he = "כַּאֲשֶׁר צִוָּה מֹשֶׁה עֶבֶד־יְהוָה אֶת־בְּנֵי יִשְׂרָאֵל כַּכָּתוּב בְּסֵפֶר תּוֹרַת מֹשֶׁה מִזְבַּח אֲבָנִים שְׁלֵמוֹת אֲשֶׁר לֹא־הֵנִיף עֲלֵיהֶן בַּרְזֶל וַיַּעֲלוּ עָלָיו עֹלוֹת לַיהוָה וַיִּזְבְּחוּ שְׁלָמִים׃"
+translit = "kaasher tsivah mosheh eved YHWH et bene yisrael kakatuv besefer torat mosheh mizbach avanim shelemot asher lo henif alehen barzel vayaalu alayv olot layhvah vayizbechu shelamim"
+contexto_referencia = "Js 8.28-34"
+contexto_kjv = "(28) And Joshua burnt Ai, and made it an heap for ever, even a desolation unto this day. (29) And the king of Ai he hanged on a tree until eventide: and as soon as the sun was down, Joshua commanded that they should take his carcase down from the tree, and cast it at the entering of the gate of the city, and raise thereon a great heap of stones, that remaineth unto this day. (30) Then Joshua built an altar unto the LORD God of Israel in mount Ebal, (31) As Moses the servant of the LORD commanded the children of Israel, as it is written in the book of the law of Moses, an altar of whole stones, over which no man hath lift up any iron: and they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings. (32) And he wrote there upon the stones a copy of the law of Moses, which he wrote in the presence of the children of Israel. (33) And all Israel, and their elders, and officers, and their judges, stood on this side the ark and on that side before the priests the Levites, which bare the ark of the covenant of the LORD, as well the stranger, as he that was born among them; half of them over against mount Gerizim, and half of them over against mount Ebal; as Moses the servant of the LORD had commanded before, that they should bless the people of Israel. (34) And afterward he read all the words of the law, the blessings and cursings, according to all that is written in the book of the law."
+
+[palavras]
+lista = [
+    "2 | tsivah | NÓ tsavah | verbo | he had commanded | sujeito: mosheh; objeto: ben_n",
+    "3 | mosheh | NÓ mosheh | subst. | Moses",
+    "4 | eved | NÓ eved | subst. | the servant",
+    "5 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "7 | bene | NÓ ben_n | subst. | the people",
+    "8 | yisrael | NÓ yisrael | subst. | of Israel",
+    "9 | kakatuv | NÓ katav | verbo | [what is] written",
+    "10 | besefer | NÓ sefer | subst. | the book",
+    "11 | torat | NÓ torah | subst. | of the law",
+    "12 | mosheh | NÓ mosheh | subst. | of Moses",
+    "13 | mizbach | NÓ mizbeach | subst. | an altar",
+    "14 | avanim | NÓ even | subst. | of stones",
+    "15 | shelemot | NÓ shalem | adj. | complete",
+    "18 | henif | NÓ nuf | verbo | anyone has wielded | objeto: barzel",
+    "19 | alehen | pronome 'them' = even",
+    "20 | barzel | NÓ barzel | subst. | iron",
+    "21 | vayaalu | NÓ alah_v | verbo | they offered up | sujeito: ben_n",
+    "22 | alayv | pronome 'it' = mizbeach",
+    "23 | olot | NÓ olah | subst. | burnt offerings",
+    "24 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "25 | vayizbechu | NÓ zavach | verbo | they sacrificed | sujeito: ben_n; objeto: shelem",
+    "26 | shelamim | NÓ shelem | subst. | peace offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["ay", "eval", "gerizim", "yehoshua"]
+
+[analise]
+formas = ["1 כַּאֲשֶׁר", "2 צִוָּה", "3 מֹשֶׁה", "4 עֶבֶד־", "5 יְהוָה", "6 אֶת־", "7 בְּנֵי", "8 יִשְׂרָאֵל", "9 כַּכָּתוּב", "10 בְּסֵפֶר", "11 תּוֹרַת", "12 מֹשֶׁה", "13 מִזְבַּח", "14 אֲבָנִים", "15 שְׁלֵמוֹת", "16 אֲשֶׁר", "17 לֹא־", "18 הֵנִיף", "19 עֲלֵיהֶן", "20 בַּרְזֶל", "21 וַיַּעֲלוּ", "22 עָלָיו", "23 עֹלוֹת", "24 לַיהוָה", "25 וַיִּזְבְּחוּ", "26 שְׁלָמִים"]
+morfologia = ["2 tsavah Vpp3ms", "3 mosheh Np", "4 eved Ncmsc", "5 yhwh Np", "7 ben_n Ncmpc", "8 yisrael Np", "9 katav Vqsmsa", "10 sefer Ncmsc", "11 torah Ncfsc", "12 mosheh Np", "13 mizbeach Ncmsc", "14 even Ncfpa", "15 shalem Aafpa", "18 nuf Vhp3ms", "20 barzel Ncmsa", "21 alah_v Vhw3mp", "23 olah Ncfpa", "24 yhwh Np", "25 zavach Vqw3mp", "26 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Js 8.31"
+palavra = 15
+forma_he = "שְׁלֵמוֹת"
+translit = "shelemot"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafpa"
+termo_kjv = "whole"
+glosa = "complete"
+
+[[ocorrencias]]
+verso = "Js 8.31"
+palavra = 26
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

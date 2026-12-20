@@ -1,0 +1,42 @@
+SOURCE @2rs_5_21
+END SOURCE
+
+ITEM @2rs_5_21
+    verso: 2Rs 5.21
+    passage: 2Ki 5:21
+    palavra: 14
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Naamã vê Geazi correndo atrás dele e pergunta se está tudo bem
+    contexto: noticias
+    trecho_kjv: And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well
+    trecho_he: נַעֲמָן רָץ אַחֲרָיו וַיִּפֹּל מֵעַל הַמֶּרְכָּבָה לִקְרָאתוֹ וַיֹּאמֶר הֲשָׁלוֹם
+    evidencia: Naamã (naaman) é o sujeito do verbo amar (vayomer) que introduz a pergunta; hashalom é a pergunta interrogativa sobre o estado de Geazi (gechazi), sem marcador de preposição ou destinatário explícito.
+    chain: naaman -> DESEJA -> shalom
+    nota: A pergunta é retórica: Naamã já sabe que Geazi o seguiu para pedir algo; a resposta no v. 22 é "All is well".
+    estado: proposed
+END ITEM
+
+ITEM @2rs_5_21
+    verso: 2Rs 5.21
+    passage: 2Ki 5:21
+    palavra: 14
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Naamã vê Geazi correndo atrás dele e pergunta se está tudo bem
+    contexto: noticias
+    trecho_kjv: So Gehazi followed after Naaman. And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well?
+    trecho_he: וַיֹּאמֶר הֲשָׁלוֹם
+    evidencia: "vayomer hashalom" — ele diz a saudação "shalom"; o verbo amar tem shalom como objeto.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

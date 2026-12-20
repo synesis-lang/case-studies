@@ -1,0 +1,85 @@
+SOURCE @ex_22_6
+END SOURCE
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    passage: Exo 22:6
+    palavra: 12
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: surely
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem acendeu o fogo paga a colheita queimada
+    contexto: restituicao
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    trecho_he: שַׁלֵּם יְשַׁלֵּם הַמַּבְעִר
+    evidencia: o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é he that kindled (baar_v)
+    chain: baar_v -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    passage: Exo 22:6
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem acendeu o fogo paga a colheita queimada
+    contexto: restituicao
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    trecho_he: גָּדִישׁ אוֹ הַקָּמָה אוֹ הַשָּׂדֶה שַׁלֵּם יְשַׁלֵּם
+    evidencia: yeshalem é o verbo finito (pi3ms) cuja sujeito é hamavir (baar_v, 'quem ateou'); a compensação é delimitada pelo dano material: gadish, qamah ou sadeh consumidos pelo fogo.
+    chain: shalam -> INCIDE_SOBRE -> gadish
+    nota: A KJV traduz 'make restitution' apenas no verbo finito; o infinitivo shalem aparece como 'surely'.
+    estado: to_confirm
+    revisao: Revisão automática: os objetos 'gadish, qamah, sadeh' pertencem ao verbo 'veneekhal' (foi consumido), não a 'yeshalem'.
+END ITEM
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    passage: Exo 22:6
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem acendeu o fogo paga a colheita queimada
+    contexto: restituicao
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    trecho_he: הַקָּמָה אוֹ הַשָּׂדֶה שַׁלֵּם יְשַׁלֵּם
+    evidencia: yeshalem é o verbo finito (pi3ms) cuja sujeito é hamavir (baar_v, 'quem ateou'); a compensação é delimitada pelo dano material: gadish, qamah ou sadeh consumidos pelo fogo.
+    chain: shalam -> INCIDE_SOBRE -> qamah
+    nota: A KJV traduz 'make restitution' apenas no verbo finito; o infinitivo shalem aparece como 'surely'.
+    estado: to_confirm
+    revisao: Revisão automática: 'qamah' é objeto de 'veneekhal' (foi consumido), não de 'yeshalem'.
+END ITEM
+
+ITEM @ex_22_6
+    verso: Ex 22.6
+    passage: Exo 22:6
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem acendeu o fogo paga a colheita queimada
+    contexto: restituicao
+    trecho_kjv: he that kindled the fire shall surely make restitution
+    trecho_he: הַשָּׂדֶה שַׁלֵּם יְשַׁלֵּם
+    evidencia: yeshalem é o verbo finito (pi3ms) cuja sujeito é hamavir (baar_v, 'quem ateou'); a compensação é delimitada pelo dano material: gadish, qamah ou sadeh consumidos pelo fogo.
+    chain: shalam -> INCIDE_SOBRE -> sadeh
+    nota: A KJV traduz 'make restitution' apenas no verbo finito; o infinitivo shalem aparece como 'surely'.
+    estado: to_confirm
+    revisao: Revisão automática: 'sadeh' é objeto de 'veneekhal' (foi consumido), não de 'yeshalem'.
+END ITEM

@@ -1,0 +1,50 @@
+# Recorte 2Cr 8.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_8_16"
+versos = "2Cr 8.16"
+passage = "2Ch 8:16"
+contexto = "2Cr 8.13-9.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 8.16"
+kjv = "Now all the work of Solomon was prepared unto the day of the foundation of the house of the LORD, and until it was finished. So the house of the LORD was perfected."
+he = "וַתִּכֹּן כָּל־מְלֶאכֶת שְׁלֹמֹה עַד־הַיּוֹם מוּסַד בֵּית־יְהוָה וְעַד־כְּלֹתוֹ שָׁלֵם בֵּית יְהוָה׃"
+translit = "vatikon kal melekhet shelomoh ad hayom musad bet YHWH vead keloto shalem bet YHWH"
+contexto_referencia = "2Cr 8.13-9.1"
+contexto_kjv = "(13) Even after a certain rate every day, offering according to the commandment of Moses, on the sabbaths, and on the new moons, and on the solemn feasts, three times in the year, even in the feast of unleavened bread, and in the feast of weeks, and in the feast of tabernacles. (14) And he appointed, according to the order of David his father, the courses of the priests to their service, and the Levites to their charges, to praise and minister before the priests, as the duty of every day required: the porters also by their courses at every gate: for so had David the man of God commanded. (15) And they departed not from the commandment of the king unto the priests and Levites concerning any matter, or concerning the treasures. (16) Now all the work of Solomon was prepared unto the day of the foundation of the house of the LORD, and until it was finished. So the house of the LORD was perfected. (17) Then went Solomon to Ezion-geber, and to Eloth, at the sea side in the land of Edom. (18) And Huram sent him by the hands of his servants ships, and servants that had knowledge of the sea; and they went with the servants of Solomon to Ophir, and took thence four hundred and fifty talents of gold, and brought them to king Solomon. (1) And when the queen of Sheba heard of the fame of Solomon, she came to prove Solomon with hard questions at Jerusalem, with a very great company, and camels that bare spices, and gold in abundance, and precious stones: and when she was come to Solomon, she communed with him of all that was in her heart."
+
+[palavras]
+lista = [
+    "1 | vatikon | NÓ kun_v | verbo | it was arranged | objeto: melekhet",
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | melekhet | NÓ melekhet | subst. | the work",
+    "4 | shelomoh | NÓ shelomoh | subst. | of Solomon",
+    "6 | hayom | NÓ yom | subst. | day",
+    "7 | musad | NÓ musad | subst. | of the foundation",
+    "8 | bet | NÓ bayit | subst. | of the house",
+    "9 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "11 | keloto | NÓ kalah_v | verbo | it",
+    "11 | keloto | pronome 'was complete' = bayit",
+    "12 | shalem | NÓ shalem | adj. | [was] complete",
+    "13 | bet | NÓ bayit | subst. | the house",
+    "14 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chiram", "david", "edom", "elat", "etsyon", "mosheh", "ofir", "sheva", "yerushalaim"]
+
+[analise]
+formas = ["1 וַתִּכֹּן", "2 כָּל־", "3 מְלֶאכֶת", "4 שְׁלֹמֹה", "5 עַד־", "6 הַיּוֹם", "7 מוּסַד", "8 בֵּית־", "9 יְהוָה", "10 וְעַד־", "11 כְּלֹתוֹ", "12 שָׁלֵם", "13 בֵּית", "14 יְהוָה"]
+morfologia = ["1 kun_v VNw3fs", "2 kol Ncmsc", "3 melekhet Ncfsc", "4 shelomoh Np", "6 yom Ncmsa", "7 musad Ncmsc", "8 bayit Ncmsc", "9 yhwh Np", "11 kalah_v Vqc sufixo", "12 shalem Aamsa", "13 bayit Ncmsc", "14 yhwh Np"]
+
+[[ocorrencias]]
+verso = "2Cr 8.16"
+palavra = 12
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfected"
+glosa = "[was] complete"

@@ -1,0 +1,70 @@
+# Recorte 2Rs 9.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_18"
+versos = "2Rs 9.18"
+passage = "2Ki 9:18"
+contexto = "2Rs 9.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.18"
+kjv = "So there went one on horseback to meet him, and said, Thus saith the king, Is it peace? And Jehu said, What hast thou to do with peace? turn thee behind me. And the watchman told, saying, The messenger came to them, but he cometh not again."
+he = "וַיֵּלֶךְ רֹכֵב הַסּוּס לִקְרָאתוֹ וַיֹּאמֶר כֹּה־אָמַר הַמֶּלֶךְ הֲשָׁלוֹם וַיֹּאמֶר יֵהוּא מַה־לְּךָ וּלְשָׁלוֹם סֹב אֶל־אַחֲרָי וַיַּגֵּד הַצֹּפֶה לֵאמֹר בָּא־הַמַּלְאָךְ עַד־הֵם וְלֹא־שָׁב׃"
+translit = "vayelekh rokhev hasus liqrato vayomer koh amar hamelekh hashalom vayomer yehu mah lekha ulshalom sov el acharay vayaged hatsofeh lemor ba hamalakh ad hem velo shav"
+contexto_referencia = "2Rs 9.15-21"
+contexto_kjv = "(15) But king Joram was returned to be healed in Jezreel of the wounds which the Syrians had given him, when he fought with Hazael king of Syria.) And Jehu said, If it be your minds, then let none go forth nor escape out of the city to go to tell it in Jezreel. (16) So Jehu rode in a chariot, and went to Jezreel; for Joram lay there. And Ahaziah king of Judah was come down to see Joram. (17) And there stood a watchman on the tower in Jezreel, and he spied the company of Jehu as he came, and said, I see a company. And Joram said, Take an horseman, and send to meet them, and let him say, Is it peace? (18) So there went one on horseback to meet him, and said, Thus saith the king, Is it peace? And Jehu said, What hast thou to do with peace? turn thee behind me. And the watchman told, saying, The messenger came to them, but he cometh not again. (19) Then he sent out a second on horseback, which came to them, and said, Thus saith the king, Is it peace? And Jehu answered, What hast thou to do with peace? turn thee behind me. (20) And the watchman told, saying, He came even unto them, and cometh not again: and the driving is like the driving of Jehu the son of Nimshi; for he driveth furiously. (21) And Joram said, Make ready. And his chariot was made ready. And Joram king of Israel and Ahaziah king of Judah went out, each in his chariot, and they went out against Jehu, and met him in the portion of Naboth the Jezreelite."
+
+[palavras]
+lista = [
+    "1 | vayelekh | NÓ halakh_v | verbo | he went | sujeito: rakhav",
+    "2 | rokhev | NÓ rakhav | verbo | the rider | objeto: sus",
+    "3 | hasus | NÓ sus | subst. | the horse",
+    "4 | liqrato | NÓ qara_v | verbo | meet | sujeito: rakhav",
+    "4 | liqrato | pronome 'him' = yehu",
+    "5 | vayomer | NÓ amar | verbo | he said | sujeito: rakhav",
+    "7 | amar | NÓ amar | verbo | he says | sujeito: melekh",
+    "8 | hamelekh | NÓ melekh | subst. | king",
+    "9 | hashalom | NÓ shalom | subst. | peace",
+    "10 | vayomer | NÓ amar | verbo | he said | sujeito: yehu",
+    "11 | yehu | NÓ yehu | subst. | Jehu",
+    "13 | lekha | pronome 'you' = rakhav",
+    "14 | ulshalom | NÓ shalom | subst. | peace",
+    "15 | sov | NÓ savav | verbo | go around | sujeito: rakhav",
+    "17 | acharay | pronome 'me' = yehu",
+    "18 | vayaged | NÓ nagad | verbo | he reported | sujeito: tsafah",
+    "19 | hatsofeh | NÓ tsafah | verbo | watchman",
+    "20 | lemor | NÓ amar | verbo | saying | sujeito: tsafah",
+    "21 | ba | NÓ bo | verbo | he came | sujeito: malakh",
+    "22 | hamalakh | NÓ malakh | subst. | messenger",
+    "24 | hem | pronome 'they' = shifah, yehu",
+    "26 | shav | NÓ shuv | verbo | he has turned back | sujeito: malakh",
+]
+referentes_fora_do_verso = ["shifah"]
+nomes_no_contexto = ["achazyah", "aram", "chazael", "navot", "nimshi", "yehoram", "yehudah", "yisrael", "yizreel", "yoram"]
+
+[analise]
+formas = ["1 וַיֵּלֶךְ", "2 רֹכֵב", "3 הַסּוּס", "4 לִקְרָאתוֹ", "5 וַיֹּאמֶר", "6 כֹּה־", "7 אָמַר", "8 הַמֶּלֶךְ", "9 הֲשָׁלוֹם", "10 וַיֹּאמֶר", "11 יֵהוּא", "12 מַה־", "13 לְּךָ", "14 וּלְשָׁלוֹם", "15 סֹב", "16 אֶל־", "17 אַחֲרָי", "18 וַיַּגֵּד", "19 הַצֹּפֶה", "20 לֵאמֹר", "21 בָּא־", "22 הַמַּלְאָךְ", "23 עַד־", "24 הֵם", "25 וְלֹא־", "26 שָׁב"]
+morfologia = ["1 halakh_v Vqw3ms", "2 rakhav Vqrmsc", "3 sus Ncmsa", "4 qara_v Vqc sufixo", "5 amar Vqw3ms", "7 amar Vqp3ms", "8 melekh Ncmsa", "9 shalom Ncmsa", "10 amar Vqw3ms", "11 yehu Np", "14 shalom Ncmsa", "15 savav Vqv2ms", "18 nagad Vhw3ms", "19 tsafah Vqrmsa", "20 amar Vqc", "21 bo Vqp3ms", "22 malakh Ncmsa", "26 shuv Vqp3ms"]
+
+[[ocorrencias]]
+verso = "2Rs 9.18"
+palavra = 9
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "2Rs 9.18"
+palavra = 14
+forma_he = "וּלְשָׁלוֹם"
+translit = "ulshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

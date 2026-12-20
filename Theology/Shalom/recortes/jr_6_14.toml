@@ -1,0 +1,68 @@
+# Recorte Jr 6.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_6_14"
+versos = "Jr 6.14"
+passage = "Jer 6:14"
+contexto = "Jr 6.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 6.14"
+kjv = "They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace."
+he = "וַיְרַפְּאוּ אֶת־שֶׁבֶר עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם׃"
+translit = "vayrapu et shever ami al neqalah lemor shalom shalom veen shalom"
+contexto_referencia = "Jr 6.11-17"
+contexto_kjv = "(11) Therefore I am full of the fury of the LORD; I am weary with holding in: I will pour it out upon the children abroad, and upon the assembly of young men together: for even the husband with the wife shall be taken, the aged with him that is full of days. (12) And their houses shall be turned unto others, with their fields and wives together: for I will stretch out my hand upon the inhabitants of the land, saith the LORD. (13) For from the least of them even unto the greatest of them every one is given to covetousness; and from the prophet even unto the priest every one dealeth falsely. (14) They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace. (15) Were they ashamed when they had committed abomination? nay, they were not at all ashamed, neither could they blush: therefore they shall fall among them that fall: at the time that I visit them they shall be cast down, saith the LORD. (16) Thus saith the LORD, Stand ye in the ways, and see, and ask for the old paths, where is the good way, and walk therein, and ye shall find rest for your souls. But they said, We will not walk therein. (17) Also I set watchmen over you, saying, Hearken to the sound of the trumpet. But they said, We will not hearken."
+
+[palavras]
+lista = [
+    "1 | vayrapu | NÓ rafa | verbo | they have healed | sujeito: navi, kohen; objeto: shever",
+    "3 | shever | NÓ shever | subst. | the fracture",
+    "4 | ami | NÓ am | subst. | my people",
+    "4 | ami | pronome 'my' = yhwh",
+    "6 | neqalah | NÓ qalal | verbo | a trifling [thing]",
+    "7 | lemor | NÓ amar | verbo | saying | sujeito: navi, kohen; objeto: shalom",
+    "8 | shalom | NÓ shalom | subst. | peace",
+    "9 | shalom | NÓ shalom | subst. | peace",
+    "11 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["kohen", "navi", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וַיְרַפְּאוּ", "2 אֶת־", "3 שֶׁבֶר", "4 עַמִּי", "5 עַל־", "6 נְקַלָּה", "7 לֵאמֹר", "8 שָׁלוֹם", "9 שָׁלוֹם", "10 וְאֵין", "11 שָׁלוֹם"]
+morfologia = ["1 rafa Vpw3mp", "3 shever Ncmsc", "4 am Ncmsc sufixo", "6 qalal VNsfsa", "7 amar Vqc", "8 shalom Ncmsa", "9 shalom Ncmsa", "11 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 6.14"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Jr 6.14"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Jr 6.14"
+palavra = 11
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

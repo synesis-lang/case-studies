@@ -1,0 +1,54 @@
+# Recorte Is 44.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_44_26"
+versos = "Is 44.26"
+passage = "Isa 44:26"
+contexto = "Is 44.23-45.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 44.26"
+kjv = "That confirmeth the word of his servant, and performeth the counsel of his messengers; that saith to Jerusalem, Thou shalt be inhabited; and to the cities of Judah, Ye shall be built, and I will raise up the decayed places thereof:"
+he = "מֵקִים דְּבַר עַבְדּוֹ וַעֲצַת מַלְאָכָיו יַשְׁלִים הָאֹמֵר לִירוּשָׁלִַם תּוּשָׁב וּלְעָרֵי יְהוּדָה תִּבָּנֶינָה וְחָרְבוֹתֶיהָ אֲקוֹמֵם׃"
+translit = "meqim devar avdo vaatsat malakhayv yashlim haomer lirushalaim tushav ulare yehudah tibanenah vecharvoteha aqomem"
+contexto_referencia = "Is 44.23-45.1"
+contexto_kjv = "(23) Sing, O ye heavens; for the LORD hath done it: shout, ye lower parts of the earth: break forth into singing, ye mountains, O forest, and every tree therein: for the LORD hath redeemed Jacob, and glorified himself in Israel. (24) Thus saith the LORD, thy redeemer, and he that formed thee from the womb, I am the LORD that maketh all things; that stretcheth forth the heavens alone; that spreadeth abroad the earth by myself; (25) That frustrateth the tokens of the liars, and maketh diviners mad; that turneth wise men backward, and maketh their knowledge foolish; (26) That confirmeth the word of his servant, and performeth the counsel of his messengers; that saith to Jerusalem, Thou shalt be inhabited; and to the cities of Judah, Ye shall be built, and I will raise up the decayed places thereof: (27) That saith to the deep, Be dry, and I will dry up thy rivers: (28) That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid. (1) Thus saith the LORD to his anointed, to Cyrus, whose right hand I have holden, to subdue nations before him; and I will loose the loins of kings, to open before him the two leaved gates; and the gates shall not be shut;"
+
+[palavras]
+lista = [
+    "1 | meqim | NÓ qum | verbo | [who] establishes | sujeito: yhwh",
+    "2 | devar | NÓ davar | subst. | the word",
+    "3 | avdo | NÓ eved | subst. | his servant",
+    "3 | avdo | pronome 'his' = yhwh",
+    "4 | vaatsat | NÓ etsah | subst. | the counsel",
+    "5 | malakhayv | NÓ malakh | subst. | his messengers",
+    "5 | malakhayv | pronome 'his' = yhwh",
+    "6 | yashlim | NÓ shalam | verbo | he performs | sujeito: yhwh",
+    "7 | haomer | NÓ amar | verbo | says | sujeito: yhwh; objeto: yashav",
+    "8 | lirushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "9 | tushav | NÓ yashav | verbo | it will be inhabited | sujeito: yerushalaim; objeto: yerushalaim",
+    "10 | ulare | NÓ ir | subst. | the cities",
+    "11 | yehudah | NÓ yehudah | subst. | of Judah",
+    "12 | tibanenah | NÓ banah | verbo | they will be rebuilt | sujeito: ir; objeto: ir",
+    "13 | vecharvoteha | NÓ chorbah | subst. | ruins",
+    "13 | vecharvoteha | pronome 'its' = ir",
+    "14 | aqomem | NÓ qum | verbo | I will raise up | sujeito: yhwh; objeto: chorbah",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["koresh", "yaaqov", "yisrael"]
+
+[analise]
+formas = ["1 מֵקִים", "2 דְּבַר", "3 עַבְדּוֹ", "4 וַעֲצַת", "5 מַלְאָכָיו", "6 יַשְׁלִים", "7 הָאֹמֵר", "8 לִירוּשָׁלִַם", "9 תּוּשָׁב", "10 וּלְעָרֵי", "11 יְהוּדָה", "12 תִּבָּנֶינָה", "13 וְחָרְבוֹתֶיהָ", "14 אֲקוֹמֵם"]
+morfologia = ["1 qum Vhrmsa", "2 davar Ncmsc", "3 eved Ncmsc sufixo", "4 etsah Ncfsc", "5 malakh Ncmpc sufixo", "6 shalam Vhi3ms", "7 amar Vqrmsa", "8 yerushalaim Np", "9 yashav VHi3fs", "10 ir Ncfpc", "11 yehudah Np", "12 banah VNi3fp", "13 chorbah Ncfpc sufixo", "14 qum Voi1cs"]
+
+[[ocorrencias]]
+verso = "Is 44.26"
+palavra = 6
+forma_he = "יַשְׁלִים"
+translit = "yashlim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi3ms"
+termo_kjv = "performeth"
+glosa = "he performs"

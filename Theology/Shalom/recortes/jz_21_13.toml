@@ -1,0 +1,48 @@
+# Recorte Jz 21.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_21_13"
+versos = "Jz 21.13"
+passage = "Jdg 21:13"
+contexto = "Jz 21.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 21.13"
+kjv = "And the whole congregation sent some to speak to the children of Benjamin that were in the rock Rimmon, and to call peaceably unto them."
+he = "וַיִּשְׁלְחוּ כָּל־הָעֵדָה וַיְדַבְּרוּ אֶל־בְּנֵי בִנְיָמִן אֲשֶׁר בְּסֶלַע רִמּוֹן וַיִּקְרְאוּ לָהֶם שָׁלוֹם׃"
+translit = "vayishlechu kal haedah vaydabru el bene vinyamin asher besela rimon vayiqreu lahem shalom"
+contexto_referencia = "Jz 21.10-16"
+contexto_kjv = "(10) And the congregation sent thither twelve thousand men of the valiantest, and commanded them, saying, Go and smite the inhabitants of Jabesh-gilead with the edge of the sword, with the women and the children. (11) And this is the thing that ye shall do, Ye shall utterly destroy every male, and every woman that hath lain by man. (12) And they found among the inhabitants of Jabesh-gilead four hundred young virgins, that had known no man by lying with any male: and they brought them unto the camp to Shiloh, which is in the land of Canaan. (13) And the whole congregation sent some to speak to the children of Benjamin that were in the rock Rimmon, and to call peaceably unto them. (14) And Benjamin came again at that time; and they gave them wives which they had saved alive of the women of Jabesh-gilead: and yet so they sufficed them not. (15) And the people repented them for Benjamin, because that the LORD had made a breach in the tribes of Israel. (16) Then the elders of the congregation said, How shall we do for wives for them that remain, seeing the women are destroyed out of Benjamin?"
+
+[palavras]
+lista = [
+    "1 | vayishlechu | NÓ shalach | verbo | they sent | sujeito: edah",
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | haedah | NÓ edah | subst. | congregation",
+    "4 | vaydabru | NÓ davar_v | verbo | they spoke | sujeito: edah",
+    "6 | bene | NÓ ben_n | subst. | the descendants",
+    "7 | vinyamin | NÓ binyamin | subst. | of Benjamin",
+    "9 | besela | NÓ sela | subst. | the rock",
+    "10 | rimon | NÓ rimon | subst. | of Rimmon",
+    "11 | vayiqreu | NÓ qara | verbo | they proclaimed | sujeito: edah; objeto: shalom",
+    "12 | lahem | pronome 'them' = ben_n",
+    "13 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["kenaan", "shiloh", "yavesh", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיִּשְׁלְחוּ", "2 כָּל־", "3 הָעֵדָה", "4 וַיְדַבְּרוּ", "5 אֶל־", "6 בְּנֵי", "7 בִנְיָמִן", "8 אֲשֶׁר", "9 בְּסֶלַע", "10 רִמּוֹן", "11 וַיִּקְרְאוּ", "12 לָהֶם", "13 שָׁלוֹם"]
+morfologia = ["1 shalach Vqw3mp", "2 kol Ncmsc", "3 edah Ncfsa", "4 davar_v Vpw3mp", "6 ben_n Ncmpc", "7 binyamin Np", "9 sela Ncmsc", "10 rimon Np", "11 qara Vqw3mp", "13 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jz 21.13"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceably"
+glosa = "peace"

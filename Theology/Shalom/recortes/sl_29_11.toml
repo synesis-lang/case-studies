@@ -1,0 +1,47 @@
+# Recorte Sl 29.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_29_11"
+versos = "Sl 29.11"
+passage = "Psa 29:11"
+contexto = "Sl 29.8-30.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 29.11"
+kjv = "The LORD will give strength unto his people; the LORD will bless his people with peace."
+he = "יְהוָה עֹז לְעַמּוֹ יִתֵּן יְהוָה יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם׃"
+translit = "YHWH oz leamo yiten YHWH yevarekh et amo vashalom"
+contexto_referencia = "Sl 29.8-30.2"
+contexto_kjv = "(8) The voice of the LORD shaketh the wilderness; the LORD shaketh the wilderness of Kadesh. (9) The voice of the LORD maketh the hinds to calve, and discovereth the forests: and in his temple doth every one speak of his glory. (10) The LORD sitteth upon the flood; yea, the LORD sitteth King for ever. (11) The LORD will give strength unto his people; the LORD will bless his people with peace. (1) I will extol thee, O LORD; for thou hast lifted me up, and hast not made my foes to rejoice over me. (2) O LORD my God, I cried unto thee, and thou hast healed me."
+
+[palavras]
+lista = [
+    "1 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "2 | oz | NÓ oz | subst. | strength",
+    "3 | leamo | NÓ am | subst. | people",
+    "3 | leamo | pronome 'his' = yhwh",
+    "4 | yiten | NÓ natan_v | verbo | he will give | sujeito: yhwh; objeto: oz",
+    "5 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | yevarekh | NÓ barakh | verbo | he will bless | sujeito: yhwh; objeto: am",
+    "8 | amo | NÓ am | subst. | people",
+    "8 | amo | pronome 'his' = yhwh",
+    "9 | vashalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david", "qadesh"]
+
+[analise]
+formas = ["1 יְהוָה", "2 עֹז", "3 לְעַמּוֹ", "4 יִתֵּן", "5 יְהוָה", "6 יְבָרֵךְ", "7 אֶת־", "8 עַמּוֹ", "9 בַשָּׁלוֹם"]
+morfologia = ["1 yhwh Np", "2 oz Ncmsa", "3 am Ncmsc sufixo", "4 natan_v Vqi3ms", "5 yhwh Np", "6 barakh Vpi3ms", "8 am Ncmsc sufixo", "9 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 29.11"
+palavra = 9
+forma_he = "בַשָּׁלוֹם"
+translit = "vashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,45 @@
+# Recorte Pv 19.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_19_17"
+versos = "Pv 19.17"
+passage = "Pro 19:17"
+contexto = "Pv 19.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 19.17"
+kjv = "He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again."
+he = "מַלְוֵה יְהוָה חוֹנֵן דָּל וּגְמֻלוֹ יְשַׁלֶּם־לוֹ׃"
+translit = "malveh YHWH chonen dal ugmulo yeshalem lo"
+contexto_referencia = "Pv 19.14-20"
+contexto_kjv = "(14) House and riches are the inheritance of fathers: and a prudent wife is from the LORD. (15) Slothfulness casteth into a deep sleep; and an idle soul shall suffer hunger. (16) He that keepeth the commandment keepeth his own soul; but he that despiseth his ways shall die. (17) He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again. (18) Chasten thy son while there is hope, and let not thy soul spare for his crying. (19) A man of great wrath shall suffer punishment: for if thou deliver him, yet thou must do it again. (20) Hear counsel, and receive instruction, that thou mayest be wise in thy latter end."
+
+[palavras]
+lista = [
+    "1 | malveh | NÓ lavah | verbo | [is] lending | objeto: yhwh",
+    "2 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "3 | chonen | NÓ chanan | verbo | [one who] shows favor to | objeto: dal",
+    "4 | dal | NÓ dal | adj. | a poor [person]",
+    "5 | ugmulo | NÓ gemul | subst. | recompense",
+    "5 | ugmulo | pronome 'his' = chanan",
+    "6 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: yhwh; objeto: gemul",
+    "7 | lo | pronome 'him' = chanan",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 מַלְוֵה", "2 יְהוָה", "3 חוֹנֵן", "4 דָּל", "5 וּגְמֻלוֹ", "6 יְשַׁלֶּם־", "7 לוֹ"]
+morfologia = ["1 lavah Vhrmsc", "2 yhwh Np", "3 chanan Vqrmsa", "4 dal Aamsa", "5 gemul Ncmsc sufixo", "6 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 19.17"
+palavra = 6
+forma_he = "יְשַׁלֶּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "again"
+glosa = "he will repay"

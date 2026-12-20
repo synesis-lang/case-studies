@@ -1,0 +1,179 @@
+# Contextos em que a raiz שׁלם aparece, tirados das cenas de cenas.txt (revisão assistida, Claude, 2026-12-20).
+# `aspectos` é a leitura final pelos aspectos de Dooyeweerd: o que o contexto, como tipo de situação, ilumina melhor.
+# Pode ter nenhum, um ou vários. É PROPOSTA a confirmar pelo pesquisador; não classifica versículos.
+# `exemplo` é o recorte mostrado no cartão.
+
+[[contexto]]
+id = "despedida"
+nome = "Vai em paz"
+descricao = "Despedidas. O voto é de que tudo vá bem com quem parte, sem dizer em quê."
+exemplo = "1sm_1_17"
+aspectos = []
+
+[[contexto]]
+id = "saudacao"
+nome = "Saudações e cartas"
+descricao = "Cumprimentos, boas-vindas e a abertura de cartas de reis."
+exemplo = "gn_43_23"
+aspectos = ["lingual", "social"]
+
+[[contexto]]
+id = "noticias"
+nome = "Está tudo bem?"
+descricao = "Alguém pergunta por um filho, um pai, um exército, um rebanho. Em hebraico, pergunta pelo shalom deles."
+exemplo = "2rs_4_26"
+aspectos = ["social"]
+
+[[contexto]]
+id = "ir_voltar"
+nome = "Voltar são e salvo"
+descricao = "Partir e chegar de viagem ou da batalha sem dano."
+exemplo = "gn_28_21"
+aspectos = ["cinematico", "biotico"]
+
+[[contexto]]
+id = "acordo"
+nome = "Guerra, acordo e rendição"
+descricao = "Reis que firmam aliança, cidades que se entregam, tempo sem guerra."
+exemplo = "1rs_5_12"
+aspectos = ["juridico", "formativo"]
+
+[[contexto]]
+id = "convivio"
+nome = "Amigos, vizinhos e traidores"
+descricao = "A paz entre pessoas, e a sua quebra por quem comia à mesma mesa."
+exemplo = "sl_41_9"
+aspectos = ["social", "etico"]
+
+[[contexto]]
+id = "seguranca"
+nome = "Dormir sem medo"
+descricao = "Morar, deitar e viajar sem que nada ameace."
+exemplo = "sl_4_8"
+aspectos = ["sensitivo"]
+
+[[contexto]]
+id = "saude"
+nome = "Corpo, doença e cura"
+descricao = "Ossos sem descanso, um pai ainda vivo, feridas mal curadas."
+exemplo = "sl_38_3"
+aspectos = ["biotico"]
+
+[[contexto]]
+id = "morte"
+nome = "Morrer em paz"
+descricao = "O fim da vida sem violência, em boa velhice ou antes da desgraça."
+exemplo = "gn_15_15"
+aspectos = ["biotico", "fiducial"]
+
+[[contexto]]
+id = "fartura"
+nome = "Fartura e prosperidade"
+descricao = "Colheita, rebanho, casa cheia; também a vida boa dos maus, que incomoda os justos."
+exemplo = "sl_73_3"
+aspectos = ["economico"]
+
+[[contexto]]
+id = "cidade"
+nome = "O bem da cidade"
+descricao = "O bem comum de um povo ou de uma cidade, até mesmo a do exílio."
+exemplo = "jr_29_7"
+aspectos = ["social", "juridico"]
+
+[[contexto]]
+id = "justica"
+nome = "Justiça e paz"
+descricao = "A paz que nasce da justiça e não existe sem ela."
+exemplo = "is_32_17"
+aspectos = ["juridico"]
+
+[[contexto]]
+id = "sabedoria"
+nome = "O caminho da sabedoria"
+descricao = "O que os mestres ensinam: como viver para que a vida vá bem."
+exemplo = "pv_3_2"
+aspectos = ["analitico", "etico"]
+
+[[contexto]]
+id = "alianca"
+nome = "Aliança e bênção de Deus"
+descricao = "Deus dá, promete e jura a paz ao seu povo."
+exemplo = "nm_6_26"
+aspectos = ["fiducial"]
+
+[[contexto]]
+id = "reino"
+nome = "O rei que traz a paz"
+descricao = "O governante esperado, cujo reino não terá fim."
+exemplo = "is_9_6"
+aspectos = ["juridico", "fiducial"]
+
+[[contexto]]
+id = "promessa"
+nome = "Restauração prometida"
+descricao = "Depois da ruína, o que os profetas anunciam: volta, cura, cidade refeita."
+exemplo = "jr_29_11"
+aspectos = ["fiducial"]
+
+[[contexto]]
+id = "engano"
+nome = "Paz, paz, quando não há paz"
+descricao = "Profetas que anunciam o que não existe e gente que se ilude."
+exemplo = "jr_6_14"
+aspectos = ["lingual", "etico"]
+
+[[contexto]]
+id = "falta"
+nome = "Quando falta"
+descricao = "O bem que não vem, que é tirado ou negado. A falta mostra o que a palavra quer dizer."
+exemplo = "lm_3_17"
+aspectos = []
+
+[[contexto]]
+id = "restituicao"
+nome = "Pagar e repor"
+descricao = "Quem causou a perda repõe o que falta: o boi, a colheita, a dívida."
+exemplo = "ex_22_5"
+aspectos = ["juridico", "economico"]
+
+[[contexto]]
+id = "retribuicao"
+nome = "Receber o que se fez"
+descricao = "O bem pago com o bem, o mal com o mal; e o bem pago com o mal."
+exemplo = "pv_25_22"
+aspectos = ["juridico"]
+
+[[contexto]]
+id = "voto"
+nome = "Cumprir o que se prometeu"
+descricao = "O voto feito a Deus fica inteiro quando é cumprido."
+exemplo = "sl_116_14"
+aspectos = ["fiducial", "etico"]
+
+[[contexto]]
+id = "obra"
+nome = "Terminar a obra"
+descricao = "O templo, a muralha, um reino, um propósito: aquilo que chega ao fim e está completo."
+exemplo = "ne_6_15"
+aspectos = ["formativo"]
+
+[[contexto]]
+id = "inteireza"
+nome = "Inteiro, sem falta"
+descricao = "Pedras sem lasca, pesos justos, uma população inteira. O sentido mais concreto da raiz."
+exemplo = "dt_27_6"
+aspectos = ["quantitativo", "fisico"]
+
+[[contexto]]
+id = "coracao"
+nome = "Coração inteiro"
+descricao = "Lealdade sem divisão a Deus ou ao rei."
+exemplo = "1rs_11_4"
+aspectos = ["fiducial", "etico"]
+
+[[contexto]]
+id = "oferta"
+nome = "A oferta que se come junto"
+descricao = "O sacrifício cuja carne é repartida entre Deus, o sacerdote e quem oferece."
+exemplo = "dt_27_7"
+aspectos = ["fiducial"]

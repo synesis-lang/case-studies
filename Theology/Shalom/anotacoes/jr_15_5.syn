@@ -1,0 +1,22 @@
+SOURCE @jr_15_5
+END SOURCE
+
+ITEM @jr_15_5
+    verso: Jr 15.5
+    passage: Jer 15:5
+    palavra: 12
+    forma_he: לְשָׁלֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: doest
+    polaridade: interrogada
+    alcance: aberto
+    situacao: ninguém se desvia do caminho para perguntar por Jerusalém
+    contexto: noticias; cidade
+    trecho_kjv: or who shall go aside to ask how thou doest
+    trecho_he: לִשְׁאֹל לְשָׁלֹם
+    evidencia: O verbo ask (shaal, H7998) tem shalom (leshalom) como objeto da inquiry: perguntar pelo bem-estar de alguém. A preposição lamed marca shalom como aquilo que se inquire.
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz leshalom como 'doest' na expressão 'how thou doest'; o hebraico usa shalom como objeto do verbo shaal (perguntar/inquirir).
+    estado: proposed
+END ITEM

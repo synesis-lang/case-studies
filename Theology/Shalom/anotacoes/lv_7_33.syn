@@ -1,0 +1,22 @@
+SOURCE @lv_7_33
+END SOURCE
+
+ITEM @lv_7_33
+    verso: Lv 7.33
+    passage: Lev 7:33
+    palavra: 4
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: coxa direita cabe a quem oferece o sangue e a gordura
+    contexto: oferta
+    trecho_kjv: He among the sons of Aaron, that offereth the blood of the peace offerings, and the fat, shall have the right shoulder for his part.
+    trecho_he: דַּם הַשְּׁלָמִים
+    evidencia: dam e shelem formam cadeia de genitivo ('the blood of the peace offerings'), não estão coordenados; os coordenados com 'et... ve'et' são dam e chelev.
+    chain: shelem -> QUALIFICA -> dam
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A dam
+END ITEM

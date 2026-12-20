@@ -1,0 +1,42 @@
+SOURCE @is_54_13
+END SOURCE
+
+ITEM @is_54_13
+    verso: Is 54.13
+    passage: Isa 54:13
+    palavra: 6
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: filhos da cidade restaurada serão ensinados por Deus
+    contexto: promessa; cidade
+    trecho_kjv: And all thy children shall be taught of the LORD; and great shall be the peace of thy children
+    trecho_he: וְרַב שְׁלוֹם
+    evidencia: great (rav_a) qualifica shalom (shelom) como quantidade abundante; shalom (shelom) tem banayikh (ben_n) como genitivo possessivo, indicando a quem pertence; [implícito] a frase declara que shalom (shelom) será grande para os filhos de ani (a cidade).
+    chain: rav_a -> QUALIFICA -> shalom
+    nota: O hebraico usa shelom (sh-l-m) com vogal curta, enquanto a lista de palavras registra shelom; a forma é a mesma raiz.
+    estado: proposed
+END ITEM
+
+ITEM @is_54_13
+    verso: Is 54.13
+    passage: Isa 54:13
+    palavra: 6
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: filhos da cidade restaurada serão ensinados por Deus
+    contexto: promessa; cidade
+    trecho_kjv: And all thy children shall be taught of the LORD; and great shall be the peace of thy children.
+    trecho_he: שְׁלוֹם בָּנָיִךְ
+    evidencia: "verav shelom banayikh" — o genitivo "de teus filhos" é o possuidor da paz, não destinatário dela.
+    chain: ben_n -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ben_n
+END ITEM

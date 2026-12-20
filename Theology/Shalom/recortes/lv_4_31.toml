@@ -1,0 +1,56 @@
+# Recorte Lv 4.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_4_31"
+versos = "Lv 4.31"
+passage = "Lev 4:31"
+contexto = "Lv 4.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 4.31"
+kjv = "And he shall take away all the fat thereof, as the fat is taken away from off the sacrifice of peace offerings; and the priest shall burn it upon the altar for a sweet savour unto the LORD; and the priest shall make an atonement for him, and it shall be forgiven him."
+he = "וְאֶת־כָּל־חֶלְבָּהּ יָסִיר כַּאֲשֶׁר הוּסַר חֵלֶב מֵעַל זֶבַח הַשְּׁלָמִים וְהִקְטִיר הַכֹּהֵן הַמִּזְבֵּחָה לְרֵיחַ נִיחֹחַ לַיהוָה וְכִפֶּר עָלָיו הַכֹּהֵן וְנִסְלַח לוֹ׃"
+translit = "veet kal chelbah yasir kaasher husar chelev meal zevach hashelamim vehiqtir hakohen hamizbechah lereach nichoach layhvah vekhiper alayv hakohen venislach lo"
+contexto_referencia = "Lv 4.28-34"
+contexto_kjv = "(28) Or if his sin, which he hath sinned, come to his knowledge: then he shall bring his offering, a kid of the goats, a female without blemish, for his sin which he hath sinned. (29) And he shall lay his hand upon the head of the sin offering, and slay the sin offering in the place of the burnt offering. (30) And the priest shall take of the blood thereof with his finger, and put it upon the horns of the altar of burnt offering, and shall pour out all the blood thereof at the bottom of the altar. (31) And he shall take away all the fat thereof, as the fat is taken away from off the sacrifice of peace offerings; and the priest shall burn it upon the altar for a sweet savour unto the LORD; and the priest shall make an atonement for him, and it shall be forgiven him. (32) And if he bring a lamb for a sin offering, he shall bring it a female without blemish. (33) And he shall lay his hand upon the head of the sin offering, and slay it for a sin offering in the place where they kill the burnt offering. (34) And the priest shall take of the blood of the sin offering with his finger, and put it upon the horns of the altar of burnt offering, and shall pour out all the blood thereof at the bottom of the altar:"
+
+[palavras]
+lista = [
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | chelbah | NÓ chelev | subst. | fat",
+    "3 | chelbah | pronome 'its' = chatat",
+    "4 | yasir | NÓ sur | verbo | he will remove | sujeito: kohen",
+    "6 | husar | NÓ sur | verbo | it was removed | objeto: chelev",
+    "7 | chelev | NÓ chelev | subst. | [the] fat",
+    "9 | zevach | NÓ zevach | subst. | the sacrifice",
+    "10 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "11 | vehiqtir | NÓ qatar | verbo | he will make [it] smoke | sujeito: kohen",
+    "12 | hakohen | NÓ kohen | subst. | priest",
+    "13 | hamizbechah | NÓ mizbeach | subst. | the",
+    "14 | lereach | NÓ reach | subst. | an odor",
+    "15 | nichoach | NÓ nichoach | subst. | of soothing",
+    "16 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "17 | vekhiper | NÓ kiper | verbo | he will make atonement | sujeito: kohen",
+    "18 | alayv | pronome 'him' = nefesh",
+    "19 | hakohen | NÓ kohen | subst. | priest",
+    "20 | venislach | NÓ salach | verbo | it will be forgiven",
+    "21 | lo | pronome 'him' = nefesh",
+]
+referentes_fora_do_verso = ["chatat", "nefesh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְאֶת־", "2 כָּל־", "3 חֶלְבָּהּ", "4 יָסִיר", "5 כַּאֲשֶׁר", "6 הוּסַר", "7 חֵלֶב", "8 מֵעַל", "9 זֶבַח", "10 הַשְּׁלָמִים", "11 וְהִקְטִיר", "12 הַכֹּהֵן", "13 הַמִּזְבֵּחָה", "14 לְרֵיחַ", "15 נִיחֹחַ", "16 לַיהוָה", "17 וְכִפֶּר", "18 עָלָיו", "19 הַכֹּהֵן", "20 וְנִסְלַח", "21 לוֹ"]
+morfologia = ["2 kol Ncmsc", "3 chelev Ncmsc sufixo", "4 sur Vhi3ms", "6 sur VHp3ms", "7 chelev Ncmsa", "9 zevach Ncmsc", "10 shelem Ncmpa", "11 qatar Vhq3ms", "12 kohen Ncmsa", "13 mizbeach Ncmsa sufixo", "14 reach Ncmsc", "15 nichoach Ncmsa", "16 yhwh Np", "17 kiper Vpq3ms", "19 kohen Ncmsa", "20 salach VNq3ms"]
+
+[[ocorrencias]]
+verso = "Lv 4.31"
+palavra = 10
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

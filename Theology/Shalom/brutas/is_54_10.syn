@@ -1,0 +1,22 @@
+SOURCE @is_54_10
+END SOURCE
+
+ITEM @is_54_10
+    verso: Is 54.10
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus afirma que a aliança da sua paz não será removida
+    trecho_kjv: neither shall the covenant of my peace be removed
+    evidencia: [implícito] my é o pronome possessivo que se refere a gaal (sujeito de merachamekh), qualificador do shalom (shelomi) como 'my peace'; o shalom qualifica a berit (covenant) no estado construto.
+    chain: gaal -> QUALIFICA -> shalom -> QUALIFICA -> berit
+    nota: O pronome 'my' em shelomi é atribuído a gaal (merachamekh), não a yhwh, embora yhwh seja o sujeito explícito de amar ('saith').
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: וּבְרִית שְׁלוֹמִי
+    passage: Isa 54:10
+    contexto: Is 54.7-13
+    estado: proposed
+END ITEM

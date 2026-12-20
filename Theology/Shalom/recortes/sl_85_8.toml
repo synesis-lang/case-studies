@@ -1,0 +1,49 @@
+# Recorte Sl 85.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_85_8"
+versos = "Sl 85.8"
+passage = "Psa 85:8"
+contexto = "Sl 85.5-11"
+verso_hebraico = "85.9"
+observacao = ""
+
+[texto]
+referencia = "Sl 85.8"
+kjv = "I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly."
+he = "אֶשְׁמְעָה מַה־יְדַבֵּר הָאֵל יְהוָה כִּי יְדַבֵּר שָׁלוֹם אֶל־עַמּוֹ וְאֶל־חֲסִידָיו וְאַל־יָשׁוּבוּ לְכִסְלָה׃"
+translit = "eshmeah mah yedaber hael YHWH ki yedaber shalom el amo veel chasidayv veal yashuvu lekhislah"
+contexto_referencia = "Sl 85.5-11"
+contexto_kjv = "(5) Wilt thou be angry with us for ever? wilt thou draw out thine anger to all generations? (6) Wilt thou not revive us again: that thy people may rejoice in thee? (7) Shew us thy mercy, O LORD, and grant us thy salvation. (8) I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly. (9) Surely his salvation is nigh them that fear him; that glory may dwell in our land. (10) Mercy and truth are met together; righteousness and peace have kissed each other. (11) Truth shall spring out of the earth; and righteousness shall look down from heaven."
+
+[palavras]
+lista = [
+    "1 | eshmeah | NÓ shama | verbo | I will listen to | sujeito: ben_n; objeto: davar_v",
+    "3 | yedaber | NÓ davar_v | verbo | he will say | sujeito: el",
+    "4 | hael | NÓ el | subst. | God",
+    "5 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "7 | yedaber | NÓ davar_v | verbo | he will speak | sujeito: el; objeto: shalom",
+    "8 | shalom | NÓ shalom | subst. | peace",
+    "10 | amo | NÓ am | subst. | people",
+    "10 | amo | pronome 'his' = el",
+    "12 | chasidayv | NÓ chasid | adj. | his faithful",
+    "12 | chasidayv | pronome '[people]' = el",
+    "14 | yashuvu | NÓ shuv | verbo | let them return | sujeito: am, chasid",
+    "15 | lekhislah | NÓ kislah | subst. | folly",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אֶשְׁמְעָה", "2 מַה־", "3 יְדַבֵּר", "4 הָאֵל", "5 יְהוָה", "6 כִּי", "7 יְדַבֵּר", "8 שָׁלוֹם", "9 אֶל־", "10 עַמּוֹ", "11 וְאֶל־", "12 חֲסִידָיו", "13 וְאַל־", "14 יָשׁוּבוּ", "15 לְכִסְלָה"]
+morfologia = ["1 shama Vqh1cs", "3 davar_v Vpi3ms", "4 el Ncmsa", "5 yhwh Np", "7 davar_v Vpi3ms", "8 shalom Ncmsa", "10 am Ncmsc sufixo", "12 chasid Aampc sufixo", "14 shuv Vqj3mp", "15 kislah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Sl 85.8"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

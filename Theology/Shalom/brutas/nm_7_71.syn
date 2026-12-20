@@ -1,0 +1,122 @@
+SOURCE @nm_7_71
+END SOURCE
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O preposicional l- (para) liga shelem (shelem) a zevach (zevach) no construct chain "zevach hashelamim" (sacrifício das ofertas pacíficas); a enumeração dos animais (baqar, ayil, atud, keves) delimita o conteúdo concreto da oferta.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz "peace offerings" como duas palavras; o termo_kjv registra apenas "offerings".
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O sujeito da frase é a enumeração dos animais (baqar, ayil, atud, keves) que compõem shelem (shelem); o texto afirma que esses animais são o conteúdo da oferta pacífica.
+    chain: baqar -> INCIDE_SOBRE -> shelem
+    nota: A KJV não traduz os animais como objeto de shelem diretamente; a relação vem do hebraico.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O sujeito da frase é a enumeração dos animais (ayil, atud, keves) que compõem shelem (shelem); o texto afirma que esses animais são o conteúdo da oferta pacífica.
+    chain: ayil -> INCIDE_SOBRE -> shelem
+    nota: A KJV não traduz os animais como objeto de shelem diretamente; a relação vem do hebraico.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O sujeito da frase é a enumeração dos animais (atud, keves) que compõem shelem (shelem); o texto afirma que esses animais são o conteúdo da oferta pacífica.
+    chain: atud -> INCIDE_SOBRE -> shelem
+    nota: A KJV não traduz os animais como objeto de shelem diretamente; a relação vem do hebraico.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O sujeito da frase é a enumeração dos animais (keves) que compõem shelem (shelem); o texto afirma que esses animais são o conteúdo da oferta pacífica.
+    chain: keves -> INCIDE_SOBRE -> shelem
+    nota: A KJV não traduz os animais como objeto de shelem diretamente; a relação vem do hebraico.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_71
+    verso: Nm 7.71
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas de Achizer no dia da dedicação
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahiezer the son of Ammishaddai.
+    evidencia: O qere (qorban) retoma toda a frase e atribui a shelem (shelem) a achiezer (achiezzer) como dona da oferta; o texto afirma que esta foi a oferta de Achizer.
+    chain: qorban -> DIRIGE_SE_A -> shelem
+    nota: A KJV traduz qorban como "offering" e shelem como "peace offerings" na mesma frase, sem ligá-las explicitamente; a relação vem do hebraico.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים [...] זֶה קָרְבַּן אֲחִיעֶזֶר
+    passage: Num 7:71
+    contexto: Nm 7.68-74
+    estado: proposed
+END ITEM

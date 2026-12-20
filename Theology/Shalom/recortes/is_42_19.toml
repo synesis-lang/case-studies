@@ -1,0 +1,49 @@
+# Recorte Is 42.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_42_19"
+versos = "Is 42.19"
+passage = "Isa 42:19"
+contexto = "Is 42.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 42.19"
+kjv = "Who is blind, but my servant? or deaf, as my messenger that I sent? who is blind as he that is perfect, and blind as the LORD's servant?"
+he = "מִי עִוֵּר כִּי אִם־עַבְדִּי וְחֵרֵשׁ כְּמַלְאָכִי אֶשְׁלָח מִי עִוֵּר כִּמְשֻׁלָּם וְעִוֵּר כְּעֶבֶד יְהוָה׃"
+translit = "mi iver ki im avdi vecheresh kemalakhi eshlach mi iver kimshulam veiver keeved YHWH"
+contexto_referencia = "Is 42.16-22"
+contexto_kjv = "(16) And I will bring the blind by a way that they knew not; I will lead them in paths that they have not known: I will make darkness light before them, and crooked things straight. These things will I do unto them, and not forsake them. (17) They shall be turned back, they shall be greatly ashamed, that trust in graven images, that say to the molten images, Ye are our gods. (18) Hear, ye deaf; and look, ye blind, that ye may see. (19) Who is blind, but my servant? or deaf, as my messenger that I sent? who is blind as he that is perfect, and blind as the LORD's servant? (20) Seeing many things, but thou observest not; opening the ears, but he heareth not. (21) The LORD is well pleased for his righteousness' sake; he will magnify the law, and make it honourable. (22) But this is a people robbed and spoiled; they are all of them snared in holes, and they are hid in prison houses: they are for a prey, and none delivereth; for a spoil, and none saith, Restore."
+
+[palavras]
+lista = [
+    "2 | iver | NÓ iver | adj. | [is] blind",
+    "5 | avdi | NÓ eved | subst. | servant",
+    "5 | avdi | pronome 'my' = yhwh",
+    "6 | vecheresh | NÓ cheresh | adj. | deaf",
+    "7 | kemalakhi | NÓ malakh | subst. | messenger",
+    "7 | kemalakhi | pronome 'my' = yhwh",
+    "8 | eshlach | NÓ shalach | verbo | [whom] I will send | sujeito: yhwh; objeto: malakh",
+    "10 | iver | NÓ iver | adj. | [is] blind",
+    "11 | kimshulam | NÓ shalam | verbo | in a covenant",
+    "12 | veiver | NÓ iver | adj. | blind",
+    "13 | keeved | NÓ eved | subst. | the servant",
+    "14 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 מִי", "2 עִוֵּר", "3 כִּי", "4 אִם־", "5 עַבְדִּי", "6 וְחֵרֵשׁ", "7 כְּמַלְאָכִי", "8 אֶשְׁלָח", "9 מִי", "10 עִוֵּר", "11 כִּמְשֻׁלָּם", "12 וְעִוֵּר", "13 כְּעֶבֶד", "14 יְהוָה"]
+morfologia = ["2 iver Aamsa", "5 eved Ncmsc sufixo", "6 cheresh Aamsa", "7 malakh Ncmsc sufixo", "8 shalach Vqi1cs", "10 iver Aamsa", "11 shalam VPsmsa", "12 iver Aamsa", "13 eved Ncmsc", "14 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Is 42.19"
+palavra = 11
+forma_he = "כִּמְשֻׁלָּם"
+translit = "kimshulam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "VPsmsa"
+termo_kjv = "perfect"
+glosa = "in a covenant"

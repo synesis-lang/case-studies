@@ -1,0 +1,223 @@
+{
+ "2rs_9_19": [
+  {
+   "palavra": 16,
+   "polaridade": "negada",
+   "alcance": "aberto",
+   "situacao": "Jeú recusa a pergunta do mensageiro do rei",
+   "trecho_kjv": "What hast thou to do with peace?",
+   "cadeias": [
+    {
+     "cadeia": "rakhav -> EXERCE -> shalom",
+     "evidencia": "thee (lekha) é o cavaleiro (rakhav), a quem Jeú nega parte em peace (shalom)"
+    }
+   ]
+  }
+ ],
+ "ex_22_14": [
+  {
+   "palavra": 12,
+   "polaridade": "ordenada",
+   "alcance": "delimitado",
+   "situacao": "quem tomou animal emprestado deve repor o prejuízo",
+   "trecho_kjv": "he shall surely make it good",
+   "cadeias": [
+    {
+     "cadeia": "ish -> EXERCE -> shalam",
+     "evidencia": "o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é a man (ish)"
+    }
+   ]
+  }
+ ],
+ "ex_22_3": [
+  {
+   "palavra": 7,
+   "polaridade": "ordenada",
+   "alcance": "delimitado",
+   "situacao": "ladrão deve restituir o que furtou",
+   "trecho_kjv": "he should make full restitution",
+   "cadeias": [
+    {
+     "cadeia": "ganav -> EXERCE -> shalam",
+     "evidencia": "o infinitivo absoluto full (shalam) repete e reforça o verbo finito que o segue; o sujeito he é o ladrão (ganav)"
+    }
+   ]
+  }
+ ],
+ "ex_22_6": [
+  {
+   "palavra": 12,
+   "polaridade": "ordenada",
+   "alcance": "delimitado",
+   "situacao": "quem acendeu o fogo deve repor a colheita queimada",
+   "trecho_kjv": "he that kindled the fire shall surely make restitution",
+   "cadeias": [
+    {
+     "cadeia": "baar_v -> EXERCE -> shalam",
+     "evidencia": "o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é he that kindled (baar_v)"
+    }
+   ]
+  }
+ ],
+ "ez_13_10": [
+  {
+   "palavra": 9,
+   "polaridade": "negada",
+   "alcance": "aberto",
+   "situacao": "profetas enganam o povo com um anúncio falso",
+   "trecho_kjv": "and there was no peace",
+   "cadeias": [
+    {
+     "cadeia": "am -> EXERCE -> shalom",
+     "evidencia": "there was no (en) nega que haja peace (shalom) para o povo (am) enganado"
+    }
+   ]
+  }
+ ],
+ "is_26_3": [
+  {
+   "palavra": 4,
+   "polaridade": "afirmada",
+   "alcance": "aberto",
+   "situacao": "Deus guarda quem nele confia",
+   "trecho_kjv": "Thou wilt keep him in perfect peace",
+   "cadeias": [
+    {
+     "cadeia": "yhwh -> CONCEDE -> shalom",
+     "evidencia": "thou é o sujeito do verbo keep (natsar), que guarda em peace (shalom)"
+    },
+    {
+     "cadeia": "shalom -> DIRIGE_SE_A -> yetser",
+     "evidencia": "o objeto do verbo keep é a mind (yetser) firme, que recebe peace (shalom)"
+    },
+    {
+     "cadeia": "shalom -> PROCEDE_DE -> batach",
+     "evidencia": "a oração because he trusteth (batach) dá a razão de peace (shalom)"
+    }
+   ]
+  },
+  {
+   "palavra": 5,
+   "polaridade": "afirmada",
+   "alcance": "aberto",
+   "situacao": "Deus guarda quem nele confia",
+   "trecho_kjv": "Thou wilt keep him in perfect peace",
+   "cadeias": [
+    {
+     "cadeia": "yhwh -> CONCEDE -> shalom",
+     "evidencia": "perfect peace traduz a repetição shalom shalom; a segunda palavra depende do mesmo verbo keep (natsar)"
+    }
+   ],
+   "nota": "A KJV traduz a repetição da palavra por perfect peace."
+  }
+ ],
+ "jr_18_20": [
+  {
+   "palavra": 1,
+   "polaridade": "negada",
+   "alcance": "delimitado",
+   "situacao": "profeta pergunta se o bem se paga com o mal",
+   "trecho_kjv": "Shall evil be recompensed for good?",
+   "cadeias": [
+    {
+     "cadeia": "shalam -> INCIDE_SOBRE -> raah_n",
+     "evidencia": "evil (raah) é o que se paga no verbo recompensed (shalam), na voz passiva"
+    },
+    {
+     "cadeia": "shalam -> PROCEDE_DE -> tov_a",
+     "evidencia": "a preposição for (tachat) marca good (tovah) como aquilo em troca de que se paga"
+    }
+   ]
+  }
+ ],
+ "jr_51_56": [
+  {
+   "palavra": 15,
+   "polaridade": "afirmada",
+   "alcance": "delimitado",
+   "situacao": "Deus retribui a Babilônia o que ela fez",
+   "trecho_kjv": "the LORD God of recompences shall surely requite",
+   "cadeias": [
+    {
+     "cadeia": "yhwh -> EXERCE -> shalam",
+     "evidencia": "o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é the LORD (yhwh)"
+    }
+   ]
+  }
+ ],
+ "jr_6_14": [
+  {
+   "palavra": 8,
+   "polaridade": "afirmada",
+   "alcance": "aberto",
+   "situacao": "profetas e sacerdotes tratam de leve a ferida do povo",
+   "trecho_kjv": "saying, Peace, peace; when there is no peace",
+   "cadeias": [
+    {
+     "cadeia": "navi -> ANUNCIA -> shalom",
+     "evidencia": "o sujeito de saying (lemor) são os profetas (navi), que dizem Peace (shalom)"
+    },
+    {
+     "cadeia": "kohen -> ANUNCIA -> shalom",
+     "evidencia": "o sujeito de saying (lemor) inclui os sacerdotes (kohen), que dizem Peace (shalom)"
+    }
+   ]
+  },
+  {
+   "palavra": 11,
+   "polaridade": "negada",
+   "alcance": "aberto",
+   "situacao": "ferida do povo continua sem cura",
+   "trecho_kjv": "when there is no peace",
+   "cadeias": [
+    {
+     "cadeia": "shalom -> OPOE_SE_A -> shever",
+     "evidencia": "there is no (en) peace (shalom) contrasta com a hurt (shever) dada por curada"
+    },
+    {
+     "cadeia": "am -> EXERCE -> shalom",
+     "evidencia": "there is no (en) nega peace (shalom) ao povo (am) ferido"
+    }
+   ]
+  }
+ ],
+ "jz_6_24": [
+  {
+   "palavra": 9,
+   "polaridade": "afirmada",
+   "alcance": "aberto",
+   "situacao": "Gideão dá nome ao altar que construiu",
+   "trecho_kjv": "called it Jehovah-shalom",
+   "cadeias": [
+    {
+     "cadeia": "shalom -> QUALIFICA -> yhwh",
+     "evidencia": "na frase nominal que dá nome ao altar, shalom é dito do LORD (yhwh)"
+    },
+    {
+     "cadeia": "gidon -> ANUNCIA -> shalom",
+     "evidencia": "Gideon (gidon) é o sujeito de called (qara), cujo objeto é o nome com shalom"
+    }
+   ],
+   "termo_kjv": "Jehovah-shalom"
+  }
+ ],
+ "sl_65_1": [
+  {
+   "palavra": 7,
+   "polaridade": "afirmada",
+   "alcance": "delimitado",
+   "situacao": "votos são cumpridos em Sião",
+   "trecho_kjv": "unto thee shall the vow be performed",
+   "cadeias": [
+    {
+     "cadeia": "shalam -> INCIDE_SOBRE -> neder",
+     "evidencia": "the vow (neder) é o que se cumpre no verbo performed (shalam), na voz passiva"
+    },
+    {
+     "cadeia": "shalam -> DIRIGE_SE_A -> elohim",
+     "evidencia": "unto thee (lekha) refere-se a God (elohim)"
+    }
+   ]
+  }
+ ]
+}

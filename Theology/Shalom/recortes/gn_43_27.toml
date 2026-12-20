@@ -1,0 +1,59 @@
+# Recorte Gn 43.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_43_27"
+versos = "Gn 43.27"
+passage = "Gen 43:27"
+contexto = "Gn 43.24-30"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 43.27"
+kjv = "And he asked them of their welfare, and said, Is your father well, the old man of whom ye spake? Is he yet alive?"
+he = "וַיִּשְׁאַל לָהֶם לְשָׁלוֹם וַיֹּאמֶר הֲשָׁלוֹם אֲבִיכֶם הַזָּקֵן אֲשֶׁר אֲמַרְתֶּם הַעוֹדֶנּוּ חָי׃"
+translit = "vayishal lahem leshalom vayomer hashalom avikhem hazaqen asher amartem haodenu chay"
+contexto_referencia = "Gn 43.24-30"
+contexto_kjv = "(24) And the man brought the men into Joseph's house, and gave them water, and they washed their feet; and he gave their asses provender. (25) And they made ready the present against Joseph came at noon: for they heard that they should eat bread there. (26) And when Joseph came home, they brought him the present which was in their hand into the house, and bowed themselves to him to the earth. (27) And he asked them of their welfare, and said, Is your father well, the old man of whom ye spake? Is he yet alive? (28) And they answered, Thy servant our father is in good health, he is yet alive. And they bowed down their heads, and made obeisance. (29) And he lifted up his eyes, and saw his brother Benjamin, his mother's son, and said, Is this your younger brother, of whom ye spake unto me? And he said, God be gracious unto thee, my son. (30) And Joseph made haste; for his bowels did yearn upon his brother: and he sought where to weep; and he entered into his chamber, and wept there."
+
+[palavras]
+lista = [
+    "1 | vayishal | NÓ shaal | verbo | he asked | sujeito: yosef",
+    "2 | lahem | pronome 'them' = ish",
+    "3 | leshalom | NÓ shalom | subst. | welfare",
+    "4 | vayomer | NÓ amar | verbo | he said | sujeito: yosef",
+    "5 | hashalom | NÓ shalom | subst. | health",
+    "6 | avikhem | NÓ av | subst. | father",
+    "6 | avikhem | pronome '[is] your' = ish",
+    "7 | hazaqen | NÓ zaqen_a | adj. | old",
+    "9 | amartem | NÓ amar | verbo | you spoke | sujeito: ish; objeto: av",
+    "10 | haodenu | pronome 'he?' = av",
+    "11 | chay | NÓ chay | adj. | alive",
+]
+referentes_fora_do_verso = ["ish", "yosef"]
+nomes_no_contexto = ["binyamin"]
+
+[analise]
+formas = ["1 וַיִּשְׁאַל", "2 לָהֶם", "3 לְשָׁלוֹם", "4 וַיֹּאמֶר", "5 הֲשָׁלוֹם", "6 אֲבִיכֶם", "7 הַזָּקֵן", "8 אֲשֶׁר", "9 אֲמַרְתֶּם", "10 הַעוֹדֶנּוּ", "11 חָי"]
+morfologia = ["1 shaal Vqw3ms", "3 shalom Ncmsa", "4 amar Vqw3ms", "5 shalom Ncmsa", "6 av Ncmsc sufixo", "7 zaqen_a Aamsa", "9 amar Vqp2mp", "11 chay Aamsa"]
+
+[[ocorrencias]]
+verso = "Gn 43.27"
+palavra = 3
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "welfare"
+glosa = "welfare"
+
+[[ocorrencias]]
+verso = "Gn 43.27"
+palavra = 5
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "health"

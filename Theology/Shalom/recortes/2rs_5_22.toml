@@ -1,0 +1,57 @@
+# Recorte 2Rs 5.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_5_22"
+versos = "2Rs 5.22"
+passage = "2Ki 5:22"
+contexto = "2Rs 5.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 5.22"
+kjv = "And he said, All is well. My master hath sent me, saying, Behold, even now there be come to me from mount Ephraim two young men of the sons of the prophets: give them, I pray thee, a talent of silver, and two changes of garments."
+he = "וַיֹּאמֶר שָׁלוֹם אֲדֹנִי שְׁלָחַנִי לֵאמֹר הִנֵּה עַתָּה זֶה בָּאוּ אֵלַי שְׁנֵי־נְעָרִים מֵהַר אֶפְרַיִם מִבְּנֵי הַנְּבִיאִים תְּנָה־נָּא לָהֶם כִּכַּר־כֶּסֶף וּשְׁתֵּי חֲלִפוֹת בְּגָדִים׃"
+translit = "vayomer shalom adoni shelachani lemor hineh atah zeh bau elay shene nearim mehar efrayim mibne haneviim tenah na lahem kikar kesef ushte chalifot begadim"
+contexto_referencia = "2Rs 5.19-25"
+contexto_kjv = "(19) And he said unto him, Go in peace. So he departed from him a little way. (20) But Gehazi, the servant of Elisha the man of God, said, Behold, my master hath spared Naaman this Syrian, in not receiving at his hands that which he brought: but, as the LORD liveth, I will run after him, and take somewhat of him. (21) So Gehazi followed after Naaman. And when Naaman saw him running after him, he lighted down from the chariot to meet him, and said, Is all well? (22) And he said, All is well. My master hath sent me, saying, Behold, even now there be come to me from mount Ephraim two young men of the sons of the prophets: give them, I pray thee, a talent of silver, and two changes of garments. (23) And Naaman said, Be content, take two talents. And he urged him, and bound two talents of silver in two bags, with two changes of garments, and laid them upon two of his servants; and they bare them before him. (24) And when he came to the tower, he took them from their hand, and bestowed them in the house: and he let the men go, and they departed. (25) But he went in, and stood before his master. And Elisha said unto him, Whence comest thou, Gehazi? And he said, Thy servant went no whither."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: gechazi",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | adoni | NÓ adon | subst. | master",
+    "3 | adoni | pronome 'my' = gechazi",
+    "4 | shelachani | NÓ shalach | verbo | he | sujeito: adon",
+    "4 | shelachani | pronome 'has sent me' = gechazi",
+    "5 | lemor | NÓ amar | verbo | say | sujeito: gechazi",
+    "9 | bau | NÓ bo | verbo | they have come | sujeito: naar",
+    "10 | elay | pronome 'me' = adon",
+    "12 | nearim | NÓ naar | subst. | young men",
+    "13 | mehar | NÓ har | subst. | the hill country",
+    "14 | efrayim | NÓ efrayim | subst. | of Ephraim",
+    "15 | mibne | NÓ ben_n | subst. | the sons",
+    "16 | haneviim | NÓ navi | subst. | the prophets",
+    "17 | tenah | NÓ natan_v | verbo | give | sujeito: naaman; objeto: kikar, chalifah",
+    "19 | lahem | pronome 'them' = naar",
+    "20 | kikar | NÓ kikar | subst. | a talent",
+    "21 | kesef | NÓ kesef | subst. | of silver",
+    "23 | chalifot | NÓ chalifah | subst. | changes",
+    "24 | begadim | NÓ beged | subst. | of garments",
+]
+referentes_fora_do_verso = ["gechazi", "naaman"]
+nomes_no_contexto = ["elisha", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 שָׁלוֹם", "3 אֲדֹנִי", "4 שְׁלָחַנִי", "5 לֵאמֹר", "6 הִנֵּה", "7 עַתָּה", "8 זֶה", "9 בָּאוּ", "10 אֵלַי", "11 שְׁנֵי־", "12 נְעָרִים", "13 מֵהַר", "14 אֶפְרַיִם", "15 מִבְּנֵי", "16 הַנְּבִיאִים", "17 תְּנָה־", "18 נָּא", "19 לָהֶם", "20 כִּכַּר־", "21 כֶּסֶף", "22 וּשְׁתֵּי", "23 חֲלִפוֹת", "24 בְּגָדִים"]
+morfologia = ["1 amar Vqw3ms", "2 shalom Ncmsa", "3 adon Ncmsc sufixo", "4 shalach Vqp3ms sufixo", "5 amar Vqc", "9 bo Vqp3cp", "12 naar Ncmpa", "13 har Ncmsc", "14 efrayim Np", "15 ben_n Ncmpc", "16 navi Ncmpa", "17 natan_v Vqv2ms sufixo", "20 kikar Ncbsc", "21 kesef Ncmsa", "23 chalifah Ncfpc", "24 beged Ncmpa"]
+
+[[ocorrencias]]
+verso = "2Rs 5.22"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

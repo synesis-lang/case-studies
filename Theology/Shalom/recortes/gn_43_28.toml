@@ -1,0 +1,47 @@
+# Recorte Gn 43.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_43_28"
+versos = "Gn 43.28"
+passage = "Gen 43:28"
+contexto = "Gn 43.25-31"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 43.28"
+kjv = "And they answered, Thy servant our father is in good health, he is yet alive. And they bowed down their heads, and made obeisance."
+he = "וַיֹּאמְרוּ שָׁלוֹם לְעַבְדְּךָ לְאָבִינוּ עוֹדֶנּוּ חָי וַיִּקְּדוּ וַיִּשְׁתַּחֲוּוּ׃"
+translit = "vayomru shalom leavdekha leavinu odenu chay vayiqedu vayishtachavu"
+contexto_referencia = "Gn 43.25-31"
+contexto_kjv = "(25) And they made ready the present against Joseph came at noon: for they heard that they should eat bread there. (26) And when Joseph came home, they brought him the present which was in their hand into the house, and bowed themselves to him to the earth. (27) And he asked them of their welfare, and said, Is your father well, the old man of whom ye spake? Is he yet alive? (28) And they answered, Thy servant our father is in good health, he is yet alive. And they bowed down their heads, and made obeisance. (29) And he lifted up his eyes, and saw his brother Benjamin, his mother's son, and said, Is this your younger brother, of whom ye spake unto me? And he said, God be gracious unto thee, my son. (30) And Joseph made haste; for his bowels did yearn upon his brother: and he sought where to weep; and he entered into his chamber, and wept there. (31) And he washed his face, and went out, and refrained himself, and said, Set on bread."
+
+[palavras]
+lista = [
+    "1 | vayomru | NÓ amar | verbo | they said | sujeito: ish",
+    "2 | shalom | NÓ shalom | subst. | health",
+    "3 | leavdekha | NÓ eved | subst. | servant",
+    "3 | leavdekha | pronome 'your' = yosef",
+    "4 | leavinu | NÓ av | subst. | father",
+    "4 | leavinu | pronome 'our' = ish",
+    "5 | odenu | pronome 'he' = eved",
+    "6 | chay | NÓ chay | adj. | [is] alive",
+    "7 | vayiqedu | NÓ qadad | verbo | they bowed low | sujeito: ish",
+    "9 | vayishtachavu | NÓ chvh | verbo | they bowed down | sujeito: ish",
+]
+referentes_fora_do_verso = ["ish", "yosef"]
+nomes_no_contexto = ["binyamin"]
+
+[analise]
+formas = ["1 וַיֹּאמְרוּ", "2 שָׁלוֹם", "3 לְעַבְדְּךָ", "4 לְאָבִינוּ", "5 עוֹדֶנּוּ", "6 חָי", "7 וַיִּקְּדוּ", "9 וַיִּשְׁתַּחֲוּוּ"]
+morfologia = ["1 amar Vqw3mp", "2 shalom Ncmsa", "3 eved Ncmsc sufixo", "4 av Ncmsc sufixo", "6 chay Aamsa", "7 qadad Vqw3mp", "9 chvh Vvw3mp"]
+
+[[ocorrencias]]
+verso = "Gn 43.28"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "health"
+glosa = "health"

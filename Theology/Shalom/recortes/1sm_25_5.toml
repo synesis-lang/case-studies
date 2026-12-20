@@ -1,0 +1,52 @@
+# Recorte 1Sm 25.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_25_5"
+versos = "1Sm 25.5"
+passage = "1Sa 25:5"
+contexto = "1Sm 25.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 25.5"
+kjv = "And David sent out ten young men, and David said unto the young men, Get you up to Carmel, and go to Nabal, and greet him in my name:"
+he = "וַיִּשְׁלַח דָּוִד עֲשָׂרָה נְעָרִים וַיֹּאמֶר דָּוִד לַנְּעָרִים עֲלוּ כַרְמֶלָה וּבָאתֶם אֶל־נָבָל וּשְׁאֶלְתֶּם־לוֹ בִשְׁמִי לְשָׁלוֹם׃"
+translit = "vayishlach david asarah nearim vayomer david lanearim alu kharmelah uvatem el naval usheltem lo vishmi leshalom"
+contexto_referencia = "1Sm 25.2-8"
+contexto_kjv = "(2) And there was a man in Maon, whose possessions were in Carmel; and the man was very great, and he had three thousand sheep, and a thousand goats: and he was shearing his sheep in Carmel. (3) Now the name of the man was Nabal; and the name of his wife Abigail: and she was a woman of good understanding, and of a beautiful countenance: but the man was churlish and evil in his doings; and he was of the house of Caleb. (4) And David heard in the wilderness that Nabal did shear his sheep. (5) And David sent out ten young men, and David said unto the young men, Get you up to Carmel, and go to Nabal, and greet him in my name: (6) And thus shall ye say to him that liveth in prosperity, Peace be both to thee, and peace be to thine house, and peace be unto all that thou hast. (7) And now I have heard that thou hast shearers: now thy shepherds which were with us, we hurt them not, neither was there ought missing unto them, all the while they were in Carmel. (8) Ask thy young men, and they will shew thee. Wherefore let the young men find favour in thine eyes: for we come in a good day: give, I pray thee, whatsoever cometh to thine hand unto thy servants, and to thy son David."
+
+[palavras]
+lista = [
+    "1 | vayishlach | NÓ shalach | verbo | he sent | sujeito: david; objeto: naar",
+    "2 | david | NÓ david | subst. | David",
+    "4 | nearim | NÓ naar | subst. | young men",
+    "5 | vayomer | NÓ amar | verbo | he said | sujeito: david",
+    "6 | david | NÓ david | subst. | David",
+    "7 | lanearim | NÓ naar | subst. | men",
+    "8 | alu | NÓ alah_v | verbo | go up",
+    "9 | kharmelah | NÓ karmel_n | subst. | to",
+    "10 | uvatem | NÓ bo | verbo | you will go",
+    "12 | naval | NÓ naval | subst. | Nabal",
+    "13 | usheltem | NÓ shaal | verbo | you will ask",
+    "14 | lo | pronome 'him' = naval",
+    "15 | vishmi | NÓ shem | subst. | name",
+    "15 | vishmi | pronome 'my' = david",
+    "16 | leshalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avigayil", "maon_n"]
+
+[analise]
+formas = ["1 וַיִּשְׁלַח", "2 דָּוִד", "3 עֲשָׂרָה", "4 נְעָרִים", "5 וַיֹּאמֶר", "6 דָּוִד", "7 לַנְּעָרִים", "8 עֲלוּ", "9 כַרְמֶלָה", "10 וּבָאתֶם", "11 אֶל־", "12 נָבָל", "13 וּשְׁאֶלְתֶּם־", "14 לוֹ", "15 בִשְׁמִי", "16 לְשָׁלוֹם"]
+morfologia = ["1 shalach Vqw3ms", "2 david Np", "4 naar Ncmpa", "5 amar Vqw3ms", "6 david Np", "7 naar Ncmpa", "8 alah_v Vqv2mp", "9 karmel_n Np sufixo", "10 bo Vqq2mp", "12 naval Np", "13 shaal Vqq2mp", "15 shem Ncmsc sufixo", "16 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 25.5"
+palavra = 16
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "welfare"

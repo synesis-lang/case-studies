@@ -1,0 +1,82 @@
+SOURCE @2sm_6_17
+END SOURCE
+
+ITEM @2sm_6_17
+    verso: 2Sm 6.17
+    passage: 2Sa 6:17
+    palavra: 19
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: arca é posta na tenda, com sacrifícios
+    contexto: oferta
+    trecho_kjv: David offered burnt offerings and peace offerings before the LORD
+    trecho_he: דָּוִד עֹלוֹת לִפְנֵי יְהוָה וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo que oferece (alah_v) as offerings (shelem) junto com olah; yhwh é o destinatário da oferta, indicado pela preposição lifne.
+    chain: david -> EXERCE -> shelem
+    nota: A KJV traduz shelem como "offerings" dentro da expressão "peace offerings"; o hebraico usa a forma plural shelemim.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_6_17
+    verso: 2Sm 6.17
+    passage: 2Sa 6:17
+    palavra: 19
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: arca é posta na tenda, com sacrifícios
+    contexto: oferta
+    trecho_kjv: David offered burnt offerings and peace offerings before the LORD
+    trecho_he: עֹלוֹת לִפְנֵי יְהוָה וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo que oferece (alah_v) as offerings (shelem) junto com olah; yhwh é o destinatário da oferta, indicado pela preposição lifne.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como "offerings" dentro da expressão "peace offerings"; o hebraico usa a forma plural shelemim.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_6_17
+    verso: 2Sm 6.17
+    passage: 2Sa 6:17
+    palavra: 19
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: arca é posta na tenda, com sacrifícios
+    contexto: oferta
+    trecho_kjv: David offered burnt offerings and peace offerings before the LORD
+    trecho_he: יְהוָה וּשְׁלָמִים
+    evidencia: david é o sujeito do verbo que oferece (alah_v) as offerings (shelem) junto com olah; yhwh é o destinatário da oferta, indicado pela preposição lifne.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como "offerings" dentro da expressão "peace offerings"; o hebraico usa a forma plural shelemim.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_6_17
+    verso: 2Sm 6.17
+    passage: 2Sa 6:17
+    palavra: 19
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: arca é posta na tenda, com sacrifícios
+    contexto: oferta
+    trecho_kjv: David offered burnt offerings and peace offerings before the LORD
+    trecho_he: וַיַּעַל דָּוִד עֹלוֹת לִפְנֵי יְהוָה וּשְׁלָמִים
+    evidencia: vayaal ... ushlamim: 'ele ofereceu ... ofertas de paz' é o objeto do verbo oferecer
+    chain: alah_v -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @sl_122_6
+END SOURCE
+
+ITEM @sl_122_6
+    verso: Sl 122.6
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: ordem de orar pela cidade de Jerusalém
+    trecho_kjv: Pray for the peace of Jerusalem
+    evidencia: [implícito] ahev é o sujeito do imperativo shaal (ask for) que toma shalom como objeto direto; a ordem é dirigida a quem ama Jerusalém (yerushalaim).
+    chain: shalom -> INCIDE_SOBRE -> yerushalaim
+    nota: O imperativo shaalu é traduzido por 'Pray for' na KJV; o objeto shalom é a palavra da raiz.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: שַׁאֲלוּ שְׁלוֹם יְרוּשָׁלִָם
+    passage: Psa 122:6
+    contexto: Sl 122.3-9
+    estado: proposed
+END ITEM
+
+ITEM @sl_122_6
+    verso: Sl 122.6
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: ordem de orar pela cidade de Jerusalém
+    trecho_kjv: Pray for the peace of Jerusalem
+    evidencia: [implícito] ahev é o sujeito do imperativo shaal (ask for); shalom é o que se pede, dirigido a yerushalaim como beneficiário da oração.
+    chain: shalom -> DIRIGE_SE_A -> yerushalaim
+    nota: O imperativo shaalu é traduzido por 'Pray for' na KJV; o objeto shalom é a palavra da raiz.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: שַׁאֲלוּ שְׁלוֹם יְרוּשָׁלִָם
+    passage: Psa 122:6
+    contexto: Sl 122.3-9
+    estado: proposed
+END ITEM

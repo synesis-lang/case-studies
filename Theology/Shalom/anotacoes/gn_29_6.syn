@@ -1,0 +1,142 @@
+SOURCE @gn_29_6
+END SOURCE
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 3
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And he said unto them, Is he well
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] he é o sujeito de vayomer, que se refere a yaaqov (referente fora do verso); a pergunta hashalom (shalom) é dirigida a lavan pelo sufixo lo (pronome 'him' = lavan). A partícula interrogativa ha marca a pergunta aberta sobre o estado de Laban.
+    chain: yaaqov -> DESEJA -> shalom
+    nota: A pergunta pressupõe que a resposta é afirmativa (os pastores respondem 'He is well'), mas a forma gramatical é interrogativa.
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 3
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And he said unto them, Is he well
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] he é o sujeito de vayomer, que se refere a yaaqov (referente fora do verso); a pergunta hashalom (shalom) é dirigida a lavan pelo sufixo lo (pronome 'him' = lavan). A partícula interrogativa ha marca a pergunta aberta sobre o estado de Laban.
+    chain: shalom -> DIRIGE_SE_A -> lavan
+    nota: A pergunta pressupõe que a resposta é afirmativa (os pastores respondem 'He is well'), mas a forma gramatical é interrogativa.
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 3
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And he said unto them, Is he well? And they said, He is well: and, behold, Rachel his daughter cometh with the sheep.
+    trecho_he: וַיֹּאמֶר לָהֶם הֲשָׁלוֹם
+    evidencia: hashalom é o conteúdo do que Jacob diz ("vayomer lahem hashalom"), não o meio ou instrumento do verbo amar.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom MEIO_DE yaaqov
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 3
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And he said unto them, Is he well? And they said, He is well: and, behold, Rachel his daughter cometh with the sheep.
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] "Is he well?" — o shalom é dito de Laban, quem o tem.
+    chain: lavan -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And they said, He is well
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] they é o sujeito de vayomru, que se refere aos pastores (charan, nomes_no_contexto); shalom é o que os pastores afirmam sobre lavan. O sujeito da resposta é implícito (ele = lavan), e a resposta confirma o estado de bem-estar.
+    chain: charan -> ANUNCIA -> shalom
+    nota: A resposta dos pastores confirma o estado de Laban; o referente implícito 'he' é lavan.
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And they said, He is well
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] they é o sujeito de vayomru, que se refere aos pastores (charan, nomes_no_contexto); shalom é o que os pastores afirmam sobre lavan. O sujeito da resposta é implícito (ele = lavan), e a resposta confirma o estado de bem-estar.
+    chain: shalom -> DIRIGE_SE_A -> lavan
+    nota: A resposta dos pastores confirma o estado de Laban; o referente implícito 'he' é lavan.
+    estado: proposed
+END ITEM
+
+ITEM @gn_29_6
+    verso: Gn 29.6
+    passage: Gen 29:6
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+    contexto: noticias
+    trecho_kjv: And he said unto them, Is he well? And they said, He is well: and, behold, Rachel his daughter cometh with the sheep.
+    trecho_he: וַיֹּאמְרוּ שָׁלוֹם
+    evidencia: shalom é o que eles dizem ("vayomru shalom"), não o meio do verbo amar.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom MEIO_DE charan
+END ITEM

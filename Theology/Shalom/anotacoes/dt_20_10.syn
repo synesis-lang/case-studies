@@ -1,0 +1,42 @@
+SOURCE @dt_20_10
+END SOURCE
+
+ITEM @dt_20_10
+    verso: Dt 20.10
+    passage: Deu 20:10
+    palavra: 9
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: lei manda oferecer rendição antes de atacar uma cidade
+    contexto: acordo
+    trecho_kjv: then proclaim peace unto it
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] thou é o sujeito do verbo qara (proclamar) e o objeto shalom (peace) é o conteúdo da proclamação; a preposição eleha (it) refere-se à cidade (ir), destinatária da proclamação.
+    chain: am -> ANUNCIA -> shalom
+    nota: A preposição le (leshalom) indica o conteúdo da proclamação: 'proclamar condições de paz'; a KJV traduz 'proclaim peace'.
+    estado: proposed
+END ITEM
+
+ITEM @dt_20_10
+    verso: Dt 20.10
+    passage: Deu 20:10
+    palavra: 9
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: lei manda oferecer rendição antes de atacar uma cidade
+    contexto: acordo
+    trecho_kjv: When thou comest nigh unto a city to fight against it, then proclaim peace unto it.
+    trecho_he: וְקָרָאתָ אֵלֶיהָ לְשָׁלוֹם
+    evidencia: shalom é o conteúdo proclamado ('veqarata ... leshalom'); quem se dirige à cidade ('eleha') é o que proclama, não a paz.
+    chain: qara -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ir
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @lv_6_5
+END SOURCE
+
+ITEM @lv_6_5
+    verso: Lv 6.5
+    palavra: 7
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Restituição do bem retido com a quinta parte adicionada
+    trecho_kjv: he shall even restore it in the principal, and shall add the fifth part more thereto, and give it unto him to whom it appertaineth, in the day of his trespass offering
+    evidencia: [implícito] nefesh é o sujeito do verbo shillem (veshilam), que restitui o bem retido (kol); berosho (na preposição) marca o modo da restituição: pelo valor principal; vachamishitayv (a quinta parte) é o acréscimo que se soma ao valor principal.
+    chain: nefesh -> EXERCE -> shalam -> INCIDE_SOBRE -> kol
+    chain: shalam -> MEIO_DE -> rosh
+    nota: A forma veshilam é pihel (causativa): 'fará restituir', não simplesmente 'paga'.
+    forma_he: וְשִׁלַּם
+    translit: veshilam
+    trecho_he: וְשִׁלַּם אֹתוֹ בְּרֹאשׁוֹ וַחֲמִשִׁתָיו יֹסֵף עָלָיו
+    passage: Lev 6:5
+    contexto: Lv 6.2-8
+    estado: proposed
+END ITEM

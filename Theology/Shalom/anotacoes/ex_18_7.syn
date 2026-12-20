@@ -1,0 +1,62 @@
+SOURCE @ex_18_7
+END SOURCE
+
+ITEM @ex_18_7
+    verso: Ex 18.7
+    passage: Exo 18:7
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Moisés e o sogro perguntam um pelo outro
+    contexto: noticias; saudacao
+    trecho_kjv: they asked each other of their welfare
+    trecho_he: מֹשֶׁה [...] לְשָׁלוֹם
+    evidencia: O preposition lamed marca leshalom como o assunto da pergunta do verbo shaal (vayishalu); ish (palavra 9) e rea (lereehu, palavra 10) indicam que cada um pergunta pelo outro, e o sujeito do verbo é mosheh e choten.
+    chain: mosheh -> DESEJA -> shalom
+    nota: O sujeito do verbo shaal (vayishalu) é composto: mosheh e choten; a reciprocidade vem de ish lereehu ('cada um ao seu próximo'). O preposition lamed de leshalom marca o objeto da pergunta.
+    estado: proposed
+END ITEM
+
+ITEM @ex_18_7
+    verso: Ex 18.7
+    passage: Exo 18:7
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Moisés e o sogro perguntam um pelo outro
+    contexto: noticias; saudacao
+    trecho_kjv: And Moses went out to meet his father in law, and did obeisance, and kissed him; and they asked each other of their welfare; and they came into the tent.
+    trecho_he: וַיִּשְׁאֲלוּ אִישׁ־לְרֵעֵהוּ לְשָׁלוֹם
+    evidencia: Em "vayishalu ish lereehu leshalom" a paz é o que se pergunta, não origem da pergunta; a direção e o tipo de relação estão trocados.
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom PROCEDE_DE shaal
+END ITEM
+
+ITEM @ex_18_7
+    verso: Ex 18.7
+    passage: Exo 18:7
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Moisés e o sogro perguntam um pelo outro
+    contexto: noticias; saudacao
+    trecho_kjv: And Moses went out to meet his father in law, and did obeisance, and kissed him; and they asked each other of their welfare; and they came into the tent.
+    trecho_he: חֹתְנוֹ וַיִּשְׁתַּחוּ וַיִּשַּׁק־לוֹ וַיִּשְׁאֲלוּ אִישׁ־לְרֵעֵהוּ לְשָׁלוֹם
+    evidencia: "they asked each other of their welfare": o sogro também pergunta pela paz
+    chain: choten -> DESEJA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

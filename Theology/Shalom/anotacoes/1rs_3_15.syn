@@ -1,0 +1,62 @@
+SOURCE @1rs_3_15
+END SOURCE
+
+ITEM @1rs_3_15
+    verso: 1Rs 3.15
+    passage: 1Ki 3:15
+    palavra: 15
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão acorda do sonho, sacrifica e dá um banquete
+    contexto: oferta
+    trecho_kjv: And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings
+    trecho_he: וַיַּעַשׂ שְׁלָמִים
+    evidencia: shelem ('peace offerings') é substantivo, não verbo; quem tem shelem como objeto é o verbo asah ('he made'), e olah aparece coordenado, não como objeto.
+    chain: asah -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE olah
+END ITEM
+
+ITEM @1rs_3_15
+    verso: 1Rs 3.15
+    passage: 1Ki 3:15
+    palavra: 15
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão acorda do sonho, sacrifica e dá um banquete
+    contexto: oferta
+    trecho_kjv: And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings
+    trecho_he: שְׁלֹמֹה [...] שְׁלָמִים
+    evidencia: 'he offered peace offerings' — Solomon é quem traz a oferta.
+    chain: shelomoh -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @1rs_3_15
+    verso: 1Rs 3.15
+    passage: 1Ki 3:15
+    palavra: 15
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão acorda do sonho, sacrifica e dá um banquete
+    contexto: oferta
+    trecho_kjv: And he came to Jerusalem, and stood before the ark of the covenant of the LORD, and offered up burnt offerings, and offered peace offerings
+    trecho_he: עֹלוֹת וַיַּעַשׂ שְׁלָמִים
+    evidencia: 'vayaal olot vayaas shelamim' — as ofertas em série coordenada.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

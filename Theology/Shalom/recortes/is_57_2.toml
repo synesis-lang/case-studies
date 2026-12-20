@@ -1,0 +1,45 @@
+# Recorte Is 57.2 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_57_2"
+versos = "Is 57.2"
+passage = "Isa 57:2"
+contexto = "Is 56.11-57.5"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 57.2"
+kjv = "He shall enter into peace: they shall rest in their beds, each one walking in his uprightness."
+he = "יָבוֹא שָׁלוֹם יָנוּחוּ עַל־מִשְׁכְּבוֹתָם הֹלֵךְ נְכֹחוֹ׃"
+translit = "yavo shalom yanuchu al mishkevotam holekh nekhocho"
+contexto_referencia = "Is 56.11-57.5"
+contexto_kjv = "(11) Yea, they are greedy dogs which can never have enough, and they are shepherds that cannot understand: they all look to their own way, every one for his gain, from his quarter. (12) Come ye, say they, I will fetch wine, and we will fill ourselves with strong drink; and to morrow shall be as this day, and much more abundant. (1) The righteous perisheth, and no man layeth it to heart: and merciful men are taken away, none considering that the righteous is taken away from the evil to come. (2) He shall enter into peace: they shall rest in their beds, each one walking in his uprightness. (3) But draw near hither, ye sons of the sorceress, the seed of the adulterer and the whore. (4) Against whom do ye sport yourselves? against whom make ye a wide mouth, and draw out the tongue? are ye not children of transgression, a seed of falsehood, (5) Enflaming yourselves with idols under every green tree, slaying the children in the valleys under the clifts of the rocks?"
+
+[palavras]
+lista = [
+    "1 | yavo | NÓ bo | verbo | he will go | sujeito: halakh_v",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | yanuchu | NÓ nuach | verbo | they will rest | sujeito: halakh_v",
+    "5 | mishkevotam | NÓ mishkav | subst. | beds",
+    "5 | mishkevotam | pronome 'their' = halakh_v",
+    "6 | holekh | NÓ halakh_v | verbo | [one who] walks",
+    "7 | nekhocho | NÓ nakhoach | adj. | his",
+    "7 | nekhocho | pronome 'straightforwardness' = halakh_v",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 יָבוֹא", "2 שָׁלוֹם", "3 יָנוּחוּ", "4 עַל־", "5 מִשְׁכְּבוֹתָם", "6 הֹלֵךְ", "7 נְכֹחוֹ"]
+morfologia = ["1 bo Vqi3ms", "2 shalom Ncmsa", "3 nuach Vqi3mp", "5 mishkav Ncmpc sufixo", "6 halakh_v Vqrmsa", "7 nakhoach Aamsc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 57.2"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

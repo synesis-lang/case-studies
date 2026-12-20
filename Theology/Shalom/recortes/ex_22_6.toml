@@ -1,0 +1,60 @@
+# Recorte Ex 22.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_6"
+versos = "Ex 22.6"
+passage = "Exo 22:6"
+contexto = "Ex 22.3-9"
+verso_hebraico = "22.5"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.6"
+kjv = "If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution."
+he = "כִּי־תֵצֵא אֵשׁ וּמָצְאָה קֹצִים וְנֶאֱכַל גָּדִישׁ אוֹ הַקָּמָה אוֹ הַשָּׂדֶה שַׁלֵּם יְשַׁלֵּם הַמַּבְעִר אֶת־הַבְּעֵרָה׃"
+translit = "ki tetse esh umatsah qotsim veneekhal gadish o haqamah o hasadeh shalem yeshalem hamavir et haberah"
+contexto_referencia = "Ex 22.3-9"
+contexto_kjv = "(3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft. (4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double. (5) If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution. (6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution. (7) If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double. (8) If the thief be not found, then the master of the house shall be brought unto the judges, to see whether he have put his hand unto his neighbour's goods. (9) For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing, which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour."
+
+[palavras]
+lista = [
+    "2 | tetse | NÓ yatsa | verbo | it will go forth | sujeito: esh",
+    "3 | esh | NÓ esh | subst. | a fire",
+    "4 | umatsah | NÓ matsa | verbo | it will find | sujeito: esh; objeto: qots",
+    "5 | qotsim | NÓ qots | subst. | thorns",
+    "6 | veneekhal | NÓ akhal | verbo | it will be consumed | objeto: gadish, qamah, sadeh",
+    "7 | gadish | NÓ gadish | subst. | a stack of sheaves",
+    "9 | haqamah | NÓ qamah | subst. | grain",
+    "11 | hasadeh | NÓ sadeh | subst. | field",
+    "12 | shalem | NÓ shalam | verbo | certainly (make compensation)",
+    "13 | yeshalem | NÓ shalam | verbo | he will make compensation | sujeito: baar_v",
+    "14 | hamavir | NÓ baar_v | verbo | who] kindled | objeto: beerah",
+    "16 | haberah | NÓ beerah | subst. | fire",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי־", "2 תֵצֵא", "3 אֵשׁ", "4 וּמָצְאָה", "5 קֹצִים", "6 וְנֶאֱכַל", "7 גָּדִישׁ", "8 אוֹ", "9 הַקָּמָה", "10 אוֹ", "11 הַשָּׂדֶה", "12 שַׁלֵּם", "13 יְשַׁלֵּם", "14 הַמַּבְעִר", "15 אֶת־", "16 הַבְּעֵרָה"]
+morfologia = ["2 yatsa Vqi3fs", "3 esh Ncbsa", "4 matsa Vqq3fs", "5 qots Ncmpa", "6 akhal VNp3ms", "7 gadish Ncmsa", "9 qamah Ncfsa", "11 sadeh Ncmsa", "12 shalam Vpa", "13 shalam Vpi3ms", "14 baar_v Vhrmsa", "16 beerah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Ex 22.6"
+palavra = 12
+forma_he = "שַׁלֵּם"
+translit = "shalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpa"
+termo_kjv = "surely"
+glosa = "certainly (make compensation)"
+
+[[ocorrencias]]
+verso = "Ex 22.6"
+palavra = 13
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restitution"
+glosa = "he will make compensation"

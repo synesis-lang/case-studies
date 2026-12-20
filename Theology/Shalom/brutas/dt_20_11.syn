@@ -1,0 +1,42 @@
+SOURCE @dt_20_11
+END SOURCE
+
+ITEM @dt_20_11
+    verso: Dt 20.11
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cidade aceita proposta de submissão ao Israel
+    trecho_kjv: if it make thee answer of peace, and open unto thee
+    evidencia: shalom (shalom) é o objeto do verbo anah_v (taankha), cuja forma é verbal: a cidade dá resposta de shalom. O sujeito é a cidade (ir), referida fora do verso. O resultado é a submissão da cidade ao Israel.
+    chain: ir -> CONCEDE -> shalom -> RESULTA_EM -> mas
+    nota: A forma taankha é verbal (anah_v), não o verbo anah_v 'profetizar'; a KJV traduz 'make thee answer of peace'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהָיָה אִם־שָׁלוֹם תַּעַנְךָ וּפָתְחָה לָךְ וְהָיָה כָּל־הָעָם הַנִּמְצָא־בָהּ יִהְיוּ לְךָ לָמַס וַעֲבָדוּךָ׃
+    passage: Deu 20:11
+    contexto: Dt 20.8-14
+    estado: proposed
+END ITEM
+
+ITEM @dt_20_11
+    verso: Dt 20.11
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cidade aceita proposta de submissão ao Israel
+    trecho_kjv: if it make thee answer of peace, and open unto thee
+    evidencia: O resultado da aceitação de shalom (shalom) é que todo o povo da cidade se torna lamas (mas) e serve o Israel. O verbo hayah (yihyu) liga shalom ao lamas como consequência.
+    chain: shalom -> RESULTA_EM -> mas
+    nota: Relação duplicada do ITEM anterior; incluída para registrar a cadeia shalom -> RESULTA_EM -> mas com evidência do resultado explícito no versículo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהָיָה אִם־שָׁלוֹם תַּעַנְךָ וּפָתְחָה לָךְ וְהָיָה כָּל־הָעָם הַנִּמְצָא־בָהּ יִהְיוּ לְךָ לָמַס וַעֲבָדוּךָ׃
+    passage: Deu 20:11
+    contexto: Dt 20.8-14
+    estado: proposed
+END ITEM

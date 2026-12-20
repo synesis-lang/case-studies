@@ -1,0 +1,42 @@
+SOURCE @pv_3_17
+END SOURCE
+
+ITEM @pv_3_17
+    verso: Pv 3.17
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Os caminhos da sabedoria são descritos como paz
+    trecho_kjv: all her paths are peace
+    evidencia: [implícito] her refere-se a chokhmah (chokhmah), cujo pronome possessivo está em netivoteha (netivah); shalom é o predicado da oração que afirma que todos os caminhos dessa mulher são shalom.
+    chain: shalom -> ASSOCIA_SE_A -> netivah
+    nota: O hebraico não tem verbo 'ser'; shalom é predicado nominal de netivoteha ('suas caminhos'). A KJV traduz 'peace' onde o hebraico diz shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכָל־נְתִיבוֹתֶיהָ שָׁלוֹם
+    passage: Pro 3:17
+    contexto: Pv 3.14-20
+    estado: proposed
+END ITEM
+
+ITEM @pv_3_17
+    verso: Pv 3.17
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Os caminhos da sabedoria são descritos como paz
+    trecho_kjv: all her paths are peace
+    evidencia: [implícito] her refere-se a chokhmah (chokhmah); shalom qualifica netivoteha (netivah), descrevendo a qualidade dos caminhos dessa mulher.
+    chain: noam -> ASSOCIA_SE_A -> shalom
+    nota: Paralelismo sintático: darkhe noam e netivoteha shalom descrevem os caminhos da sabedoria com atributos coordenados.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: דַרְכֵי־נֹעַם וְכָל־נְתִיבוֹתֶיהָ שָׁלוֹם
+    passage: Pro 3:17
+    contexto: Pv 3.14-20
+    estado: proposed
+END ITEM

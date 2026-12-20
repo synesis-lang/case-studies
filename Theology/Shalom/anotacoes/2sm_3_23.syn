@@ -1,0 +1,22 @@
+SOURCE @2sm_3_23
+END SOURCE
+
+ITEM @2sm_3_23
+    verso: 2Sm 3.23
+    passage: 2Sa 3:23
+    palavra: 18
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: contam a Joabe que o rei deixou Abner partir
+    contexto: despedida; acordo
+    trecho_kjv: he is gone in peace
+    trecho_he: וַיֵּלֶךְ בְּשָׁלוֹם
+    evidencia: A preposição b (em) liga shalom (shalom) ao verbo de ir (hlkh_v, vayelekh), cujo sujeito é avner. A frase afirma que Abner partiu em shalom, sem restrição de área.
+    chain: halakh_v -> MEIO_DE -> shalom
+    nota: O sujeito de vayshalechehu (shalach) é melekh (daí david no contexto), que enviou avner embora; shalom qualifica a manner de yélekh (ir), não o envio.
+    estado: proposed
+END ITEM

@@ -1,0 +1,24 @@
+SOURCE @dt_23_6
+END SOURCE
+
+ITEM @dt_23_6
+    verso: Dt 23.6
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Israel proibido de buscar o bem de amonitas e moabitas
+    trecho_kjv: Thou shalt not seek their peace nor their prosperity all thy days for ever.
+    evidencia: [implícito] you (yisrael) é o sujeito do verbo seek (darash), que tem peace (shalom) como objeto direto; a negação lo impõe a proibição.
+    chain: yisrael -> REMOVE -> darash -> INCIDE_SOBRE -> shalom -> DIRIGE_SE_A -> amoni
+    chain: shalom -> DIRIGE_SE_A -> moavi
+    chain: shalom -> ASSOCIA_SE_A -> tov_a
+    nota: O sufixo -m em shelomam é o pronome 'their', referindo-se aos amonitas e moabitas do contexto (Dt 23.3-5).
+    forma_he: שְׁלֹמָם
+    translit: shelomam
+    trecho_he: לֹא־תִדְרֹשׁ שְׁלֹמָם
+    passage: Deu 23:6
+    contexto: Dt 23.3-9
+    estado: proposed
+END ITEM

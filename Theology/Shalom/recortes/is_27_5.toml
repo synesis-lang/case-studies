@@ -1,0 +1,57 @@
+# Recorte Is 27.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_27_5"
+versos = "Is 27.5"
+passage = "Isa 27:5"
+contexto = "Is 27.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 27.5"
+kjv = "Or let him take hold of my strength, that he may make peace with me; and he shall make peace with me."
+he = "אוֹ יַחֲזֵק בְּמָעוּזִּי יַעֲשֶׂה שָׁלוֹם לִי שָׁלוֹם יַעֲשֶׂה־לִּי׃"
+translit = "o yachazeq bemauzi yaaseh shalom li shalom yaaseh li"
+contexto_referencia = "Is 27.2-8"
+contexto_kjv = "(2) In that day sing ye unto her, A vineyard of red wine. (3) I the LORD do keep it; I will water it every moment: lest any hurt it, I will keep it night and day. (4) Fury is not in me: who would set the briers and thorns against me in battle? I would go through them, I would burn them together. (5) Or let him take hold of my strength, that he may make peace with me; and he shall make peace with me. (6) He shall cause them that come of Jacob to take root: Israel shall blossom and bud, and fill the face of the world with fruit. (7) Hath he smitten him, as he smote those that smote him? or is he slain according to the slaughter of them that are slain by him? (8) In measure, when it shooteth forth, thou wilt debate with it: he stayeth his rough wind in the day of the east wind."
+
+[palavras]
+lista = [
+    "2 | yachazeq | NÓ chazaq | verbo | let anyone take hold | sujeito: yaaqov",
+    "3 | bemauzi | NÓ maoz | subst. | protection",
+    "3 | bemauzi | pronome 'my' = yhwh",
+    "4 | yaaseh | NÓ asah | verbo | let anyone make | sujeito: yaaqov; objeto: shalom",
+    "5 | shalom | NÓ shalom | subst. | peace",
+    "6 | li | pronome 'me' = yhwh",
+    "7 | shalom | NÓ shalom | subst. | peace",
+    "8 | yaaseh | NÓ asah | verbo | let anyone make | sujeito: yaaqov; objeto: shalom",
+    "9 | li | pronome 'me' = yhwh",
+]
+referentes_fora_do_verso = ["yaaqov", "yhwh"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 אוֹ", "2 יַחֲזֵק", "3 בְּמָעוּזִּי", "4 יַעֲשֶׂה", "5 שָׁלוֹם", "6 לִי", "7 שָׁלוֹם", "8 יַעֲשֶׂה־", "9 לִּי"]
+morfologia = ["2 chazaq Vhi3ms", "3 maoz Ncmsc sufixo", "4 asah Vqi3ms", "5 shalom Ncmsa", "7 shalom Ncmsa", "8 asah Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Is 27.5"
+palavra = 5
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Is 27.5"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

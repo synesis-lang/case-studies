@@ -1,0 +1,64 @@
+# Recorte Js 22.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_22_27"
+versos = "Js 22.27"
+passage = "Jos 22:27"
+contexto = "Js 22.24-30"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 22.27"
+kjv = "But that it may be a witness between us, and you, and our generations after us, that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings; that your children may not say to our children in time to come, Ye have no part in the LORD."
+he = "כִּי עֵד הוּא בֵּינֵינוּ וּבֵינֵיכֶם וּבֵין דֹּרוֹתֵינוּ אַחֲרֵינוּ לַעֲבֹד אֶת־עֲבֹדַת יְהוָה לְפָנָיו בְּעֹלוֹתֵינוּ וּבִזְבָחֵינוּ וּבִשְׁלָמֵינוּ וְלֹא־יֹאמְרוּ בְנֵיכֶם מָחָר לְבָנֵינוּ אֵין־לָכֶם חֵלֶק בַּיהוָה׃"
+translit = "ki ed hu benenu uvenekhem uven dorotenu acharenu laavod et avodat YHWH lefanayv beolotenu uvizvachenu uvishlamenu velo yomru venekhem machar levanenu en lakhem cheleq bayhvah"
+contexto_referencia = "Js 22.24-30"
+contexto_kjv = "(24) And if we have not rather done it for fear of this thing, saying, In time to come your children might speak unto our children, saying, What have ye to do with the LORD God of Israel? (25) For the LORD hath made Jordan a border between us and you, ye children of Reuben and children of Gad; ye have no part in the LORD: so shall your children make our children cease from fearing the LORD. (26) Therefore we said, Let us now prepare to build us an altar, not for burnt offering, nor for sacrifice: (27) But that it may be a witness between us, and you, and our generations after us, that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings; that your children may not say to our children in time to come, Ye have no part in the LORD. (28) Therefore said we, that it shall be, when they should so say to us or to our generations in time to come, that we may say again, Behold the pattern of the altar of the LORD, which our fathers made, not for burnt offerings, nor for sacrifices; but it is a witness between us and you. (29) God forbid that we should rebel against the LORD, and turn this day from following the LORD, to build an altar for burnt offerings, for meat offerings, or for sacrifices, beside the altar of the LORD our God that is before his tabernacle. (30) And when Phinehas the priest, and the princes of the congregation and heads of the thousands of Israel which were with him, heard the words that the children of Reuben and the children of Gad and the children of Manasseh spake, it pleased them."
+
+[palavras]
+lista = [
+    "2 | ed | NÓ ed_n | subst. | [is] a witness",
+    "3 | hu | pronome 'it' = mizbeach",
+    "4 | benenu | pronome 'us' = ben_n, chatsi",
+    "5 | uvenekhem | pronome 'you' = rosh, yisrael",
+    "7 | dorotenu | NÓ dor | subst. | generations",
+    "7 | dorotenu | pronome 'our' = ben_n, chatsi",
+    "8 | acharenu | pronome 'us' = ben_n, chatsi",
+    "9 | laavod | NÓ avad_h5647 | verbo | serve | sujeito: ben_n, chatsi; objeto: avodah",
+    "11 | avodat | NÓ avodah | subst. | the service",
+    "12 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "13 | lefanayv | NÓ paneh | subst. | presence",
+    "13 | lefanayv | pronome 'him' = yhwh",
+    "14 | beolotenu | NÓ olah | subst. | our burnt",
+    "14 | beolotenu | pronome 'offerings' = ben_n, chatsi",
+    "15 | uvizvachenu | NÓ zevach | subst. | sacrifices",
+    "15 | uvizvachenu | pronome 'our' = ben_n, chatsi",
+    "16 | uvishlamenu | NÓ shelem | subst. | our peace",
+    "16 | uvishlamenu | pronome 'offerings' = ben_n, chatsi",
+    "18 | yomru | NÓ amar | verbo | they will say | sujeito: ben_n",
+    "19 | venekhem | NÓ ben_n | subst. | descendants",
+    "19 | venekhem | pronome 'your' = rosh, yisrael",
+    "20 | machar | NÓ machar | subst. | tomorrow",
+    "21 | levanenu | NÓ ben_n | subst. | descendants",
+    "21 | levanenu | pronome 'our' = ben_n, chatsi",
+    "23 | lakhem | pronome 'you' = ben_n",
+    "24 | cheleq | NÓ cheleq | subst. | a portion",
+    "25 | bayhvah | NÓ yhwh | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["chatsi", "mizbeach", "rosh", "yisrael"]
+nomes_no_contexto = ["gad", "menasheh", "pinchas", "reuven", "yarden"]
+
+[analise]
+formas = ["1 כִּי", "2 עֵד", "3 הוּא", "4 בֵּינֵינוּ", "5 וּבֵינֵיכֶם", "6 וּבֵין", "7 דֹּרוֹתֵינוּ", "8 אַחֲרֵינוּ", "9 לַעֲבֹד", "10 אֶת־", "11 עֲבֹדַת", "12 יְהוָה", "13 לְפָנָיו", "14 בְּעֹלוֹתֵינוּ", "15 וּבִזְבָחֵינוּ", "16 וּבִשְׁלָמֵינוּ", "17 וְלֹא־", "18 יֹאמְרוּ", "19 בְנֵיכֶם", "20 מָחָר", "21 לְבָנֵינוּ", "22 אֵין־", "23 לָכֶם", "24 חֵלֶק", "25 בַּיהוָה"]
+morfologia = ["2 ed_n Ncmsa", "7 dor Ncmpc sufixo", "9 avad_h5647 Vqc", "11 avodah Ncfsc", "12 yhwh Np", "13 paneh Ncbpc sufixo", "14 olah Ncfpc sufixo", "15 zevach Ncmpc sufixo", "16 shelem Ncmpc sufixo", "18 amar Vqi3mp", "19 ben_n Ncmpc sufixo", "20 machar Ncmsa", "21 ben_n Ncmpc sufixo", "24 cheleq Ncmsa", "25 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Js 22.27"
+palavra = 16
+forma_he = "וּבִשְׁלָמֵינוּ"
+translit = "uvishlamenu"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "our peace"

@@ -1,0 +1,60 @@
+SOURCE @2sm_15_27
+END SOURCE
+
+ITEM @2sm_15_27
+    verso: 2Sm 15.27
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: O rei ordena que Zadok retorne à cidade
+    trecho_kjv: return into the city in peace
+    evidencia: O imperativo shuvah (שׁוּבָה) é dirigido a tsadoq (צָדוֹק), e beshalom (בְּשָׁלוֹם) é a preposição + substantivo que qualifica o modo desse retorno.
+    chain: tsadoq -> EXERCE -> shuv -> MEIO_DE -> shalom
+    nota: O imperativo shuvah (שׁוּבָה) é forma de ordem, mas o contexto é um envio voluntário com confiança do rei; a KJV traduz como instrução ('return').
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: שֻׁבָה הָעִיר בְּשָׁלוֹם
+    passage: 2Sa 15:27
+    contexto: 2Sm 15.24-30
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_27
+    verso: 2Sm 15.27
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: O rei ordena que Zadok retorne à cidade
+    trecho_kjv: return into the city in peace
+    evidencia: O imperativo shuvah (שׁוּבָה) é dirigido a tsadoq (צָדוֹק), e beshalom (בְּשָׁלוֹם) qualifica o modo desse retorno ordenado pelo melekh (הַמֶּלֶךְ).
+    chain: melekh -> ANUNCIA -> shalom
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: שֻׁבָה הָעִיר בְּשָׁלוֹם
+    passage: 2Sa 15:27
+    contexto: 2Sm 15.24-30
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_27
+    verso: 2Sm 15.27
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: O rei ordena que Zadok retorne à cidade
+    trecho_kjv: return into the city in peace
+    evidencia: O imperativo shuvah (שׁוּבָה) é dirigido a tsadoq (צָדוֹק), e beshalom (בְּשָׁלוֹם) qualifica o modo do retorno à cidade (ir).
+    chain: shalom -> MEIO_DE -> ir
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: שֻׁבָה הָעִיר בְּשָׁלוֹם
+    passage: 2Sa 15:27
+    contexto: 2Sm 15.24-30
+    estado: proposed
+END ITEM

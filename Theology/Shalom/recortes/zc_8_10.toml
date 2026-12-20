@@ -1,0 +1,55 @@
+# Recorte Zc 8.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_8_10"
+versos = "Zc 8.10"
+passage = "Zec 8:10"
+contexto = "Zc 8.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 8.10"
+kjv = "For before these days there was no hire for man, nor any hire for beast; neither was there any peace to him that went out or came in because of the affliction: for I set all men every one against his neighbour."
+he = "כִּי לִפְנֵי הַיָּמִים הָהֵם שְׂכַר הָאָדָם לֹא נִהְיָה וּשְׂכַר הַבְּהֵמָה אֵינֶנָּה וְלַיּוֹצֵא וְלַבָּא אֵין־שָׁלוֹם מִן־הַצָּר וַאֲשַׁלַּח אֶת־כָּל־הָאָדָם אִישׁ בְּרֵעֵהוּ׃"
+translit = "ki lifne hayamim hahem sekhar haadam lo nihyah uskhar habhemah enenah velayotse velaba en shalom min hatsar vaashalach et kal haadam ish bereehu"
+contexto_referencia = "Zc 8.7-13"
+contexto_kjv = "(7) Thus saith the LORD of hosts; Behold, I will save my people from the east country, and from the west country; (8) And I will bring them, and they shall dwell in the midst of Jerusalem: and they shall be my people, and I will be their God, in truth and in righteousness. (9) Thus saith the LORD of hosts; Let your hands be strong, ye that hear in these days these words by the mouth of the prophets, which were in the day that the foundation of the house of the LORD of hosts was laid, that the temple might be built. (10) For before these days there was no hire for man, nor any hire for beast; neither was there any peace to him that went out or came in because of the affliction: for I set all men every one against his neighbour. (11) But now I will not be unto the residue of this people as in the former days, saith the LORD of hosts. (12) For the seed shall be prosperous; the vine shall give her fruit, and the ground shall give her increase, and the heavens shall give their dew; and I will cause the remnant of this people to possess all these things. (13) And it shall come to pass, that as ye were a curse among the heathen, O house of Judah, and house of Israel; so will I save you, and ye shall be a blessing: fear not, but let your hands be strong."
+
+[palavras]
+lista = [
+    "2 | lifne | NÓ paneh | subst. | ",
+    "3 | hayamim | NÓ yom | subst. | days",
+    "5 | sekhar | NÓ sakhar | subst. | the wage[s]",
+    "6 | haadam | NÓ adam | subst. | person",
+    "8 | nihyah | NÓ hayah | verbo | it happened | sujeito: sakhar",
+    "9 | uskhar | NÓ sakhar | subst. | the wage[s]",
+    "10 | habhemah | NÓ behemah | subst. | the animal[s]",
+    "11 | enenah | pronome 'not' = sakhar",
+    "12 | velayotse | NÓ yatsa | verbo | who] went out",
+    "13 | velaba | NÓ bo | verbo | who] came",
+    "15 | shalom | NÓ shalom | subst. | peace",
+    "17 | hatsar | NÓ tsar | subst. | foe",
+    "18 | vaashalach | NÓ shalach | verbo | I sent | sujeito: yhwh; objeto: adam",
+    "20 | kal | NÓ kol | subst. | every",
+    "21 | haadam | NÓ adam | subst. | person",
+    "22 | ish | NÓ ish | subst. | each",
+    "23 | bereehu | NÓ rea | subst. | neighbor",
+    "23 | bereehu | pronome 'his' = ish",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 כִּי", "2 לִפְנֵי", "3 הַיָּמִים", "4 הָהֵם", "5 שְׂכַר", "6 הָאָדָם", "7 לֹא", "8 נִהְיָה", "9 וּשְׂכַר", "10 הַבְּהֵמָה", "11 אֵינֶנָּה", "12 וְלַיּוֹצֵא", "13 וְלַבָּא", "14 אֵין־", "15 שָׁלוֹם", "16 מִן־", "17 הַצָּר", "18 וַאֲשַׁלַּח", "19 אֶת־", "20 כָּל־", "21 הָאָדָם", "22 אִישׁ", "23 בְּרֵעֵהוּ"]
+morfologia = ["2 paneh Ncbpc", "3 yom Ncmpa", "5 sakhar Ncmsc", "6 adam Ncmsa", "8 hayah VNp3ms", "9 sakhar Ncmsc", "10 behemah Ncfsa", "12 yatsa Vqrmsa", "13 bo Vqrmsa", "15 shalom Ncmsa", "17 tsar Ncmsa", "18 shalach Vpi1cs", "20 kol Ncmsc", "21 adam Ncmsa", "22 ish Ncmsa", "23 rea Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Zc 8.10"
+palavra = 15
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

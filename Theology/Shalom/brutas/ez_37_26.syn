@@ -1,0 +1,23 @@
+SOURCE @ez_37_26
+END SOURCE
+
+ITEM @ez_37_26
+    verso: Ez 37.26
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete fazer aliança com os israelitas restaurados
+    trecho_kjv: I will make a covenant of peace with them
+    evidencia: [implícito] I é o sujeito do verbo make (karat), cujo objeto é covenant (berit); shalom (shalom) qualifica berit como genitivo, indicando a qualidade da aliança.
+    chain: adonay -> CONCEDE -> berit -> DIRIGE_SE_A -> ben_n
+    chain: shalom -> QUALIFICA -> berit
+    nota: O genitivo hebraico shalom qualifica berit; a KJV traduz como 'covenant of peace'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם
+    passage: Ezk 37:26
+    contexto: Ez 37.23-38.1
+    estado: proposed
+END ITEM

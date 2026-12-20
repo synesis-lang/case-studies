@@ -1,0 +1,60 @@
+# Recorte Lv 4.35 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_4_35"
+versos = "Lv 4.35"
+passage = "Lev 4:35"
+contexto = "Lv 4.32-5.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 4.35"
+kjv = "And he shall take away all the fat thereof, as the fat of the lamb is taken away from the sacrifice of the peace offerings; and the priest shall burn them upon the altar, according to the offerings made by fire unto the LORD: and the priest shall make an atonement for his sin that he hath committed, and it shall be forgiven him."
+he = "וְאֶת־כָּל־חֶלְבָּה יָסִיר כַּאֲשֶׁר יוּסַר חֵלֶב־הַכֶּשֶׂב מִזֶּבַח הַשְּׁלָמִים וְהִקְטִיר הַכֹּהֵן אֹתָם הַמִּזְבֵּחָה עַל אִשֵּׁי יְהוָה וְכִפֶּר עָלָיו הַכֹּהֵן עַל־חַטָּאתוֹ אֲשֶׁר־חָטָא וְנִסְלַח לוֹ׃"
+translit = "veet kal chelbah yasir kaasher yusar chelev hakesev mizevach hashelamim vehiqtir hakohen otam hamizbechah al ishe YHWH vekhiper alayv hakohen al chatato asher chata venislach lo"
+contexto_referencia = "Lv 4.32-5.3"
+contexto_kjv = "(32) And if he bring a lamb for a sin offering, he shall bring it a female without blemish. (33) And he shall lay his hand upon the head of the sin offering, and slay it for a sin offering in the place where they kill the burnt offering. (34) And the priest shall take of the blood of the sin offering with his finger, and put it upon the horns of the altar of burnt offering, and shall pour out all the blood thereof at the bottom of the altar: (35) And he shall take away all the fat thereof, as the fat of the lamb is taken away from the sacrifice of the peace offerings; and the priest shall burn them upon the altar, according to the offerings made by fire unto the LORD: and the priest shall make an atonement for his sin that he hath committed, and it shall be forgiven him. (1) And if a soul sin, and hear the voice of swearing, and is a witness, whether he hath seen or known of it; if he do not utter it, then he shall bear his iniquity. (2) Or if a soul touch any unclean thing, whether it be a carcase of an unclean beast, or a carcase of unclean cattle, or the carcase of unclean creeping things, and if it be hidden from him; he also shall be unclean, and guilty. (3) Or if he touch the uncleanness of man, whatsoever uncleanness it be that a man shall be defiled withal, and it be hid from him; when he knoweth of it, then he shall be guilty."
+
+[palavras]
+lista = [
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | chelbah | NÓ chelev | subst. | fat",
+    "3 | chelbah | pronome 'its' = chatat",
+    "4 | yasir | NÓ sur | verbo | he will remove | sujeito: kohen",
+    "6 | yusar | NÓ sur | verbo | it is removed | objeto: chelev",
+    "7 | chelev | NÓ chelev | subst. | the fat",
+    "8 | hakesev | NÓ kesev | subst. | the young ram",
+    "9 | mizevach | NÓ zevach | subst. | the sacrifice",
+    "10 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "11 | vehiqtir | NÓ qatar | verbo | he will make smoke",
+    "12 | hakohen | NÓ kohen | subst. | priest",
+    "13 | otam | pronome 'them' = chelev",
+    "14 | hamizbechah | NÓ mizbeach | subst. | the",
+    "16 | ishe | NÓ isheh | subst. | the fire offerings",
+    "17 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "18 | vekhiper | NÓ kiper | verbo | he will make atonement | sujeito: kohen",
+    "19 | alayv | pronome 'him' = nefesh",
+    "20 | hakohen | NÓ kohen | subst. | priest",
+    "22 | chatato | NÓ chatat | subst. | sin",
+    "22 | chatato | pronome 'his' = nefesh",
+    "24 | chata | NÓ chata | verbo | he has sinned | sujeito: nefesh; objeto: chatat",
+    "25 | venislach | NÓ salach | verbo | it will be forgiven",
+    "26 | lo | pronome 'him' = nefesh",
+]
+referentes_fora_do_verso = ["nefesh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְאֶת־", "2 כָּל־", "3 חֶלְבָּה", "4 יָסִיר", "5 כַּאֲשֶׁר", "6 יוּסַר", "7 חֵלֶב־", "8 הַכֶּשֶׂב", "9 מִזֶּבַח", "10 הַשְּׁלָמִים", "11 וְהִקְטִיר", "12 הַכֹּהֵן", "13 אֹתָם", "14 הַמִּזְבֵּחָה", "15 עַל", "16 אִשֵּׁי", "17 יְהוָה", "18 וְכִפֶּר", "19 עָלָיו", "20 הַכֹּהֵן", "21 עַל־", "22 חַטָּאתוֹ", "23 אֲשֶׁר־", "24 חָטָא", "25 וְנִסְלַח", "26 לוֹ"]
+morfologia = ["2 kol Ncmsc", "3 chelev Ncmsc sufixo", "4 sur Vhi3ms", "6 sur VHi3ms", "7 chelev Ncmsc", "8 kesev Ncmsa", "9 zevach Ncmsc", "10 shelem Ncmpa", "11 qatar Vhq3ms", "12 kohen Ncmsa", "14 mizbeach Ncmsa sufixo", "16 isheh Ncmpc", "17 yhwh Np", "18 kiper Vpq3ms", "20 kohen Ncmsa", "22 chatat Ncfsc sufixo", "24 chata Vqp3ms", "25 salach VNq3ms"]
+
+[[ocorrencias]]
+verso = "Lv 4.35"
+palavra = 10
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

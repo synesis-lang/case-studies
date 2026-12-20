@@ -1,0 +1,62 @@
+SOURCE @1sm_20_21
+END SOURCE
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    palavra: 20
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonathan garante a David que não há perigo
+    trecho_kjv: for there is peace to thee, and no hurt
+    evidencia: [implícito] ki (for) introduz a garantia de segurança: shalom é o predicado da oração que afirma que há segurança para david (lekha), e a negação ve-eyn davar (and no anything) delimita a área como ausência de perigo.
+    chain: david -> DIRIGE_SE_A -> shalom
+    nota: A KJV traduz shalom como 'safety'; a negação de davar delimita o sentido a ausência de mal.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כִּי־שָׁלוֹם לְךָ וְאֵין דָּבָר
+    passage: 1Sa 20:21
+    contexto: 1Sm 20.18-24
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    palavra: 20
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonathan garante a David que não há perigo
+    trecho_kjv: for there is peace to thee, and no hurt
+    evidencia: A negação ve-eyn davar (and no anything) funciona como antítese explícita: shalom é afirmado e davar (coisa, algo) é negado, delimitando a área como ausência de mal.
+    chain: shalom -> OPOE_SE_A -> davar
+    nota: A KJV traduz shalom como 'safety'; a negação de davar delimita o sentido a ausência de mal.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לְךָ וְאֵין דָּבָר
+    passage: 1Sa 20:21
+    contexto: 1Sm 20.18-24
+    estado: proposed
+END ITEM
+
+ITEM @1sm_20_21
+    verso: 1Sm 20.21
+    palavra: 20
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonathan garante a David que não há perigo
+    trecho_kjv: for there is peace to thee, and no hurt; as the LORD liveth
+    evidencia: A expressão chay yhwh (as the LORD liveth) é a fórmula juramentativa que qualifica a garantia: shalom é afirmado sob o juramento pelo vivo yhwh.
+    chain: chay -> QUALIFICA -> shalom
+    nota: A KJV traduz shalom como 'safety'; a negação de davar delimita o sentido a ausência de mal.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לְךָ וְאֵין דָּבָר חַי־יְהוָה
+    passage: 1Sa 20:21
+    contexto: 1Sm 20.18-24
+    estado: proposed
+END ITEM

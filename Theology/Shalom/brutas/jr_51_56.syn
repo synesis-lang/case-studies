@@ -1,0 +1,44 @@
+SOURCE @jr_51_56
+END SOURCE
+
+ITEM @jr_51_56
+    verso: Jr 51.56
+    palavra: 15
+    lema: shalam
+    termo_kjv: surely
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH declara que pagará integralmente o que Babilônia merece
+    trecho_kjv: for the LORD God of recompences shall surely requite
+    evidencia: shalem (שַׁלֵּם) é o participio intensivo que qualifica o verbo yeshalem (יְשַׁלֵּם), indicando a completitude do ato de retribuir; a frase inteira é a razão (ki) da destruição anunciada sobre Babilônia.
+    chain: shalam -> QUALIFICA -> shalam
+    nota: Os dois verbos shalem (palavra 15) e yeshalem (palavra 16) formam uma expressão intensiva: o participio shalem qualifica o verbo finito yeshalem, indicando a certeza e a completitude da retribuição.
+    forma_he: שַׁלֵּם
+    translit: shalem
+    trecho_he: שַׁלֵּם יְשַׁלֵּם
+    passage: Jer 51:56
+    contexto: Jr 51.53-59
+    estado: proposed
+END ITEM
+
+ITEM @jr_51_56
+    verso: Jr 51.56
+    palavra: 16
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH declara que pagará integralmente o que Babilônia merece
+    trecho_kjv: for the LORD God of recompences shall surely requite
+    evidencia: yeshalem (יְשַׁלֵּם) é o verbo finito, 3ª pessoa singular; o sujeito é el (אֵל) identificado como YHWH (יהוה) na mesma frase; a preposição gemulot (גְּמֻלוֹת) descreve o que YHWH é — Deus de recompensas — e qualifica o sujeito.
+    chain: yhwh -> EXERCE -> shalam
+    chain: el -> QUALIFICA -> yhwh
+    chain: gemulah -> ASSOCIA_SE_A -> el
+    nota: O sujeito do verbo é el (אֵל), que é identificado como YHWH pelo appositor 'YHWH el gemulot'; gemulot (גְּמֻלוֹת) está em estado construto associado a el.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אֵל גְּמֻלוֹת יְהוָה שַׁלֵּם יְשַׁלֵּם
+    passage: Jer 51:56
+    contexto: Jr 51.53-59
+    estado: proposed
+END ITEM

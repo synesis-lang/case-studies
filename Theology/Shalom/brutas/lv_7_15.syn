@@ -1,0 +1,44 @@
+SOURCE @lv_7_15
+END SOURCE
+
+ITEM @lv_7_15
+    verso: Lv 7.15
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: carne da oferta de gratidão deve ser comida no mesmo dia
+    trecho_kjv: the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered
+    evidencia: shelem (shelem) está em estado construto com zevach (sacrifício) e coordenado com todah (gratidão), indicando o tipo da oferta; o verbo akhal (será comida) tem basar (carne) como objeto, delimitando a área: a carne da oferta é consumida no dia.
+    chain: shelem -> ASSOCIA_SE_A -> todah
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: akhal -> INCIDE_SOBRE -> shelem
+    nota: O sufixo shelamayv inclui o pronome 'his' (= ish), o ofertante.
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    trecho_he: וּבְשַׂר זֶבַח תּוֹדַת שְׁלָמָיו בְּיוֹם קָרְבָּנוֹ יֵאָכֵל
+    passage: Lev 7:15
+    contexto: Lv 7.12-18
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_15
+    verso: Lv 7.15
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ofertante não deve deixar carne até a manhã
+    trecho_kjv: he shall not leave any of it until the morning
+    evidencia: [implícito] o sujeito de yaniach (ele deixará) é ish, o ofertante indicado pelo sufixo em shelamayv; mimenu (dela) refere-se a basar (carne), que é o objeto deixado; boqer (manhã) delimita o tempo da restrição.
+    chain: nuach -> REMOVE -> shelem
+    nota: A negação lo-yaniach (não deixará) é gramaticalmente afirmada como instrução; a polaridade afirmada reflete a declaração do fato prescrito.
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    trecho_he: לֹא־יַנִּיחַ מִמֶּנּוּ עַד־בֹּקֶר
+    passage: Lev 7:15
+    contexto: Lv 7.12-18
+    estado: proposed
+END ITEM

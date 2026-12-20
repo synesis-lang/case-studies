@@ -1,0 +1,42 @@
+SOURCE @ec_5_5
+END SOURCE
+
+ITEM @ec_5_5
+    verso: Ec 5.5
+    passage: Ecc 5:5
+    palavra: 7
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: negada
+    alcance: delimitado
+    situacao: melhor não votar que votar e não cumprir
+    contexto: voto
+    trecho_kjv: Better is it that thou shouldest not vow, than that thou shouldest vow and not pay.
+    trecho_he: מִשֶׁתִּדּוֹר וְלֹא תְשַׁלֵּם
+    evidencia: "velo teshalem" coordena "pay" com "tidor" ("lo tidor ... velo teshalem"); o voto não bloqueia o pagamento, apenas os dois verbos são negados em série.
+    chain: shalam -> ASSOCIA_SE_A -> nadar
+    estado: revised
+    revisao: Revisão automática: antes, shalam IMPEDIDO_POR nadar
+END ITEM
+
+ITEM @ec_5_5
+    verso: Ec 5.5
+    passage: Ecc 5:5
+    palavra: 7
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: negada
+    alcance: delimitado
+    situacao: melhor não votar que votar e não cumprir
+    contexto: voto
+    trecho_kjv: Better is it that thou shouldest not vow, than that thou shouldest vow and not pay.
+    trecho_he: תְשַׁלֵּם
+    evidencia: [implícito] "you will pay", sujeito ben_n
+    chain: ben_n -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

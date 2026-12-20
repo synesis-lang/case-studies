@@ -1,0 +1,73 @@
+# Fontes do estudo, com a soma que garante que todos trabalham sobre o mesmo texto.
+# `python ferramentas/fontes.py` baixa para .cache/ e confere.
+
+[macula]
+arquivo = "macula-hebrew.tsv"
+url = "https://media.githubusercontent.com/media/Clear-Bible/macula-hebrew/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/tsv/macula-hebrew.tsv"
+sha256 = "965cb0599beed2fe31283b615bcc369178141c0e718a66d97518d94309cfc124"
+licenca = "MACULA Hebrew Linguistic Datasets, https://github.com/Clear-Bible/macula-hebrew/, CC BY 4.0"
+
+[versos]
+arquivo = "VerseMap.xml"
+url = "https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/VerseMap.xml"
+sha256 = "6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163"
+licenca = "Open Scriptures Hebrew Bible, CC BY 4.0"
+
+[kjv]
+arquivo = "eng-kjv2006_usfm.zip"
+url = "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip"
+sha256 = "78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92"
+licenca = "King James Version (eBible.org, eng-kjv2006), domínio público"
+
+# As palavras do estudo: toda palavra hebraica ou aramaica da raiz שׁלם no texto massorético, pelo número de
+# Strong do Macula. Ficam de fora os nomes próprios (Salomão, Salum, Selemias, Salém...).
+[[familia]]
+lema = "shalom"
+strong = "H7965"
+he = "שָׁלוֹם"
+classe = "substantivo"
+[[familia]]
+lema = "shalam"
+strong = "H7999"
+he = "שָׁלַם"
+classe = "verbo"
+[[familia]]
+lema = "shalem"
+strong = "H8003"
+he = "שָׁלֵם"
+classe = "adjetivo"
+[[familia]]
+lema = "shelem"
+strong = "H8002"
+he = "שֶׁלֶם"
+classe = "substantivo, termo de sacrifício"
+[[familia]]
+lema = "shillum"
+strong = "H7966"
+he = "שִׁלּוּם"
+classe = "substantivo"
+[[familia]]
+lema = "shillem"
+strong = "H8005"
+he = "שִׁלֵּם"
+classe = "substantivo"
+[[familia]]
+lema = "shillumah"
+strong = "H8011"
+he = "שִׁלֻּמָה"
+classe = "substantivo"
+[[familia]]
+lema = "shalmonim"
+strong = "H8021"
+he = "שַׁלְמֹנִים"
+classe = "substantivo"
+[[familia]]
+lema = "shelam"
+strong = "H8001"
+he = "שְׁלָם"
+classe = "substantivo aramaico"
+[[familia]]
+lema = "shelem_ar"
+strong = "H8000"
+he = "שְׁלֵם"
+classe = "verbo aramaico"

@@ -1,0 +1,42 @@
+# Recorte Sl 91.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_91_8"
+versos = "Sl 91.8"
+passage = "Psa 91:8"
+contexto = "Sl 91.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 91.8"
+kjv = "Only with thine eyes shalt thou behold and see the reward of the wicked."
+he = "רַק בְּעֵינֶיךָ תַבִּיט וְשִׁלֻּמַת רְשָׁעִים תִּרְאֶה׃"
+translit = "raq beenekha tabit veshilumat reshaim tireh"
+contexto_referencia = "Sl 91.5-11"
+contexto_kjv = "(5) Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day; (6) Nor for the pestilence that walketh in darkness; nor for the destruction that wasteth at noonday. (7) A thousand shall fall at thy side, and ten thousand at thy right hand; but it shall not come nigh thee. (8) Only with thine eyes shalt thou behold and see the reward of the wicked. (9) Because thou hast made the LORD, which is my refuge, even the most High, thy habitation; (10) There shall no evil befall thee, neither shall any plague come nigh thy dwelling. (11) For he shall give his angels charge over thee, to keep thee in all thy ways."
+
+[palavras]
+lista = [
+    "2 | beenekha | NÓ ayin | subst. | your own",
+    "3 | tabit | NÓ navat | verbo | you will look",
+    "4 | veshilumat | NÓ shillumah | subst. | retribution",
+    "5 | reshaim | NÓ rasha_a | adj. | of wicked [people]",
+    "6 | tireh | NÓ raah_v | verbo | you will see | objeto: shillumah",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 רַק", "2 בְּעֵינֶיךָ", "3 תַבִּיט", "4 וְשִׁלֻּמַת", "5 רְשָׁעִים", "6 תִּרְאֶה"]
+morfologia = ["2 ayin Ncbdc sufixo", "3 navat Vhi2ms", "4 shillumah Ncfsc", "5 rasha_a Aampa", "6 raah_v Vqi2ms"]
+
+[[ocorrencias]]
+verso = "Sl 91.8"
+palavra = 4
+forma_he = "וְשִׁלֻּמַת"
+translit = "veshilumat"
+lema = "shillumah"
+strong = "H8011"
+morfologia = "Ncfsc"
+termo_kjv = "reward"
+glosa = "retribution"

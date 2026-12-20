@@ -1,0 +1,142 @@
+SOURCE @dt_7_10
+END SOURCE
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 1
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: repayeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: And repayeth them that hate him to their face, to destroy them
+    trecho_he: וּמְשַׁלֵּם
+    evidencia: [implícito] yhwh é o sujeito do participio que repays (umshalem); lesonayv é o objeto da ação, introduzido pela preposição lamed; panayv é a expressão de lugar ('face'); lehaavido é o infinitivo que expressa o propósito, com lamed de finalidade.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O participio hebraico (Vprmsa) é traduzido pela KJV como presente 'repayeth', mantendo a forma participial.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 1
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: repayeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: And repayeth them that hate him to their face, to destroy them
+    trecho_he: וּמְשַׁלֵּם לְשֹׂנְאָיו
+    evidencia: yhwh é o sujeito do participio que repays (umshalem); lesonayv é o objeto da ação, introduzido pela preposição lamed; panayv é a expressão de lugar ('face'); lehaavido é o infinitivo que expressa o propósito, com lamed de finalidade.
+    chain: shalam -> DIRIGE_SE_A -> sane
+    nota: O participio hebraico (Vprmsa) é traduzido pela KJV como presente 'repayeth', mantendo a forma participial.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 1
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: repayeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: And repayeth them that hate him to their face, to destroy them
+    trecho_he: וּמְשַׁלֵּם לְשֹׂנְאָיו אֶל־פָּנָיו
+    evidencia: yhwh é o sujeito do participio que repays (umshalem); lesonayv é o objeto da ação, introduzido pela preposição lamed; panayv é a expressão de lugar ('face'); lehaavido é o infinitivo que expressa o propósito, com lamed de finalidade.
+    chain: shalam -> MEIO_DE -> paneh
+    nota: O participio hebraico (Vprmsa) é traduzido pela KJV como presente 'repayeth', mantendo a forma participial.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 1
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: repayeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: And repayeth them that hate him to their face, to destroy them
+    trecho_he: וּמְשַׁלֵּם לְשֹׂנְאָיו אֶל־פָּנָיו לְהַאֲבִידוֹ
+    evidencia: yhwh é o sujeito do participio que repays (umshalem); lesonayv é o objeto da ação, introduzido pela preposição lamed; panayv é a expressão de lugar ('face'); lehaavido é o infinitivo que expressa o propósito, com lamed de finalidade.
+    chain: shalam -> RESULTA_EM -> avad_v
+    nota: O participio hebraico (Vprmsa) é traduzido pela KJV como presente 'repayeth', mantendo a forma participial.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 11
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: he will not be slack to him that hateth him, he will repay him to his face
+    trecho_he: יְשַׁלֶּם
+    evidencia: [implícito] yhwh é o sujeito do verbo que repays (yeshalem); lesono é o objeto da ação; panayv é a expressão de lugar ('face'); lo é o pronome que se refere a sane, objeto direto do pagamento.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O verbo hebraico yeshalem (Vpi3ms) é traduzido pela KJV como futuro 'will repay'.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 11
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: he will not be slack to him that hateth him, he will repay him to his face
+    trecho_he: לְשֹׂנְאוֹ אֶל־פָּנָיו יְשַׁלֶּם
+    evidencia: yhwh é o sujeito do verbo que repays (yeshalem); lesono é o objeto da ação; panayv é a expressão de lugar ('face'); lo é o pronome que se refere a sane, objeto direto do pagamento.
+    chain: shalam -> DIRIGE_SE_A -> sane
+    nota: O verbo hebraico yeshalem (Vpi3ms) é traduzido pela KJV como futuro 'will repay'.
+    estado: proposed
+END ITEM
+
+ITEM @dt_7_10
+    verso: Dt 7.10
+    passage: Deu 7:10
+    palavra: 11
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga a quem o odeia
+    contexto: retribuicao
+    trecho_kjv: he will not be slack to him that hateth him, he will repay him to his face
+    trecho_he: פָּנָיו יְשַׁלֶּם
+    evidencia: yhwh é o sujeito do verbo que repays (yeshalem); lesono é o objeto da ação; panayv é a expressão de lugar ('face'); lo é o pronome que se refere a sane, objeto direto do pagamento.
+    chain: shalam -> MEIO_DE -> paneh
+    nota: O verbo hebraico yeshalem (Vpi3ms) é traduzido pela KJV como futuro 'will repay'.
+    estado: proposed
+END ITEM

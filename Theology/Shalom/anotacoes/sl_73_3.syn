@@ -1,0 +1,42 @@
+SOURCE @sl_73_3
+END SOURCE
+
+ITEM @sl_73_3
+    verso: Sl 73.3
+    passage: Psa 73:3
+    palavra: 4
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista inveja a vida boa dos maus
+    contexto: fartura
+    trecho_kjv: when I saw the prosperity of the wicked
+    trecho_he: שְׁלוֹם רְשָׁעִים אֶרְאֶה
+    evidencia: shelom (shalom) é o objeto direto do verbo ereh (raah_v), 'vi'; reshaim (rasha_a) qualifica shelom como genitivo, 'dos ímpios'. O sujeito oculto é asaf, indicado pela primeira pessoa do verbo.
+    chain: raah_v -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz shelom como 'prosperity', não como 'well-being' ou 'paz'; o hebraico é o substantivo abstrato shalom em estado construto.
+    estado: proposed
+END ITEM
+
+ITEM @sl_73_3
+    verso: Sl 73.3
+    passage: Psa 73:3
+    palavra: 4
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista inveja a vida boa dos maus
+    contexto: fartura
+    trecho_kjv: For I was envious at the foolish, when I saw the prosperity of the wicked.
+    trecho_he: שְׁלוֹם רְשָׁעִים
+    evidencia: "shelom reshaim" é "a prosperidade dos ímpios": rasha_a é o possuidor, não qualificador de shalom.
+    chain: rasha_a -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, rasha_a QUALIFICA shalom
+END ITEM

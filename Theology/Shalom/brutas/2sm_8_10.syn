@@ -1,0 +1,23 @@
+SOURCE @2sm_8_10
+END SOURCE
+
+ITEM @2sm_8_10
+    verso: 2Sm 8.10
+    palavra: 11
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Toi envia Joram a David para saudá-lo e abençoá-lo
+    trecho_kjv: Then Toi sent Joram his son unto king David, to salute him, and to bless him
+    evidencia: Toi (toi) é o sujeito do envio (shalach) de Joram (yoram) a David (david) com a finalidade de shalom (leshalom) e bênção (barakh); a preposição l- marca a finalidade do envio, e o shalom é o conteúdo da saudação.
+    chain: toi -> DESEJA -> shalom -> DIRIGE_SE_A -> david
+    chain: toi -> CONCEDE -> yoram -> DIRIGE_SE_A -> david
+    nota: A KJV traduz 'to salute him' sem correspondente direto com shalom; o hebraico usa a preposição l- com o substantivo shalom para indicar a finalidade do envio.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיִּשְׁלַח תֹּעִי אֶת־יוֹרָם־בְּנוֹ אֶל־הַמֶּלֶךְ־דָּוִד לִשְׁאָל־לוֹ לְשָׁלוֹם וּלְבָרֲכוֹ
+    passage: 2Sa 8:10
+    contexto: 2Sm 8.7-13
+    estado: proposed
+END ITEM

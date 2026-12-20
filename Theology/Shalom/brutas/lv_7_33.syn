@@ -1,0 +1,62 @@
+SOURCE @lv_7_33
+END SOURCE
+
+ITEM @lv_7_33
+    verso: Lv 7.33
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descritiva da porção do ombro direito ao ofertante
+    trecho_kjv: He among the sons of Aaron, that offereth the blood of the peace offerings, and the fat, shall have the right shoulder for his part.
+    evidencia: he (qarav, [implícito] no hebraico como sujeito do participio hamaqriv) é quem apresenta (qarav) o sangue (dam) dos shelem (sacrificícios pacíficos); dam é genitivo especificativo de shelem, indicando o que se oferece.
+    chain: dam -> ASSOCIA_SE_A -> shelem
+    nota: O hebraico usa particípio (hamaqriv) como sujeito da frase; a KJV traduz como oração relativa 'that offereth'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַמַּקְרִיב אֶת־דַּם הַשְּׁלָמִים
+    passage: Lev 7:33
+    contexto: Lv 7.30-36
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_33
+    verso: Lv 7.33
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descritiva da porção do ombro direito ao ofertante
+    trecho_kjv: He among the sons of Aaron, that offereth the blood of the peace offerings, and the fat, shall have the right shoulder for his part.
+    evidencia: he (qarav, [implícito] no hebraico como sujeito do participio hamaqriv) é quem apresenta (qarav) shelem (sacrificícios pacíficos) junto com o sangue (dam) e a gordura (chelev); chelev é coordenado a dam por waw, e ambos são o que se oferece do shelem.
+    chain: chelev -> ASSOCIA_SE_A -> shelem
+    nota: O hebraico usa particípio (hamaqriv) como sujeito da frase; a KJV traduz como oração relativa 'that offereth'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַמַּקְרִיב אֶת־דַּם הַשְּׁלָמִים וְאֶת־הַחֵלֶב
+    passage: Lev 7:33
+    contexto: Lv 7.30-36
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_33
+    verso: Lv 7.33
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: descritiva da porção do ombro direito ao ofertante
+    trecho_kjv: He among the sons of Aaron, that offereth the blood of the peace offerings, and the fat, shall have the right shoulder for his part.
+    evidencia: he (qarav, [implícito] no hebraico como sujeito do participio hamaqriv) é quem apresenta (qarav) shelem (sacrificícios pacíficos); a preposição mibne liga o ofertante aos filhos de Arão (ben, aharon), indicando quem pode oferecer.
+    chain: shelem -> DIRIGE_SE_A -> aharon
+    nota: O hebraico usa particípio (hamaqriv) como sujeito da frase; a KJV traduz como oração relativa 'that offereth'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַמַּקְרִיב אֶת־דַּם הַשְּׁלָמִים וְאֶת־הַחֵלֶב מִבְּנֵי אַהֲרֹן
+    passage: Lev 7:33
+    contexto: Lv 7.30-36
+    estado: proposed
+END ITEM

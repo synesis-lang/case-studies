@@ -1,0 +1,41 @@
+SOURCE @is_57_21
+END SOURCE
+
+ITEM @is_57_21
+    verso: Is 57.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus declara que não há bem-estar para os ímpios
+    trecho_kjv: There is no peace, saith my God, to the wicked.
+    evidencia: [implícito] there is no é a fórmula existencial negativa que nega shalom (shalom); rasha_a (rasha_a) é o destinatário designado pela preposição le- ('to the wicked'); elohim (elohay) é o sujeito que declara ('saith my God'). A área é delimitada pelo termo rasha_a, que restringe a quem se aplica a negação.
+    chain: elohim -> ANUNCIA -> shalom
+    nota: A negação existencial 'there is no' (en) declara ausência; a polaridade é negada.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֵין שָׁלוֹם אָמַר אֱלֹהַי לָרְשָׁעִים
+    passage: Isa 57:21
+    contexto: Is 57.18-58.3
+    estado: proposed
+END ITEM
+
+ITEM @is_57_21
+    verso: Is 57.21
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus declara que não há bem-estar para os ímpios
+    trecho_kjv: There is no peace, saith my God, to the wicked.
+    evidencia: A preposição le- ('to the wicked') liga shalom (shalom) a rasha_a (rasha_a) como destinatário da declaração; a negação existencial en ('there is no') indica que esse bem-estar não existe para eles.
+    chain: shalom -> DIRIGE_SE_A -> rasha_a
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם אָמַר אֱלֹהַי לָרְשָׁעִים
+    passage: Isa 57:21
+    contexto: Is 57.18-58.3
+    estado: proposed
+END ITEM

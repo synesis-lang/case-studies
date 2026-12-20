@@ -1,0 +1,49 @@
+# Recorte Lv 7.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_15"
+versos = "Lv 7.15"
+passage = "Lev 7:15"
+contexto = "Lv 7.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.15"
+kjv = "And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning."
+he = "וּבְשַׂר זֶבַח תּוֹדַת שְׁלָמָיו בְּיוֹם קָרְבָּנוֹ יֵאָכֵל לֹא־יַנִּיחַ מִמֶּנּוּ עַד־בֹּקֶר׃"
+translit = "uvsar zevach todat shelamayv beom qarbano yeakhel lo yaniach mimenu ad boqer"
+contexto_referencia = "Lv 7.12-18"
+contexto_kjv = "(12) If he offer it for a thanksgiving, then he shall offer with the sacrifice of thanksgiving unleavened cakes mingled with oil, and unleavened wafers anointed with oil, and cakes mingled with oil, of fine flour, fried. (13) Besides the cakes, he shall offer for his offering leavened bread with the sacrifice of thanksgiving of his peace offerings. (14) And of it he shall offer one out of the whole oblation for an heave offering unto the LORD, and it shall be the priest's that sprinkleth the blood of the peace offerings. (15) And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning. (16) But if the sacrifice of his offering be a vow, or a voluntary offering, it shall be eaten the same day that he offereth his sacrifice: and on the morrow also the remainder of it shall be eaten: (17) But the remainder of the flesh of the sacrifice on the third day shall be burnt with fire. (18) And if any of the flesh of the sacrifice of his peace offerings be eaten at all on the third day, it shall not be accepted, neither shall it be imputed unto him that offereth it: it shall be an abomination, and the soul that eateth of it shall bear his iniquity."
+
+[palavras]
+lista = [
+    "1 | uvsar | NÓ basar | subst. | the meat",
+    "2 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "3 | todat | NÓ todah | subst. | of the thanksgiving",
+    "4 | shelamayv | NÓ shelem | subst. | his peace offering(s)",
+    "4 | shelamayv | pronome 'his' = ish",
+    "5 | beom | NÓ yom | subst. | the day",
+    "6 | qarbano | NÓ qorban | subst. | his present",
+    "6 | qarbano | pronome 'his' = ish",
+    "7 | yeakhel | NÓ akhal | verbo | it will be eaten | objeto: basar",
+    "9 | yaniach | NÓ nuach | verbo | he will leave | sujeito: ish",
+    "10 | mimenu | pronome 'of it' = basar",
+    "12 | boqer | NÓ boqer | subst. | morning",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וּבְשַׂר", "2 זֶבַח", "3 תּוֹדַת", "4 שְׁלָמָיו", "5 בְּיוֹם", "6 קָרְבָּנוֹ", "7 יֵאָכֵל", "8 לֹא־", "9 יַנִּיחַ", "10 מִמֶּנּוּ", "11 עַד־", "12 בֹּקֶר"]
+morfologia = ["1 basar Ncmsc", "2 zevach Ncmsc", "3 todah Ncfsc", "4 shelem Ncmpc sufixo", "5 yom Ncmsc", "6 qorban Ncmsc sufixo", "7 akhal VNi3ms", "9 nuach Vhi3ms", "12 boqer Ncmsa"]
+
+[[ocorrencias]]
+verso = "Lv 7.15"
+palavra = 4
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "his peace offering(s)"

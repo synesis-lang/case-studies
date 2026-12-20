@@ -1,0 +1,22 @@
+SOURCE @lv_7_14
+END SOURCE
+
+ITEM @lv_7_14
+    verso: Lv 7.14
+    passage: Lev 7:14
+    palavra: 12
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: um pão de cada oferta cabe ao sacerdote
+    contexto: oferta
+    trecho_kjv: it shall be the priest's that sprinkleth the blood of the peace offerings
+    trecho_he: דַּם הַשְּׁלָמִים
+    evidencia: "dam hashelamim" é genitivo ("o sangue das ofertas de paz"), não coordenação.
+    chain: shelem -> QUALIFICA -> dam
+    estado: revised
+    revisao: Revisão automática: antes, shelem ASSOCIA_SE_A dam
+END ITEM

@@ -1,0 +1,44 @@
+# Recorte Sl 122.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_122_8"
+versos = "Sl 122.8"
+passage = "Psa 122:8"
+contexto = "Sl 122.5-123.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 122.8"
+kjv = "For my brethren and companions' sakes, I will now say, Peace be within thee."
+he = "לְמַעַן אַחַי וְרֵעָי אֲדַבְּרָה־נָּא שָׁלוֹם בָּךְ׃"
+translit = "lemaan achay vereay adabrah na shalom bakh"
+contexto_referencia = "Sl 122.5-123.2"
+contexto_kjv = "(5) For there are set thrones of judgment, the thrones of the house of David. (6) Pray for the peace of Jerusalem: they shall prosper that love thee. (7) Peace be within thy walls, and prosperity within thy palaces. (8) For my brethren and companions' sakes, I will now say, Peace be within thee. (9) Because of the house of the LORD our God I will seek thy good. (1) Unto thee lift I up mine eyes, O thou that dwellest in the heavens. (2) Behold, as the eyes of servants look unto the hand of their masters, and as the eyes of a maiden unto the hand of her mistress; so our eyes wait upon the LORD our God, until that he have mercy upon us."
+
+[palavras]
+lista = [
+    "2 | achay | NÓ ach | subst. | brothers",
+    "2 | achay | pronome 'my' = david",
+    "3 | vereay | NÓ rea | subst. | friends",
+    "3 | vereay | pronome 'my' = david",
+    "4 | adabrah | NÓ davar_v | verbo | I will speak | sujeito: david",
+    "6 | shalom | NÓ shalom | subst. | peace",
+    "7 | bakh | pronome 'you' = yerushalaim",
+]
+referentes_fora_do_verso = ["david", "yerushalaim"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 לְמַעַן", "2 אַחַי", "3 וְרֵעָי", "4 אֲדַבְּרָה־", "5 נָּא", "6 שָׁלוֹם", "7 בָּךְ"]
+morfologia = ["2 ach Ncmpc sufixo", "3 rea Ncmpc sufixo", "4 davar_v Vph1cs", "6 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 122.8"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

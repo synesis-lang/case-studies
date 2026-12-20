@@ -1,0 +1,45 @@
+# Recorte 1Sm 13.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_13_9"
+versos = "1Sm 13.9"
+passage = "1Sa 13:9"
+contexto = "1Sm 13.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 13.9"
+kjv = "And Saul said, Bring hither a burnt offering to me, and peace offerings. And he offered the burnt offering."
+he = "וַיֹּאמֶר שָׁאוּל הַגִּשׁוּ אֵלַי הָעֹלָה וְהַשְּׁלָמִים וַיַּעַל הָעֹלָה׃"
+translit = "vayomer shaul hagishu elay haolah vehashelamim vayaal haolah"
+contexto_referencia = "1Sm 13.6-12"
+contexto_kjv = "(6) When the men of Israel saw that they were in a strait, (for the people were distressed,) then the people did hide themselves in caves, and in thickets, and in rocks, and in high places, and in pits. (7) And some of the Hebrews went over Jordan to the land of Gad and Gilead. As for Saul, he was yet in Gilgal, and all the people followed him trembling. (8) And he tarried seven days, according to the set time that Samuel had appointed: but Samuel came not to Gilgal; and the people were scattered from him. (9) And Saul said, Bring hither a burnt offering to me, and peace offerings. And he offered the burnt offering. (10) And it came to pass, that as soon as he had made an end of offering the burnt offering, behold, Samuel came; and Saul went out to meet him, that he might salute him. (11) And Samuel said, What hast thou done? And Saul said, Because I saw that the people were scattered from me, and that thou camest not within the days appointed, and that the Philistines gathered themselves together at Michmash; (12) Therefore said I, The Philistines will come down now upon me to Gilgal, and I have not made supplication unto the LORD: I forced myself therefore, and offered a burnt offering."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: shaul",
+    "2 | shaul | NÓ shaul | subst. | Saul",
+    "3 | hagishu | NÓ nagash | verbo | bring near | sujeito: am",
+    "4 | elay | pronome 'me' = shaul",
+    "5 | haolah | NÓ olah | subst. | offering",
+    "6 | vehashelamim | NÓ shelem | subst. | offerings",
+    "7 | vayaal | NÓ alah_v | verbo | he offered up | sujeito: shaul",
+    "8 | haolah | NÓ olah | subst. | offering",
+]
+referentes_fora_do_verso = ["am"]
+nomes_no_contexto = ["gad", "gilad", "gilgal", "mikhmas", "shemuel", "yarden", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 שָׁאוּל", "3 הַגִּשׁוּ", "4 אֵלַי", "5 הָעֹלָה", "6 וְהַשְּׁלָמִים", "7 וַיַּעַל", "8 הָעֹלָה"]
+morfologia = ["1 amar Vqw3ms", "2 shaul Np", "3 nagash Vhv2mp", "5 olah Ncfsa", "6 shelem Ncmpa", "7 alah_v Vhw3ms", "8 olah Ncfsa"]
+
+[[ocorrencias]]
+verso = "1Sm 13.9"
+palavra = 6
+forma_he = "וְהַשְּׁלָמִים"
+translit = "vehashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "offerings"

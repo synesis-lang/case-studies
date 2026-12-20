@@ -1,0 +1,22 @@
+SOURCE @zc_9_10
+END SOURCE
+
+ITEM @zc_9_10
+    verso: Zc 9.10
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O rei fala de paz às nações
+    trecho_kjv: he shall speak peace unto the heathen
+    evidencia: [implícito] he é o sujeito do verbo speak (davar_v, vediber), vindo de melekh no contexto (Zc 9.9); shalom (shalom) é o objeto do verbo speak; as nations (goy, lagoyim) são o destinatário da fala, introduzidas pela preposição le.
+    chain: melekh -> ANUNCIA -> shalom -> DIRIGE_SE_A -> goy
+    nota: O hebraico vediber (e davar_v) tem shalom como objeto direto: 'ele falará paz às nações'. A KJV traduz 'shall speak peace', mantendo shalom como objeto.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְדִבֶּר שָׁלוֹם לַגּוֹיִם
+    passage: Zec 9:10
+    contexto: Zc 9.7-13
+    estado: proposed
+END ITEM

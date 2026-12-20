@@ -1,0 +1,42 @@
+SOURCE @js_11_19
+END SOURCE
+
+ITEM @js_11_19
+    verso: Js 11.19
+    passage: Jos 11:19
+    palavra: 5
+    forma_he: הִשְׁלִימָה
+    translit: hishlimah
+    lema: shalam
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: só Gibeão fez acordo com Israel
+    contexto: acordo
+    trecho_kjv: There was not a city that made peace with the children of Israel
+    trecho_he: עִיר אֲשֶׁר הִשְׁלִימָה
+    evidencia: a cidade (ir) é o sujeito do verbo hishlimah (shalam), negado por lo (não); el (a/para) liga o verbo a bene yisrael (filhos de Israel), o destinatário do acordo.
+    chain: ir -> EXERCE -> shalam
+    nota: A negação (lo) indica que nenhuma cidade fez acordo com Israel, exceto os hiveus de Gibeon.
+    estado: proposed
+END ITEM
+
+ITEM @js_11_19
+    verso: Js 11.19
+    passage: Jos 11:19
+    palavra: 5
+    forma_he: הִשְׁלִימָה
+    translit: hishlimah
+    lema: shalam
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: só Gibeão fez acordo com Israel
+    contexto: acordo
+    trecho_kjv: There was not a city that made peace with the children of Israel
+    trecho_he: הִשְׁלִימָה אֶל־בְּנֵי יִשְׂרָאֵל
+    evidencia: a cidade (ir) é o sujeito do verbo hishlimah (shalam), negado por lo (não); el (a/para) liga o verbo a bene yisrael (filhos de Israel), o destinatário do acordo.
+    chain: shalam -> DIRIGE_SE_A -> yisrael
+    nota: A negação (lo) indica que nenhuma cidade fez acordo com Israel, exceto os hiveus de Gibeon.
+    estado: proposed
+END ITEM

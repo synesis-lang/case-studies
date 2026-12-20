@@ -1,0 +1,50 @@
+# Recorte Is 44.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_44_28"
+versos = "Is 44.28"
+passage = "Isa 44:28"
+contexto = "Is 44.25-45.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 44.28"
+kjv = "That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid."
+he = "הָאֹמֵר לְכוֹרֶשׁ רֹעִי וְכָל־חֶפְצִי יַשְׁלִם וְלֵאמֹר לִירוּשָׁלִַם תִּבָּנֶה וְהֵיכָל תִּוָּסֵד׃"
+translit = "haomer lekhoresh roi vekhal cheftsi yashlim velemor lirushalaim tibaneh vehekhal tivased"
+contexto_referencia = "Is 44.25-45.3"
+contexto_kjv = "(25) That frustrateth the tokens of the liars, and maketh diviners mad; that turneth wise men backward, and maketh their knowledge foolish; (26) That confirmeth the word of his servant, and performeth the counsel of his messengers; that saith to Jerusalem, Thou shalt be inhabited; and to the cities of Judah, Ye shall be built, and I will raise up the decayed places thereof: (27) That saith to the deep, Be dry, and I will dry up thy rivers: (28) That saith of Cyrus, He is my shepherd, and shall perform all my pleasure: even saying to Jerusalem, Thou shalt be built; and to the temple, Thy foundation shall be laid. (1) Thus saith the LORD to his anointed, to Cyrus, whose right hand I have holden, to subdue nations before him; and I will loose the loins of kings, to open before him the two leaved gates; and the gates shall not be shut; (2) I will go before thee, and make the crooked places straight: I will break in pieces the gates of brass, and cut in sunder the bars of iron: (3) And I will give thee the treasures of darkness, and hidden riches of secret places, that thou mayest know that I, the LORD, which call thee by thy name, am the God of Israel."
+
+[palavras]
+lista = [
+    "1 | haomer | NÓ amar | verbo | says | sujeito: yhwh; objeto: raah_h7473, shalam",
+    "2 | lekhoresh | NÓ koresh | subst. | Cyrus",
+    "3 | roi | NÓ raah_h7473 | verbo | shepherd | sujeito: koresh",
+    "3 | roi | pronome 'my' = yhwh",
+    "4 | vekhal | NÓ kol | subst. | all",
+    "5 | cheftsi | NÓ chefets | subst. | desire",
+    "5 | cheftsi | pronome 'my' = yhwh",
+    "6 | yashlim | NÓ shalam | verbo | he will perform | sujeito: koresh",
+    "7 | velemor | NÓ amar | verbo | say | sujeito: yhwh; objeto: banah",
+    "8 | lirushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "9 | tibaneh | NÓ banah | verbo | let it be rebuilt | sujeito: yerushalaim; objeto: yerushalaim",
+    "10 | vehekhal | NÓ hekhal | subst. | temple",
+    "11 | tivased | NÓ yasad | verbo | let it be refounded | sujeito: hekhal; objeto: hekhal",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["yehudah", "yisrael"]
+
+[analise]
+formas = ["1 הָאֹמֵר", "2 לְכוֹרֶשׁ", "3 רֹעִי", "4 וְכָל־", "5 חֶפְצִי", "6 יַשְׁלִם", "7 וְלֵאמֹר", "8 לִירוּשָׁלִַם", "9 תִּבָּנֶה", "10 וְהֵיכָל", "11 תִּוָּסֵד"]
+morfologia = ["1 amar Vqrmsa", "2 koresh Np", "3 raah_h7473 Vqrmsc sufixo", "4 kol Ncmsc", "5 chefets Ncmsc sufixo", "6 shalam Vhi3ms", "7 amar Vqc", "8 yerushalaim Np", "9 banah VNi3fs", "10 hekhal Ncmsa", "11 yasad VNi3fs"]
+
+[[ocorrencias]]
+verso = "Is 44.28"
+palavra = 6
+forma_he = "יַשְׁלִם"
+translit = "yashlim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi3ms"
+termo_kjv = "perform"
+glosa = "he will perform"

@@ -1,0 +1,53 @@
+# Recorte Jr 32.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_32_18"
+versos = "Jr 32.18"
+passage = "Jer 32:18"
+contexto = "Jr 32.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 32.18"
+kjv = "Thou shewest lovingkindness unto thousands, and recompensest the iniquity of the fathers into the bosom of their children after them: the Great, the Mighty God, the LORD of hosts, is his name,"
+he = "עֹשֶׂה חֶסֶד לַאֲלָפִים וּמְשַׁלֵּם עֲוֺן אָבוֹת אֶל־חֵיק בְּנֵיהֶם אַחֲרֵיהֶם הָאֵל הַגָּדוֹל הַגִּבּוֹר יְהוָה צְבָאוֹת שְׁמוֹ׃"
+translit = "oseh chesed laalafim umshalem avon avot el cheq benehem acharehem hael hagadol hagibor YHWH tsevaot shemo"
+contexto_referencia = "Jr 32.15-21"
+contexto_kjv = "(15) For thus saith the LORD of hosts, the God of Israel; Houses and fields and vineyards shall be possessed again in this land. (16) Now when I had delivered the evidence of the purchase unto Baruch the son of Neriah, I prayed unto the LORD, saying, (17) Ah Lord GOD! behold, thou hast made the heaven and the earth by thy great power and stretched out arm, and there is nothing too hard for thee: (18) Thou shewest lovingkindness unto thousands, and recompensest the iniquity of the fathers into the bosom of their children after them: the Great, the Mighty God, the LORD of hosts, is his name, (19) Great in counsel, and mighty in work: for thine eyes are open upon all the ways of the sons of men: to give every one according to his ways, and according to the fruit of his doings: (20) Which hast set signs and wonders in the land of Egypt, even unto this day, and in Israel, and among other men; and hast made thee a name, as at this day; (21) And hast brought forth thy people Israel out of the land of Egypt with signs, and with wonders, and with a strong hand, and with a stretched out arm, and with great terror;"
+
+[palavras]
+lista = [
+    "1 | oseh | NÓ asah | verbo | [you are] doing | sujeito: adonay; objeto: chesed",
+    "2 | chesed | NÓ chesed | subst. | covenant loyalty",
+    "4 | umshalem | NÓ shalam | verbo | [you are] paying back | sujeito: adonay; objeto: avon",
+    "5 | avon | NÓ avon | subst. | [the] iniquity",
+    "6 | avot | NÓ av | subst. | of fathers",
+    "8 | cheq | NÓ cheq | subst. | the bosom",
+    "9 | benehem | NÓ ben_n | subst. | their children",
+    "9 | benehem | pronome 'their' = av",
+    "10 | acharehem | pronome 'them' = av",
+    "11 | hael | NÓ el | subst. | God",
+    "12 | hagadol | NÓ gadol | adj. | great",
+    "13 | hagibor | NÓ gibor | adj. | mighty",
+    "14 | YHWH | NÓ yhwh | subst. | [is] Yahweh",
+    "15 | tsevaot | NÓ tsava | subst. | of hosts",
+    "16 | shemo | NÓ shem | subst. | name",
+    "16 | shemo | pronome 'his' = adonay",
+]
+referentes_fora_do_verso = ["adonay"]
+nomes_no_contexto = ["barukh", "mitsrayim", "neriyah", "yehovih", "yisrael"]
+
+[analise]
+formas = ["1 עֹשֶׂה", "2 חֶסֶד", "3 לַאֲלָפִים", "4 וּמְשַׁלֵּם", "5 עֲוֺן", "6 אָבוֹת", "7 אֶל־", "8 חֵיק", "9 בְּנֵיהֶם", "10 אַחֲרֵיהֶם", "11 הָאֵל", "12 הַגָּדוֹל", "13 הַגִּבּוֹר", "14 יְהוָה", "15 צְבָאוֹת", "16 שְׁמוֹ"]
+morfologia = ["1 asah Vqrmsa", "2 chesed Ncmsa", "4 shalam Vprmsa", "5 avon Ncbsc", "6 av Ncmpa", "8 cheq Ncmsc", "9 ben_n Ncmpc sufixo", "11 el Ncmsa", "12 gadol Aamsa", "13 gibor Aamsa", "14 yhwh Np", "15 tsava Ncbpa", "16 shem Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jr 32.18"
+palavra = 4
+forma_he = "וּמְשַׁלֵּם"
+translit = "umshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmsa"
+termo_kjv = "recompensest"
+glosa = "[you are] paying back"

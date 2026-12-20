@@ -1,0 +1,42 @@
+SOURCE @jo_25_2
+END SOURCE
+
+ITEM @jo_25_2
+    verso: Jó 25.2
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Bildad afirma que Deus faz paz em seus lugares altos
+    trecho_kjv: he maketh peace in his high places
+    evidencia: [implícito] osujeito do verbo oseh (asah) é eloha, indicado pelo sufixo imo (him) na primeira oração; shalom (shalom) é o objeto direto de oseh (asah), que afirma a ação de fazer.
+    chain: eloha -> EXERCE -> asah -> INCIDE_SOBRE -> shalom
+    nota: O sujeito de oseh não está escrito no versículo; é eloha, inferido pelo sufixo imo na oração anterior.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: עֹשֶׂה שָׁלוֹם
+    passage: Job 25:2
+    contexto: Jó 24.24-25.5
+    estado: proposed
+END ITEM
+
+ITEM @jo_25_2
+    verso: Jó 25.2
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Bildad afirma que Deus faz paz em seus lugares altos
+    trecho_kjv: he maketh peace in his high places
+    evidencia: bimromayv (marom) é a preposição com sufixo que indica o lugar onde oseh (asah) faz shalom (shalom); delimita a esfera da ação.
+    chain: shalom -> RESIDE_EM -> marom
+    nota: O sufixo em bimromayv refere-se a eloha (his heights).
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם בִּמְרוֹמָיו
+    passage: Job 25:2
+    contexto: Jó 24.24-25.5
+    estado: proposed
+END ITEM

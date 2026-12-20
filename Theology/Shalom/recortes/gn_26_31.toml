@@ -1,0 +1,49 @@
+# Recorte Gn 26.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_26_31"
+versos = "Gn 26.31"
+passage = "Gen 26:31"
+contexto = "Gn 26.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 26.31"
+kjv = "And they rose up betimes in the morning, and sware one to another: and Isaac sent them away, and they departed from him in peace."
+he = "וַיַּשְׁכִּימוּ בַבֹּקֶר וַיִּשָּׁבְעוּ אִישׁ לְאָחִיו וַיְשַׁלְּחֵם יִצְחָק וַיֵּלְכוּ מֵאִתּוֹ בְּשָׁלוֹם׃"
+translit = "vayashkimu vaboqer vayishavu ish leachiv vayshalechem yitschaq vayelkhu meito beshalom"
+contexto_referencia = "Gn 26.28-34"
+contexto_kjv = "(28) And they said, We saw certainly that the LORD was with thee: and we said, Let there be now an oath betwixt us, even betwixt us and thee, and let us make a covenant with thee; (29) That thou wilt do us no hurt, as we have not touched thee, and as we have done unto thee nothing but good, and have sent thee away in peace: thou art now the blessed of the LORD. (30) And he made them a feast, and they did eat and drink. (31) And they rose up betimes in the morning, and sware one to another: and Isaac sent them away, and they departed from him in peace. (32) And it came to pass the same day, that Isaac's servants came, and told him concerning the well which they had digged, and said unto him, We have found water. (33) And he called it Shebah: therefore the name of the city is Beer-sheba unto this day. (34) And Esau was forty years old when he took to wife Judith the daughter of Beeri the Hittite, and Bashemath the daughter of Elon the Hittite:"
+
+[palavras]
+lista = [
+    "1 | vayashkimu | NÓ shakham | verbo | they rose early | sujeito: avimelekh, achuzat, pikhol, yitschaq",
+    "2 | vaboqer | NÓ boqer | subst. | morning",
+    "3 | vayishavu | NÓ shava | verbo | they swore an oath | sujeito: yitschaq, avimelekh, achuzat, pikhol",
+    "4 | ish | NÓ ish | subst. | each",
+    "5 | leachiv | NÓ ach | subst. | brother",
+    "5 | leachiv | pronome 'his' = ish",
+    "6 | vayshalechem | NÓ shalach | verbo | he | sujeito: yitschaq",
+    "6 | vayshalechem | pronome 'sent them off' = avimelekh, achuzat, pikhol",
+    "7 | yitschaq | NÓ yitschaq | subst. | Isaac",
+    "8 | vayelkhu | NÓ halakh_v | verbo | they went | sujeito: avimelekh, achuzat, pikhol",
+    "9 | meito | pronome 'him' = yitschaq",
+    "10 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["achuzat", "avimelekh", "pikhol"]
+nomes_no_contexto = ["basmat", "beer_n", "beeri", "elon", "esav", "yehudit", "yhwh"]
+
+[analise]
+formas = ["1 וַיַּשְׁכִּימוּ", "2 בַבֹּקֶר", "3 וַיִּשָּׁבְעוּ", "4 אִישׁ", "5 לְאָחִיו", "6 וַיְשַׁלְּחֵם", "7 יִצְחָק", "8 וַיֵּלְכוּ", "9 מֵאִתּוֹ", "10 בְּשָׁלוֹם"]
+morfologia = ["1 shakham Vhw3mp", "2 boqer Ncmsa", "3 shava VNw3mp", "4 ish Ncmsa", "5 ach Ncmsc sufixo", "6 shalach Vpw3ms sufixo", "7 yitschaq Np", "8 halakh_v Vqw3mp", "10 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Gn 26.31"
+palavra = 10
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

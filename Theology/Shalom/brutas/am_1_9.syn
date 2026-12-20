@@ -1,0 +1,23 @@
+SOURCE @am_1_9
+END SOURCE
+
+ITEM @am_1_9
+    verso: Am 1.9
+    palavra: 15
+    lema: shalem
+    termo_kjv: whole
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Tiro entrega cativos inteiros a Edom
+    trecho_kjv: they delivered up the whole captivity to Edom
+    evidencia: shelemah (shalem) é o adjetivo que qualifica galut (exile), indicando a totalidade da entrega; o verbo hasgiram (sagar) tem galut como objeto e edom como destinatário da entrega.
+    chain: shalem -> QUALIFICA -> galut
+    chain: tsor -> CONCEDE -> galut -> DIRIGE_SE_A -> edom
+    nota: O adjetivo shelemah funciona como qualificador do objeto galut, traduzido na KJV como 'whole' antes de 'captivity'.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: הַסְגִּירָם גָּלוּת שְׁלֵמָה לֶאֱדוֹם
+    passage: Amo 1:9
+    contexto: Am 1.6-12
+    estado: proposed
+END ITEM

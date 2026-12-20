@@ -1,0 +1,52 @@
+# Recorte 1Rs 8.61 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_8_61"
+versos = "1Rs 8.61"
+passage = "1Ki 8:61"
+contexto = "1Rs 8.58-64"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 8.61"
+kjv = "Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments, as at this day."
+he = "וְהָיָה לְבַבְכֶם שָׁלֵם עִם יְהוָה אֱלֹהֵינוּ לָלֶכֶת בְּחֻקָּיו וְלִשְׁמֹר מִצְוֺתָיו כַּיּוֹם הַזֶּה׃"
+translit = "vehayah levavkhem shalem im YHWH elohenu lalekhet bechuqayv velishmor mitsvotayv kayom hazeh"
+contexto_referencia = "1Rs 8.58-64"
+contexto_kjv = "(58) That he may incline our hearts unto him, to walk in all his ways, and to keep his commandments, and his statutes, and his judgments, which he commanded our fathers. (59) And let these my words, wherewith I have made supplication before the LORD, be nigh unto the LORD our God day and night, that he maintain the cause of his servant, and the cause of his people Israel at all times, as the matter shall require: (60) That all the people of the earth may know that the LORD is God, and that there is none else. (61) Let your heart therefore be perfect with the LORD our God, to walk in his statutes, and to keep his commandments, as at this day. (62) And the king, and all Israel with him, offered sacrifice before the LORD. (63) And Solomon offered a sacrifice of peace offerings, which he offered unto the LORD, two and twenty thousand oxen, and an hundred and twenty thousand sheep. So the king and all the children of Israel dedicated the house of the LORD. (64) The same day did the king hallow the middle of the court that was before the house of the LORD: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings."
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | it will be | sujeito: levav",
+    "2 | levavkhem | NÓ levav | subst. | heart",
+    "2 | levavkhem | pronome 'your' = am",
+    "3 | shalem | NÓ shalem | adj. | complete",
+    "5 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | elohenu | NÓ elohim | subst. | God",
+    "6 | elohenu | pronome 'our' = am, eved",
+    "7 | lalekhet | NÓ halakh_v | verbo | walk | sujeito: am",
+    "8 | bechuqayv | NÓ choq | subst. | statutes",
+    "8 | bechuqayv | pronome 'his' = yhwh",
+    "9 | velishmor | NÓ shamar | verbo | keep | sujeito: am; objeto: mitsvah",
+    "10 | mitsvotayv | NÓ mitsvah | subst. | commandments",
+    "10 | mitsvotayv | pronome 'his' = yhwh",
+    "11 | kayom | NÓ yom | subst. | day",
+    "12 | hazeh | pronome 'this' = yom",
+]
+referentes_fora_do_verso = ["am", "eved"]
+nomes_no_contexto = ["shelomoh", "yisrael"]
+
+[analise]
+formas = ["1 וְהָיָה", "2 לְבַבְכֶם", "3 שָׁלֵם", "4 עִם", "5 יְהוָה", "6 אֱלֹהֵינוּ", "7 לָלֶכֶת", "8 בְּחֻקָּיו", "9 וְלִשְׁמֹר", "10 מִצְוֺתָיו", "11 כַּיּוֹם", "12 הַזֶּה"]
+morfologia = ["1 hayah Vqq3ms", "2 levav Ncmsc sufixo", "3 shalem Aamsa", "5 yhwh Np", "6 elohim Ncmpc sufixo", "7 halakh_v Vqc", "8 choq Ncmpc sufixo", "9 shamar Vqc", "10 mitsvah Ncfpc sufixo", "11 yom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Rs 8.61"
+palavra = 3
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

@@ -1,0 +1,45 @@
+# Recorte Jó 5.24 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_5_24"
+versos = "Jó 5.24"
+passage = "Job 5:24"
+contexto = "Jó 5.21-27"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 5.24"
+kjv = "And thou shalt know that thy tabernacle shall be in peace; and thou shalt visit thy habitation, and shalt not sin."
+he = "וְיָדַעְתָּ כִּי־שָׁלוֹם אָהֳלֶךָ וּפָקַדְתָּ נָוְךָ וְלֹא תֶחֱטָא׃"
+translit = "veyadata ki shalom aholekha ufaqadta navkha velo techeta"
+contexto_referencia = "Jó 5.21-27"
+contexto_kjv = "(21) Thou shalt be hid from the scourge of the tongue: neither shalt thou be afraid of destruction when it cometh. (22) At destruction and famine thou shalt laugh: neither shalt thou be afraid of the beasts of the earth. (23) For thou shalt be in league with the stones of the field: and the beasts of the field shall be at peace with thee. (24) And thou shalt know that thy tabernacle shall be in peace; and thou shalt visit thy habitation, and shalt not sin. (25) Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth. (26) Thou shalt come to thy grave in a full age, like as a shock of corn cometh in in his season. (27) Lo this, we have searched it, so it is; hear it, and know thou it for thy good."
+
+[palavras]
+lista = [
+    "1 | veyadata | NÓ yada | verbo | you will know | sujeito: iyov; objeto: shalom",
+    "3 | shalom | NÓ shalom | subst. | [is] safety",
+    "4 | aholekha | NÓ ohel | subst. | tent",
+    "4 | aholekha | pronome 'your' = iyov",
+    "5 | ufaqadta | NÓ paqad | verbo | you will visit | sujeito: iyov; objeto: naveh",
+    "6 | navkha | NÓ naveh | subst. | estate",
+    "6 | navkha | pronome 'your' = iyov",
+    "8 | techeta | NÓ chata | verbo | you will miss | sujeito: iyov",
+]
+referentes_fora_do_verso = ["iyov"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְיָדַעְתָּ", "2 כִּי־", "3 שָׁלוֹם", "4 אָהֳלֶךָ", "5 וּפָקַדְתָּ", "6 נָוְךָ", "7 וְלֹא", "8 תֶחֱטָא"]
+morfologia = ["1 yada Vqq2ms", "3 shalom Ncmsa", "4 ohel Ncmsc sufixo", "5 paqad Vqq2ms", "6 naveh Ncbsc sufixo", "8 chata Vqi2ms"]
+
+[[ocorrencias]]
+verso = "Jó 5.24"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "[is] safety"

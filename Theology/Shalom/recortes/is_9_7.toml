@@ -1,0 +1,56 @@
+# Recorte Is 9.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_9_7"
+versos = "Is 9.7"
+passage = "Isa 9:7"
+contexto = "Is 9.4-10"
+verso_hebraico = "9.6"
+observacao = ""
+
+[texto]
+referencia = "Is 9.7"
+kjv = "Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this."
+he = "לְמַרְבֵּה הַמִּשְׂרָה וּלְשָׁלוֹם אֵין־קֵץ עַל־כִּסֵּא דָוִד וְעַל־מַמְלַכְתּוֹ לְהָכִין אֹתָהּ וּלְסַעֲדָהּ בְּמִשְׁפָּט וּבִצְדָקָה מֵעַתָּה וְעַד־עוֹלָם קִנְאַת יְהוָה צְבָאוֹת תַּעֲשֶׂה־זֹּאת׃"
+translit = "lemarbeh hamisrah ulshalom en qets al kise david veal mamlakhto lehakhin otah ulsaadah bemishpat uvitsdaqah meatah vead olam qinat YHWH tsevaot taaseh zot"
+contexto_referencia = "Is 9.4-10"
+contexto_kjv = "(4) For thou hast broken the yoke of his burden, and the staff of his shoulder, the rod of his oppressor, as in the day of Midian. (5) For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire. (6) For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace. (7) Of the increase of his government and peace there shall be no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this. (8) The Lord sent a word into Jacob, and it hath lighted upon Israel. (9) And all the people shall know, even Ephraim and the inhabitant of Samaria, that say in the pride and stoutness of heart, (10) The bricks are fallen down, but we will build with hewn stones: the sycomores are cut down, but we will change them into cedars."
+
+[palavras]
+lista = [
+    "2 | lemarbeh | NÓ marveh | subst. | the increase",
+    "3 | hamisrah | NÓ misrah | subst. | the dominion",
+    "4 | ulshalom | NÓ shalom | subst. | peace",
+    "6 | qets | NÓ qets | subst. | an end",
+    "8 | kise | NÓ kise | subst. | the throne",
+    "9 | david | NÓ david | subst. | of David",
+    "11 | mamlakhto | NÓ mamlakhah | subst. | kingdom",
+    "11 | mamlakhto | pronome 'his' = david",
+    "12 | lehakhin | NÓ kun_v | verbo | establish | sujeito: ben_n",
+    "13 | otah | pronome 'it' = mamlakhah",
+    "14 | ulsaadah | NÓ saad | verbo | sustain | sujeito: ben_n",
+    "14 | ulsaadah | pronome 'it' = mamlakhah",
+    "15 | bemishpat | NÓ mishpat | subst. | justice",
+    "16 | uvitsdaqah | NÓ tsedaqah | subst. | righteousness",
+    "19 | olam | NÓ olam | subst. | perpetuity",
+    "20 | qinat | NÓ qinah_n | subst. | the zeal",
+    "21 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "22 | tsevaot | NÓ tsava | subst. | of hosts",
+    "23 | taaseh | NÓ asah | verbo | it will accomplish | sujeito: qinah_n",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = ["efrayim", "midyan_n", "shomron", "yaaqov", "yisrael"]
+
+[analise]
+formas = ["2 לְמַרְבֵּה", "3 הַמִּשְׂרָה", "4 וּלְשָׁלוֹם", "5 אֵין־", "6 קֵץ", "7 עַל־", "8 כִּסֵּא", "9 דָוִד", "10 וְעַל־", "11 מַמְלַכְתּוֹ", "12 לְהָכִין", "13 אֹתָהּ", "14 וּלְסַעֲדָהּ", "15 בְּמִשְׁפָּט", "16 וּבִצְדָקָה", "17 מֵעַתָּה", "18 וְעַד־", "19 עוֹלָם", "20 קִנְאַת", "21 יְהוָה", "22 צְבָאוֹת", "23 תַּעֲשֶׂה־", "24 זֹּאת"]
+morfologia = ["2 marveh Ncmsc", "3 misrah Ncfsa", "4 shalom Ncmsa", "6 qets Ncmsa", "8 kise Ncmsc", "9 david Np", "11 mamlakhah Ncfsc sufixo", "12 kun_v Vhc", "14 saad Vqc sufixo", "15 mishpat Ncmsa", "16 tsedaqah Ncfsa", "19 olam Ncmsa", "20 qinah_n Ncfsc", "21 yhwh Np", "22 tsava Ncbpa", "23 asah Vqi3fs"]
+
+[[ocorrencias]]
+verso = "Is 9.7"
+palavra = 4
+forma_he = "וּלְשָׁלוֹם"
+translit = "ulshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

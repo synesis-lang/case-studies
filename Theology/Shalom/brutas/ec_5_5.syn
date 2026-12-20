@@ -1,0 +1,22 @@
+SOURCE @ec_5_5
+END SOURCE
+
+ITEM @ec_5_5
+    verso: Ec 5.5
+    palavra: 7
+    lema: shalam
+    termo_kjv: pay
+    polaridade: negada
+    alcance: delimitado
+    situacao: Comparação entre não votar e votar sem pagar
+    trecho_kjv: than that thou shouldest vow and not pay
+    evidencia: [implícito] thou é o sujeito do verbo teshalem (shalam), negado pela partícula velo; o objeto da ação de pagar é o voto (nadar), mencionado na mesma frase pelo verbo tidor (nadar). A frase compara duas opções: não votar versus votar e não pagar.
+    chain: shalam -> IMPEDIDO_POR -> nadar
+    nota: A negação velo (velo teshalem) indica que a ação de pagar não acontece; a polaridade é negada.
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    trecho_he: וְלֹא תְשַׁלֵּם
+    passage: Ecc 5:5
+    contexto: Ec 5.2-8
+    estado: proposed
+END ITEM

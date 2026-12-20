@@ -1,0 +1,22 @@
+SOURCE @jr_12_12
+END SOURCE
+
+ITEM @jr_12_12
+    verso: Jr 12.12
+    passage: Jer 12:12
+    palavra: 17
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: destruidores varrem a terra e ninguém tem sossego
+    contexto: falta; acordo
+    trecho_kjv: no flesh shall have peace
+    trecho_he: שָׁלוֹם לְכָל־בָּשָׂר
+    evidencia: "en shalom lekhal basar" — a paz é dita como "para toda a carne" (lekhal basar); basar é o destinatário/beneficiário da shalom, não quem a tem ou pratica.
+    chain: shalom -> DIRIGE_SE_A -> basar
+    estado: revised
+    revisao: Revisão automática: antes, basar EXERCE shalom
+END ITEM

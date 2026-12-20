@@ -1,0 +1,42 @@
+SOURCE @ez_13_10
+END SOURCE
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    passage: Ezk 13:10
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas enganam o povo com um anúncio falso
+    contexto: engano
+    trecho_kjv: they have seduced my people, saying, Peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] os profetas (navi) são o sujeito do verbo amar (lemor), que introduz a declaração "Peace" (shalom) como conteúdo dito ao povo (am).
+    chain: navi -> ANUNCIA -> shalom
+    nota: O profeta declara que há paz (shalom) como parte da sedução do povo.
+    estado: proposed
+END ITEM
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    passage: Ezk 13:10
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: o bem anunciado pelos profetas não existe
+    contexto: falta; engano
+    trecho_kjv: and there was no peace
+    trecho_he: עַמִּי לֵאמֹר שָׁלוֹם וְאֵין שָׁלוֹם
+    evidencia: there was no (en) nega que haja peace (shalom) para o povo (am) enganado
+    chain: am -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

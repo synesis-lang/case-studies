@@ -1,0 +1,42 @@
+SOURCE @ex_22_5
+END SOURCE
+
+ITEM @ex_22_5
+    verso: Ex 22.5
+    passage: Exo 22:5
+    palavra: 18
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de animal que pastou em campo alheio paga com o melhor do seu
+    contexto: restituicao
+    trecho_kjv: of the best of his own field, and of the best of his own vineyard, shall he make restitution
+    trecho_he: אִישׁ [...] יְשַׁלֵּם
+    evidencia: O sujeito do verbo yeshalem (shalam) é [implícito] ish, indicado pelo sufixo da forma verbal; o objeto é metav (o melhor), o que se paga como compensação pelo dano ao campo ou vinhado de outro.
+    chain: ish -> EXERCE -> shalam
+    nota: O verbo hebraico yeshalem (H7999, piél) é traduzido na KJV como "restitution" (substantivo), não como verbo.
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_5
+    verso: Ex 22.5
+    passage: Exo 22:5
+    palavra: 18
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dono de animal que pastou em campo alheio paga com o melhor do seu
+    contexto: restituicao
+    trecho_kjv: of the best of his own field, and of the best of his own vineyard, shall he make restitution
+    trecho_he: וּמֵיטַב כַּרְמוֹ יְשַׁלֵּם
+    evidencia: O sujeito do verbo yeshalem (shalam) é [implícito] ish, indicado pelo sufixo da forma verbal; o objeto é metav (o melhor), o que se paga como compensação pelo dano ao campo ou vinhado de outro.
+    chain: shalam -> INCIDE_SOBRE -> metav
+    nota: O verbo hebraico yeshalem (H7999, piél) é traduzido na KJV como "restitution" (substantivo), não como verbo.
+    estado: proposed
+END ITEM

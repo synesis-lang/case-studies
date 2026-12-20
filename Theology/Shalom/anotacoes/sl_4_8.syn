@@ -1,0 +1,42 @@
+SOURCE @sl_4_8
+END SOURCE
+
+ITEM @sl_4_8
+    verso: Sl 4.8
+    passage: Psa 4:8
+    palavra: 1
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista deita e dorme sem medo
+    contexto: seguranca
+    trecho_kjv: I will both lay me down in peace, and sleep
+    trecho_he: בְּשָׁלוֹם
+    evidencia: [implícito] in (preposição) peace (shalom) é a circunstância do verbo I will lie down (eshkevah), cujo sujeito é david; a preposição marca o modo como ele se deita.
+    chain: david -> EXERCE -> shalom
+    nota: beshalom é preposição + substantivo, funcionando como circunstância do verbo eshkevah.
+    estado: proposed
+END ITEM
+
+ITEM @sl_4_8
+    verso: Sl 4.8
+    passage: Psa 4:8
+    palavra: 1
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista deita e dorme sem medo
+    contexto: seguranca
+    trecho_kjv: I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.
+    trecho_he: בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה
+    evidencia: 'beshalom' qualifica/instrumentaliza 'eshkevah' ('deitarei em paz'), não está coordenado com 'veishan' ('dormirei')
+    chain: shalom -> MEIO_DE -> shakhav
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A yashen
+END ITEM

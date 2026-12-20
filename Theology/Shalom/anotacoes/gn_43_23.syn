@@ -1,0 +1,42 @@
+SOURCE @gn_43_23
+END SOURCE
+
+ITEM @gn_43_23
+    verso: Gn 43.23
+    passage: Gen 43:23
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: administrador acalma os irmãos de José, que temem ser presos
+    contexto: saudacao; seguranca
+    trecho_kjv: And he said, Peace be to you, fear not
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he (vayomer, sujeito: ish) é o sujeito que fala shalom (shalom) como saudação; lakhem é o pronome que indica os destinatários da saudação, referindo-se a ish (os irmãos que chegam).
+    chain: ish -> DESEJA -> shalom
+    nota: Fórmula de saudação hebraica (shalom lakhem — 'paz a vós'), sem verbo de ser expresso; a KJV traduz 'Peace be to you'.
+    estado: proposed
+END ITEM
+
+ITEM @gn_43_23
+    verso: Gn 43.23
+    passage: Gen 43:23
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: administrador acalma os irmãos de José, que temem ser presos
+    contexto: saudacao; seguranca
+    trecho_kjv: And he said, Peace be to you, fear not
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he (vayomer, sujeito: ish) é o sujeito que fala shalom (shalom) como saudação; lakhem é o pronome que indica os destinatários da saudação, referindo-se a ish (os irmãos que chegam).
+    chain: shalom -> DIRIGE_SE_A -> ish
+    nota: Fórmula de saudação hebraica (shalom lakhem — 'paz a vós'), sem verbo de ser expresso; a KJV traduz 'Peace be to you'.
+    estado: proposed
+END ITEM

@@ -1,0 +1,79 @@
+SOURCE @lv_22_21
+END SOURCE
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: alguém oferece sacrifício de oferta pacífica ao SENHOR
+    trecho_kjv: whosoever offereth a sacrifice of peace offerings unto the LORD
+    evidencia: O sujeito [implícito] de yaqriv (qarav) é ish, que apresenta (qarav) zevach (sacrifício) de shelem (oferta pacífica) como objeto direto do verbo de oferecer.
+    chain: ish -> EXERCE -> qarav -> INCIDE_SOBRE -> shelem
+    nota: O hebraico usa a forma plural shelamim (שְׁלָמִים); a KJV traduz 'offerings' no plural.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְאִישׁ כִּי־יַקְרִיב זֶבַח־שְׁלָמִים
+    passage: Lev 22:21
+    contexto: Lv 22.18-24
+    estado: proposed
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: alguém oferece sacrifício de oferta pacífica ao SENHOR
+    trecho_kjv: a sacrifice of peace offerings unto the LORD
+    evidencia: A preposição lamed em layhvah (yhwh) indica o destinatário do sacrifício que inclui shelem (oferta pacífica).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים לַיהוָה
+    passage: Lev 22:21
+    contexto: Lv 22.18-24
+    estado: proposed
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferta pacífica é especificada como sacrifício
+    trecho_kjv: a sacrifice of peace offerings
+    evidencia: Shelem (oferta pacífica) aparece em estado construto com zevach (sacrifício), especificando o tipo de sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: זֶבַח־שְׁלָמִים
+    passage: Lev 22:21
+    contexto: Lv 22.18-24
+    estado: proposed
+END ITEM
+
+ITEM @lv_22_21
+    verso: Lv 22.21
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferta pacífica para cumprir um voto ou voluntária
+    trecho_kjv: peace offerings unto the LORD to accomplish his vow, or a freewill offering
+    evidencia: A preposição lamed em lefale (pala, cumprir) indica a finalidade da oferta: shelem (oferta pacífica) é oferecida para cumprir neder (voto) ou como nedavah (oferta voluntária).
+    chain: shelem -> MEIO_DE -> pala
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: שְׁלָמִים לַיהוָה לְפַלֵּא־נֶדֶר
+    passage: Lev 22:21
+    contexto: Lv 22.18-24
+    estado: proposed
+END ITEM

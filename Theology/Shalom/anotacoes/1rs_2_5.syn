@@ -1,0 +1,23 @@
+SOURCE @1rs_2_5
+END SOURCE
+
+ITEM @1rs_2_5
+    verso: 1Rs 2.5
+    passage: 1Ki 2:5
+    palavra: 27
+    forma_he: בְּשָׁלֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Joabe matou dois comandantes em tempo de paz, como se fosse guerra
+    contexto: acordo; convivio
+    trecho_kjv: shed the blood of war in peace
+    trecho_he: מִלְחָמָה בְּשָׁלֹם
+    evidencia: beshalom (shalom) é a preposição b- que marca a circunstância em que vayasem (sym) derrama dam (dam) de milchamah (milchamah): o ato acontece em beshalom (shalom), delimitado pelo contraste com milchamah (milchamah).
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: A KJV traduz beshalom como 'in peace', mas o hebraico descreve o ato de derramar sangue de guerra em circumstances de paz, não o estado de paz.
+    estado: to_confirm
+    revisao: Revisão automática: o texto diz 'vasem deme milchamah beshalom' ('o sangue da guerra em paz'); guerra e paz são antônimos, mas a oposição é implícita (circunstância do ato), não uma antítese explícita declarada
+END ITEM

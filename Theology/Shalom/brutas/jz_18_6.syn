@@ -1,0 +1,22 @@
+SOURCE @jz_18_6
+END SOURCE
+
+ITEM @jz_18_6
+    verso: Jz 18.6
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: sacerdote envia cinco homens em boa saúde
+    trecho_kjv: Go in peace
+    evidencia: [implícito] kohen é o sujeito do verbo vayomer que diz lekhu leshalom; a fórmula de envio é um imperativo seguido de shalom (leshalom) como saudação de despedida, sem restrição de área.
+    chain: kohen -> DESEJA -> shalom -> DIRIGE_SE_A -> ish
+    nota: A preposição le (leshalom) funciona como marcador de modo ou esfera do verbo lekhu (ir), mas hlkh_v não é nó do recorte.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: לְכוּ לְשָׁלוֹם
+    passage: Jdg 18:6
+    contexto: Jz 18.3-9
+    estado: proposed
+END ITEM

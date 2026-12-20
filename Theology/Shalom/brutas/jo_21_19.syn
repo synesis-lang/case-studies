@@ -1,0 +1,62 @@
+SOURCE @jo_21_19
+END SOURCE
+
+ITEM @jo_21_19
+    verso: Jó 21.19
+    palavra: 5
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga ao ímparo o que ele acumulou
+    trecho_kjv: he rewardeth him, and he shall know it
+    evidencia: God (eloha) é o sujeito do verbo shalam (yeshalem), que restitui ou paga ao ímparo (rasha_a), indicado pelo sufixo pronominal em 'him' (elayv). A área é delimitada pelo objeto da ação: o pagamento recai sobre o que o ímparo acumulou.
+    chain: eloha -> EXERCE -> shalam -> INCIDE_SOBRE -> rasha_a
+    nota: O objeto direto do verbo shalam não está explícito no hebraico; o sufixo em 'him' (elayv) indica a pessoa a quem se paga, e o objeto implícito é o que Deus acumulou para o ímparo (ono, v. 19a).
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם אֵלָיו
+    passage: Job 21:19
+    contexto: Jó 21.16-22
+    estado: proposed
+END ITEM
+
+ITEM @jo_21_19
+    verso: Jó 21.19
+    palavra: 5
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga ao ímparo o que ele acumulou
+    trecho_kjv: God layeth up his iniquity for his children: he rewardeth him
+    evidencia: O ímparo (ono) é o objeto acumulado por Deus (eloha) e, por implicação, o que será pago pelo verbo shalam (yeshalem); o sufixo em 'him' (elayv) liga o pagamento ao ímparo (rasha_a), dono do que se paga.
+    chain: shalam -> INCIDE_SOBRE -> aven
+    nota: O objeto direto do verbo shalam não está explícito no hebraico;ono (v. 19a) é o que Deus acumulou e, por implicação, o que Ele paga ao ímparo.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אוֹנוֹ יְשַׁלֵּם
+    passage: Job 21:19
+    contexto: Jó 21.16-22
+    estado: proposed
+END ITEM
+
+ITEM @jo_21_19
+    verso: Jó 21.19
+    palavra: 5
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga ao ímparo o que ele acumulou
+    trecho_kjv: he rewardeth him, and he shall know it
+    evidencia: [implícito] O ímparo (rasha_a), indicado pelo sufixo em 'him' (elayv), é aquele a quem Deus (eloha) paga por meio do verbo shalam (yeshalem); o pagamento dirige-se a ele.
+    chain: shalam -> DIRIGE_SE_A -> rasha_a
+    nota: O sufixo pronominal em 'him' (elayv) marca o destinatário do pagamento; o referente é o ímparo do v. 19a.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם אֵלָיו
+    passage: Job 21:19
+    contexto: Jó 21.16-22
+    estado: proposed
+END ITEM

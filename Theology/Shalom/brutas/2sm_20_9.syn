@@ -1,0 +1,22 @@
+SOURCE @2sm_20_9
+END SOURCE
+
+ITEM @2sm_20_9
+    verso: 2Sm 20.9
+    palavra: 4
+    lema: shalom
+    termo_kjv: health
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Joab pergunta a Amasa se está bem
+    trecho_kjv: Art thou in health, my brother?
+    evidencia: [implícito] atah é o pronome que se refere a amasa, o destinatário da pergunta; achi é o vocativo usado por yoav, que é o sujeito do verbo amar (vayomer, "said"). A partícula interrogativa ha precede shalom (hashalom), formando pergunta pelo bem-estar.
+    chain: yoav -> DESEJA -> shalom -> DIRIGE_SE_A -> amasa
+    nota: A partícula interrogativa ha- transforma shalom em pergunta; a KJV traduz "health" em vez de "peace", refletindo o uso saudação.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וַיֹּאמֶר יוֹאָב לַעֲמָשָׂא הֲשָׁלוֹם אַתָּה אָחִי
+    passage: 2Sa 20:9
+    contexto: 2Sm 20.6-12
+    estado: proposed
+END ITEM

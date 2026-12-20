@@ -1,0 +1,102 @@
+SOURCE @ml_2_5
+END SOURCE
+
+ITEM @ml_2_5
+    verso: Ml 2.5
+    passage: Mal 2:5
+    palavra: 5
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus lembra a aliança de vida e paz com Levi
+    contexto: alianca
+    trecho_kjv: My covenant was with him of life and peace
+    trecho_he: בְּרִיתִי הָיְתָה אִתּוֹ הַחַיִּים וְהַשָּׁלוֹם
+    evidencia: the covenant (berit) é o sujeito da frase que declara shalom como conteúdo da aliança com Levi; o verbo hayah liga berit a shalom como o que ela contém.
+    chain: berit -> CONCEDE -> shalom
+    nota: Shalom é coordenado a chayim (vida) como conteúdo da aliança; a aliança é o que traz ambos.
+    estado: to_confirm
+    revisao: Revisão automática: berit é o que 'foi com ele' (haytah ito), o âmbito/meio pelo qual a paz existe; o agente explícito de dar é yhwh em vaetnem
+END ITEM
+
+ITEM @ml_2_5
+    verso: Ml 2.5
+    passage: Mal 2:5
+    palavra: 5
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus lembra a aliança de vida e paz com Levi
+    contexto: alianca
+    trecho_kjv: My covenant was with him of life and peace
+    trecho_he: הַחַיִּים וְהַשָּׁלוֹם
+    evidencia: shalom e chayim (vida) aparecem coordenados pela conjunção ve- como os dois conteúdos da aliança (berit) com Levi.
+    chain: shalom -> ASSOCIA_SE_A -> chayim
+    estado: proposed
+END ITEM
+
+ITEM @ml_2_5
+    verso: Ml 2.5
+    passage: Mal 2:5
+    palavra: 5
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus lembra a aliança de vida e paz com Levi
+    contexto: alianca
+    trecho_kjv: My covenant was with him of life and peace; and I gave them to him
+    trecho_he: וְהַשָּׁלוֹם
+    evidencia: [implícito] I é o sujeito do verbo vaetnem (natan_v, 'I gave'); yhwh dá shalom junto com chayim a Levi, como conteúdo da aliança.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: O verbo vaetnem ('I gave') tem como objeto 'them' = chayim e shalom; o destinatário é Levi (lo).
+    estado: proposed
+END ITEM
+
+ITEM @ml_2_5
+    verso: Ml 2.5
+    passage: Mal 2:5
+    palavra: 5
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus lembra a aliança de vida e paz com Levi
+    contexto: alianca
+    trecho_kjv: My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name.
+    trecho_he: וְהַשָּׁלוֹם
+    evidencia: [implícito] shalom é o dom dado, não quem se dirige a levi; a direção está trocada (yhwh dá a levi, vaetnem lo)
+    chain: levi -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A levi
+END ITEM
+
+ITEM @ml_2_5
+    verso: Ml 2.5
+    passage: Mal 2:5
+    palavra: 5
+    forma_he: וְהַשָּׁלוֹם
+    translit: vehashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus lembra a aliança de vida e paz com Levi
+    contexto: alianca
+    trecho_kjv: My covenant was with him of life and peace; and I gave them to him for the fear wherewith he feared me, and was afraid before my name.
+    trecho_he: וְהַשָּׁלוֹם וָאֶתְּנֵם
+    evidencia: vaetnem 'I gave them' tem chayim e shalom como objeto
+    chain: natan_v -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

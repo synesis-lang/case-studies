@@ -1,0 +1,47 @@
+# Recorte 2Cr 15.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_15_17"
+versos = "2Cr 15.17"
+passage = "2Ch 15:17"
+contexto = "2Cr 15.14-16.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 15.17"
+kjv = "But the high places were not taken away out of Israel: nevertheless the heart of Asa was perfect all his days."
+he = "וְהַבָּמוֹת לֹא־סָרוּ מִיִּשְׂרָאֵל רַק לְבַב־אָסָא הָיָה שָׁלֵם כָּל־יָמָיו׃"
+translit = "vehabamot lo saru miyisrael raq levav asa hayah shalem kal yamayv"
+contexto_referencia = "2Cr 15.14-16.1"
+contexto_kjv = "(14) And they sware unto the LORD with a loud voice, and with shouting, and with trumpets, and with cornets. (15) And all Judah rejoiced at the oath: for they had sworn with all their heart, and sought him with their whole desire; and he was found of them: and the LORD gave them rest round about. (16) And also concerning Maachah the mother of Asa the king, he removed her from being queen, because she had made an idol in a grove: and Asa cut down her idol, and stamped it, and burnt it at the brook Kidron. (17) But the high places were not taken away out of Israel: nevertheless the heart of Asa was perfect all his days. (18) And he brought into the house of God the things that his father had dedicated, and that he himself had dedicated, silver, and gold, and vessels. (19) And there was no more war unto the five and thirtieth year of the reign of Asa. (1) In the six and thirtieth year of the reign of Asa Baasha king of Israel came up against Judah, and built Ramah, to the intent that he might let none go out or come in to Asa king of Judah."
+
+[palavras]
+lista = [
+    "1 | vehabamot | NÓ bamah | subst. | places",
+    "3 | saru | NÓ sur | verbo | they were removed | objeto: bamah",
+    "4 | miyisrael | NÓ yisrael | subst. | Israel",
+    "6 | levav | NÓ levav | subst. | the heart",
+    "7 | asa | NÓ asa | subst. | of Asa",
+    "8 | hayah | NÓ hayah | verbo | it was | sujeito: levav",
+    "9 | shalem | NÓ shalem | adj. | complete",
+    "10 | kal | NÓ kol | subst. | all",
+    "11 | yamayv | NÓ yom | subst. | days",
+    "11 | yamayv | pronome 'his' = asa",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asherah", "basha", "maakhah", "qidron", "ramah", "yehudah", "yhwh"]
+
+[analise]
+formas = ["1 וְהַבָּמוֹת", "2 לֹא־", "3 סָרוּ", "4 מִיִּשְׂרָאֵל", "5 רַק", "6 לְבַב־", "7 אָסָא", "8 הָיָה", "9 שָׁלֵם", "10 כָּל־", "11 יָמָיו"]
+morfologia = ["1 bamah Ncfpa", "3 sur Vqp3cp", "4 yisrael Np", "6 levav Ncmsc", "7 asa Np", "8 hayah Vqp3ms", "9 shalem Aamsa", "10 kol Ncmsc", "11 yom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "2Cr 15.17"
+palavra = 9
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

@@ -1,0 +1,50 @@
+# Recorte Js 9.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_9_15"
+versos = "Js 9.15"
+passage = "Jos 9:15"
+contexto = "Js 9.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 9.15"
+kjv = "And Joshua made peace with them, and made a league with them, to let them live: and the princes of the congregation sware unto them."
+he = "וַיַּעַשׂ לָהֶם יְהוֹשֻׁעַ שָׁלוֹם וַיִּכְרֹת לָהֶם בְּרִית לְחַיּוֹתָם וַיִּשָּׁבְעוּ לָהֶם נְשִׂיאֵי הָעֵדָה׃"
+translit = "vayaas lahem yehoshua shalom vayikhrot lahem berit lechayotam vayishavu lahem nesie haedah"
+contexto_referencia = "Js 9.12-18"
+contexto_kjv = "(12) This our bread we took hot for our provision out of our houses on the day we came forth to go unto you; but now, behold, it is dry, and it is mouldy: (13) And these bottles of wine, which we filled, were new; and, behold, they be rent: and these our garments and our shoes are become old by reason of the very long journey. (14) And the men took of their victuals, and asked not counsel at the mouth of the LORD. (15) And Joshua made peace with them, and made a league with them, to let them live: and the princes of the congregation sware unto them. (16) And it came to pass at the end of three days after they had made a league with them, that they heard that they were their neighbours, and that they dwelt among them. (17) And the children of Israel journeyed, and came unto their cities on the third day. Now their cities were Gibeon, and Chephirah, and Beeroth, and Kirjath-jearim. (18) And the children of Israel smote them not, because the princes of the congregation had sworn unto them by the LORD God of Israel. And all the congregation murmured against the princes."
+
+[palavras]
+lista = [
+    "1 | vayaas | NÓ asah | verbo | he made | sujeito: yehoshua; objeto: shalom",
+    "2 | lahem | pronome 'them' = chivi",
+    "3 | yehoshua | NÓ yehoshua | subst. | Joshua",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "5 | vayikhrot | NÓ karat | verbo | he made | sujeito: yehoshua; objeto: berit",
+    "6 | lahem | pronome 'them' = chivi",
+    "7 | berit | NÓ berit | subst. | a covenant",
+    "8 | lechayotam | NÓ chayah | verbo | let | sujeito: yehoshua",
+    "8 | lechayotam | pronome 'them live' = chivi",
+    "9 | vayishavu | NÓ shava | verbo | they swore an oath | sujeito: nasi",
+    "10 | lahem | pronome 'them' = chivi",
+    "11 | nesie | NÓ nasi | subst. | the leaders",
+    "12 | haedah | NÓ edah | subst. | the congregation",
+]
+referentes_fora_do_verso = ["chivi"]
+nomes_no_contexto = ["beerot", "givon", "kefirah", "qiryat_n", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיַּעַשׂ", "2 לָהֶם", "3 יְהוֹשֻׁעַ", "4 שָׁלוֹם", "5 וַיִּכְרֹת", "6 לָהֶם", "7 בְּרִית", "8 לְחַיּוֹתָם", "9 וַיִּשָּׁבְעוּ", "10 לָהֶם", "11 נְשִׂיאֵי", "12 הָעֵדָה"]
+morfologia = ["1 asah Vqw3ms", "3 yehoshua Np", "4 shalom Ncmsa", "5 karat Vqw3ms", "7 berit Ncfsa", "8 chayah Vpc sufixo", "9 shava VNw3mp", "11 nasi Ncmpc", "12 edah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Js 9.15"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

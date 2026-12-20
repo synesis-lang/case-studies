@@ -1,0 +1,62 @@
+SOURCE @jr_32_18
+END SOURCE
+
+ITEM @jr_32_18
+    verso: Jr 32.18
+    passage: Jer 32:18
+    palavra: 4
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: recompensest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus faz os filhos pagarem a culpa dos pais
+    contexto: retribuicao
+    trecho_kjv: and recompensest the iniquity of the fathers into the bosom of their children after them
+    trecho_he: וּמְשַׁלֵּם
+    evidencia: [implícito] thou é o sujeito do verbo shalam (umshalem), forma piel com sufixo pronominal de segunda pessoa; o objeto direto é avon (iniquity), o que se paga; [implícito] their children é o destinatário da recompensa, indicado pela preposição el e pelo sufixo benehem.
+    chain: adonay -> EXERCE -> shalam
+    nota: A KJV traduz shalam como 'recompensest', o que pode sugerir recompensa positiva; o hebraico e o objeto avon indicam pagamento da iniquidade.
+    estado: proposed
+END ITEM
+
+ITEM @jr_32_18
+    verso: Jr 32.18
+    passage: Jer 32:18
+    palavra: 4
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: recompensest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus faz os filhos pagarem a culpa dos pais
+    contexto: retribuicao
+    trecho_kjv: and recompensest the iniquity of the fathers into the bosom of their children after them
+    trecho_he: וּמְשַׁלֵּם עֲוֺן
+    evidencia: thou é o sujeito do verbo shalam (umshalem), forma piel com sufixo pronominal de segunda pessoa; o objeto direto é avon (iniquity), o que se paga; [implícito] their children é o destinatário da recompensa, indicado pela preposição el e pelo sufixo benehem.
+    chain: shalam -> INCIDE_SOBRE -> avon
+    nota: A KJV traduz shalam como 'recompensest', o que pode sugerir recompensa positiva; o hebraico e o objeto avon indicam pagamento da iniquidade.
+    estado: proposed
+END ITEM
+
+ITEM @jr_32_18
+    verso: Jr 32.18
+    passage: Jer 32:18
+    palavra: 4
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    lema: shalam
+    termo_kjv: recompensest
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus faz os filhos pagarem a culpa dos pais
+    contexto: retribuicao
+    trecho_kjv: and recompensest the iniquity of the fathers into the bosom of their children after them
+    trecho_he: וּמְשַׁלֵּם עֲוֺן אָבוֹת אֶל־חֵיק בְּנֵיהֶם
+    evidencia: thou é o sujeito do verbo shalam (umshalem), forma piel com sufixo pronominal de segunda pessoa; o objeto direto é avon (iniquity), o que se paga; [implícito] their children é o destinatário da recompensa, indicado pela preposição el e pelo sufixo benehem.
+    chain: shalam -> DIRIGE_SE_A -> ben_n
+    nota: A KJV traduz shalam como 'recompensest', o que pode sugerir recompensa positiva; o hebraico e o objeto avon indicam pagamento da iniquidade.
+    estado: proposed
+END ITEM

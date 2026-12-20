@@ -1,0 +1,49 @@
+# Recorte Is 45.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_45_7"
+versos = "Is 45.7"
+passage = "Isa 45:7"
+contexto = "Is 45.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 45.7"
+kjv = "I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things."
+he = "יוֹצֵר אוֹר וּבוֹרֵא חֹשֶׁךְ עֹשֶׂה שָׁלוֹם וּבוֹרֵא רָע אֲנִי יְהוָה עֹשֶׂה כָל־אֵלֶּה׃"
+translit = "yotser or uvore choshekh oseh shalom uvore ra ani YHWH oseh khal eleh"
+contexto_referencia = "Is 45.4-10"
+contexto_kjv = "(4) For Jacob my servant's sake, and Israel mine elect, I have even called thee by thy name: I have surnamed thee, though thou hast not known me. (5) I am the LORD, and there is none else, there is no God beside me: I girded thee, though thou hast not known me: (6) That they may know from the rising of the sun, and from the west, that there is none beside me. I am the LORD, and there is none else. (7) I form the light, and create darkness: I make peace, and create evil: I the LORD do all these things. (8) Drop down, ye heavens, from above, and let the skies pour down righteousness: let the earth open, and let them bring forth salvation, and let righteousness spring up together; I the LORD have created it. (9) Woe unto him that striveth with his Maker! Let the potsherd strive with the potsherds of the earth. Shall the clay say to him that fashioneth it, What makest thou? or thy work, He hath no hands? (10) Woe unto him that saith unto his father, What begettest thou? or to the woman, What hast thou brought forth?"
+
+[palavras]
+lista = [
+    "1 | yotser | NÓ yatsar | verbo | [I am] forming | sujeito: yhwh; objeto: or",
+    "2 | or | NÓ or | subst. | light",
+    "3 | uvore | NÓ bara | verbo | [I am] creating | sujeito: yhwh; objeto: choshekh",
+    "4 | choshekh | NÓ choshekh | subst. | darkness",
+    "5 | oseh | NÓ asah | verbo | [I am] bringing about | sujeito: yhwh; objeto: shalom",
+    "6 | shalom | NÓ shalom | subst. | well-being",
+    "7 | uvore | NÓ bara | verbo | [I am] creating | sujeito: yhwh; objeto: ra",
+    "8 | ra | NÓ ra | adj. | calamity",
+    "9 | ani | pronome 'I' = yhwh",
+    "10 | YHWH | NÓ yhwh | subst. | [am] Yahweh",
+    "11 | oseh | NÓ asah | verbo | [who] does | sujeito: yhwh",
+    "12 | khal | NÓ kol | subst. | all",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yaaqov", "yisrael"]
+
+[analise]
+formas = ["1 יוֹצֵר", "2 אוֹר", "3 וּבוֹרֵא", "4 חֹשֶׁךְ", "5 עֹשֶׂה", "6 שָׁלוֹם", "7 וּבוֹרֵא", "8 רָע", "9 אֲנִי", "10 יְהוָה", "11 עֹשֶׂה", "12 כָל־", "13 אֵלֶּה"]
+morfologia = ["1 yatsar Vqrmsa", "2 or Ncbsa", "3 bara Vqrmsa", "4 choshekh Ncmsa", "5 asah Vqrmsa", "6 shalom Ncmsa", "7 bara Vqrmsa", "8 ra Aamsa", "10 yhwh Np", "11 asah Vqrmsa", "12 kol Ncmsc"]
+
+[[ocorrencias]]
+verso = "Is 45.7"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "well-being"

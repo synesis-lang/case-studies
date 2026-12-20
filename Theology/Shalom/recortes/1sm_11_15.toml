@@ -1,0 +1,56 @@
+# Recorte 1Sm 11.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_11_15"
+versos = "1Sm 11.15"
+passage = "1Sa 11:15"
+contexto = "1Sm 11.12-12.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 11.15"
+kjv = "And all the people went to Gilgal; and there they made Saul king before the LORD in Gilgal; and there they sacrificed sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly."
+he = "וַיֵּלְכוּ כָל־הָעָם הַגִּלְגָּל וַיַּמְלִכוּ שָׁם אֶת־שָׁאוּל לִפְנֵי יְהוָה בַּגִּלְגָּל וַיִּזְבְּחוּ־שָׁם זְבָחִים שְׁלָמִים לִפְנֵי יְהוָה וַיִּשְׂמַח שָׁם שָׁאוּל וְכָל־אַנְשֵׁי יִשְׂרָאֵל עַד־מְאֹד׃"
+translit = "vayelkhu khal haam hagilgal vayamlikhu sham et shaul lifne YHWH bagilgal vayizbechu sham zevachim shelamim lifne YHWH vayismach sham shaul vekhal anshe yisrael ad meod"
+contexto_referencia = "1Sm 11.12-12.3"
+contexto_kjv = "(12) And the people said unto Samuel, Who is he that said, Shall Saul reign over us? bring the men, that we may put them to death. (13) And Saul said, There shall not a man be put to death this day: for to day the LORD hath wrought salvation in Israel. (14) Then said Samuel to the people, Come, and let us go to Gilgal, and renew the kingdom there. (15) And all the people went to Gilgal; and there they made Saul king before the LORD in Gilgal; and there they sacrificed sacrifices of peace offerings before the LORD; and there Saul and all the men of Israel rejoiced greatly. (1) And Samuel said unto all Israel, Behold, I have hearkened unto your voice in all that ye said unto me, and have made a king over you. (2) And now, behold, the king walketh before you: and I am old and grayheaded; and, behold, my sons are with you: and I have walked before you from my childhood unto this day. (3) Behold, here I am: witness against me before the LORD, and before his anointed: whose ox have I taken? or whose ass have I taken? or whom have I defrauded? whom have I oppressed? or of whose hand have I received any bribe to blind mine eyes therewith? and I will restore it you."
+
+[palavras]
+lista = [
+    "1 | vayelkhu | NÓ halakh_v | verbo | they went | sujeito: am",
+    "2 | khal | NÓ kol | subst. | all",
+    "3 | haam | NÓ am | subst. | people",
+    "4 | hagilgal | NÓ gilgal | subst. | Gilgal",
+    "5 | vayamlikhu | NÓ malakh_v | verbo | they made king | sujeito: am",
+    "8 | shaul | NÓ shaul | subst. | Saul",
+    "9 | lifne | NÓ paneh | subst. | presence",
+    "10 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "11 | bagilgal | NÓ gilgal | subst. | Gilgal",
+    "12 | vayizbechu | NÓ zavach | verbo | they sacrificed | sujeito: am; objeto: zevach",
+    "14 | zevachim | NÓ zevach | subst. | sacrifices",
+    "15 | shelamim | NÓ shelem | subst. | peace offerings",
+    "16 | lifne | NÓ paneh | subst. | presence",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | vayismach | NÓ samach | verbo | he rejoiced | sujeito: shaul, ish",
+    "20 | shaul | NÓ shaul | subst. | Saul",
+    "21 | vekhal | NÓ kol | subst. | all",
+    "22 | anshe | NÓ ish | subst. | the men",
+    "23 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["shemuel"]
+
+[analise]
+formas = ["1 וַיֵּלְכוּ", "2 כָל־", "3 הָעָם", "4 הַגִּלְגָּל", "5 וַיַּמְלִכוּ", "6 שָׁם", "7 אֶת־", "8 שָׁאוּל", "9 לִפְנֵי", "10 יְהוָה", "11 בַּגִּלְגָּל", "12 וַיִּזְבְּחוּ־", "13 שָׁם", "14 זְבָחִים", "15 שְׁלָמִים", "16 לִפְנֵי", "17 יְהוָה", "18 וַיִּשְׂמַח", "19 שָׁם", "20 שָׁאוּל", "21 וְכָל־", "22 אַנְשֵׁי", "23 יִשְׂרָאֵל", "24 עַד־", "25 מְאֹד"]
+morfologia = ["1 halakh_v Vqw3mp", "2 kol Ncmsc", "3 am Ncmsa", "4 gilgal Np", "5 malakh_v Vhw3mp", "8 shaul Np", "9 paneh Ncbpc", "10 yhwh Np", "11 gilgal Np", "12 zavach Vqw3mp", "14 zevach Ncmpa", "15 shelem Ncmpa", "16 paneh Ncbpc", "17 yhwh Np", "18 samach Vqw3ms", "20 shaul Np", "21 kol Ncmsc", "22 ish Ncmpc", "23 yisrael Np"]
+
+[[ocorrencias]]
+verso = "1Sm 11.15"
+palavra = 15
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

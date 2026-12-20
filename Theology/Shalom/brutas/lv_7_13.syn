@@ -1,0 +1,24 @@
+SOURCE @lv_7_13
+END SOURCE
+
+ITEM @lv_7_13
+    verso: Lv 7.13
+    palavra: 10
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferenda de pão fermentado no sacrifício de gratificação
+    trecho_kjv: Besides the cakes, he shall offer for his offering leavened bread with the sacrifice of thanksgiving of his peace offerings.
+    evidencia: [implícito] he é o sujeito do verbo qarav (qarav, 'ele apresentará'), que apresenta o qorban (qorban, 'a oferta') com o pão fermentado junto ao zevach (zevach, 'o sacrifício') da todah (todah, 'gratificação') dos shelam (shelem, 'sacrifícios pacíficos'). A preposição al liga o shelem ao zevach como o sacrifício da gratificação.
+    chain: ish -> EXERCE -> qarav -> INCIDE_SOBRE -> qorban -> ASSOCIA_SE_A -> shelem -> ASSOCIA_SE_A -> todah
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> ASSOCIA_SE_A -> lechem
+    nota: O shelem aqui é o substantivo shelem (H8002), termo de sacrifício pacífico, não o shalom (H7965). A forma shelamayv é plural com sufixo possessivo ('seus sacrifícios pacíficos').
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    trecho_he: עַל־זֶבַח תּוֹדַת שְׁלָמָיו
+    passage: Lev 7:13
+    contexto: Lv 7.10-16
+    estado: proposed
+END ITEM

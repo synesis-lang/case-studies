@@ -1,0 +1,42 @@
+SOURCE @pv_13_21
+END SOURCE
+
+ITEM @pv_13_21
+    verso: Pv 13.21
+    passage: Pro 13:21
+    palavra: 6
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repayed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o bem recompensa os justos
+    contexto: retribuicao; sabedoria
+    trecho_kjv: to the righteous good shall be repayed
+    trecho_he: יְשַׁלֶּם־טוֹב
+    evidencia: good (tov) é o sujeito do verbo que recompensa (shalam) os justos (tsadiq); a oração afirma o que acontecerá.
+    chain: tov_a -> EXERCE -> shalam
+    nota: O hebraico tem yeshalem (3ª pess. sing. fem.) com sujeito tov; a KJV usa a voz passiva 'shall be repayed'.
+    estado: proposed
+END ITEM
+
+ITEM @pv_13_21
+    verso: Pv 13.21
+    passage: Pro 13:21
+    palavra: 6
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repayed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o bem recompensa os justos
+    contexto: retribuicao; sabedoria
+    trecho_kjv: to the righteous good shall be repayed
+    trecho_he: צַדִּיקִים יְשַׁלֶּם
+    evidencia: good (tov) é o sujeito do verbo que recompensa (shalam) os justos (tsadiq); a oração afirma o que acontecerá.
+    chain: shalam -> DIRIGE_SE_A -> tsadiq
+    nota: O hebraico tem yeshalem (3ª pess. sing. fem.) com sujeito tov; a KJV usa a voz passiva 'shall be repayed'.
+    estado: proposed
+END ITEM

@@ -1,0 +1,61 @@
+# Recorte 1Rs 2.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_2_13"
+versos = "1Rs 2.13"
+passage = "1Ki 2:13"
+contexto = "1Rs 2.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 2.13"
+kjv = "And Adonijah the son of Haggith came to Bath-sheba the mother of Solomon. And she said, Comest thou peaceably? And he said, Peaceably."
+he = "וַיָּבֹא אֲדֹנִיָּהוּ בֶן־חַגֵּית אֶל־בַּת־שֶׁבַע אֵם־שְׁלֹמֹה וַתֹּאמֶר הֲשָׁלוֹם בֹּאֶךָ וַיֹּאמֶר שָׁלוֹם׃"
+translit = "vayavo adoniyahu ven chaget el bat sheva em shelomoh vatomer hashalom boekha vayomer shalom"
+contexto_referencia = "1Rs 2.10-16"
+contexto_kjv = "(10) So David slept with his fathers, and was buried in the city of David. (11) And the days that David reigned over Israel were forty years: seven years reigned he in Hebron, and thirty and three years reigned he in Jerusalem. (12) Then sat Solomon upon the throne of David his father; and his kingdom was established greatly. (13) And Adonijah the son of Haggith came to Bath-sheba the mother of Solomon. And she said, Comest thou peaceably? And he said, Peaceably. (14) He said moreover, I have somewhat to say unto thee. And she said, Say on. (15) And he said, Thou knowest that the kingdom was mine, and that all Israel set their faces on me, that I should reign: howbeit the kingdom is turned about, and is become my brother's: for it was his from the LORD. (16) And now I ask one petition of thee, deny me not. And she said unto him, Say on."
+
+[palavras]
+lista = [
+    "1 | vayavo | NÓ bo | verbo | he came | sujeito: adoniyahu",
+    "2 | adoniyahu | NÓ adoniyahu | subst. | Adonijah",
+    "3 | ven | NÓ ben_n | subst. | the son",
+    "4 | chaget | NÓ chagit | subst. | of Haggith",
+    "6 | bat | NÓ bat_h1339 | subst. | Bathsheba",
+    "8 | em | NÓ em | subst. | the mother",
+    "9 | shelomoh | NÓ shelomoh | subst. | of Solomon",
+    "10 | vatomer | NÓ amar | verbo | she said | sujeito: bat_h1339",
+    "11 | hashalom | NÓ shalom | subst. | peace",
+    "12 | boekha | NÓ bo | verbo | [is] your | sujeito: shalom",
+    "12 | boekha | pronome 'coming' = adoniyahu",
+    "13 | vayomer | NÓ amar | verbo | he said | sujeito: adoniyahu",
+    "14 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chevron", "david", "yerushalaim", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיָּבֹא", "2 אֲדֹנִיָּהוּ", "3 בֶן־", "4 חַגֵּית", "5 אֶל־", "6 בַּת־", "7 שֶׁבַע", "8 אֵם־", "9 שְׁלֹמֹה", "10 וַתֹּאמֶר", "11 הֲשָׁלוֹם", "12 בֹּאֶךָ", "13 וַיֹּאמֶר", "14 שָׁלוֹם"]
+morfologia = ["1 bo Vqw3ms", "2 adoniyahu Np", "3 ben_n Ncmsc", "4 chagit Np", "6 bat_h1339 Np", "8 em Ncfsc", "9 shelomoh Np", "10 amar Vqw3fs", "11 shalom Ncmsa", "12 bo Vqc sufixo", "13 amar Vqw3ms", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Rs 2.13"
+palavra = 11
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceably"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "1Rs 2.13"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peaceably"
+glosa = "peace"

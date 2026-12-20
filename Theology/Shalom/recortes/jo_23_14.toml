@@ -1,0 +1,43 @@
+# Recorte Jó 23.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_23_14"
+versos = "Jó 23.14"
+passage = "Job 23:14"
+contexto = "Jó 23.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 23.14"
+kjv = "For he performeth the thing that is appointed for me: and many such things are with him."
+he = "כִּי יַשְׁלִים חֻקִּי וְכָהֵנָּה רַבּוֹת עִמּוֹ׃"
+translit = "ki yashlim chuqi vekhahenah rabot imo"
+contexto_referencia = "Jó 23.11-17"
+contexto_kjv = "(11) My foot hath held his steps, his way have I kept, and not declined. (12) Neither have I gone back from the commandment of his lips; I have esteemed the words of his mouth more than my necessary food. (13) But he is in one mind, and who can turn him? and what his soul desireth, even that he doeth. (14) For he performeth the thing that is appointed for me: and many such things are with him. (15) Therefore am I troubled at his presence: when I consider, I am afraid of him. (16) For God maketh my heart soft, and the Almighty troubleth me: (17) Because I was not cut off before the darkness, neither hath he covered the darkness from my face."
+
+[palavras]
+lista = [
+    "2 | yashlim | NÓ shalam | verbo | he performs | sujeito: eloha",
+    "3 | chuqi | NÓ choq | subst. | decree",
+    "3 | chuqi | pronome 'my' = iyov",
+    "4 | vekhahenah | pronome 'them' = choq",
+    "5 | rabot | NÓ rav_a | adj. | many",
+    "6 | imo | pronome 'him' = eloha",
+]
+referentes_fora_do_verso = ["eloha", "iyov"]
+nomes_no_contexto = ["shaday"]
+
+[analise]
+formas = ["1 כִּי", "2 יַשְׁלִים", "3 חֻקִּי", "4 וְכָהֵנָּה", "5 רַבּוֹת", "6 עִמּוֹ"]
+morfologia = ["2 shalam Vhi3ms", "3 choq Ncmsc sufixo", "5 rav_a Aafpa"]
+
+[[ocorrencias]]
+verso = "Jó 23.14"
+palavra = 2
+forma_he = "יַשְׁלִים"
+translit = "yashlim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi3ms"
+termo_kjv = "performeth"
+glosa = "he performs"

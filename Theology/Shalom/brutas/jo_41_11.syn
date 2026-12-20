@@ -1,0 +1,23 @@
+SOURCE @jo_41_11
+END SOURCE
+
+ITEM @jo_41_11
+    verso: Jó 41.11
+    palavra: 3
+    lema: shalam
+    termo_kjv: repay
+    polaridade: interrogada
+    alcance: aberto
+    situacao: O leviatão pergunta quem já o prejudigou para que possa pagar
+    trecho_kjv: Who hath prevented me, that I should repay him?
+    evidencia: who é o sujeito interrogativo que pergunta; [implícito] o sujeito de vaashalem (shalam) é o próprio leviatão (asah), que fala em primeira pessoa; him é o sufixo pronominal que se refere ao interrogativo who, o possível prejudicado.
+    chain: asah -> EXERCE -> shalam
+    chain: asah -> DIRIGE_SE_A -> qadam
+    nota: A pergunta pressupõe que ninguém prejudigou o leviatão; a polaridade interrogada reflete a forma da pergunta, cuja resposta pressuposta é negativa.
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    trecho_he: מִי הִקְדִּימַנִי וַאֲשַׁלֵּם תַּחַת
+    passage: Job 41:11
+    contexto: Jó 41.8-14
+    estado: proposed
+END ITEM

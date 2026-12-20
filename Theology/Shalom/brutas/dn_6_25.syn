@@ -1,0 +1,24 @@
+SOURCE @dn_6_25
+END SOURCE
+
+ITEM @dn_6_25
+    verso: Dn 6.25
+    palavra: 14
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Dario escreve a todos os povos uma fórmula de saudação
+    trecho_kjv: Peace be multiplied unto you.
+    evidencia: [implícito] daryavesh é o sujeito oculto do decreto escrito (ketav); a fórmula shelam (shelam) é desejada para os destinatários am (am), umah (umah) e lishan (lishan), e o verbo sega (sega) indica que ela deve ser multiplicada.
+    chain: daryavesh_n -> ANUNCIA -> shelam -> DIRIGE_SE_A -> am_n
+    chain: shelam -> DIRIGE_SE_A -> umah_n
+    chain: shelam -> DIRIGE_SE_A -> lishan
+    nota: O hebraico usa a forma aramaica shelam (שְׁלָם, H8001) com sufixo 'khon' (vossa); a KJV traduz 'Peace be multiplied unto you' como fórmula de saudação.
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    trecho_he: שְׁלָמְכוֹן יִשְׂגֵּא
+    passage: Dan 6:25
+    contexto: Dn 6.22-28
+    estado: proposed
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @ed_5_7
+END SOURCE
+
+ITEM @ed_5_7
+    verso: Ed 5.7
+    passage: Ezr 5:7
+    palavra: 9
+    forma_he: שְׁלָמָא
+    translit: shelama
+    lema: shelam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: governadores abrem a carta ao rei
+    contexto: saudacao
+    trecho_kjv: Unto Darius the king, all peace
+    trecho_he: שְׁלָמָא
+    evidencia: [implícito] os governadores (tatnay, shetar) são os remetentes da carta (pitgam) que contém a fórmula de saudação shelama (shelam) ao rei daryavesh (darius); a fórmula 'shelama khola' é saudação formal em carta enviada a superior, sem restrição de área.
+    chain: tatnay -> DESEJA -> shelam
+    nota: Forma aramaica shelama (שְׁלָמָא) em fórmula epistolar persiana; 'all peace' traduz shelama khola como saudação completa.
+    estado: proposed
+END ITEM
+
+ITEM @ed_5_7
+    verso: Ed 5.7
+    passage: Ezr 5:7
+    palavra: 9
+    forma_he: שְׁלָמָא
+    translit: shelama
+    lema: shelam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: governadores abrem a carta ao rei
+    contexto: saudacao
+    trecho_kjv: Unto Darius the king, all peace
+    trecho_he: לְדָרְיָוֶשׁ מַלְכָּא שְׁלָמָא
+    evidencia: os governadores (tatnay, shetar) são os remetentes da carta (pitgam) que contém a fórmula de saudação shelama (shelam) ao rei daryavesh (darius); a fórmula 'shelama khola' é saudação formal em carta enviada a superior, sem restrição de área.
+    chain: shelam -> DIRIGE_SE_A -> daryavesh_n
+    nota: Forma aramaica shelama (שְׁלָמָא) em fórmula epistolar persiana; 'all peace' traduz shelama khola como saudação completa.
+    estado: proposed
+END ITEM

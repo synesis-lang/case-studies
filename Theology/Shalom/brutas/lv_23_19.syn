@@ -1,0 +1,22 @@
+SOURCE @lv_23_19
+END SOURCE
+
+ITEM @lv_23_19
+    verso: Lv 23.19
+    palavra: 11
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dois cordeiros sacrificados como oferta pacífica
+    trecho_kjv: ye shall sacrifice [...] two lambs of the first year for a sacrifice of peace offerings
+    evidencia: O sujeito implícito "ye" (sujeito do verbo asah, palavra 1) é quem oferece os dois cordeiros (keves, palavra 7) para o sacrifício (zevach, palavra 10) de shelem (palavra 11). A preposição "le" liga o sacrifício à oferta pacífica.
+    chain: ben_n -> EXERCE -> shelem
+    nota: O sujeito "ye" é a segunda pessoa plural implícita no imperativo hebraico; a KJV traduz como "ye shall sacrifice".
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וַעֲשִׂיתֶם... לְזֶבַח שְׁלָמִים
+    passage: Lev 23:19
+    contexto: Lv 23.16-22
+    estado: proposed
+END ITEM

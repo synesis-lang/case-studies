@@ -1,0 +1,62 @@
+SOURCE @sl_61_8
+END SOURCE
+
+ITEM @sl_61_8
+    verso: Sl 61.8
+    passage: Psa 61:8
+    palavra: 5
+    forma_he: לְשַׁלְּמִי
+    translit: leshalemi
+    lema: shalam
+    termo_kjv: perform
+    polaridade: desejada
+    alcance: delimitado
+    situacao: salmista cumpre os votos dia após dia
+    contexto: voto
+    trecho_kjv: that I may daily perform my vows
+    trecho_he: לְשַׁלְּמִי
+    evidencia: [implícito] I é o sujeito oculto da primeira pessoa, David (david), que deseja cumprir (leshalemi, shalam) os votos (nedaray); a preposição lamed marca o propósito da ação de cantar (azamerah).
+    chain: david -> DESEJA -> shalam
+    nota: O infinitivo constructivo leshalemi funciona como final de propósito da oração de cantar louvor.
+    estado: proposed
+END ITEM
+
+ITEM @sl_61_8
+    verso: Sl 61.8
+    passage: Psa 61:8
+    palavra: 5
+    forma_he: לְשַׁלְּמִי
+    translit: leshalemi
+    lema: shalam
+    termo_kjv: perform
+    polaridade: desejada
+    alcance: delimitado
+    situacao: salmista cumpre os votos dia após dia
+    contexto: voto
+    trecho_kjv: that I may daily perform my vows
+    trecho_he: לְשַׁלְּמִי נְדָרַי
+    evidencia: I é o sujeito oculto da primeira pessoa, David (david), que deseja cumprir (leshalemi, shalam) os votos (nedaray); a preposição lamed marca o propósito da ação de cantar (azamerah).
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O infinitivo constructivo leshalemi funciona como final de propósito da oração de cantar louvor.
+    estado: proposed
+END ITEM
+
+ITEM @sl_61_8
+    verso: Sl 61.8
+    passage: Psa 61:8
+    palavra: 5
+    forma_he: לְשַׁלְּמִי
+    translit: leshalemi
+    lema: shalam
+    termo_kjv: perform
+    polaridade: desejada
+    alcance: delimitado
+    situacao: salmista cumpre os votos dia após dia
+    contexto: voto
+    trecho_kjv: So will I sing praise unto thy name for ever, that I may daily perform my vows.
+    trecho_he: אֲזַמְּרָה שִׁמְךָ לָעַד לְשַׁלְּמִי
+    evidencia: 'leshalemi nedaray yom yom' — a finalidade de 'cantarei louvor ao teu nome' é cumprir os votos diários
+    chain: shalam -> MEIO_DE -> zamar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

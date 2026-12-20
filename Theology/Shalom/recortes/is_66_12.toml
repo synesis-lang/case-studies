@@ -1,0 +1,53 @@
+# Recorte Is 66.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_66_12"
+versos = "Is 66.12"
+passage = "Isa 66:12"
+contexto = "Is 66.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 66.12"
+kjv = "For thus saith the LORD, Behold, I will extend peace to her like a river, and the glory of the Gentiles like a flowing stream: then shall ye suck, ye shall be borne upon her sides, and be dandled upon her knees."
+he = "כִּי־כֹה אָמַר יְהוָה הִנְנִי נֹטֶה־אֵלֶיהָ כְּנָהָר שָׁלוֹם וּכְנַחַל שׁוֹטֵף כְּבוֹד גּוֹיִם וִינַקְתֶּם עַל־צַד תִּנָּשֵׂאוּ וְעַל־בִּרְכַּיִם תְּשָׁעֳשָׁעוּ׃"
+translit = "ki khoh amar YHWH hinni noteh eleha kenahar shalom ukhnachal shotef kevod goyim vinaqtem al tsad tinaseu veal birkayim teshaoshau"
+contexto_referencia = "Is 66.9-15"
+contexto_kjv = "(9) Shall I bring to the birth, and not cause to bring forth? saith the LORD: shall I cause to bring forth, and shut the womb? saith thy God. (10) Rejoice ye with Jerusalem, and be glad with her, all ye that love her: rejoice for joy with her, all ye that mourn for her: (11) That ye may suck, and be satisfied with the breasts of her consolations; that ye may milk out, and be delighted with the abundance of her glory. (12) For thus saith the LORD, Behold, I will extend peace to her like a river, and the glory of the Gentiles like a flowing stream: then shall ye suck, ye shall be borne upon her sides, and be dandled upon her knees. (13) As one whom his mother comforteth, so will I comfort you; and ye shall be comforted in Jerusalem. (14) And when ye see this, your heart shall rejoice, and your bones shall flourish like an herb: and the hand of the LORD shall be known toward his servants, and his indignation toward his enemies. (15) For, behold, the LORD will come with fire, and with his chariots like a whirlwind, to render his anger with fury, and his rebuke with flames of fire."
+
+[palavras]
+lista = [
+    "3 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "4 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "5 | hinni | pronome 'I' = yhwh",
+    "6 | noteh | NÓ natah | verbo | [am] about to extend | objeto: shalom",
+    "7 | eleha | pronome 'it' = yerushalaim",
+    "8 | kenahar | NÓ nahar | subst. | a river",
+    "9 | shalom | NÓ shalom | subst. | peace",
+    "10 | ukhnachal | NÓ nachal | subst. | a torrent",
+    "11 | shotef | NÓ shataf | verbo | overflowing | sujeito: nachal",
+    "12 | kevod | NÓ kavod | subst. | [the] abundance",
+    "13 | goyim | NÓ goy | subst. | of nations",
+    "14 | vinaqtem | NÓ yanaq | verbo | you will suck | sujeito: aval",
+    "16 | tsad | NÓ tsad | subst. | a hip",
+    "17 | tinaseu | NÓ nasa_v | verbo | you will be carried | sujeito: aval; objeto: aval",
+    "19 | birkayim | NÓ berekh | subst. | knees",
+    "20 | teshaoshau | NÓ shaa | verbo | you will be fondled | sujeito: aval; objeto: aval",
+]
+referentes_fora_do_verso = ["aval", "yerushalaim"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי־", "2 כֹה", "3 אָמַר", "4 יְהוָה", "5 הִנְנִי", "6 נֹטֶה־", "7 אֵלֶיהָ", "8 כְּנָהָר", "9 שָׁלוֹם", "10 וּכְנַחַל", "11 שׁוֹטֵף", "12 כְּבוֹד", "13 גּוֹיִם", "14 וִינַקְתֶּם", "15 עַל־", "16 צַד", "17 תִּנָּשֵׂאוּ", "18 וְעַל־", "19 בִּרְכַּיִם", "20 תְּשָׁעֳשָׁעוּ"]
+morfologia = ["3 amar Vqp3ms", "4 yhwh Np", "6 natah Vqrmsa", "8 nahar Ncmsa", "9 shalom Ncmsa", "10 nachal Ncmsa", "11 shataf Vqrmsa", "12 kavod Ncbsc", "13 goy Ncmpa", "14 yanaq Vqq2mp", "16 tsad Ncmsa", "17 nasa_v VNi2mp", "19 berekh Ncfda", "20 shaa VLi2mp"]
+
+[[ocorrencias]]
+verso = "Is 66.12"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

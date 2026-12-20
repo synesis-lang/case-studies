@@ -1,0 +1,42 @@
+SOURCE @jz_6_24
+END SOURCE
+
+ITEM @jz_6_24
+    verso: Jz 6.24
+    passage: Jdg 6:24
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Jehovah-shalom
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Gideão constrói um altar e lhe dá o nome da paz
+    contexto: alianca; oferta
+    trecho_kjv: called it Jehovah-shalom
+    trecho_he: יְהוָה שָׁלוֹם
+    evidencia: na frase nominal que dá nome ao altar, shalom é dito do LORD (yhwh)
+    chain: shalom -> QUALIFICA -> yhwh
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @jz_6_24
+    verso: Jz 6.24
+    passage: Jdg 6:24
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Jehovah-shalom
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Gideão constrói um altar e lhe dá o nome da paz
+    contexto: alianca; oferta
+    trecho_kjv: called it Jehovah-shalom
+    trecho_he: גִּדְעוֹן מִזְבֵּחַ לַיהוָה וַיִּקְרָא־לוֹ יְהוָה שָׁלוֹם
+    evidencia: Gideon (gidon) é o sujeito de called (qara), cujo objeto é o nome com shalom
+    chain: gidon -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

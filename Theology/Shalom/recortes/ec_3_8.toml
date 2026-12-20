@@ -1,0 +1,45 @@
+# Recorte Ec 3.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ec_3_8"
+versos = "Ec 3.8"
+passage = "Ecc 3:8"
+contexto = "Ec 3.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ec 3.8"
+kjv = "A time to love, and a time to hate; a time of war, and a time of peace."
+he = "עֵת לֶאֱהֹב וְעֵת לִשְׂנֹא עֵת מִלְחָמָה וְעֵת שָׁלוֹם׃"
+translit = "et leehov veet lisno et milchamah veet shalom"
+contexto_referencia = "Ec 3.5-11"
+contexto_kjv = "(5) A time to cast away stones, and a time to gather stones together; a time to embrace, and a time to refrain from embracing; (6) A time to get, and a time to lose; a time to keep, and a time to cast away; (7) A time to rend, and a time to sew; a time to keep silence, and a time to speak; (8) A time to love, and a time to hate; a time of war, and a time of peace. (9) What profit hath he that worketh in that wherein he laboureth? (10) I have seen the travail, which God hath given to the sons of men to be exercised in it. (11) He hath made every thing beautiful in his time: also he hath set the world in their heart, so that no man can find out the work that God maketh from the beginning to the end."
+
+[palavras]
+lista = [
+    "1 | et | NÓ et_n | subst. | a time",
+    "2 | leehov | NÓ ahev | verbo | love",
+    "3 | veet | NÓ et_n | subst. | a time",
+    "4 | lisno | NÓ sane | verbo | hate",
+    "5 | et | NÓ et_n | subst. | a time",
+    "6 | milchamah | NÓ milchamah | subst. | of warfare",
+    "7 | veet | NÓ et_n | subst. | a time",
+    "8 | shalom | NÓ shalom | subst. | of peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 עֵת", "2 לֶאֱהֹב", "3 וְעֵת", "4 לִשְׂנֹא", "5 עֵת", "6 מִלְחָמָה", "7 וְעֵת", "8 שָׁלוֹם"]
+morfologia = ["1 et_n Ncbsa", "2 ahev Vqc", "3 et_n Ncbsa", "4 sane Vqc", "5 et_n Ncbsc", "6 milchamah Ncfsa", "7 et_n Ncbsc", "8 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ec 3.8"
+palavra = 8
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

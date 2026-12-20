@@ -1,0 +1,60 @@
+SOURCE @sl_128_6
+END SOURCE
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    passage: Psa 128:6
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: bênção: ver os netos e o bem de Israel
+    contexto: alianca; fartura
+    trecho_kjv: Yea, thou shalt see thy children's children, and peace upon Israel.
+    trecho_he: לְבָנֶיךָ שָׁלוֹם
+    evidencia: "vanim levanekha shalom" — shalom coordena-se com "vanim" (filhos), não com o verbo raah.
+    chain: shalom -> ASSOCIA_SE_A -> ben_n
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A raah_v
+END ITEM
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    passage: Psa 128:6
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: bênção: ver os netos e o bem de Israel
+    contexto: alianca; fartura
+    trecho_kjv: peace upon Israel
+    trecho_he: שָׁלוֹם עַל־יִשְׂרָאֵל
+    evidencia: A preposição 'al' (al) liga shalom (shalom) a yisrael (yisrael), indicando a esfera sobre a qual o bem-estar existe.
+    chain: shalom -> RESIDE_EM -> yisrael
+    estado: proposed
+END ITEM
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    passage: Psa 128:6
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: bênção: ver os netos e o bem de Israel
+    contexto: alianca; fartura
+    trecho_kjv: thou shalt see thy children's children, and peace upon Israel
+    trecho_he: וּרְאֵה־בָנִים לְבָנֶיךָ שָׁלוֹם
+    evidencia: thou é o sujeito do verbo ver (raah) dirigido ao homem (gever); shalom (shalom) é o segundo objeto visto junto com os filhos (ben), o que ele verá.
+    chain: raah_v -> INCIDE_SOBRE -> shalom
+    estado: proposed
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @1rs_15_14
+END SOURCE
+
+ITEM @1rs_15_14
+    verso: 1Rs 15.14
+    passage: 1Ki 15:14
+    palavra: 8
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: coração do rei Asa foi inteiro toda a vida
+    contexto: coracao
+    trecho_kjv: But the high places were not removed: nevertheless Asa's heart was perfect with the LORD all his days.
+    trecho_he: לְבַב־אָסָא הָיָה שָׁלֵם
+    evidencia: «levav asa hayah shalem»: shalem é dito do coração de Asa.
+    chain: shalem -> QUALIFICA -> levav
+    estado: revised
+    revisao: Revisão automática: antes, levav EXERCE shalem
+END ITEM
+
+ITEM @1rs_15_14
+    verso: 1Rs 15.14
+    passage: 1Ki 15:14
+    palavra: 8
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: coração do rei Asa foi inteiro toda a vida
+    contexto: coracao
+    trecho_kjv: Asa's heart was perfect with the LORD all his days
+    trecho_he: שָׁלֵם עִם־יְהוָה
+    evidencia: Asa é o genitivo possessivo que determina levav (coração); levav é o sujeito da oração com hayah (verbo ser) e shalem (adjetivo) como predicado; yhwh é introduzido pela preposição im (com), indicando a quem o coração era completo.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: O adjetivo shalem é usado como predicado da oração com hayah ('era completo'), não como verbo.
+    estado: proposed
+END ITEM

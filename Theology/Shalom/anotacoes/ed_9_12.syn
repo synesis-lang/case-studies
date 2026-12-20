@@ -1,0 +1,62 @@
+SOURCE @ed_9_12
+END SOURCE
+
+ITEM @ed_9_12
+    verso: Ed 9.12
+    passage: Ezr 9:12
+    palavra: 12
+    forma_he: שְׁלֹמָם
+    translit: shelomam
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Esdras lembra a proibição de buscar o bem dos povos da terra
+    contexto: cidade
+    trecho_kjv: nor seek their peace or their wealth for ever
+    trecho_he: שְׁלֹמָם
+    evidencia: [implícito] the people (am) é o referente do sufixo pronominal em shelomam (shelomam); o sujeito do verbo seek (darash) é rosh, yachas, ezra, kohen, levi_n, melekh, e o objeto é shalom (shelomam) coordenado com tovah (vetovatam). A negação al (velo tidreshu) torna a ordem uma proibição.
+    chain: am -> EXERCE -> shalom
+    nota: O imperativo negativo hebraico (velo tidreshu) é traduzido pela KJV como 'nor seek', mantendo a forma de ordem.
+    estado: proposed
+END ITEM
+
+ITEM @ed_9_12
+    verso: Ed 9.12
+    passage: Ezr 9:12
+    palavra: 12
+    forma_he: שְׁלֹמָם
+    translit: shelomam
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Esdras lembra a proibição de buscar o bem dos povos da terra
+    contexto: cidade
+    trecho_kjv: nor seek their peace or their wealth for ever
+    trecho_he: שְׁלֹמָם וְטוֹבָתָם
+    evidencia: the people (am) é o referente do sufixo pronominal em shelomam (shelomam); o sujeito do verbo seek (darash) é rosh, yachas, ezra, kohen, levi_n, melekh, e o objeto é shalom (shelomam) coordenado com tovah (vetovatam). A negação al (velo tidreshu) torna a ordem uma proibição.
+    chain: shalom -> ASSOCIA_SE_A -> tov_a
+    nota: O imperativo negativo hebraico (velo tidreshu) é traduzido pela KJV como 'nor seek', mantendo a forma de ordem.
+    estado: proposed
+END ITEM
+
+ITEM @ed_9_12
+    verso: Ed 9.12
+    passage: Ezr 9:12
+    palavra: 12
+    forma_he: שְׁלֹמָם
+    translit: shelomam
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Esdras lembra a proibição de buscar o bem dos povos da terra
+    contexto: cidade
+    trecho_kjv: nor seek their peace or their wealth for ever
+    trecho_he: שְׁלֹמָם
+    evidencia: [implícito] "velo tidreshu shelomam" — os cabeças (rosh) buscam a paz deles
+    chain: rosh -> DESEJA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

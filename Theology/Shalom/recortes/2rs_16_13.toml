@@ -1,0 +1,50 @@
+# Recorte 2Rs 16.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_16_13"
+versos = "2Rs 16.13"
+passage = "2Ki 16:13"
+contexto = "2Rs 16.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 16.13"
+kjv = "And he burnt his burnt offering and his meat offering, and poured his drink offering, and sprinkled the blood of his peace offerings, upon the altar."
+he = "וַיַּקְטֵר אֶת־עֹלָתוֹ וְאֶת־מִנְחָתוֹ וַיַּסֵּךְ אֶת־נִסְכּוֹ וַיִּזְרֹק אֶת־דַּם־הַשְּׁלָמִים אֲשֶׁר־לוֹ עַל־הַמִּזְבֵּחַ׃"
+translit = "vayaqter et olato veet minchato vayasekh et nisko vayizroq et dam hashelamim asher lo al hamizbeach"
+contexto_referencia = "2Rs 16.10-16"
+contexto_kjv = "(10) And king Ahaz went to Damascus to meet Tiglath-pileser king of Assyria, and saw an altar that was at Damascus: and king Ahaz sent to Urijah the priest the fashion of the altar, and the pattern of it, according to all the workmanship thereof. (11) And Urijah the priest built an altar according to all that king Ahaz had sent from Damascus: so Urijah the priest made it against king Ahaz came from Damascus. (12) And when the king was come from Damascus, the king saw the altar: and the king approached to the altar, and offered thereon. (13) And he burnt his burnt offering and his meat offering, and poured his drink offering, and sprinkled the blood of his peace offerings, upon the altar. (14) And he brought also the brasen altar, which was before the LORD, from the forefront of the house, from between the altar and the house of the LORD, and put it on the north side of the altar. (15) And king Ahaz commanded Urijah the priest, saying, Upon the great altar burn the morning burnt offering, and the evening meat offering, and the king's burnt sacrifice, and his meat offering, with the burnt offering of all the people of the land, and their meat offering, and their drink offerings; and sprinkle upon it all the blood of the burnt offering, and all the blood of the sacrifice: and the brasen altar shall be for me to enquire by. (16) Thus did Urijah the priest, according to all that king Ahaz commanded."
+
+[palavras]
+lista = [
+    "1 | vayaqter | NÓ qatar | verbo | he made smoke | sujeito: melekh",
+    "3 | olato | NÓ olah | subst. | offering",
+    "3 | olato | pronome 'his burnt' = melekh",
+    "5 | minchato | NÓ minchah | subst. | offering",
+    "5 | minchato | pronome 'his grain' = melekh",
+    "6 | vayasekh | NÓ nasakh | verbo | he poured out | sujeito: melekh",
+    "8 | nisko | NÓ nesekh | subst. | offering",
+    "8 | nisko | pronome 'his drink' = melekh",
+    "9 | vayizroq | NÓ zaraq | verbo | he sprinkled | sujeito: melekh; objeto: dam",
+    "11 | dam | NÓ dam | subst. | the blood",
+    "12 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "14 | lo | pronome 'him' = melekh",
+    "16 | hamizbeach | NÓ mizbeach | subst. | altar",
+]
+referentes_fora_do_verso = ["melekh"]
+nomes_no_contexto = ["achaz", "ashur", "dameseq", "tiglat", "uriyah", "yhwh"]
+
+[analise]
+formas = ["1 וַיַּקְטֵר", "2 אֶת־", "3 עֹלָתוֹ", "4 וְאֶת־", "5 מִנְחָתוֹ", "6 וַיַּסֵּךְ", "7 אֶת־", "8 נִסְכּוֹ", "9 וַיִּזְרֹק", "10 אֶת־", "11 דַּם־", "12 הַשְּׁלָמִים", "13 אֲשֶׁר־", "14 לוֹ", "15 עַל־", "16 הַמִּזְבֵּחַ"]
+morfologia = ["1 qatar Vhw3ms", "3 olah Ncfsc sufixo", "5 minchah Ncfsc sufixo", "6 nasakh Vhw3ms", "8 nesekh Ncmsc sufixo", "9 zaraq Vqw3ms", "11 dam Ncmsc", "12 shelem Ncmpa", "16 mizbeach Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Rs 16.13"
+palavra = 12
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

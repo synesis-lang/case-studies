@@ -1,0 +1,62 @@
+SOURCE @ex_21_34
+END SOURCE
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    palavra: 3
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Dono do poço indeniza pela morte do animal
+    trecho_kjv: The owner of the pit shall make it good
+    evidencia: [implícito] baal é o sujeito do verbo yeshalem (shalam), indicado pela forma verbal Vpi3ms; kesef é o objeto da compensação, no papel de preço pago.
+    chain: baal -> EXERCE -> shalam
+    nota: O KJV traduz yeshalem como 'make it good', sem correspondente direto com a raiz שׁלם.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: בַּעַל הַבּוֹר יְשַׁלֵּם כֶּסֶף
+    passage: Exo 21:34
+    contexto: Ex 21.31-22.1
+    estado: proposed
+END ITEM
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    palavra: 3
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Dono do poço indeniza pela morte do animal
+    trecho_kjv: The owner of the pit shall make it good
+    evidencia: kesef é o objeto da compensação expressa pelo verbo yeshalem (shalam); o dono do poço paga em prata.
+    chain: shalam -> INCIDE_SOBRE -> kesef
+    nota: O KJV traduz yeshalem como 'make it good', sem correspondente direto com a raiz שׁלם.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם כֶּסֶף
+    passage: Exo 21:34
+    contexto: Ex 21.31-22.1
+    estado: proposed
+END ITEM
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    palavra: 3
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Dono do poço indeniza pela morte do animal
+    trecho_kjv: The owner of the pit shall make it good
+    evidencia: [implícito] baal é o sujeito da forma verbal yeshalem (shalam), Vpi3ms; o dono do poço é quem compensa.
+    chain: baal -> EXERCE -> shalam
+    nota: O KJV traduz yeshalem como 'make it good', sem correspondente direto com a raiz שׁלם.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: בַּעַל הַבּוֹר יְשַׁלֵּם
+    passage: Exo 21:34
+    contexto: Ex 21.31-22.1
+    estado: proposed
+END ITEM

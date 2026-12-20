@@ -1,0 +1,22 @@
+SOURCE @sl_120_7
+END SOURCE
+
+ITEM @sl_120_7
+    verso: Sl 120.7
+    passage: Psa 120:7
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: salmista quer paz e os outros querem guerra
+    contexto: convivio; acordo
+    trecho_kjv: I am for peace: but when I speak, they are for war
+    trecho_he: שָׁלוֹם וְכִי אֲדַבֵּר הֵמָּה לַמִּלְחָמָה
+    evidencia: A partícula adversativa ve (but) opõe shalom (peace) a milchamah (war), antítese explícita entre as duas posições.
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: O salmista não é o autor do verso; o referente implícito é o eu da primeira pessoa.
+    estado: proposed
+END ITEM

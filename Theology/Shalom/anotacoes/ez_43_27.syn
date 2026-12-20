@@ -1,0 +1,82 @@
+SOURCE @ez_43_27
+END SOURCE
+
+ITEM @ez_43_27
+    verso: Ez 43.27
+    passage: Ezk 43:27
+    palavra: 15
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do novo templo começa a ser usado
+    contexto: oferta
+    trecho_kjv: the priests shall make your burnt offerings upon the altar, and your peace offerings
+    trecho_he: עוֹלוֹתֵיכֶם וְאֶת־שַׁלְמֵיכֶם
+    evidencia: O texto lista shelem (shalmekhem) ao lado de olah (olotekhem) como objeto coordenado do verbo asah (yaasu), ambos oferecidos sobre o altar (mizbeach).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'offerings' sem distinguir o tipo; o hebraico שַׁלְמֵי (shalmey) é o plural de shelem, termo técnico de sacrifício.
+    estado: proposed
+END ITEM
+
+ITEM @ez_43_27
+    verso: Ez 43.27
+    passage: Ezk 43:27
+    palavra: 15
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do novo templo começa a ser usado
+    contexto: oferta
+    trecho_kjv: the priests shall make your burnt offerings upon the altar, and your peace offerings
+    trecho_he: יַעֲשׂוּ הַכֹּהֲנִים עַל־הַמִּזְבֵּחַ אֶת־עוֹלוֹתֵיכֶם וְאֶת־שַׁלְמֵיכֶם
+    evidencia: shelem é subst., não verbo; INCIDE_SOBRE exige verbo, e o altar é o lugar ('al hamizbeach'), não o objeto do subst.
+    chain: asah -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE mizbeach
+END ITEM
+
+ITEM @ez_43_27
+    verso: Ez 43.27
+    passage: Ezk 43:27
+    palavra: 15
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do novo templo começa a ser usado
+    contexto: oferta
+    trecho_kjv: the priests shall make your burnt offerings upon the altar, and your peace offerings
+    trecho_he: הַכֹּהֲנִים עַל־הַמִּזְבֵּחַ אֶת־עוֹלוֹתֵיכֶם וְאֶת־שַׁלְמֵיכֶם
+    evidencia: hakohanim ... veet shalmekhem — os sacerdotes trazem as ofertas de paz
+    chain: kohen -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @ez_43_27
+    verso: Ez 43.27
+    passage: Ezk 43:27
+    palavra: 15
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do novo templo começa a ser usado
+    contexto: oferta
+    trecho_kjv: the priests shall make your burnt offerings upon the altar, and your peace offerings
+    trecho_he: שַׁלְמֵיכֶם
+    evidencia: [implícito] o pronome 'your peace' marca os possessores das ofertas
+    chain: ben_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,50 @@
+# Recorte Dn 6.25 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dn_6_25"
+versos = "Dn 6.25"
+passage = "Dan 6:25"
+contexto = "Dn 6.22-28"
+verso_hebraico = "6.26"
+observacao = ""
+
+[texto]
+referencia = "Dn 6.25"
+kjv = "Then king Darius wrote unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you."
+he = "בֵּאדַיִן דָּרְיָוֶשׁ מַלְכָּא כְּתַב לְכָל־עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן יִשְׂגֵּא׃"
+translit = "bedayin daryavesh malka ketav lekhal ammaya umaya velishanaya di dayrin bekhal ara shelamkhon yisge"
+contexto_referencia = "Dn 6.22-28"
+contexto_kjv = "(22) My God hath sent his angel, and hath shut the lions' mouths, that they have not hurt me: forasmuch as before him innocency was found in me; and also before thee, O king, have I done no hurt. (23) Then was the king exceeding glad for him, and commanded that they should take Daniel up out of the den. So Daniel was taken up out of the den, and no manner of hurt was found upon him, because he believed in his God. (24) And the king commanded, and they brought those men which had accused Daniel, and they cast them into the den of lions, them, their children, and their wives; and the lions had the mastery of them, and brake all their bones in pieces or ever they came at the bottom of the den. (25) Then king Darius wrote unto all people, nations, and languages, that dwell in all the earth; Peace be multiplied unto you. (26) I make a decree, That in every dominion of my kingdom men tremble and fear before the God of Daniel: for he is the living God, and stedfast for ever, and his kingdom that which shall not be destroyed, and his dominion shall be even unto the end. (27) He delivereth and rescueth, and he worketh signs and wonders in heaven and in earth, who hath delivered Daniel from the power of the lions. (28) So this Daniel prospered in the reign of Darius, and in the reign of Cyrus the Persian."
+
+[palavras]
+lista = [
+    "2 | daryavesh | NÓ daryavesh_n | subst. | Darius",
+    "3 | malka | NÓ melekh_n | subst. | the",
+    "4 | ketav | NÓ ketav_v | verbo | he wrote | sujeito: daryavesh_n",
+    "5 | lekhal | NÓ kol_n | subst. | all",
+    "6 | ammaya | NÓ am_n | subst. | the",
+    "7 | umaya | NÓ umah_n | subst. | the",
+    "8 | velishanaya | NÓ lishan | subst. | the",
+    "11 | dayrin | NÓ dur | verbo | [were] dwelling | sujeito: am_n, umah_n, lishan",
+    "12 | bekhal | NÓ kol_n | subst. | all",
+    "13 | ara | NÓ ara | subst. | the",
+    "14 | shelamkhon | NÓ shelam | subst. | peace",
+    "14 | shelamkhon | pronome 'your' = am_n, umah_n, lishan",
+    "15 | yisge | NÓ sega | verbo | may it increase | sujeito: shelam",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["daniyel", "koresh_n"]
+
+[analise]
+formas = ["1 בֵּאדַיִן", "2 דָּרְיָוֶשׁ", "3 מַלְכָּא", "4 כְּתַב", "5 לְכָל־", "6 עַמְמַיָּא", "7 אֻמַיָּא", "8 וְלִשָּׁנַיָּא", "9 דִּי־", "11 דָיְרִין", "12 בְּכָל־", "13 אַרְעָא", "14 שְׁלָמְכוֹן", "15 יִשְׂגֵּא"]
+morfologia = ["2 daryavesh_n Np", "3 melekh_n Ncmsd", "4 ketav_v Vqp3ms", "5 kol_n Ncmsc", "6 am_n Ncmpd", "7 umah_n Ncfpd", "8 lishan Ncmpd", "11 dur Vqrmpa", "12 kol_n Ncmsc", "13 ara Ncfsd", "14 shelam Ncmsc sufixo", "15 sega Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Dn 6.25"
+palavra = 14
+forma_he = "שְׁלָמְכוֹן"
+translit = "shelamkhon"
+lema = "shelam"
+strong = "H8001"
+morfologia = "Ncmsc"
+termo_kjv = "Peace"
+glosa = "peace"

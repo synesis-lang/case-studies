@@ -1,0 +1,42 @@
+SOURCE @ex_22_13
+END SOURCE
+
+ITEM @ex_22_13
+    verso: Ex 22.13
+    passage: Exo 22:13
+    palavra: 8
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: delimitado
+    situacao: quem guardava o animal não paga se uma fera o despedaçou
+    contexto: restituicao
+    trecho_kjv: he shall not make good that which was torn
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] he é o sujeito do verbo yeshalem (shalam), negado por lo; o objeto é terefah (animal despedaçado), o que não seria indenizado. A negação indica que o guardião fica dispensado de restituir.
+    chain: rea -> EXERCE -> shalam
+    nota: A KJV traduz yeshalem como 'make good', não como 'restituir' ou 'pagar'; o hebraico é hifil de shalam, usado em Ex 22.12 e 22.14 com o sentido de restituição.
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_13
+    verso: Ex 22.13
+    passage: Exo 22:13
+    palavra: 8
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: delimitado
+    situacao: quem guardava o animal não paga se uma fera o despedaçou
+    contexto: restituicao
+    trecho_kjv: he shall not make good that which was torn
+    trecho_he: הַטְּרֵפָה לֹא יְשַׁלֵּם
+    evidencia: he é o sujeito do verbo yeshalem (shalam), negado por lo; o objeto é terefah (animal despedaçado), o que não seria indenizado. A negação indica que o guardião fica dispensado de restituir.
+    chain: shalam -> INCIDE_SOBRE -> terefah
+    nota: A KJV traduz yeshalem como 'make good', não como 'restituir' ou 'pagar'; o hebraico é hifil de shalam, usado em Ex 22.12 e 22.14 com o sentido de restituição.
+    estado: proposed
+END ITEM

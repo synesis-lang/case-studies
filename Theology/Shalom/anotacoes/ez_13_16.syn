@@ -1,0 +1,42 @@
+SOURCE @ez_13_16
+END SOURCE
+
+ITEM @ez_13_16
+    verso: Ez 13.16
+    passage: Ezk 13:16
+    palavra: 9
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: profetas têm visões de bem para Jerusalém
+    contexto: engano; cidade
+    trecho_kjv: To wit, the prophets of Israel which prophesy concerning Jerusalem, and which see visions of peace for her, and there is no peace, saith the Lord GOD.
+    trecho_he: חֲזוֹן שָׁלֹם
+    evidencia: 'vehachozim lah chazon shalom' é cadeia de constructo ('visões de paz'), não termos coordenados em série.
+    chain: shalom -> QUALIFICA -> chazon
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A chazon
+END ITEM
+
+ITEM @ez_13_16
+    verso: Ez 13.16
+    passage: Ezk 13:16
+    palavra: 11
+    forma_he: שָׁלֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Deus nega o bem que os profetas anunciam
+    contexto: falta; engano
+    trecho_kjv: and there is no peace, saith the Lord GOD
+    trecho_he: שָׁלֹם
+    evidencia: [implícito] há (ein = não há) é a negação existencial; shalom é o sujeito da ausência declarada por yhwh (adonay yehovih), que fala por neum (declaração).
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: A negação ein (אֵין) declara ausência; yhwh é o que pronuncia a declaração por meio de neum.
+    estado: proposed
+END ITEM

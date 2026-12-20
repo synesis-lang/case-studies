@@ -1,0 +1,22 @@
+SOURCE @jr_38_22
+END SOURCE
+
+ITEM @jr_38_22
+    verso: Jr 38.22
+    palavra: 20
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: As mulheres descrevem como os amigos do rei o trataram
+    trecho_kjv: thy friends have set thee on, and have prevailed against thee
+    evidencia: anshe (ish) é o sujeito do verbo que prevailed (yakhol) contra o rei (melekh); shelomekha (shalom) é o objeto dessa ação — os 'homens da tua paz' do rei. A KJV traduz 'thy friends' sem correspondente direto com shalom.
+    chain: ish -> EXERCE -> yakhol -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz shelomekha como 'friends', perdendo a tradução literal 'your peace'. O hebraico diz anshe shelomekha — 'os homens da tua paz', indicando os relacionistas do rei.
+    forma_he: שְׁלֹמֶךָ
+    translit: shelomekha
+    trecho_he: וְיָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ
+    passage: Jer 38:22
+    contexto: Jr 38.19-25
+    estado: proposed
+END ITEM

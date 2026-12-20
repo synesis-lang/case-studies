@@ -1,0 +1,142 @@
+SOURCE @2rs_4_26
+END SOURCE
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 7
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: Run now, I pray thee, to meet her, and say unto her, Is it well with thee
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] gechazi é o sujeito do verbo say (amar) que transmite a pergunta; shalom é o objeto da pergunta sobre em, a mulher.
+    chain: gechazi -> ANUNCIA -> shalom
+    nota: As três perguntas com hashalom (palavras 7, 9, 11) são fórmulas de saudação; cada uma tem destinatário diferente.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 7
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: Run now, I pray thee, to meet her, and say unto her, Is it well with thee
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] gechazi é o sujeito do verbo say (amar) que transmite a pergunta; shalom é o objeto da pergunta sobre em, a mulher.
+    chain: shalom -> DIRIGE_SE_A -> em
+    nota: As três perguntas com hashalom (palavras 7, 9, 11) são fórmulas de saudação; cada uma tem destinatário diferente.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 9
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: is it well with thy husband
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o marido (ish) da mulher.
+    chain: gechazi -> ANUNCIA -> shalom
+    nota: Terceira das três perguntas de saudação no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 9
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: is it well with thy husband
+    trecho_he: הֲשָׁלוֹם לְאִישֵׁךְ
+    evidencia: gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o marido (ish) da mulher.
+    chain: shalom -> DIRIGE_SE_A -> ish
+    nota: Terceira das três perguntas de saudação no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 11
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: is it well with the child
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o filho (yeled).
+    chain: gechazi -> ANUNCIA -> shalom
+    nota: Terceira das três perguntas de saudação no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 11
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: is it well with the child
+    trecho_he: הֲשָׁלוֹם לַיָּלֶד
+    evidencia: gechazi transmite a pergunta; shalom é o objeto da pergunta sobre o filho (yeled).
+    chain: shalom -> DIRIGE_SE_A -> yeled
+    nota: Terceira das três perguntas de saudação no versículo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_26
+    verso: 2Rs 4.26
+    passage: 2Ki 4:26
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+    contexto: noticias; saude
+    trecho_kjv: And she answered, It is well
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] em é o sujeito do verbo say (amar) que declara shalom como resposta à pergunta.
+    chain: em -> ANUNCIA -> shalom
+    nota: Resposta afirmativa à saudação; a partícula interrogativa he não aparece.
+    estado: proposed
+END ITEM

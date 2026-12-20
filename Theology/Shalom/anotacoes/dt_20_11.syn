@@ -1,0 +1,64 @@
+SOURCE @dt_20_11
+END SOURCE
+
+ITEM @dt_20_11
+    verso: Dt 20.11
+    passage: Deu 20:11
+    palavra: 3
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cidade que aceita a rendição abre as portas
+    contexto: acordo
+    trecho_kjv: if it make thee answer of peace, and open unto thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] shalom (shalom) é o objeto do verbo anah_v (taankha), cuja forma é verbal: a cidade dá resposta de shalom. O sujeito é a cidade (ir), referida fora do verso. O resultado é a submissão da cidade ao Israel.
+    chain: ir -> CONCEDE -> shalom
+    nota: A forma taankha é verbal (anah_v), não o verbo anah_v 'profetizar'; a KJV traduz 'make thee answer of peace'.
+    estado: to_confirm
+    revisao: Revisão automática: "se ela fizer resposta de paz" — a cidade fala/anuncia a paz; pode ler-se como concessão (estabelecer a paz) ou como fala (anah toma shalom como objeto).
+END ITEM
+
+ITEM @dt_20_11
+    verso: Dt 20.11
+    passage: Deu 20:11
+    palavra: 3
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cidade que aceita a rendição abre as portas
+    contexto: acordo
+    trecho_kjv: if it make thee answer of peace, and open unto thee
+    trecho_he: שָׁלוֹם [...] לָמַס
+    evidencia: shalom (shalom) é o objeto do verbo anah_v (taankha), cuja forma é verbal: a cidade dá resposta de shalom. O sujeito é a cidade (ir), referida fora do verso. O resultado é a submissão da cidade ao Israel.
+    chain: shalom -> RESULTA_EM -> mas
+    nota: A forma taankha é verbal (anah_v), não o verbo anah_v 'profetizar'; a KJV traduz 'make thee answer of peace'.
+    estado: to_confirm
+    revisao: Revisão automática: "todo o povo... será trabalho para ti" — mas é o que o povo se torna (yihyu lekha lamas); ligar mas à paz só por consequência do condicional.
+END ITEM
+
+ITEM @dt_20_11
+    verso: Dt 20.11
+    passage: Deu 20:11
+    palavra: 3
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cidade que aceita a rendição abre as portas
+    contexto: acordo
+    trecho_kjv: if it make thee answer of peace, and open unto thee
+    trecho_he: שָׁלוֹם תַּעַנְךָ
+    evidencia: "fazer resposta de paz": o verbo anah tem shalom como objeto.
+    chain: anah_v -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

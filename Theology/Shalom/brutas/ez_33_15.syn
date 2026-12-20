@@ -1,0 +1,22 @@
+SOURCE @ez_33_15
+END SOURCE
+
+ITEM @ez_33_15
+    verso: Ez 33.15
+    palavra: 5
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ímpar devolve o penhor e restitui o subtraído
+    trecho_kjv: give again that he had robbed
+    evidencia: O sujeito do verbo yeshalem (shalam) é rasha_a, indicado pelo sujeito do verbo anterior halakh (rasha); o objeto direto é gezelah, o subtraído que será restituído.
+    chain: rasha_a -> EXERCE -> shalam -> INCIDE_SOBRE -> gezelah
+    nota: A KJV traduz yeshalem como 'give again', sem correspondente direto de 'restituir' ou 'pagar'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: רָשָׁע גְּזֵלָה יְשַׁלֵּם
+    passage: Ezk 33:15
+    contexto: Ez 33.12-18
+    estado: proposed
+END ITEM

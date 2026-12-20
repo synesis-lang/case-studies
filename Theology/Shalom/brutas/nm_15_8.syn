@@ -1,0 +1,23 @@
+SOURCE @nm_15_8
+END SOURCE
+
+ITEM @nm_15_8
+    verso: Nm 15.8
+    palavra: 11
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferta de um novilho ao Senhor em três tipos
+    trecho_kjv: And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD:
+    evidencia: shelem (shelem) é coordenado com olah (olah) e zevach (zevach) como objeto da oferta do novilho (ben_n), em série de três tipos de sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A preposição le (para) com neder (neder) liga shelem (shelem) ao cumprimento do voto, mas neder não é nó do recorte.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: עֹלָה אוֹ־זָבַח לְפַלֵּא־נֶדֶר אוֹ־שְׁלָמִים לַיהוָה
+    passage: Num 15:8
+    contexto: Nm 15.5-11
+    estado: proposed
+END ITEM

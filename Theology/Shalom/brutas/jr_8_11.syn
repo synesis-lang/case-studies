@@ -1,0 +1,62 @@
+SOURCE @jr_8_11
+END SOURCE
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    palavra: 9
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas proclamam shalom duas vezes ao povo
+    trecho_kjv: saying, Peace, peace
+    evidencia: [implícito] navi, kohen é o sujeito do verbo amar (amar) que proclama shalom (shalom) repetidamente; o objeto do verbo é shalom (shalom), o que eles dizem.
+    chain: navi -> ANUNCIA -> shalom
+    nota: As duas ocorrências de shalom (palavras 9 e 10) formam a proclamação repetida dos profetas; a segunda (palavra 10) é registrada separadamente.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לֵאמֹר שָׁלוֹם שָׁלוֹם
+    passage: Jer 8:11
+    contexto: Jr 8.8-14
+    estado: proposed
+END ITEM
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas proclamam shalom duas vezes ao povo
+    trecho_kjv: saying, Peace, peace
+    evidencia: [implícito] navi, kohen é o sujeito do verbo amar (amar) que proclama shalom (shalom) repetidamente; shalom (shalom) é o objeto proclamado.
+    chain: navi -> ANUNCIA -> shalom
+    nota: Segunda ocorrência da proclamação repetida; shalom (palavra 10) reforça a primeira (palavra 9).
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לֵאמֹר שָׁלוֹם שָׁלוֹם
+    passage: Jer 8:11
+    contexto: Jr 8.8-14
+    estado: proposed
+END ITEM
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: texto afirma que não há shalom
+    trecho_kjv: when there is no peace
+    evidencia: [implícito] a oração com waw e ein (sem verbo) declara ausência de shalom (shalom); a negação ein (אֵין) é o marcador gramatical que nega a existência de shalom (shalom).
+    chain: shalom -> OPOE_SE_A -> shever
+    nota: A negação ein (אֵין) declara que shalom não existe; a oposição com shever (fratura) é implícita: onde deveria haver restauração da fratura, não há shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאֵין שָׁלוֹם
+    passage: Jer 8:11
+    contexto: Jr 8.8-14
+    estado: proposed
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @lv_26_6
+END SOURCE
+
+ITEM @lv_26_6
+    verso: Lv 26.6
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete dar shalom na terra ao povo obediente
+    trecho_kjv: And I will give peace in the land
+    evidencia: I will (implícito, sujeito elohim do contexto) é o sujeito do verbo give (natan_v), que concede shalom como objeto direto; in (ba) + erets marca a terra como esfera onde shalom é dado.
+    chain: elohim -> CONCEDE -> shalom -> RESIDE_EM -> erets
+    chain: shalom -> DIRIGE_SE_A -> ben_n
+    nota: O sujeito do verbo natan_v não está escrito no versículo; é elohim, que fala no contexto (Lv 26.3-9). O destinatário (ben_n) é o Israel a quem Deus fala.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְנָתַתִּי שָׁלוֹם בָּאָרֶץ
+    passage: Lev 26:6
+    contexto: promessa; bênção; aliança
+    estado: proposed
+END ITEM

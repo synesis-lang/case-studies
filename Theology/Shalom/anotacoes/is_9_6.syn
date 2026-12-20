@@ -1,0 +1,22 @@
+SOURCE @is_9_6
+END SOURCE
+
+ITEM @is_9_6
+    verso: Is 9.6
+    passage: Isa 9:6
+    palavra: 21
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: menino que nasce é chamado príncipe da paz
+    contexto: reino
+    trecho_kjv: his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace
+    trecho_he: שַׂר־שָׁלוֹם
+    evidencia: "sar shalom" é genitivo de qualidade ("príncipe de paz"), não coordenação.
+    chain: shalom -> QUALIFICA -> sar
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A sar
+END ITEM

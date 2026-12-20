@@ -1,0 +1,43 @@
+SOURCE @na_1_15
+END SOURCE
+
+ITEM @na_1_15
+    verso: Na 1.15
+    palavra: 7
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro anuncia sobre os montes
+    trecho_kjv: Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace!
+    evidencia: the feet (ragle) do him that publisheth (mashmia) shalom (shalom); shalom é o objeto do verbo proclamar, e ragle é o meio de basar (mevaser), o mensageiro que anuncia.
+    chain: mashmia -> INCIDE_SOBRE -> shalom
+    chain: ragle -> MEIO_DE -> mevaser
+    nota: O mensageiro que anuncia (mevaser) não é nó da raiz שׁלם; a cadeia registra shalom como objeto de mashmia e ragle como meio de mevaser.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם
+    passage: Na 1:15
+    contexto: Na 1.12-2.3
+    estado: proposed
+END ITEM
+
+ITEM @na_1_15
+    verso: Na 1.15
+    palavra: 11
+    lema: shalam
+    termo_kjv: perform
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Judá é ordenado a cumprir seus votos
+    trecho_kjv: O Judah, keep thy solemn feasts, perform thy vows
+    evidencia: [implícito] tu (Judá, yehudah) é o sujeito do verbo shalemi (pagar); o objeto é nedarayikh (teus votos). O imperativo ordena Judá a cumprir o que prometeu.
+    chain: yehudah -> EXERCE -> shalam -> INCIDE_SOBRE -> neder
+    nota: A KJV traduz shalam como 'perform', sem correspondente direto com 'pagar' ou 'cumprir'.
+    forma_he: שַׁלְּמִי
+    translit: shalemi
+    trecho_he: חָגִּי יְהוּדָה חַגַּיִךְ שַׁלְּמִי נְדָרָיִךְ
+    passage: Na 1:15
+    contexto: Na 1.12-2.3
+    estado: proposed
+END ITEM

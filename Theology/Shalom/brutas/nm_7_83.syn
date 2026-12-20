@@ -1,0 +1,22 @@
+SOURCE @nm_7_83
+END SOURCE
+
+ITEM @nm_7_83
+    verso: Nm 7.83
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois e animais no dia da dedicação do altar
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Ahira the son of Enan.
+    evidencia: sacrifice (zevach) é o substantivo que qualifica o tipo de oferta; shelem (hashelamim) designa a categoria do sacrifício oferecido por Ahira.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural definitiva hashelamim.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: לְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:83
+    contexto: Nm 7.80-86
+    estado: proposed
+END ITEM

@@ -1,0 +1,45 @@
+# Recorte Pv 16.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_16_7"
+versos = "Pv 16.7"
+passage = "Pro 16:7"
+contexto = "Pv 16.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 16.7"
+kjv = "When a man's ways please the LORD, he maketh even his enemies to be at peace with him."
+he = "בִּרְצוֹת יְהוָה דַּרְכֵי־אִישׁ גַּם־אוֹיְבָיו יַשְׁלִם אִתּוֹ׃"
+translit = "birtsot YHWH darkhe ish gam oyvayv yashlim ito"
+contexto_referencia = "Pv 16.4-10"
+contexto_kjv = "(4) The LORD hath made all things for himself: yea, even the wicked for the day of evil. (5) Every one that is proud in heart is an abomination to the LORD: though hand join in hand, he shall not be unpunished. (6) By mercy and truth iniquity is purged: and by the fear of the LORD men depart from evil. (7) When a man's ways please the LORD, he maketh even his enemies to be at peace with him. (8) Better is a little with righteousness than great revenues without right. (9) A man's heart deviseth his way: but the LORD directeth his steps. (10) A divine sentence is in the lips of the king: his mouth transgresseth not in judgment."
+
+[palavras]
+lista = [
+    "1 | birtsot | NÓ ratsah | verbo | is pleased with | sujeito: derekh; objeto: yhwh",
+    "2 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "3 | darkhe | NÓ derekh | subst. | [the] ways",
+    "4 | ish | NÓ ish | subst. | of a person",
+    "6 | oyvayv | NÓ ayav | verbo | enemies",
+    "6 | oyvayv | pronome 'his' = ish",
+    "7 | yashlim | NÓ shalam | verbo | he causes to be at peace | sujeito: yhwh",
+    "8 | ito | pronome 'him' = ish",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 בִּרְצוֹת", "2 יְהוָה", "3 דַּרְכֵי־", "4 אִישׁ", "5 גַּם־", "6 אוֹיְבָיו", "7 יַשְׁלִם", "8 אִתּוֹ"]
+morfologia = ["1 ratsah Vqc", "2 yhwh Np", "3 derekh Ncbpc", "4 ish Ncmsa", "6 ayav Vqrmpc sufixo", "7 shalam Vhi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 16.7"
+palavra = 7
+forma_he = "יַשְׁלִם"
+translit = "yashlim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhi3ms"
+termo_kjv = "peace"
+glosa = "he causes to be at peace"

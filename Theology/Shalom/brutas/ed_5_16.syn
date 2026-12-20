@@ -1,0 +1,22 @@
+SOURCE @ed_5_16
+END SOURCE
+
+ITEM @ed_5_16
+    verso: Ed 5.16
+    palavra: 18
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: negada
+    alcance: delimitado
+    situacao: A construção do templo está incompleta até agora
+    trecho_kjv: and yet it is not finished
+    evidencia: [implícito] it é o sujeito do particípio shelim (shelem_ar), referindo-se ao house (bayit_n) que está sendo construído desde a fundação de Sheshbazzar; a negação vela marca que a construção não foi completada.
+    chain: shelem_ar -> DIRIGE_SE_A -> bayit_n
+    nota: Verbo aramaico em particípio, traduzido pela KJV como "finished" na voz passiva "it is not finished".
+    forma_he: שְׁלִם
+    translit: shelim
+    trecho_he: וּמִן־אֱדַיִן וְעַד־כְּעַן מִתְבְּנֵא וְלָא שְׁלִם
+    passage: Ezr 5:16
+    contexto: Ed 5.13-6.2
+    estado: proposed
+END ITEM

@@ -1,0 +1,52 @@
+# Recorte Ex 18.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_18_7"
+versos = "Ex 18.7"
+passage = "Exo 18:7"
+contexto = "Ex 18.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 18.7"
+kjv = "And Moses went out to meet his father in law, and did obeisance, and kissed him; and they asked each other of their welfare; and they came into the tent."
+he = "וַיֵּצֵא מֹשֶׁה לִקְרַאת חֹתְנוֹ וַיִּשְׁתַּחוּ וַיִּשַּׁק־לוֹ וַיִּשְׁאֲלוּ אִישׁ־לְרֵעֵהוּ לְשָׁלוֹם וַיָּבֹאוּ הָאֹהֱלָה׃"
+translit = "vayetse mosheh liqrat chotno vayishtachu vayishaq lo vayishalu ish lereehu leshalom vayavou haohelah"
+contexto_referencia = "Ex 18.4-10"
+contexto_kjv = "(4) And the name of the other was Eliezer; for the God of my father, said he, was mine help, and delivered me from the sword of Pharaoh: (5) And Jethro, Moses' father in law, came with his sons and his wife unto Moses into the wilderness, where he encamped at the mount of God: (6) And he said unto Moses, I thy father in law Jethro am come unto thee, and thy wife, and her two sons with her. (7) And Moses went out to meet his father in law, and did obeisance, and kissed him; and they asked each other of their welfare; and they came into the tent. (8) And Moses told his father in law all that the LORD had done unto Pharaoh and to the Egyptians for Israel's sake, and all the travail that had come upon them by the way, and how the LORD delivered them. (9) And Jethro rejoiced for all the goodness which the LORD had done to Israel, whom he had delivered out of the hand of the Egyptians. (10) And Jethro said, Blessed be the LORD, who hath delivered you out of the hand of the Egyptians, and out of the hand of Pharaoh, who hath delivered the people from under the hand of the Egyptians."
+
+[palavras]
+lista = [
+    "1 | vayetse | NÓ yatsa | verbo | he went out | sujeito: mosheh",
+    "2 | mosheh | NÓ mosheh | subst. | Moses",
+    "3 | liqrat | NÓ qara_v | verbo | meet | sujeito: mosheh; objeto: choten",
+    "4 | chotno | NÓ choten | verbo | father-in-law",
+    "4 | chotno | pronome 'his' = mosheh",
+    "5 | vayishtachu | NÓ chvh | verbo | he bowed down | sujeito: mosheh",
+    "6 | vayishaq | NÓ nashaq | verbo | he kissed | sujeito: mosheh",
+    "7 | lo | pronome 'him' = choten",
+    "8 | vayishalu | NÓ shaal | verbo | they asked | sujeito: mosheh, choten",
+    "9 | ish | NÓ ish | subst. | each",
+    "10 | lereehu | NÓ rea | subst. | neighbor",
+    "10 | lereehu | pronome 'his' = ish",
+    "11 | leshalom | NÓ shalom | subst. | welfare",
+    "12 | vayavou | NÓ bo | verbo | they went | sujeito: mosheh, choten",
+    "13 | haohelah | NÓ ohel | subst. | the",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["eliezer", "mitsrayim", "paroh", "yhwh", "yisrael", "yitro"]
+
+[analise]
+formas = ["1 וַיֵּצֵא", "2 מֹשֶׁה", "3 לִקְרַאת", "4 חֹתְנוֹ", "5 וַיִּשְׁתַּחוּ", "6 וַיִּשַּׁק־", "7 לוֹ", "8 וַיִּשְׁאֲלוּ", "9 אִישׁ־", "10 לְרֵעֵהוּ", "11 לְשָׁלוֹם", "12 וַיָּבֹאוּ", "13 הָאֹהֱלָה"]
+morfologia = ["1 yatsa Vqw3ms", "2 mosheh Np", "3 qara_v Vqc", "4 choten Vqrmsc sufixo", "5 chvh Vtw3ms", "6 nashaq Vqw3ms", "8 shaal Vqw3mp", "9 ish Ncmsa", "10 rea Ncmsc sufixo", "11 shalom Ncmsa", "12 bo Vqw3mp", "13 ohel Ncmsa sufixo"]
+
+[[ocorrencias]]
+verso = "Ex 18.7"
+palavra = 11
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "welfare"
+glosa = "welfare"

@@ -1,0 +1,42 @@
+SOURCE @jz_4_17
+END SOURCE
+
+ITEM @jz_4_17
+    verso: Jz 4.17
+    passage: Jdg 4:17
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Sísera foge para a tenda de uma família aliada do seu rei
+    contexto: acordo
+    trecho_kjv: for there was peace between Jabin the king of Hazor and the house of Heber the Kenite
+    trecho_he: שָׁלוֹם בֵּין יָבִין
+    evidencia: "shalom ben yavin ... uven bet chever" — a paz existe *entre* Jabin e a casa de Heber, não reside nele; é o parceiro com quem se faz a paz.
+    chain: shalom -> DIRIGE_SE_A -> yavin
+    estado: revised
+    revisao: Revisão automática: antes, shalom RESIDE_EM yavin
+END ITEM
+
+ITEM @jz_4_17
+    verso: Jz 4.17
+    passage: Jdg 4:17
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Sísera foge para a tenda de uma família aliada do seu rei
+    contexto: acordo
+    trecho_kjv: for there was peace between Jabin the king of Hazor and the house of Heber the Kenite
+    trecho_he: שָׁלוֹם בֵּין יָבִין מֶלֶךְ־חָצוֹר וּבֵין בֵּית
+    evidencia: Mesmo o "ben ... uven" liga a paz aos dois lados do acordo (Jabin e a casa de Heber), não a um lugar onde ela habita.
+    chain: shalom -> DIRIGE_SE_A -> bayit
+    estado: revised
+    revisao: Revisão automática: antes, shalom RESIDE_EM bayit
+END ITEM

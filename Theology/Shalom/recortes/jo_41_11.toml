@@ -1,0 +1,44 @@
+# Recorte Jó 41.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_41_11"
+versos = "Jó 41.11"
+passage = "Job 41:11"
+contexto = "Jó 41.8-14"
+verso_hebraico = "41.3"
+observacao = ""
+
+[texto]
+referencia = "Jó 41.11"
+kjv = "Who hath prevented me, that I should repay him? whatsoever is under the whole heaven is mine."
+he = "מִי הִקְדִּימַנִי וַאֲשַׁלֵּם תַּחַת כָּל־הַשָּׁמַיִם לִי־הוּא׃"
+translit = "mi hiqdimani vaashalem tachat kal hashamayim li hu"
+contexto_referencia = "Jó 41.8-14"
+contexto_kjv = "(8) Lay thine hand upon him, remember the battle, do no more. (9) Behold, the hope of him is in vain: shall not one be cast down even at the sight of him? (10) None is so fierce that dare stir him up: who then is able to stand before me? (11) Who hath prevented me, that I should repay him? whatsoever is under the whole heaven is mine. (12) I will not conceal his parts, nor his power, nor his comely proportion. (13) Who can discover the face of his garment? or who can come to him with his double bridle? (14) Who can open the doors of his face? his teeth are terrible round about."
+
+[palavras]
+lista = [
+    "2 | hiqdimani | NÓ qadam | verbo | has",
+    "2 | hiqdimani | pronome 'he confronted me' = asah",
+    "3 | vaashalem | NÓ shalam | verbo | I will repay | sujeito: asah",
+    "5 | kal | NÓ kol | subst. | all",
+    "6 | hashamayim | NÓ shamayim | subst. | heavens",
+    "7 | li | pronome 'me' = asah",
+    "8 | hu | pronome 'it' = shamayim",
+]
+referentes_fora_do_verso = ["asah"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 מִי", "2 הִקְדִּימַנִי", "3 וַאֲשַׁלֵּם", "4 תַּחַת", "5 כָּל־", "6 הַשָּׁמַיִם", "7 לִי־", "8 הוּא"]
+morfologia = ["2 qadam Vhp3ms sufixo", "3 shalam Vpi1cs", "5 kol Ncmsc", "6 shamayim Ncmpa"]
+
+[[ocorrencias]]
+verso = "Jó 41.11"
+palavra = 3
+forma_he = "וַאֲשַׁלֵּם"
+translit = "vaashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "repay"
+glosa = "I will repay"

@@ -1,0 +1,23 @@
+SOURCE @ex_24_5
+END SOURCE
+
+ITEM @ex_24_5
+    verso: Ex 24.5
+    palavra: 10
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: jovens de Israel sacrificam novilhos como oferta a Yahweh
+    trecho_kjv: he sent young men of the children of Israel, which offered burnt offerings, and sacrificed peace offerings of oxen unto the LORD
+    evidencia: os jovens (naar) são o sujeito do verbo sacrificar (zavach) e peace offerings (shelem) é o objeto do sacrifício; burnt offerings (olah) aparece coordenado em série com shelem; unto the LORD (layhvah) indica o destinatário do sacrifício
+    chain: naar -> EXERCE -> zavach -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: zavach -> DIRIGE_SE_A -> yhwh
+    nota: A forma hebraica é shelamim (plural de shelem); a KJV traduz apenas "peace" em "peace offerings".
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וַיִּזְבְּחוּ זְבָחִים שְׁלָמִים לַיהוָה
+    passage: Exo 24:5
+    contexto: Ex 24.2-8
+    estado: proposed
+END ITEM

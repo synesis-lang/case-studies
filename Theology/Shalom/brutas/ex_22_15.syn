@@ -1,0 +1,42 @@
+SOURCE @ex_22_15
+END SOURCE
+
+ITEM @ex_22_15
+    verso: Ex 22.15
+    palavra: 5
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: aberto
+    situacao: Dono está presente com o animal emprestado
+    trecho_kjv: But if the owner thereof be with it, he shall not make it good
+    evidencia: [implícito] ish é o sujeito oculto do verbo yeshalem (negado por lo); baal (bealav) é o dono presente com o animal, e a oração diz que ele não fará a restituição.
+    chain: baal -> IMPEDIDO_POR -> shalam
+    nota: A negação (lo) indica que a obrigação de restituir não se aplica quando o dono está presente.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: אִם־בְּעָלָיו עִמּוֹ לֹא יְשַׁלֵּם
+    passage: Exo 22:15
+    contexto: Ex 22.12-18
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_15
+    verso: Ex 22.15
+    palavra: 5
+    lema: shalam
+    termo_kjv: good
+    polaridade: negada
+    alcance: aberto
+    situacao: Dono está presente com o animal emprestado
+    trecho_kjv: But if the owner thereof be with it, he shall not make it good
+    evidencia: [implícito] ish é o sujeito do verbo yeshalem; melekhet é o animal emprestado cuja perda o verbo cobre, e a oração nega a restituição.
+    chain: shalam -> INCIDE_SOBRE -> melekhet
+    nota: A cadeia registra o objeto da restituição negada: o animal que seria restaurado.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: לֹא יְשַׁלֵּם
+    passage: Exo 22:15
+    contexto: Ex 22.12-18
+    estado: proposed
+END ITEM

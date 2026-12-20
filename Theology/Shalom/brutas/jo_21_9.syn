@@ -1,0 +1,62 @@
+SOURCE @jo_21_9
+END SOURCE
+
+ITEM @jo_21_9
+    verso: Jó 21.9
+    palavra: 2
+    lema: shalom
+    termo_kjv: safe
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Descreve as casas dos ímpios como livres de medo
+    trecho_kjv: Their houses are safe from fear
+    evidencia: houses (bayit) é o sujeito que tem shalom como predicativo; rasha_a é o possessivo implícito das casas (their = pronome sufixo em batehem).
+    chain: bayit -> EXERCE -> shalom
+    nota: O verbo ser é elíptico no hebraico; shalom funciona como predicativo de batehem.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: בָּתֵּיהֶם שָׁלוֹם מִפָּחַד
+    passage: Job 21:9
+    contexto: Jó 21.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jo_21_9
+    verso: Jó 21.9
+    palavra: 2
+    lema: shalom
+    termo_kjv: safe
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Descreve as casas dos ímpios como livres de medo
+    trecho_kjv: Their houses are safe from fear
+    evidencia: A preposição mi (em mipachad) liga shalom a pachad (medo), delimitando a área: a segurança é em relação ao medo.
+    chain: shalom -> MEIO_DE -> pachad
+    nota: A preposição mi- (mipachad) indica separação: as casas estão em segurança afastadas do medo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: בָּתֵּיהֶם שָׁלוֹם מִפָּחַד
+    passage: Job 21:9
+    contexto: Jó 21.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jo_21_9
+    verso: Jó 21.9
+    palavra: 2
+    lema: shalom
+    termo_kjv: safe
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Descreve as casas dos ímpios como livres de medo
+    trecho_kjv: Their houses are safe from fear
+    evidencia: [implícito] rasha_a é o possessivo do pronome sufixo em batehem (their); as casas seguras pertencem aos ímpios.
+    chain: rasha_a -> EXERCE -> shalom
+    nota: O referente rasha_a vem do possessivo implícito 'their' em batehem.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: בָּתֵּיהֶם שָׁלוֹם מִפָּחַד
+    passage: Job 21:9
+    contexto: Jó 21.6-12
+    estado: proposed
+END ITEM

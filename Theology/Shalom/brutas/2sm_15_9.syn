@@ -1,0 +1,23 @@
+SOURCE @2sm_15_9
+END SOURCE
+
+ITEM @2sm_15_9
+    verso: 2Sm 15.9
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei despede-se de Absalom antes de sua viagem
+    trecho_kjv: Go in peace
+    evidencia: [implícito] him é o pronome que se refere a avshalom, a quem o rei deseja o bem-estar ao dizer lekh (hlkh_v) beshalom (shalom).
+    chain: melekh -> DESEJA -> shalom -> DIRIGE_SE_A -> avshalom
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida: 'Go in peace' traduz lekh beshalom, sem restrição no texto.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: לֵךְ בְּשָׁלוֹם
+    passage: 2Sa 15:9
+    contexto: 2Sm 15.6-12
+    estado: proposed
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @lv_24_21
+END SOURCE
+
+ITEM @lv_24_21
+    verso: Lv 24.21
+    palavra: 3
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Lei exige compensação pela morte de animal
+    trecho_kjv: And he that killeth a beast, he shall restore it
+    evidencia: O sujeito de yeshalemenah (shalam) é nakhah ("he that killeth"), indicado pelo sufixo do verbo anterior; o objeto é behemah, pelo sufixo pronominal -ah em yeshalemenah (shallam-ennah).
+    chain: nakhah -> EXERCE -> shalam -> INCIDE_SOBRE -> behemah
+    nota: O verbo yeshalemenah é impfativo em forma de sucessão (yiqtol), com valor de lei; a KJV traduz "shall restore".
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    trecho_he: וּמַכֵּה בְהֵמָה יְשַׁלְּמֶנָּה
+    passage: Lev 24:21
+    contexto: Lv 24.18-25.1
+    estado: proposed
+END ITEM

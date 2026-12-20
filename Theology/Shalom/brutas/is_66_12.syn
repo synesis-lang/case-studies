@@ -1,0 +1,23 @@
+SOURCE @is_66_12
+END SOURCE
+
+ITEM @is_66_12
+    verso: Is 66.12
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH declara que estenderá paz a Jerusalém como rio
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    evidencia: the LORD (yhwh) é o sujeito do verbo noteh (natah), que tem shalom como objeto direto; [implícito] eleha é o sufixo pronominal que se refere a yerushalaim, destinatário da extensão.
+    chain: yhwh -> CONCEDE -> shalom -> DIRIGE_SE_A -> yerushalaim
+    chain: shalom -> MEIO_DE -> nahar
+    nota: A comparação com nahar (rio) é o modo da extensão, não o objeto da paz.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: הִנְנִי נֹטֶה־אֵלֶיהָ כְּנָהָר שָׁלוֹם
+    passage: Isa 66:12
+    contexto: Is 66.9-15
+    estado: proposed
+END ITEM

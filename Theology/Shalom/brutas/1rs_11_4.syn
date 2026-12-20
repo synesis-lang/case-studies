@@ -1,0 +1,62 @@
+SOURCE @1rs_11_4
+END SOURCE
+
+ITEM @1rs_11_4
+    verso: 1Rs 11.4
+    palavra: 15
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: aberto
+    situacao: Salomão velho: coração não é inteiro com o Senhor
+    trecho_kjv: and his heart was not perfect with the LORD his God
+    evidencia: O adjetivo shalem (shalem) é predicativo do verbo hayah (hayah) negativo, com o coração (levav) como sujeito da frase; a preposição im qualifica a quem o coração se dirige.
+    chain: shalem -> QUALIFICA -> levav
+    nota: A negação (velo) torna a frase negativa: o coração de Salomão não era inteiro com o Senhor, ao contrário do coração de Davi.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה
+    passage: 1Ki 11:4
+    contexto: 1Rs 11.1-7
+    estado: proposed
+END ITEM
+
+ITEM @1rs_11_4
+    verso: 1Rs 11.4
+    palavra: 15
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: aberto
+    situacao: Salomão velho: coração não é inteiro com o Senhor
+    trecho_kjv: his heart was not perfect with the LORD his God
+    evidencia: A preposição im (im) liga o predicado shalem (shalem) ao destinatário yhwh (yhwh): o coração não era inteiro com o Senhor.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: A negação (velo) torna a frase negativa: o coração de Salomão não era inteiro com o Senhor, ao contrário do coração de Davi.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה
+    passage: 1Ki 11:4
+    contexto: 1Rs 11.1-7
+    estado: proposed
+END ITEM
+
+ITEM @1rs_11_4
+    verso: 1Rs 11.4
+    palavra: 15
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: aberto
+    situacao: Salomão velho: coração não é inteiro com o Senhor
+    trecho_kjv: his heart was not perfect with the LORD his God, as was the heart of David his father
+    evidencia: A preposição k- (k) estabelece comparação entre o coração não inteiro de Salomão e o coração de david (david), que era inteiro com o Senhor.
+    chain: shalem -> ASSOCIA_SE_A -> david
+    nota: A negação (velo) torna a frase negativa: o coração de Salomão não era inteiro com o Senhor, ao contrário do coração de Davi.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה כִּלְבַב דָּוִיד
+    passage: 1Ki 11:4
+    contexto: 1Rs 11.1-7
+    estado: proposed
+END ITEM

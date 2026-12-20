@@ -1,0 +1,22 @@
+SOURCE @pv_13_13
+END SOURCE
+
+ITEM @pv_13_13
+    verso: Pv 13.13
+    palavra: 8
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Quem reverte o mandamento será recompensado
+    trecho_kjv: he that feareth the commandment shall be rewarded
+    evidencia: [implícito] Deus é o agente não nomeado da forma pasiva de shalam (yeshulam); a recompensa incide sobre quem reverencia o mandamento (mitsvah), cujo reverenciador (yare_a) é o sujeito do verbo.
+    chain: yare_a -> EXERCE -> shalam -> INCIDE_SOBRE -> yare_a -> EXERCE -> mitsvah
+    nota: Forma pasiva (Pual, VPi3ms): 'he will be rewarded' — o agente da recompensa não é nomeado no texto.
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    trecho_he: וִירֵא מִצְוָה הוּא יְשֻׁלָּם
+    passage: Pro 13:13
+    contexto: Pv 13.10-16
+    estado: proposed
+END ITEM

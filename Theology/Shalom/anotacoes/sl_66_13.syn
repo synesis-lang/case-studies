@@ -1,0 +1,42 @@
+SOURCE @sl_66_13
+END SOURCE
+
+ITEM @sl_66_13
+    verso: Sl 66.13
+    passage: Psa 66:13
+    palavra: 4
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista entra no templo para cumprir os votos
+    contexto: voto; oferta
+    trecho_kjv: I will pay thee my vows
+    trecho_he: אֲשַׁלֵּם
+    evidencia: [implícito] I é o sujeito da forma verbal pi'el ashalem (shalam), em primeira pessoa singular; the (elohim) é o destinatário do verbo, indicado pelo sufixo lekha; nedaray (neder) é o objeto direto do verbo, o que se paga.
+    chain: shalam -> DIRIGE_SE_A -> elohim
+    nota: O verbo shalam aqui tem sentido de 'pagar' (cumprir um voto), não de 'estar em paz'; a KJV traduz 'pay'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_66_13
+    verso: Sl 66.13
+    passage: Psa 66:13
+    palavra: 4
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista entra no templo para cumprir os votos
+    contexto: voto; oferta
+    trecho_kjv: I will pay thee my vows
+    trecho_he: אֲשַׁלֵּם לְךָ נְדָרָי
+    evidencia: I é o sujeito da forma verbal pi'el ashalem (shalam), em primeira pessoa singular; the (elohim) é o destinatário do verbo, indicado pelo sufixo lekha; nedaray (neder) é o objeto direto do verbo, o que se paga.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O verbo shalam aqui tem sentido de 'pagar' (cumprir um voto), não de 'estar em paz'; a KJV traduz 'pay'.
+    estado: proposed
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @et_10_3
+END SOURCE
+
+ITEM @et_10_3
+    verso: Et 10.3
+    palavra: 16
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mordecai fala bem a toda a sua descendência
+    trecho_kjv: Mordecai the Jew was next unto king Ahasuerus, [...] speaking peace to all his seed
+    evidencia: mordokhay é o sujeito do verbo davar (davar_v, "speaking") cuja objeto é shalom; a partícula participial descreve quem fala. lekhal zaro ("all his seed") é o destinatário do discurso.
+    chain: mordokhay -> EXERCE -> davar_v -> INCIDE_SOBRE -> shalom -> DIRIGE_SE_A -> zera
+    nota: O hebraico usa tov ("bem") em paralelo a shalom ("paz") nos dois verbos finais do versículo (doresh tov / doresh shalom), e a KJV traduz tov como "wealth".
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְדֹבֵר שָׁלוֹם לְכָל־זַרְעוֹ
+    passage: Est 10:3
+    contexto: Et 9.32-10.3
+    estado: proposed
+END ITEM

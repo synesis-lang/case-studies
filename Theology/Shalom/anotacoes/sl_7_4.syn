@@ -1,0 +1,22 @@
+SOURCE @sl_7_4
+END SOURCE
+
+ITEM @sl_7_4
+    verso: Sl 7.4
+    passage: Psa 7:4
+    palavra: 3
+    forma_he: שׁוֹלְמִי
+    translit: sholmi
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista jura que não fez mal a quem vivia em paz com ele
+    contexto: convivio; retribuicao
+    trecho_kjv: If I have rewarded evil unto him that was at peace with me; (yea, I have delivered him that without cause is mine enemy:)
+    trecho_he: שׁוֹלְמִי
+    evidencia: [implícito] 'ra' (mal) é o objeto de 'gamalti' ('I have rewarded evil'), não o parceiro da paz; 'sholmi' ('at peace with me') tem como parceiro o 'me' = david.
+    chain: shalam -> DIRIGE_SE_A -> david
+    estado: revised
+    revisao: Revisão automática: antes, shalam DIRIGE_SE_A ra
+END ITEM

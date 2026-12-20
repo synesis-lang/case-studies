@@ -1,0 +1,24 @@
+SOURCE @ex_20_24
+END SOURCE
+
+ITEM @ex_20_24
+    verso: Ex 20.24
+    palavra: ,
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Deus ordena sacrifícios de oferta pacífica no altar
+    trecho_kjv: thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings
+    evidencia: [implícito] you é o sujeito do verbo sacrifice (zavach) que oferece shelem; o altar (mizbach) é o lugar onde o sacrifício é oferecido; as ovelas (tson) são o animal que fornece a oferta.
+    chain: ben_n -> EXERCE -> zavach -> INCIDE_SOBRE -> shelem
+    chain: zavach -> INCIDE_SOBRE -> mizbeach
+    chain: zavach -> PROCEDE_DE -> tson
+    nota: A KJV traduz shelem como 'peace offerings'; o hebraico é shelamekha ('as tuas ofertas pacíficas'), junto com olah ('burnt offerings').
+    forma_he: שְׁלָמֶיךָ
+    translit: shelamekha
+    trecho_he: וְזָבַחְתָּ עָלָיו אֶת־עֹלֹתֶיךָ וְאֶת־שְׁלָמֶיךָ אֶת־צֹאנְךָ
+    passage: Exo 20:24
+    contexto: Ex 20.21-21.1
+    estado: proposed
+END ITEM

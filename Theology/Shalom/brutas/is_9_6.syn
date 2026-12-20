@@ -1,0 +1,22 @@
+SOURCE @is_9_6
+END SOURCE
+
+ITEM @is_9_6
+    verso: Is 9.6
+    palavra: 21
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: nome do filho nascido que recebe títulos
+    trecho_kjv: his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
+    evidencia: [implícito] someone called é o sujeito do verbo qara (vayiqra); shem (shemo) é o objeto do verbo; shalom é genitivo dependente de sar, o último título da série que qualifica o nome do filho.
+    chain: sar -> ASSOCIA_SE_A -> shalom
+    nota: sar shalom é um constructo; a KJV traduz 'The Prince of Peace', onde 'Peace' corresponde a shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיִּקְרָא שְׁמוֹ פֶּלֶא יוֹעֵץ אֵל גִּבּוֹר אֲבִי עַדשַׂר־שָׁלוֹם
+    passage: Isa 9:6
+    contexto: Is 9.3-9
+    estado: proposed
+END ITEM

@@ -1,0 +1,62 @@
+SOURCE @1cr_12_18
+END SOURCE
+
+ITEM @1cr_12_18
+    verso: 1Cr 12.18
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Amasai deseja bem-estar a David e aos seus auxiliares
+    trecho_kjv: peace, peace be unto thee, and peace be to thine helpers
+    evidencia: [implícito] Amasai (amasay) é o sujeito oculto que deseja shalom (shalom); a fórmula repetida sem verbo expresso marca saudação. Lekha é o pronome que se refere a David (david), beneficiário do desejo.
+    chain: amasay -> DESEJA -> shalom -> DIRIGE_SE_A -> david
+    nota: As palavras 13 e 14 são duas ocorrências distintas de shalom na mesma fórmula 'peace, peace be unto thee'; a repetição intensifica o desejo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לְךָ דָוִיד ... שָׁלוֹם שָׁלוֹם לָךְ
+    passage: 1Ch 12:18
+    contexto: 1Cr 12.15-21
+    estado: proposed
+END ITEM
+
+ITEM @1cr_12_18
+    verso: 1Cr 12.18
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Amasai deseja bem-estar a David e aos seus auxiliares
+    trecho_kjv: peace, peace be unto thee, and peace be to thine helpers
+    evidencia: [implícito] Amasai (amasay) é o sujeito oculto que deseja shalom (shalom); a segunda ocorrência da fórmula repetida. Lekha é o pronome que se refere a David (david), beneficiário do desejo.
+    chain: amasay -> DESEJA -> shalom -> DIRIGE_SE_A -> david
+    nota: Segunda ocorrência de shalom na fórmula repetida 'peace, peace be unto thee'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לְךָ דָוִיד ... שָׁלוֹם שָׁלוֹם לָךְ
+    passage: 1Ch 12:18
+    contexto: 1Cr 12.15-21
+    estado: proposed
+END ITEM
+
+ITEM @1cr_12_18
+    verso: 1Cr 12.18
+    palavra: 16
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Amasai deseja bem-estar a David e aos seus auxiliares
+    trecho_kjv: peace, peace be unto thee, and peace be to thine helpers
+    evidencia: [implícito] Amasai (amasay) é o sujeito oculto que deseja shalom (shalom). A preposição le (veshalom) introduz o beneficiário: le'ozrekha, 'to thine helpers', cujo referente é David (ben_n).
+    chain: amasay -> DESEJA -> shalom -> DIRIGE_SE_A -> ben_n
+    nota: Terceira ocorrência de shalom, dirigida aos auxiliares de David (le'ozrekha) em vez de a David diretamente.
+    forma_he: וְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְשָׁלוֹם לְעֹזְרֶךָ
+    passage: 1Ch 12:18
+    contexto: 1Cr 12.15-21
+    estado: proposed
+END ITEM

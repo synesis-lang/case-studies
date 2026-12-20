@@ -1,0 +1,62 @@
+SOURCE @2cr_16_9
+END SOURCE
+
+ITEM @2cr_16_9
+    verso: 2Cr 16.9
+    palavra: 10
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: olhar do Senhor percorre a terra e sustenta quem lhe é fiel
+    trecho_kjv: to shew himself strong in the behalf of them whose heart is perfect toward him
+    evidencia: [implícito] them é o referente do sufixo possessivo em levavam ('their heart'), que é o possuidor do adjetivo shalem ('perfect'); o coração completo é o de quem o Senhor sustenta.
+    chain: shalem -> ASSOCIA_SE_A -> levav
+    nota: O adjetivo shalem qualifica levav (coração); a KJV traduz 'perfect', enquanto o hebraico diz 'completo'.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו
+    passage: 2Ch 16:9
+    contexto: 2Cr 16.6-12
+    estado: proposed
+END ITEM
+
+ITEM @2cr_16_9
+    verso: 2Cr 16.9
+    palavra: 10
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: olhar do Senhor percorre a terra e sustenta quem lhe é fiel
+    trecho_kjv: to shew himself strong in the behalf of them whose heart is perfect toward him
+    evidencia: [implícito] yhwh é o sujeito do verbo chazaq (lehitchazeq, 'show himself strong'), que atua em favor deles cujo coração é shalem ('perfect') para com ele.
+    chain: yhwh -> EXERCE -> chazaq
+    nota: A cadeia liga yhwh ao verbo chazaq da mesma oração; shalem qualifica o coração desse grupo.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו
+    passage: 2Ch 16:9
+    contexto: 2Cr 16.6-12
+    estado: proposed
+END ITEM
+
+ITEM @2cr_16_9
+    verso: 2Cr 16.9
+    palavra: 10
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: olhar do Senhor percorre a terra e sustenta quem lhe é fiel
+    trecho_kjv: to shew himself strong in the behalf of them whose heart is perfect toward him
+    evidencia: [implícito] yhwh é o destinatário indicado pela preposição elayv ('toward him'); o coração shalem ('perfect') dirige-se a yhwh.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: A preposição elayv ('para com ele') marca yhwh como destinatário do coração completo.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו
+    passage: 2Ch 16:9
+    contexto: 2Cr 16.6-12
+    estado: proposed
+END ITEM

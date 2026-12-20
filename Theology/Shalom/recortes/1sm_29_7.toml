@@ -1,0 +1,45 @@
+# Recorte 1Sm 29.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_29_7"
+versos = "1Sm 29.7"
+passage = "1Sa 29:7"
+contexto = "1Sm 29.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 29.7"
+kjv = "Wherefore now return, and go in peace, that thou displease not the lords of the Philistines."
+he = "וְעַתָּה שׁוּב וְלֵךְ בְּשָׁלוֹם וְלֹא־תַעֲשֶׂה רָע בְּעֵינֵי סַרְנֵי פְלִשְׁתִּים׃"
+translit = "veatah shuv velekh beshalom velo taaseh ra beene sarne felishtim"
+contexto_referencia = "1Sm 29.4-10"
+contexto_kjv = "(4) And the princes of the Philistines were wroth with him; and the princes of the Philistines said unto him, Make this fellow return, that he may go again to his place which thou hast appointed him, and let him not go down with us to battle, lest in the battle he be an adversary to us: for wherewith should he reconcile himself unto his master? should it not be with the heads of these men? (5) Is not this David, of whom they sang one to another in dances, saying, Saul slew his thousands, and David his ten thousands? (6) Then Achish called David, and said unto him, Surely, as the LORD liveth, thou hast been upright, and thy going out and thy coming in with me in the host is good in my sight: for I have not found evil in thee since the day of thy coming unto me unto this day: nevertheless the lords favour thee not. (7) Wherefore now return, and go in peace, that thou displease not the lords of the Philistines. (8) And David said unto Achish, But what have I done? and what hast thou found in thy servant so long as I have been with thee unto this day, that I may not go fight against the enemies of my lord the king? (9) And Achish answered and said to David, I know that thou art good in my sight, as an angel of God: notwithstanding the princes of the Philistines have said, He shall not go up with us to the battle. (10) Wherefore now rise up early in the morning with thy master's servants that are come with thee: and as soon as ye be up early in the morning, and have light, depart."
+
+[palavras]
+lista = [
+    "2 | shuv | NÓ shuv | verbo | turn back | sujeito: david",
+    "3 | velekh | NÓ halakh_v | verbo | go | sujeito: david",
+    "4 | beshalom | NÓ shalom | subst. | peace",
+    "6 | taaseh | NÓ asah | verbo | you will do | sujeito: david; objeto: ra",
+    "7 | ra | NÓ ra | adj. | evil",
+    "8 | beene | NÓ ayin | subst. | the eyes",
+    "9 | sarne | NÓ seren | subst. | of the rulers",
+    "10 | felishtim | NÓ pelishti | subst. | of [the] Philistines",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["akhish", "shaul", "yhwh"]
+
+[analise]
+formas = ["1 וְעַתָּה", "2 שׁוּב", "3 וְלֵךְ", "4 בְּשָׁלוֹם", "5 וְלֹא־", "6 תַעֲשֶׂה", "7 רָע", "8 בְּעֵינֵי", "9 סַרְנֵי", "10 פְלִשְׁתִּים"]
+morfologia = ["2 shuv Vqv2ms", "3 halakh_v Vqv2ms", "4 shalom Ncmsa", "6 asah Vqi2ms", "7 ra Aamsa", "8 ayin Ncbdc", "9 seren Ncmpc", "10 pelishti Ngmpa"]
+
+[[ocorrencias]]
+verso = "1Sm 29.7"
+palavra = 4
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

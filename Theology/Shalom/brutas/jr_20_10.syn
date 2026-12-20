@@ -1,0 +1,22 @@
+SOURCE @jr_20_10
+END SOURCE
+
+ITEM @jr_20_10
+    verso: Jr 20.10
+    palavra: 11
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias descreve os amigos que vigiam sua queda
+    trecho_kjv: All my familiars watched for my halting
+    evidencia: [implícito] my é o possessivo de shelomi (shalom) que se refere a yirmeyahu, o possuidor do bem-estar; enosh (pessoa) é o sujeito do verbo shamar (vigiar) que tem shelomi como objeto: os que vigiam a tropeira de Jeremias eram seus 'amigos' (enosh shelomi)
+    chain: yirmeyahu -> EXERCE -> shalom -> ASSOCIA_SE_A -> enosh
+    nota: A KJV traduz enosh shelomi como 'my familiars', sem correspondente direto para shelomi; o hebraico diz literalmente 'a pessoa do meu bem-estar' (enosh shelomi), indicando os amigos próximos de Jeremias.
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    trecho_he: כֹּל אֱנוֹשׁ שְׁלוֹמִי שֹׁמְרֵי צַלְעִי
+    passage: Jer 20:10
+    contexto: Jr 20.7-13
+    estado: proposed
+END ITEM

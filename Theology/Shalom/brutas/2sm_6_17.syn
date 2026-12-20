@@ -1,0 +1,23 @@
+SOURCE @2sm_6_17
+END SOURCE
+
+ITEM @2sm_6_17
+    verso: 2Sm 6.17
+    palavra: 19
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: David oferece holocaustos e ofertas pacíficas ao SENHOR
+    trecho_kjv: David offered burnt offerings and peace offerings before the LORD
+    evidencia: [implícito] david é o sujeito do verbo que oferece (alah_v) as offerings (shelem) junto com olah; yhwh é o destinatário da oferta, indicado pela preposição lifne.
+    chain: david -> EXERCE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como "offerings" dentro da expressão "peace offerings"; o hebraico usa a forma plural shelemim.
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    trecho_he: וַיַּעַל דָּוִד עֹלוֹת לִפְנֵי יְהוָה וּשְׁלָמִים
+    passage: 2Sa 6:17
+    contexto: 2Sm 6.14-20
+    estado: proposed
+END ITEM

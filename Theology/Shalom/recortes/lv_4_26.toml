@@ -1,0 +1,52 @@
+# Recorte Lv 4.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_4_26"
+versos = "Lv 4.26"
+passage = "Lev 4:26"
+contexto = "Lv 4.23-29"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 4.26"
+kjv = "And he shall burn all his fat upon the altar, as the fat of the sacrifice of peace offerings: and the priest shall make an atonement for him as concerning his sin, and it shall be forgiven him."
+he = "וְאֶת־כָּל־חֶלְבּוֹ יַקְטִיר הַמִּזְבֵּחָה כְּחֵלֶב זֶבַח הַשְּׁלָמִים וְכִפֶּר עָלָיו הַכֹּהֵן מֵחַטָּאתוֹ וְנִסְלַח לוֹ׃"
+translit = "veet kal chelbo yaqtir hamizbechah kechelev zevach hashelamim vekhiper alayv hakohen mechatato venislach lo"
+contexto_referencia = "Lv 4.23-29"
+contexto_kjv = "(23) Or if his sin, wherein he hath sinned, come to his knowledge; he shall bring his offering, a kid of the goats, a male without blemish: (24) And he shall lay his hand upon the head of the goat, and kill it in the place where they kill the burnt offering before the LORD: it is a sin offering. (25) And the priest shall take of the blood of the sin offering with his finger, and put it upon the horns of the altar of burnt offering, and shall pour out his blood at the bottom of the altar of burnt offering. (26) And he shall burn all his fat upon the altar, as the fat of the sacrifice of peace offerings: and the priest shall make an atonement for him as concerning his sin, and it shall be forgiven him. (27) And if any one of the common people sin through ignorance, while he doeth somewhat against any of the commandments of the LORD concerning things which ought not to be done, and be guilty; (28) Or if his sin, which he hath sinned, come to his knowledge: then he shall bring his offering, a kid of the goats, a female without blemish, for his sin which he hath sinned. (29) And he shall lay his hand upon the head of the sin offering, and slay the sin offering in the place of the burnt offering."
+
+[palavras]
+lista = [
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | chelbo | NÓ chelev | subst. | fat",
+    "3 | chelbo | pronome 'its' = chatat",
+    "4 | yaqtir | NÓ qatar | verbo | he will make smoke | sujeito: kohen",
+    "5 | hamizbechah | NÓ mizbeach | subst. | the",
+    "6 | kechelev | NÓ chelev | subst. | the fat",
+    "7 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "8 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "9 | vekhiper | NÓ kiper | verbo | he will make atonement | sujeito: kohen",
+    "10 | alayv | pronome 'him' = nasi",
+    "11 | hakohen | NÓ kohen | subst. | priest",
+    "12 | mechatato | NÓ chatat | subst. | sin",
+    "12 | mechatato | pronome 'his' = nasi",
+    "13 | venislach | NÓ salach | verbo | it will be forgiven",
+    "14 | lo | pronome 'him' = nasi",
+]
+referentes_fora_do_verso = ["nasi"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְאֶת־", "2 כָּל־", "3 חֶלְבּוֹ", "4 יַקְטִיר", "5 הַמִּזְבֵּחָה", "6 כְּחֵלֶב", "7 זֶבַח", "8 הַשְּׁלָמִים", "9 וְכִפֶּר", "10 עָלָיו", "11 הַכֹּהֵן", "12 מֵחַטָּאתוֹ", "13 וְנִסְלַח", "14 לוֹ"]
+morfologia = ["2 kol Ncmsc", "3 chelev Ncmsc sufixo", "4 qatar Vhi3ms", "5 mizbeach Ncmsa sufixo", "6 chelev Ncmsc", "7 zevach Ncmsc", "8 shelem Ncmpa", "9 kiper Vpq3ms", "11 kohen Ncmsa", "12 chatat Ncfsc sufixo", "13 salach VNq3ms"]
+
+[[ocorrencias]]
+verso = "Lv 4.26"
+palavra = 8
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

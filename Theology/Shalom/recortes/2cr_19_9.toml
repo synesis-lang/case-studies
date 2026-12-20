@@ -1,0 +1,46 @@
+# Recorte 2Cr 19.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_19_9"
+versos = "2Cr 19.9"
+passage = "2Ch 19:9"
+contexto = "2Cr 19.6-20.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 19.9"
+kjv = "And he charged them, saying, Thus shall ye do in the fear of the LORD, faithfully, and with a perfect heart."
+he = "וַיְצַו עֲלֵיהֶם לֵאמֹר כֹּה תַעֲשׂוּן בְּיִרְאַת יְהוָה בֶּאֱמוּנָה וּבְלֵבָב שָׁלֵם׃"
+translit = "vaytsav alehem lemor koh taasun beyirat YHWH beemunah uvlevav shalem"
+contexto_referencia = "2Cr 19.6-20.1"
+contexto_kjv = "(6) And said to the judges, Take heed what ye do: for ye judge not for man, but for the LORD, who is with you in the judgment. (7) Wherefore now let the fear of the LORD be upon you; take heed and do it: for there is no iniquity with the LORD our God, nor respect of persons, nor taking of gifts. (8) Moreover in Jerusalem did Jehoshaphat set of the Levites, and of the priests, and of the chief of the fathers of Israel, for the judgment of the LORD, and for controversies, when they returned to Jerusalem. (9) And he charged them, saying, Thus shall ye do in the fear of the LORD, faithfully, and with a perfect heart. (10) And what cause soever shall come to you of your brethren that dwell in their cities, between blood and blood, between law and commandment, statutes and judgments, ye shall even warn them that they trespass not against the LORD, and so wrath come upon you, and upon your brethren: this do, and ye shall not trespass. (11) And, behold, Amariah the chief priest is over you in all matters of the LORD; and Zebadiah the son of Ishmael, the ruler of the house of Judah, for all the king's matters: also the Levites shall be officers before you. Deal courageously, and the LORD shall be with the good. (1) It came to pass after this also, that the children of Moab, and the children of Ammon, and with them other beside the Ammonites, came against Jehoshaphat to battle."
+
+[palavras]
+lista = [
+    "1 | vaytsav | NÓ tsavah | verbo | he commanded | sujeito: yehoshafat",
+    "2 | alehem | pronome 'them' = levi_n, kohen, rosh",
+    "3 | lemor | NÓ amar | verbo | saying | sujeito: yehoshafat",
+    "5 | taasun | NÓ asah | verbo | you | sujeito: levi_n, kohen, rosh",
+    "6 | beyirat | NÓ yirah | subst. | the fear",
+    "7 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "8 | beemunah | NÓ emunah | subst. | faithfulness",
+    "9 | uvlevav | NÓ levav | subst. | a heart",
+    "10 | shalem | NÓ shalem | adj. | complete",
+]
+referentes_fora_do_verso = ["kohen", "levi_n", "rosh", "yehoshafat"]
+nomes_no_contexto = ["amaryahu", "amon_n", "moav", "yehudah", "yerushalaim", "yishmael", "yisrael", "zevadyahu"]
+
+[analise]
+formas = ["1 וַיְצַו", "2 עֲלֵיהֶם", "3 לֵאמֹר", "4 כֹּה", "5 תַעֲשׂוּן", "6 בְּיִרְאַת", "7 יְהוָה", "8 בֶּאֱמוּנָה", "9 וּבְלֵבָב", "10 שָׁלֵם"]
+morfologia = ["1 tsavah Vpw3ms", "3 amar Vqc", "5 asah Vqi2mp sufixo", "6 yirah Ncfsc", "7 yhwh Np", "8 emunah Ncfsa", "9 levav Ncmsa", "10 shalem Aamsa"]
+
+[[ocorrencias]]
+verso = "2Cr 19.9"
+palavra = 10
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

@@ -1,0 +1,22 @@
+SOURCE @jr_12_12
+END SOURCE
+
+ITEM @jr_12_12
+    verso: Jr 12.12
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Deviação declara que nenhum ser humano terá sossego
+    trecho_kjv: no flesh shall have peace
+    evidencia: [implícito] flesh (basar) é o sujeito da negação: en shalom, 'não há shalom (shalom) para toda a carne'. A partícula negativa en nega a existência de shalom (shalom) para kol basar. O sujeito implícito é a situação de destruição declarada pela espada de yhwh no mesmo versículo.
+    chain: basar -> EXERCE -> shalom
+    nota: A negação hebraica en ('não há') é existencial: a frase declara ausência de shalom (shalom) para toda a carne, não que alguém o perca.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֵין שָׁלוֹם לְכָל־בָּשָׂר
+    passage: Jer 12:12
+    contexto: Jr 12.9-15
+    estado: proposed
+END ITEM

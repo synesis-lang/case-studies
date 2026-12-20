@@ -1,0 +1,62 @@
+SOURCE @jl_2_25
+END SOURCE
+
+ITEM @jl_2_25
+    verso: Jl 2.25
+    passage: Jol 2:25
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete repor os anos que os gafanhotos comeram
+    contexto: restituicao; promessa; fartura
+    trecho_kjv: And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] yhwh é apenas o sujeito do verbo 'I will restore' (sujeito: yhwh; objeto: shanah); o que ele restitui são as 'years', não o próprio shalam.
+    chain: yhwh -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, yhwh CONCEDE shalam
+END ITEM
+
+ITEM @jl_2_25
+    verso: Jl 2.25
+    passage: Jol 2:25
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete repor os anos que os gafanhotos comeram
+    contexto: restituicao; promessa; fartura
+    trecho_kjv: And I will restore to you the years that the locust hath eaten
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] I é o sujeito do verbo shalam na 1ª pessoa; o sufixo 'my' em cheli (chayil) indica que yhwh é o sujeito. O objeto direto é hashanim (shanah), os anos consumidos pelas pragas. A promessa é declarativa no perfeito hebraico.
+    chain: shalam -> DIRIGE_SE_A -> ben_n
+    nota: O verbo shalam no piél (shilamti) significa 'restaurar, devolver, compensar' — aqui Deus restaura os anos que as pragas consumiram.
+    estado: proposed
+END ITEM
+
+ITEM @jl_2_25
+    verso: Jl 2.25
+    passage: Jol 2:25
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete repor os anos que os gafanhotos comeram
+    contexto: restituicao; promessa; fartura
+    trecho_kjv: And I will restore to you the years that the locust hath eaten
+    trecho_he: וְשִׁלַּמְתִּי לָכֶם אֶת־הַשָּׁנִים
+    evidencia: I é o sujeito do verbo shalam na 1ª pessoa; o sufixo 'my' em cheli (chayil) indica que yhwh é o sujeito. O objeto direto é hashanim (shanah), os anos consumidos pelas pragas. A promessa é declarativa no perfeito hebraico.
+    chain: shalam -> INCIDE_SOBRE -> shanah
+    nota: O verbo shalam no piél (shilamti) significa 'restaurar, devolver, compensar' — aqui Deus restaura os anos que as pragas consumiram.
+    estado: proposed
+END ITEM

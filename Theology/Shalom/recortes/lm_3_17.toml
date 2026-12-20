@@ -1,0 +1,43 @@
+# Recorte Lm 3.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lm_3_17"
+versos = "Lm 3.17"
+passage = "Lam 3:17"
+contexto = "Lm 3.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lm 3.17"
+kjv = "And thou hast removed my soul far off from peace: I forgat prosperity."
+he = "וַתִּזְנַח מִשָּׁלוֹם נַפְשִׁי נָשִׁיתִי טוֹבָה׃"
+translit = "vatiznach mishalom nafshi nashiti tovah"
+contexto_referencia = "Lm 3.14-20"
+contexto_kjv = "(14) I was a derision to all my people; and their song all the day. (15) He hath filled me with bitterness, he hath made me drunken with wormwood. (16) He hath also broken my teeth with gravel stones, he hath covered me with ashes. (17) And thou hast removed my soul far off from peace: I forgat prosperity. (18) And I said, My strength and my hope is perished from the LORD: (19) Remembering mine affliction and my misery, the wormwood and the gall. (20) My soul hath them still in remembrance, and is humbled in me."
+
+[palavras]
+lista = [
+    "1 | vatiznach | NÓ zanach | verbo | it has excluded | sujeito: nefesh",
+    "2 | mishalom | NÓ shalom | subst. | peace",
+    "3 | nafshi | NÓ nefesh | subst. | self",
+    "3 | nafshi | pronome 'my' = gever",
+    "4 | nashiti | NÓ nashah | verbo | I have forgotten | sujeito: gever; objeto: tov_a",
+    "5 | tovah | NÓ tov_a | adj. | good",
+]
+referentes_fora_do_verso = ["gever"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וַתִּזְנַח", "2 מִשָּׁלוֹם", "3 נַפְשִׁי", "4 נָשִׁיתִי", "5 טוֹבָה"]
+morfologia = ["1 zanach Vqw3fs", "2 shalom Ncmsa", "3 nefesh Ncbsc sufixo", "4 nashah Vqp1cs", "5 tov_a Aafsa"]
+
+[[ocorrencias]]
+verso = "Lm 3.17"
+palavra = 2
+forma_he = "מִשָּׁלוֹם"
+translit = "mishalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

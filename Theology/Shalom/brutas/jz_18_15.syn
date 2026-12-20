@@ -1,0 +1,22 @@
+SOURCE @jz_18_15
+END SOURCE
+
+ITEM @jz_18_15
+    verso: Jz 18.15
+    palavra: 12
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homens de Dan chegam à casa de Mica e o saúdam
+    trecho_kjv: And they turned thitherward, and came to the house of the young man the Levite, even unto the house of Micah, and saluted him.
+    evidencia: [implícito] they é o sujeito do verbo shaal (vayishalu), que pergunta com a preposição le (leshalom); o objeto da pergunta é shalom (shalom), fórmula de saudação sem restrição de área.
+    chain: ish -> DESEJA -> shalom -> DIRIGE_SE_A -> mikhah
+    nota: A KJV traduz a expressão hebraica shaal leshalom como 'saluted him', sem correspondente direto para shalom.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיִּשְׁאֲלוּ־לוֹ לְשָׁלוֹם
+    passage: Jdg 18:15
+    contexto: Jz 18.12-18
+    estado: proposed
+END ITEM

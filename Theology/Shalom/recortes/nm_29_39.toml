@@ -1,0 +1,54 @@
+# Recorte Nm 29.39 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_29_39"
+versos = "Nm 29.39"
+passage = "Num 29:39"
+contexto = "Nm 29.36-30.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 29.39"
+kjv = "These things ye shall do unto the LORD in your set feasts, beside your vows, and your freewill offerings, for your burnt offerings, and for your meat offerings, and for your drink offerings, and for your peace offerings."
+he = "אֵלֶּה תַּעֲשׂוּ לַיהוָה בְּמוֹעֲדֵיכֶם לְבַד מִנִּדְרֵיכֶם וְנִדְבֹתֵיכֶם לְעֹלֹתֵיכֶם וּלְמִנְחֹתֵיכֶם וּלְנִסְכֵּיכֶם וּלְשַׁלְמֵיכֶם׃"
+translit = "eleh taasu layhvah bemoadekhem levad minidrekhem venidvotekhem leolotekhem ulminchotekhem ulniskekhem ulshalmekhem"
+contexto_referencia = "Nm 29.36-30.2"
+contexto_kjv = "(36) But ye shall offer a burnt offering, a sacrifice made by fire, of a sweet savour unto the LORD: one bullock, one ram, seven lambs of the first year without blemish: (37) Their meat offering and their drink offerings for the bullock, for the ram, and for the lambs, shall be according to their number, after the manner: (38) And one goat for a sin offering; beside the continual burnt offering, and his meat offering, and his drink offering. (39) These things ye shall do unto the LORD in your set feasts, beside your vows, and your freewill offerings, for your burnt offerings, and for your meat offerings, and for your drink offerings, and for your peace offerings. (40) And Moses told the children of Israel according to all that the LORD commanded Moses. (1) And Moses spake unto the heads of the tribes concerning the children of Israel, saying, This is the thing which the LORD hath commanded. (2) If a man vow a vow unto the LORD, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth."
+
+[palavras]
+lista = [
+    "2 | taasu | NÓ asah | verbo | you will offer | sujeito: ben_n",
+    "3 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "4 | bemoadekhem | NÓ moed | subst. | your appointed",
+    "4 | bemoadekhem | pronome 'feasts' = ben_n",
+    "5 | levad | NÓ bad | subst. | addition to",
+    "6 | minidrekhem | NÓ neder | subst. | your votive",
+    "6 | minidrekhem | pronome 'offerings' = ben_n",
+    "7 | venidvotekhem | NÓ nedavah | subst. | your freewill",
+    "7 | venidvotekhem | pronome 'offerings' = ben_n",
+    "8 | leolotekhem | NÓ olah | subst. | your burnt",
+    "8 | leolotekhem | pronome 'offerings' = ben_n",
+    "9 | ulminchotekhem | NÓ minchah | subst. | your grain",
+    "9 | ulminchotekhem | pronome 'offerings' = ben_n",
+    "10 | ulniskekhem | NÓ nesekh | subst. | your drink",
+    "10 | ulniskekhem | pronome 'offerings' = ben_n",
+    "11 | ulshalmekhem | NÓ shelem | subst. | your peace",
+    "11 | ulshalmekhem | pronome 'offerings' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = ["mosheh", "yisrael"]
+
+[analise]
+formas = ["1 אֵלֶּה", "2 תַּעֲשׂוּ", "3 לַיהוָה", "4 בְּמוֹעֲדֵיכֶם", "5 לְבַד", "6 מִנִּדְרֵיכֶם", "7 וְנִדְבֹתֵיכֶם", "8 לְעֹלֹתֵיכֶם", "9 וּלְמִנְחֹתֵיכֶם", "10 וּלְנִסְכֵּיכֶם", "11 וּלְשַׁלְמֵיכֶם"]
+morfologia = ["2 asah Vqi2mp", "3 yhwh Np", "4 moed Ncmpc sufixo", "5 bad Ncmsa", "6 neder Ncmpc sufixo", "7 nedavah Ncfpc sufixo", "8 olah Ncfpc sufixo", "9 minchah Ncfpc sufixo", "10 nesekh Ncmpc sufixo", "11 shelem Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Nm 29.39"
+palavra = 11
+forma_he = "וּלְשַׁלְמֵיכֶם"
+translit = "ulshalmekhem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "your peace"

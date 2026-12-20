@@ -1,0 +1,58 @@
+# Recorte Ez 45.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_45_17"
+versos = "Ez 45.17"
+passage = "Ezk 45:17"
+contexto = "Ez 45.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 45.17"
+kjv = "And it shall be the prince's part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel."
+he = "וְעַל־הַנָּשִׂיא יִהְיֶה הָעוֹלוֹת וְהַמִּנְחָה וְהַנֵּסֶךְ בַּחַגִּים וּבֶחֳדָשִׁים וּבַשַּׁבָּתוֹת בְּכָל־מוֹעֲדֵי בֵּית יִשְׂרָאֵל הוּא־יַעֲשֶׂה אֶת־הַחַטָּאת וְאֶת־הַמִּנְחָה וְאֶת־הָעוֹלָה וְאֶת־הַשְּׁלָמִים לְכַפֵּר בְּעַד בֵּית־יִשְׂרָאֵל׃"
+translit = "veal hanasi yihyeh haolot vehaminchah vehanesekh bachagim uvechodashim uvashabatot bekhal moade bet yisrael hu yaaseh et hachatat veet haminchah veet haolah veet hashelamim lekhaper bead bet yisrael"
+contexto_referencia = "Ez 45.14-20"
+contexto_kjv = "(14) Concerning the ordinance of oil, the bath of oil, ye shall offer the tenth part of a bath out of the cor, which is an homer of ten baths; for ten baths are an homer: (15) And one lamb out of the flock, out of two hundred, out of the fat pastures of Israel; for a meat offering, and for a burnt offering, and for peace offerings, to make reconciliation for them, saith the Lord GOD. (16) All the people of the land shall give this oblation for the prince in Israel. (17) And it shall be the prince's part to give burnt offerings, and meat offerings, and drink offerings, in the feasts, and in the new moons, and in the sabbaths, in all solemnities of the house of Israel: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel. (18) Thus saith the Lord GOD; In the first month, in the first day of the month, thou shalt take a young bullock without blemish, and cleanse the sanctuary: (19) And the priest shall take of the blood of the sin offering, and put it upon the posts of the house, and upon the four corners of the settle of the altar, and upon the posts of the gate of the inner court. (20) And so thou shalt do the seventh day of the month for every one that erreth, and for him that is simple: so shall ye reconcile the house."
+
+[palavras]
+lista = [
+    "2 | hanasi | NÓ nasi | subst. | prince",
+    "3 | yihyeh | NÓ hayah | verbo | it will be | sujeito: olah, minchah, nesekh",
+    "4 | haolot | NÓ olah | subst. | offerings",
+    "5 | vehaminchah | NÓ minchah | subst. | offering",
+    "6 | vehanesekh | NÓ nesekh | subst. | offering",
+    "7 | bachagim | NÓ chag | subst. | festivals",
+    "8 | uvechodashim | NÓ chodesh | subst. | moons",
+    "9 | uvashabatot | NÓ shabat | subst. | sabbaths",
+    "10 | bekhal | NÓ kol | subst. | all",
+    "11 | moade | NÓ moed | subst. | the appointed times",
+    "12 | bet | NÓ bayit | subst. | of the house",
+    "13 | yisrael | NÓ yisrael | subst. | of Israel",
+    "14 | hu | pronome 'he' = nasi",
+    "15 | yaaseh | NÓ asah | verbo | he will provide | objeto: chatat, minchah, olah, shelem",
+    "17 | hachatat | NÓ chatat | subst. | offering",
+    "19 | haminchah | NÓ minchah | subst. | offering",
+    "21 | haolah | NÓ olah | subst. | offering",
+    "23 | hashelamim | NÓ shelem | subst. | offerings",
+    "24 | lekhaper | NÓ kiper | verbo | make atonement | sujeito: nasi",
+    "26 | bet | NÓ bayit | subst. | the house",
+    "27 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yehovih"]
+
+[analise]
+formas = ["1 וְעַל־", "2 הַנָּשִׂיא", "3 יִהְיֶה", "4 הָעוֹלוֹת", "5 וְהַמִּנְחָה", "6 וְהַנֵּסֶךְ", "7 בַּחַגִּים", "8 וּבֶחֳדָשִׁים", "9 וּבַשַּׁבָּתוֹת", "10 בְּכָל־", "11 מוֹעֲדֵי", "12 בֵּית", "13 יִשְׂרָאֵל", "14 הוּא־", "15 יַעֲשֶׂה", "16 אֶת־", "17 הַחַטָּאת", "18 וְאֶת־", "19 הַמִּנְחָה", "20 וְאֶת־", "21 הָעוֹלָה", "22 וְאֶת־", "23 הַשְּׁלָמִים", "24 לְכַפֵּר", "25 בְּעַד", "26 בֵּית־", "27 יִשְׂרָאֵל"]
+morfologia = ["2 nasi Ncmsa", "3 hayah Vqi3ms", "4 olah Ncfpa", "5 minchah Ncfsa", "6 nesekh Ncmsa", "7 chag Ncmpa", "8 chodesh Ncmpa", "9 shabat Ncbpa", "10 kol Ncmsc", "11 moed Ncmpc", "12 bayit Ncmsc", "13 yisrael Np", "15 asah Vqi3ms", "17 chatat Ncfsa", "19 minchah Ncfsa", "21 olah Ncfsa", "23 shelem Ncmpa", "24 kiper Vpc", "26 bayit Ncmsc", "27 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Ez 45.17"
+palavra = 23
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "offerings"

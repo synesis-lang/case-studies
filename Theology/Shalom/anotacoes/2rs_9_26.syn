@@ -1,0 +1,82 @@
+SOURCE @2rs_9_26
+END SOURCE
+
+ITEM @2rs_9_26
+    verso: 2Rs 9.26
+    passage: 2Ki 9:26
+    palavra: 13
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeú lembra que Deus cobraria o sangue de Nabote
+    contexto: retribuicao; justica
+    trecho_kjv: Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD
+    trecho_he: יְהוָה וְשִׁלַּמְתִּי
+    evidencia: I é o sujeito da primeira pessoa da forma intentiva shilam (veshilamti), identificado como yhwh pelas fórmulas neum yhwh que emolduram a declaração; thee é o sufixo pronominal que se refere a achav, o destinatário da retribuição; in this plat (bachelqah hazot) é a expressão de lugar que delimita onde a retribuição ocorre.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O verbo shilam (H7999) nesta forma intentiva é traduzido por 'requite' na KJV, indicando retribuição ou pagamento, não saudação ou bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_26
+    verso: 2Rs 9.26
+    passage: 2Ki 9:26
+    palavra: 13
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeú lembra que Deus cobraria o sangue de Nabote
+    contexto: retribuicao; justica
+    trecho_kjv: Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] I é o sujeito da primeira pessoa da forma intentiva shilam (veshilamti), identificado como yhwh pelas fórmulas neum yhwh que emolduram a declaração; thee é o sufixo pronominal que se refere a achav, o destinatário da retribuição; in this plat (bachelqah hazot) é a expressão de lugar que delimita onde a retribuição ocorre.
+    chain: shalam -> DIRIGE_SE_A -> achav
+    nota: O verbo shilam (H7999) nesta forma intentiva é traduzido por 'requite' na KJV, indicando retribuição ou pagamento, não saudação ou bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_26
+    verso: 2Rs 9.26
+    passage: 2Ki 9:26
+    palavra: 13
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeú lembra que Deus cobraria o sangue de Nabote
+    contexto: retribuicao; justica
+    trecho_kjv: Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי לְךָ בַּחֶלְקָה
+    evidencia: "bachelqah hazot" é o lugar/circunstância onde o pagamento se faz, não algo que resida na porção
+    chain: shalam -> MEIO_DE -> chelqah
+    estado: revised
+    revisao: Revisão automática: antes, shalam RESIDE_EM chelqah
+END ITEM
+
+ITEM @2rs_9_26
+    verso: 2Rs 9.26
+    passage: 2Ki 9:26
+    palavra: 13
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jeú lembra que Deus cobraria o sangue de Nabote
+    contexto: retribuicao; justica
+    trecho_kjv: Surely I have seen yesterday the blood of Naboth, and the blood of his sons, saith the LORD; and I will requite thee in this plat, saith the LORD
+    trecho_he: יְהוָה וְשִׁלַּמְתִּי
+    evidencia: "veshilamti lekha bachelqah hazot neum YHWH" — YHWH promete/proclama a retribuição
+    chain: yhwh -> ANUNCIA -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

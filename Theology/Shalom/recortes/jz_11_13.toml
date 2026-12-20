@@ -1,0 +1,56 @@
+# Recorte Jz 11.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_11_13"
+versos = "Jz 11.13"
+passage = "Jdg 11:13"
+contexto = "Jz 11.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 11.13"
+kjv = "And the king of the children of Ammon answered unto the messengers of Jephthah, Because Israel took away my land, when they came up out of Egypt, from Arnon even unto Jabbok, and unto Jordan: now therefore restore those lands again peaceably."
+he = "וַיֹּאמֶר מֶלֶךְ בְּנֵי־עַמּוֹן אֶל־מַלְאֲכֵי יִפְתָּח כִּי־לָקַח יִשְׂרָאֵל אֶת־אַרְצִי בַּעֲלוֹתוֹ מִמִּצְרַיִם מֵאַרְנוֹן וְעַד־הַיַּבֹּק וְעַד־הַיַּרְדֵּן וְעַתָּה הָשִׁיבָה אֶתְהֶן בְּשָׁלוֹם׃"
+translit = "vayomer melekh bene amon el malakhe yiftach ki laqach yisrael et artsi baaloto mimitsrayim mearnon vead hayaboq vead hayarden veatah hashivah ethen beshalom"
+contexto_referencia = "Jz 11.10-16"
+contexto_kjv = "(10) And the elders of Gilead said unto Jephthah, The LORD be witness between us, if we do not so according to thy words. (11) Then Jephthah went with the elders of Gilead, and the people made him head and captain over them: and Jephthah uttered all his words before the LORD in Mizpeh. (12) And Jephthah sent messengers unto the king of the children of Ammon, saying, What hast thou to do with me, that thou art come against me to fight in my land? (13) And the king of the children of Ammon answered unto the messengers of Jephthah, Because Israel took away my land, when they came up out of Egypt, from Arnon even unto Jabbok, and unto Jordan: now therefore restore those lands again peaceably. (14) And Jephthah sent messengers again unto the king of the children of Ammon: (15) And said unto him, Thus saith Jephthah, Israel took not away the land of Moab, nor the land of the children of Ammon: (16) But when Israel came up from Egypt, and walked through the wilderness unto the Red sea, and came to Kadesh;"
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: melekh",
+    "2 | melekh | NÓ melekh | subst. | the king",
+    "3 | bene | NÓ ben_n | subst. | of the people",
+    "4 | amon | NÓ amon_n | subst. | of Ammon",
+    "6 | malakhe | NÓ malakh | subst. | the messengers",
+    "7 | yiftach | NÓ yiftach | subst. | of Jephthah",
+    "9 | laqach | NÓ laqach | verbo | it took | sujeito: yisrael; objeto: erets",
+    "10 | yisrael | NÓ yisrael | subst. | Israel",
+    "12 | artsi | NÓ erets | subst. | land",
+    "12 | artsi | pronome 'my' = melekh",
+    "13 | baaloto | NÓ alah_v | verbo | it",
+    "13 | baaloto | pronome 'came up' = yisrael",
+    "14 | mimitsrayim | NÓ mitsrayim | subst. | Egypt",
+    "15 | mearnon | NÓ arnon | subst. | Arnon",
+    "17 | hayaboq | NÓ yaboq | subst. | Jabbok",
+    "19 | hayarden | NÓ yarden | subst. | Jordan",
+    "21 | hashivah | NÓ shuv | verbo | restore | sujeito: yiftach",
+    "22 | ethen | pronome 'them' = erets",
+    "23 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["gilad", "mitspah", "moav", "qadesh", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 מֶלֶךְ", "3 בְּנֵי־", "4 עַמּוֹן", "5 אֶל־", "6 מַלְאֲכֵי", "7 יִפְתָּח", "8 כִּי־", "9 לָקַח", "10 יִשְׂרָאֵל", "11 אֶת־", "12 אַרְצִי", "13 בַּעֲלוֹתוֹ", "14 מִמִּצְרַיִם", "15 מֵאַרְנוֹן", "16 וְעַד־", "17 הַיַּבֹּק", "18 וְעַד־", "19 הַיַּרְדֵּן", "20 וְעַתָּה", "21 הָשִׁיבָה", "22 אֶתְהֶן", "23 בְּשָׁלוֹם"]
+morfologia = ["1 amar Vqw3ms", "2 melekh Ncmsc", "3 ben_n Ncmpc", "4 amon_n Np", "6 malakh Ncmpc", "7 yiftach Np", "9 laqach Vqp3ms", "10 yisrael Np", "12 erets Ncbsc sufixo", "13 alah_v Vqc sufixo", "14 mitsrayim Np", "15 arnon Np", "17 yaboq Np", "19 yarden Np", "21 shuv Vhv2ms sufixo", "23 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jz 11.13"
+palavra = 23
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceably"
+glosa = "peace"

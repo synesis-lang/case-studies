@@ -1,0 +1,50 @@
+# Recorte 2Cr 16.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_16_9"
+versos = "2Cr 16.9"
+passage = "2Ch 16:9"
+contexto = "2Cr 16.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 16.9"
+kjv = "For the eyes of the LORD run to and fro throughout the whole earth, to shew himself strong in the behalf of them whose heart is perfect toward him. Herein thou hast done foolishly: therefore from henceforth thou shalt have wars."
+he = "כִּי יְהוָה עֵינָיו מְשֹׁטְטוֹת בְּכָל־הָאָרֶץ לְהִתְחַזֵּק עִם־לְבָבָם שָׁלֵם אֵלָיו נִסְכַּלְתָּ עַל־זֹאת כִּי מֵעַתָּה יֵשׁ עִמְּךָ מִלְחָמוֹת׃"
+translit = "ki YHWH enayv meshottot bekhal haarets lehitchazeq im levavam shalem elayv niskalta al zot ki meatah yesh imekha milchamot"
+contexto_referencia = "2Cr 16.6-12"
+contexto_kjv = "(6) Then Asa the king took all Judah; and they carried away the stones of Ramah, and the timber thereof, wherewith Baasha was building; and he built therewith Geba and Mizpah. (7) And at that time Hanani the seer came to Asa king of Judah, and said unto him, Because thou hast relied on the king of Syria, and not relied on the LORD thy God, therefore is the host of the king of Syria escaped out of thine hand. (8) Were not the Ethiopians and the Lubims a huge host, with very many chariots and horsemen? yet, because thou didst rely on the LORD, he delivered them into thine hand. (9) For the eyes of the LORD run to and fro throughout the whole earth, to shew himself strong in the behalf of them whose heart is perfect toward him. Herein thou hast done foolishly: therefore from henceforth thou shalt have wars. (10) Then Asa was wroth with the seer, and put him in a prison house; for he was in a rage with him because of this thing. And Asa oppressed some of the people the same time. (11) And, behold, the acts of Asa, first and last, lo, they are written in the book of the kings of Judah and Israel. (12) And Asa in the thirty and ninth year of his reign was diseased in his feet, until his disease was exceeding great: yet in his disease he sought not to the LORD, but to the physicians."
+
+[palavras]
+lista = [
+    "2 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "3 | enayv | NÓ ayin | subst. | eyes",
+    "3 | enayv | pronome 'his' = yhwh",
+    "4 | meshottot | NÓ shut | verbo | [are] roving about | sujeito: ayin",
+    "5 | bekhal | NÓ kol | subst. | all",
+    "6 | haarets | NÓ erets | subst. | earth",
+    "7 | lehitchazeq | NÓ chazaq | verbo | show himself strong | sujeito: yhwh",
+    "9 | levavam | NÓ levav | subst. | who] their heart",
+    "10 | shalem | NÓ shalem | adj. | [is] complete",
+    "11 | elayv | pronome 'him' = yhwh",
+    "12 | niskalta | NÓ sakhal | verbo | you have acted foolishly | sujeito: asa",
+    "18 | imekha | pronome 'you' = asa",
+    "19 | milchamot | NÓ milchamah | subst. | wars",
+]
+referentes_fora_do_verso = ["asa"]
+nomes_no_contexto = ["aram", "basha", "chanani", "geva", "mitspah", "ramah", "yehudah", "yisrael"]
+
+[analise]
+formas = ["1 כִּי", "2 יְהוָה", "3 עֵינָיו", "4 מְשֹׁטְטוֹת", "5 בְּכָל־", "6 הָאָרֶץ", "7 לְהִתְחַזֵּק", "8 עִם־", "9 לְבָבָם", "10 שָׁלֵם", "11 אֵלָיו", "12 נִסְכַּלְתָּ", "13 עַל־", "14 זֹאת", "15 כִּי", "16 מֵעַתָּה", "17 יֵשׁ", "18 עִמְּךָ", "19 מִלְחָמוֹת"]
+morfologia = ["2 yhwh Np", "3 ayin Ncbdc sufixo", "4 shut Vorfpa", "5 kol Ncmsc", "6 erets Ncbsa", "7 chazaq Vtc", "9 levav Ncmsc sufixo", "10 shalem Aamsa", "12 sakhal VNp2ms", "19 milchamah Ncfpa"]
+
+[[ocorrencias]]
+verso = "2Cr 16.9"
+palavra = 10
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "[is] complete"

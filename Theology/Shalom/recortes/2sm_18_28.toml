@@ -1,0 +1,59 @@
+# Recorte 2Sm 18.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_18_28"
+versos = "2Sm 18.28"
+passage = "2Sa 18:28"
+contexto = "2Sm 18.25-31"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 18.28"
+kjv = "And Ahimaaz called, and said unto the king, All is well. And he fell down to the earth upon his face before the king, and said, Blessed be the LORD thy God, which hath delivered up the men that lifted up their hand against my lord the king."
+he = "וַיִּקְרָא אֲחִימַעַץ וַיֹּאמֶר אֶל־הַמֶּלֶךְ שָׁלוֹם וַיִּשְׁתַּחוּ לַמֶּלֶךְ לְאַפָּיו אָרְצָה וַיֹּאמֶר בָּרוּךְ יְהוָה אֱלֹהֶיךָ אֲשֶׁר סִגַּר אֶת־הָאֲנָשִׁים אֲשֶׁר־נָשְׂאוּ אֶת־יָדָם בַּאדֹנִי הַמֶּלֶךְ׃"
+translit = "vayiqra achimaats vayomer el hamelekh shalom vayishtachu lamelekh leapayv artsah vayomer barukh YHWH elohekha asher sigar et haanashim asher nasu et yadam badoni hamelekh"
+contexto_referencia = "2Sm 18.25-31"
+contexto_kjv = "(25) And the watchman cried, and told the king. And the king said, If he be alone, there is tidings in his mouth. And he came apace, and drew near. (26) And the watchman saw another man running: and the watchman called unto the porter, and said, Behold another man running alone. And the king said, He also bringeth tidings. (27) And the watchman said, Me thinketh the running of the foremost is like the running of Ahimaaz the son of Zadok. And the king said, He is a good man, and cometh with good tidings. (28) And Ahimaaz called, and said unto the king, All is well. And he fell down to the earth upon his face before the king, and said, Blessed be the LORD thy God, which hath delivered up the men that lifted up their hand against my lord the king. (29) And the king said, Is the young man Absalom safe? And Ahimaaz answered, When Joab sent the king's servant, and me thy servant, I saw a great tumult, but I knew not what it was. (30) And the king said unto him, Turn aside, and stand here. And he turned aside, and stood still. (31) And, behold, Cushi came; and Cushi said, Tidings, my lord the king: for the LORD hath avenged thee this day of all them that rose up against thee."
+
+[palavras]
+lista = [
+    "1 | vayiqra | NÓ qara | verbo | he called out | sujeito: achimaats",
+    "2 | achimaats | NÓ achimaats | subst. | Ahimaaz",
+    "3 | vayomer | NÓ amar | verbo | he said | sujeito: achimaats",
+    "5 | hamelekh | NÓ melekh | subst. | king",
+    "6 | shalom | NÓ shalom | subst. | peace",
+    "7 | vayishtachu | NÓ chvh | verbo | he bowed down | sujeito: achimaats",
+    "8 | lamelekh | NÓ melekh | subst. | king",
+    "9 | leapayv | NÓ af | subst. | face",
+    "9 | leapayv | pronome 'his' = achimaats",
+    "10 | artsah | NÓ erets | subst. | ground",
+    "11 | vayomer | NÓ amar | verbo | he said | sujeito: achimaats",
+    "12 | barukh | NÓ barakh | verbo | [be] blessed | objeto: elohim",
+    "13 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "14 | elohekha | NÓ elohim | subst. | God",
+    "14 | elohekha | pronome 'your' = melekh",
+    "16 | sigar | NÓ sagar | verbo | he has delivered up | sujeito: elohim",
+    "18 | haanashim | NÓ ish | subst. | men",
+    "20 | nasu | NÓ nasa_v | verbo | they lifted up",
+    "22 | yadam | NÓ yad | subst. | hand",
+    "23 | badoni | NÓ adon | subst. | lord",
+    "23 | badoni | pronome 'my' = achimaats",
+    "24 | hamelekh | NÓ melekh | subst. | king",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avshalom", "tsadoq", "yoav"]
+
+[analise]
+formas = ["1 וַיִּקְרָא", "2 אֲחִימַעַץ", "3 וַיֹּאמֶר", "4 אֶל־", "5 הַמֶּלֶךְ", "6 שָׁלוֹם", "7 וַיִּשְׁתַּחוּ", "8 לַמֶּלֶךְ", "9 לְאַפָּיו", "10 אָרְצָה", "11 וַיֹּאמֶר", "12 בָּרוּךְ", "13 יְהוָה", "14 אֱלֹהֶיךָ", "15 אֲשֶׁר", "16 סִגַּר", "17 אֶת־", "18 הָאֲנָשִׁים", "19 אֲשֶׁר־", "20 נָשְׂאוּ", "21 אֶת־", "22 יָדָם", "23 בַּאדֹנִי", "24 הַמֶּלֶךְ"]
+morfologia = ["1 qara Vqw3ms", "2 achimaats Np", "3 amar Vqw3ms", "5 melekh Ncmsa", "6 shalom Ncmsa", "7 chvh Vtw3ms", "8 melekh Ncmsa", "9 af Ncmdc sufixo", "10 erets Ncbsa sufixo", "11 amar Vqw3ms", "12 barakh Vqsmsa", "13 yhwh Np", "14 elohim Ncmpc sufixo", "16 sagar Vpp3ms", "18 ish Ncmpa", "20 nasa_v Vqp3cp", "22 yad Ncbsc sufixo", "23 adon Ncmsc sufixo", "24 melekh Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 18.28"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

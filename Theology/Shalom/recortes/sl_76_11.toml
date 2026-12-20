@@ -1,0 +1,48 @@
+# Recorte Sl 76.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_76_11"
+versos = "Sl 76.11"
+passage = "Psa 76:11"
+contexto = "Sl 76.8-77.1"
+verso_hebraico = "76.12"
+observacao = ""
+
+[texto]
+referencia = "Sl 76.11"
+kjv = "Vow, and pay unto the LORD your God: let all that be round about him bring presents unto him that ought to be feared."
+he = "נִדֲרוּ וְשַׁלְּמוּ לַיהוָה אֱלֹהֵיכֶם כָּל־סְבִיבָיו יוֹבִילוּ שַׁי לַמּוֹרָא׃"
+translit = "nidaru veshalemu layhvah elohekhem kal sevivayv yovilu shay lamora"
+contexto_referencia = "Sl 76.8-77.1"
+contexto_kjv = "(8) Thou didst cause judgment to be heard from heaven; the earth feared, and was still, (9) When God arose to judgment, to save all the meek of the earth. Selah. (10) Surely the wrath of man shall praise thee: the remainder of wrath shalt thou restrain. (11) Vow, and pay unto the LORD your God: let all that be round about him bring presents unto him that ought to be feared. (12) He shall cut off the spirit of princes: he is terrible to the kings of the earth. (1) I cried unto God with my voice, even unto God with my voice; and he gave ear unto me."
+
+[palavras]
+lista = [
+    "1 | nidaru | NÓ nadar | verbo | make vows | sujeito: yaaqov",
+    "2 | veshalemu | NÓ shalam | verbo | pay [them] | sujeito: yaaqov",
+    "3 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "4 | elohekhem | NÓ elohim | subst. | God",
+    "4 | elohekhem | pronome 'your' = yaaqov",
+    "5 | kal | NÓ kol | subst. | all",
+    "6 | sevivayv | NÓ saviv | subst. | [those] around",
+    "6 | sevivayv | pronome 'him' = yhwh",
+    "7 | yovilu | NÓ yaval | verbo | let them bring | sujeito: shay",
+    "8 | shay | NÓ shay | subst. | a gift",
+    "9 | lamora | NÓ mora | subst. | fear",
+]
+referentes_fora_do_verso = ["yaaqov"]
+nomes_no_contexto = ["asaf", "yedutun"]
+
+[analise]
+formas = ["1 נִדֲרוּ", "2 וְשַׁלְּמוּ", "3 לַיהוָה", "4 אֱלֹהֵיכֶם", "5 כָּל־", "6 סְבִיבָיו", "7 יוֹבִילוּ", "8 שַׁי", "9 לַמּוֹרָא"]
+morfologia = ["1 nadar Vqv2mp", "2 shalam Vpv2mp", "3 yhwh Np", "4 elohim Ncmpc sufixo", "5 kol Ncmsc", "6 saviv Ncbpc sufixo", "7 yaval Vhi3mp", "8 shay Ncmsa", "9 mora Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 76.11"
+palavra = 2
+forma_he = "וְשַׁלְּמוּ"
+translit = "veshalemu"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpv2mp"
+termo_kjv = "pay"
+glosa = "pay [them]"

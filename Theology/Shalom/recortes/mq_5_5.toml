@@ -1,0 +1,51 @@
+# Recorte Mq 5.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "mq_5_5"
+versos = "Mq 5.5"
+passage = "Mic 5:5"
+contexto = "Mq 5.2-8"
+verso_hebraico = "5.4"
+observacao = ""
+
+[texto]
+referencia = "Mq 5.5"
+kjv = "And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men."
+he = "וְהָיָה זֶה שָׁלוֹם אַשּׁוּר כִּי־יָבוֹא בְאַרְצֵנוּ וְכִי יִדְרֹךְ בְּאַרְמְנֹתֵינוּ וַהֲקֵמֹנוּ עָלָיו שִׁבְעָה רֹעִים וּשְׁמֹנָה נְסִיכֵי אָדָם׃"
+translit = "vehayah zeh shalom ashur ki yavo veartsenu vekhi yidrokh bearmenotenu vahaqemonu alayv shivah roim ushmonah nesikhe adam"
+contexto_referencia = "Mq 5.2-8"
+contexto_kjv = "(2) But thou, Beth-lehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting. (3) Therefore will he give them up, until the time that she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel. (4) And he shall stand and feed in the strength of the LORD, in the majesty of the name of the LORD his God; and they shall abide: for now shall he be great unto the ends of the earth. (5) And this man shall be the peace, when the Assyrian shall come into our land: and when he shall tread in our palaces, then shall we raise against him seven shepherds, and eight principal men. (6) And they shall waste the land of Assyria with the sword, and the land of Nimrod in the entrances thereof: thus shall he deliver us from the Assyrian, when he cometh into our land, and when he treadeth within our borders. (7) And the remnant of Jacob shall be in the midst of many people as a dew from the LORD, as the showers upon the grass, that tarrieth not for man, nor waiteth for the sons of men. (8) And the remnant of Jacob shall be among the Gentiles in the midst of many people as a lion among the beasts of the forest, as a young lion among the flocks of sheep: who, if he go through, both treadeth down, and teareth in pieces, and none can deliver."
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | he will be",
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | ashur | NÓ ashur | subst. | Assyria",
+    "6 | yavo | NÓ bo | verbo | it will come | sujeito: ashur",
+    "7 | veartsenu | NÓ erets | subst. | land",
+    "7 | veartsenu | pronome 'our' = mikhah, ben_n",
+    "9 | yidrokh | NÓ darakh | verbo | it will tread | sujeito: ashur",
+    "10 | bearmenotenu | NÓ armon | subst. | fortresses",
+    "10 | bearmenotenu | pronome 'our' = mikhah, ben_n",
+    "11 | vahaqemonu | NÓ qum | verbo | we will raise up | sujeito: mikhah, ben_n",
+    "12 | alayv | pronome 'him' = ashur",
+    "14 | roim | NÓ raah_h7473 | verbo | shepherds",
+    "16 | nesikhe | NÓ nasikh | subst. | princes",
+    "17 | adam | NÓ adam | subst. | of man",
+]
+referentes_fora_do_verso = ["ben_n", "mikhah"]
+nomes_no_contexto = ["bet_h1035", "efratah", "nimrod", "yaaqov", "yehudah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וְהָיָה", "2 זֶה", "3 שָׁלוֹם", "4 אַשּׁוּר", "5 כִּי־", "6 יָבוֹא", "7 בְאַרְצֵנוּ", "8 וְכִי", "9 יִדְרֹךְ", "10 בְּאַרְמְנֹתֵינוּ", "11 וַהֲקֵמֹנוּ", "12 עָלָיו", "13 שִׁבְעָה", "14 רֹעִים", "15 וּשְׁמֹנָה", "16 נְסִיכֵי", "17 אָדָם"]
+morfologia = ["1 hayah Vqq3ms", "3 shalom Ncmsa", "4 ashur Np", "6 bo Vqi3ms", "7 erets Ncbsc sufixo", "9 darakh Vqi3ms", "10 armon Ncmpc sufixo", "11 qum Vhq1cp", "14 raah_h7473 Vqrmpa", "16 nasikh Ncmpc", "17 adam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Mq 5.5"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

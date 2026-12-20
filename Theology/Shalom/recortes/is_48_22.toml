@@ -1,0 +1,41 @@
+# Recorte Is 48.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_48_22"
+versos = "Is 48.22"
+passage = "Isa 48:22"
+contexto = "Is 48.19-49.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 48.22"
+kjv = "There is no peace, saith the LORD, unto the wicked."
+he = "אֵין שָׁלוֹם אָמַר יְהוָה לָרְשָׁעִים׃"
+translit = "en shalom amar YHWH larshaim"
+contexto_referencia = "Is 48.19-49.3"
+contexto_kjv = "(19) Thy seed also had been as the sand, and the offspring of thy bowels like the gravel thereof; his name should not have been cut off nor destroyed from before me. (20) Go ye forth of Babylon, flee ye from the Chaldeans, with a voice of singing declare ye, tell this, utter it even to the end of the earth; say ye, The LORD hath redeemed his servant Jacob. (21) And they thirsted not when he led them through the deserts: he caused the waters to flow out of the rock for them: he clave the rock also, and the waters gushed out. (22) There is no peace, saith the LORD, unto the wicked. (1) Listen, O isles, unto me; and hearken, ye people, from far; The LORD hath called me from the womb; from the bowels of my mother hath he made mention of my name. (2) And he hath made my mouth like a sharp sword; in the shadow of his hand hath he hid me, and made me a polished shaft; in his quiver hath he hid me; (3) And said unto me, Thou art my servant, O Israel, in whom I will be glorified."
+
+[palavras]
+lista = [
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "4 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "5 | larshaim | NÓ rasha_a | adj. | [people]",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bavel", "kasdim", "yaaqov", "yisrael"]
+
+[analise]
+formas = ["1 אֵין", "2 שָׁלוֹם", "3 אָמַר", "4 יְהוָה", "5 לָרְשָׁעִים"]
+morfologia = ["2 shalom Ncmsa", "3 amar Vqp3ms", "4 yhwh Np", "5 rasha_a Aampa"]
+
+[[ocorrencias]]
+verso = "Is 48.22"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

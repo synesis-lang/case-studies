@@ -1,0 +1,82 @@
+SOURCE @2rs_9_18
+END SOURCE
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: mensageiro a cavalo pergunta a Jehu sobre paz
+    trecho_kjv: Thus saith the king, Is it peace?
+    evidencia: the king (melekh) é o sujeito da fórmula "thus saith" (amar) que introduz a pergunta hashalom (shalom); o mensageiro (rakhav) é quem pergunta a Jehu (yehu).
+    chain: melekh -> ANUNCIA -> shalom
+    nota: A pergunta pressupõe que a resposta é negativa; Jehu recusa responder.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: כֹּה־אָמַר הַמֶּלֶךְ הֲשָׁלוֹם
+    passage: 2Ki 9:18
+    contexto: 2Rs 9.15-21
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: mensageiro a cavalo pergunta a Jehu sobre paz
+    trecho_kjv: Thus saith the king, Is it peace?
+    evidencia: [implícito] o mensageiro (rakhav) é o sujeito da pergunta; ele dirige-se a Jehu (yehu) ao perguntar hashalom (shalom) em nome do rei.
+    chain: shalom -> DIRIGE_SE_A -> yehu
+    nota: A pergunta pressupõe que a resposta é negativa; Jehu recusa responder.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם וַיֹּאמֶר יֵהוּא
+    passage: 2Ki 9:18
+    contexto: 2Rs 9.15-21
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jehu rejeita a pergunta sobre paz
+    trecho_kjv: What hast thou to do with peace?
+    evidencia: Jehu (yehu) é o sujeito da pergunta retórica "what hast thou to do with peace"; a preposição le (ulshalom) liga shalom (shalom) ao mensageiro (rakhav), indicando o que o mensageiro tem a ver com isso.
+    chain: yehu -> ANUNCIA -> shalom
+    nota: Pergunta retórica que pressupõe recusa: Jehu não tem nada em comum com a paz.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: מַה־לְּךָ וּלְשָׁלוֹם
+    passage: 2Ki 9:18
+    contexto: 2Rs 9.15-21
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_18
+    verso: 2Rs 9.18
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jehu rejeita a pergunta sobre paz
+    trecho_kjv: What hast thou to do with peace?
+    evidencia: a preposição le em ulshalom liga shalom (shalom) ao mensageiro (rakhav), que é o destinatário da pergunta retórica de Jehu (yehu).
+    chain: shalom -> DIRIGE_SE_A -> rakhav
+    nota: Pergunta retórica que pressupõe recusa: Jehu não tem nada em comum com a paz.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: מַה־לְּךָ וּלְשָׁלוֹם
+    passage: 2Ki 9:18
+    contexto: 2Rs 9.15-21
+    estado: proposed
+END ITEM

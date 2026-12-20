@@ -1,0 +1,47 @@
+# Recorte Lv 7.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_13"
+versos = "Lv 7.13"
+passage = "Lev 7:13"
+contexto = "Lv 7.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.13"
+kjv = "Besides the cakes, he shall offer for his offering leavened bread with the sacrifice of thanksgiving of his peace offerings."
+he = "עַל־חַלֹּת לֶחֶם חָמֵץ יַקְרִיב קָרְבָּנוֹ עַל־זֶבַח תּוֹדַת שְׁלָמָיו׃"
+translit = "al chalot lechem chamets yaqriv qarbano al zevach todat shelamayv"
+contexto_referencia = "Lv 7.10-16"
+contexto_kjv = "(10) And every meat offering, mingled with oil, and dry, shall all the sons of Aaron have, one as much as another. (11) And this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD. (12) If he offer it for a thanksgiving, then he shall offer with the sacrifice of thanksgiving unleavened cakes mingled with oil, and unleavened wafers anointed with oil, and cakes mingled with oil, of fine flour, fried. (13) Besides the cakes, he shall offer for his offering leavened bread with the sacrifice of thanksgiving of his peace offerings. (14) And of it he shall offer one out of the whole oblation for an heave offering unto the LORD, and it shall be the priest's that sprinkleth the blood of the peace offerings. (15) And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning. (16) But if the sacrifice of his offering be a vow, or a voluntary offering, it shall be eaten the same day that he offereth his sacrifice: and on the morrow also the remainder of it shall be eaten:"
+
+[palavras]
+lista = [
+    "2 | chalot | NÓ chalah | subst. | cakes",
+    "3 | lechem | NÓ lechem | subst. | bread",
+    "4 | chamets | NÓ chamets | subst. | of leaven",
+    "5 | yaqriv | NÓ qarav | verbo | he will present | sujeito: ish",
+    "6 | qarbano | NÓ qorban | subst. | present",
+    "6 | qarbano | pronome 'his' = ish",
+    "8 | zevach | NÓ zevach | subst. | the sacrifice",
+    "9 | todat | NÓ todah | subst. | of the thanksgiving",
+    "10 | shelamayv | NÓ shelem | subst. | his peace offering(s)",
+    "10 | shelamayv | pronome 'his' = ish",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["aharon", "yhwh"]
+
+[analise]
+formas = ["1 עַל־", "2 חַלֹּת", "3 לֶחֶם", "4 חָמֵץ", "5 יַקְרִיב", "6 קָרְבָּנוֹ", "7 עַל־", "8 זֶבַח", "9 תּוֹדַת", "10 שְׁלָמָיו"]
+morfologia = ["2 chalah Ncfpc", "3 lechem Ncbsc", "4 chamets Ncmsa", "5 qarav Vhi3ms", "6 qorban Ncmsc sufixo", "8 zevach Ncmsa", "9 todah Ncfsc", "10 shelem Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 7.13"
+palavra = 10
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "his peace offering(s)"

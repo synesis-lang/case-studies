@@ -1,0 +1,62 @@
+SOURCE @2sm_18_28
+END SOURCE
+
+ITEM @2sm_18_28
+    verso: 2Sm 18.28
+    passage: 2Sa 18:28
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro chega ao rei e diz que está tudo bem
+    contexto: noticias; saudacao
+    trecho_kjv: And Ahimaaz called, and said unto the king, All is well
+    trecho_he: אֲחִימַעַץ וַיֹּאמֶר אֶל־הַמֶּלֶךְ שָׁלוֹם
+    evidencia: achimaats (achimaats) é o sujeito que fala shalom (shalom) ao rei (hamelekh); a fórmula é uma declaração afirmativa de que tudo está bem.
+    chain: achimaats -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como 'well' na expressão 'All is well'; o hebraico é o substantivo isolado shalom.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_18_28
+    verso: 2Sm 18.28
+    passage: 2Sa 18:28
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro chega ao rei e diz que está tudo bem
+    contexto: noticias; saudacao
+    trecho_kjv: And Ahimaaz called, and said unto the king, All is well
+    trecho_he: וַיֹּאמֶר אֶל־הַמֶּלֶךְ שָׁלוֹם
+    evidencia: "vayomer ... shalom" — o verbo dizer tem "shalom" como objeto
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2sm_18_28
+    verso: 2Sm 18.28
+    passage: 2Sa 18:28
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mensageiro chega ao rei e diz que está tudo bem
+    contexto: noticias; saudacao
+    trecho_kjv: And Ahimaaz called, and said unto the king, All is well
+    trecho_he: הַמֶּלֶךְ שָׁלוֹם
+    evidencia: "said unto the king, All is well" — a saudação é dirigida ao rei
+    chain: shalom -> DIRIGE_SE_A -> melekh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @1rs_2_13
+END SOURCE
+
+ITEM @1rs_2_13
+    verso: 1Rs 2.13
+    passage: 1Ki 2:13
+    palavra: 11
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Bate-Seba pergunta a Adonias se ele vem com boa intenção
+    contexto: noticias; convivio
+    trecho_kjv: And Adonijah the son of Haggith came to Bath-sheba the mother of Solomon. And she said, Comest thou peaceably? And he said, Peaceably.
+    trecho_he: בַּת־שֶׁבַע אֵם־שְׁלֹמֹה וַתֹּאמֶר הֲשָׁלוֹם
+    evidencia: Quem pergunta 'Comest thou peaceably?' ('vatomer hashalom') é Bate-Seba; Adonijah é apenas o destinatário da pergunta, não quem deseja/pergunta por shalom.
+    chain: bat_h1339 -> DESEJA -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, adoniyahu DESEJA shalom
+END ITEM
+
+ITEM @1rs_2_13
+    verso: 1Rs 2.13
+    passage: 1Ki 2:13
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Bate-Seba pergunta a Adonias se ele vem com boa intenção
+    contexto: noticias; convivio
+    trecho_kjv: And he said, Peaceably
+    trecho_he: אֲדֹנִיָּהוּ [...] שָׁלוֹם
+    evidencia: Adonijah (adoniyahu) é o sujeito do verbo amar (vayomer) que declara shalom (shalom) como resposta à pergunta anterior; a resposta afirma o estado de quem chegou.
+    chain: adoniyahu -> ANUNCIA -> shalom
+    nota: A resposta é um substantivo absoluto sem verbo, funcionando como afirmação do estado de Adonijah.
+    estado: proposed
+END ITEM

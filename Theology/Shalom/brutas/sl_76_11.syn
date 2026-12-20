@@ -1,0 +1,22 @@
+SOURCE @sl_76_11
+END SOURCE
+
+ITEM @sl_76_11
+    verso: Sl 76.11
+    palavra: 2
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Israel instruído a cumprir votos diante do Senhor
+    trecho_kjv: Vow, and pay unto the LORD your God
+    evidencia: [implícito] o sujeito do verbo shalam (veshalemu) é yaaqov, indicado pelo contexto (Sl 76.8-77.1); yhwh (layhvah) é a preposição 'unto' que indica a quem se paga.
+    chain: yaaqov -> EXERCE -> shalam -> DIRIGE_SE_A -> yhwh
+    nota: O verbo shalam é usado com objeto implícito ('them' = os votos), sem substantivo expresso no versículo.
+    forma_he: וְשַׁלְּמוּ
+    translit: veshalemu
+    trecho_he: וְשַׁלְּמוּ לַיהוָה
+    passage: Psa 76:11
+    contexto: Sl 76.8-77.1
+    estado: proposed
+END ITEM

@@ -1,0 +1,63 @@
+SOURCE @2sm_18_32
+END SOURCE
+
+ITEM @2sm_18_32
+    verso: 2Sm 18.32
+    passage: 2Sa 18:32
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: safe
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Davi pergunta de novo pelo filho, que já está morto
+    contexto: noticias
+    trecho_kjv: Is the young man Absalom safe
+    trecho_he: הַמֶּלֶךְ אֶל־הַכּוּשִׁי הֲשָׁלוֹם
+    evidencia: A pergunta é formulada com shalom (shalom) como predicativo da oração, sem verbo; o rei (melekh) é o sujeito implícito da pergunta. [implícito] o rei pergunta sobre o estado do jovem (naar), a quem se dirige a pergunta.
+    chain: melekh -> DESEJA -> shalom
+    nota: A partícula interrogativa ha precede shalom, configurando pergunta pelo estado do jovem; a KJV traduz 'safe' em vez de 'peace'.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_18_32
+    verso: 2Sm 18.32
+    passage: 2Sa 18:32
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: safe
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Davi pergunta de novo pelo filho, que já está morto
+    contexto: noticias
+    trecho_kjv: Is the young man Absalom safe
+    trecho_he: הֲשָׁלוֹם לַנַּעַר
+    evidencia: A pergunta é formulada com shalom (shalom) como predicativo da oração, sem verbo; o rei (melekh) é o sujeito implícito da pergunta. [implícito] o rei pergunta sobre o estado do jovem (naar), a quem se dirige a pergunta.
+    chain: shalom -> DIRIGE_SE_A -> naar
+    nota: A partícula interrogativa ha precede shalom, configurando pergunta pelo estado do jovem; a KJV traduz 'safe' em vez de 'peace'.
+    estado: to_confirm
+    revisao: Revisão automática: «hashalom lanaar»: o shalom é dito do «naar» como seu estado (predicativo), mas a preposição «le-» permite lê-lo como dirigido/beneficiário ao jovem.
+END ITEM
+
+ITEM @2sm_18_32
+    verso: 2Sm 18.32
+    passage: 2Sa 18:32
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: safe
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Davi pergunta de novo pelo filho, que já está morto
+    contexto: noticias
+    trecho_kjv: Is the young man Absalom safe
+    trecho_he: הֲשָׁלוֹם לַנַּעַר לְאַבְשָׁלוֹם וַיֹּאמֶר
+    evidencia: «vayomer hamelekh ... ha-shalom» — o verbo «dizer/perguntar» toma o shalom como objeto.
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

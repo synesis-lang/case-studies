@@ -1,0 +1,65 @@
+# Recorte Jr 38.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_38_4"
+versos = "Jr 38.4"
+passage = "Jer 38:4"
+contexto = "Jr 38.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 38.4"
+kjv = "Therefore the princes said unto the king, We beseech thee, let this man be put to death: for thus he weakeneth the hands of the men of war that remain in this city, and the hands of all the people, in speaking such words unto them: for this man seeketh not the welfare of this people, but the hurt."
+he = "וַיֹּאמְרוּ הַשָּׂרִים אֶל־הַמֶּלֶךְ יוּמַת נָא אֶת־הָאִישׁ הַזֶּה כִּי־עַל־כֵּן הוּא־מְרַפֵּא אֶת־יְדֵי אַנְשֵׁי הַמִּלְחָמָה הַנִּשְׁאָרִים בָּעִיר הַזֹּאת וְאֵת יְדֵי כָל־הָעָם לְדַבֵּר אֲלֵיהֶם כַּדְּבָרִים הָאֵלֶּה כִּי הָאִישׁ הַזֶּה אֵינֶנּוּ דֹרֵשׁ לְשָׁלוֹם לָעָם הַזֶּה כִּי אִם־לְרָעָה׃"
+translit = "vayomru hasarim el hamelekh yumat na et haish hazeh ki al ken hu merape et yede anshe hamilchamah hanisharim bair hazot veet yede khal haam ledaber alehem kadvarim haeleh ki haish hazeh enenu doresh leshalom laam hazeh ki im leraah"
+contexto_referencia = "Jr 38.1-7"
+contexto_kjv = "(1) Then Shephatiah the son of Mattan, and Gedaliah the son of Pashur, and Jucal the son of Shelemiah, and Pashur the son of Malchiah, heard the words that Jeremiah had spoken unto all the people, saying, (2) Thus saith the LORD, He that remaineth in this city shall die by the sword, by the famine, and by the pestilence: but he that goeth forth to the Chaldeans shall live; for he shall have his life for a prey, and shall live. (3) Thus saith the LORD, This city shall surely be given into the hand of the king of Babylon's army, which shall take it. (4) Therefore the princes said unto the king, We beseech thee, let this man be put to death: for thus he weakeneth the hands of the men of war that remain in this city, and the hands of all the people, in speaking such words unto them: for this man seeketh not the welfare of this people, but the hurt. (5) Then Zedekiah the king said, Behold, he is in your hand: for the king is not he that can do any thing against you. (6) Then took they Jeremiah, and cast him into the dungeon of Malchiah the son of Hammelech, that was in the court of the prison: and they let down Jeremiah with cords. And in the dungeon there was no water, but mire: so Jeremiah sunk in the mire. (7) Now when Ebed-melech the Ethiopian, one of the eunuchs which was in the king's house, heard that they had put Jeremiah in the dungeon; the king then sitting in the gate of Benjamin;"
+
+[palavras]
+lista = [
+    "1 | vayomru | NÓ amar | verbo | they said | sujeito: sar",
+    "2 | hasarim | NÓ sar | subst. | officials",
+    "4 | hamelekh | NÓ melekh | subst. | king",
+    "5 | yumat | NÓ mut | verbo | let him be put to death | objeto: ish",
+    "8 | haish | NÓ ish | subst. | man",
+    "9 | hazeh | pronome 'this' = yirmeyahu",
+    "13 | hu | pronome 'he' = ish",
+    "14 | merape | NÓ rafah | verbo | [is] making drop | objeto: yad",
+    "16 | yede | NÓ yad | subst. | the hands",
+    "17 | anshe | NÓ ish | subst. | of the men",
+    "18 | hamilchamah | NÓ milchamah | subst. | war",
+    "19 | hanisharim | NÓ shaar_v | verbo | remain | sujeito: ish; objeto: ish",
+    "20 | bair | NÓ ir | subst. | city",
+    "21 | hazot | pronome 'this' = ir",
+    "23 | yede | NÓ yad | subst. | the hands",
+    "24 | khal | NÓ kol | subst. | of all",
+    "25 | haam | NÓ am | subst. | people",
+    "26 | ledaber | NÓ davar_v | verbo | speaking | sujeito: ish",
+    "27 | alehem | pronome 'them' = ish, am",
+    "28 | kadvarim | NÓ davar | subst. | the words",
+    "31 | haish | NÓ ish | subst. | man",
+    "32 | hazeh | pronome 'this' = ish",
+    "33 | enenu | pronome 'he' = ish",
+    "34 | doresh | NÓ darash | verbo | [is] seeking",
+    "35 | leshalom | NÓ shalom | subst. | welfare",
+    "36 | laam | NÓ am | subst. | people",
+    "37 | hazeh | pronome 'this' = am",
+    "40 | leraah | NÓ raah_n | subst. | harm",
+]
+referentes_fora_do_verso = ["yirmeyahu"]
+nomes_no_contexto = ["bavel", "binyamin", "eved_n", "gedalyahu", "kasdim", "malkiyah", "matan", "pashchur", "shefatyah", "shelemyahu", "tsidqiyahu", "yhwh", "yukhal"]
+
+[analise]
+formas = ["1 וַיֹּאמְרוּ", "2 הַשָּׂרִים", "3 אֶל־", "4 הַמֶּלֶךְ", "5 יוּמַת", "6 נָא", "7 אֶת־", "8 הָאִישׁ", "9 הַזֶּה", "10 כִּי־", "11 עַל־", "12 כֵּן", "13 הוּא־", "14 מְרַפֵּא", "15 אֶת־", "16 יְדֵי", "17 אַנְשֵׁי", "18 הַמִּלְחָמָה", "19 הַנִּשְׁאָרִים", "20 בָּעִיר", "21 הַזֹּאת", "22 וְאֵת", "23 יְדֵי", "24 כָל־", "25 הָעָם", "26 לְדַבֵּר", "27 אֲלֵיהֶם", "28 כַּדְּבָרִים", "29 הָאֵלֶּה", "30 כִּי", "31 הָאִישׁ", "32 הַזֶּה", "33 אֵינֶנּוּ", "34 דֹרֵשׁ", "35 לְשָׁלוֹם", "36 לָעָם", "37 הַזֶּה", "38 כִּי", "39 אִם־", "40 לְרָעָה"]
+morfologia = ["1 amar Vqw3mp", "2 sar Ncmpa", "4 melekh Ncmsa", "5 mut VHj3ms", "8 ish Ncmsa", "14 rafah Vprmsa", "16 yad Ncbdc", "17 ish Ncmpc", "18 milchamah Ncfsa", "19 shaar_v VNrmpa", "20 ir Ncfsa", "23 yad Ncbdc", "24 kol Ncmsc", "25 am Ncmsa", "26 davar_v Vpc", "28 davar Ncmpa", "31 ish Ncmsa", "34 darash Vqrmsa", "35 shalom Ncmsa", "36 am Ncmsa", "40 raah_n Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 38.4"
+palavra = 35
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "welfare"
+glosa = "welfare"

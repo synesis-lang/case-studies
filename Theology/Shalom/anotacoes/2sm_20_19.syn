@@ -1,0 +1,62 @@
+SOURCE @2sm_20_19
+END SOURCE
+
+ITEM @2sm_20_19
+    verso: 2Sm 20.19
+    passage: 2Sa 20:19
+    palavra: 2
+    forma_he: שְׁלֻמֵי
+    translit: shelume
+    lema: shalam
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mulher sábia diz que a sua cidade é pacífica e fiel
+    contexto: convivio; cidade
+    trecho_kjv: I am one of them that are peaceable and faithful in Israel
+    trecho_he: שְׁלֻמֵי
+    evidencia: [implícito] I é o pronome que se refere à ishah, a mulher que fala; shelem (shelume) é a forma verbal do participio que a descreve como pertencente ao grupo dos que são leais e pacíficos em Israel (yisrael).
+    chain: ishah -> EXERCE -> shalam
+    nota: A forma hebraica shelem (shelume) é participio do verbo shalam, traduzido pela KJV como 'peaceable'; a morfologia Vqsmpc indica forma verbal em série com o participio de emun_a.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_20_19
+    verso: 2Sm 20.19
+    passage: 2Sa 20:19
+    palavra: 2
+    forma_he: שְׁלֻמֵי
+    translit: shelume
+    lema: shalam
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mulher sábia diz que a sua cidade é pacífica e fiel
+    contexto: convivio; cidade
+    trecho_kjv: I am one of them that are peaceable and faithful in Israel
+    trecho_he: שְׁלֻמֵי אֱמוּנֵי
+    evidencia: I é o pronome que se refere à ishah, a mulher que fala; shelem (shelume) é a forma verbal do participio que a descreve como pertencente ao grupo dos que são leais e pacíficos em Israel (yisrael).
+    chain: shalam -> ASSOCIA_SE_A -> emun_a
+    nota: A forma hebraica shelem (shelume) é participio do verbo shalam, traduzido pela KJV como 'peaceable'; a morfologia Vqsmpc indica forma verbal em série com o participio de emun_a.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_20_19
+    verso: 2Sm 20.19
+    passage: 2Sa 20:19
+    palavra: 2
+    forma_he: שְׁלֻמֵי
+    translit: shelume
+    lema: shalam
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mulher sábia diz que a sua cidade é pacífica e fiel
+    contexto: convivio; cidade
+    trecho_kjv: I am one of them that are peaceable and faithful in Israel
+    trecho_he: שְׁלֻמֵי אֱמוּנֵי יִשְׂרָאֵל
+    evidencia: I é o pronome que se refere à ishah, a mulher que fala; shelem (shelume) é a forma verbal do participio que a descreve como pertencente ao grupo dos que são leais e pacíficos em Israel (yisrael).
+    chain: shalam -> RESIDE_EM -> yisrael
+    nota: A forma hebraica shelem (shelume) é participio do verbo shalam, traduzido pela KJV como 'peaceable'; a morfologia Vqsmpc indica forma verbal em série com o participio de emun_a.
+    estado: proposed
+END ITEM

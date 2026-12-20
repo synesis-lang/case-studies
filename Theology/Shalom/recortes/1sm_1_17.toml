@@ -1,0 +1,49 @@
+# Recorte 1Sm 1.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_1_17"
+versos = "1Sm 1.17"
+passage = "1Sa 1:17"
+contexto = "1Sm 1.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 1.17"
+kjv = "Then Eli answered and said, Go in peace: and the God of Israel grant thee thy petition that thou hast asked of him."
+he = "וַיַּעַן עֵלִי וַיֹּאמֶר לְכִי לְשָׁלוֹם וֵאלֹהֵי יִשְׂרָאֵל יִתֵּן אֶת־שֵׁלָתֵךְ אֲשֶׁר שָׁאַלְתְּ מֵעִמּוֹ׃"
+translit = "vayaan eli vayomer lekhi leshalom velohe yisrael yiten et shelatekh asher shaalt meimo"
+contexto_referencia = "1Sm 1.14-20"
+contexto_kjv = "(14) And Eli said unto her, How long wilt thou be drunken? put away thy wine from thee. (15) And Hannah answered and said, No, my lord, I am a woman of a sorrowful spirit: I have drunk neither wine nor strong drink, but have poured out my soul before the LORD. (16) Count not thine handmaid for a daughter of Belial: for out of the abundance of my complaint and grief have I spoken hitherto. (17) Then Eli answered and said, Go in peace: and the God of Israel grant thee thy petition that thou hast asked of him. (18) And she said, Let thine handmaid find grace in thy sight. So the woman went her way, and did eat, and her countenance was no more sad. (19) And they rose up in the morning early, and worshipped before the LORD, and returned, and came to their house to Ramah: and Elkanah knew Hannah his wife; and the LORD remembered her. (20) Wherefore it came to pass, when the time was come about after Hannah had conceived, that she bare a son, and called his name Samuel, saying, Because I have asked him of the LORD."
+
+[palavras]
+lista = [
+    "1 | vayaan | NÓ anah_v | verbo | he answered | sujeito: eli",
+    "2 | eli | NÓ eli | subst. | Eli",
+    "3 | vayomer | NÓ amar | verbo | he said | sujeito: eli",
+    "4 | lekhi | NÓ halakh_v | verbo | go | sujeito: chanah",
+    "5 | leshalom | NÓ shalom | subst. | peace",
+    "6 | velohe | NÓ elohim | subst. | the God",
+    "7 | yisrael | NÓ yisrael | subst. | of Israel",
+    "8 | yiten | NÓ natan_v | verbo | may he grant | sujeito: elohim; objeto: sheelah",
+    "10 | shelatekh | NÓ sheelah | subst. | petition",
+    "10 | shelatekh | pronome 'your' = chanah",
+    "12 | shaalt | NÓ shaal | verbo | you have asked | sujeito: chanah; objeto: sheelah",
+    "13 | meimo | pronome 'him' = elohim",
+]
+referentes_fora_do_verso = ["chanah"]
+nomes_no_contexto = ["elqanah", "ramah", "shemuel", "yhwh"]
+
+[analise]
+formas = ["1 וַיַּעַן", "2 עֵלִי", "3 וַיֹּאמֶר", "4 לְכִי", "5 לְשָׁלוֹם", "6 וֵאלֹהֵי", "7 יִשְׂרָאֵל", "8 יִתֵּן", "9 אֶת־", "10 שֵׁלָתֵךְ", "11 אֲשֶׁר", "12 שָׁאַלְתְּ", "13 מֵעִמּוֹ"]
+morfologia = ["1 anah_v Vqw3ms", "2 eli Np", "3 amar Vqw3ms", "4 halakh_v Vqv2fs", "5 shalom Ncmsa", "6 elohim Ncmpc", "7 yisrael Np", "8 natan_v Vqi3ms", "10 sheelah Ncfsc sufixo", "12 shaal Vqp2fs"]
+
+[[ocorrencias]]
+verso = "1Sm 1.17"
+palavra = 5
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

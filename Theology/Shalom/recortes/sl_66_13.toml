@@ -1,0 +1,44 @@
+# Recorte Sl 66.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_66_13"
+versos = "Sl 66.13"
+passage = "Psa 66:13"
+contexto = "Sl 66.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 66.13"
+kjv = "I will go into thy house with burnt offerings: I will pay thee my vows,"
+he = "אָבוֹא בֵיתְךָ בְעוֹלוֹת אֲשַׁלֵּם לְךָ נְדָרָי׃"
+translit = "avo vetkha veolot ashalem lekha nedaray"
+contexto_referencia = "Sl 66.10-16"
+contexto_kjv = "(10) For thou, O God, hast proved us: thou hast tried us, as silver is tried. (11) Thou broughtest us into the net; thou laidst affliction upon our loins. (12) Thou hast caused men to ride over our heads; we went through fire and through water: but thou broughtest us out into a wealthy place. (13) I will go into thy house with burnt offerings: I will pay thee my vows, (14) Which my lips have uttered, and my mouth hath spoken, when I was in trouble. (15) I will offer unto thee burnt sacrifices of fatlings, with the incense of rams; I will offer bullocks with goats. Selah. (16) Come and hear, all ye that fear God, and I will declare what he hath done for my soul."
+
+[palavras]
+lista = [
+    "1 | avo | NÓ bo | verbo | I will come",
+    "2 | vetkha | NÓ bayit | subst. | house",
+    "2 | vetkha | pronome 'your' = elohim",
+    "3 | veolot | NÓ olah | subst. | burnt offerings",
+    "4 | ashalem | NÓ shalam | verbo | I will pay | objeto: neder",
+    "5 | lekha | pronome 'you' = elohim",
+    "6 | nedaray | NÓ neder | subst. | vows",
+]
+referentes_fora_do_verso = ["elohim"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אָבוֹא", "2 בֵיתְךָ", "3 בְעוֹלוֹת", "4 אֲשַׁלֵּם", "5 לְךָ", "6 נְדָרָי"]
+morfologia = ["1 bo Vqi1cs", "2 bayit Ncmsc sufixo", "3 olah Ncfpa", "4 shalam Vpi1cs", "6 neder Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 66.13"
+palavra = 4
+forma_he = "אֲשַׁלֵּם"
+translit = "ashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "pay"
+glosa = "I will pay"

@@ -1,0 +1,83 @@
+SOURCE @lv_5_16
+END SOURCE
+
+ITEM @lv_5_16
+    verso: Lv 5.16
+    passage: Lev 5:16
+    palavra: 6
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: amends
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem errou nas coisas sagradas repõe o valor mais um quinto
+    contexto: restituicao; oferta
+    trecho_kjv: he shall make amends for the harm that he hath done in the holy thing
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] he é o sujeito oculto de yeshalem (shalam), que se refere a nefesh do contexto; chata (harm) é o objeto do verbo shalam, o que deve ser compensado; qodesh (holy thing) é a esfera do dano, introduzida pela preposição min.
+    chain: nefesh -> EXERCE -> shalam
+    nota: A KJV traduz yeshalem como 'amends' (substantivo), enquanto o hebraico é o verbo Piel 'ele compensará'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_5_16
+    verso: Lv 5.16
+    passage: Lev 5:16
+    palavra: 6
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: amends
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem errou nas coisas sagradas repõe o valor mais um quinto
+    contexto: restituicao; oferta
+    trecho_kjv: he shall make amends for the harm that he hath done in the holy thing
+    trecho_he: חָטָא מִן־הַקֹּדֶשׁ יְשַׁלֵּם
+    evidencia: he é o sujeito oculto de yeshalem (shalam), que se refere a nefesh do contexto; chata (harm) é o objeto do verbo shalam, o que deve ser compensado; qodesh (holy thing) é a esfera do dano, introduzida pela preposição min.
+    chain: shalam -> INCIDE_SOBRE -> chata
+    nota: A KJV traduz yeshalem como 'amends' (substantivo), enquanto o hebraico é o verbo Piel 'ele compensará'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_5_16
+    verso: Lv 5.16
+    passage: Lev 5:16
+    palavra: 6
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: amends
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem errou nas coisas sagradas repõe o valor mais um quinto
+    contexto: restituicao; oferta
+    trecho_kjv: he shall make amends for the harm that he hath done in the holy thing
+    trecho_he: הַקֹּדֶשׁ יְשַׁלֵּם
+    evidencia: he é o sujeito oculto de yeshalem (shalam), que se refere a nefesh do contexto; chata (harm) é o objeto do verbo shalam, o que deve ser compensado; qodesh (holy thing) é a esfera do dano, introduzida pela preposição min.
+    chain: shalam -> MEIO_DE -> qodesh
+    nota: A KJV traduz yeshalem como 'amends' (substantivo), enquanto o hebraico é o verbo Piel 'ele compensará'.
+    estado: to_confirm
+    revisao: Revisão automática: "min haqodesh" marca a esfera de onde vem o dano, não o instrumento ou modo do pagamento
+END ITEM
+
+ITEM @lv_5_16
+    verso: Lv 5.16
+    passage: Lev 5:16
+    palavra: 6
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: amends
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem errou nas coisas sagradas repõe o valor mais um quinto
+    contexto: restituicao; oferta
+    trecho_kjv: he shall make amends for the harm that he hath done in the holy thing
+    trecho_he: יְשַׁלֵּם וְאֶת־חֲמִישִׁתוֹ יוֹסֵף עָלָיו וְנָתַן אֹתוֹ לַכֹּהֵן
+    evidencia: "venatan oto lakohen" — o pagamento entregue ao sacerdote
+    chain: shalam -> DIRIGE_SE_A -> kohen
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

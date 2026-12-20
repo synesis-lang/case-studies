@@ -1,0 +1,42 @@
+SOURCE @jr_23_17
+END SOURCE
+
+ITEM @jr_23_17
+    verso: Jr 23.17
+    passage: Jer 23:17
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas prometem bem a quem despreza Deus
+    contexto: engano
+    trecho_kjv: The LORD hath said, Ye shall have peace
+    trecho_he: יְהוָה שָׁלוֹם
+    evidencia: diber (davar_v), verbo de dizer cujo sujeito é yhwh, proclama shalom como o que será; a proclamação é citada como conteúdo dito pelos profetas (omrim/amru, sujeito: navi).
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: Os profetas (navi) repetem a fórmula como se fosse declaração do Senhor, mas o contexto (vv. 16-18) mostra que não saiu da boca do Senhor.
+    estado: proposed
+END ITEM
+
+ITEM @jr_23_17
+    verso: Jr 23.17
+    passage: Jer 23:17
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas prometem bem a quem despreza Deus
+    contexto: engano
+    trecho_kjv: The LORD hath said, Ye shall have peace
+    trecho_he: לִמְנַאֲצַי דִּבֶּר יְהוָה שָׁלוֹם
+    evidencia: them/lakhem é o destinatário da promessa de shalom: os que desprezam o Senhor (naats), a quem os profetas dizem (limnaatsay).
+    chain: shalom -> DIRIGE_SE_A -> naats
+    nota: Os profetas (navi) repetem a fórmula como se fosse declaração do Senhor, mas o contexto (vv. 16-18) mostra que não saiu da boca do Senhor.
+    estado: proposed
+END ITEM

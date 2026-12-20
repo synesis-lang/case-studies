@@ -1,0 +1,44 @@
+# Recorte Pv 3.2 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_3_2"
+versos = "Pv 3.2"
+passage = "Pro 3:2"
+contexto = "Pv 2.21-3.5"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 3.2"
+kjv = "For length of days, and long life, and peace, shall they add to thee."
+he = "כִּי אֹרֶךְ יָמִים וּשְׁנוֹת חַיִּים וְשָׁלוֹם יוֹסִיפוּ לָךְ׃"
+translit = "ki orekh yamim ushnot chayim veshalom yosifu lakh"
+contexto_referencia = "Pv 2.21-3.5"
+contexto_kjv = "(21) For the upright shall dwell in the land, and the perfect shall remain in it. (22) But the wicked shall be cut off from the earth, and the transgressors shall be rooted out of it. (1) My son, forget not my law; but let thine heart keep my commandments: (2) For length of days, and long life, and peace, shall they add to thee. (3) Let not mercy and truth forsake thee: bind them about thy neck; write them upon the table of thine heart: (4) So shalt thou find favour and good understanding in the sight of God and man. (5) Trust in the LORD with all thine heart; and lean not unto thine own understanding."
+
+[palavras]
+lista = [
+    "2 | orekh | NÓ orekh | subst. | length",
+    "3 | yamim | NÓ yom | subst. | of days",
+    "4 | ushnot | NÓ shanah | subst. | years",
+    "5 | chayim | NÓ chayim | subst. | of life",
+    "6 | veshalom | NÓ shalom | subst. | peace",
+    "7 | yosifu | NÓ yasaf | verbo | they will add | sujeito: torah, mitsvah",
+    "8 | lakh | pronome 'you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n", "mitsvah", "torah"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 כִּי", "2 אֹרֶךְ", "3 יָמִים", "4 וּשְׁנוֹת", "5 חַיִּים", "6 וְשָׁלוֹם", "7 יוֹסִיפוּ", "8 לָךְ"]
+morfologia = ["2 orekh Ncmsc", "3 yom Ncmpa", "4 shanah Ncfpc", "5 chayim Ncmpa", "6 shalom Ncmsa", "7 yasaf Vhi3mp"]
+
+[[ocorrencias]]
+verso = "Pv 3.2"
+palavra = 6
+forma_he = "וְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

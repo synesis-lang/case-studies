@@ -1,0 +1,42 @@
+SOURCE @2sm_15_27
+END SOURCE
+
+ITEM @2sm_15_27
+    verso: 2Sm 15.27
+    passage: 2Sa 15:27
+    palavra: 10
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi, em fuga, manda o sacerdote Zadoque voltar à cidade
+    contexto: ir_voltar
+    trecho_kjv: return into the city in peace
+    trecho_he: שֻׁבָה הָעִיר בְּשָׁלוֹם
+    evidencia: 'beshalom' é a circunstância do verbo 'shuv' (voltar), e não o inverso: a direção está trocada.
+    chain: shalom -> MEIO_DE -> shuv
+    estado: revised
+    revisao: Revisão automática: antes, shuv MEIO_DE shalom
+END ITEM
+
+ITEM @2sm_15_27
+    verso: 2Sm 15.27
+    passage: 2Sa 15:27
+    palavra: 10
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi, em fuga, manda o sacerdote Zadoque voltar à cidade
+    contexto: ir_voltar
+    trecho_kjv: return into the city in peace
+    trecho_he: הַמֶּלֶךְ אֶל־צָדוֹק הַכֹּהֵן הֲרוֹאֶה אַתָּה שֻׁבָה הָעִיר בְּשָׁלוֹם
+    evidencia: O imperativo shuvah (שׁוּבָה) é dirigido a tsadoq (צָדוֹק), e beshalom (בְּשָׁלוֹם) qualifica o modo desse retorno ordenado pelo melekh (הַמֶּלֶךְ).
+    chain: melekh -> ANUNCIA -> shalom
+    estado: to_confirm
+    revisao: Revisão automática: o rei diz 'volta em paz'; 'shalom' pode ser tido como conteúdo do que ele anuncia ou apenas como modo do retorno.
+END ITEM

@@ -1,0 +1,64 @@
+SOURCE @is_59_18
+END SOURCE
+
+ITEM @is_59_18
+    verso: Is 59.18
+    palavra: 4
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga recompensa aos ímpios segundo suas obras
+    trecho_kjv: According to their deeds, accordingly he will repay
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) segundo as obras (gemulah) dos ímpios.
+    chain: yhwh -> EXERCE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> PROCEDE_DE -> gemulah
+    nota: O objeto gemul não está explícito nesta primeira ocorrência do verbo; a KJV traduz 'repay' sem objeto direto no trecho.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: כְּעַל יְשַׁלֵּם
+    passage: Isa 59:18
+    contexto: Is 59.15-21
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    palavra: 4
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga recompensa aos ímpios segundo suas obras
+    trecho_kjv: According to their deeds, accordingly he will repay
+    evidencia: [implícito] os ímpios (rasha) são os agentes das obras (gemulah) que determinam o pagamento; a preposição keal liga as obras ao verbo shalam (yeshalem).
+    chain: shalam -> DIRIGE_SE_A -> gemulah
+    nota: O sujeito implícito 'their' (deles) refere-se aos ímpios não nomeados no versículo; a KJV diz 'their deeds'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: כְּעַל יְשַׁלֵּם
+    passage: Isa 59:18
+    contexto: Is 59.15-21
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    palavra: 11
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga recompensa às ilhas conforme suas obras
+    trecho_kjv: to the islands he will repay recompence
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) às ilhas (i); o objeto gemul é explícito.
+    chain: yhwh -> EXERCE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> DIRIGE_SE_A -> i
+    nota: O objeto gemul (recompense) aparece explícito neste trecho, diferentemente da primeira ocorrência do verbo.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: לָאִיִּים גְּמוּל יְשַׁלֵּם
+    passage: Isa 59:18
+    contexto: Is 59.15-21
+    estado: proposed
+END ITEM

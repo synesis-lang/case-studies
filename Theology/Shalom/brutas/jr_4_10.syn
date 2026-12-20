@@ -1,0 +1,82 @@
+SOURCE @jr_4_10
+END SOURCE
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias lamenta o engano do povo com promessa de bem-estar
+    trecho_kjv: saying, Ye shall have peace
+    evidencia: [implícito] saying é o particípio de amar (lemor), cujo sujeito é adonay; shalom é o sujeito de yihyeh (haverá), e a declaração completa é 'shalom yihyeh lakhem' — paz haverá para vós. A polaridade é afirmada porque a frase relata o que os profetas afirmaram erroneamente.
+    chain: adonay -> ANUNCIA -> shalom
+    nota: A KJV traduz 'Ye shall have peace' como futuro, mas o hebraico shalom yihyeh lakhem é a promessa falsa que os profetas fizeram; Jeremias cita essa declaração como o que foi dito (lemor), não como realização.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לֵאמֹר שָׁלוֹם יִהְיֶה לָכֶם
+    passage: Jer 4:10
+    contexto: Jr 4.7-13
+    estado: proposed
+END ITEM
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias lamenta o engano do povo com promessa de bem-estar
+    trecho_kjv: Ye shall have peace
+    evidencia: [implícito] lakhem é o sufixo pronominal em forma prepositiva (l + akhem), segunda pessoa plural, referindo-se a yerushalaim (palavra 14, 'lakhem'). Shalom é o que haverá para eles.
+    chain: shalom -> DIRIGE_SE_A -> yerushalaim
+    nota: O referente de lakhem é coletivamente o povo e Jerusalém (palavras 8 e 10); o pronome 'you' na KJV corresponde a lakhem.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם יִהְיֶה לָכֶם
+    passage: Jer 4:10
+    contexto: Jr 4.7-13
+    estado: proposed
+END ITEM
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias lamenta o engano do povo com promessa de bem-estar
+    trecho_kjv: Ye shall have peace
+    evidencia: Shalom é o sujeito do verbo hayah (yihyeh, palavra 13, 'it will belong'), que funciona como verbo de existir/haver. A relação é de posse ou existência: shalom haverá.
+    chain: shalom -> EXERCE -> hayah
+    nota: O verbo hayah (haver) não é da raiz שׁלם, mas é o verbo sintático que sustenta shalom como sujeito no versículo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם יִהְיֶה
+    passage: Jer 4:10
+    contexto: Jr 4.7-13
+    estado: proposed
+END ITEM
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    palavra: 12
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias lamenta o engano do povo com promessa de bem-estar
+    trecho_kjv: Ye shall have peace; whereas the sword reacheth unto the soul
+    evidencia: A conjunção vav em venagah (e a espada alcançará) introduz a realidade que contrasta com a promessa de shalom. O paralelismo antitético entre 'shalom yihyeh lakhem' e 'venagah cherev ad hanafesh' estabelece oposição explícita entre a paz anunciada e a espada que alcança até a garganta.
+    chain: shalom -> OPOE_SE_A -> cherev
+    nota: O vav em venagah funciona como adversativo pelo contexto: a promessa de shalom é seguida pela realidade da espada, criando antítese explícita.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם יִהְיֶה לָכֶם וְנָגְעָה חֶרֶב
+    passage: Jer 4:10
+    contexto: Jr 4.7-13
+    estado: proposed
+END ITEM

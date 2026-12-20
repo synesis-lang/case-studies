@@ -1,0 +1,22 @@
+SOURCE @jr_34_5
+END SOURCE
+
+ITEM @jr_34_5
+    verso: Jr 34.5
+    passage: Jer 34:5
+    palavra: 1
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profeta anuncia que o rei Zedequias não morrerá pela espada
+    contexto: morte
+    trecho_kjv: But thou shalt die in peace
+    trecho_he: בְּשָׁלוֹם תָּמוּת
+    evidencia: "beshalom" é a circunstância do verbo "tamut" (morrer em paz), não uma qualificação de nome.
+    chain: shalom -> MEIO_DE -> mut
+    estado: revised
+    revisao: Revisão automática: antes, shalom QUALIFICA mut
+END ITEM

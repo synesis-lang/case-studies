@@ -1,0 +1,42 @@
+SOURCE @1cr_16_2
+END SOURCE
+
+ITEM @1cr_16_2
+    verso: 1Cr 16.2
+    passage: 1Ch 16:2
+    palavra: 5
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi termina os sacrifícios e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: And when David had made an end of offering the burnt offerings and the peace offerings
+    trecho_he: דָּוִיד מֵהַעֲלוֹת הָעֹלָה וְהַשְּׁלָמִים
+    evidencia: david é o sujeito do verbo que oferece (mehaalot/alah) as shelem (shelem) coordenadas com haolah (olah) pela conjunção ve; o objeto é o tipo de oferta oferecido.
+    chain: david -> EXERCE -> shelem
+    nota: A KJV traduz shelem como "peace offerings" e olah como "burnt offerings"; o termo_kjv registrado é "offerings".
+    estado: proposed
+END ITEM
+
+ITEM @1cr_16_2
+    verso: 1Cr 16.2
+    passage: 1Ch 16:2
+    palavra: 5
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi termina os sacrifícios e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: And when David had made an end of offering the burnt offerings and the peace offerings
+    trecho_he: הָעֹלָה וְהַשְּׁלָמִים
+    evidencia: david é o sujeito do verbo que oferece (mehaalot/alah) as shelem (shelem) coordenadas com haolah (olah) pela conjunção ve; o objeto é o tipo de oferta oferecido.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como "peace offerings" e olah como "burnt offerings"; o termo_kjv registrado é "offerings".
+    estado: proposed
+END ITEM

@@ -1,0 +1,52 @@
+# Recorte Lv 9.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_9_18"
+versos = "Lv 9.18"
+passage = "Lev 9:18"
+contexto = "Lv 9.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 9.18"
+kjv = "He slew also the bullock and the ram for a sacrifice of peace offerings, which was for the people: and Aaron's sons presented unto him the blood, which he sprinkled upon the altar round about,"
+he = "וַיִּשְׁחַט אֶת־הַשּׁוֹר וְאֶת־הָאַיִל זֶבַח הַשְּׁלָמִים אֲשֶׁר לָעָם וַיַּמְצִאוּ בְּנֵי אַהֲרֹן אֶת־הַדָּם אֵלָיו וַיִּזְרְקֵהוּ עַל־הַמִּזְבֵּחַ סָבִיב׃"
+translit = "vayishchat et hashor veet haayil zevach hashelamim asher laam vayamtsiu bene aharon et hadam elayv vayizreqehu al hamizbeach saviv"
+contexto_referencia = "Lv 9.15-21"
+contexto_kjv = "(15) And he brought the people's offering, and took the goat, which was the sin offering for the people, and slew it, and offered it for sin, as the first. (16) And he brought the burnt offering, and offered it according to the manner. (17) And he brought the meat offering, and took an handful thereof, and burnt it upon the altar, beside the burnt sacrifice of the morning. (18) He slew also the bullock and the ram for a sacrifice of peace offerings, which was for the people: and Aaron's sons presented unto him the blood, which he sprinkled upon the altar round about, (19) And the fat of the bullock and of the ram, the rump, and that which covereth the inwards, and the kidneys, and the caul above the liver: (20) And they put the fat upon the breasts, and he burnt the fat upon the altar: (21) And the breasts and the right shoulder Aaron waved for a wave offering before the LORD; as Moses commanded."
+
+[palavras]
+lista = [
+    "1 | vayishchat | NÓ shachat_v | verbo | he cut the throat of | sujeito: aharon; objeto: shor, ayil",
+    "3 | hashor | NÓ shor | subst. | ox",
+    "5 | haayil | NÓ ayil | subst. | ram",
+    "6 | zevach | NÓ zevach | subst. | the sacrifice",
+    "7 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "9 | laam | NÓ am | subst. | people",
+    "10 | vayamtsiu | NÓ matsa | verbo | they brought forward | sujeito: dam",
+    "11 | bene | NÓ ben_n | subst. | the sons",
+    "12 | aharon | NÓ aharon | subst. | of Aaron",
+    "14 | hadam | NÓ dam | subst. | blood",
+    "15 | elayv | pronome 'him' = aharon",
+    "16 | vayizreqehu | NÓ zaraq | verbo | he | sujeito: aharon",
+    "16 | vayizreqehu | pronome 'sprinkled it' = dam",
+    "18 | hamizbeach | NÓ mizbeach | subst. | altar",
+    "19 | saviv | NÓ saviv | subst. | all around",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["mosheh", "yhwh"]
+
+[analise]
+formas = ["1 וַיִּשְׁחַט", "2 אֶת־", "3 הַשּׁוֹר", "4 וְאֶת־", "5 הָאַיִל", "6 זֶבַח", "7 הַשְּׁלָמִים", "8 אֲשֶׁר", "9 לָעָם", "10 וַיַּמְצִאוּ", "11 בְּנֵי", "12 אַהֲרֹן", "13 אֶת־", "14 הַדָּם", "15 אֵלָיו", "16 וַיִּזְרְקֵהוּ", "17 עַל־", "18 הַמִּזְבֵּחַ", "19 סָבִיב"]
+morfologia = ["1 shachat_v Vqw3ms", "3 shor Ncmsa", "5 ayil Ncmsa", "6 zevach Ncmsc", "7 shelem Ncmpa", "9 am Ncmsa", "10 matsa Vhw3mp", "11 ben_n Ncmpc", "12 aharon Np", "14 dam Ncmsa", "16 zaraq Vqw3ms sufixo", "18 mizbeach Ncmsa", "19 saviv Ncbsa"]
+
+[[ocorrencias]]
+verso = "Lv 9.18"
+palavra = 7
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

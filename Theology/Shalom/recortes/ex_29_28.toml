@@ -1,0 +1,57 @@
+# Recorte Ex 29.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_29_28"
+versos = "Ex 29.28"
+passage = "Exo 29:28"
+contexto = "Ex 29.25-31"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 29.28"
+kjv = "And it shall be Aaron's and his sons' by a statute for ever from the children of Israel: for it is an heave offering: and it shall be an heave offering from the children of Israel of the sacrifice of their peace offerings, even their heave offering unto the LORD."
+he = "וְהָיָה לְאַהֲרֹן וּלְבָנָיו לְחָק־עוֹלָם מֵאֵת בְּנֵי יִשְׂרָאֵל כִּי תְרוּמָה הוּא וּתְרוּמָה יִהְיֶה מֵאֵת בְּנֵי־יִשְׂרָאֵל מִזִּבְחֵי שַׁלְמֵיהֶם תְּרוּמָתָם לַיהוָה׃"
+translit = "vehayah leaharon ulvanayv lechaq olam meet bene yisrael ki terumah hu utrumah yihyeh meet bene yisrael mizivche shalmehem terumatam layhvah"
+contexto_referencia = "Ex 29.25-31"
+contexto_kjv = "(25) And thou shalt receive them of their hands, and burn them upon the altar for a burnt offering, for a sweet savour before the LORD: it is an offering made by fire unto the LORD. (26) And thou shalt take the breast of the ram of Aaron's consecration, and wave it for a wave offering before the LORD: and it shall be thy part. (27) And thou shalt sanctify the breast of the wave offering, and the shoulder of the heave offering, which is waved, and which is heaved up, of the ram of the consecration, even of that which is for Aaron, and of that which is for his sons: (28) And it shall be Aaron's and his sons' by a statute for ever from the children of Israel: for it is an heave offering: and it shall be an heave offering from the children of Israel of the sacrifice of their peace offerings, even their heave offering unto the LORD. (29) And the holy garments of Aaron shall be his sons' after him, to be anointed therein, and to be consecrated in them. (30) And that son that is priest in his stead shall put them on seven days, when he cometh into the tabernacle of the congregation to minister in the holy place. (31) And thou shalt take the ram of the consecration, and seethe his flesh in the holy place."
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | it will belong | sujeito: chazeh, shoq",
+    "2 | leaharon | NÓ aharon | subst. | Aaron",
+    "3 | ulvanayv | NÓ ben_n | subst. | sons",
+    "3 | ulvanayv | pronome 'his' = aharon",
+    "4 | lechaq | NÓ choq | subst. | a prescribed portion",
+    "5 | olam | NÓ olam | subst. | of perpetuity",
+    "7 | bene | NÓ ben_n | subst. | the people",
+    "8 | yisrael | NÓ yisrael | subst. | of Israel",
+    "10 | terumah | NÓ terumah | subst. | [is] a contribution",
+    "11 | hu | pronome 'it' = chazeh, shoq",
+    "12 | utrumah | NÓ terumah | subst. | a contribution",
+    "13 | yihyeh | NÓ hayah | verbo | it will be | sujeito: chazeh, shoq",
+    "15 | bene | NÓ ben_n | subst. | the people",
+    "16 | yisrael | NÓ yisrael | subst. | of Israel",
+    "17 | mizivche | NÓ zevach | subst. | the sacrifices",
+    "18 | shalmehem | NÓ shelem | subst. | their peace offerings",
+    "18 | shalmehem | pronome 'their' = ben_n",
+    "19 | terumatam | NÓ terumah | subst. | contribution",
+    "19 | terumatam | pronome 'their' = ben_n",
+    "20 | layhvah | NÓ yhwh | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["chazeh", "shoq"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְהָיָה", "2 לְאַהֲרֹן", "3 וּלְבָנָיו", "4 לְחָק־", "5 עוֹלָם", "6 מֵאֵת", "7 בְּנֵי", "8 יִשְׂרָאֵל", "9 כִּי", "10 תְרוּמָה", "11 הוּא", "12 וּתְרוּמָה", "13 יִהְיֶה", "14 מֵאֵת", "15 בְּנֵי־", "16 יִשְׂרָאֵל", "17 מִזִּבְחֵי", "18 שַׁלְמֵיהֶם", "19 תְּרוּמָתָם", "20 לַיהוָה"]
+morfologia = ["1 hayah Vqq3ms", "2 aharon Np", "3 ben_n Ncmpc sufixo", "4 choq Ncmsc", "5 olam Ncmsa", "7 ben_n Ncmpc", "8 yisrael Np", "10 terumah Ncfsa", "12 terumah Ncfsa", "13 hayah Vqi3ms", "15 ben_n Ncmpc", "16 yisrael Np", "17 zevach Ncmpc", "18 shelem Ncmpc sufixo", "19 terumah Ncfsc sufixo", "20 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Ex 29.28"
+palavra = 18
+forma_he = "שַׁלְמֵיהֶם"
+translit = "shalmehem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "their peace offerings"

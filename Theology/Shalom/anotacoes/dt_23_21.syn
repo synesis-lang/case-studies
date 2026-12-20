@@ -1,0 +1,63 @@
+SOURCE @dt_23_21
+END SOURCE
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    passage: Deu 23:21
+    palavra: 8
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei manda não demorar a cumprir um voto
+    contexto: voto
+    trecho_kjv: thou shalt not slack to pay it
+    trecho_he: לְשַׁלְּמוֹ
+    evidencia: [implícito] you é o sujeito do infinitivo construct leshalemo (pay); o objeto é o sufixo 'it' = neder (voto). A negação lo (não) torna a ordem negativa: não retardar o pagamento.
+    chain: yisrael -> EXERCE -> shalam
+    nota: O infinitivo construct leshalemo carrega o sufixo pronominal que se refere a neder; a KJV traduz 'pay it'.
+    estado: proposed
+END ITEM
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    passage: Deu 23:21
+    palavra: 8
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei manda não demorar a cumprir um voto
+    contexto: voto
+    trecho_kjv: thou shalt not slack to pay it
+    trecho_he: נֶדֶר לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ
+    evidencia: O sufixo pronominal 'it' em leshalemo (pay) refere-se a neder (voto): o que se paga é o voto.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O sufixo 'o' em leshalemo corresponde ao 'it' da KJV, referindo-se ao neder.
+    estado: proposed
+END ITEM
+
+ITEM @dt_23_21
+    verso: Dt 23.21
+    passage: Deu 23:21
+    palavra: 8
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei manda não demorar a cumprir um voto
+    contexto: voto
+    trecho_kjv: When thou shalt vow a vow unto the LORD thy God, thou shalt not slack to pay it
+    trecho_he: לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ
+    evidencia: o voto (neder) é feito a yhwh (o Senhor): tidor (vow) tem como destinatário layhvah; o pagamento do voto dirige-se ao mesmo destinatário.
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    nota: O destinatário do voto é yhwh; o pagamento do voto dirige-se a ele.
+    estado: to_confirm
+    revisao: Revisão automática: o texto diz apenas 'não retardarás para pagar o voto'; o 'unto the LORD' liga-se ao votar (nadar), não explicitamente ao pagar, embora o destinatário seja inferível.
+END ITEM

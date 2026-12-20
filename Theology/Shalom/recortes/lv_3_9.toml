@@ -1,0 +1,56 @@
+# Recorte Lv 3.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_3_9"
+versos = "Lv 3.9"
+passage = "Lev 3:9"
+contexto = "Lv 3.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 3.9"
+kjv = "And he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD; the fat thereof, and the whole rump, it shall he take off hard by the backbone; and the fat that covereth the inwards, and all the fat that is upon the inwards,"
+he = "וְהִקְרִיב מִזֶּבַח הַשְּׁלָמִים אִשֶּׁה לַיהוָה חֶלְבּוֹ הָאַלְיָה תְמִימָה לְעֻמַּת הֶעָצֶה יְסִירֶנָּה וְאֶת־הַחֵלֶב הַמְכַסֶּה אֶת־הַקֶּרֶב וְאֵת כָּל־הַחֵלֶב אֲשֶׁר עַל־הַקֶּרֶב׃"
+translit = "vehiqriv mizevach hashelamim isheh layhvah chelbo haalyah temimah leumat heatseh yesirenah veet hachelev hamkhaseh et haqerev veet kal hachelev asher al haqerev"
+contexto_referencia = "Lv 3.6-12"
+contexto_kjv = "(6) And if his offering for a sacrifice of peace offering unto the LORD be of the flock; male or female, he shall offer it without blemish. (7) If he offer a lamb for his offering, then shall he offer it before the LORD. (8) And he shall lay his hand upon the head of his offering, and kill it before the tabernacle of the congregation: and Aaron's sons shall sprinkle the blood thereof round about upon the altar. (9) And he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD; the fat thereof, and the whole rump, it shall he take off hard by the backbone; and the fat that covereth the inwards, and all the fat that is upon the inwards, (10) And the two kidneys, and the fat that is upon them, which is by the flanks, and the caul above the liver, with the kidneys, it shall he take away. (11) And the priest shall burn it upon the altar: it is the food of the offering made by fire unto the LORD. (12) And if his offering be a goat, then he shall offer it before the LORD."
+
+[palavras]
+lista = [
+    "1 | vehiqriv | NÓ qarav | verbo | he will present | sujeito: nefesh",
+    "2 | mizevach | NÓ zevach | subst. | the sacrifice",
+    "3 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+    "4 | isheh | NÓ isheh | subst. | a fire offering",
+    "5 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "6 | chelbo | NÓ chelev | subst. | fat",
+    "6 | chelbo | pronome 'its' = zevach",
+    "7 | haalyah | NÓ alyah | subst. | tail",
+    "8 | temimah | NÓ tamim | adj. | complete",
+    "9 | leumat | NÓ umah_h5980 | subst. | to",
+    "10 | heatseh | NÓ atseh | subst. | backbone",
+    "11 | yesirenah | NÓ sur | verbo | he | sujeito: nefesh",
+    "11 | yesirenah | pronome 'will remove it' = alyah",
+    "13 | hachelev | NÓ chelev | subst. | fat",
+    "14 | hamkhaseh | NÓ kasah | verbo | covers | sujeito: chelev; objeto: qerev",
+    "16 | haqerev | NÓ qerev | subst. | entrails",
+    "18 | kal | NÓ kol | subst. | all",
+    "19 | hachelev | NÓ chelev | subst. | fat",
+    "22 | haqerev | NÓ qerev | subst. | entrails",
+]
+referentes_fora_do_verso = ["nefesh"]
+nomes_no_contexto = ["aharon"]
+
+[analise]
+formas = ["1 וְהִקְרִיב", "2 מִזֶּבַח", "3 הַשְּׁלָמִים", "4 אִשֶּׁה", "5 לַיהוָה", "6 חֶלְבּוֹ", "7 הָאַלְיָה", "8 תְמִימָה", "9 לְעֻמַּת", "10 הֶעָצֶה", "11 יְסִירֶנָּה", "12 וְאֶת־", "13 הַחֵלֶב", "14 הַמְכַסֶּה", "15 אֶת־", "16 הַקֶּרֶב", "17 וְאֵת", "18 כָּל־", "19 הַחֵלֶב", "20 אֲשֶׁר", "21 עַל־", "22 הַקֶּרֶב"]
+morfologia = ["1 qarav Vhq3ms", "2 zevach Ncmsc", "3 shelem Ncmpa", "4 isheh Ncmsa", "5 yhwh Np", "6 chelev Ncmsc sufixo", "7 alyah Ncfsa", "8 tamim Aafsa", "9 umah_h5980 Ncfsc", "10 atseh Ncmsa", "11 sur Vhi3ms sufixo", "13 chelev Ncmsa", "14 kasah Vprmsa", "16 qerev Ncmsa", "18 kol Ncmsc", "19 chelev Ncmsa", "22 qerev Ncmsa"]
+
+[[ocorrencias]]
+verso = "Lv 3.9"
+palavra = 3
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offering"
+glosa = "the peace offering(s)"

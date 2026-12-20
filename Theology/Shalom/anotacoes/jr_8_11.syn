@@ -1,0 +1,63 @@
+SOURCE @jr_8_11
+END SOURCE
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    passage: Jer 8:11
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: saying, Peace, peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] navi, kohen é o sujeito do verbo amar (amar) que proclama shalom (shalom) repetidamente; o objeto do verbo é shalom (shalom), o que eles dizem.
+    chain: navi -> ANUNCIA -> shalom
+    nota: As duas ocorrências de shalom (palavras 9 e 10) formam a proclamação repetida dos profetas; a segunda (palavra 10) é registrada separadamente.
+    estado: proposed
+END ITEM
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    passage: Jer 8:11
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: saying, Peace, peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] navi, kohen é o sujeito do verbo amar (amar) que proclama shalom (shalom) repetidamente; shalom (shalom) é o objeto proclamado.
+    chain: navi -> ANUNCIA -> shalom
+    nota: Segunda ocorrência da proclamação repetida; shalom (palavra 10) reforça a primeira (palavra 9).
+    estado: proposed
+END ITEM
+
+ITEM @jr_8_11
+    verso: Jr 8.11
+    passage: Jer 8:11
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: a ferida do povo continua sem cura
+    contexto: falta; engano
+    trecho_kjv: when there is no peace
+    trecho_he: שֶׁבֶר [...] שָׁלוֹם
+    evidencia: a oração com waw e ein (sem verbo) declara ausência de shalom (shalom); a negação ein (אֵין) é o marcador gramatical que nega a existência de shalom (shalom).
+    chain: shalom -> OPOE_SE_A -> shever
+    nota: A negação ein (אֵין) declara que shalom não existe; a oposição com shever (fratura) é implícita: onde deveria haver restauração da fratura, não há shalom.
+    estado: to_confirm
+    revisao: Revisão automática: O contraste do verso é entre 'shalom shalom' e 'veen shalom' (a paz anunciada e a paz que não há), não entre shalom e shever; shever é o que se tenta curar, não antítese de shalom.
+END ITEM

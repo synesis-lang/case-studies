@@ -1,0 +1,62 @@
+SOURCE @ex_21_34
+END SOURCE
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    passage: Exo 21:34
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: dono de poço aberto paga o animal que caiu nele
+    contexto: restituicao
+    trecho_kjv: The owner of the pit shall make it good
+    trecho_he: בַּעַל הַבּוֹר יְשַׁלֵּם
+    evidencia: baal é o sujeito do verbo yeshalem (shalam), indicado pela forma verbal Vpi3ms; kesef é o objeto da compensação, no papel de preço pago.
+    chain: baal -> EXERCE -> shalam
+    nota: O KJV traduz yeshalem como 'make it good', sem correspondente direto com a raiz שׁלם.
+    estado: proposed
+END ITEM
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    passage: Exo 21:34
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: dono de poço aberto paga o animal que caiu nele
+    contexto: restituicao
+    trecho_kjv: The owner of the pit shall make it good
+    trecho_he: יְשַׁלֵּם כֶּסֶף
+    evidencia: kesef é o objeto da compensação expressa pelo verbo yeshalem (shalam); o dono do poço paga em prata.
+    chain: shalam -> INCIDE_SOBRE -> kesef
+    nota: O KJV traduz yeshalem como 'make it good', sem correspondente direto com a raiz שׁלם.
+    estado: proposed
+END ITEM
+
+ITEM @ex_21_34
+    verso: Ex 21.34
+    passage: Exo 21:34
+    palavra: 3
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: dono de poço aberto paga o animal que caiu nele
+    contexto: restituicao
+    trecho_kjv: The owner of the pit shall make it good, and give money unto the owner of them; and the dead beast shall be his.
+    trecho_he: בַּעַל הַבּוֹר יְשַׁלֵּם
+    evidencia: "give money unto the owner of them" — o pagamento directed ao dono dos animais (livalayv = baal)
+    chain: shalam -> DIRIGE_SE_A -> baal
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

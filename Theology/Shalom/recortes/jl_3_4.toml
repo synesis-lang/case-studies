@@ -1,0 +1,58 @@
+# Recorte Jl 3.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jl_3_4"
+versos = "Jl 3.4"
+passage = "Jol 3:4"
+contexto = "Jl 3.1-7"
+verso_hebraico = "4.4"
+observacao = ""
+
+[texto]
+referencia = "Jl 3.4"
+kjv = "Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head;"
+he = "וְגַם מָה־אַתֶּם לִי צֹר וְצִידוֹן וְכֹל גְּלִילוֹת פְּלָשֶׁת הַגְּמוּל אַתֶּם מְשַׁלְּמִים עָלָי וְאִם־גֹּמְלִים אַתֶּם עָלַי קַל מְהֵרָה אָשִׁיב גְּמֻלְכֶם בְּרֹאשְׁכֶם׃"
+translit = "vegam mah atem li tsor vetsidon vekhol gelilot pelashet hagmul atem meshalemim alay veim gomlim atem alay qal meherah ashiv gemulkhem beroshkhem"
+contexto_referencia = "Jl 3.1-7"
+contexto_kjv = "(1) For, behold, in those days, and in that time, when I shall bring again the captivity of Judah and Jerusalem, (2) I will also gather all nations, and will bring them down into the valley of Jehoshaphat, and will plead with them there for my people and for my heritage Israel, whom they have scattered among the nations, and parted my land. (3) And they have cast lots for my people; and have given a boy for an harlot, and sold a girl for wine, that they might drink. (4) Yea, and what have ye to do with me, O Tyre, and Zidon, and all the coasts of Palestine? will ye render me a recompence? and if ye recompense me, swiftly and speedily will I return your recompence upon your own head; (5) Because ye have taken my silver and my gold, and have carried into your temples my goodly pleasant things: (6) The children also of Judah and the children of Jerusalem have ye sold unto the Grecians, that ye might remove them far from their border. (7) Behold, I will raise them out of the place whither ye have sold them, and will return your recompence upon your own head:"
+
+[palavras]
+lista = [
+    "3 | atem | pronome '[are] you' = tsor, tsidon, gelilah",
+    "4 | li | pronome 'me' = yhwh",
+    "5 | tsor | NÓ tsor | subst. | O Tyre",
+    "6 | vetsidon | NÓ tsidon | subst. | Sidon",
+    "7 | vekhol | NÓ kol | subst. | all",
+    "8 | gelilot | NÓ gelilah | subst. | the territories",
+    "9 | pelashet | NÓ peleshet | subst. | of Philistia",
+    "10 | hagmul | NÓ gemul | subst. | recompense",
+    "11 | atem | pronome '[are] you' = tsor, tsidon, gelilah",
+    "12 | meshalemim | NÓ shalam | verbo | repaying | objeto: gemul",
+    "13 | alay | pronome 'me' = yhwh",
+    "15 | gomlim | NÓ gamal_v | verbo | making recompense",
+    "16 | atem | pronome '[are] you' = tsor, tsidon, gelilah",
+    "17 | alay | pronome 'me' = yhwh",
+    "18 | qal | NÓ qal | adj. | swift",
+    "19 | meherah | NÓ meherah | subst. | quickly",
+    "20 | ashiv | NÓ shuv | verbo | I will return | sujeito: yhwh",
+    "21 | gemulkhem | NÓ gemul | subst. | recompense",
+    "21 | gemulkhem | pronome 'your' = tsor, tsidon, gelilah",
+    "22 | beroshkhem | NÓ rosh | subst. | head",
+    "22 | beroshkhem | pronome 'your' = tsor, tsidon, gelilah",
+]
+referentes_fora_do_verso = ["yhwh"]
+nomes_no_contexto = ["yehoshafat", "yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וְגַם", "2 מָה־", "3 אַתֶּם", "4 לִי", "5 צֹר", "6 וְצִידוֹן", "7 וְכֹל", "8 גְּלִילוֹת", "9 פְּלָשֶׁת", "10 הַגְּמוּל", "11 אַתֶּם", "12 מְשַׁלְּמִים", "13 עָלָי", "14 וְאִם־", "15 גֹּמְלִים", "16 אַתֶּם", "17 עָלַי", "18 קַל", "19 מְהֵרָה", "20 אָשִׁיב", "21 גְּמֻלְכֶם", "22 בְּרֹאשְׁכֶם"]
+morfologia = ["5 tsor Np", "6 tsidon Np", "7 kol Ncmsc", "8 gelilah Ncfpc", "9 peleshet Np", "10 gemul Ncmsa", "12 shalam Vprmpa", "15 gamal_v Vqrmpa", "18 qal Aamsa", "19 meherah Ncfsa", "20 shuv Vhi1cs", "21 gemul Ncmsc sufixo", "22 rosh Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jl 3.4"
+palavra = 12
+forma_he = "מְשַׁלְּמִים"
+translit = "meshalemim"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmpa"
+termo_kjv = "render"
+glosa = "repaying"

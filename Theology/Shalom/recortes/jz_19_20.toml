@@ -1,0 +1,48 @@
+# Recorte Jz 19.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_19_20"
+versos = "Jz 19.20"
+passage = "Jdg 19:20"
+contexto = "Jz 19.17-23"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 19.20"
+kjv = "And the old man said, Peace be with thee; howsoever let all thy wants lie upon me; only lodge not in the street."
+he = "וַיֹּאמֶר הָאִישׁ הַזָּקֵן שָׁלוֹם לָךְ רַק כָּל־מַחְסוֹרְךָ עָלָי רַק בָּרְחוֹב אַל־תָּלַן׃"
+translit = "vayomer haish hazaqen shalom lakh raq kal machsorkha alay raq barchov al talan"
+contexto_referencia = "Jz 19.17-23"
+contexto_kjv = "(17) And when he had lifted up his eyes, he saw a wayfaring man in the street of the city: and the old man said, Whither goest thou? and whence comest thou? (18) And he said unto him, We are passing from Beth-lehem-judah toward the side of mount Ephraim; from thence am I: and I went to Beth-lehem-judah, but I am now going to the house of the LORD; and there is no man that receiveth me to house. (19) Yet there is both straw and provender for our asses; and there is bread and wine also for me, and for thy handmaid, and for the young man which is with thy servants: there is no want of any thing. (20) And the old man said, Peace be with thee; howsoever let all thy wants lie upon me; only lodge not in the street. (21) So he brought him into his house, and gave provender unto the asses: and they washed their feet, and did eat and drink. (22) Now as they were making their hearts merry, behold, the men of the city, certain sons of Belial, beset the house round about, and beat at the door, and spake to the master of the house, the old man, saying, Bring forth the man that came into thine house, that we may know him. (23) And the man, the master of the house, went out unto them, and said unto them, Nay, my brethren, nay, I pray you, do not so wickedly; seeing that this man is come into mine house, do not this folly."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: ish",
+    "2 | haish | NÓ ish | subst. | man",
+    "3 | hazaqen | NÓ zaqen_a | adj. | old",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "5 | lakh | pronome 'you' = ish",
+    "7 | kal | NÓ kol | subst. | all",
+    "8 | machsorkha | NÓ machsor | subst. | lack",
+    "8 | machsorkha | pronome 'your' = ish",
+    "9 | alay | pronome 'me' = ish",
+    "11 | barchov | NÓ rechov | subst. | square",
+    "13 | talan | NÓ lyn | verbo | spend the night | sujeito: ish",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bet_h1035", "efrayim", "yehudah", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 הָאִישׁ", "3 הַזָּקֵן", "4 שָׁלוֹם", "5 לָךְ", "6 רַק", "7 כָּל־", "8 מַחְסוֹרְךָ", "9 עָלָי", "10 רַק", "11 בָּרְחוֹב", "12 אַל־", "13 תָּלַן"]
+morfologia = ["1 amar Vqw3ms", "2 ish Ncmsa", "3 zaqen_a Aamsa", "4 shalom Ncmsa", "7 kol Ncmsc", "8 machsor Ncmsc sufixo", "11 rechov Ncfsa", "13 lyn Vqj2ms"]
+
+[[ocorrencias]]
+verso = "Jz 19.20"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

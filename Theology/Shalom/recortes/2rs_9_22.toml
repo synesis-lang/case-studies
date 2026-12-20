@@ -1,0 +1,64 @@
+# Recorte 2Rs 9.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_22"
+versos = "2Rs 9.22"
+passage = "2Ki 9:22"
+contexto = "2Rs 9.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.22"
+kjv = "And it came to pass, when Joram saw Jehu, that he said, Is it peace, Jehu? And he answered, What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many?"
+he = "וַיְהִי כִּרְאוֹת יְהוֹרָם אֶת־יֵהוּא וַיֹּאמֶר הֲשָׁלוֹם יֵהוּא וַיֹּאמֶר מָה הַשָּׁלוֹם עַד־זְנוּנֵי אִיזֶבֶל אִמְּךָ וּכְשָׁפֶיהָ הָרַבִּים׃"
+translit = "vayhi kirot yehoram et yehu vayomer hashalom yehu vayomer mah hashalom ad zenune izevel imekha ukhshafeha harabim"
+contexto_referencia = "2Rs 9.19-25"
+contexto_kjv = "(19) Then he sent out a second on horseback, which came to them, and said, Thus saith the king, Is it peace? And Jehu answered, What hast thou to do with peace? turn thee behind me. (20) And the watchman told, saying, He came even unto them, and cometh not again: and the driving is like the driving of Jehu the son of Nimshi; for he driveth furiously. (21) And Joram said, Make ready. And his chariot was made ready. And Joram king of Israel and Ahaziah king of Judah went out, each in his chariot, and they went out against Jehu, and met him in the portion of Naboth the Jezreelite. (22) And it came to pass, when Joram saw Jehu, that he said, Is it peace, Jehu? And he answered, What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts are so many? (23) And Joram turned his hands, and fled, and said to Ahaziah, There is treachery, O Ahaziah. (24) And Jehu drew a bow with his full strength, and smote Jehoram between his arms, and the arrow went out at his heart, and he sunk down in his chariot. (25) Then said Jehu to Bidkar his captain, Take up, and cast him in the portion of the field of Naboth the Jezreelite: for remember how that, when I and thou rode together after Ahab his father, the LORD laid this burden upon him;"
+
+[palavras]
+lista = [
+    "1 | vayhi | NÓ hayah | verbo | it was",
+    "2 | kirot | NÓ raah_v | verbo | as saw | sujeito: yehoram; objeto: yehu",
+    "3 | yehoram | NÓ yehoram | subst. | Jehoram",
+    "5 | yehu | NÓ yehu | subst. | Jehu",
+    "6 | vayomer | NÓ amar | verbo | he said | sujeito: yehoram",
+    "7 | hashalom | NÓ shalom | subst. | peace",
+    "8 | yehu | NÓ yehu | subst. | O Jehu",
+    "9 | vayomer | NÓ amar | verbo | he said | sujeito: yehu",
+    "11 | hashalom | NÓ shalom | subst. | peace",
+    "13 | zenune | NÓ zenunim | subst. | the prostitution(s)",
+    "14 | izevel | NÓ izevel | subst. | of Jezebel",
+    "15 | imekha | NÓ em | subst. | mother",
+    "15 | imekha | pronome 'your' = yehoram",
+    "16 | ukhshafeha | NÓ keshef | subst. | sorceries",
+    "16 | ukhshafeha | pronome 'her' = izevel",
+    "17 | harabim | NÓ rav_a | adj. | many",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achav", "achazyah", "bidqar", "navot", "nimshi", "yehudah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיְהִי", "2 כִּרְאוֹת", "3 יְהוֹרָם", "4 אֶת־", "5 יֵהוּא", "6 וַיֹּאמֶר", "7 הֲשָׁלוֹם", "8 יֵהוּא", "9 וַיֹּאמֶר", "10 מָה", "11 הַשָּׁלוֹם", "12 עַד־", "13 זְנוּנֵי", "14 אִיזֶבֶל", "15 אִמְּךָ", "16 וּכְשָׁפֶיהָ", "17 הָרַבִּים"]
+morfologia = ["1 hayah Vqw3ms", "2 raah_v Vqc", "3 yehoram Np", "5 yehu Np", "6 amar Vqw3ms", "7 shalom Ncmsa", "8 yehu Np", "9 amar Vqw3ms", "11 shalom Ncmsa", "13 zenunim Ncmpc", "14 izevel Np", "15 em Ncfsc sufixo", "16 keshef Ncmpc sufixo", "17 rav_a Aampa"]
+
+[[ocorrencias]]
+verso = "2Rs 9.22"
+palavra = 7
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "2Rs 9.22"
+palavra = 11
+forma_he = "הַשָּׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

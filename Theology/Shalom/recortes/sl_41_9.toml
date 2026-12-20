@@ -1,0 +1,48 @@
+# Recorte Sl 41.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_41_9"
+versos = "Sl 41.9"
+passage = "Psa 41:9"
+contexto = "Sl 41.6-12"
+verso_hebraico = "41.10"
+observacao = ""
+
+[texto]
+referencia = "Sl 41.9"
+kjv = "Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me."
+he = "גַּם־אִישׁ שְׁלוֹמִי אֲשֶׁר־בָּטַחְתִּי בוֹ אוֹכֵל לַחְמִי הִגְדִּיל עָלַי עָקֵב׃"
+translit = "gam ish shelomi asher batachti vo okhel lachmi higdil alay aqev"
+contexto_referencia = "Sl 41.6-12"
+contexto_kjv = "(6) And if he come to see me, he speaketh vanity: his heart gathereth iniquity to itself; when he goeth abroad, he telleth it. (7) All that hate me whisper together against me: against me do they devise my hurt. (8) An evil disease, say they, cleaveth fast unto him: and now that he lieth he shall rise up no more. (9) Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me. (10) But thou, O LORD, be merciful unto me, and raise me up, that I may requite them. (11) By this I know that thou favourest me, because mine enemy doth not triumph over me. (12) And as for me, thou upholdest me in mine integrity, and settest me before thy face for ever."
+
+[palavras]
+lista = [
+    "2 | ish | NÓ ish | subst. | a person",
+    "3 | shelomi | NÓ shalom | subst. | my peace",
+    "3 | shelomi | pronome 'my' = david",
+    "5 | batachti | NÓ batach | verbo | I trusted | sujeito: david",
+    "6 | vo | pronome 'him' = ish",
+    "7 | okhel | NÓ akhal | verbo | [who] ate | sujeito: ish; objeto: lechem",
+    "8 | lachmi | NÓ lechem | subst. | food",
+    "8 | lachmi | pronome 'my' = david",
+    "9 | higdil | NÓ gadal | verbo | he has made great | sujeito: aqev",
+    "10 | alay | pronome 'me' = david",
+    "11 | aqev | NÓ aqev | subst. | a heel",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 גַּם־", "2 אִישׁ", "3 שְׁלוֹמִי", "4 אֲשֶׁר־", "5 בָּטַחְתִּי", "6 בוֹ", "7 אוֹכֵל", "8 לַחְמִי", "9 הִגְדִּיל", "10 עָלַי", "11 עָקֵב"]
+morfologia = ["2 ish Ncmsc", "3 shalom Ncmsc sufixo", "5 batach Vqp1cs", "7 akhal Vqrmsa", "8 lechem Ncbsc sufixo", "9 gadal Vhp3ms", "11 aqev Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 41.9"
+palavra = 3
+forma_he = "שְׁלוֹמִי"
+translit = "shelomi"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "familiar"
+glosa = "my peace"

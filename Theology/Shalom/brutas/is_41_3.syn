@@ -1,0 +1,22 @@
+SOURCE @is_41_3
+END SOURCE
+
+ITEM @is_41_3
+    verso: Is 41.3
+    palavra: 3
+    lema: shalom
+    termo_kjv: safely
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: O justo persegue inimigos e atravessa o caminho sem dano
+    trecho_kjv: He pursued them, and passed safely; even by the way that he had not gone with his feet.
+    evidencia: O justo (tsedeq) é o sujeito dos verbos yirdefem (radaf) e yaavor (avar_v); shalom é o acusativo de modo do verbo yaavor, descrevendo como ele passa pelo caminho (orach).
+    chain: tsedeq -> EXERCE -> shalom -> MEIO_DE -> avar_v
+    nota: O sujeito do verbo é o 'righteous man' de Is 41.2 (tsedeq), não escrito no versículo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יַעֲבוֹר שָׁלוֹם אֹרַח
+    passage: Isa 41:3
+    contexto: Is 40.31-41.6
+    estado: proposed
+END ITEM

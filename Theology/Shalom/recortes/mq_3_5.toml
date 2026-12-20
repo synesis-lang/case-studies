@@ -1,0 +1,54 @@
+# Recorte Mq 3.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "mq_3_5"
+versos = "Mq 3.5"
+passage = "Mic 3:5"
+contexto = "Mq 3.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Mq 3.5"
+kjv = "Thus saith the LORD concerning the prophets that make my people err, that bite with their teeth, and cry, Peace; and he that putteth not into their mouths, they even prepare war against him."
+he = "כֹּה אָמַר יְהוָה עַל־הַנְּבִיאִים הַמַּתְעִים אֶת־עַמִּי הַנֹּשְׁכִים בְּשִׁנֵּיהֶם וְקָרְאוּ שָׁלוֹם וַאֲשֶׁר לֹא־יִתֵּן עַל־פִּיהֶם וְקִדְּשׁוּ עָלָיו מִלְחָמָה׃"
+translit = "koh amar YHWH al haneviim hamatim et ami hanoshkhim beshinehem veqaru shalom vaasher lo yiten al pihem veqidshu alayv milchamah"
+contexto_referencia = "Mq 3.2-8"
+contexto_kjv = "(2) Who hate the good, and love the evil; who pluck off their skin from off them, and their flesh from off their bones; (3) Who also eat the flesh of my people, and flay their skin from off them; and they break their bones, and chop them in pieces, as for the pot, and as flesh within the caldron. (4) Then shall they cry unto the LORD, but he will not hear them: he will even hide his face from them at that time, as they have behaved themselves ill in their doings. (5) Thus saith the LORD concerning the prophets that make my people err, that bite with their teeth, and cry, Peace; and he that putteth not into their mouths, they even prepare war against him. (6) Therefore night shall be unto you, that ye shall not have a vision; and it shall be dark unto you, that ye shall not divine; and the sun shall go down over the prophets, and the day shall be dark over them. (7) Then shall the seers be ashamed, and the diviners confounded: yea, they shall all cover their lips; for there is no answer of God. (8) But truly I am full of power by the spirit of the LORD, and of judgment, and of might, to declare unto Jacob his transgression, and to Israel his sin."
+
+[palavras]
+lista = [
+    "2 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "5 | haneviim | NÓ navi | subst. | prophets",
+    "6 | hamatim | NÓ taah_v | verbo | mislead | sujeito: navi",
+    "8 | ami | NÓ am | subst. | people",
+    "8 | ami | pronome 'my' = yhwh",
+    "9 | hanoshkhim | NÓ nashakh | verbo | bite | sujeito: navi",
+    "10 | beshinehem | NÓ shen | subst. | teeth",
+    "10 | beshinehem | pronome 'their' = navi",
+    "11 | veqaru | NÓ qara | verbo | they proclaim | sujeito: navi; objeto: shalom",
+    "12 | shalom | NÓ shalom | subst. | peace",
+    "15 | yiten | NÓ natan_v | verbo | he puts | sujeito: am",
+    "17 | pihem | NÓ peh | subst. | mouth",
+    "17 | pihem | pronome 'their' = navi",
+    "18 | veqidshu | NÓ qadash | verbo | they consecrate | sujeito: navi; objeto: milchamah",
+    "19 | alayv | pronome 'him' = am",
+    "20 | milchamah | NÓ milchamah | subst. | war",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yaaqov", "yisrael"]
+
+[analise]
+formas = ["1 כֹּה", "2 אָמַר", "3 יְהוָה", "4 עַל־", "5 הַנְּבִיאִים", "6 הַמַּתְעִים", "7 אֶת־", "8 עַמִּי", "9 הַנֹּשְׁכִים", "10 בְּשִׁנֵּיהֶם", "11 וְקָרְאוּ", "12 שָׁלוֹם", "13 וַאֲשֶׁר", "14 לֹא־", "15 יִתֵּן", "16 עַל־", "17 פִּיהֶם", "18 וְקִדְּשׁוּ", "19 עָלָיו", "20 מִלְחָמָה"]
+morfologia = ["2 amar Vqp3ms", "3 yhwh Np", "5 navi Ncmpa", "6 taah_v Vhrmpa", "8 am Ncmsc sufixo", "9 nashakh Vqrmpa", "10 shen Ncbdc sufixo", "11 qara Vqq3cp", "12 shalom Ncmsa", "15 natan_v Vqi3ms", "17 peh Ncmsc sufixo", "18 qadash Vpq3cp", "20 milchamah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Mq 3.5"
+palavra = 12
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

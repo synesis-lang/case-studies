@@ -1,0 +1,23 @@
+SOURCE @jo_5_24
+END SOURCE
+
+ITEM @jo_5_24
+    verso: Jó 5.24
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Elifarano promete a Jó que sua tenda estará em segurança
+    trecho_kjv: thou shalt know that thy tabernacle shall be in peace
+    evidencia: you (iyov) são o sujeito do verbo know (yada), que introduz a afirmação de que shalom é o predicado de ohel (tenda); a partícula ki marca a oração de conteúdo conhecida.
+    chain: iyov -> EXERCE -> yada
+    chain: shalom -> RESIDE_EM -> ohel
+    nota: A KJV traduz 'in peace' como preposição, mas o hebraico é nominal: shalom é predicativo do sujeito ohel ('sua tenda é segurança').
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְיָדַעְתָּ כִּי־שָׁלוֹם אָהֳלֶךָ
+    passage: Job 5:24
+    contexto: Jó 5.21-27
+    estado: proposed
+END ITEM

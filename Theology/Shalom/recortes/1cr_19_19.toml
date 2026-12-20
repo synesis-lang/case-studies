@@ -1,0 +1,52 @@
+# Recorte 1Cr 19.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_19_19"
+versos = "1Cr 19.19"
+passage = "1Ch 19:19"
+contexto = "1Cr 19.16-20.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 19.19"
+kjv = "And when the servants of Hadarezer saw that they were put to the worse before Israel, they made peace with David, and became his servants: neither would the Syrians help the children of Ammon any more."
+he = "וַיִּרְאוּ עַבְדֵי הֲדַדְעֶזֶר כִּי נִגְּפוּ לִפְנֵי יִשְׂרָאֵל וַיַּשְׁלִימוּ עִם־דָּוִיד וַיַּעַבְדֻהוּ וְלֹא־אָבָה אֲרָם לְהוֹשִׁיעַ אֶת־בְּנֵי־עַמּוֹן עוֹד׃"
+translit = "vayiru avde hadadezer ki nigfu lifne yisrael vayashlimu im david vayaavduhu velo avah aram lehoshia et bene amon od"
+contexto_referencia = "1Cr 19.16-20.3"
+contexto_kjv = "(16) And when the Syrians saw that they were put to the worse before Israel, they sent messengers, and drew forth the Syrians that were beyond the river: and Shophach the captain of the host of Hadarezer went before them. (17) And it was told David; and he gathered all Israel, and passed over Jordan, and came upon them, and set the battle in array against them. So when David had put the battle in array against the Syrians, they fought with him. (18) But the Syrians fled before Israel; and David slew of the Syrians seven thousand men which fought in chariots, and forty thousand footmen, and killed Shophach the captain of the host. (19) And when the servants of Hadarezer saw that they were put to the worse before Israel, they made peace with David, and became his servants: neither would the Syrians help the children of Ammon any more. (1) And it came to pass, that after the year was expired, at the time that kings go out to battle, Joab led forth the power of the army, and wasted the country of the children of Ammon, and came and besieged Rabbah. But David tarried at Jerusalem. And Joab smote Rabbah, and destroyed it. (2) And David took the crown of their king from off his head, and found it to weigh a talent of gold, and there were precious stones in it; and it was set upon David's head: and he brought also exceeding much spoil out of the city. (3) And he brought out the people that were in it, and cut them with saws, and with harrows of iron, and with axes. Even so dealt David with all the cities of the children of Ammon. And David and all the people returned to Jerusalem."
+
+[palavras]
+lista = [
+    "1 | vayiru | NÓ raah_v | verbo | they saw | sujeito: eved; objeto: nagaf",
+    "2 | avde | NÓ eved | subst. | the servants",
+    "3 | hadadezer | NÓ hadadezer | subst. | of Hadadezer",
+    "5 | nigfu | NÓ nagaf | verbo | they had been defeated | sujeito: eved; objeto: eved",
+    "6 | lifne | NÓ paneh | subst. | ",
+    "7 | yisrael | NÓ yisrael | subst. | Israel",
+    "8 | vayashlimu | NÓ shalam | verbo | they made peace | sujeito: eved",
+    "10 | david | NÓ david | subst. | David",
+    "11 | vayaavduhu | NÓ avad_h5647 | verbo | they | sujeito: eved",
+    "11 | vayaavduhu | pronome 'served him' = david",
+    "13 | avah | NÓ avah | verbo | it was willing | sujeito: aram",
+    "14 | aram | NÓ aram | subst. | Aram",
+    "15 | lehoshia | NÓ yasha | verbo | deliver | sujeito: aram",
+    "17 | bene | NÓ ben_n | subst. | the people",
+    "18 | amon | NÓ amon_n | subst. | of Ammon",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["rabah", "shofakh", "yarden", "yerushalaim", "yoav"]
+
+[analise]
+formas = ["1 וַיִּרְאוּ", "2 עַבְדֵי", "3 הֲדַדְעֶזֶר", "4 כִּי", "5 נִגְּפוּ", "6 לִפְנֵי", "7 יִשְׂרָאֵל", "8 וַיַּשְׁלִימוּ", "9 עִם־", "10 דָּוִיד", "11 וַיַּעַבְדֻהוּ", "12 וְלֹא־", "13 אָבָה", "14 אֲרָם", "15 לְהוֹשִׁיעַ", "16 אֶת־", "17 בְּנֵי־", "18 עַמּוֹן", "19 עוֹד"]
+morfologia = ["1 raah_v Vqw3mp", "2 eved Ncmpc", "3 hadadezer Np", "5 nagaf VNp3cp", "6 paneh Ncbpc", "7 yisrael Np", "8 shalam Vhw3mp", "10 david Np", "11 avad_h5647 Vqw3mp sufixo", "13 avah Vqp3ms", "14 aram Np", "15 yasha Vhc", "17 ben_n Ncmpc", "18 amon_n Np"]
+
+[[ocorrencias]]
+verso = "1Cr 19.19"
+palavra = 8
+forma_he = "וַיַּשְׁלִימוּ"
+translit = "vayashlimu"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhw3mp"
+termo_kjv = "peace"
+glosa = "they made peace"

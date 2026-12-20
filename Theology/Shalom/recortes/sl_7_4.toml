@@ -1,0 +1,44 @@
+# Recorte Sl 7.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_7_4"
+versos = "Sl 7.4"
+passage = "Psa 7:4"
+contexto = "Sl 7.1-7"
+verso_hebraico = "7.5"
+observacao = ""
+
+[texto]
+referencia = "Sl 7.4"
+kjv = "If I have rewarded evil unto him that was at peace with me; (yea, I have delivered him that without cause is mine enemy:)"
+he = "אִם־גָּמַלְתִּי שׁוֹלְמִי רָע וָאֲחַלְּצָה צוֹרְרִי רֵיקָם׃"
+translit = "im gamalti sholmi ra vaachaletsah tsorri reqam"
+contexto_referencia = "Sl 7.1-7"
+contexto_kjv = "(1) O LORD my God, in thee do I put my trust: save me from all them that persecute me, and deliver me: (2) Lest he tear my soul like a lion, rending it in pieces, while there is none to deliver. (3) O LORD my God, if I have done this; if there be iniquity in my hands; (4) If I have rewarded evil unto him that was at peace with me; (yea, I have delivered him that without cause is mine enemy:) (5) Let the enemy persecute my soul, and take it; yea, let him tread down my life upon the earth, and lay mine honour in the dust. Selah. (6) Arise, O LORD, in thine anger, lift up thyself because of the rage of mine enemies: and awake for me to the judgment that thou hast commanded. (7) So shall the congregation of the people compass thee about: for their sakes therefore return thou on high."
+
+[palavras]
+lista = [
+    "2 | gamalti | NÓ gamal_v | verbo | I have repaid | sujeito: david; objeto: ra",
+    "3 | sholmi | NÓ shalam | verbo | [one",
+    "3 | sholmi | pronome 'who is] at peace with me' = david",
+    "4 | ra | NÓ ra | adj. | evil",
+    "5 | vaachaletsah | NÓ chalats_v | verbo | I | sujeito: david; objeto: tsarar",
+    "6 | tsorri | NÓ tsarar | verbo | foe",
+    "6 | tsorri | pronome 'my' = david",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 אִם־", "2 גָּמַלְתִּי", "3 שׁוֹלְמִי", "4 רָע", "5 וָאֲחַלְּצָה", "6 צוֹרְרִי", "7 רֵיקָם"]
+morfologia = ["2 gamal_v Vqp1cs", "3 shalam Vqrmsc sufixo", "4 ra Aamsa", "5 chalats_v Vpw1cs sufixo", "6 tsarar Vqrmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 7.4"
+palavra = 3
+forma_he = "שׁוֹלְמִי"
+translit = "sholmi"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqrmsc"
+termo_kjv = "peace"
+glosa = "[one"

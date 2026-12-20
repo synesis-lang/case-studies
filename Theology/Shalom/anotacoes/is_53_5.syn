@@ -1,0 +1,42 @@
+SOURCE @is_53_5
+END SOURCE
+
+ITEM @is_53_5
+    verso: Is 53.5
+    passage: Isa 53:5
+    palavra: 7
+    forma_he: שְׁלוֹמֵנוּ
+    translit: shelomenu
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: servo sofre o castigo que traz paz aos outros
+    contexto: promessa; saude
+    trecho_kjv: But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.
+    trecho_he: מוּסַר שְׁלוֹמֵנוּ
+    evidencia: musar é substantivo ('the chastening'), não verbo, e 'musar shelomenu' é um genitivo ('the chastisement of our peace'), não objeto de um verbo.
+    chain: shalom -> QUALIFICA -> musar
+    estado: revised
+    revisao: Revisão automática: antes, musar INCIDE_SOBRE shalom
+END ITEM
+
+ITEM @is_53_5
+    verso: Is 53.5
+    passage: Isa 53:5
+    palavra: 7
+    forma_he: שְׁלוֹמֵנוּ
+    translit: shelomenu
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: servo sofre o castigo que traz paz aos outros
+    contexto: promessa; saude
+    trecho_kjv: But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.
+    trecho_he: שְׁלוֹמֵנוּ
+    evidencia: [implícito] 'shelomenu' — 'our peace', o possuidor da paz
+    chain: yisrael -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

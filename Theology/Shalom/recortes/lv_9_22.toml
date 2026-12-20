@@ -1,0 +1,49 @@
+# Recorte Lv 9.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_9_22"
+versos = "Lv 9.22"
+passage = "Lev 9:22"
+contexto = "Lv 9.19-10.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 9.22"
+kjv = "And Aaron lifted up his hand toward the people, and blessed them, and came down from offering of the sin offering, and the burnt offering, and peace offerings."
+he = "וַיִּשָּׂא אַהֲרֹן אֶת־יָדָיו אֶל־הָעָם וַיְבָרְכֵם וַיֵּרֶד מֵעֲשֹׂת הַחַטָּאת וְהָעֹלָה וְהַשְּׁלָמִים׃"
+translit = "vayisa aharon et yadayv el haam vayvarkhem vayered measot hachatat vehaolah vehashelamim"
+contexto_referencia = "Lv 9.19-10.1"
+contexto_kjv = "(19) And the fat of the bullock and of the ram, the rump, and that which covereth the inwards, and the kidneys, and the caul above the liver: (20) And they put the fat upon the breasts, and he burnt the fat upon the altar: (21) And the breasts and the right shoulder Aaron waved for a wave offering before the LORD; as Moses commanded. (22) And Aaron lifted up his hand toward the people, and blessed them, and came down from offering of the sin offering, and the burnt offering, and peace offerings. (23) And Moses and Aaron went into the tabernacle of the congregation, and came out, and blessed the people: and the glory of the LORD appeared unto all the people. (24) And there came a fire out from before the LORD, and consumed upon the altar the burnt offering and the fat: which when all the people saw, they shouted, and fell on their faces. (1) And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, and offered strange fire before the LORD, which he commanded them not."
+
+[palavras]
+lista = [
+    "1 | vayisa | NÓ nasa_v | verbo | he lifted up | sujeito: aharon; objeto: yad",
+    "2 | aharon | NÓ aharon | subst. | Aaron",
+    "5 | yadayv | NÓ yad | subst. | hands",
+    "5 | yadayv | pronome 'his' = aharon",
+    "7 | haam | NÓ am | subst. | people",
+    "8 | vayvarkhem | NÓ barakh | verbo | he | sujeito: aharon",
+    "8 | vayvarkhem | pronome 'blessed them' = am",
+    "9 | vayered | NÓ yarad | verbo | he came down | sujeito: aharon",
+    "10 | measot | NÓ asah | verbo | when offered | sujeito: aharon; objeto: chatat, olah, shelem",
+    "11 | hachatat | NÓ chatat | subst. | offering",
+    "12 | vehaolah | NÓ olah | subst. | offering",
+    "13 | vehashelamim | NÓ shelem | subst. | offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avihu", "mosheh", "nadav", "yhwh"]
+
+[analise]
+formas = ["1 וַיִּשָּׂא", "2 אַהֲרֹן", "3 אֶת־", "5 יָדָיו", "6 אֶל־", "7 הָעָם", "8 וַיְבָרְכֵם", "9 וַיֵּרֶד", "10 מֵעֲשֹׂת", "11 הַחַטָּאת", "12 וְהָעֹלָה", "13 וְהַשְּׁלָמִים"]
+morfologia = ["1 nasa_v Vqw3ms", "2 aharon Np", "5 yad Ncbdc sufixo", "7 am Ncmsa", "8 barakh Vpw3ms sufixo", "9 yarad Vqw3ms", "10 asah Vqc", "11 chatat Ncfsa", "12 olah Ncfsa", "13 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Lv 9.22"
+palavra = 13
+forma_he = "וְהַשְּׁלָמִים"
+translit = "vehashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "offerings"

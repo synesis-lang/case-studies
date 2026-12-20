@@ -1,0 +1,22 @@
+SOURCE @is_32_17
+END SOURCE
+
+ITEM @is_32_17
+    verso: Is 32.17
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Obra de justiça resulta em bem-estar duradouro
+    trecho_kjv: And the work of righteousness shall be peace
+    evidencia: [implícito] o verbo vehayah (hayah) funciona como nexo entre maaseh (maaseh, a obra) e shalom (shalom, o bem-estar): a obra da justiça será bem-estar.
+    chain: maaseh -> RESULTA_EM -> shalom
+    nota: O nexo vehayah (hayah) não é verbo da raiz שׁלם; a relação de resultado é sustentada pela estrutura da frase nominal.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהָיָה מַעֲשֵׂה הַצְּדָקָה שָׁלוֹם
+    passage: Isa 32:17
+    contexto: Is 32.14-20
+    estado: proposed
+END ITEM

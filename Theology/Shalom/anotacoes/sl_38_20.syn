@@ -1,0 +1,42 @@
+SOURCE @sl_38_20
+END SOURCE
+
+ITEM @sl_38_20
+    verso: Sl 38.20
+    passage: Psa 38:20
+    palavra: 1
+    forma_he: וּמְשַׁלְּמֵי
+    translit: umshaleme
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They also that render evil for good are mine adversaries
+    trecho_he: וּמְשַׁלְּמֵי רָעָה
+    evidencia: O participio de shalam (umshaleme) tem raah como objeto direto e tachat tovah como a posição em que se paga; a ação é atribuída a um sujeito implícito ('they'), que é o mesmo de yistenuni (they accuse me).
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    nota: O particípio não tem sujeito explícito; o referente é o mesmo de yistenuni ('they').
+    estado: proposed
+END ITEM
+
+ITEM @sl_38_20
+    verso: Sl 38.20
+    passage: Psa 38:20
+    palavra: 1
+    forma_he: וּמְשַׁלְּמֵי
+    translit: umshaleme
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos pagam ao salmista o bem com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: They also that render evil for good are mine adversaries; because I follow the thing that good is.
+    trecho_he: וּמְשַׁלְּמֵי רָעָה תַּחַת טוֹבָה
+    evidencia: MEIO_DE exige que B seja o verbo; aqui 'tachat tovah' ('em lugar do bem') é a circunstância do verbo shalam, e 'tovah' é adjetivo, não verbo — a direção está trocada.
+    chain: tov_a -> MEIO_DE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shalam MEIO_DE tov_a
+END ITEM

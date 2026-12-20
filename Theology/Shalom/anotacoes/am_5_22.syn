@@ -1,0 +1,82 @@
+SOURCE @am_5_22
+END SOURCE
+
+ITEM @am_5_22
+    verso: Am 5.22
+    passage: Amo 5:22
+    palavra: 9
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus rejeita as ofertas de quem não pratica a justiça
+    contexto: oferta; justica
+    trecho_kjv: Though ye offer me burnt offerings and your meat offerings, I will not accept them: neither will I regard the peace offerings of your fat beasts.
+    trecho_he: וְשֶׁלֶם מְרִיאֵיכֶם לֹא אַבִּיט
+    evidencia: «veshelem meriekhem lo abit»: a oferta é o objeto de olhar, aqui negado.
+    chain: navat -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, yhwh REMOVE shelem
+END ITEM
+
+ITEM @am_5_22
+    verso: Am 5.22
+    passage: Amo 5:22
+    palavra: 9
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus rejeita as ofertas de quem não pratica a justiça
+    contexto: oferta; justica
+    trecho_kjv: the peace offerings of your fat beasts
+    trecho_he: וְשֶׁלֶם מְרִיאֵיכֶם
+    evidencia: shelem (oferta pacífica) está em estado construto com meri (meriekhem, 'your fatlings'), indicando a proveniência da oferta.
+    chain: shelem -> PROCEDE_DE -> meri
+    nota: O estado construto shelem-meriekhem liga a oferta pacífica aos animais gordos dos israelitas.
+    estado: proposed
+END ITEM
+
+ITEM @am_5_22
+    verso: Am 5.22
+    passage: Amo 5:22
+    palavra: 9
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus rejeita as ofertas de quem não pratica a justiça
+    contexto: oferta; justica
+    trecho_kjv: neither will I regard the peace offerings of your fat beasts
+    trecho_he: וְשֶׁלֶם
+    evidencia: [implícito] I é o sujeito de navat (abit), que nega a atenção ao shelem; a oferta é dos israelitas, mencionados no contexto (v. 25).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A oferta pacífica é dirigida a Deus, que a rejeita.
+    estado: proposed
+END ITEM
+
+ITEM @am_5_22
+    verso: Am 5.22
+    passage: Amo 5:22
+    palavra: 9
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus rejeita as ofertas de quem não pratica a justiça
+    contexto: oferta; justica
+    trecho_kjv: Though ye offer me burnt offerings and your meat offerings, I will not accept them: neither will I regard the peace offerings of your fat beasts.
+    trecho_he: וּמִנְחֹתֵיכֶם לֹא אֶרְצֶה וְשֶׁלֶם
+    evidencia: as ofertas coordenadas em série: 'olot uminchotekhem ... veshelem'
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

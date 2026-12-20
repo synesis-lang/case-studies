@@ -1,0 +1,62 @@
+SOURCE @2sm_6_18
+END SOURCE
+
+ITEM @2sm_6_18
+    verso: 2Sm 6.18
+    passage: 2Sa 6:18
+    palavra: 5
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi termina os sacrifícios e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: David had made an end of offering burnt offerings and peace offerings
+    trecho_he: הָעוֹלָה וְהַשְּׁלָמִים
+    evidencia: David (david) é o sujeito do verbo alah (oferecer) cuja segunda objeto é shelem (shelem), coordenada com olah (holocausto) pela conjunção ve; as duas ofertas são o que David ofereceu.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como "peace offerings" (palavra 5) e olah como "burnt offerings" (palavra 4); o termo_kjv registrado como "offerings" corresponde à tradução de vehashelamim.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_6_18
+    verso: 2Sm 6.18
+    passage: 2Sa 6:18
+    palavra: 5
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi termina os sacrifícios e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: And as soon as David had made an end of offering burnt offerings and peace offerings, he blessed the people in the name of the LORD of hosts.
+    trecho_he: דָּוִד מֵהַעֲלוֹת הָעוֹלָה וְהַשְּׁלָמִים
+    evidencia: "David offered burnt offerings and peace offerings" — David é quem oferece as shelamim
+    chain: david -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2sm_6_18
+    verso: 2Sm 6.18
+    passage: 2Sa 6:18
+    palavra: 5
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Davi termina os sacrifícios e abençoa o povo
+    contexto: oferta; alianca
+    trecho_kjv: And as soon as David had made an end of offering burnt offerings and peace offerings, he blessed the people in the name of the LORD of hosts.
+    trecho_he: וַיְכַל דָּוִד מֵהַעֲלוֹת הָעוֹלָה וְהַשְּׁלָמִים
+    evidencia: "as soon as David had made an end of offering burnt offerings and peace offerings" — as ofertas são o objeto do verbo "finished"
+    chain: kalah_v -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

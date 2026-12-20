@@ -1,0 +1,22 @@
+SOURCE @1sm_17_22
+END SOURCE
+
+ITEM @1sm_17_22
+    verso: 1Sm 17.22
+    palavra: 15
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: David chega ao exército e pergunta pelos irmãos
+    trecho_kjv: and came and saluted his brethren
+    evidencia: he asked (vayishal) é o verbo da oração, cujo sujeito é david; a preposição le com leshalom marca o conteúdo da pergunta: welfare (shalom). O KJV traduz a ação como 'saluted', sem correspondente direto para shalom.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> ach
+    nota: O hebraico usa shaal (perguntar) com leshalom ('para o bem-estar'); a KJV traduz a ação como 'saluted', perdendo o substantivo shalom.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיָּבֹא וַיִּשְׁאַל לְאֶחָיו לְשָׁלוֹם׃
+    passage: 1Sa 17:22
+    contexto: 1Sm 17.19-25
+    estado: proposed
+END ITEM

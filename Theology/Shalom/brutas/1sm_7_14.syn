@@ -1,0 +1,22 @@
+SOURCE @1sm_7_14
+END SOURCE
+
+ITEM @1sm_7_14
+    verso: 1Sm 7.14
+    palavra: 19
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Narrador afirma que houve entre Israel e os amorreus
+    trecho_kjv: And there was peace between Israel and the Amorites.
+    evidencia: [implícito] vayhi (hayah) é o verbo impessoal existencial que introduz shalom (shalom) como fato consumado; ben yisrael e uven haemori indicam os dois lados entre os quais o shalom existe.
+    chain: yisrael -> EXERCE -> shalom -> DIRIGE_SE_A -> emori
+    nota: O shalom é entre Israel e os amorreus, não entre Israel e os filistinos mencionados na primeira metade do versículo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיְהִי שָׁלוֹם בֵּין יִשְׂרָאֵל וּבֵין הָאֱמֹרִי
+    passage: 1Sa 7:14
+    contexto: 1Sm 7.11-17
+    estado: proposed
+END ITEM

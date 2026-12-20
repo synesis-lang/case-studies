@@ -1,0 +1,42 @@
+SOURCE @2rs_9_31
+END SOURCE
+
+ITEM @2rs_9_31
+    verso: 2Rs 9.31
+    passage: 2Ki 9:31
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jezabel, da janela, provoca Jeú, que matou o seu senhor
+    contexto: noticias; acordo
+    trecho_kjv: Had Zimri peace, who slew his master
+    trecho_he: הֲשָׁלוֹם
+    evidencia: [implícito] she é o sujeito oculto da pergunta, referindo-se a Isabel (izevel), que pergunta por shalom (hashalom) de Zimri (zimri); a partícula interrogativa ha marca a pergunta aberta, cuja resposta pressupõe que Zimri não teve paz.
+    chain: izevel -> DESEJA -> shalom
+    nota: A pergunta é retórica e sarcástica: pressupõe que Zimri não teve paz, pois foi morto.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_31
+    verso: 2Rs 9.31
+    passage: 2Ki 9:31
+    palavra: 5
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jezabel, da janela, provoca Jeú, que matou o seu senhor
+    contexto: noticias; acordo
+    trecho_kjv: And as Jehu entered in at the gate, she said, Had Zimri peace, who slew his master?
+    trecho_he: הֲשָׁלוֹם זִמְרִי
+    evidencia: A pergunta é 'had Zimri peace' — Zimri é quem teve/possui a paz, não o destinatário a quem ela se dirige.
+    chain: zimri -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A zimri
+END ITEM

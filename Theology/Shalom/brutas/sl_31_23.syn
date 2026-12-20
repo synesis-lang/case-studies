@@ -1,0 +1,23 @@
+SOURCE @sl_31_23
+END SOURCE
+
+ITEM @sl_31_23
+    verso: Sl 31.23
+    palavra: 9
+    lema: shalam
+    termo_kjv: rewardeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: O Senhor recompensa abundantemente o orgulhoso que age
+    trecho_kjv: for the LORD preserveth the faithful, and plentifully rewardeth the proud doer
+    evidencia: the LORD (yhwh) é o sujeito do verbo umshalem (shalam); yeter é o objeto da preposição al, indicando a medida da recompensa; oseh (asah) é o sujeito do particípio que qualifica gaavah, designando quem recebe a recompensa.
+    chain: yhwh -> EXERCE -> shalam -> INCIDE_SOBRE -> yeter
+    chain: shalam -> DIRIGE_SE_A -> asah
+    nota: O particípio oseh gaavah designa o orgulhoso que age; a KJV traduz 'the proud doer'. A recompensa é medida por yeter (excesso, abundância).
+    forma_he: וּמְשַׁלֵּם
+    translit: umshalem
+    trecho_he: וּמְשַׁלֵּם עַל־יֶתֶר עֹשֵׂה גַאֲוָה
+    passage: Psa 31:23
+    contexto: Sl 31.20-32.2
+    estado: proposed
+END ITEM

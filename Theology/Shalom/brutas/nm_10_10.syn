@@ -1,0 +1,24 @@
+SOURCE @nm_10_10
+END SOURCE
+
+ITEM @nm_10_10
+    verso: Nm 10.10
+    palavra: 12
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: sopram trombetas sobre os sacrifícios das ofertas pacíficas
+    trecho_kjv: ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings
+    evidencia: O preposition al (sobre) liga o ato de soprar as trombetas (taqa) aos sacrifícios (zevach) das ofertas pacíficas (shelem); o sujeito do imperativo é [implícito] vós (mosheh, qahal).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> ASSOCIA_SE_A -> oloh
+    chain: shelem -> DIRIGE_SE_A -> mosheh
+    nota: A KJV traduz shelem apenas como 'offerings'; o hebraico traz a forma completa 'sacrificios das ofertas pacíficas' (zevche shalmekhem).
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    trecho_he: וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם
+    passage: Num 10:10
+    contexto: Nm 10.7-13
+    estado: proposed
+END ITEM

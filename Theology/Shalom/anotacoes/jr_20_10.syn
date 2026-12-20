@@ -1,0 +1,42 @@
+SOURCE @jr_20_10
+END SOURCE
+
+ITEM @jr_20_10
+    verso: Jr 20.10
+    passage: Jer 20:10
+    palavra: 11
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigos de Jeremias esperam que ele caia
+    contexto: convivio; falta
+    trecho_kjv: All my familiars watched for my halting
+    trecho_he: שְׁלוֹמִי
+    evidencia: [implícito] my é o possessivo de shelomi (shalom) que se refere a yirmeyahu, o possuidor do bem-estar; enosh (pessoa) é o sujeito do verbo shamar (vigiar) que tem shelomi como objeto: os que vigiam a tropeira de Jeremias eram seus 'amigos' (enosh shelomi)
+    chain: yirmeyahu -> EXERCE -> shalom
+    nota: A KJV traduz enosh shelomi como 'my familiars', sem correspondente direto para shelomi; o hebraico diz literalmente 'a pessoa do meu bem-estar' (enosh shelomi), indicando os amigos próximos de Jeremias.
+    estado: proposed
+END ITEM
+
+ITEM @jr_20_10
+    verso: Jr 20.10
+    passage: Jer 20:10
+    palavra: 11
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigos de Jeremias esperam que ele caia
+    contexto: convivio; falta
+    trecho_kjv: All my familiars watched for my halting
+    trecho_he: אֱנוֹשׁ שְׁלוֹמִי
+    evidencia: "kol enosh shelomi" é cadeia de constructo ("todo homem da minha paz"), não coordenação; shalom é o genitivo que qualifica enosh.
+    chain: shalom -> QUALIFICA -> enosh
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A enosh
+END ITEM

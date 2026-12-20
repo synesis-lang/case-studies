@@ -1,0 +1,82 @@
+SOURCE @js_22_27
+END SOURCE
+
+ITEM @js_22_27
+    verso: Js 22.27
+    passage: Jos 22:27
+    palavra: 16
+    forma_he: וּבִשְׁלָמֵינוּ
+    translit: uvishlamenu
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do leste servirá de testemunho entre as tribos
+    contexto: oferta
+    trecho_kjv: that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings
+    trecho_he: וּבִזְבָחֵינוּ וּבִשְׁלָמֵינוּ
+    evidencia: as três ofertas coordenadas por waw — olah (palavra 14), zevach (palavra 15) e shelem (palavra 16) — são o objeto instrumental da preposição be- ligada ao verbo laavod (palavra 9, 'serve'); shelem é a terceira de uma série de tipos de sacrifício que as tribos oferecerão diante de yhwh (palavra 12).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem como 'offerings' sem 'peace'; o hebraico שְׁלָמֵינוּ (uvishlamenu) traz a raiz שׁלם explícita.
+    estado: proposed
+END ITEM
+
+ITEM @js_22_27
+    verso: Js 22.27
+    passage: Jos 22:27
+    palavra: 16
+    forma_he: וּבִשְׁלָמֵינוּ
+    translit: uvishlamenu
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do leste servirá de testemunho entre as tribos
+    contexto: oferta
+    trecho_kjv: that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings
+    trecho_he: בְּעֹלוֹתֵינוּ וּבִזְבָחֵינוּ וּבִשְׁלָמֵינוּ
+    evidencia: as três ofertas coordenadas por waw — olah (palavra 14), zevach (palavra 15) e shelem (palavra 16) — são o objeto instrumental da preposição be- ligada ao verbo laavod (palavra 9, 'serve'); shelem é a terceira de uma série de tipos de sacrifício que as tribos oferecerão diante de yhwh (palavra 12).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: A KJV traduz shelem como 'offerings' sem 'peace'; o hebraico שְׁלָמֵינוּ (uvishlamenu) traz a raiz שׁלם explícita.
+    estado: proposed
+END ITEM
+
+ITEM @js_22_27
+    verso: Js 22.27
+    passage: Jos 22:27
+    palavra: 16
+    forma_he: וּבִשְׁלָמֵינוּ
+    translit: uvishlamenu
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do leste servirá de testemunho entre as tribos
+    contexto: oferta
+    trecho_kjv: that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings
+    trecho_he: לַעֲבֹד אֶת־עֲבֹדַת יְהוָה לְפָנָיו בְּעֹלוֹתֵינוּ וּבִזְבָחֵינוּ וּבִשְׁלָמֵינוּ
+    evidencia: o objeto de 'laavod et avodat YHWH' é 'avodah'; 'be-olot u-zevach u-shelem' vem com bet instrumental, não como objeto
+    chain: shelem -> MEIO_DE -> avad_h5647
+    estado: revised
+    revisao: Revisão automática: antes, avad_h5647 INCIDE_SOBRE shelem
+END ITEM
+
+ITEM @js_22_27
+    verso: Js 22.27
+    passage: Jos 22:27
+    palavra: 16
+    forma_he: וּבִשְׁלָמֵינוּ
+    translit: uvishlamenu
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar do leste servirá de testemunho entre as tribos
+    contexto: oferta
+    trecho_kjv: that we might do the service of the LORD before him with our burnt offerings, and with our sacrifices, and with our peace offerings
+    trecho_he: וּבִשְׁלָמֵינוּ וְלֹא־יֹאמְרוּ בְנֵיכֶם
+    evidencia: 'u-vishlamenu' — 'our peace offerings', possessivo de 'us'
+    chain: ben_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

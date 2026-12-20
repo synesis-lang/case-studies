@@ -1,0 +1,45 @@
+# Recorte Sl 147.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_147_14"
+versos = "Sl 147.14"
+passage = "Psa 147:14"
+contexto = "Sl 147.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 147.14"
+kjv = "He maketh peace in thy borders, and filleth thee with the finest of the wheat."
+he = "הַשָּׂם־גְּבוּלֵךְ שָׁלוֹם חֵלֶב חִטִּים יַשְׂבִּיעֵךְ׃"
+translit = "hasam gevulekh shalom chelev chitim yasbiekh"
+contexto_referencia = "Sl 147.11-17"
+contexto_kjv = "(11) The LORD taketh pleasure in them that fear him, in those that hope in his mercy. (12) Praise the LORD, O Jerusalem; praise thy God, O Zion. (13) For he hath strengthened the bars of thy gates; he hath blessed thy children within thee. (14) He maketh peace in thy borders, and filleth thee with the finest of the wheat. (15) He sendeth forth his commandment upon earth: his word runneth very swiftly. (16) He giveth snow like wool: he scattereth the hoarfrost like ashes. (17) He casteth forth his ice like morsels: who can stand before his cold?"
+
+[palavras]
+lista = [
+    "1 | hasam | NÓ sym | verbo | who] makes | sujeito: elohim; objeto: shalom",
+    "2 | gevulekh | NÓ gevul | subst. | territory",
+    "2 | gevulekh | pronome 'your' = tsiyon",
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | chelev | NÓ chelev | subst. | [the] best",
+    "5 | chitim | NÓ chitah | subst. | of wheat(s)",
+    "6 | yasbiekh | NÓ savea | verbo | he | sujeito: elohim; objeto: chelev",
+    "6 | yasbiekh | pronome 'satisfies you' = tsiyon",
+]
+referentes_fora_do_verso = ["elohim", "tsiyon"]
+nomes_no_contexto = ["yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 הַשָּׂם־", "2 גְּבוּלֵךְ", "3 שָׁלוֹם", "4 חֵלֶב", "5 חִטִּים", "6 יַשְׂבִּיעֵךְ"]
+morfologia = ["1 sym Vqrmsa", "2 gevul Ncmsc sufixo", "3 shalom Ncmsa", "4 chelev Ncmsc", "5 chitah Ncfpa", "6 savea Vhi3ms sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 147.14"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

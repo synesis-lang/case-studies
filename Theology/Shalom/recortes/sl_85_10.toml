@@ -1,0 +1,43 @@
+# Recorte Sl 85.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_85_10"
+versos = "Sl 85.10"
+passage = "Psa 85:10"
+contexto = "Sl 85.7-13"
+verso_hebraico = "85.11"
+observacao = ""
+
+[texto]
+referencia = "Sl 85.10"
+kjv = "Mercy and truth are met together; righteousness and peace have kissed each other."
+he = "חֶסֶד־וֶאֱמֶת נִפְגָּשׁוּ צֶדֶק וְשָׁלוֹם נָשָׁקוּ׃"
+translit = "chesed veemet nifgashu tsedeq veshalom nashaqu"
+contexto_referencia = "Sl 85.7-13"
+contexto_kjv = "(7) Shew us thy mercy, O LORD, and grant us thy salvation. (8) I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly. (9) Surely his salvation is nigh them that fear him; that glory may dwell in our land. (10) Mercy and truth are met together; righteousness and peace have kissed each other. (11) Truth shall spring out of the earth; and righteousness shall look down from heaven. (12) Yea, the LORD shall give that which is good; and our land shall yield her increase. (13) Righteousness shall go before him; and shall set us in the way of his steps."
+
+[palavras]
+lista = [
+    "1 | chesed | NÓ chesed | subst. | covenant loyalty",
+    "2 | veemet | NÓ emet | subst. | faithfulness",
+    "3 | nifgashu | NÓ pagash | verbo | they meet one another | sujeito: chesed, emet",
+    "4 | tsedeq | NÓ tsedeq | subst. | righteousness",
+    "5 | veshalom | NÓ shalom | subst. | peace",
+    "6 | nashaqu | NÓ nashaq | verbo | they kiss | sujeito: tsedeq, shalom",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 חֶסֶד־", "2 וֶאֱמֶת", "3 נִפְגָּשׁוּ", "4 צֶדֶק", "5 וְשָׁלוֹם", "6 נָשָׁקוּ"]
+morfologia = ["1 chesed Ncmsa", "2 emet Ncfsa", "3 pagash VNp3cp", "4 tsedeq Ncmsa", "5 shalom Ncmsa", "6 nashaq Vqp3cp"]
+
+[[ocorrencias]]
+verso = "Sl 85.10"
+palavra = 5
+forma_he = "וְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,54 @@
+# Recorte Jr 14.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_14_13"
+versos = "Jr 14.13"
+passage = "Jer 14:13"
+contexto = "Jr 14.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 14.13"
+kjv = "Then said I, Ah, Lord GOD! behold, the prophets say unto them, Ye shall not see the sword, neither shall ye have famine; but I will give you assured peace in this place."
+he = "וָאֹמַר אֲהָהּ אֲדֹנָי יְהוִה הִנֵּה הַנְּבִאִים אֹמְרִים לָהֶם לֹא־תִרְאוּ חֶרֶב וְרָעָב לֹא־יִהְיֶה לָכֶם כִּי־שְׁלוֹם אֱמֶת אֶתֵּן לָכֶם בַּמָּקוֹם הַזֶּה׃"
+translit = "vaomar ahah adonay YHWH hineh haneviim omrim lahem lo tiru cherev veraav lo yihyeh lakhem ki shelom emet eten lakhem bamaqom hazeh"
+contexto_referencia = "Jr 14.10-16"
+contexto_kjv = "(10) Thus saith the LORD unto this people, Thus have they loved to wander, they have not refrained their feet, therefore the LORD doth not accept them; he will now remember their iniquity, and visit their sins. (11) Then said the LORD unto me, Pray not for this people for their good. (12) When they fast, I will not hear their cry; and when they offer burnt offering and an oblation, I will not accept them: but I will consume them by the sword, and by the famine, and by the pestilence. (13) Then said I, Ah, Lord GOD! behold, the prophets say unto them, Ye shall not see the sword, neither shall ye have famine; but I will give you assured peace in this place. (14) Then the LORD said unto me, The prophets prophesy lies in my name: I sent them not, neither have I commanded them, neither spake unto them: they prophesy unto you a false vision and divination, and a thing of nought, and the deceit of their heart. (15) Therefore thus saith the LORD concerning the prophets that prophesy in my name, and I sent them not, yet they say, Sword and famine shall not be in this land; By sword and famine shall those prophets be consumed. (16) And the people to whom they prophesy shall be cast out in the streets of Jerusalem because of the famine and the sword; and they shall have none to bury them, them, their wives, nor their sons, nor their daughters: for I will pour their wickedness upon them."
+
+[palavras]
+lista = [
+    "1 | vaomar | NÓ amar | verbo | I said | sujeito: yirmeyahu",
+    "3 | adonay | NÓ adonay | subst. | Lord",
+    "3 | adonay | pronome 'my' = yirmeyahu",
+    "4 | YHWH | NÓ yehovih | subst. | Yahweh",
+    "6 | haneviim | NÓ navi | subst. | prophets",
+    "7 | omrim | NÓ amar | verbo | [are] saying | sujeito: navi; objeto: raah_v, hayah",
+    "8 | lahem | pronome 'them' = am",
+    "10 | tiru | NÓ raah_v | verbo | you will see | sujeito: am; objeto: cherev",
+    "11 | cherev | NÓ cherev | subst. | sword",
+    "12 | veraav | NÓ raav | subst. | famine",
+    "14 | yihyeh | NÓ hayah | verbo | it will happen | sujeito: raav",
+    "15 | lakhem | pronome 'you' = am",
+    "17 | shelom | NÓ shalom | subst. | peace",
+    "18 | emet | NÓ emet | subst. | of reliability",
+    "19 | eten | NÓ natan_v | verbo | I will give | sujeito: adonay; objeto: shalom",
+    "20 | lakhem | pronome 'you' = am",
+    "21 | bamaqom | NÓ maqom | subst. | place",
+]
+referentes_fora_do_verso = ["am", "yirmeyahu"]
+nomes_no_contexto = ["yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וָאֹמַר", "2 אֲהָהּ", "3 אֲדֹנָי", "4 יְהוִה", "5 הִנֵּה", "6 הַנְּבִאִים", "7 אֹמְרִים", "8 לָהֶם", "9 לֹא־", "10 תִרְאוּ", "11 חֶרֶב", "12 וְרָעָב", "13 לֹא־", "14 יִהְיֶה", "15 לָכֶם", "16 כִּי־", "17 שְׁלוֹם", "18 אֱמֶת", "19 אֶתֵּן", "20 לָכֶם", "21 בַּמָּקוֹם", "22 הַזֶּה"]
+morfologia = ["1 amar Vqw1cs", "3 adonay Ncmpc sufixo", "4 yehovih Np", "6 navi Ncmpa", "7 amar Vqrmpa", "10 raah_v Vqi2mp", "11 cherev Ncfsa", "12 raav Ncmsa", "14 hayah Vqi3ms", "17 shalom Ncmsc", "18 emet Ncfsa", "19 natan_v Vqi1cs", "21 maqom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 14.13"
+palavra = 17
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "peace"

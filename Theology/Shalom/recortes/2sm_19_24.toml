@@ -1,0 +1,58 @@
+# Recorte 2Sm 19.24 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_19_24"
+versos = "2Sm 19.24"
+passage = "2Sa 19:24"
+contexto = "2Sm 19.21-27"
+verso_hebraico = "19.25"
+observacao = ""
+
+[texto]
+referencia = "2Sm 19.24"
+kjv = "And Mephibosheth the son of Saul came down to meet the king, and had neither dressed his feet, nor trimmed his beard, nor washed his clothes, from the day the king departed until the day he came again in peace."
+he = "וּמְפִבֹשֶׁת בֶּן־שָׁאוּל יָרַד לִקְרַאת הַמֶּלֶךְ וְלֹא־עָשָׂה רַגְלָיו וְלֹא־עָשָׂה שְׂפָמוֹ וְאֶת־בְּגָדָיו לֹא כִבֵּס לְמִן־הַיּוֹם לֶכֶת הַמֶּלֶךְ עַד־הַיּוֹם אֲשֶׁר־בָּא בְשָׁלוֹם׃"
+translit = "umfivoshet ben shaul yarad liqrat hamelekh velo asah raglayv velo asah sefamo veet begadayv lo khibes lemin hayom lekhet hamelekh ad hayom asher ba veshalom"
+contexto_referencia = "2Sm 19.21-27"
+contexto_kjv = "(21) But Abishai the son of Zeruiah answered and said, Shall not Shimei be put to death for this, because he cursed the LORD's anointed? (22) And David said, What have I to do with you, ye sons of Zeruiah, that ye should this day be adversaries unto me? shall there any man be put to death this day in Israel? for do not I know that I am this day king over Israel? (23) Therefore the king said unto Shimei, Thou shalt not die. And the king sware unto him. (24) And Mephibosheth the son of Saul came down to meet the king, and had neither dressed his feet, nor trimmed his beard, nor washed his clothes, from the day the king departed until the day he came again in peace. (25) And it came to pass, when he was come to Jerusalem to meet the king, that the king said unto him, Wherefore wentest not thou with me, Mephibosheth? (26) And he answered, My lord, O king, my servant deceived me: for thy servant said, I will saddle me an ass, that I may ride thereon, and go to the king; because thy servant is lame. (27) And he hath slandered thy servant unto my lord the king; but my lord the king is as an angel of God: do therefore what is good in thine eyes."
+
+[palavras]
+lista = [
+    "1 | umfivoshet | NÓ mefivoshet | subst. | Mephibosheth",
+    "2 | ben | NÓ ben_n | subst. | the son",
+    "3 | shaul | NÓ shaul | subst. | of Saul",
+    "4 | yarad | NÓ yarad | verbo | he went down | sujeito: mefivoshet",
+    "5 | liqrat | NÓ qara_v | verbo | meet | sujeito: mefivoshet; objeto: melekh",
+    "6 | hamelekh | NÓ melekh | subst. | king",
+    "8 | asah | NÓ asah | verbo | he had done | sujeito: mefivoshet; objeto: regel",
+    "9 | raglayv | NÓ regel | subst. | feet",
+    "9 | raglayv | pronome 'his' = mefivoshet",
+    "11 | asah | NÓ asah | verbo | he had done | sujeito: mefivoshet; objeto: safam",
+    "12 | sefamo | NÓ safam | subst. | moustache",
+    "12 | sefamo | pronome 'his' = mefivoshet",
+    "14 | begadayv | NÓ beged | subst. | clothes",
+    "14 | begadayv | pronome 'his' = mefivoshet",
+    "16 | khibes | NÓ kavas | verbo | he had washed | sujeito: mefivoshet; objeto: beged",
+    "18 | hayom | NÓ yom | subst. | day",
+    "19 | lekhet | NÓ halakh_v | verbo | went | sujeito: melekh",
+    "20 | hamelekh | NÓ melekh | subst. | king",
+    "22 | hayom | NÓ yom | subst. | day",
+    "24 | ba | NÓ bo | verbo | he came | sujeito: melekh",
+    "25 | veshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avishay", "david", "shimi", "tseruyah", "yerushalaim", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וּמְפִבֹשֶׁת", "2 בֶּן־", "3 שָׁאוּל", "4 יָרַד", "5 לִקְרַאת", "6 הַמֶּלֶךְ", "7 וְלֹא־", "8 עָשָׂה", "9 רַגְלָיו", "10 וְלֹא־", "11 עָשָׂה", "12 שְׂפָמוֹ", "13 וְאֶת־", "14 בְּגָדָיו", "15 לֹא", "16 כִבֵּס", "17 לְמִן־", "18 הַיּוֹם", "19 לֶכֶת", "20 הַמֶּלֶךְ", "21 עַד־", "22 הַיּוֹם", "23 אֲשֶׁר־", "24 בָּא", "25 בְשָׁלוֹם"]
+morfologia = ["1 mefivoshet Np", "2 ben_n Ncmsc", "3 shaul Np", "4 yarad Vqp3ms", "5 qara_v Vqc", "6 melekh Ncmsa", "8 asah Vqp3ms", "9 regel Ncfdc sufixo", "11 asah Vqp3ms", "12 safam Ncmsc sufixo", "14 beged Ncmpc sufixo", "16 kavas Vpp3ms", "18 yom Ncmsa", "19 halakh_v Vqc", "20 melekh Ncmsa", "22 yom Ncmsa", "24 bo Vqp3ms", "25 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 19.24"
+palavra = 25
+forma_he = "בְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

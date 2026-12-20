@@ -1,0 +1,101 @@
+SOURCE @jr_33_9
+END SOURCE
+
+ITEM @jr_33_9
+    verso: Jr 33.9
+    palavra: 26
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus declara que as nações reagirão ao bem que Ele faz
+    trecho_kjv: for all the prosperity that I procure unto it
+    evidencia: [implícito] I (anokhi) é o sujeito do verbo oseh (asah), que tem como objeto shalom (hashalom); yhwh é quem faz o shalom para ir (lah), a cidade.
+    chain: yhwh -> EXERCE -> asah -> INCIDE_SOBRE -> shalom
+    nota: O pronome lah (it) refere-se à cidade (ir), mencionada fora do versículo.
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    trecho_he: וְעַל כָּל־הַשָּׁלוֹם אֲשֶׁר אָנֹכִי עֹשֶׂה לָּהּ
+    passage: Jer 33:9
+    contexto: Jr 33.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jr_33_9
+    verso: Jr 33.9
+    palavra: 26
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus declara que as nações reagirão ao bem que Ele faz
+    trecho_kjv: for all the prosperity that I procure unto it
+    evidencia: [implícito] lah é o sufixo pronominal que se refere a ir (a cidade), beneficiária do shalom que yhwh faz.
+    chain: shalom -> DIRIGE_SE_A -> ir
+    nota: O pronome lah (it) refere-se à cidade (ir), mencionada fora do versículo.
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    trecho_he: הַשָּׁלוֹם אֲשֶׁר אָנֹכִי עֹשֶׂה לָּהּ
+    passage: Jer 33:9
+    contexto: Jr 33.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jr_33_9
+    verso: Jr 33.9
+    palavra: 26
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus declara que as nações reagirão ao bem que Ele faz
+    trecho_kjv: they shall fear and tremble for all the goodness and for all the prosperity
+    evidencia: O verbo pachad_v (ufachadu) e o verbo ragaz (veragzu) têm como sujeito goy e respondem a shalom (hashalom) e tovah (hatovah) mediante a preposição al (for).
+    chain: goy -> EXERCE -> pachad_v -> PROCEDE_DE -> shalom
+    nota: O verbo pachad_v (ufachadu) não é um NÓ na lista, mas é o verbo que as nações exercem em reação ao shalom.
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    trecho_he: וּפָחֲדוּ וְרָגְזוּ עַל כָּל־הַטּוֹבָה וְעַל כָּל־הַשָּׁלוֹם
+    passage: Jer 33:9
+    contexto: Jr 33.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jr_33_9
+    verso: Jr 33.9
+    palavra: 26
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus declara que as nações reagirão ao bem que Ele faz
+    trecho_kjv: they shall fear and tremble for all the goodness and for all the prosperity
+    evidencia: O verbo ragaz (veragzu) tem como sujeito goy e responde a shalom (hashalom) e tovah (hatovah) mediante a preposição al (for).
+    chain: goy -> EXERCE -> ragaz -> PROCEDE_DE -> shalom
+    nota: O verbo ragaz (veragzu) não é um NÓ na lista, mas é o verbo que as nações exercem em reação ao shalom.
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    trecho_he: וְרָגְזוּ עַל כָּל־הַשָּׁלוֹם
+    passage: Jer 33:9
+    contexto: Jr 33.6-12
+    estado: proposed
+END ITEM
+
+ITEM @jr_33_9
+    verso: Jr 33.9
+    palavra: 26
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus declara que as nações reagirão ao bem que Ele faz
+    trecho_kjv: for all the goodness and for all the prosperity
+    evidencia: O adjetivo tovah (hatovah) e o substantivo shalom (hashalom) aparecem coordenados com kol (kal) e preposição al (for), em série.
+    chain: shalom -> ASSOCIA_SE_A -> tov_a
+    forma_he: הַשָּׁלוֹם
+    translit: hashalom
+    trecho_he: עַל כָּל־הַטּוֹבָה וְעַל כָּל־הַשָּׁלוֹם
+    passage: Jer 33:9
+    contexto: Jr 33.6-12
+    estado: proposed
+END ITEM

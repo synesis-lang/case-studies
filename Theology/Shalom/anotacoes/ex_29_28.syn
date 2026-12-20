@@ -1,0 +1,43 @@
+SOURCE @ex_29_28
+END SOURCE
+
+ITEM @ex_29_28
+    verso: Ex 29.28
+    passage: Exo 29:28
+    palavra: 18
+    forma_he: שַׁלְמֵיהֶם
+    translit: shalmehem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: parte dos sacrifícios do povo cabe aos sacerdotes
+    contexto: oferta
+    trecho_kjv: it shall be an heave offering from the children of Israel of the sacrifice of their peace offerings
+    trecho_he: מִזִּבְחֵי שַׁלְמֵיהֶם
+    evidencia: shoq é o sujeito de terumah (terumah) e mizivche (zevach) é genitivo de origem de shelem (shelem): a contribuição será tirada dos sacrifícios das ofertas pacíficas do povo.
+    chain: shelem -> PROCEDE_DE -> zevach
+    nota: O hebraico diz mizivche shalmehem ('sacrifícios das suas ofertas pacíficas'); a KJV traduz 'sacrifice of their peace offerings', mantendo as duas palavras.
+    estado: to_confirm
+    revisao: Revisão automática: Em 'mizivche shalmehem' ('a oferta dos sacrifícios das suas ofertas de paz'), shelem é genitivo de zevach; se indica a classe da qual o sacrifício provém, mas também pode ser apenas especificação do sacrifício, e não origem.
+END ITEM
+
+ITEM @ex_29_28
+    verso: Ex 29.28
+    passage: Exo 29:28
+    palavra: 18
+    forma_he: שַׁלְמֵיהֶם
+    translit: shalmehem
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: parte dos sacrifícios do povo cabe aos sacerdotes
+    contexto: oferta
+    trecho_kjv: it shall be an heave offering from the children of Israel of the sacrifice of their peace offerings
+    trecho_he: בְּנֵי־יִשְׂרָאֵל מִזִּבְחֵי שַׁלְמֵיהֶם
+    evidencia: 'shalmehem' com o pronome 'their' = ben_n: as ofertas de paz são as do povo de Israel
+    chain: ben_n -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

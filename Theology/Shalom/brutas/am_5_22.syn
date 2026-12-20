@@ -1,0 +1,62 @@
+SOURCE @am_5_22
+END SOURCE
+
+ITEM @am_5_22
+    verso: Am 5.22
+    palavra: 9
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus declara que não olhará as ofertas pacíficas
+    trecho_kjv: neither will I regard the peace offerings of your fat beasts
+    evidencia: [implícito] I é o sujeito do verbo navat (abit), que nega a atenção ao shelem (oferta pacífica); a negação é marcada por "neither".
+    chain: yhwh -> REMOVE -> shelem
+    nota: O verbo navat (abit) significa literalmente 'atentar, olhar para'; a KJV traduz 'regard'. A negação é dupla: olot e minchah ("I will not accept them") e shelem ("neither will I regard").
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    trecho_he: וְשֶׁלֶם מְרִיאֵיכֶם לֹא אַבִּיט
+    passage: Amo 5:22
+    contexto: Am 5.19-25
+    estado: proposed
+END ITEM
+
+ITEM @am_5_22
+    verso: Am 5.22
+    palavra: 9
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus declara que não olhará as ofertas pacíficas
+    trecho_kjv: the peace offerings of your fat beasts
+    evidencia: shelem (oferta pacífica) está em estado construto com meri (meriekhem, 'your fatlings'), indicando a proveniência da oferta.
+    chain: shelem -> PROCEDE_DE -> meri
+    nota: O estado construto shelem-meriekhem liga a oferta pacífica aos animais gordos dos israelitas.
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    trecho_he: וְשֶׁלֶם מְרִיאֵיכֶם לֹא אַבִּיט
+    passage: Amo 5:22
+    contexto: Am 5.19-25
+    estado: proposed
+END ITEM
+
+ITEM @am_5_22
+    verso: Am 5.22
+    palavra: 9
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: negada
+    alcance: delimitado
+    situacao: Deus declara que não olhará as ofertas pacíficas
+    trecho_kjv: neither will I regard the peace offerings of your fat beasts
+    evidencia: [implícito] I é o sujeito de navat (abit), que nega a atenção ao shelem; a oferta é dos israelitas, mencionados no contexto (v. 25).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A oferta pacífica é dirigida a Deus, que a rejeita.
+    forma_he: וְשֶׁלֶם
+    translit: veshelem
+    trecho_he: וְשֶׁלֶם מְרִיאֵיכֶם לֹא אַבִּיט
+    passage: Amo 5:22
+    contexto: Am 5.19-25
+    estado: proposed
+END ITEM

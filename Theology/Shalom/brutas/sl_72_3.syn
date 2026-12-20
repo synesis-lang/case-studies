@@ -1,0 +1,61 @@
+SOURCE @sl_72_3
+END SOURCE
+
+ITEM @sl_72_3
+    verso: Sl 72.3
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Montes trazem paz ao povo por meio da justiça
+    trecho_kjv: The mountains shall bring peace to the people, and the little hills, by righteousness.
+    evidencia: the mountains (har) é o sujeito do verbo they will carry (nasa_v), que tem shalom como objeto direto; as montanhas trazem paz ao povo.
+    chain: har -> CONCEDE -> shalom
+    nota: O verbo nasa_v não pertence à raiz שׁלם; a relação é registrada a partir dele como o verbo que liga har a shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יִשְׂאוּ הָרִים שָׁלוֹם
+    passage: Psa 72:3
+    contexto: Sl 71.24-72.6
+    estado: proposed
+END ITEM
+
+ITEM @sl_72_3
+    verso: Sl 72.3
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Montes trazem paz ao povo por meio da justiça
+    trecho_kjv: The mountains shall bring peace to the people, and the little hills, by righteousness.
+    evidencia: a preposição la (a) marca am como destinatário de shalom; a paz é trazida ao povo.
+    chain: shalom -> DIRIGE_SE_A -> am
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לָעָם
+    passage: Psa 72:3
+    contexto: Sl 71.24-72.6
+    estado: proposed
+END ITEM
+
+ITEM @sl_72_3
+    verso: Sl 72.3
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Montes trazem paz ao povo por meio da justiça
+    trecho_kjv: The mountains shall bring peace to the people, and the little hills, by righteousness.
+    evidencia: a preposição b (em/por) com tsedaqah marca o meio pelo qual givah (colinas) traz paz; o paralelismo entre harim e givah associa as duas palavras.
+    chain: tsedaqah -> MEIO_DE -> shalom
+    nota: O paralelismo entre harim (montes) e givah (colinas) é estrutural; tsedaqah qualifica o modo pelo qual givah traz paz.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם ... בִּצְדָקָה
+    passage: Psa 72:3
+    contexto: Sl 71.24-72.6
+    estado: proposed
+END ITEM

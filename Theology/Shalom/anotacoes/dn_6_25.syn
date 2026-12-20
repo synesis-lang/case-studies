@@ -1,0 +1,82 @@
+SOURCE @dn_6_25
+END SOURCE
+
+ITEM @dn_6_25
+    verso: Dn 6.25
+    passage: Dan 6:25
+    palavra: 14
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Dario abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Peace be multiplied unto you
+    trecho_he: דָּרְיָוֶשׁ [...] שְׁלָמְכוֹן
+    evidencia: daryavesh é o sujeito oculto do decreto escrito (ketav); a fórmula shelam (shelam) é desejada para os destinatários am (am), umah (umah) e lishan (lishan), e o verbo sega (sega) indica que ela deve ser multiplicada.
+    chain: daryavesh_n -> ANUNCIA -> shelam
+    nota: O hebraico usa a forma aramaica shelam (שְׁלָם, H8001) com sufixo 'khon' (vossa); a KJV traduz 'Peace be multiplied unto you' como fórmula de saudação.
+    estado: proposed
+END ITEM
+
+ITEM @dn_6_25
+    verso: Dn 6.25
+    passage: Dan 6:25
+    palavra: 14
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Dario abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Peace be multiplied unto you
+    trecho_he: עַמְמַיָּא אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: daryavesh é o sujeito oculto do decreto escrito (ketav); a fórmula shelam (shelam) é desejada para os destinatários am (am), umah (umah) e lishan (lishan), e o verbo sega (sega) indica que ela deve ser multiplicada.
+    chain: shelam -> DIRIGE_SE_A -> am_n
+    nota: O hebraico usa a forma aramaica shelam (שְׁלָם, H8001) com sufixo 'khon' (vossa); a KJV traduz 'Peace be multiplied unto you' como fórmula de saudação.
+    estado: proposed
+END ITEM
+
+ITEM @dn_6_25
+    verso: Dn 6.25
+    passage: Dan 6:25
+    palavra: 14
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Dario abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Peace be multiplied unto you
+    trecho_he: אֻמַיָּא וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: daryavesh é o sujeito oculto do decreto escrito (ketav); a fórmula shelam (shelam) é desejada para os destinatários am (am), umah (umah) e lishan (lishan), e o verbo sega (sega) indica que ela deve ser multiplicada.
+    chain: shelam -> DIRIGE_SE_A -> umah_n
+    nota: O hebraico usa a forma aramaica shelam (שְׁלָם, H8001) com sufixo 'khon' (vossa); a KJV traduz 'Peace be multiplied unto you' como fórmula de saudação.
+    estado: proposed
+END ITEM
+
+ITEM @dn_6_25
+    verso: Dn 6.25
+    passage: Dan 6:25
+    palavra: 14
+    forma_he: שְׁלָמְכוֹן
+    translit: shelamkhon
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: rei Dario abre a carta a todos os povos
+    contexto: saudacao
+    trecho_kjv: Peace be multiplied unto you
+    trecho_he: וְלִשָּׁנַיָּא דִּי־דָיְרִין בְּכָל־אַרְעָא שְׁלָמְכוֹן
+    evidencia: daryavesh é o sujeito oculto do decreto escrito (ketav); a fórmula shelam (shelam) é desejada para os destinatários am (am), umah (umah) e lishan (lishan), e o verbo sega (sega) indica que ela deve ser multiplicada.
+    chain: shelam -> DIRIGE_SE_A -> lishan
+    nota: O hebraico usa a forma aramaica shelam (שְׁלָם, H8001) com sufixo 'khon' (vossa); a KJV traduz 'Peace be multiplied unto you' como fórmula de saudação.
+    estado: proposed
+END ITEM

@@ -1,0 +1,62 @@
+SOURCE @lv_7_21
+END SOURCE
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    palavra: 18
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: carne do sacrifício pertence ao Senhor
+    trecho_kjv: the flesh of the sacrifice of peace offerings, which pertain unto the LORD
+    evidencia: A preposição 'unto' em kjv traduz a preposição hebraica 'la' (lamed) em 'asher layhvah' (que é para yhwh), que designa a quem pertence shelem (sacrifício). O relativo 'asher' liga shelem a yhwh como proprietário.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O termo kjv 'offerings' traduz shelem (sacrifício pacífico); a expressão completa 'peace offerings' inclui a tradução de sheqets (palavra 13) como 'abominable'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: אֲשֶׁר לַיהוָה
+    passage: Lev 7:21
+    contexto: Lv 7.18-24
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    palavra: 18
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: carne do sacrifício é comida pelo que tocou imundo
+    trecho_kjv: and eat of the flesh of the sacrifice of peace offerings
+    evidencia: O verbo 'eat' em kjv traduz 'akhal' (palavra 15), cujo sujeito é 'nefesh' (palavra 1). A preposição 'mi' (mibsar) marca o objeto: a carne de shelem (sacrifício) é o que se come.
+    chain: shelem -> INCIDE_SOBRE -> akhal
+    nota: O ITEM registra a relação entre shelem e o verbo comer (akhal), que não pertence à raiz שׁלם mas é o verbo da oração que tem shelem como objeto.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְאָכַל מִבְּשַׂר־זֶבַח הַשְּׁלָמִים
+    passage: Lev 7:21
+    contexto: Lv 7.18-24
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    palavra: 18
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: carne do sacrifício é descrita como carne
+    trecho_kjv: the flesh of the sacrifice of peace offerings
+    evidencia: O substantivo 'flesh' em kjv traduz 'basar' (mibsar, palavra 16), no estado construto ligado a shelem (sacrifício) pela sequência de genitivo: 'mibsar zevach hashelamim' (carne do sacrifício das ofertas pacíficas).
+    chain: shelem -> ASSOCIA_SE_A -> basar
+    nota: O ITEM registra a relação entre shelem e basar (carne), que aparece no estado construto imediatamente anterior designando a parte comestível do sacrifício.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: מִבְּשַׂר־זֶבַח הַשְּׁלָמִים
+    passage: Lev 7:21
+    contexto: Lv 7.18-24
+    estado: proposed
+END ITEM

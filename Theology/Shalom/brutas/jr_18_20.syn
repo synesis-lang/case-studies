@@ -1,0 +1,22 @@
+SOURCE @jr_18_20
+END SOURCE
+
+ITEM @jr_18_20
+    verso: Jr 18.20
+    palavra: 1
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Jeremias pergunta se o mal será pago pelo bem
+    trecho_kjv: Shall evil be recompensed for good?
+    evidencia: raah (raah_n) é o objeto da pergunta: evil é o que seria recompensado (recompensed) em troca de good (tovah), antítese explícita no verso.
+    chain: raah_n -> OPOE_SE_A -> tov_a
+    nota: O verbo shalam (H7999) na forma hifil (VPi3ms) é traduzido 'recompensed' na KJV; a pergunta retórica pressupõe que o mal não deve ser pago pelo bem.
+    forma_he: הַיְשֻׁלַּם
+    translit: hayshulam
+    trecho_he: הַיְשֻׁלַּם תַּחַת־טוֹבָה רָעָה
+    passage: Jer 18:20
+    contexto: Jr 18.17-23
+    estado: proposed
+END ITEM

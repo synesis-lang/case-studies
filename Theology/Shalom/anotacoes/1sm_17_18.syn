@@ -1,0 +1,42 @@
+SOURCE @1sm_17_18
+END SOURCE
+
+ITEM @1sm_17_18
+    verso: 1Sm 17.18
+    passage: 1Sa 17:18
+    palavra: 12
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: fare
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Jessé manda Davi ver como estão os irmãos no acampamento
+    contexto: noticias
+    trecho_kjv: and look how thy brethren fare
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] tifqod (paqad) é o verbo no imperativo cuja finalidade é expressa pela preposição le com shalom (leshalom); [implícito] david é o sujeito do verbo paqad, incumbido de verificar a situação dos irmãos.
+    chain: david -> DESEJA -> shalom
+    nota: A preposição le (leshalom) marca finalidade ou resultado da ação de paqad; a KJV traduz leshalom como parte do verbo 'fare', perdendo a relação de propósito.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_17_18
+    verso: 1Sm 17.18
+    passage: 1Sa 17:18
+    palavra: 12
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: fare
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Jessé manda Davi ver como estão os irmãos no acampamento
+    contexto: noticias
+    trecho_kjv: And carry these ten cheeses unto the captain of their thousand, and look how thy brethren fare, and take their pledge.
+    trecho_he: אַחֶיךָ תִּפְקֹד לְשָׁלוֹם
+    evidencia: shalom é o bem-estar 'de teus irmãos' (achekha), ou seja, eles o possuem; não são destinatários a quem o shalom se dirige.
+    chain: ach -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ach
+END ITEM

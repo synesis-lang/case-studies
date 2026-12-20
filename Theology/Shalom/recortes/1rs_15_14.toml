@@ -1,0 +1,47 @@
+# Recorte 1Rs 15.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_15_14"
+versos = "1Rs 15.14"
+passage = "1Ki 15:14"
+contexto = "1Rs 15.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 15.14"
+kjv = "But the high places were not removed: nevertheless Asa's heart was perfect with the LORD all his days."
+he = "וְהַבָּמוֹת לֹא־סָרוּ רַק לְבַב־אָסָא הָיָה שָׁלֵם עִם־יְהוָה כָּל־יָמָיו׃"
+translit = "vehabamot lo saru raq levav asa hayah shalem im YHWH kal yamayv"
+contexto_referencia = "1Rs 15.11-17"
+contexto_kjv = "(11) And Asa did that which was right in the eyes of the LORD, as did David his father. (12) And he took away the sodomites out of the land, and removed all the idols that his fathers had made. (13) And also Maachah his mother, even her he removed from being queen, because she had made an idol in a grove; and Asa destroyed her idol, and burnt it by the brook Kidron. (14) But the high places were not removed: nevertheless Asa's heart was perfect with the LORD all his days. (15) And he brought in the things which his father had dedicated, and the things which himself had dedicated, into the house of the LORD, silver, and gold, and vessels. (16) And there was war between Asa and Baasha king of Israel all their days. (17) And Baasha king of Israel went up against Judah, and built Ramah, that he might not suffer any to go out or come in to Asa king of Judah."
+
+[palavras]
+lista = [
+    "1 | vehabamot | NÓ bamah | subst. | places",
+    "3 | saru | NÓ sur | verbo | they were removed | objeto: bamah",
+    "5 | levav | NÓ levav | subst. | the heart",
+    "6 | asa | NÓ asa | subst. | of Asa",
+    "7 | hayah | NÓ hayah | verbo | it was | sujeito: levav",
+    "8 | shalem | NÓ shalem | adj. | complete",
+    "10 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "11 | kal | NÓ kol | subst. | all",
+    "12 | yamayv | NÓ yom | subst. | days",
+    "12 | yamayv | pronome 'his' = asa",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asherah", "basha", "david", "maakhah", "qidron", "ramah", "yehudah", "yisrael"]
+
+[analise]
+formas = ["1 וְהַבָּמוֹת", "2 לֹא־", "3 סָרוּ", "4 רַק", "5 לְבַב־", "6 אָסָא", "7 הָיָה", "8 שָׁלֵם", "9 עִם־", "10 יְהוָה", "11 כָּל־", "12 יָמָיו"]
+morfologia = ["1 bamah Ncfpa", "3 sur Vqp3cp", "5 levav Ncmsc", "6 asa Np", "7 hayah Vqp3ms", "8 shalem Aamsa", "10 yhwh Np", "11 kol Ncmsc", "12 yom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 15.14"
+palavra = 8
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

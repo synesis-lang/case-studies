@@ -1,0 +1,54 @@
+# Recorte Is 60.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_60_17"
+versos = "Is 60.17"
+passage = "Isa 60:17"
+contexto = "Is 60.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 60.17"
+kjv = "For brass I will bring gold, and for iron I will bring silver, and for wood brass, and for stones iron: I will also make thy officers peace, and thine exactors righteousness."
+he = "תַּחַת הַנְּחֹשֶׁת אָבִיא זָהָב וְתַחַת הַבַּרְזֶל אָבִיא כֶסֶף וְתַחַת הָעֵצִים נְחֹשֶׁת וְתַחַת הָאֲבָנִים בַּרְזֶל וְשַׂמְתִּי פְקֻדָּתֵךְ שָׁלוֹם וְנֹגְשַׂיִךְ צְדָקָה׃"
+translit = "tachat hanechoshet avi zahav vetachat habarzel avi khesef vetachat haetsim nechoshet vetachat haavanim barzel vesamti fequdatekh shalom venogsayikh tsedaqah"
+contexto_referencia = "Is 60.14-20"
+contexto_kjv = "(14) The sons also of them that afflicted thee shall come bending unto thee; and all they that despised thee shall bow themselves down at the soles of thy feet; and they shall call thee, The city of the LORD, The Zion of the Holy One of Israel. (15) Whereas thou hast been forsaken and hated, so that no man went through thee, I will make thee an eternal excellency, a joy of many generations. (16) Thou shalt also suck the milk of the Gentiles, and shalt suck the breast of kings: and thou shalt know that I the LORD am thy Saviour and thy Redeemer, the mighty One of Jacob. (17) For brass I will bring gold, and for iron I will bring silver, and for wood brass, and for stones iron: I will also make thy officers peace, and thine exactors righteousness. (18) Violence shall no more be heard in thy land, wasting nor destruction within thy borders; but thou shalt call thy walls Salvation, and thy gates Praise. (19) The sun shall be no more thy light by day; neither for brightness shall the moon give light unto thee: but the LORD shall be unto thee an everlasting light, and thy God thy glory. (20) Thy sun shall no more go down; neither shall thy moon withdraw itself: for the LORD shall be thine everlasting light, and the days of thy mourning shall be ended."
+
+[palavras]
+lista = [
+    "2 | hanechoshet | NÓ nechoshet | subst. | bronze",
+    "3 | avi | NÓ bo | verbo | I will bring | sujeito: qadosh",
+    "4 | zahav | NÓ zahav | subst. | gold",
+    "6 | habarzel | NÓ barzel | subst. | iron",
+    "7 | avi | NÓ bo | verbo | I will bring | sujeito: qadosh",
+    "8 | khesef | NÓ kesef | subst. | silver",
+    "10 | haetsim | NÓ ets | subst. | wood(s)",
+    "11 | nechoshet | NÓ nechoshet | subst. | bronze",
+    "13 | haavanim | NÓ even | subst. | stone(s)",
+    "14 | barzel | NÓ barzel | subst. | iron",
+    "15 | vesamti | NÓ sym | verbo | I will make | sujeito: qadosh; objeto: shalom",
+    "16 | fequdatekh | NÓ pequdah | subst. | overseer[s]",
+    "16 | fequdatekh | pronome 'your' = tsiyon",
+    "17 | shalom | NÓ shalom | subst. | peace",
+    "18 | venogsayikh | NÓ nagas | verbo | taskmasters",
+    "18 | venogsayikh | pronome 'your' = tsiyon",
+    "19 | tsedaqah | NÓ tsedaqah | subst. | righteousness",
+]
+referentes_fora_do_verso = ["qadosh", "tsiyon"]
+nomes_no_contexto = ["yaaqov", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 תַּחַת", "2 הַנְּחֹשֶׁת", "3 אָבִיא", "4 זָהָב", "5 וְתַחַת", "6 הַבַּרְזֶל", "7 אָבִיא", "8 כֶסֶף", "9 וְתַחַת", "10 הָעֵצִים", "11 נְחֹשֶׁת", "12 וְתַחַת", "13 הָאֲבָנִים", "14 בַּרְזֶל", "15 וְשַׂמְתִּי", "16 פְקֻדָּתֵךְ", "17 שָׁלוֹם", "18 וְנֹגְשַׂיִךְ", "19 צְדָקָה"]
+morfologia = ["2 nechoshet Ncfsa", "3 bo Vhi1cs", "4 zahav Ncmsa", "6 barzel Ncmsa", "7 bo Vhi1cs", "8 kesef Ncmsa", "10 ets Ncmpa", "11 nechoshet Ncfsa", "13 even Ncfpa", "14 barzel Ncmsa", "15 sym Vqq1cs", "16 pequdah Ncfsc sufixo", "17 shalom Ncmsa", "18 nagas Vqrmpc sufixo", "19 tsedaqah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Is 60.17"
+palavra = 17
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

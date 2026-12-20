@@ -1,0 +1,22 @@
+SOURCE @is_57_2
+END SOURCE
+
+ITEM @is_57_2
+    verso: Is 57.2
+    palavra: 2
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O justo morre e entra na paz
+    trecho_kjv: He shall enter into peace
+    evidencia: [implícito] He é o sujeito do verbo yavo (he will go) que entra em shalom (peace); o sujeito não está nomeado no versículo, mas retoma o righteous de 57.1.
+    chain: halakh_v -> EXERCE -> shalom
+    nota: O sujeito 'He' (57.2) retoma 'the righteous' de 57.1, que não está nomeado no versículo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יָבוֹא שָׁלוֹם
+    passage: Isa 57:2
+    contexto: Is 56.11-57.5
+    estado: proposed
+END ITEM

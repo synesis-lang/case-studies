@@ -1,0 +1,45 @@
+# Recorte Lv 7.37 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_37"
+versos = "Lv 7.37"
+passage = "Lev 7:37"
+contexto = "Lv 7.34-8.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.37"
+kjv = "This is the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings;"
+he = "זֹאת הַתּוֹרָה לָעֹלָה לַמִּנְחָה וְלַחַטָּאת וְלָאָשָׁם וְלַמִּלּוּאִים וּלְזֶבַח הַשְּׁלָמִים׃"
+translit = "zot hatorah laolah laminchah velachatat velaasham velamiluim ulzevach hashelamim"
+contexto_referencia = "Lv 7.34-8.2"
+contexto_kjv = "(34) For the wave breast and the heave shoulder have I taken of the children of Israel from off the sacrifices of their peace offerings, and have given them unto Aaron the priest and unto his sons by a statute for ever from among the children of Israel. (35) This is the portion of the anointing of Aaron, and of the anointing of his sons, out of the offerings of the LORD made by fire, in the day when he presented them to minister unto the LORD in the priest's office; (36) Which the LORD commanded to be given them of the children of Israel, in the day that he anointed them, by a statute for ever throughout their generations. (37) This is the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings; (38) Which the LORD commanded Moses in mount Sinai, in the day that he commanded the children of Israel to offer their oblations unto the LORD, in the wilderness of Sinai. (1) And the LORD spake unto Moses, saying, (2) Take Aaron and his sons with him, and the garments, and the anointing oil, and a bullock for the sin offering, and two rams, and a basket of unleavened bread;"
+
+[palavras]
+lista = [
+    "2 | hatorah | NÓ torah | subst. | legal [procedure]",
+    "3 | laolah | NÓ olah | subst. | offering",
+    "4 | laminchah | NÓ minchah | subst. | offering",
+    "5 | velachatat | NÓ chatat | subst. | offering",
+    "6 | velaasham | NÓ asham | subst. | offering",
+    "7 | velamiluim | NÓ miluim | subst. | offering(s)",
+    "8 | ulzevach | NÓ zevach | subst. | the sacrifice",
+    "9 | hashelamim | NÓ shelem | subst. | the peace offering(s)",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aharon", "mosheh", "sinay", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 זֹאת", "2 הַתּוֹרָה", "3 לָעֹלָה", "4 לַמִּנְחָה", "5 וְלַחַטָּאת", "6 וְלָאָשָׁם", "7 וְלַמִּלּוּאִים", "8 וּלְזֶבַח", "9 הַשְּׁלָמִים"]
+morfologia = ["2 torah Ncfsa", "3 olah Ncfsa", "4 minchah Ncfsa", "5 chatat Ncfsa", "6 asham Ncmsa", "7 miluim Ncmpa", "8 zevach Ncmsc", "9 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Lv 7.37"
+palavra = 9
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offering(s)"

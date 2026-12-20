@@ -1,0 +1,164 @@
+SOURCE @1rs_8_64
+END SOURCE
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 21
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: עָשָׂה שָׁם אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: the king (melekh) é o sujeito do verbo asah (oferecer), e shelem (oferta pacífica) aparece como objeto junto com olah e minchah; chelev (gordura) é o que se oferece de shelem.
+    chain: asah -> INCIDE_SOBRE -> shelem
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: to_confirm
+    revisao: Revisão automática: asah oferece 'et haolah veet haminchah veet chelev'; shelem só entra pelo genitivo 'chelev ha-shelemim', não como objeto direto.
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 21
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: the king (melekh) é o sujeito do verbo asah (oferecer), e shelem (oferta pacífica) aparece como objeto junto com olah e minchah; chelev (gordura) é o que se oferece de shelem.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 21
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: the king (melekh) é o sujeito do verbo asah (oferecer), e shelem (oferta pacífica) aparece como objeto junto com olah e minchah; chelev (gordura) é o que se oferece de shelem.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 21
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: for there he offered burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: חֶלְבֵי הַשְּׁלָמִים
+    evidencia: the king (melekh) é o sujeito do verbo asah (oferecer), e shelem (oferta pacífica) aparece como objeto junto com olah e minchah; chelev (gordura) é o que se oferece de shelem.
+    chain: shelem -> ASSOCIA_SE_A -> chelev
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 36
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: מֵהָכִיל אֶת־הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: mizbeach (altar) é o sujeito do verbo kul (contar, conter), e shelem (oferta pacífica) é o objeto junto com olah e minchah; o altar não era grande o bastante para conter as ofertas.
+    chain: kul -> INCIDE_SOBRE -> shelem
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: to_confirm
+    revisao: Revisão automática: mehakhil (kul) tem 'et haolah veet haminchah veet chelev' como objeto; shelem liga-se apenas por genitivo.
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 36
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: הָעֹלָה וְאֶת־הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: mizbeach (altar) é o sujeito do verbo kul (contar, conter), e shelem (oferta pacífica) é o objeto junto com olah e minchah; o altar não era grande o bastante para conter as ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 36
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: הַמִּנְחָה וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    evidencia: mizbeach (altar) é o sujeito do verbo kul (contar, conter), e shelem (oferta pacífica) é o objeto junto com olah e minchah; o altar não era grande o bastante para conter as ofertas.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: Ocorre duas vezes no versículo (palavras 21 e 36), com a mesma gramática.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_8_64
+    verso: 1Rs 8.64
+    passage: 1Ki 8:64
+    palavra: 36
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: altar de bronze não comporta as ofertas da dedicação
+    contexto: oferta
+    trecho_kjv: because the brasen altar that was before the LORD was too little to receive the burnt offerings, and meat offerings, and the fat of the peace offerings
+    trecho_he: חֶלְבֵי הַשְּׁלָמִים
+    evidencia: 'et haolah veet haminchah veet chelev ha-shelemim' — a mesma série também une shelem a chelev.
+    chain: shelem -> ASSOCIA_SE_A -> chelev
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

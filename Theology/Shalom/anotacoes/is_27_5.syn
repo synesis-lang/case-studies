@@ -1,0 +1,82 @@
+SOURCE @is_27_5
+END SOURCE
+
+ITEM @is_27_5
+    verso: Is 27.5
+    passage: Isa 27:5
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Deus convida o inimigo a fazer as pazes com ele
+    contexto: acordo; alianca
+    trecho_kjv: Or let him take hold of my strength, that he may make peace with me
+    trecho_he: יַעֲשֶׂה שָׁלוֹם
+    evidencia: him é o sujeito de yaaqov (yachazeq) e de yaaseh (asah); shalom é o objeto de yaaseh (asah), que faz shalom; a frase é imperativa-coortativa ('let him... that he may').
+    chain: asah -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz maoz como 'strength'; o hebraico diz 'minha proteção' (bemauzi).
+    estado: proposed
+END ITEM
+
+ITEM @is_27_5
+    verso: Is 27.5
+    passage: Isa 27:5
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Deus convida o inimigo a fazer as pazes com ele
+    contexto: acordo; alianca
+    trecho_kjv: that he may make peace with me
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] me é o sufixo pronominal que se refere a yhwh, beneficiário de shalom; shalom é feito com yhwh.
+    chain: shalom -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz maoz como 'strength'; o hebraico diz 'minha proteção' (bemauzi).
+    estado: proposed
+END ITEM
+
+ITEM @is_27_5
+    verso: Is 27.5
+    passage: Isa 27:5
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus convida o inimigo a fazer as pazes com ele
+    contexto: acordo; alianca
+    trecho_kjv: and he shall make peace with me
+    trecho_he: שָׁלוֹם יַעֲשֶׂה
+    evidencia: him é o sujeito de yaaseh (asah); shalom é o objeto de yaaseh (asah); a segunda ocorrência é em oração afirmativa ('he shall make peace').
+    chain: asah -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz maoz como 'strength'; o hebraico diz 'minha proteção' (bemauzi).
+    estado: proposed
+END ITEM
+
+ITEM @is_27_5
+    verso: Is 27.5
+    passage: Isa 27:5
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus convida o inimigo a fazer as pazes com ele
+    contexto: acordo; alianca
+    trecho_kjv: he shall make peace with me
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] me é o sufixo pronominal que se refere a yhwh, beneficiário de shalom; shalom é feito com yhwh.
+    chain: shalom -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz maoz como 'strength'; o hebraico diz 'minha proteção' (bemauzi).
+    estado: proposed
+END ITEM

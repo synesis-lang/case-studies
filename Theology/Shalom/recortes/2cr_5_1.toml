@@ -1,0 +1,57 @@
+# Recorte 2Cr 5.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_5_1"
+versos = "2Cr 5.1"
+passage = "2Ch 5:1"
+contexto = "2Cr 4.20-5.4"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 5.1"
+kjv = "Thus all the work that Solomon made for the house of the LORD was finished: and Solomon brought in all the things that David his father had dedicated; and the silver, and the gold, and all the instruments, put he among the treasures of the house of God."
+he = "וַתִּשְׁלַם כָּל־הַמְּלָאכָה אֲשֶׁר־עָשָׂה שְׁלֹמֹה לְבֵית יְהוָה וַיָּבֵא שְׁלֹמֹה אֶת־קָדְשֵׁי דָּוִיד אָבִיו וְאֶת־הַכֶּסֶף וְאֶת־הַזָּהָב וְאֶת־כָּל־הַכֵּלִים נָתַן בְּאֹצְרוֹת בֵּית הָאֱלֹהִים׃"
+translit = "vatishlam kal hamelakhah asher asah shelomoh levet YHWH vayave shelomoh et qadshe david aviv veet hakesef veet hazahav veet kal hakelim natan beotsrot bet haelohim"
+contexto_referencia = "2Cr 4.20-5.4"
+contexto_kjv = "(20) Moreover the candlesticks with their lamps, that they should burn after the manner before the oracle, of pure gold; (21) And the flowers, and the lamps, and the tongs, made he of gold, and that perfect gold; (22) And the snuffers, and the basons, and the spoons, and the censers, of pure gold: and the entry of the house, the inner doors thereof for the most holy place, and the doors of the house of the temple, were of gold. (1) Thus all the work that Solomon made for the house of the LORD was finished: and Solomon brought in all the things that David his father had dedicated; and the silver, and the gold, and all the instruments, put he among the treasures of the house of God. (2) Then Solomon assembled the elders of Israel, and all the heads of the tribes, the chief of the fathers of the children of Israel, unto Jerusalem, to bring up the ark of the covenant of the LORD out of the city of David, which is Zion. (3) Wherefore all the men of Israel assembled themselves unto the king in the feast which was in the seventh month. (4) And all the elders of Israel came; and the Levites took up the ark."
+
+[palavras]
+lista = [
+    "1 | vatishlam | NÓ shalam | verbo | it was complete | sujeito: melekhet",
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | hamelakhah | NÓ melekhet | subst. | work",
+    "5 | asah | NÓ asah | verbo | he did | sujeito: shelomoh; objeto: melekhet",
+    "6 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "7 | levet | NÓ bayit | subst. | the house",
+    "8 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "9 | vayave | NÓ bo | verbo | he brought | sujeito: david",
+    "10 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "12 | qadshe | NÓ qodesh | subst. | the holy things",
+    "13 | david | NÓ david | subst. | of David",
+    "14 | aviv | NÓ av | subst. | father",
+    "16 | hakesef | NÓ kesef | subst. | silver",
+    "18 | hazahav | NÓ zahav | subst. | gold",
+    "20 | kal | NÓ kol | subst. | all",
+    "21 | hakelim | NÓ keli | subst. | articles",
+    "22 | natan | NÓ natan_v | verbo | he put",
+    "23 | beotsrot | NÓ otsar | subst. | the treasuries",
+    "24 | bet | NÓ bayit | subst. | of the house",
+    "25 | haelohim | NÓ elohim | subst. | God",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["tsiyon", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וַתִּשְׁלַם", "2 כָּל־", "3 הַמְּלָאכָה", "4 אֲשֶׁר־", "5 עָשָׂה", "6 שְׁלֹמֹה", "7 לְבֵית", "8 יְהוָה", "9 וַיָּבֵא", "10 שְׁלֹמֹה", "11 אֶת־", "12 קָדְשֵׁי", "13 דָּוִיד", "14 אָבִיו", "15 וְאֶת־", "16 הַכֶּסֶף", "17 וְאֶת־", "18 הַזָּהָב", "19 וְאֶת־", "20 כָּל־", "21 הַכֵּלִים", "22 נָתַן", "23 בְּאֹצְרוֹת", "24 בֵּית", "25 הָאֱלֹהִים"]
+morfologia = ["1 shalam Vqw3fs", "2 kol Ncmsc", "3 melekhet Ncfsa", "5 asah Vqp3ms", "6 shelomoh Np", "7 bayit Ncmsc", "8 yhwh Np", "9 bo Vhw3ms", "10 shelomoh Np", "12 qodesh Ncmpc", "13 david Np", "14 av Ncmsc sufixo", "16 kesef Ncmsa", "18 zahav Ncmsa", "20 kol Ncmsc", "21 keli Ncmpa", "22 natan_v Vqp3ms", "23 otsar Ncmpc", "24 bayit Ncmsc", "25 elohim Ncmpa"]
+
+[[ocorrencias]]
+verso = "2Cr 5.1"
+palavra = 1
+forma_he = "וַתִּשְׁלַם"
+translit = "vatishlam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqw3fs"
+termo_kjv = "finished"
+glosa = "it was complete"

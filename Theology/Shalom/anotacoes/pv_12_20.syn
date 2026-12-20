@@ -1,0 +1,42 @@
+SOURCE @pv_12_20
+END SOURCE
+
+ITEM @pv_12_20
+    verso: Pv 12.20
+    passage: Pro 12:20
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: quem aconselha para o bem tem alegria
+    contexto: convivio
+    trecho_kjv: Deceit is in the heart of them that imagine evil: but to the counsellors of peace is joy.
+    trecho_he: וּלְיֹעֲצֵי שָׁלוֹם
+    evidencia: QUALIFICA exige que A qualifique B; aqui 'ulyoatse shalom' é 'conselheiros de paz', em paralelo com 'chorshe ra' (mau objeto marcado), sendo shalom o conteúdo do conselho de yaats, não um qualificador por yaats — direção trocada.
+    chain: yaats -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, yaats QUALIFICA shalom
+END ITEM
+
+ITEM @pv_12_20
+    verso: Pv 12.20
+    passage: Pro 12:20
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: quem aconselha para o bem tem alegria
+    contexto: convivio
+    trecho_kjv: Deceit is in the heart of them that imagine evil: but to the counsellors of peace is joy.
+    trecho_he: רָע וּלְיֹעֲצֵי שָׁלוֹם
+    evidencia: 'chorshe ra' contrasta com 'ulyoatse shalom' no paralelismo do verso
+    chain: ra -> OPOE_SE_A -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

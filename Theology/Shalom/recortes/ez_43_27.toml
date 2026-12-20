@@ -1,0 +1,54 @@
+# Recorte Ez 43.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_43_27"
+versos = "Ez 43.27"
+passage = "Ezk 43:27"
+contexto = "Ez 43.24-44.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 43.27"
+kjv = "And when these days are expired, it shall be, that upon the eighth day, and so forward, the priests shall make your burnt offerings upon the altar, and your peace offerings; and I will accept you, saith the Lord GOD."
+he = "וִיכַלּוּ אֶת־הַיָּמִים וְהָיָה בַיּוֹם הַשְּׁמִינִי וָהָלְאָה יַעֲשׂוּ הַכֹּהֲנִים עַל־הַמִּזְבֵּחַ אֶת־עוֹלוֹתֵיכֶם וְאֶת־שַׁלְמֵיכֶם וְרָצִאתִי אֶתְכֶם נְאֻם אֲדֹנָי יְהֹוִה׃"
+translit = "vikhalu et hayamim vehayah vayom hashemini vahalah yaasu hakohanim al hamizbeach et olotekhem veet shalmekhem veratsiti etkhem neum adonay yehovih"
+contexto_referencia = "Ez 43.24-44.3"
+contexto_kjv = "(24) And thou shalt offer them before the LORD, and the priests shall cast salt upon them, and they shall offer them up for a burnt offering unto the LORD. (25) Seven days shalt thou prepare every day a goat for a sin offering: they shall also prepare a young bullock, and a ram out of the flock, without blemish. (26) Seven days shall they purge the altar and purify it; and they shall consecrate themselves. (27) And when these days are expired, it shall be, that upon the eighth day, and so forward, the priests shall make your burnt offerings upon the altar, and your peace offerings; and I will accept you, saith the Lord GOD. (1) Then he brought me back the way of the gate of the outward sanctuary which looketh toward the east; and it was shut. (2) Then said the LORD unto me; This gate shall be shut, it shall not be opened, and no man shall enter in by it; because the LORD, the God of Israel, hath entered in by it, therefore it shall be shut. (3) It is for the prince; the prince, he shall sit in it to eat bread before the LORD; he shall enter by the way of the porch of that gate, and shall go out by the way of the same."
+
+[palavras]
+lista = [
+    "1 | vikhalu | NÓ kalah_v | verbo | they will complete | sujeito: kohen; objeto: yom",
+    "3 | hayamim | NÓ yom | subst. | days",
+    "4 | vehayah | NÓ hayah | verbo | it will be",
+    "5 | vayom | NÓ yom | subst. | day",
+    "8 | yaasu | NÓ asah | verbo | they will offer",
+    "9 | hakohanim | NÓ kohen | subst. | priests",
+    "11 | hamizbeach | NÓ mizbeach | subst. | altar",
+    "13 | olotekhem | NÓ olah | subst. | offerings",
+    "13 | olotekhem | pronome 'your burnt' = ben_n, bayit",
+    "15 | shalmekhem | NÓ shelem | subst. | offerings",
+    "15 | shalmekhem | pronome 'your peace' = ben_n, bayit",
+    "16 | veratsiti | NÓ ratsah | verbo | I will accept | sujeito: adonay",
+    "17 | etkhem | pronome 'you' = ben_n, bayit",
+    "18 | neum | NÓ neum | subst. | the utterance",
+    "19 | adonay | NÓ adonay | subst. | Lord",
+    "19 | adonay | pronome 'of [the]' = ben_n",
+    "20 | yehovih | NÓ yehovih | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["bayit", "ben_n"]
+nomes_no_contexto = ["yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וִיכַלּוּ", "2 אֶת־", "3 הַיָּמִים", "4 וְהָיָה", "5 בַיּוֹם", "6 הַשְּׁמִינִי", "7 וָהָלְאָה", "8 יַעֲשׂוּ", "9 הַכֹּהֲנִים", "10 עַל־", "11 הַמִּזְבֵּחַ", "12 אֶת־", "13 עוֹלוֹתֵיכֶם", "14 וְאֶת־", "15 שַׁלְמֵיכֶם", "16 וְרָצִאתִי", "17 אֶתְכֶם", "18 נְאֻם", "19 אֲדֹנָי", "20 יְהֹוִה"]
+morfologia = ["1 kalah_v Vpi3mp", "3 yom Ncmpa", "4 hayah Vqq3ms", "5 yom Ncmsa", "8 asah Vqi3mp", "9 kohen Ncmpa", "11 mizbeach Ncmsa", "13 olah Ncfpc sufixo", "15 shelem Ncmpc sufixo", "16 ratsah Vqq1cs", "18 neum Ncmsc", "19 adonay Ncmpc sufixo", "20 yehovih Np"]
+
+[[ocorrencias]]
+verso = "Ez 43.27"
+palavra = 15
+forma_he = "שַׁלְמֵיכֶם"
+translit = "shalmekhem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "offerings"

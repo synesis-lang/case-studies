@@ -1,0 +1,50 @@
+# Recorte Lv 26.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_26_6"
+versos = "Lv 26.6"
+passage = "Lev 26:6"
+contexto = "Lv 26.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 26.6"
+kjv = "And I will give peace in the land, and ye shall lie down, and none shall make you afraid: and I will rid evil beasts out of the land, neither shall the sword go through your land."
+he = "וְנָתַתִּי שָׁלוֹם בָּאָרֶץ וּשְׁכַבְתֶּם וְאֵין מַחֲרִיד וְהִשְׁבַּתִּי חַיָּה רָעָה מִן־הָאָרֶץ וְחֶרֶב לֹא־תַעֲבֹר בְּאַרְצְכֶם׃"
+translit = "venatati shalom baarets ushkhavtem veen macharid vehishbati chayah raah min haarets vecherev lo taavor beartsekhem"
+contexto_referencia = "Lv 26.3-9"
+contexto_kjv = "(3) If ye walk in my statutes, and keep my commandments, and do them; (4) Then I will give you rain in due season, and the land shall yield her increase, and the trees of the field shall yield their fruit. (5) And your threshing shall reach unto the vintage, and the vintage shall reach unto the sowing time: and ye shall eat your bread to the full, and dwell in your land safely. (6) And I will give peace in the land, and ye shall lie down, and none shall make you afraid: and I will rid evil beasts out of the land, neither shall the sword go through your land. (7) And ye shall chase your enemies, and they shall fall before you by the sword. (8) And five of you shall chase an hundred, and an hundred of you shall put ten thousand to flight: and your enemies shall fall before you by the sword. (9) For I will have respect unto you, and make you fruitful, and multiply you, and establish my covenant with you."
+
+[palavras]
+lista = [
+    "1 | venatati | NÓ natan_v | verbo | I will give | sujeito: elohim; objeto: shalom",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | baarets | NÓ erets | subst. | land",
+    "4 | ushkhavtem | NÓ shakhav | verbo | you will lie down | sujeito: ben_n",
+    "6 | macharid | NÓ charad | verbo | [one who] terrifies | objeto: ben_n",
+    "7 | vehishbati | NÓ shavat | verbo | I will cause to cease | sujeito: elohim",
+    "8 | chayah | NÓ chayim | subst. | animal[s]",
+    "9 | raah | NÓ ra | adj. | wild",
+    "11 | haarets | NÓ erets | subst. | land",
+    "12 | vecherev | NÓ cherev | subst. | a sword",
+    "14 | taavor | NÓ avar_v | verbo | it will pass | sujeito: cherev",
+    "15 | beartsekhem | NÓ erets | subst. | land",
+    "15 | beartsekhem | pronome 'your' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n", "elohim"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְנָתַתִּי", "2 שָׁלוֹם", "3 בָּאָרֶץ", "4 וּשְׁכַבְתֶּם", "5 וְאֵין", "6 מַחֲרִיד", "7 וְהִשְׁבַּתִּי", "8 חַיָּה", "9 רָעָה", "10 מִן־", "11 הָאָרֶץ", "12 וְחֶרֶב", "13 לֹא־", "14 תַעֲבֹר", "15 בְּאַרְצְכֶם"]
+morfologia = ["1 natan_v Vqq1cs", "2 shalom Ncmsa", "3 erets Ncbsa", "4 shakhav Vqq2mp", "6 charad Vhrmsa", "7 shavat Vhq1cs", "8 chayim Ncfsa", "9 ra Aafsa", "11 erets Ncbsa", "12 cherev Ncfsa", "14 avar_v Vqi3fs", "15 erets Ncbsc sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 26.6"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

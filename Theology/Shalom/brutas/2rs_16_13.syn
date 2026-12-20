@@ -1,0 +1,23 @@
+SOURCE @2rs_16_13
+END SOURCE
+
+ITEM @2rs_16_13
+    verso: 2Rs 16.13
+    palavra: 12
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei oferece sacrifícios no altar que mandou construir
+    trecho_kjv: he sprinkled the blood of his peace offerings, upon the altar
+    evidencia: the blood (dam) é o objeto sobre o qual o rei (melekh) asperge (zaraq); o sangue pertence aos shelem (sacrifícios), e o aspergir ocorre sobre o altar (mizbeach). O alcance é delimitado pelo contexto dos vv. 10-16, que descrecem as ofertas que o rei queima e derrama no altar.
+    chain: melekh -> EXERCE -> zaraq -> INCIDE_SOBRE -> shelem -> PROCEDE_DE -> dam
+    chain: zaraq -> MEIO_DE -> mizbeach
+    nota: O hebraico traz hashelamim (artigo + plural), traduzido na KJV como 'the peace offerings'. O verbo vayizroq (zaraq, 'ele aspergiu') tem dam (sangue) como objeto direto, seguido pelo genitivo hashelamim.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וַיִּזְרֹק אֶת־דַּם־הַשְּׁלָמִים אֲשֶׁר־לוֹ עַל־הַמִּזְבֵּחַ
+    passage: 2Ki 16:13
+    contexto: 2Rs 16.10-16
+    estado: proposed
+END ITEM

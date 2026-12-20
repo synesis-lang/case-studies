@@ -1,0 +1,22 @@
+SOURCE @pv_22_27
+END SOURCE
+
+ITEM @pv_22_27
+    verso: Pv 22.27
+    passage: Pro 22:27
+    palavra: 4
+    forma_he: לְשַׁלֵּם
+    translit: leshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: fiador que não tem com que pagar perde a cama
+    contexto: restituicao
+    trecho_kjv: If thou hast nothing to pay, why should he take away thy bed from under thee?
+    trecho_he: לְשַׁלֵּם
+    evidencia: [implícito] «en lekha leshalem» e «yiqach mishkavkha» são duas orações retóricas distintas; o não-pagar não é bloqueado nem perdido por «tomar a cama».
+    chain: ben_n -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shalam IMPEDIDO_POR laqach
+END ITEM

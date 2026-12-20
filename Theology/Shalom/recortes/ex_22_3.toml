@@ -1,0 +1,59 @@
+# Recorte Ex 22.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_3"
+versos = "Ex 22.3"
+passage = "Exo 22:3"
+contexto = "Ex 21.36-22.6"
+verso_hebraico = "22.2"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.3"
+kjv = "If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft."
+he = "אִם־זָרְחָה הַשֶּׁמֶשׁ עָלָיו דָּמִים לוֹ שַׁלֵּם יְשַׁלֵּם אִם־אֵין לוֹ וְנִמְכַּר בִּגְנֵבָתוֹ׃"
+translit = "im zarchah hashemesh alayv damim lo shalem yeshalem im en lo venimkar bignevato"
+contexto_referencia = "Ex 21.36-22.6"
+contexto_kjv = "(36) Or if it be known that the ox hath used to push in time past, and his owner hath not kept him in; he shall surely pay ox for ox; and the dead shall be his own. (1) If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep. (2) If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. (3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft. (4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double. (5) If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution. (6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution."
+
+[palavras]
+lista = [
+    "2 | zarchah | NÓ zarach | verbo | it has risen | sujeito: shemesh",
+    "3 | hashemesh | NÓ shemesh | subst. | sun",
+    "4 | alayv | pronome 'him' = ganav",
+    "5 | damim | NÓ dam | subst. | blood(s)",
+    "6 | lo | pronome 'be] for him' = ganav",
+    "7 | shalem | NÓ shalam | verbo | certainly (make restitution)",
+    "8 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: ganav",
+    "11 | lo | pronome 'him' = ganav",
+    "12 | venimkar | NÓ makhar | verbo | he will be sold | sujeito: ganav; objeto: ganav",
+    "13 | bignevato | NÓ genevah | subst. | his thing",
+    "13 | bignevato | pronome 'stolen' = ganav",
+]
+referentes_fora_do_verso = ["ganav"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אִם־", "2 זָרְחָה", "3 הַשֶּׁמֶשׁ", "4 עָלָיו", "5 דָּמִים", "6 לוֹ", "7 שַׁלֵּם", "8 יְשַׁלֵּם", "9 אִם־", "10 אֵין", "11 לוֹ", "12 וְנִמְכַּר", "13 בִּגְנֵבָתוֹ"]
+morfologia = ["2 zarach Vqp3fs", "3 shemesh Ncbsa", "5 dam Ncmpa", "7 shalam Vpa", "8 shalam Vpi3ms", "12 makhar VNq3ms", "13 genevah Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Ex 22.3"
+palavra = 7
+forma_he = "שַׁלֵּם"
+translit = "shalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpa"
+termo_kjv = "full"
+glosa = "certainly (make restitution)"
+
+[[ocorrencias]]
+verso = "Ex 22.3"
+palavra = 8
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restitution"
+glosa = "he will make restitution"

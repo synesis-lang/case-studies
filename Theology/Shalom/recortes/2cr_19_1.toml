@@ -1,0 +1,45 @@
+# Recorte 2Cr 19.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_19_1"
+versos = "2Cr 19.1"
+passage = "2Ch 19:1"
+contexto = "2Cr 18.32-19.4"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 19.1"
+kjv = "And Jehoshaphat the king of Judah returned to his house in peace to Jerusalem."
+he = "וַיָּשָׁב יְהוֹשָׁפָט מֶלֶךְ־יְהוּדָה אֶל־בֵּיתוֹ בְּשָׁלוֹם לִירוּשָׁלִָם׃"
+translit = "vayashav yehoshafat melekh yehudah el beto beshalom lirushalaim"
+contexto_referencia = "2Cr 18.32-19.4"
+contexto_kjv = "(32) For it came to pass, that, when the captains of the chariots perceived that it was not the king of Israel, they turned back again from pursuing him. (33) And a certain man drew a bow at a venture, and smote the king of Israel between the joints of the harness: therefore he said to his chariot man, Turn thine hand, that thou mayest carry me out of the host; for I am wounded. (34) And the battle increased that day: howbeit the king of Israel stayed himself up in his chariot against the Syrians until the even: and about the time of the sun going down he died. (1) And Jehoshaphat the king of Judah returned to his house in peace to Jerusalem. (2) And Jehu the son of Hanani the seer went out to meet him, and said to king Jehoshaphat, Shouldest thou help the ungodly, and love them that hate the LORD? therefore is wrath upon thee from before the LORD. (3) Nevertheless there are good things found in thee, in that thou hast taken away the groves out of the land, and hast prepared thine heart to seek God. (4) And Jehoshaphat dwelt at Jerusalem: and he went out again through the people from Beer-sheba to mount Ephraim, and brought them back unto the LORD God of their fathers."
+
+[palavras]
+lista = [
+    "1 | vayashav | NÓ shuv | verbo | he returned | sujeito: yehoshafat",
+    "2 | yehoshafat | NÓ yehoshafat | subst. | Jehoshaphat",
+    "3 | melekh | NÓ melekh | subst. | the king",
+    "4 | yehudah | NÓ yehudah | subst. | of Judah",
+    "6 | beto | NÓ bayit | subst. | house",
+    "6 | beto | pronome 'his' = yehoshafat",
+    "7 | beshalom | NÓ shalom | subst. | safety",
+    "8 | lirushalaim | NÓ yerushalaim | subst. | Jerusalem",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aram", "asherah", "beer_n", "chanani", "efrayim", "yehu", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיָּשָׁב", "2 יְהוֹשָׁפָט", "3 מֶלֶךְ־", "4 יְהוּדָה", "5 אֶל־", "6 בֵּיתוֹ", "7 בְּשָׁלוֹם", "8 לִירוּשָׁלִָם"]
+morfologia = ["1 shuv Vqw3ms", "2 yehoshafat Np", "3 melekh Ncmsc", "4 yehudah Np", "6 bayit Ncmsc sufixo", "7 shalom Ncmsa", "8 yerushalaim Np"]
+
+[[ocorrencias]]
+verso = "2Cr 19.1"
+palavra = 7
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "safety"

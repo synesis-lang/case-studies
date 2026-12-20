@@ -1,0 +1,55 @@
+# Recorte Ez 37.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_37_26"
+versos = "Ez 37.26"
+passage = "Ezk 37:26"
+contexto = "Ez 37.23-38.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 37.26"
+kjv = "Moreover I will make a covenant of peace with them; it shall be an everlasting covenant with them: and I will place them, and multiply them, and will set my sanctuary in the midst of them for evermore."
+he = "וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם בְּרִית עוֹלָם יִהְיֶה אוֹתָם וּנְתַתִּים וְהִרְבֵּיתִי אוֹתָם וְנָתַתִּי אֶת־מִקְדָּשִׁי בְּתוֹכָם לְעוֹלָם׃"
+translit = "vekharati lahem berit shalom berit olam yihyeh otam untatim vehirbeti otam venatati et miqdashi betokham leolam"
+contexto_referencia = "Ez 37.23-38.1"
+contexto_kjv = "(23) Neither shall they defile themselves any more with their idols, nor with their detestable things, nor with any of their transgressions: but I will save them out of all their dwellingplaces, wherein they have sinned, and will cleanse them: so shall they be my people, and I will be their God. (24) And David my servant shall be king over them; and they all shall have one shepherd: they shall also walk in my judgments, and observe my statutes, and do them. (25) And they shall dwell in the land that I have given unto Jacob my servant, wherein your fathers have dwelt; and they shall dwell therein, even they, and their children, and their children's children for ever: and my servant David shall be their prince for ever. (26) Moreover I will make a covenant of peace with them; it shall be an everlasting covenant with them: and I will place them, and multiply them, and will set my sanctuary in the midst of them for evermore. (27) My tabernacle also shall be with them: yea, I will be their God, and they shall be my people. (28) And the heathen shall know that I the LORD do sanctify Israel, when my sanctuary shall be in the midst of them for evermore. (1) And the word of the LORD came unto me, saying,"
+
+[palavras]
+lista = [
+    "1 | vekharati | NÓ karat | verbo | I will make | sujeito: adonay; objeto: berit",
+    "2 | lahem | pronome 'them' = ben_n",
+    "3 | berit | NÓ berit | subst. | a covenant",
+    "4 | shalom | NÓ shalom | subst. | of peace",
+    "5 | berit | NÓ berit | subst. | a covenant",
+    "6 | olam | NÓ olam | subst. | of perpetuity",
+    "7 | yihyeh | NÓ hayah | verbo | it will be | sujeito: berit",
+    "8 | otam | pronome 'them' = ben_n",
+    "9 | untatim | NÓ natan_v | verbo | I | sujeito: adonay",
+    "9 | untatim | pronome 'will give them' = ben_n",
+    "10 | vehirbeti | NÓ ravah | verbo | I will increase | sujeito: adonay",
+    "11 | otam | pronome 'them' = ben_n",
+    "12 | venatati | NÓ natan_v | verbo | I will put | sujeito: adonay; objeto: miqdash",
+    "14 | miqdashi | NÓ miqdash | subst. | sanctuary",
+    "14 | miqdashi | pronome 'my' = adonay",
+    "15 | betokham | NÓ tavekh | subst. | midst",
+    "15 | betokham | pronome 'them' = ben_n",
+    "16 | leolam | NÓ olam | subst. | of perpetuity",
+]
+referentes_fora_do_verso = ["adonay", "ben_n"]
+nomes_no_contexto = ["david", "yaaqov", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וְכָרַתִּי", "2 לָהֶם", "3 בְּרִית", "4 שָׁלוֹם", "5 בְּרִית", "6 עוֹלָם", "7 יִהְיֶה", "8 אוֹתָם", "9 וּנְתַתִּים", "10 וְהִרְבֵּיתִי", "11 אוֹתָם", "12 וְנָתַתִּי", "13 אֶת־", "14 מִקְדָּשִׁי", "15 בְּתוֹכָם", "16 לְעוֹלָם"]
+morfologia = ["1 karat Vqq1cs", "3 berit Ncfsc", "4 shalom Ncmsa", "5 berit Ncfsc", "6 olam Ncmsa", "7 hayah Vqi3ms", "9 natan_v Vqq1cs sufixo", "10 ravah Vhq1cs", "12 natan_v Vqq1cs", "14 miqdash Ncmsc sufixo", "15 tavekh Ncmsc sufixo", "16 olam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ez 37.26"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

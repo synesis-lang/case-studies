@@ -1,0 +1,62 @@
+SOURCE @ag_2_9
+END SOURCE
+
+ITEM @ag_2_9
+    verso: Ag 2.9
+    palavra: 15
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH promete dar shalom ao templo reconstruído
+    trecho_kjv: in this place will I give peace, saith the LORD of hosts
+    evidencia: the LORD (yhwh) é o sujeito do verbo que dá (natan_v) shalom (shalom); a promessa é afirmada pelo verbo no futuro.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: O verbo natan_v (dar) é um verbo de dar; a relação é registrada como CONCEDE de yhwh para shalom, não como INCIDE_SOBRE.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם
+    passage: Hag 2:9
+    contexto: Ag 2.6-12
+    estado: proposed
+END ITEM
+
+ITEM @ag_2_9
+    verso: Ag 2.9
+    palavra: 15
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: YHWH promete dar shalom ao templo reconstruído
+    trecho_kjv: in this place will I give peace
+    evidencia: [implícito] this place (hazeh, pronome = bayit) é a expressão de lugar que delimita onde shalom (shalom) será dado; o lugar é o templo (bayit).
+    chain: shalom -> RESIDE_EM -> bayit
+    nota: O lugar (maqom hazeh) é retomado pelo pronome hazeh que se refere a bayit; shalom é dado nesse lugar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּבַמָּקוֹם הַזֶּה אֶתֵּן שָׁלוֹם
+    passage: Hag 2:9
+    contexto: Ag 2.6-12
+    estado: proposed
+END ITEM
+
+ITEM @ag_2_9
+    verso: Ag 2.9
+    palavra: 15
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: YHWH promete dar shalom ao templo reconstruído
+    trecho_kjv: will I give peace, saith the LORD of hosts
+    evidencia: [implícito] saith (amar) é o verbo que declara a promessa; yhwh é o sujeito que anuncia shalom (shalom) como parte da declaração.
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: O verbo amar (dizer) é um verbo de dizer; a relação é registrada como ANUNCIA de yhwh para shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אָמַר יְהוָה צְבָאוֹת ... אֶתֵּן שָׁלוֹם נְאֻם יְהוָה צְבָאוֹת
+    passage: Hag 2:9
+    contexto: Ag 2.6-12
+    estado: proposed
+END ITEM

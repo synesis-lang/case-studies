@@ -1,0 +1,42 @@
+SOURCE @jz_11_13
+END SOURCE
+
+ITEM @jz_11_13
+    verso: Jz 11.13
+    palavra: 23
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Amom exige devolução das terras sem violência
+    trecho_kjv: now therefore restore those lands again peaceably
+    evidencia: [implícito] o sujeito da 2ª pessoa feminina do imperativo hashivah (shuv) é yiftach, a quem o rei se dirige; beshalom (shalom) é a maneira como a terra deve ser devolvida, modificando o verbo restaurar.
+    chain: yiftach -> DESEJA -> shalom
+    nota: O imperativo hashivah é 2ª pessoa feminina singular; a KJV traduz 'restore those lands again peaceably'.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: הָשִׁיבָה אֶתְהֶן בְּשָׁלוֹם
+    passage: Jdg 11:13
+    contexto: Jz 11.10-16
+    estado: proposed
+END ITEM
+
+ITEM @jz_11_13
+    verso: Jz 11.13
+    palavra: 23
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Amom exige devolução das terras sem violência
+    trecho_kjv: now therefore restore those lands again peaceably
+    evidencia: ethen é o objeto de hashivah (shuv) e o pronome 'them' (= erets) retoma artsi (erets), a terra disputada; shalom qualifica a maneira de restaurar essa terra.
+    chain: erets -> INCIDE_SOBRE -> shalom
+    nota: A terra é o objeto do verbo restaurar; beshalom indica a maneira exigida para essa devolução.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: הָשִׁיבָה אֶתְהֶן בְּשָׁלוֹם
+    passage: Jdg 11:13
+    contexto: Jz 11.10-16
+    estado: proposed
+END ITEM

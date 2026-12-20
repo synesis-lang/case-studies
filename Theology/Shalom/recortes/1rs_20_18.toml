@@ -1,0 +1,46 @@
+# Recorte 1Rs 20.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_20_18"
+versos = "1Rs 20.18"
+passage = "1Ki 20:18"
+contexto = "1Rs 20.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 20.18"
+kjv = "And he said, Whether they be come out for peace, take them alive; or whether they be come out for war, take them alive."
+he = "וַיֹּאמֶר אִם־לְשָׁלוֹם יָצָאוּ תִּפְשׂוּם חַיִּים וְאִם לְמִלְחָמָה יָצָאוּ חַיִּים תִּפְשׂוּם׃"
+translit = "vayomer im leshalom yatsau tifsum chayim veim lemilchamah yatsau chayim tifsum"
+contexto_referencia = "1Rs 20.15-21"
+contexto_kjv = "(15) Then he numbered the young men of the princes of the provinces, and they were two hundred and thirty two: and after them he numbered all the people, even all the children of Israel, being seven thousand. (16) And they went out at noon. But Ben-hadad was drinking himself drunk in the pavilions, he and the kings, the thirty and two kings that helped him. (17) And the young men of the princes of the provinces went out first; and Ben-hadad sent out, and they told him, saying, There are men come out of Samaria. (18) And he said, Whether they be come out for peace, take them alive; or whether they be come out for war, take them alive. (19) So these young men of the princes of the provinces came out of the city, and the army which followed them. (20) And they slew every one his man: and the Syrians fled; and Israel pursued them: and Ben-hadad the king of Syria escaped on an horse with the horsemen. (21) And the king of Israel went out, and smote the horses and chariots, and slew the Syrians with a great slaughter."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: ben_h1130",
+    "3 | leshalom | NÓ shalom | subst. | peace",
+    "4 | yatsau | NÓ yatsa | verbo | they have come out",
+    "5 | tifsum | NÓ tafas | verbo | seize",
+    "6 | chayim | NÓ chay | adj. | alive",
+    "8 | lemilchamah | NÓ milchamah | subst. | battle",
+    "9 | yatsau | NÓ yatsa | verbo | they have come out",
+    "10 | chayim | NÓ chay | adj. | alive",
+    "11 | tifsum | NÓ tafas | verbo | seize",
+]
+referentes_fora_do_verso = ["ben_h1130"]
+nomes_no_contexto = ["aram", "shomron", "yisrael"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 אִם־", "3 לְשָׁלוֹם", "4 יָצָאוּ", "5 תִּפְשׂוּם", "6 חַיִּים", "7 וְאִם", "8 לְמִלְחָמָה", "9 יָצָאוּ", "10 חַיִּים", "11 תִּפְשׂוּם"]
+morfologia = ["1 amar Vqw3ms", "3 shalom Ncmsa", "4 yatsa Vqp3cp", "5 tafas Vqv2mp sufixo", "6 chay Aampa", "8 milchamah Ncfsa", "9 yatsa Vqp3cp", "10 chay Aampa", "11 tafas Vqv2mp sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 20.18"
+palavra = 3
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

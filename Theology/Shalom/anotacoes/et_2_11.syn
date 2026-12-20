@@ -1,0 +1,62 @@
+SOURCE @et_2_11
+END SOURCE
+
+ITEM @et_2_11
+    verso: Et 2.11
+    passage: Est 2:11
+    palavra: 12
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: did
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu passa todo dia diante do pátio para saber de Ester
+    contexto: noticias
+    trecho_kjv: to know how Esther did, and what should become of her
+    trecho_he: מָרְדֳּכַי מִתְהַלֵּךְ לִפְנֵי חֲצַר בֵּית־הַנָּשִׁים לָדַעַת אֶת־שְׁלוֹם
+    evidencia: Mordecai é o sujeito do infinitivo ladaat (yada), que tem shelom como objeto direto; o verbo saber (yada) governa tanto shelom quanto asah.
+    chain: mordokhay -> DESEJA -> shalom
+    nota: A KJV traduz shelom com o verbo "did" em "how Esther did", perdendo o substantivo hebraico.
+    estado: proposed
+END ITEM
+
+ITEM @et_2_11
+    verso: Et 2.11
+    passage: Est 2:11
+    palavra: 12
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: did
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu passa todo dia diante do pátio para saber de Ester
+    contexto: noticias
+    trecho_kjv: And Mordecai walked every day before the court of the women's house, to know how Esther did, and what should become of her.
+    trecho_he: שְׁלוֹם אֶסְתֵּר
+    evidencia: “shelom ester” é genitivo de posse (“how Esther did”), não destinatário ou beneficiário do welfare.
+    chain: ester -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ester
+END ITEM
+
+ITEM @et_2_11
+    verso: Et 2.11
+    passage: Est 2:11
+    palavra: 12
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: did
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu passa todo dia diante do pátio para saber de Ester
+    contexto: noticias
+    trecho_kjv: And Mordecai walked every day before the court of the women's house, to know how Esther did, and what should become of her.
+    trecho_he: לָדַעַת אֶת־שְׁלוֹם
+    evidencia: “ladaat et shelom ester” — “know” toma “the welfare” como objeto direto.
+    chain: yada -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

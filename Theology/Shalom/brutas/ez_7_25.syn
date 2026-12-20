@@ -1,0 +1,22 @@
+SOURCE @ez_7_25
+END SOURCE
+
+ITEM @ez_7_25
+    verso: Ez 7.25
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: moradores buscam bem-estar mas não encontram
+    trecho_kjv: Destruction cometh; and they shall seek peace, and there shall be none.
+    evidencia: they (uviqshu, sujeito [implícito] = yashav) é o sujeito do verbo buscar (baqash) cujo objeto é shalom; a segunda cláusula (vaayin, "and there shall be none") nega a existência de shalom para eles.
+    chain: yashav -> DESEJA -> shalom -> IMPEDIDO_POR -> qefadah
+    nota: A negação (vaayin) é registrada como IMPEDIDO_POR em relação a qefadah, que precede a busca e é a causa da ausência de shalom.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: קְפָדָה־בָא וּבִקְשׁוּ שָׁלוֹם וָאָיִן
+    passage: Ezk 7:25
+    contexto: Ez 7.22-8.1
+    estado: proposed
+END ITEM

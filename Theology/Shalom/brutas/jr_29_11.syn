@@ -1,0 +1,24 @@
+SOURCE @jr_29_11
+END SOURCE
+
+ITEM @jr_29_11
+    verso: Jr 29.11
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara o que planeja para os exilados
+    trecho_kjv: For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.
+    evidencia: [implícito] yhwh é o sujeito de choshev (planejar) e de latet (dar); shalom (shalom) qualifica machshevot (machashavah) como o conteúdo dos planos que Deus tem; raah_n (raah_n) aparece em antítese com shalom; tiqvah (tiqvah) é objeto de latet junto com acharit (acharit).
+    chain: yhwh -> EXERCE -> chashav
+    chain: machashavah -> ASSOCIA_SE_A -> shalom -> OPOE_SE_A -> raah_n
+    chain: yhwh -> CONCEDE -> tiqvah
+    nota: A KJV traduz shalom como "peace" em "thoughts of peace"; o hebraico é machshevot shalom, planos de bem-estar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: מַחְשְׁבוֹת שָׁלוֹם וְלֹא לְרָעָה לָתֵת לָכֶם אַחֲרִית וְתִקְוָה
+    passage: Jer 29:11
+    contexto: Jr 29.8-14
+    estado: proposed
+END ITEM

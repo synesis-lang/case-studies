@@ -1,0 +1,42 @@
+SOURCE @sl_41_9
+END SOURCE
+
+ITEM @sl_41_9
+    verso: Sl 41.9
+    passage: Psa 41:9
+    palavra: 3
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    lema: shalom
+    termo_kjv: familiar
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigo íntimo, que comia à mesa, trai o salmista
+    contexto: convivio; engano
+    trecho_kjv: Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me
+    trecho_he: אִישׁ שְׁלוֹמִי
+    evidencia: the familiar friend é traduzido por shelomi (shalom + sufixo 'my' = david); ish é o substantivo que shalom qualifica como possuidor da relação — 'mine own familiar friend' descreve quem david conhecia íntimamente.
+    chain: shalom -> QUALIFICA -> ish
+    nota: A KJV traduz shelomi como 'familiar' (adjetivo), enquanto o hebraico é shalom com sufixo possessivo ('my peace'); a tradução perde a raiz.
+    estado: proposed
+END ITEM
+
+ITEM @sl_41_9
+    verso: Sl 41.9
+    passage: Psa 41:9
+    palavra: 3
+    forma_he: שְׁלוֹמִי
+    translit: shelomi
+    lema: shalom
+    termo_kjv: familiar
+    polaridade: afirmada
+    alcance: aberto
+    situacao: amigo íntimo, que comia à mesa, trai o salmista
+    contexto: convivio; engano
+    trecho_kjv: Yea, mine own familiar friend, in whom I trusted, which did eat of my bread, hath lifted up his heel against me
+    trecho_he: שְׁלוֹמִי
+    evidencia: [implícito] david é o portador do sufixo pronominal 'my' em shelomi (shalom); shalom descreve a relação de intimidade que existia entre david e ish.
+    chain: david -> EXERCE -> shalom
+    nota: A KJV traduz shelomi como 'familiar' (adjetivo), enquanto o hebraico é shalom com sufixo possessivo ('my peace'); a tradução perde a raiz.
+    estado: proposed
+END ITEM

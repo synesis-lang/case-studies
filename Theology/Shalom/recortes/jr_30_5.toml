@@ -1,0 +1,44 @@
+# Recorte Jr 30.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_30_5"
+versos = "Jr 30.5"
+passage = "Jer 30:5"
+contexto = "Jr 30.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 30.5"
+kjv = "For thus saith the LORD; We have heard a voice of trembling, of fear, and not of peace."
+he = "כִּי־כֹה אָמַר יְהוָה קוֹל חֲרָדָה שָׁמָעְנוּ פַּחַד וְאֵין שָׁלוֹם׃"
+translit = "ki khoh amar YHWH qol charadah shamanu pachad veen shalom"
+contexto_referencia = "Jr 30.2-8"
+contexto_kjv = "(2) Thus speaketh the LORD God of Israel, saying, Write thee all the words that I have spoken unto thee in a book. (3) For, lo, the days come, saith the LORD, that I will bring again the captivity of my people Israel and Judah, saith the LORD: and I will cause them to return to the land that I gave to their fathers, and they shall possess it. (4) And these are the words that the LORD spake concerning Israel and concerning Judah. (5) For thus saith the LORD; We have heard a voice of trembling, of fear, and not of peace. (6) Ask ye now, and see whether a man doth travail with child? wherefore do I see every man with his hands on his loins, as a woman in travail, and all faces are turned into paleness? (7) Alas! for that day is great, so that none is like it: it is even the time of Jacob's trouble; but he shall be saved out of it. (8) For it shall come to pass in that day, saith the LORD of hosts, that I will break his yoke from off thy neck, and will burst thy bonds, and strangers shall no more serve themselves of him:"
+
+[palavras]
+lista = [
+    "3 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "4 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "5 | qol | NÓ qol | subst. | a voice",
+    "6 | charadah | NÓ charadah | subst. | of trembling",
+    "7 | shamanu | NÓ shama | verbo | we have heard | sujeito: yisrael, yehudah; objeto: qol",
+    "8 | pachad | NÓ pachad | subst. | dread",
+    "10 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["yehudah", "yisrael"]
+nomes_no_contexto = ["yaaqov"]
+
+[analise]
+formas = ["1 כִּי־", "2 כֹה", "3 אָמַר", "4 יְהוָה", "5 קוֹל", "6 חֲרָדָה", "7 שָׁמָעְנוּ", "8 פַּחַד", "9 וְאֵין", "10 שָׁלוֹם"]
+morfologia = ["3 amar Vqp3ms", "4 yhwh Np", "5 qol Ncmsc", "6 charadah Ncfsa", "7 shama Vqp1cp", "8 pachad Ncmsa", "10 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 30.5"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

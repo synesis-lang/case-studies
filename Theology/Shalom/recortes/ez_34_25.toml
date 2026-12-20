@@ -1,0 +1,50 @@
+# Recorte Ez 34.25 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_34_25"
+versos = "Ez 34.25"
+passage = "Ezk 34:25"
+contexto = "Ez 34.22-28"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 34.25"
+kjv = "And I will make with them a covenant of peace, and will cause the evil beasts to cease out of the land: and they shall dwell safely in the wilderness, and sleep in the woods."
+he = "וְכָרַתִּי לָהֶם בְּרִית שָׁלוֹם וְהִשְׁבַּתִּי חַיָּה־רָעָה מִן־הָאָרֶץ וְיָשְׁבוּ בַמִּדְבָּר לָבֶטַח וְיָשְׁנוּ בַּיְּעָרִים׃"
+translit = "vekharati lahem berit shalom vehishbati chayah raah min haarets veyashvu vamidbar lavetach veyashnu bayearim"
+contexto_referencia = "Ez 34.22-28"
+contexto_kjv = "(22) Therefore will I save my flock, and they shall no more be a prey; and I will judge between cattle and cattle. (23) And I will set up one shepherd over them, and he shall feed them, even my servant David; he shall feed them, and he shall be their shepherd. (24) And I the LORD will be their God, and my servant David a prince among them; I the LORD have spoken it. (25) And I will make with them a covenant of peace, and will cause the evil beasts to cease out of the land: and they shall dwell safely in the wilderness, and sleep in the woods. (26) And I will make them and the places round about my hill a blessing; and I will cause the shower to come down in his season; there shall be showers of blessing. (27) And the tree of the field shall yield her fruit, and the earth shall yield her increase, and they shall be safe in their land, and shall know that I am the LORD, when I have broken the bands of their yoke, and delivered them out of the hand of those that served themselves of them. (28) And they shall no more be a prey to the heathen, neither shall the beast of the land devour them; but they shall dwell safely, and none shall make them afraid."
+
+[palavras]
+lista = [
+    "1 | vekharati | NÓ karat | verbo | I will make | sujeito: yhwh; objeto: berit",
+    "2 | lahem | pronome 'them' = tson",
+    "3 | berit | NÓ berit | subst. | a covenant",
+    "4 | shalom | NÓ shalom | subst. | of peace",
+    "5 | vehishbati | NÓ shavat | verbo | I will cause to cease | sujeito: yhwh",
+    "6 | chayah | NÓ chayim | subst. | animal[s]",
+    "7 | raah | NÓ ra | adj. | wild",
+    "9 | haarets | NÓ erets | subst. | land",
+    "10 | veyashvu | NÓ yashav | verbo | they will dwell | sujeito: tson",
+    "11 | vamidbar | NÓ midbar | subst. | wilderness",
+    "12 | lavetach | NÓ betach | subst. | security",
+    "13 | veyashnu | NÓ yashen | verbo | they will sleep | sujeito: tson",
+    "14 | bayearim | NÓ yaar | subst. | forests",
+]
+referentes_fora_do_verso = ["tson", "yhwh"]
+nomes_no_contexto = ["david"]
+
+[analise]
+formas = ["1 וְכָרַתִּי", "2 לָהֶם", "3 בְּרִית", "4 שָׁלוֹם", "5 וְהִשְׁבַּתִּי", "6 חַיָּה־", "7 רָעָה", "8 מִן־", "9 הָאָרֶץ", "10 וְיָשְׁבוּ", "11 בַמִּדְבָּר", "12 לָבֶטַח", "13 וְיָשְׁנוּ", "14 בַּיְּעָרִים"]
+morfologia = ["1 karat Vqq1cs", "3 berit Ncfsc", "4 shalom Ncmsa", "5 shavat Vhq1cs", "6 chayim Ncfsa", "7 ra Aafsa", "9 erets Ncbsa", "10 yashav Vqq3cp", "11 midbar Ncmsa", "12 betach Ncmsa", "13 yashen Vqq3cp", "14 yaar Ncmpa"]
+
+[[ocorrencias]]
+verso = "Ez 34.25"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

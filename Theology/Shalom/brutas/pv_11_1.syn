@@ -1,0 +1,62 @@
+SOURCE @pv_11_1
+END SOURCE
+
+ITEM @pv_11_1
+    verso: Pv 11.1
+    palavra: 6
+    lema: shalem
+    termo_kjv: just
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: peso justo é o deleite do SENHOR
+    trecho_kjv: a just weight is his delight
+    evidencia: even (peso) é o substantivo ao qual shalem (shelemah) qualifica como adjetivo atribuído em estado construto; o peso justo é o que agrada ao SENHOR.
+    chain: shalem -> QUALIFICA -> even
+    nota: O adjetivo shalem qualifica o peso (even), não a pessoa; a construção hebraica liga o adjetivo ao substantivo no estado construto.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ
+    passage: Pro 11:1
+    contexto: Pv 10.30-11.4
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_1
+    verso: Pv 11.1
+    palavra: 6
+    lema: shalem
+    termo_kjv: just
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: peso justo é o deleite do SENHOR
+    trecho_kjv: a just weight is his delight
+    evidencia: [implícito] his é o sufixo pronominal que se refere a yhwh; o peso qualificado por shalem (shelemah) é da esfera do deleite (ratson) do SENHOR, que é o genitivo que liga o peso justo à satisfação divina.
+    chain: shalem -> ASSOCIA_SE_A -> ratson
+    nota: O paralelismo com a primeira metade do versículo (balança falsa = abominação) contrasta o peso justo com o peso enganoso; ratson liga o peso justo ao agrado do SENHOR.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ
+    passage: Pro 11:1
+    contexto: Pv 10.30-11.4
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_1
+    verso: Pv 11.1
+    palavra: 6
+    lema: shalem
+    termo_kjv: just
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: peso justo é o deleite do SENHOR
+    trecho_kjv: a just weight is his delight
+    evidencia: [implícito] his é o sufixo pronominal que se refere a yhwh; o peso qualificado por shalem (shelemah) pertence ao SENHOR como seu deleite (ratson), sendo yhwh o possuidor do deleite que o peso justo produz.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: O peso justo qualificado por shalem agrada a yhwh; o sufixo pronominal em ratson indica que o deleite é dele.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ
+    passage: Pro 11:1
+    contexto: Pv 10.30-11.4
+    estado: proposed
+END ITEM

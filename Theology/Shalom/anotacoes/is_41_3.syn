@@ -1,0 +1,43 @@
+SOURCE @is_41_3
+END SOURCE
+
+ITEM @is_41_3
+    verso: Is 41.3
+    passage: Isa 41:3
+    palavra: 3
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: safely
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: conquistador persegue os inimigos e passa ileso
+    contexto: ir_voltar; acordo
+    trecho_kjv: He pursued them, and passed safely; even by the way that he had not gone with his feet
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] O justo (tsedeq) é o sujeito dos verbos yirdefem (radaf) e yaavor (avar_v); shalom é o acusativo de modo do verbo yaavor, descrevendo como ele passa pelo caminho (orach).
+    chain: tsedeq -> EXERCE -> shalom
+    nota: O sujeito do verbo é o 'righteous man' de Is 41.2 (tsedeq), não escrito no versículo.
+    estado: to_confirm
+    revisao: Revisão automática:
+END ITEM
+
+ITEM @is_41_3
+    verso: Is 41.3
+    passage: Isa 41:3
+    palavra: 3
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: safely
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: conquistador persegue os inimigos e passa ileso
+    contexto: ir_voltar; acordo
+    trecho_kjv: He pursued them, and passed safely; even by the way that he had not gone with his feet
+    trecho_he: יַעֲבוֹר שָׁלוֹם
+    evidencia: O justo (tsedeq) é o sujeito dos verbos yirdefem (radaf) e yaavor (avar_v); shalom é o acusativo de modo do verbo yaavor, descrevendo como ele passa pelo caminho (orach).
+    chain: shalom -> MEIO_DE -> avar_v
+    nota: O sujeito do verbo é o 'righteous man' de Is 41.2 (tsedeq), não escrito no versículo.
+    estado: proposed
+END ITEM

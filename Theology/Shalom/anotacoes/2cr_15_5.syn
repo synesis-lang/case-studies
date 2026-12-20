@@ -1,0 +1,62 @@
+SOURCE @2cr_15_5
+END SOURCE
+
+ITEM @2cr_15_5
+    verso: 2Cr 15.5
+    passage: 2Ch 15:5
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: ninguém podia sair ou entrar em segurança
+    contexto: falta; seguranca
+    trecho_kjv: there was no peace to him that went out, nor to him that came in
+    trecho_he: שָׁלוֹם לַיּוֹצֵא
+    evidencia: en (אֵין) é a negação existencial que declara shalom (שָׁלוֹם) ausente; a preposição la (לַ) liga shalom a yatsa (יוֹצֵא) e bo (בָּא), os que saem e chegam.
+    chain: shalom -> DIRIGE_SE_A -> yatsa
+    nota: A negação en (אֵין) torna a oração existencial negativa: shalom não existe para ninguém naquele período.
+    estado: proposed
+END ITEM
+
+ITEM @2cr_15_5
+    verso: 2Cr 15.5
+    passage: 2Ch 15:5
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: ninguém podia sair ou entrar em segurança
+    contexto: falta; seguranca
+    trecho_kjv: there was no peace to him that went out, nor to him that came in
+    trecho_he: שָׁלוֹם לַיּוֹצֵא וְלַבָּא
+    evidencia: en (אֵין) é a negação existencial que declara shalom (שָׁלוֹם) ausente; a preposição la (לַ) liga shalom a yatsa (יוֹצֵא) e bo (בָּא), os que saem e chegam.
+    chain: shalom -> DIRIGE_SE_A -> bo
+    nota: A negação en (אֵין) torna a oração existencial negativa: shalom não existe para ninguém naquele período.
+    estado: proposed
+END ITEM
+
+ITEM @2cr_15_5
+    verso: 2Cr 15.5
+    passage: 2Ch 15:5
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: ninguém podia sair ou entrar em segurança
+    contexto: falta; seguranca
+    trecho_kjv: there was no peace to him that went out, nor to him that came in
+    trecho_he: שָׁלוֹם לַיּוֹצֵא וְלַבָּא כִּי מְהוּמֹת
+    evidencia: en (אֵין) é a negação existencial que declara shalom (שָׁלוֹם) ausente; a preposição la (לַ) liga shalom a yatsa (יוֹצֵא) e bo (בָּא), os que saem e chegam.
+    chain: shalom -> OPOE_SE_A -> mehumah
+    nota: A negação en (אֵין) torna a oração existencial negativa: shalom não existe para ninguém naquele período.
+    estado: proposed
+END ITEM

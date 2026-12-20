@@ -1,0 +1,122 @@
+SOURCE @nm_7_35
+END SOURCE
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים
+    evidencia: «zevach hashelamim»: genitivo; diz o tipo de sacrifício.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: הַשְּׁלָמִים [...] אֱלִיצוּר
+    evidencia: «zeh qarban»: o versículo termina dizendo de quem é a oferta.
+    chain: elitsur -> EXERCE -> shelem
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: הַשְּׁלָמִים בָּקָר
+    evidencia: «baqar shenayim»: dois bois, na lista do que compõe a oferta.
+    chain: shelem -> ASSOCIA_SE_A -> baqar
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם
+    evidencia: «elim chamishah»: cinco carneiros, na lista do que compõe a oferta.
+    chain: shelem -> ASSOCIA_SE_A -> ayil
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים
+    evidencia: «atudim chamishah»: cinco bodes, na lista do que compõe a oferta.
+    chain: shelem -> ASSOCIA_SE_A -> atud
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM
+
+ITEM @nm_7_35
+    verso: Nm 7.35
+    passage: Num 7:35
+    palavra: 2
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: chefe de tribo traz animais para a dedicação do altar
+    contexto: oferta
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Elizur the son of Shedeur.
+    trecho_he: הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים
+    evidencia: «kevasim bene shanah chamishah»: cinco cordeiros de um ano, na lista do que compõe a oferta.
+    chain: shelem -> ASSOCIA_SE_A -> keves
+    estado: revised
+    revisao: Fórmula repetida em Números 7.17-83: mesma anotação nos doze versículos
+END ITEM

@@ -1,0 +1,103 @@
+SOURCE @pv_7_14
+END SOURCE
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    passage: Pro 7:14
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher diz que hoje cumpriu os seus votos
+    contexto: voto; oferta
+    trecho_kjv: I have peace offerings with me
+    trecho_he: שְׁלָמִים
+    evidencia: [implícito] I é o sujeito oculto da primeira pessoa (ishah, mulher da cena); shelem (shelamim) é o objeto do verbo ter (esh), com a preposição alay ('me') indicando posse.
+    chain: ishah -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim.
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    passage: Pro 7:14
+    palavra: 2
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher diz que hoje cumpriu os seus votos
+    contexto: voto; oferta
+    trecho_kjv: I have peace offerings with me
+    trecho_he: זִבְחֵי שְׁלָמִים
+    evidencia: shelem (shelamim) aparece em estado construto com zevach ('ofertas'), formando a expressão 'ofertas de shelem'.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A KJV traduz shelem como 'peace' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim.
+    estado: to_confirm
+    revisao: Revisão automática: "zivche shelamim" é cadeia de constructo ("sacrificícios de paz"), não coordenação; pode ser genitivo de qualidade (QUALIFICA) e não série.
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    passage: Pro 7:14
+    palavra: 5
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    lema: shalam
+    termo_kjv: payed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher diz que hoje cumpriu os seus votos
+    contexto: voto; oferta
+    trecho_kjv: this day have I payed my vows
+    trecho_he: שִׁלַּמְתִּי
+    evidencia: [implícito] I é o sujeito da primeira pessoa (ishah, mulher da cena); shalam (shilamti) tem neder (nedaray) como objeto direto — ela paga os votos.
+    chain: ishah -> EXERCE -> shalam
+    nota: O tempo 'hayom' ('this day') delimita a área: o pagamento dos votos ocorreu hoje.
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    passage: Pro 7:14
+    palavra: 5
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    lema: shalam
+    termo_kjv: payed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher diz que hoje cumpriu os seus votos
+    contexto: voto; oferta
+    trecho_kjv: this day have I payed my vows
+    trecho_he: שִׁלַּמְתִּי נְדָרָי
+    evidencia: shalam (shilamti) tem neder (nedaray) como objeto direto; o sufixo pronominal 'my' (-ay) em nedaray indica posse da mulher (ishah).
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O tempo 'hayom' ('this day') delimita a área: o pagamento dos votos ocorreu hoje.
+    estado: proposed
+END ITEM
+
+ITEM @pv_7_14
+    verso: Pv 7.14
+    passage: Pro 7:14
+    palavra: 5
+    forma_he: שִׁלַּמְתִּי
+    translit: shilamti
+    lema: shalam
+    termo_kjv: payed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: mulher diz que hoje cumpriu os seus votos
+    contexto: voto; oferta
+    trecho_kjv: I have peace offerings with me; this day have I payed my vows.
+    trecho_he: שִׁלַּמְתִּי נְדָרָי
+    evidencia: o pagamento dos votos é o meio pelo qual ela sai a encontrar o jovem
+    chain: shalam -> MEIO_DE -> neder
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

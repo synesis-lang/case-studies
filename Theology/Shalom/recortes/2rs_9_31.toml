@@ -1,0 +1,46 @@
+# Recorte 2Rs 9.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_31"
+versos = "2Rs 9.31"
+passage = "2Ki 9:31"
+contexto = "2Rs 9.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.31"
+kjv = "And as Jehu entered in at the gate, she said, Had Zimri peace, who slew his master?"
+he = "וְיֵהוּא בָּא בַשָּׁעַר וַתֹּאמֶר הֲשָׁלוֹם זִמְרִי הֹרֵג אֲדֹנָיו׃"
+translit = "veyehu ba vashaar vatomer hashalom zimri horeg adonayv"
+contexto_referencia = "2Rs 9.28-34"
+contexto_kjv = "(28) And his servants carried him in a chariot to Jerusalem, and buried him in his sepulchre with his fathers in the city of David. (29) And in the eleventh year of Joram the son of Ahab began Ahaziah to reign over Judah. (30) And when Jehu was come to Jezreel, Jezebel heard of it; and she painted her face, and tired her head, and looked out at a window. (31) And as Jehu entered in at the gate, she said, Had Zimri peace, who slew his master? (32) And he lifted up his face to the window, and said, Who is on my side? who? And there looked out to him two or three eunuchs. (33) And he said, Throw her down. So they threw her down: and some of her blood was sprinkled on the wall, and on the horses: and he trode her under foot. (34) And when he was come in, he did eat and drink, and said, Go, see now this cursed woman, and bury her: for she is a king's daughter."
+
+[palavras]
+lista = [
+    "1 | veyehu | NÓ yehu | subst. | Jehu",
+    "2 | ba | NÓ bo | verbo | he came | sujeito: yehu",
+    "3 | vashaar | NÓ shaar | subst. | gate",
+    "4 | vatomer | NÓ amar | verbo | she said | sujeito: izevel",
+    "5 | hashalom | NÓ shalom | subst. | peace",
+    "6 | zimri | NÓ zimri | subst. | O Zimri",
+    "7 | horeg | NÓ harag | verbo | [who] murdered | sujeito: zimri; objeto: adon",
+    "8 | adonayv | NÓ adon | subst. | master(s)",
+    "8 | adonayv | pronome 'his' = zimri",
+]
+referentes_fora_do_verso = ["izevel"]
+nomes_no_contexto = ["achav", "achazyah", "david", "yehudah", "yerushalaim", "yizreel", "yoram"]
+
+[analise]
+formas = ["1 וְיֵהוּא", "2 בָּא", "3 בַשָּׁעַר", "4 וַתֹּאמֶר", "5 הֲשָׁלוֹם", "6 זִמְרִי", "7 הֹרֵג", "8 אֲדֹנָיו"]
+morfologia = ["1 yehu Np", "2 bo Vqp3ms", "3 shaar Ncmsa", "4 amar Vqw3fs", "5 shalom Ncmsa", "6 zimri Np", "7 harag Vqrmsc", "8 adon Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "2Rs 9.31"
+palavra = 5
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

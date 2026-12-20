@@ -1,0 +1,61 @@
+# Recorte Jr 33.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_33_9"
+versos = "Jr 33.9"
+passage = "Jer 33:9"
+contexto = "Jr 33.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 33.9"
+kjv = "And it shall be to me a name of joy, a praise and an honour before all the nations of the earth, which shall hear all the good that I do unto them: and they shall fear and tremble for all the goodness and for all the prosperity that I procure unto it."
+he = "וְהָיְתָה לִּי לְשֵׁם שָׂשׂוֹן לִתְהִלָּה וּלְתִפְאֶרֶת לְכֹל גּוֹיֵי הָאָרֶץ אֲשֶׁר יִשְׁמְעוּ אֶת־כָּל־הַטּוֹבָה אֲשֶׁר אָנֹכִי עֹשֶׂה אֹתָם וּפָחֲדוּ וְרָגְזוּ עַל כָּל־הַטּוֹבָה וְעַל כָּל־הַשָּׁלוֹם אֲשֶׁר אָנֹכִי עֹשֶׂה לָּהּ׃"
+translit = "vehaytah li leshem sason lithilah ultiferet lekhol goye haarets asher yishmeu et kal hatovah asher anokhi oseh otam ufachadu veragzu al kal hatovah veal kal hashalom asher anokhi oseh lah"
+contexto_referencia = "Jr 33.6-12"
+contexto_kjv = "(6) Behold, I will bring it health and cure, and I will cure them, and will reveal unto them the abundance of peace and truth. (7) And I will cause the captivity of Judah and the captivity of Israel to return, and will build them, as at the first. (8) And I will cleanse them from all their iniquity, whereby they have sinned against me; and I will pardon all their iniquities, whereby they have sinned, and whereby they have transgressed against me. (9) And it shall be to me a name of joy, a praise and an honour before all the nations of the earth, which shall hear all the good that I do unto them: and they shall fear and tremble for all the goodness and for all the prosperity that I procure unto it. (10) Thus saith the LORD; Again there shall be heard in this place, which ye say shall be desolate without man and without beast, even in the cities of Judah, and in the streets of Jerusalem, that are desolate, without man, and without inhabitant, and without beast, (11) The voice of joy, and the voice of gladness, the voice of the bridegroom, and the voice of the bride, the voice of them that shall say, Praise the LORD of hosts: for the LORD is good; for his mercy endureth for ever: and of them that shall bring the sacrifice of praise into the house of the LORD. For I will cause to return the captivity of the land, as at the first, saith the LORD. (12) Thus saith the LORD of hosts; Again in this place, which is desolate without man and without beast, and in all the cities thereof, shall be an habitation of shepherds causing their flocks to lie down."
+
+[palavras]
+lista = [
+    "1 | vehaytah | NÓ hayah | verbo | it will become | sujeito: ir",
+    "2 | li | pronome 'me' = yhwh",
+    "3 | leshem | NÓ shem | subst. | name",
+    "4 | sason | NÓ sason | subst. | of joy",
+    "5 | lithilah | NÓ tehilah | subst. | praise",
+    "6 | ultiferet | NÓ tiferet | subst. | honor",
+    "7 | lekhol | NÓ kol | subst. | all",
+    "8 | goye | NÓ goy | subst. | the nations",
+    "9 | haarets | NÓ erets | subst. | the earth",
+    "11 | yishmeu | NÓ shama | verbo | they will hear | sujeito: goy; objeto: tov_a",
+    "13 | kal | NÓ kol | subst. | all",
+    "14 | hatovah | NÓ tov_a | adj. | good",
+    "16 | anokhi | pronome 'I' = yhwh",
+    "17 | oseh | NÓ asah | verbo | [will be] doing | objeto: tov_a",
+    "18 | otam | pronome 'them' = shevut",
+    "19 | ufachadu | NÓ pachad_v | verbo | they will be in awe | sujeito: goy",
+    "20 | veragzu | NÓ ragaz | verbo | they will tremble | sujeito: goy",
+    "22 | kal | NÓ kol | subst. | all",
+    "23 | hatovah | NÓ tov_a | adj. | good",
+    "25 | kal | NÓ kol | subst. | all",
+    "26 | hashalom | NÓ shalom | subst. | well-being",
+    "28 | anokhi | pronome 'I' = yhwh",
+    "29 | oseh | NÓ asah | verbo | [will be] doing | objeto: tov_a, shalom",
+    "30 | lah | pronome 'it' = ir",
+]
+referentes_fora_do_verso = ["ir", "shevut", "yhwh"]
+nomes_no_contexto = ["yehudah", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וְהָיְתָה", "2 לִּי", "3 לְשֵׁם", "4 שָׂשׂוֹן", "5 לִתְהִלָּה", "6 וּלְתִפְאֶרֶת", "7 לְכֹל", "8 גּוֹיֵי", "9 הָאָרֶץ", "10 אֲשֶׁר", "11 יִשְׁמְעוּ", "12 אֶת־", "13 כָּל־", "14 הַטּוֹבָה", "15 אֲשֶׁר", "16 אָנֹכִי", "17 עֹשֶׂה", "18 אֹתָם", "19 וּפָחֲדוּ", "20 וְרָגְזוּ", "21 עַל", "22 כָּל־", "23 הַטּוֹבָה", "24 וְעַל", "25 כָּל־", "26 הַשָּׁלוֹם", "27 אֲשֶׁר", "28 אָנֹכִי", "29 עֹשֶׂה", "30 לָּהּ"]
+morfologia = ["1 hayah Vqq3fs", "3 shem Ncmsc", "4 sason Ncmsa", "5 tehilah Ncfsa", "6 tiferet Ncfsa", "7 kol Ncmsc", "8 goy Ncmpc", "9 erets Ncbsa", "11 shama Vqi3mp", "13 kol Ncmsc", "14 tov_a Aafsa", "17 asah Vqrmsa", "19 pachad_v Vqq3cp", "20 ragaz Vqq3cp", "22 kol Ncmsc", "23 tov_a Aafsa", "25 kol Ncmsc", "26 shalom Ncmsa", "29 asah Vqrmsa"]
+
+[[ocorrencias]]
+verso = "Jr 33.9"
+palavra = 26
+forma_he = "הַשָּׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "prosperity"
+glosa = "well-being"

@@ -1,0 +1,57 @@
+# Recorte Jz 1.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_1_7"
+versos = "Jz 1.7"
+passage = "Jdg 1:7"
+contexto = "Jz 1.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 1.7"
+kjv = "And Adoni-bezek said, Threescore and ten kings, having their thumbs and their great toes cut off, gathered their meat under my table: as I have done, so God hath requited me. And they brought him to Jerusalem, and there he died."
+he = "וַיֹּאמֶר אֲדֹנִי־בֶזֶק שִׁבְעִים מְלָכִים בְּהֹנוֹת יְדֵיהֶם וְרַגְלֵיהֶם מְקֻצָּצִים הָיוּ מְלַקְּטִים תַּחַת שֻׁלְחָנִי כַּאֲשֶׁר עָשִׂיתִי כֵּן שִׁלַּם־לִי אֱלֹהִים וַיְבִיאֻהוּ יְרוּשָׁלִַם וַיָּמָת שָׁם׃"
+translit = "vayomer adoni vezeq shivim melakhim behonot yedehem veraglehem mequtsatsim hayu melaqetim tachat shulchani kaasher asiti ken shilam li elohim vayviuhu yerushalaim vayamat sham"
+contexto_referencia = "Jz 1.4-10"
+contexto_kjv = "(4) And Judah went up; and the LORD delivered the Canaanites and the Perizzites into their hand: and they slew of them in Bezek ten thousand men. (5) And they found Adoni-bezek in Bezek: and they fought against him, and they slew the Canaanites and the Perizzites. (6) But Adoni-bezek fled; and they pursued after him, and caught him, and cut off his thumbs and his great toes. (7) And Adoni-bezek said, Threescore and ten kings, having their thumbs and their great toes cut off, gathered their meat under my table: as I have done, so God hath requited me. And they brought him to Jerusalem, and there he died. (8) Now the children of Judah had fought against Jerusalem, and had taken it, and smitten it with the edge of the sword, and set the city on fire. (9) And afterward the children of Judah went down to fight against the Canaanites, that dwelt in the mountain, and in the south, and in the valley. (10) And Judah went against the Canaanites that dwelt in Hebron: (now the name of Hebron before was Kirjath-arba:) and they slew Sheshai, and Ahiman, and Talmai."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: adoni",
+    "2 | adoni | NÓ adoni | subst. | Adoni-Bezek",
+    "3 | vezeq | NÓ adoni | subst. | Adoni-Bezek",
+    "5 | melakhim | NÓ melekh | subst. | kings",
+    "6 | behonot | NÓ behon | subst. | the thumbs",
+    "7 | yedehem | NÓ yad | subst. | their hands",
+    "8 | veraglehem | NÓ regel | subst. | feet",
+    "9 | mequtsatsim | NÓ qatsats | verbo | cut off | objeto: melekh",
+    "10 | hayu | NÓ hayah | verbo | they were",
+    "11 | melaqetim | NÓ laqat | verbo | gathering up",
+    "13 | shulchani | NÓ shulchan | subst. | table",
+    "13 | shulchani | pronome 'my' = adoni",
+    "15 | asiti | NÓ asah | verbo | I have done | sujeito: adoni",
+    "17 | shilam | NÓ shalam | verbo | he has repaid",
+    "18 | li | pronome 'me' = adoni",
+    "19 | elohim | NÓ elohim | subst. | God",
+    "20 | vayviuhu | NÓ bo | verbo | they | sujeito: yehudah, shimon",
+    "20 | vayviuhu | pronome 'brought him' = adoni",
+    "21 | yerushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "22 | vayamat | NÓ mut | verbo | he died | sujeito: adoni",
+]
+referentes_fora_do_verso = ["shimon", "yehudah"]
+nomes_no_contexto = ["achiman", "bezeq", "chevron", "qiryat", "sheshay", "talmay", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 אֲדֹנִי־", "3 בֶזֶק", "4 שִׁבְעִים", "5 מְלָכִים", "6 בְּהֹנוֹת", "7 יְדֵיהֶם", "8 וְרַגְלֵיהֶם", "9 מְקֻצָּצִים", "10 הָיוּ", "11 מְלַקְּטִים", "12 תַּחַת", "13 שֻׁלְחָנִי", "14 כַּאֲשֶׁר", "15 עָשִׂיתִי", "16 כֵּן", "17 שִׁלַּם־", "18 לִי", "19 אֱלֹהִים", "20 וַיְבִיאֻהוּ", "21 יְרוּשָׁלִַם", "22 וַיָּמָת", "23 שָׁם"]
+morfologia = ["1 amar Vqw3ms", "2 adoni Np", "3 adoni Np", "5 melekh Ncmpa", "6 behon Ncfpc", "7 yad Ncbdc sufixo", "8 regel Ncfdc sufixo", "9 qatsats VPsmpa", "10 hayah Vqp3cp", "11 laqat Vprmpa", "13 shulchan Ncmsc sufixo", "15 asah Vqp1cs", "17 shalam Vpp3ms", "19 elohim Ncmpa", "20 bo Vhw3mp sufixo", "21 yerushalaim Np", "22 mut Vqw3ms"]
+
+[[ocorrencias]]
+verso = "Jz 1.7"
+palavra = 17
+forma_he = "שִׁלַּם"
+translit = "shilam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpp3ms"
+termo_kjv = "requited"
+glosa = "he has repaid"

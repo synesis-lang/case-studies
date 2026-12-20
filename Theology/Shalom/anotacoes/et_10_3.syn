@@ -1,0 +1,63 @@
+SOURCE @et_10_3
+END SOURCE
+
+ITEM @et_10_3
+    verso: Et 10.3
+    passage: Est 10:3
+    palavra: 16
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu procura o bem do seu povo
+    contexto: cidade
+    trecho_kjv: Mordecai the Jew was next unto king Ahasuerus [...] speaking peace to all his seed
+    trecho_he: וְדֹבֵר שָׁלוֹם
+    evidencia: mordokhay é o sujeito do verbo davar (davar_v, "speaking") cuja objeto é shalom; a partícula participial descreve quem fala. lekhal zaro ("all his seed") é o destinatário do discurso.
+    chain: davar_v -> INCIDE_SOBRE -> shalom
+    nota: O hebraico usa tov ("bem") em paralelo a shalom ("paz") nos dois verbos finais do versículo (doresh tov / doresh shalom), e a KJV traduz tov como "wealth".
+    estado: proposed
+END ITEM
+
+ITEM @et_10_3
+    verso: Et 10.3
+    passage: Est 10:3
+    palavra: 16
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu procura o bem do seu povo
+    contexto: cidade
+    trecho_kjv: Mordecai the Jew was next unto king Ahasuerus [...] speaking peace to all his seed
+    trecho_he: שָׁלוֹם לְכָל־זַרְעוֹ
+    evidencia: mordokhay é o sujeito do verbo davar (davar_v, "speaking") cuja objeto é shalom; a partícula participial descreve quem fala. lekhal zaro ("all his seed") é o destinatário do discurso.
+    chain: shalom -> DIRIGE_SE_A -> zera
+    nota: O hebraico usa tov ("bem") em paralelo a shalom ("paz") nos dois verbos finais do versículo (doresh tov / doresh shalom), e a KJV traduz tov como "wealth".
+    estado: to_confirm
+    revisao: Revisão automática: "vedover shalom lekhal zaro" — o destinatário "zera" depende do verbo falar; shalom pode ser lido como o conteúdo falado ou como o que se dirige à descendência
+END ITEM
+
+ITEM @et_10_3
+    verso: Et 10.3
+    passage: Est 10:3
+    palavra: 16
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mardoqueu procura o bem do seu povo
+    contexto: cidade
+    trecho_kjv: Mordecai the Jew was next unto king Ahasuerus [...] speaking peace to all his seed
+    trecho_he: טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם
+    evidencia: "doresh tov leamo vedover shalom lekhal zaro" — os objetos paralelos "tov" e "shalom"
+    chain: shalom -> ASSOCIA_SE_A -> tov_a
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

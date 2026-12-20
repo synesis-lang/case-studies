@@ -1,0 +1,42 @@
+SOURCE @jo_22_27
+END SOURCE
+
+ITEM @jo_22_27
+    verso: Jó 22.27
+    passage: Job 22:27
+    palavra: 5
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Elifaz diz que Jó orará, será ouvido e cumprirá seus votos
+    contexto: voto
+    trecho_kjv: thou shalt pay thy vows
+    trecho_he: תְשַׁלֵּם
+    evidencia: [implícito] O sujeito oculto é iyov (2ª pessoa do imperfeito, confirmado pelo sufixo -kha em neder); o verbo teshalem (shalam) tem neder como objeto direto — o que se paga são os votos.
+    chain: iyov -> EXERCE -> shalam
+    nota: O imperativo hebraico funciona como profecia dentro do discurso de Elifar; a KJV traduz com 'shalt' (forma de promessa), mas a gramática é imperativa.
+    estado: proposed
+END ITEM
+
+ITEM @jo_22_27
+    verso: Jó 22.27
+    passage: Job 22:27
+    palavra: 5
+    forma_he: תְשַׁלֵּם
+    translit: teshalem
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Elifaz diz que Jó orará, será ouvido e cumprirá seus votos
+    contexto: voto
+    trecho_kjv: thou shalt pay thy vows
+    trecho_he: וּנְדָרֶיךָ תְשַׁלֵּם
+    evidencia: O sujeito oculto é iyov (2ª pessoa do imperfeito, confirmado pelo sufixo -kha em neder); o verbo teshalem (shalam) tem neder como objeto direto — o que se paga são os votos.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    nota: O imperativo hebraico funciona como profecia dentro do discurso de Elifar; a KJV traduz com 'shalt' (forma de promessa), mas a gramática é imperativa.
+    estado: proposed
+END ITEM

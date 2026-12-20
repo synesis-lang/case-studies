@@ -1,0 +1,42 @@
+SOURCE @ed_5_16
+END SOURCE
+
+ITEM @ed_5_16
+    verso: Ed 5.16
+    passage: Ezr 5:16
+    palavra: 18
+    forma_he: שְׁלִם
+    translit: shelim
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: negada
+    alcance: delimitado
+    situacao: templo ainda não está terminado
+    contexto: obra
+    trecho_kjv: and yet it is not finished
+    trecho_he: בֵית [...] שְׁלִם
+    evidencia: "vela shelim" tem bayit como objeto do verbo "finished", não como destinatário
+    chain: shelem_ar -> INCIDE_SOBRE -> bayit_n
+    estado: revised
+    revisao: Revisão automática: antes, shelem_ar DIRIGE_SE_A bayit_n
+END ITEM
+
+ITEM @ed_5_16
+    verso: Ed 5.16
+    passage: Ezr 5:16
+    palavra: 18
+    forma_he: שְׁלִם
+    translit: shelim
+    lema: shelem_ar
+    termo_kjv: finished
+    polaridade: negada
+    alcance: delimitado
+    situacao: templo ainda não está terminado
+    contexto: obra
+    trecho_kjv: and yet it is not finished
+    trecho_he: מִתְבְּנֵא וְלָא שְׁלִם
+    evidencia: "mitbene vela shelim" — os dois verbos coordenados
+    chain: shelem_ar -> ASSOCIA_SE_A -> benah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

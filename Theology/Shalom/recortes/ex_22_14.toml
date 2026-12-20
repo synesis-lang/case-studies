@@ -1,0 +1,59 @@
+# Recorte Ex 22.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_14"
+versos = "Ex 22.14"
+passage = "Exo 22:14"
+contexto = "Ex 22.11-17"
+verso_hebraico = "22.13"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.14"
+kjv = "And if a man borrow ought of his neighbour, and it be hurt, or die, the owner thereof being not with it, he shall surely make it good."
+he = "וְכִי־יִשְׁאַל אִישׁ מֵעִם רֵעֵהוּ וְנִשְׁבַּר אוֹ־מֵת בְּעָלָיו אֵין־עִמּוֹ שַׁלֵּם יְשַׁלֵּם׃"
+translit = "vekhi yishal ish meim reehu venishbar o met bealayv en imo shalem yeshalem"
+contexto_referencia = "Ex 22.11-17"
+contexto_kjv = "(11) Then shall an oath of the LORD be between them both, that he hath not put his hand unto his neighbour's goods; and the owner of it shall accept thereof, and he shall not make it good. (12) And if it be stolen from him, he shall make restitution unto the owner thereof. (13) If it be torn in pieces, then let him bring it for witness, and he shall not make good that which was torn. (14) And if a man borrow ought of his neighbour, and it be hurt, or die, the owner thereof being not with it, he shall surely make it good. (15) But if the owner thereof be with it, he shall not make it good: if it be an hired thing, it came for his hire. (16) And if a man entice a maid that is not betrothed, and lie with her, he shall surely endow her to be his wife. (17) If her father utterly refuse to give her unto him, he shall pay money according to the dowry of virgins."
+
+[palavras]
+lista = [
+    "2 | yishal | NÓ shaal | verbo | he will ask | sujeito: ish",
+    "3 | ish | NÓ ish | subst. | anyone",
+    "5 | reehu | NÓ rea | subst. | neighbor",
+    "5 | reehu | pronome 'his' = ish",
+    "6 | venishbar | NÓ shavar | verbo | it will be maimed | sujeito: melekhet; objeto: melekhet",
+    "8 | met | NÓ mut | verbo | it died | sujeito: melekhet",
+    "9 | bealayv | NÓ baal | subst. | owner(s)",
+    "9 | bealayv | pronome 'its' = melekhet",
+    "11 | imo | pronome 'it' = melekhet",
+    "12 | shalem | NÓ shalam | verbo | certainly (make restitution)",
+    "13 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: ish",
+]
+referentes_fora_do_verso = ["melekhet"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְכִי־", "2 יִשְׁאַל", "3 אִישׁ", "4 מֵעִם", "5 רֵעֵהוּ", "6 וְנִשְׁבַּר", "7 אוֹ־", "8 מֵת", "9 בְּעָלָיו", "10 אֵין־", "11 עִמּוֹ", "12 שַׁלֵּם", "13 יְשַׁלֵּם"]
+morfologia = ["2 shaal Vqi3ms", "3 ish Ncmsa", "5 rea Ncmsc sufixo", "6 shavar VNp3ms", "8 mut Vqp3ms", "9 baal Ncmpc sufixo", "12 shalam Vpa", "13 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.14"
+palavra = 12
+forma_he = "שַׁלֵּם"
+translit = "shalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpa"
+termo_kjv = "surely"
+glosa = "certainly (make restitution)"
+
+[[ocorrencias]]
+verso = "Ex 22.14"
+palavra = 13
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "good"
+glosa = "he will make restitution"

@@ -1,0 +1,49 @@
+# Recorte Nm 7.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_7_17"
+versos = "Nm 7.17"
+passage = "Num 7:17"
+contexto = "Nm 7.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 7.17"
+kjv = "And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab."
+he = "וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתּוּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה זֶה קָרְבַּן נַחְשׁוֹן בֶּן־עַמִּינָדָב׃"
+translit = "ulzevach hashelamim baqar shenayim elim chamishah atudim chamishah kevasim bene shanah chamishah zeh qarban nachshon ben aminadav"
+contexto_referencia = "Nm 7.14-20"
+contexto_kjv = "(14) One spoon of ten shekels of gold, full of incense: (15) One young bullock, one ram, one lamb of the first year, for a burnt offering: (16) One kid of the goats for a sin offering: (17) And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Nahshon the son of Amminadab. (18) On the second day Nethaneel the son of Zuar, prince of Issachar, did offer: (19) He offered for his offering one silver charger, the weight whereof was an hundred and thirty shekels, one silver bowl of seventy shekels, after the shekel of the sanctuary; both of them full of fine flour mingled with oil for a meat offering: (20) One spoon of gold of ten shekels, full of incense:"
+
+[palavras]
+lista = [
+    "1 | ulzevach | NÓ zevach | subst. | the sacrifice",
+    "2 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "3 | baqar | NÓ baqar | subst. | ox[en]",
+    "5 | elim | NÓ ayil | subst. | rams",
+    "7 | atudim | NÓ atud | subst. | goats",
+    "9 | kevasim | NÓ keves | subst. | lambs",
+    "10 | bene | NÓ ben_n | subst. | sons",
+    "11 | shanah | NÓ shanah | subst. | of a year",
+    "14 | qarban | NÓ qorban | subst. | [was] the offering",
+    "15 | nachshon | NÓ nachshon | subst. | of Nahshon",
+    "16 | ben | NÓ ben_n | subst. | the son",
+    "17 | aminadav | NÓ aminadav | subst. | of Amminadab",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["netanel", "tsuar", "yisashkhar"]
+
+[analise]
+formas = ["1 וּלְזֶבַח", "2 הַשְּׁלָמִים", "3 בָּקָר", "4 שְׁנַיִם", "5 אֵילִם", "6 חֲמִשָּׁה", "7 עַתּוּדִים", "8 חֲמִשָּׁה", "9 כְּבָשִׂים", "10 בְּנֵי־", "11 שָׁנָה", "12 חֲמִשָּׁה", "13 זֶה", "14 קָרְבַּן", "15 נַחְשׁוֹן", "16 בֶּן־", "17 עַמִּינָדָב"]
+morfologia = ["1 zevach Ncmsc", "2 shelem Ncmpa", "3 baqar Ncbsa", "5 ayil Ncmpa", "7 atud Ncmpa", "9 keves Ncmpa", "10 ben_n Ncmpc", "11 shanah Ncfsa", "14 qorban Ncmsc", "15 nachshon Np", "16 ben_n Ncmsc", "17 aminadav Np"]
+
+[[ocorrencias]]
+verso = "Nm 7.17"
+palavra = 2
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

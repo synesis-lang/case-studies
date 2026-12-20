@@ -1,0 +1,42 @@
+SOURCE @jo_8_6
+END SOURCE
+
+ITEM @jo_8_6
+    verso: Jó 8.6
+    passage: Job 8:6
+    palavra: 9
+    forma_he: וְשִׁלַּם
+    translit: veshilam
+    lema: shalam
+    termo_kjv: prosperous
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Bildade diz que Deus restauraria a casa de Jó, se ele fosse reto
+    contexto: restituicao; justica
+    trecho_kjv: surely now he would awake for thee, and make the habitation of thy righteousness prosperous
+    trecho_he: וְשִׁלַּם
+    evidencia: [implícito] he é o sujeito de veshilam, identificado como shaday pelo contexto; shadam (shaday) é o agente que faz a habitação (naveh) tornar a ser restaurada (veshilam). O objeto da restauração é a habitação (naveh), que está em relação construto com a justiça de Ió (tsedeq).
+    chain: shaday -> CONCEDE -> shalam
+    nota: A KJV traduz veshilam como 'make...prosperous', não como 'restaurar' ou 'completar'; o hebraico é hifil de shalam, indicando 'fará tornar a ser/restaurará'.
+    estado: proposed
+END ITEM
+
+ITEM @jo_8_6
+    verso: Jó 8.6
+    passage: Job 8:6
+    palavra: 9
+    forma_he: וְשִׁלַּם
+    translit: veshilam
+    lema: shalam
+    termo_kjv: prosperous
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Bildade diz que Deus restauraria a casa de Jó, se ele fosse reto
+    contexto: restituicao; justica
+    trecho_kjv: surely now he would awake for thee, and make the habitation of thy righteousness prosperous
+    trecho_he: וְשִׁלַּם נְוַת
+    evidencia: he é o sujeito de veshilam, identificado como shaday pelo contexto; shadam (shaday) é o agente que faz a habitação (naveh) tornar a ser restaurada (veshilam). O objeto da restauração é a habitação (naveh), que está em relação construto com a justiça de Ió (tsedeq).
+    chain: shalam -> INCIDE_SOBRE -> navah
+    nota: A KJV traduz veshilam como 'make...prosperous', não como 'restaurar' ou 'completar'; o hebraico é hifil de shalam, indicando 'fará tornar a ser/restaurará'.
+    estado: proposed
+END ITEM

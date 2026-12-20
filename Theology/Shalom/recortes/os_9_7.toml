@@ -1,0 +1,55 @@
+# Recorte Os 9.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "os_9_7"
+versos = "Os 9.7"
+passage = "Hos 9:7"
+contexto = "Os 9.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Os 9.7"
+kjv = "The days of visitation are come, the days of recompence are come; Israel shall know it: the prophet is a fool, the spiritual man is mad, for the multitude of thine iniquity, and the great hatred."
+he = "בָּאוּ יְמֵי הַפְּקֻדָּה בָּאוּ יְמֵי הַשִׁלֻּם יֵדְעוּ יִשְׂרָאֵל אֱוִיל הַנָּבִיא מְשֻׁגָּע אִישׁ הָרוּחַ עַל רֹב עֲוֺנְךָ וְרַבָּה מַשְׂטֵמָה׃"
+translit = "bau yeme hapqudah bau yeme hashilum yedu yisrael evil hanavi meshuga ish haruach al rov avonkha verabah mastemah"
+contexto_referencia = "Os 9.4-10"
+contexto_kjv = "(4) They shall not offer wine offerings to the LORD, neither shall they be pleasing unto him: their sacrifices shall be unto them as the bread of mourners; all that eat thereof shall be polluted: for their bread for their soul shall not come into the house of the LORD. (5) What will ye do in the solemn day, and in the day of the feast of the LORD? (6) For, lo, they are gone because of destruction: Egypt shall gather them up, Memphis shall bury them: the pleasant places for their silver, nettles shall possess them: thorns shall be in their tabernacles. (7) The days of visitation are come, the days of recompence are come; Israel shall know it: the prophet is a fool, the spiritual man is mad, for the multitude of thine iniquity, and the great hatred. (8) The watchman of Ephraim was with my God: but the prophet is a snare of a fowler in all his ways, and hatred in the house of his God. (9) They have deeply corrupted themselves, as in the days of Gibeah: therefore he will remember their iniquity, he will visit their sins. (10) I found Israel like grapes in the wilderness; I saw your fathers as the firstripe in the fig tree at her first time: but they went to Baal-peor, and separated themselves unto that shame; and their abominations were according as they loved."
+
+[palavras]
+lista = [
+    "1 | bau | NÓ bo | verbo | they have come | sujeito: yom",
+    "2 | yeme | NÓ yom | subst. | the days",
+    "3 | hapqudah | NÓ pequdah | subst. | punishment",
+    "4 | bau | NÓ bo | verbo | they have come | sujeito: yom",
+    "5 | yeme | NÓ yom | subst. | the days",
+    "6 | hashilum | NÓ shillum | subst. | retribution",
+    "7 | yedu | NÓ yada | verbo | let them know | sujeito: yisrael",
+    "8 | yisrael | NÓ yisrael | subst. | Israel",
+    "9 | evil | NÓ evil | adj. | [is] a fool",
+    "10 | hanavi | NÓ navi | subst. | prophet",
+    "11 | meshuga | NÓ shaga | verbo | [is] mad | sujeito: ish",
+    "12 | ish | NÓ ish | subst. | the person",
+    "13 | haruach | NÓ ruach | subst. | the spirit",
+    "15 | rov | NÓ rov | subst. | the greatness",
+    "16 | avonkha | NÓ avon | subst. | your iniquity",
+    "16 | avonkha | pronome 'your' = yisrael",
+    "17 | verabah | NÓ rav_a | adj. | great",
+    "18 | mastemah | NÓ mastemah | subst. | animosity",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["baal_h1187", "efrayim", "givah_n", "mitsrayim", "mof", "yhwh"]
+
+[analise]
+formas = ["1 בָּאוּ", "2 יְמֵי", "3 הַפְּקֻדָּה", "4 בָּאוּ", "5 יְמֵי", "6 הַשִׁלֻּם", "7 יֵדְעוּ", "8 יִשְׂרָאֵל", "9 אֱוִיל", "10 הַנָּבִיא", "11 מְשֻׁגָּע", "12 אִישׁ", "13 הָרוּחַ", "14 עַל", "15 רֹב", "16 עֲוֺנְךָ", "17 וְרַבָּה", "18 מַשְׂטֵמָה"]
+morfologia = ["1 bo Vqp3cp", "2 yom Ncmpc", "3 pequdah Ncfsa", "4 bo Vqp3cp", "5 yom Ncmpc", "6 shillum Ncmsa", "7 yada Vqi3mp", "8 yisrael Np", "9 evil Aamsa", "10 navi Ncmsa", "11 shaga VPsmsa", "12 ish Ncmsc", "13 ruach Ncbsa", "15 rov Ncbsc", "16 avon Ncbsc sufixo", "17 rav_a Aafsa", "18 mastemah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Os 9.7"
+palavra = 6
+forma_he = "הַשִׁלֻּם"
+translit = "hashilum"
+lema = "shillum"
+strong = "H7966"
+morfologia = "Ncmsa"
+termo_kjv = "recompence"
+glosa = "retribution"

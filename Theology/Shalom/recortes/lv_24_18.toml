@@ -1,0 +1,44 @@
+# Recorte Lv 24.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_24_18"
+versos = "Lv 24.18"
+passage = "Lev 24:18"
+contexto = "Lv 24.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 24.18"
+kjv = "And he that killeth a beast shall make it good; beast for beast."
+he = "וּמַכֵּה נֶפֶשׁ־בְּהֵמָה יְשַׁלְּמֶנָּה נֶפֶשׁ תַּחַת נָפֶשׁ׃"
+translit = "umakeh nefesh behemah yeshalemenah nefesh tachat nafesh"
+contexto_referencia = "Lv 24.15-21"
+contexto_kjv = "(15) And thou shalt speak unto the children of Israel, saying, Whosoever curseth his God shall bear his sin. (16) And he that blasphemeth the name of the LORD, he shall surely be put to death, and all the congregation shall certainly stone him: as well the stranger, as he that is born in the land, when he blasphemeth the name of the LORD, shall be put to death. (17) And he that killeth any man shall surely be put to death. (18) And he that killeth a beast shall make it good; beast for beast. (19) And if a man cause a blemish in his neighbour; as he hath done, so shall it be done to him; (20) Breach for breach, eye for eye, tooth for tooth: as he hath caused a blemish in a man, so shall it be done to him again. (21) And he that killeth a beast, he shall restore it: and he that killeth a man, he shall be put to death."
+
+[palavras]
+lista = [
+    "1 | umakeh | NÓ nakhah | verbo | [one who] strikes down | objeto: nefesh",
+    "2 | nefesh | NÓ nefesh | subst. | (of) the life",
+    "3 | behemah | NÓ behemah | subst. | of an animal",
+    "4 | yeshalemenah | NÓ shalam | verbo | he | sujeito: nakhah",
+    "4 | yeshalemenah | pronome 'will repay it' = behemah",
+    "5 | nefesh | NÓ nefesh | subst. | a life",
+    "7 | nafesh | NÓ nefesh | subst. | a life",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וּמַכֵּה", "2 נֶפֶשׁ־", "3 בְּהֵמָה", "4 יְשַׁלְּמֶנָּה", "5 נֶפֶשׁ", "6 תַּחַת", "7 נָפֶשׁ"]
+morfologia = ["1 nakhah Vhrmsc", "2 nefesh Ncbsc", "3 behemah Ncfsa", "4 shalam Vpi3ms sufixo", "5 nefesh Ncbsa", "7 nefesh Ncbsa"]
+
+[[ocorrencias]]
+verso = "Lv 24.18"
+palavra = 4
+forma_he = "יְשַׁלְּמֶנָּה"
+translit = "yeshalemenah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "good"
+glosa = "he"

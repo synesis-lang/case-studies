@@ -1,0 +1,23 @@
+SOURCE @is_32_18
+END SOURCE
+
+ITEM @is_32_18
+    verso: Is 32.18
+    palavra: 4
+    lema: shalom
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: o povo habita em moradas tranquilas e seguras
+    trecho_kjv: And my people shall dwell in a peaceable habitation
+    evidencia: my people shall dwell in a peaceable habitation, and in sure dwellings, and in quiet resting places;
+    chain: am -> EXERCE -> yashav -> RESIDE_EM -> naveh
+    chain: shalom -> QUALIFICA -> naveh
+    nota: A KJV traduz shalom como adjetivo "peaceable" antes de "habitation"; o hebraico é substantivo em aposto de naveh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְיָשַׁב עַמִּי בִּנְוֵה שָׁלוֹם
+    passage: Isa 32:18
+    contexto: Is 32.15-33.1
+    estado: proposed
+END ITEM

@@ -1,0 +1,64 @@
+SOURCE @1sm_25_35
+END SOURCE
+
+ITEM @1sm_25_35
+    verso: 1Sm 25.35
+    passage: 1Sa 25:35
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi aceita o presente de Abigail e a manda de volta para casa
+    contexto: despedida
+    trecho_kjv: Go up in peace to thine house
+    trecho_he: דָּוִד [...] לְשָׁלוֹם
+    evidencia: david é o sujeito do verbo amar (amar) que deseja shalom (shalom) para avigayil; a preposição le com shalom indica a esfera do envio — 'em paz'; o verbo ali (go up) é o meio pelo qual ela retorna.
+    chain: david -> DESEJA -> shalom
+    nota: A fórmula hebraica ali leshalom ('sobe em paz') é despedida; a KJV traduz 'Go up in peace'. O shalom funciona como circunstancial do verbo de ir, indicando a esfera do envio.
+    estado: to_confirm
+    revisao: Revisão automática: 'ali leshalom' — David manda subir 'em paz'; pode ser desejo de paz, mas também concessão, e não há pedido explícito.
+END ITEM
+
+ITEM @1sm_25_35
+    verso: 1Sm 25.35
+    passage: 1Sa 25:35
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi aceita o presente de Abigail e a manda de volta para casa
+    contexto: despedida
+    trecho_kjv: Go up in peace to thine house
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] david é o sujeito do verbo amar (amar) que deseja shalom (shalom) para avigayil; a preposição le com shalom indica a esfera do envio — 'em paz'; o verbo ali (go up) é o meio pelo qual ela retorna.
+    chain: shalom -> DIRIGE_SE_A -> avigayil
+    nota: A fórmula hebraica ali leshalom ('sobe em paz') é despedida; a KJV traduz 'Go up in peace'. O shalom funciona como circunstancial do verbo de ir, indicando a esfera do envio.
+    estado: to_confirm
+    revisao: Revisão automática: 'leshalom levetekh' — a paz é o modo da subida de Abigail; ela funciona como beneficiária ou apenas como sujeito do verbo 'ali'.
+END ITEM
+
+ITEM @1sm_25_35
+    verso: 1Sm 25.35
+    passage: 1Sa 25:35
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi aceita o presente de Abigail e a manda de volta para casa
+    contexto: despedida
+    trecho_kjv: Go up in peace to thine house
+    trecho_he: עֲלִי לְשָׁלוֹם
+    evidencia: david é o sujeito do verbo amar (amar) que deseja shalom (shalom) para avigayil; a preposição le com shalom indica a esfera do envio — 'em paz'; o verbo ali (go up) é o meio pelo qual ela retorna.
+    chain: shalom -> MEIO_DE -> alah_v
+    nota: A fórmula hebraica ali leshalom ('sobe em paz') é despedida; a KJV traduz 'Go up in peace'. O shalom funciona como circunstancial do verbo de ir, indicando a esfera do envio.
+    estado: proposed
+END ITEM

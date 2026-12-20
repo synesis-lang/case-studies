@@ -1,0 +1,43 @@
+# Recorte Sl 128.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_128_6"
+versos = "Sl 128.6"
+passage = "Psa 128:6"
+contexto = "Sl 128.3-129.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 128.6"
+kjv = "Yea, thou shalt see thy children's children, and peace upon Israel."
+he = "וּרְאֵה־בָנִים לְבָנֶיךָ שָׁלוֹם עַל־יִשְׂרָאֵל׃"
+translit = "ureh vanim levanekha shalom al yisrael"
+contexto_referencia = "Sl 128.3-129.3"
+contexto_kjv = "(3) Thy wife shall be as a fruitful vine by the sides of thine house: thy children like olive plants round about thy table. (4) Behold, that thus shall the man be blessed that feareth the LORD. (5) The LORD shall bless thee out of Zion: and thou shalt see the good of Jerusalem all the days of thy life. (6) Yea, thou shalt see thy children's children, and peace upon Israel. (1) Many a time have they afflicted me from my youth, may Israel now say: (2) Many a time have they afflicted me from my youth: yet they have not prevailed against me. (3) The plowers plowed upon my back: they made long their furrows."
+
+[palavras]
+lista = [
+    "1 | ureh | NÓ raah_v | verbo | see | sujeito: gever; objeto: ben_n",
+    "2 | vanim | NÓ ben_n | subst. | children",
+    "3 | levanekha | NÓ ben_n | subst. | children",
+    "3 | levanekha | pronome 'your' = gever",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "6 | yisrael | NÓ yisrael | subst. | Israel",
+]
+referentes_fora_do_verso = ["gever"]
+nomes_no_contexto = ["tsiyon", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וּרְאֵה־", "2 בָנִים", "3 לְבָנֶיךָ", "4 שָׁלוֹם", "5 עַל־", "6 יִשְׂרָאֵל"]
+morfologia = ["1 raah_v Vqv2ms", "2 ben_n Ncmpa", "3 ben_n Ncmpc sufixo", "4 shalom Ncmsa", "6 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Sl 128.6"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

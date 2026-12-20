@@ -1,0 +1,54 @@
+# Recorte Zc 8.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "zc_8_19"
+versos = "Zc 8.19"
+passage = "Zec 8:19"
+contexto = "Zc 8.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Zc 8.19"
+kjv = "Thus saith the LORD of hosts; The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall be to the house of Judah joy and gladness, and cheerful feasts; therefore love the truth and peace."
+he = "כֹּה־אָמַר יְהוָה צְבָאוֹת צוֹם הָרְבִיעִי וְצוֹם הַחֲמִישִׁי וְצוֹם הַשְּׁבִיעִי וְצוֹם הָעֲשִׂירִי יִהְיֶה לְבֵית־יְהוּדָה לְשָׂשׂוֹן וּלְשִׂמְחָה וּלְמֹעֲדִים טוֹבִים וְהָאֱמֶת וְהַשָּׁלוֹם אֱהָבוּ׃"
+translit = "koh amar YHWH tsevaot tsom harvii vetsom hachamishi vetsom hashevii vetsom haasiri yihyeh levet yehudah lesason ulsimchah ulmoadim tovim vehaemet vehashalom ehavu"
+contexto_referencia = "Zc 8.16-22"
+contexto_kjv = "(16) These are the things that ye shall do; Speak ye every man the truth to his neighbour; execute the judgment of truth and peace in your gates: (17) And let none of you imagine evil in your hearts against his neighbour; and love no false oath: for all these are things that I hate, saith the LORD. (18) And the word of the LORD of hosts came unto me, saying, (19) Thus saith the LORD of hosts; The fast of the fourth month, and the fast of the fifth, and the fast of the seventh, and the fast of the tenth, shall be to the house of Judah joy and gladness, and cheerful feasts; therefore love the truth and peace. (20) Thus saith the LORD of hosts; It shall yet come to pass, that there shall come people, and the inhabitants of many cities: (21) And the inhabitants of one city shall go to another, saying, Let us go speedily to pray before the LORD, and to seek the LORD of hosts: I will go also. (22) Yea, many people and strong nations shall come to seek the LORD of hosts in Jerusalem, and to pray before the LORD."
+
+[palavras]
+lista = [
+    "2 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "4 | tsevaot | NÓ tsava | subst. | of hosts",
+    "5 | tsom | NÓ tsom | subst. | the fast",
+    "7 | vetsom | NÓ tsom | subst. | the fast",
+    "9 | vetsom | NÓ tsom | subst. | the fast",
+    "11 | vetsom | NÓ tsom | subst. | the fast",
+    "13 | yihyeh | NÓ hayah | verbo | it will become | sujeito: tsom",
+    "14 | levet | NÓ bayit | subst. | the house",
+    "15 | yehudah | NÓ yehudah | subst. | of Judah",
+    "16 | lesason | NÓ sason | subst. | joy",
+    "17 | ulsimchah | NÓ simchah | subst. | gladness",
+    "18 | ulmoadim | NÓ moed | subst. | feasts",
+    "19 | tovim | NÓ tov_a | adj. | good",
+    "20 | vehaemet | NÓ emet | subst. | truth",
+    "21 | vehashalom | NÓ shalom | subst. | peace",
+    "22 | ehavu | NÓ ahev | verbo | love | sujeito: bayit; objeto: emet, shalom",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yerushalaim"]
+
+[analise]
+formas = ["1 כֹּה־", "2 אָמַר", "3 יְהוָה", "4 צְבָאוֹת", "5 צוֹם", "6 הָרְבִיעִי", "7 וְצוֹם", "8 הַחֲמִישִׁי", "9 וְצוֹם", "10 הַשְּׁבִיעִי", "11 וְצוֹם", "12 הָעֲשִׂירִי", "13 יִהְיֶה", "14 לְבֵית־", "15 יְהוּדָה", "16 לְשָׂשׂוֹן", "17 וּלְשִׂמְחָה", "18 וּלְמֹעֲדִים", "19 טוֹבִים", "20 וְהָאֱמֶת", "21 וְהַשָּׁלוֹם", "22 אֱהָבוּ"]
+morfologia = ["2 amar Vqp3ms", "3 yhwh Np", "4 tsava Ncbpa", "5 tsom Ncmsc", "7 tsom Ncmsc", "9 tsom Ncmsc", "11 tsom Ncmsc", "13 hayah Vqi3ms", "14 bayit Ncmsc", "15 yehudah Np", "16 sason Ncmsa", "17 simchah Ncfsa", "18 moed Ncmpa", "19 tov_a Aampa", "20 emet Ncfsa", "21 shalom Ncmsa", "22 ahev Vqv2mp"]
+
+[[ocorrencias]]
+verso = "Zc 8.19"
+palavra = 21
+forma_he = "וְהַשָּׁלוֹם"
+translit = "vehashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

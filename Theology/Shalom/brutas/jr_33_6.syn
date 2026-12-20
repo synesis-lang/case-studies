@@ -1,0 +1,23 @@
+SOURCE @jr_33_6
+END SOURCE
+
+ITEM @jr_33_6
+    verso: Jr 33.6
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus promete revelar abundância de bem-estar ao povo
+    trecho_kjv: I will reveal unto them the abundance of peace and truth
+    evidencia: [implícito] yhwh é o sujeito do verbo reveal (galah), que revela (unveils) a abundância (ateret) que contém shalom como genitivo; o povo (yehudah) é o destinatário da revelação.
+    chain: galah -> DIRIGE_SE_A -> yehudah
+    chain: galah -> INCIDE_SOBRE -> ateret -> QUALIFICA -> shalom -> ASSOCIA_SE_A -> emet
+    nota: A raiz שׁלם aparece aqui como substantivo em genitivo dependente de ateret ('abundância'), não como objeto direto de um verbo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְגִלֵּיתִי לָהֶם עֲתֶרֶת שָׁלוֹם וֶאֱמֶת
+    passage: Jer 33:6
+    contexto: Jr 33.3-9
+    estado: proposed
+END ITEM

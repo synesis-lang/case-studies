@@ -1,0 +1,43 @@
+# Recorte Sl 122.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_122_6"
+versos = "Sl 122.6"
+passage = "Psa 122:6"
+contexto = "Sl 122.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 122.6"
+kjv = "Pray for the peace of Jerusalem: they shall prosper that love thee."
+he = "שַׁאֲלוּ שְׁלוֹם יְרוּשָׁלִָם יִשְׁלָיוּ אֹהֲבָיִךְ׃"
+translit = "shaalu shelom yerushalaim yishlayu ohavayikh"
+contexto_referencia = "Sl 122.3-9"
+contexto_kjv = "(3) Jerusalem is builded as a city that is compact together: (4) Whither the tribes go up, the tribes of the LORD, unto the testimony of Israel, to give thanks unto the name of the LORD. (5) For there are set thrones of judgment, the thrones of the house of David. (6) Pray for the peace of Jerusalem: they shall prosper that love thee. (7) Peace be within thy walls, and prosperity within thy palaces. (8) For my brethren and companions' sakes, I will now say, Peace be within thee. (9) Because of the house of the LORD our God I will seek thy good."
+
+[palavras]
+lista = [
+    "1 | shaalu | NÓ shaal | verbo | ask for | sujeito: ahev; objeto: shalom",
+    "2 | shelom | NÓ shalom | subst. | the peace",
+    "3 | yerushalaim | NÓ yerushalaim | subst. | of Jerusalem",
+    "4 | yishlayu | NÓ shalah | verbo | may they be at ease | sujeito: ahev",
+    "5 | ohavayikh | NÓ ahev | verbo | [those",
+    "5 | ohavayikh | pronome 'who] love you' = yerushalaim",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david", "yah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 שַׁאֲלוּ", "2 שְׁלוֹם", "3 יְרוּשָׁלִָם", "4 יִשְׁלָיוּ", "5 אֹהֲבָיִךְ"]
+morfologia = ["1 shaal Vqv2mp", "2 shalom Ncmsc", "3 yerushalaim Np", "4 shalah Vqi3mp", "5 ahev Vqrmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 122.6"
+palavra = 2
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "the peace"

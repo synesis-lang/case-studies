@@ -1,0 +1,63 @@
+SOURCE @mq_3_5
+END SOURCE
+
+ITEM @mq_3_5
+    verso: Mq 3.5
+    passage: Mic 3:5
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas anunciam o bem a quem lhes dá comida
+    contexto: engano
+    trecho_kjv: they even prepare war against him
+    trecho_he: הַנְּבִיאִים הַמַּתְעִים אֶת־עַמִּי הַנֹּשְׁכִים בְּשִׁנֵּיהֶם וְקָרְאוּ שָׁלוֹם
+    evidencia: they é o sujeito do verbo qara (they proclaim) que se refere aos navi (prophets); shalom (peace) é o objeto direto de qara, o que os profetas proclamam.
+    chain: navi -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como "Peace" isolado, sem verbo correspondente; o hebraico tem veqaru ("they proclaim") como verbo.
+    estado: proposed
+END ITEM
+
+ITEM @mq_3_5
+    verso: Mq 3.5
+    passage: Mic 3:5
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas anunciam o bem a quem lhes dá comida
+    contexto: engano
+    trecho_kjv: they even prepare war against him
+    trecho_he: שָׁלוֹם וַאֲשֶׁר לֹא־יִתֵּן עַל־פִּיהֶם וְקִדְּשׁוּ עָלָיו מִלְחָמָה
+    evidencia: they é o sujeito do verbo qadash_v (they consecrate/prepare) que se refere aos navi (prophets); milchamah (war) é o objeto direto de qadash_v, em antítese com shalom (peace) que os mesmos profetas proclamam.
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: A KJV traduz qadash_v como "prepare"; o hebraico literalmente significa "consecram" ou "santificam" guerra.
+    estado: to_confirm
+    revisao: Revisão automática: os profetas clamam 'shalom' e 'preparam milchamah' contra quem não lhes dá na boca; a antítese é retórica e implícita, não coordenada explicitamente.
+END ITEM
+
+ITEM @mq_3_5
+    verso: Mq 3.5
+    passage: Mic 3:5
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas anunciam o bem a quem lhes dá comida
+    contexto: engano
+    trecho_kjv: they even prepare war against him
+    trecho_he: וְקָרְאוּ שָׁלוֹם
+    evidencia: 'veqaru' tem 'objeto: shalom'
+    chain: qara -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

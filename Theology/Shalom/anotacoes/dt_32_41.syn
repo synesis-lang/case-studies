@@ -1,0 +1,62 @@
+SOURCE @dt_32_41
+END SOURCE
+
+ITEM @dt_32_41
+    verso: Dt 32.41
+    passage: Deu 32:41
+    palavra: 12
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará aos que o odeiam
+    contexto: retribuicao
+    trecho_kjv: I will render vengeance to mine enemies, and will reward them that hate me
+    trecho_he: אֲשַׁלֵּם
+    evidencia: [implícito] I (yhwh) é o sujeito do verbo ashalem (shalam), 'eu pagarei'; os que o odeiam (sane) são o objeto da ação de pagar.
+    chain: yhwh -> EXERCE -> shalam
+    nota: A raiz שׁלם aqui tem o sentido de 'pagar, retribuir', não de conceder bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @dt_32_41
+    verso: Dt 32.41
+    passage: Deu 32:41
+    palavra: 12
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará aos que o odeiam
+    contexto: retribuicao
+    trecho_kjv: I will render vengeance to mine enemies, and will reward them that hate me
+    trecho_he: וְלִמְשַׂנְאַי אֲשַׁלֵּם
+    evidencia: I (yhwh) é o sujeito do verbo ashalem (shalam), 'eu pagarei'; os que o odeiam (sane) são o objeto da ação de pagar.
+    chain: shalam -> DIRIGE_SE_A -> sane
+    nota: A raiz שׁלם aqui tem o sentido de 'pagar, retribuir', não de conceder bem-estar.
+    estado: proposed
+END ITEM
+
+ITEM @dt_32_41
+    verso: Dt 32.41
+    passage: Deu 32:41
+    palavra: 12
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    lema: shalam
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz que pagará aos que o odeiam
+    contexto: retribuicao
+    trecho_kjv: If I whet my glittering sword, and mine hand take hold on judgment; I will render vengeance to mine enemies, and will reward them that hate me.
+    trecho_he: אָשִׁיב נָקָם לְצָרָי וְלִמְשַׂנְאַי אֲשַׁלֵּם
+    evidencia: "ashiv naqam letsaray velimsanay ashalem" — os dois verbos em 1ª pessoa coordenados por waw
+    chain: shuv -> ASSOCIA_SE_A -> shalam
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

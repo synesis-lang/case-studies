@@ -1,0 +1,22 @@
+SOURCE @et_2_11
+END SOURCE
+
+ITEM @et_2_11
+    verso: Et 2.11
+    palavra: 12
+    lema: shalom
+    termo_kjv: did
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mordecai anda diante do pátio para saber de Ester
+    trecho_kjv: to know how Esther did, and what should become of her
+    evidencia: [implícito] Mordecai é o sujeito do infinitivo ladaat (yada), que tem shelom como objeto direto; o verbo saber (yada) governa tanto shelom quanto asah.
+    chain: mordokhay -> DESEJA -> shalom -> DIRIGE_SE_A -> ester
+    nota: A KJV traduz shelom com o verbo "did" em "how Esther did", perdendo o substantivo hebraico.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: לָדַעַת אֶת־שְׁלוֹם אֶסְתֵּר
+    passage: Est 2:11
+    contexto: Et 2.8-14
+    estado: proposed
+END ITEM

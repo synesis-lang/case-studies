@@ -1,0 +1,82 @@
+SOURCE @is_57_18
+END SOURCE
+
+ITEM @is_57_18
+    verso: Is 57.18
+    passage: Isa 57:18
+    palavra: 5
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cura o povo e restitui consolo a quem chora
+    contexto: saude; promessa
+    trecho_kjv: I will lead him also, and restore comforts unto him and to his mourners
+    trecho_he: וַאֲשַׁלֵּם
+    evidencia: [implícito] I é o sujeito da primeira pessoa do verbo shalam (vaashalem), ação declarada por yhwh no contexto; nichumim (nichumim) é o objeto direto, o que é restaurado; lo é o sufixo pronominal referente a am, beneficiário da restauração; velaavelayv inclui os enlutados (avel_a) como segundo beneficiário.
+    chain: ramom -> CONCEDE -> shalam
+    nota: O verbo shalam em Hiphil significa 'restaurar, fazer voltar'; a KJV traduz 'restore'. O objeto nichumim ('consolações') é no plural, indicando consolações completas e renovadas.
+    estado: proposed
+END ITEM
+
+ITEM @is_57_18
+    verso: Is 57.18
+    passage: Isa 57:18
+    palavra: 5
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cura o povo e restitui consolo a quem chora
+    contexto: saude; promessa
+    trecho_kjv: I will lead him also, and restore comforts unto him and to his mourners
+    trecho_he: וַאֲשַׁלֵּם נִחֻמִים
+    evidencia: I é o sujeito da primeira pessoa do verbo shalam (vaashalem), ação declarada por yhwh no contexto; nichumim (nichumim) é o objeto direto, o que é restaurado; lo é o sufixo pronominal referente a am, beneficiário da restauração; velaavelayv inclui os enlutados (avel_a) como segundo beneficiário.
+    chain: shalam -> INCIDE_SOBRE -> nichumim
+    nota: O verbo shalam em Hiphil significa 'restaurar, fazer voltar'; a KJV traduz 'restore'. O objeto nichumim ('consolações') é no plural, indicando consolações completas e renovadas.
+    estado: proposed
+END ITEM
+
+ITEM @is_57_18
+    verso: Is 57.18
+    passage: Isa 57:18
+    palavra: 5
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cura o povo e restitui consolo a quem chora
+    contexto: saude; promessa
+    trecho_kjv: I will lead him also, and restore comforts unto him and to his mourners
+    trecho_he: וַאֲשַׁלֵּם
+    evidencia: [implícito] I é o sujeito da primeira pessoa do verbo shalam (vaashalem), ação declarada por yhwh no contexto; nichumim (nichumim) é o objeto direto, o que é restaurado; lo é o sufixo pronominal referente a am, beneficiário da restauração; velaavelayv inclui os enlutados (avel_a) como segundo beneficiário.
+    chain: shalam -> DIRIGE_SE_A -> am
+    nota: O verbo shalam em Hiphil significa 'restaurar, fazer voltar'; a KJV traduz 'restore'. O objeto nichumim ('consolações') é no plural, indicando consolações completas e renovadas.
+    estado: proposed
+END ITEM
+
+ITEM @is_57_18
+    verso: Is 57.18
+    passage: Isa 57:18
+    palavra: 5
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cura o povo e restitui consolo a quem chora
+    contexto: saude; promessa
+    trecho_kjv: I will lead him also, and restore comforts unto him and to his mourners
+    trecho_he: וַאֲשַׁלֵּם נִחֻמִים לוֹ וְלַאֲבֵלָיו
+    evidencia: I é o sujeito da primeira pessoa do verbo shalam (vaashalem), ação declarada por yhwh no contexto; nichumim (nichumim) é o objeto direto, o que é restaurado; lo é o sufixo pronominal referente a am, beneficiário da restauração; velaavelayv inclui os enlutados (avel_a) como segundo beneficiário.
+    chain: shalam -> DIRIGE_SE_A -> avel_a
+    nota: O verbo shalam em Hiphil significa 'restaurar, fazer voltar'; a KJV traduz 'restore'. O objeto nichumim ('consolações') é no plural, indicando consolações completas e renovadas.
+    estado: proposed
+END ITEM

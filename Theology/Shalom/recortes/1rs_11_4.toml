@@ -1,0 +1,59 @@
+# Recorte 1Rs 11.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_11_4"
+versos = "1Rs 11.4"
+passage = "1Ki 11:4"
+contexto = "1Rs 11.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 11.4"
+kjv = "For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the LORD his God, as was the heart of David his father."
+he = "וַיְהִי לְעֵת זִקְנַת שְׁלֹמֹה נָשָׁיו הִטּוּ אֶת־לְבָבוֹ אַחֲרֵי אֱלֹהִים אֲחֵרִים וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה אֱלֹהָיו כִּלְבַב דָּוִיד אָבִיו׃"
+translit = "vayhi leet ziqnat shelomoh nashayv hitu et levavo achare elohim acherim velo hayah levavo shalem im YHWH elohayv kilvav david aviv"
+contexto_referencia = "1Rs 11.1-7"
+contexto_kjv = "(1) But king Solomon loved many strange women, together with the daughter of Pharaoh, women of the Moabites, Ammonites, Edomites, Zidonians, and Hittites; (2) Of the nations concerning which the LORD said unto the children of Israel, Ye shall not go in to them, neither shall they come in unto you: for surely they will turn away your heart after their gods: Solomon clave unto these in love. (3) And he had seven hundred wives, princesses, and three hundred concubines: and his wives turned away his heart. (4) For it came to pass, when Solomon was old, that his wives turned away his heart after other gods: and his heart was not perfect with the LORD his God, as was the heart of David his father. (5) For Solomon went after Ashtoreth the goddess of the Zidonians, and after Milcom the abomination of the Ammonites. (6) And Solomon did evil in the sight of the LORD, and went not fully after the LORD, as did David his father. (7) Then did Solomon build an high place for Chemosh, the abomination of Moab, in the hill that is before Jerusalem, and for Molech, the abomination of the children of Ammon."
+
+[palavras]
+lista = [
+    "1 | vayhi | NÓ hayah | verbo | it was",
+    "2 | leet | NÓ et_n | subst. | the time",
+    "3 | ziqnat | NÓ ziqnah | subst. | of the old age",
+    "4 | shelomoh | NÓ shelomoh | subst. | of Solomon",
+    "5 | nashayv | NÓ ishah | subst. | wives",
+    "5 | nashayv | pronome 'his' = shelomoh",
+    "6 | hitu | NÓ natah | verbo | they turned aside | sujeito: levav",
+    "8 | levavo | NÓ levav | subst. | heart",
+    "8 | levavo | pronome 'his' = shelomoh",
+    "10 | elohim | NÓ elohim | subst. | gods",
+    "11 | acherim | NÓ acher | adj. | other",
+    "13 | hayah | NÓ hayah | verbo | it was | sujeito: levav",
+    "14 | levavo | NÓ levav | subst. | heart",
+    "14 | levavo | pronome 'his' = shelomoh",
+    "15 | shalem | NÓ shalem | adj. | complete",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | elohayv | NÓ elohim | subst. | God",
+    "18 | elohayv | pronome 'his' = shelomoh",
+    "19 | kilvav | NÓ levav | subst. | the heart",
+    "20 | david | NÓ david | subst. | of David",
+    "21 | aviv | NÓ av | subst. | father",
+    "21 | aviv | pronome 'his' = shelomoh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["amon_n", "ashtoret", "kemosh", "milkom", "moav", "molekh", "paroh", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וַיְהִי", "2 לְעֵת", "3 זִקְנַת", "4 שְׁלֹמֹה", "5 נָשָׁיו", "6 הִטּוּ", "7 אֶת־", "8 לְבָבוֹ", "9 אַחֲרֵי", "10 אֱלֹהִים", "11 אֲחֵרִים", "12 וְלֹא־", "13 הָיָה", "14 לְבָבוֹ", "15 שָׁלֵם", "16 עִם־", "17 יְהוָה", "18 אֱלֹהָיו", "19 כִּלְבַב", "20 דָּוִיד", "21 אָבִיו"]
+morfologia = ["1 hayah Vqw3ms", "2 et_n Ncbsc", "3 ziqnah Ncfsc", "4 shelomoh Np", "5 ishah Ncfpc sufixo", "6 natah Vhp3cp", "8 levav Ncmsc sufixo", "10 elohim Ncmpa", "11 acher Aampa", "13 hayah Vqp3ms", "14 levav Ncmsc sufixo", "15 shalem Aamsa", "17 yhwh Np", "18 elohim Ncmpc sufixo", "19 levav Ncmsc", "20 david Np", "21 av Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 11.4"
+palavra = 15
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

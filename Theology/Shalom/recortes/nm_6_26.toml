@@ -1,0 +1,45 @@
+# Recorte Nm 6.26 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_6_26"
+versos = "Nm 6.26"
+passage = "Num 6:26"
+contexto = "Nm 6.23-7.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 6.26"
+kjv = "The LORD lift up his countenance upon thee, and give thee peace."
+he = "יִשָּׂא יְהוָה פָּנָיו אֵלֶיךָ וְיָשֵׂם לְךָ שָׁלוֹם׃"
+translit = "yisa YHWH panayv elekha veyasem lekha shalom"
+contexto_referencia = "Nm 6.23-7.2"
+contexto_kjv = "(23) Speak unto Aaron and unto his sons, saying, On this wise ye shall bless the children of Israel, saying unto them, (24) The LORD bless thee, and keep thee: (25) The LORD make his face shine upon thee, and be gracious unto thee: (26) The LORD lift up his countenance upon thee, and give thee peace. (27) And they shall put my name upon the children of Israel; and I will bless them. (1) And it came to pass on the day that Moses had fully set up the tabernacle, and had anointed it, and sanctified it, and all the instruments thereof, both the altar and all the vessels thereof, and had anointed them, and sanctified them; (2) That the princes of Israel, heads of the house of their fathers, who were the princes of the tribes, and were over them that were numbered, offered:"
+
+[palavras]
+lista = [
+    "1 | yisa | NÓ nasa_v | verbo | may he lift up | sujeito: yhwh; objeto: paneh",
+    "2 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "3 | panayv | NÓ paneh | subst. | face",
+    "3 | panayv | pronome 'his' = yhwh",
+    "4 | elekha | pronome 'you' = ben_n",
+    "5 | veyasem | NÓ sym | verbo | may he appoint | sujeito: yhwh; objeto: shalom",
+    "6 | lekha | pronome 'you' = ben_n",
+    "7 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = ["aharon", "mosheh", "yisrael"]
+
+[analise]
+formas = ["1 יִשָּׂא", "2 יְהוָה", "3 פָּנָיו", "4 אֵלֶיךָ", "5 וְיָשֵׂם", "6 לְךָ", "7 שָׁלוֹם"]
+morfologia = ["1 nasa_v Vqj3ms", "2 yhwh Np", "3 paneh Ncbpc sufixo", "5 sym Vqj3ms", "7 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Nm 6.26"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

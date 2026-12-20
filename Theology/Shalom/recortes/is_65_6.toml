@@ -1,0 +1,56 @@
+# Recorte Is 65.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_65_6"
+versos = "Is 65.6"
+passage = "Isa 65:6"
+contexto = "Is 65.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 65.6"
+kjv = "Behold, it is written before me: I will not keep silence, but will recompense, even recompense into their bosom,"
+he = "הִנֵּה כְתוּבָה לְפָנָי לֹא אֶחֱשֶׂה כִּי אִם־שִׁלַּמְתִּי וְשִׁלַּמְתִּי עַל־חֵיקָם׃"
+translit = "hineh khetuvah lefanay lo echeseh ki im shilamti veshilamti al cheqam"
+contexto_referencia = "Is 65.3-9"
+contexto_kjv = "(3) A people that provoketh me to anger continually to my face; that sacrificeth in gardens, and burneth incense upon altars of brick; (4) Which remain among the graves, and lodge in the monuments, which eat swine's flesh, and broth of abominable things is in their vessels; (5) Which say, Stand by thyself, come not near to me; for I am holier than thou. These are a smoke in my nose, a fire that burneth all the day. (6) Behold, it is written before me: I will not keep silence, but will recompense, even recompense into their bosom, (7) Your iniquities, and the iniquities of your fathers together, saith the LORD, which have burned incense upon the mountains, and blasphemed me upon the hills: therefore will I measure their former work into their bosom. (8) Thus saith the LORD, As the new wine is found in the cluster, and one saith, Destroy it not; for a blessing is in it: so will I do for my servants' sakes, that I may not destroy them all. (9) And I will bring forth a seed out of Jacob, and out of Judah an inheritor of my mountains: and mine elect shall inherit it, and my servants shall dwell there."
+
+[palavras]
+lista = [
+    "2 | khetuvah | NÓ katav | verbo | [it is] written",
+    "3 | lefanay | NÓ paneh | subst. | ",
+    "3 | lefanay | pronome 'me' = yhwh",
+    "5 | echeseh | NÓ chashah | verbo | I will be silent | sujeito: yhwh",
+    "8 | shilamti | NÓ shalam | verbo | I will repay | sujeito: yhwh",
+    "9 | veshilamti | NÓ shalam | verbo | I will repay | sujeito: yhwh; objeto: avon",
+    "11 | cheqam | NÓ cheq | subst. | bosom",
+    "11 | cheqam | pronome 'their' = am",
+]
+referentes_fora_do_verso = ["am", "avon", "yhwh"]
+nomes_no_contexto = ["yaaqov", "yehudah"]
+
+[analise]
+formas = ["1 הִנֵּה", "2 כְתוּבָה", "3 לְפָנָי", "4 לֹא", "5 אֶחֱשֶׂה", "6 כִּי", "7 אִם־", "8 שִׁלַּמְתִּי", "9 וְשִׁלַּמְתִּי", "10 עַל־", "11 חֵיקָם"]
+morfologia = ["2 katav Vqsfsa", "3 paneh Ncbpc sufixo", "5 chashah Vqi1cs", "8 shalam Vpp1cs", "9 shalam Vpq1cs", "11 cheq Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 65.6"
+palavra = 8
+forma_he = "שִׁלַּמְתִּי"
+translit = "shilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpp1cs"
+termo_kjv = "recompense"
+glosa = "I will repay"
+
+[[ocorrencias]]
+verso = "Is 65.6"
+palavra = 9
+forma_he = "וְשִׁלַּמְתִּי"
+translit = "veshilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq1cs"
+termo_kjv = "recompense"
+glosa = "I will repay"

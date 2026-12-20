@@ -1,0 +1,41 @@
+SOURCE @ex_22_3
+END SOURCE
+
+ITEM @ex_22_3
+    verso: Ex 22.3
+    palavra: 7
+    lema: shalam
+    termo_kjv: full
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão morto pelo dono ao ver a luz do sol
+    trecho_kjv: If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution
+    evidencia: shall (shalem) é particípio pausal que qualifica o verbo yeshalem (palavra 8) como certeza; o ladrão (ganav) é o sujeito implícito da restituição.
+    chain: shalem -> QUALIFICA -> shalam
+    nota: O particípio shalem funciona como intensificador do verbo finite yeshalem; a KJV traduz 'full' como advérbio.
+    forma_he: שַׁלֵּם
+    translit: shalem
+    trecho_he: שַׁלֵּם יְשַׁלֵּם
+    passage: Exo 22:3
+    contexto: Ex 21.36-22.6
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_3
+    verso: Ex 22.3
+    palavra: 8
+    lema: shalam
+    termo_kjv: restitution
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão morto pelo dono ao ver a luz do sol
+    trecho_kjv: for he should make full restitution
+    evidencia: O sujeito do verbo yeshalem (palavra 8) é ganav, implícito no contexto do ladrão morto; o verbo diz que ele fará a restituição.
+    chain: ganav -> EXERCE -> shalam
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם
+    passage: Exo 22:3
+    contexto: Ex 21.36-22.6
+    estado: proposed
+END ITEM

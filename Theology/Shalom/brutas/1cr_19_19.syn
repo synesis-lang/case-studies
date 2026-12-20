@@ -1,0 +1,22 @@
+SOURCE @1cr_19_19
+END SOURCE
+
+ITEM @1cr_19_19
+    verso: 1Cr 19.19
+    palavra: 8
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: servos de Hadarezer fazem aliança com David após derrota
+    trecho_kjv: they made peace with David, and became his servants
+    evidencia: the servants (aved) de Hadarezer são o sujeito do verbo shalam (vayashlimu); they made peace with David, e o preposition im liga o ato ao destinatário david
+    chain: eved -> EXERCE -> shalam -> DIRIGE_SE_A -> david
+    nota: O hebraico usa o hifil vayashlimu (fazer fazer concordar, estabelecer), traduzido na KJV como 'made peace'. O resultado da aliança é a servidão: o mesmo sujeito (aved) passa a servir david (avad_h5647), o que não é registrado como cadeia separada por não haver relação sintática direta com o lema.
+    forma_he: וַיַּשְׁלִימוּ
+    translit: vayashlimu
+    trecho_he: וַיַּשְׁלִימוּ עִם־דָּוִיד
+    passage: 1Ch 19:19
+    contexto: 1Cr 19.16-20.3
+    estado: proposed
+END ITEM

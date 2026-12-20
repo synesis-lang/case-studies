@@ -1,0 +1,22 @@
+SOURCE @sl_66_13
+END SOURCE
+
+ITEM @sl_66_13
+    verso: Sl 66.13
+    palavra: 4
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: cantor promete pagar votos diante da casa de Deus
+    trecho_kjv: I will pay thee my vows
+    evidencia: [implícito] I é o sujeito da forma verbal pi'el ashalem (shalam), em primeira pessoa singular; the (elohim) é o destinatário do verbo, indicado pelo sufixo lekha; nedaray (neder) é o objeto direto do verbo, o que se paga.
+    chain: elohim -> DIRIGE_SE_A -> shalam -> INCIDE_SOBRE -> neder
+    nota: O verbo shalam aqui tem sentido de 'pagar' (cumprir um voto), não de 'estar em paz'; a KJV traduz 'pay'.
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    trecho_he: אָבוֹא בֵיתְךָ בְעוֹלוֹת אֲשַׁלֵּם לְךָ נְדָרָי׃
+    passage: Psa 66:13
+    contexto: Sl 66.10-16
+    estado: proposed
+END ITEM

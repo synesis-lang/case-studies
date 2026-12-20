@@ -1,0 +1,50 @@
+# Recorte Ex 22.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_7"
+versos = "Ex 22.7"
+passage = "Exo 22:7"
+contexto = "Ex 22.4-10"
+verso_hebraico = "22.6"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.7"
+kjv = "If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double."
+he = "כִּי־יִתֵּן אִישׁ אֶל־רֵעֵהוּ כֶּסֶף אוֹ־כֵלִים לִשְׁמֹר וְגֻנַּב מִבֵּית הָאִישׁ אִם־יִמָּצֵא הַגַּנָּב יְשַׁלֵּם שְׁנָיִם׃"
+translit = "ki yiten ish el reehu kesef o khelim lishmor vegunav mibet haish im yimatse haganav yeshalem shenayim"
+contexto_referencia = "Ex 22.4-10"
+contexto_kjv = "(4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double. (5) If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution. (6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution. (7) If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double. (8) If the thief be not found, then the master of the house shall be brought unto the judges, to see whether he have put his hand unto his neighbour's goods. (9) For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing, which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour. (10) If a man deliver unto his neighbour an ass, or an ox, or a sheep, or any beast, to keep; and it die, or be hurt, or driven away, no man seeing it:"
+
+[palavras]
+lista = [
+    "2 | yiten | NÓ natan_v | verbo | he will give | sujeito: ish; objeto: kesef, keli",
+    "3 | ish | NÓ ish | subst. | anyone",
+    "5 | reehu | NÓ rea | subst. | neighbor",
+    "5 | reehu | pronome 'his' = ish",
+    "6 | kesef | NÓ kesef | subst. | money",
+    "8 | khelim | NÓ keli | subst. | articles",
+    "9 | lishmor | NÓ shamar | verbo | keep [them] | sujeito: rea; objeto: kesef, keli",
+    "10 | vegunav | NÓ ganav_v | verbo | it will be stolen | sujeito: kesef, keli; objeto: kesef, keli",
+    "11 | mibet | NÓ bayit | subst. | the house",
+    "12 | haish | NÓ ish | subst. | the person",
+    "14 | yimatse | NÓ matsa | verbo | he will be found | objeto: ganav",
+    "15 | haganav | NÓ ganav | subst. | thief",
+    "16 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: ganav",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי־", "2 יִתֵּן", "3 אִישׁ", "4 אֶל־", "5 רֵעֵהוּ", "6 כֶּסֶף", "7 אוֹ־", "8 כֵלִים", "9 לִשְׁמֹר", "10 וְגֻנַּב", "11 מִבֵּית", "12 הָאִישׁ", "13 אִם־", "14 יִמָּצֵא", "15 הַגַּנָּב", "16 יְשַׁלֵּם", "17 שְׁנָיִם"]
+morfologia = ["2 natan_v Vqi3ms", "3 ish Ncmsa", "5 rea Ncmsc sufixo", "6 kesef Ncmsa", "8 keli Ncmpa", "9 shamar Vqc", "10 ganav_v VPq3ms", "11 bayit Ncmsc", "12 ish Ncmsa", "14 matsa VNi3ms", "15 ganav Ncmsa", "16 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.7"
+palavra = 16
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "pay"
+glosa = "he will make restitution"

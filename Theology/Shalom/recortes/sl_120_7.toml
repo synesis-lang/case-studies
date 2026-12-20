@@ -1,0 +1,41 @@
+# Recorte Sl 120.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_120_7"
+versos = "Sl 120.7"
+passage = "Psa 120:7"
+contexto = "Sl 120.4-121.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 120.7"
+kjv = "I am for peace: but when I speak, they are for war."
+he = "אֲנִי־שָׁלוֹם וְכִי אֲדַבֵּר הֵמָּה לַמִּלְחָמָה׃"
+translit = "ani shalom vekhi adaber hemah lamilchamah"
+contexto_referencia = "Sl 120.4-121.3"
+contexto_kjv = "(4) Sharp arrows of the mighty, with coals of juniper. (5) Woe is me, that I sojourn in Mesech, that I dwell in the tents of Kedar! (6) My soul hath long dwelt with him that hateth peace. (7) I am for peace: but when I speak, they are for war. (1) I will lift up mine eyes unto the hills, from whence cometh my help. (2) My help cometh from the LORD, which made heaven and earth. (3) He will not suffer thy foot to be moved: he that keepeth thee will not slumber."
+
+[palavras]
+lista = [
+    "2 | shalom | NÓ shalom | subst. | [am] peace",
+    "4 | adaber | NÓ davar_v | verbo | I speak",
+    "5 | hemah | pronome 'they' = sane",
+    "6 | lamilchamah | NÓ milchamah | subst. | war",
+]
+referentes_fora_do_verso = ["sane"]
+nomes_no_contexto = ["meshekh", "qedar", "yhwh"]
+
+[analise]
+formas = ["1 אֲנִי־", "2 שָׁלוֹם", "3 וְכִי", "4 אֲדַבֵּר", "5 הֵמָּה", "6 לַמִּלְחָמָה"]
+morfologia = ["2 shalom Ncmsa", "4 davar_v Vpi1cs", "6 milchamah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Sl 120.7"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "[am] peace"

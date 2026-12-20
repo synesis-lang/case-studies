@@ -1,0 +1,46 @@
+# Recorte Is 54.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_54_13"
+versos = "Is 54.13"
+passage = "Isa 54:13"
+contexto = "Is 54.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 54.13"
+kjv = "And all thy children shall be taught of the LORD; and great shall be the peace of thy children."
+he = "וְכָל־בָּנַיִךְ לִמּוּדֵי יְהוָה וְרַב שְׁלוֹם בָּנָיִךְ׃"
+translit = "vekhal banayikh limude YHWH verav shelom banayikh"
+contexto_referencia = "Is 54.10-16"
+contexto_kjv = "(10) For the mountains shall depart, and the hills be removed; but my kindness shall not depart from thee, neither shall the covenant of my peace be removed, saith the LORD that hath mercy on thee. (11) O thou afflicted, tossed with tempest, and not comforted, behold, I will lay thy stones with fair colours, and lay thy foundations with sapphires. (12) And I will make thy windows of agates, and thy gates of carbuncles, and all thy borders of pleasant stones. (13) And all thy children shall be taught of the LORD; and great shall be the peace of thy children. (14) In righteousness shalt thou be established: thou shalt be far from oppression; for thou shalt not fear: and from terror; for it shall not come near thee. (15) Behold, they shall surely gather together, but not by me: whosoever shall gather together against thee shall fall for thy sake. (16) Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy."
+
+[palavras]
+lista = [
+    "1 | vekhal | NÓ kol | subst. | all",
+    "2 | banayikh | NÓ ben_n | subst. | children",
+    "2 | banayikh | pronome 'your' = ani",
+    "3 | limude | NÓ limud | adj. | [will be] disciples",
+    "4 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "5 | verav | NÓ rav_a | adj. | [will be] great",
+    "6 | shelom | NÓ shalom | subst. | the peace",
+    "7 | banayikh | NÓ ben_n | subst. | your children",
+    "7 | banayikh | pronome 'your' = ani",
+]
+referentes_fora_do_verso = ["ani"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְכָל־", "2 בָּנַיִךְ", "3 לִמּוּדֵי", "4 יְהוָה", "5 וְרַב", "6 שְׁלוֹם", "7 בָּנָיִךְ"]
+morfologia = ["1 kol Ncmsc", "2 ben_n Ncmpc sufixo", "3 limud Aampc", "4 yhwh Np", "5 rav_a Aamsa", "6 shalom Ncmsc", "7 ben_n Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 54.13"
+palavra = 6
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "the peace"

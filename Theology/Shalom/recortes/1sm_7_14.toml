@@ -1,0 +1,55 @@
+# Recorte 1Sm 7.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_7_14"
+versos = "1Sm 7.14"
+passage = "1Sa 7:14"
+contexto = "1Sm 7.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 7.14"
+kjv = "And the cities which the Philistines had taken from Israel were restored to Israel, from Ekron even unto Gath; and the coasts thereof did Israel deliver out of the hands of the Philistines. And there was peace between Israel and the Amorites."
+he = "וַתָּשֹׁבְנָה הֶעָרִים אֲשֶׁר לָקְחוּ־פְלִשְׁתִּים מֵאֵת יִשְׂרָאֵל לְיִשְׂרָאֵל מֵעֶקְרוֹן וְעַד־גַּת וְאֶת־גְּבוּלָן הִצִּיל יִשְׂרָאֵל מִיַּד פְּלִשְׁתִּים וַיְהִי שָׁלוֹם בֵּין יִשְׂרָאֵל וּבֵין הָאֱמֹרִי׃"
+translit = "vatashovnah hearim asher laqchu felishtim meet yisrael leyisrael meeqron vead gat veet gevulan hitsil yisrael miyad pelishtim vayhi shalom ben yisrael uven haemori"
+contexto_referencia = "1Sm 7.11-17"
+contexto_kjv = "(11) And the men of Israel went out of Mizpeh, and pursued the Philistines, and smote them, until they came under Beth-car. (12) Then Samuel took a stone, and set it between Mizpeh and Shen, and called the name of it Eben-ezer, saying, Hitherto hath the LORD helped us. (13) So the Philistines were subdued, and they came no more into the coast of Israel: and the hand of the LORD was against the Philistines all the days of Samuel. (14) And the cities which the Philistines had taken from Israel were restored to Israel, from Ekron even unto Gath; and the coasts thereof did Israel deliver out of the hands of the Philistines. And there was peace between Israel and the Amorites. (15) And Samuel judged Israel all the days of his life. (16) And he went from year to year in circuit to Beth-el, and Gilgal, and Mizpeh, and judged Israel in all those places. (17) And his return was to Ramah; for there was his house; and there he judged Israel; and there he built an altar unto the LORD."
+
+[palavras]
+lista = [
+    "1 | vatashovnah | NÓ shuv | verbo | they went back | sujeito: ir",
+    "2 | hearim | NÓ ir | subst. | cities",
+    "4 | laqchu | NÓ laqach | verbo | they had taken | sujeito: pelishti; objeto: ir",
+    "5 | felishtim | NÓ pelishti | subst. | [the] Philistines",
+    "7 | yisrael | NÓ yisrael | subst. | Israel",
+    "8 | leyisrael | NÓ yisrael | subst. | Israel",
+    "9 | meeqron | NÓ eqron | subst. | Ekron",
+    "11 | gat | NÓ gat | subst. | Gath",
+    "13 | gevulan | NÓ gevul | subst. | territory",
+    "13 | gevulan | pronome 'their' = ir",
+    "14 | hitsil | NÓ natsal | verbo | it delivered | sujeito: gevul",
+    "15 | yisrael | NÓ yisrael | subst. | Israel",
+    "16 | miyad | NÓ yad | subst. | the hand",
+    "17 | pelishtim | NÓ pelishti | subst. | of [the] Philistines",
+    "18 | vayhi | NÓ hayah | verbo | it was | sujeito: shalom",
+    "19 | shalom | NÓ shalom | subst. | peace",
+    "21 | yisrael | NÓ yisrael | subst. | Israel",
+    "23 | haemori | NÓ emori | subst. | Amorite[s]",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bet", "bet_h1033", "even_h72", "gilgal", "mitspah", "ramah", "shemuel", "shen_n", "yhwh"]
+
+[analise]
+formas = ["1 וַתָּשֹׁבְנָה", "2 הֶעָרִים", "3 אֲשֶׁר", "4 לָקְחוּ־", "5 פְלִשְׁתִּים", "6 מֵאֵת", "7 יִשְׂרָאֵל", "8 לְיִשְׂרָאֵל", "9 מֵעֶקְרוֹן", "10 וְעַד־", "11 גַּת", "12 וְאֶת־", "13 גְּבוּלָן", "14 הִצִּיל", "15 יִשְׂרָאֵל", "16 מִיַּד", "17 פְּלִשְׁתִּים", "18 וַיְהִי", "19 שָׁלוֹם", "20 בֵּין", "21 יִשְׂרָאֵל", "22 וּבֵין", "23 הָאֱמֹרִי"]
+morfologia = ["1 shuv Vqw3fp", "2 ir Ncfpa", "4 laqach Vqp3cp", "5 pelishti Ngmpa", "7 yisrael Np", "8 yisrael Np", "9 eqron Np", "11 gat Np", "13 gevul Ncmsc sufixo", "14 natsal Vhp3ms", "15 yisrael Np", "16 yad Ncbsc", "17 pelishti Ngmpa", "18 hayah Vqw3ms", "19 shalom Ncmsa", "21 yisrael Np", "23 emori Ngmsa"]
+
+[[ocorrencias]]
+verso = "1Sm 7.14"
+palavra = 19
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

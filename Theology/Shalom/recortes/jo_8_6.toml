@@ -1,0 +1,46 @@
+# Recorte Jó 8.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_8_6"
+versos = "Jó 8.6"
+passage = "Job 8:6"
+contexto = "Jó 8.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 8.6"
+kjv = "If thou wert pure and upright; surely now he would awake for thee, and make the habitation of thy righteousness prosperous."
+he = "אִם־זַךְ וְיָשָׁר אָתָּה כִּי־עַתָּה יָעִיר עָלֶיךָ וְשִׁלַּם נְוַת צִדְקֶךָ׃"
+translit = "im zakh veyashar atah ki atah yair alekha veshilam nevat tsidqekha"
+contexto_referencia = "Jó 8.3-9"
+contexto_kjv = "(3) Doth God pervert judgment? or doth the Almighty pervert justice? (4) If thy children have sinned against him, and he have cast them away for their transgression; (5) If thou wouldest seek unto God betimes, and make thy supplication to the Almighty; (6) If thou wert pure and upright; surely now he would awake for thee, and make the habitation of thy righteousness prosperous. (7) Though thy beginning was small, yet thy latter end should greatly increase. (8) For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers: (9) (For we are but of yesterday, and know nothing, because our days upon earth are a shadow:)"
+
+[palavras]
+lista = [
+    "2 | zakh | NÓ zakh | adj. | [are] pure",
+    "3 | veyashar | NÓ yashar_a | adj. | upright",
+    "4 | atah | pronome 'you' = iyov",
+    "7 | yair | NÓ ur | verbo | he will awake | sujeito: shaday",
+    "8 | alekha | pronome 'you' = iyov",
+    "9 | veshilam | NÓ shalam | verbo | he will restore | sujeito: shaday; objeto: navah",
+    "10 | nevat | NÓ navah | subst. | the abode",
+    "11 | tsidqekha | NÓ tsedeq | subst. | your righteousness",
+    "11 | tsidqekha | pronome 'your' = iyov",
+]
+referentes_fora_do_verso = ["iyov", "shaday"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אִם־", "2 זַךְ", "3 וְיָשָׁר", "4 אָתָּה", "5 כִּי־", "6 עַתָּה", "7 יָעִיר", "8 עָלֶיךָ", "9 וְשִׁלַּם", "10 נְוַת", "11 צִדְקֶךָ"]
+morfologia = ["2 zakh Aamsa", "3 yashar_a Aamsa", "7 ur Vhi3ms", "9 shalam Vpq3ms", "10 navah Ncbsc", "11 tsedeq Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jó 8.6"
+palavra = 9
+forma_he = "וְשִׁלַּם"
+translit = "veshilam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq3ms"
+termo_kjv = "prosperous"
+glosa = "he will restore"

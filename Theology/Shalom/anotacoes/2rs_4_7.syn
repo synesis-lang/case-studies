@@ -1,0 +1,42 @@
+SOURCE @2rs_4_7
+END SOURCE
+
+ITEM @2rs_4_7
+    verso: 2Rs 4.7
+    passage: 2Ki 4:7
+    palavra: 10
+    forma_he: וְשַׁלְּמִי
+    translit: veshalemi
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: viúva vende o azeite e paga a dívida
+    contexto: restituicao
+    trecho_kjv: Go, sell the oil, and pay thy debt
+    trecho_he: וְשַׁלְּמִי
+    evidencia: [implícito] she é o sujeito da forma verbal veshalemi (shalam), ordem à mulher (ishah); thy debt (neshi) é o objeto direto da cadeia infinitiva et-nishyekh.
+    chain: ishah -> EXERCE -> shalam
+    nota: A KJV traduz pay como infinitivo, enquanto o hebraico é forma verbal (Vpv2fs) na sequência de imperativos lekhi e mikhri.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_7
+    verso: 2Rs 4.7
+    passage: 2Ki 4:7
+    palavra: 10
+    forma_he: וְשַׁלְּמִי
+    translit: veshalemi
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: viúva vende o azeite e paga a dívida
+    contexto: restituicao
+    trecho_kjv: Go, sell the oil, and pay thy debt
+    trecho_he: וְשַׁלְּמִי אֶת־נִשְׁיֵךְ
+    evidencia: she é o sujeito da forma verbal veshalemi (shalam), ordem à mulher (ishah); thy debt (neshi) é o objeto direto da cadeia infinitiva et-nishyekh.
+    chain: shalam -> INCIDE_SOBRE -> neshi
+    nota: A KJV traduz pay como infinitivo, enquanto o hebraico é forma verbal (Vpv2fs) na sequência de imperativos lekhi e mikhri.
+    estado: proposed
+END ITEM

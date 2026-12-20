@@ -1,0 +1,43 @@
+SOURCE @ec_3_8
+END SOURCE
+
+ITEM @ec_3_8
+    verso: Ec 3.8
+    passage: Ecc 3:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: há tempo de guerra e tempo de paz
+    contexto: acordo
+    trecho_kjv: A time to love, and a time to hate; a time of war, and a time of peace
+    trecho_he: וְעֵת שָׁלוֹם
+    evidencia: peace (shalom) é coordenado por veet (conjunção vav) a milchamah (guerra), em paralelismo antitético dentro da série de pares opostos do verso.
+    chain: shalom -> ASSOCIA_SE_A -> et_n
+    nota: O paralelismo com milchamah (guerra) delimita shalom como o polo antitético da guerra, mas o verso não restringe a área da vida a que se aplica.
+    estado: to_confirm
+    revisao: Revisão automática: 'et shalom' é cadeia genitiva ('um tempo de paz'), não coordenação; só se lê série se os 'et' repetidos do verso forem tomados como paralelos.
+END ITEM
+
+ITEM @ec_3_8
+    verso: Ec 3.8
+    passage: Ecc 3:8
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: há tempo de guerra e tempo de paz
+    contexto: acordo
+    trecho_kjv: A time to love, and a time to hate; a time of war, and a time of peace
+    trecho_he: מִלְחָמָה וְעֵת שָׁלוֹם
+    evidencia: peace (shalom) é coordenado por veet (conjunção vav) a milchamah (guerra), em paralelismo antitético dentro da série de pares opostos do verso.
+    chain: shalom -> OPOE_SE_A -> milchamah
+    nota: O paralelismo com milchamah (guerra) delimita shalom como o polo antitético da guerra, mas o verso não restringe a área da vida a que se aplica.
+    estado: proposed
+END ITEM

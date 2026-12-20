@@ -1,0 +1,23 @@
+SOURCE @lv_7_37
+END SOURCE
+
+ITEM @lv_7_37
+    verso: Lv 7.37
+    passage: Lev 7:37
+    palavra: 9
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: aberto
+    situacao: resumo das leis dos sacrifícios
+    contexto: oferta
+    trecho_kjv: This is the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים
+    evidencia: A preposição l- (la) que acompanha hashelamim (shelem) retoma o sujeito torah (hatorah), ligando a lei aos sacrifícios das ofertas pacíficas (zevach shelemim).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: A forma hebraica é plural (shelemim); a KJV traduz 'offerings' no singular.
+    estado: to_confirm
+    revisao: Revisão automática: «ulzevach hashelamim» é cadeia de constructo («o sacrifício das ofertas de paz»), unidade única; não é clareza coordenação em série, mas sim qualificação/genitivo de especificação.
+END ITEM

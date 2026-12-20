@@ -1,0 +1,62 @@
+SOURCE @gn_34_21
+END SOURCE
+
+ITEM @gn_34_21
+    verso: Gn 34.21
+    passage: Gen 34:21
+    palavra: 3
+    forma_he: שְׁלֵמִים
+    translit: shelemim
+    lema: shalem
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: moradores de Siquém dizem que a família de Jacó é pacífica
+    contexto: acordo; convivio
+    trecho_kjv: These men are peaceable with us
+    trecho_he: הָאֲנָשִׁים הָאֵלֶּה שְׁלֵמִים
+    evidencia: the men (ish) é o sujeito do adjetivo peaceable (shalem), e itanu (pronomes 'us' = chamor_n, shekhem_n, ish) indica o grupo com quem a qualidade se declara.
+    chain: ish -> EXERCE -> shalem
+    nota: O adjetivo shalem qualifica o sujeito (ish) e não tem objeto direto; a preposição 'with' (et/itanu) marca o destinatário da relação.
+    estado: proposed
+END ITEM
+
+ITEM @gn_34_21
+    verso: Gn 34.21
+    passage: Gen 34:21
+    palavra: 3
+    forma_he: שְׁלֵמִים
+    translit: shelemim
+    lema: shalem
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: moradores de Siquém dizem que a família de Jacó é pacífica
+    contexto: acordo; convivio
+    trecho_kjv: These men are peaceable with us
+    trecho_he: שְׁלֵמִים
+    evidencia: [implícito] the men (ish) é o sujeito do adjetivo peaceable (shalem), e itanu (pronomes 'us' = chamor_n, shekhem_n, ish) indica o grupo com quem a qualidade se declara.
+    chain: shalem -> DIRIGE_SE_A -> chamor_n
+    nota: O adjetivo shalem qualifica o sujeito (ish) e não tem objeto direto; a preposição 'with' (et/itanu) marca o destinatário da relação.
+    estado: proposed
+END ITEM
+
+ITEM @gn_34_21
+    verso: Gn 34.21
+    passage: Gen 34:21
+    palavra: 3
+    forma_he: שְׁלֵמִים
+    translit: shelemim
+    lema: shalem
+    termo_kjv: peaceable
+    polaridade: afirmada
+    alcance: aberto
+    situacao: moradores de Siquém dizem que a família de Jacó é pacífica
+    contexto: acordo; convivio
+    trecho_kjv: These men are peaceable with us
+    trecho_he: שְׁלֵמִים
+    evidencia: [implícito] the men (ish) é o sujeito do adjetivo peaceable (shalem), e itanu (pronomes 'us' = chamor_n, shekhem_n, ish) indica o grupo com quem a qualidade se declara.
+    chain: shalem -> DIRIGE_SE_A -> shekhem_n
+    nota: O adjetivo shalem qualifica o sujeito (ish) e não tem objeto direto; a preposição 'with' (et/itanu) marca o destinatário da relação.
+    estado: proposed
+END ITEM

@@ -1,0 +1,386 @@
+TEMPLATE shalom_at
+
+# ============================================
+# CAMPOS DE SOURCE
+# ============================================
+
+SOURCE FIELDS
+    REQUIRED recorte ON DATASET "recorte.id"
+    REQUIRED referencia ON DATASET "texto.referencia"
+    REQUIRED texto_kjv ON DATASET "texto.kjv"
+    REQUIRED texto_he ON DATASET "texto.he"
+END SOURCE FIELDS
+
+FIELD recorte TYPE TEXT
+    SCOPE SOURCE
+    IDENTIFIES recorte
+    DESCRIPTION Identificador do recorte, igual ao nome do arquivo TOML e ao bibref
+END FIELD
+
+FIELD referencia TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Referência bíblica do recorte na numeração da King James Version (ex.: Is 1.17)
+END FIELD
+
+FIELD texto_kjv TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto do recorte na King James Version, versão de leitura do estudo
+END FIELD
+
+FIELD texto_he TYPE TEXT
+    SCOPE SOURCE
+    DESCRIPTION Texto do recorte no hebraico massorético (aramaico em Esdras e Daniel), âncora do estudo, com vogais e sem cantilação
+END FIELD
+
+# ============================================
+# CAMPOS DE ITEM
+# ============================================
+
+ITEM FIELDS
+    REQUIRED verso
+    REQUIRED palavra
+    REQUIRED lema
+    REQUIRED termo_kjv
+    REQUIRED polaridade
+    REQUIRED alcance
+    REQUIRED situacao
+    REQUIRED trecho_kjv
+    REQUIRED evidencia
+    REQUIRED chain
+    OPTIONAL nota
+    OPTIONAL forma_he
+    OPTIONAL translit
+    OPTIONAL trecho_he
+    OPTIONAL passage
+    OPTIONAL contexto
+    REQUIRED estado
+    OPTIONAL revisao
+END ITEM FIELDS
+
+# Ocorrência
+
+FIELD verso TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Versículo da ocorrência (ex.: Is 1.17)
+    GUIDELINES
+        Cada ITEM registra UMA relação de uma ocorrência: uma evidência e uma cadeia.
+        Uma ocorrência quase nunca tem uma relação só. Gere um ITEM para cada relação que o texto sustenta; o normal são de duas a cinco por ocorrência.
+        Toda entrada de `ocorrencias` precisa ter ao menos um ITEM.
+        Os ITEMs da mesma ocorrência repetem `verso`, `palavra`, `lema`, `termo_kjv`, `polaridade`, `alcance` e `situacao`.
+        Copie `verso` da entrada correspondente de `ocorrencias`.
+        Exemplo completo, com uma palavra fora do estudo (chesed, misericórdia), Gn 39.21 "But the LORD was with Joseph, and shewed him mercy": uma ocorrência e dois ITEMs:
+        - yhwh -> CONCEDE -> chesed
+        - chesed -> DIRIGE_SE_A -> yosef
+    END GUIDELINES
+END FIELD
+
+FIELD palavra TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Número da palavra hebraica no versículo, o mesmo de `ocorrencias`
+    GUIDELINES
+        Copie o número `palavra` da entrada de `ocorrencias`. Ele distingue duas ocorrências no mesmo versículo.
+        Correto: 4
+        Errado: quarta palavra
+    END GUIDELINES
+END FIELD
+
+FIELD lema TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Palavra da raiz שׁלם a que a ocorrência pertence
+    VALUES
+        shalom:    שָׁלוֹם, substantivo (Strong H7965)
+        shalam:    שָׁלַם, verbo (Strong H7999)
+        shalem:    שָׁלֵם, adjetivo (Strong H8003)
+        shelem:    שֶׁלֶם, substantivo, termo de sacrifício (Strong H8002)
+        shillum:   שִׁלּוּם, substantivo (Strong H7966)
+        shillem:   שִׁלֵּם, substantivo (Strong H8005)
+        shillumah: שִׁלֻּמָה, substantivo (Strong H8011)
+        shalmonim: שַׁלְמֹנִים, substantivo (Strong H8021)
+        shelam:    שְׁלָם, substantivo aramaico (Strong H8001)
+        shelem_ar: שְׁלֵם, verbo aramaico (Strong H8000)
+    END VALUES
+    GUIDELINES
+        Copie `lema` da entrada de `ocorrencias`. Ele foi determinado pelo número de Strong do texto hebraico.
+    END GUIDELINES
+END FIELD
+
+FIELD termo_kjv TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Palavra ou expressão da King James Version que traduz a ocorrência
+    GUIDELINES
+        Copie `termo_kjv` da entrada de `ocorrencias`. Quando vier vazio, copie de `texto.kjv` a menor expressão que traduz a palavra hebraica.
+        Se a KJV não traduz a palavra, escreva [sem correspondente].
+        Correto: mercy
+        Errado: shewed him mercy
+    END GUIDELINES
+END FIELD
+
+FIELD polaridade TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Modalidade gramatical da oração em que a ocorrência aparece
+    VALUES
+        afirmada:    a oração afirma que acontece, aconteceu, acontecerá ou existe
+        negada:      a oração nega, declara ausente ou retirado
+        interrogada: pergunta aberta, sem resposta pressuposta
+        ordenada:    imperativo ou lei: o que se deve fazer
+        desejada:    voto, bênção, saudação ou pedido: o que se quer que aconteça
+    END VALUES
+    GUIDELINES
+        Decida pela gramática da oração, não pela avaliação da cena.
+        Promessa de Deus e previsão no futuro são afirmada. Lei ("he shall...") é ordenada.
+        Despedida, saudação e bênção são desejada, mesmo quando o verbo está no imperativo.
+        Pergunta retórica: classifique pela resposta que ela pressupõe.
+    END GUIDELINES
+END FIELD
+
+FIELD alcance TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Se o texto diz a que área da vida a palavra se refere, ou a deixa sem restrição
+    VALUES
+        delimitado: a frase diz em que consiste ou a que se aplica (a saúde do corpo, o fim de uma guerra, uma dívida, um sacrifício)
+        aberto:     a frase não restringe: a palavra vale para o todo da vida ou da pessoa
+    END VALUES
+    GUIDELINES
+        Fórmulas de saudação, despedida e voto, sem nada que as restrinja, são aberto.
+        Só use delimitado quando houver no versículo ou no contexto palavras que digam a área; cite-as em `evidencia`.
+        Não adivinhe a área: na dúvida, aberto.
+    END GUIDELINES
+END FIELD
+
+FIELD situacao TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION A situação concreta em que a palavra é usada, em português, de três a dez palavras
+    GUIDELINES
+        Diga o que está acontecendo na cena ou de que trata a frase: quem faz o quê. Descreva, não interprete nem classifique.
+        Não use as palavras paz, shalom, conceito, aspecto, modalidade, teologia.
+        Correto: dono de animal indeniza o vizinho pelo prejuízo
+        Correto: sacerdote abençoa o povo
+        Correto: mensageiro chega e é interrogado
+        Errado: paz espiritual
+        Errado: contexto jurídico
+        Errado: teologia da retribuição
+    END GUIDELINES
+END FIELD
+
+# Trecho
+
+FIELD trecho_kjv TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho da King James Version que fundamenta a relação do ITEM
+    GUIDELINES
+        Copie de `texto.kjv`, letra por letra, o menor trecho que contém a tradução da ocorrência e a palavra ligada pela cadeia.
+        Mantenha grafia e pontuação do texto; não modernize nem traduza.
+        Quando as duas palavras estão distantes, copie os dois segmentos separados por [...].
+        Correto: shewed him mercy
+        Errado: "shewed him mercy"
+        Errado: mostrou-lhe misericórdia
+    END GUIDELINES
+END FIELD
+
+# Relações
+
+FIELD evidencia TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Base textual da cadeia do ITEM: palavras, marcador gramatical e direção, em português
+    GUIDELINES
+        A evidência justifica a única cadeia do ITEM, em uma frase curta.
+        Cite cada palavra em inglês seguida da transliteração hebraica entre parênteses, como em `palavras.lista`.
+        Nomeie o marcador gramatical que sustenta a relação: sujeito, objeto, preposição, estado construto, paralelismo, oração final.
+        Quando um nó não está escrito no versículo, comece com [implícito] e diga de onde ele vem: pronome, sujeito oculto ou contexto.
+        Descreva o que o texto diz. Não use vocabulário teológico ou filosófico de fora da Bíblia.
+        Correto: the LORD (yhwh) é o sujeito do verbo que dá mercy (chesed)
+        Correto: [implícito] him é o sufixo pronominal que se refere a Joseph (yosef), beneficiário de mercy (chesed)
+        Errado: a misericórdia divina restaura a plenitude ontológica do homem
+    END GUIDELINES
+END FIELD
+
+FIELD chain TYPE CHAIN
+    SCOPE ITEM
+    ARITY >= 2
+    DESCRIPTION Relação construída pelo texto entre a palavra da raiz שׁלם e outra palavra do recorte
+    RELATIONS
+        CONCEDE:      A dá, faz, envia, estabelece ou restitui B (agente favorável a que B exista)
+        REMOVE:       A tira, desfaz, quebra ou retém B (agente contrário)
+        EXERCE:       A pratica, tem ou vive B: sujeito do verbo da raiz, possuidor, aquele de quem B é dito, ou quem traz a oferta
+        DESEJA:       A deseja, pede, busca ou pergunta por B
+        ANUNCIA:      A proclama, promete ou diz B
+        INCIDE_SOBRE: A, um verbo, tem B como objeto: o que se paga, completa, busca, conhece ou oferece
+        DIRIGE_SE_A:  A tem B como destinatário, beneficiário ou parceiro: a quem se deseja, se dá, se paga ou se oferece; com quem se faz a paz ou se é íntegro
+        RESIDE_EM:    A está em B: lugar, casa, cidade, corpo, coração
+        QUALIFICA:    A qualifica B (adjetivo, aposto ou genitivo de qualidade), nunca o possuidor
+        ASSOCIA_SE_A: A e B aparecem coordenados, em série ou em paralelismo
+        OPOE_SE_A:    A e B estão em antítese explícita
+        PROCEDE_DE:   A tem origem, causa ou condição em B
+        RESULTA_EM:   A produz B como fim ou consequência
+        IMPEDIDO_POR: A é bloqueado ou perdido por causa de B
+        MEIO_DE:      A é o modo, a circunstância, o instrumento ou a finalidade do verbo B (ir, voltar, falar, morrer em A)
+    END RELATIONS
+    CONTEXT FROM DATASET "recorte", "texto", "palavras", "ocorrencias"
+    GUIDELINES
+        Cada ITEM tem um só campo `chain`, com dois nós e uma relação, que liga o `lema` da ocorrência a outra palavra. O `lema` do ITEM é sempre um dos dois nós.
+        Se a frase sustenta três relações, escreva três ITEMs, cada um com a sua evidência e a sua cadeia.
+        Registre cada palavra do versículo que a gramática liga à ocorrência: quem dá ou faz, quem recebe, o que é pago ou oferecido, o que vem junto, o que se opõe, a causa, o resultado, o lugar, o modo.
+        Não ligue palavras que apenas aparecem no mesmo versículo, sem vínculo sintático.
+
+        NÓS
+        Os nós são só os nomes marcados com NÓ em `palavras.lista`, os de `palavras.referentes_fora_do_verso` e os de `palavras.nomes_no_contexto`. Copie o nome que vem depois de NÓ, não a forma que vem antes dele; nunca invente, traduza ou flexione.
+        Em `palavras.lista`, "pronome 'him' = yosef" diz a quem o pronome se refere: use esse nome como nó, com [implícito] na evidência. O mesmo vale para "sujeito: ..." quando o sujeito não está escrito.
+        Os nós de `referentes_fora_do_verso` e `nomes_no_contexto` pedem sempre [implícito] na evidência.
+        Pronome, artigo, preposição, conjunção, negação e número não são nós.
+        Verbos de dar, fazer, enviar, tirar, desejar, pedir, dizer viram a relação (CONCEDE, REMOVE, DESEJA, ANUNCIA), não nós.
+        Correto: chesed -> ASSOCIA_SE_A -> emet
+        Errado: mercy -> ASSOCIA_SE_A -> truth
+        Errado: chesed -> DIRIGE_SE_A -> him
+
+        DIREÇÃO
+        Leia `A -> RELAÇÃO -> B` segundo a definição da relação. Em ASSOCIA_SE_A e OPOE_SE_A, o lema da ocorrência vem primeiro.
+        CONCEDE, REMOVE, EXERCE, DESEJA e ANUNCIA têm o agente primeiro e o lema da ocorrência depois.
+        Correto (Gn 39.21): yhwh -> CONCEDE -> chesed
+        Errado (Gn 39.21): chesed -> CONCEDE -> yhwh
+        Correto (Gn 8.20, "Noah builded an altar unto the LORD", com o verbo banah no lugar do lema): noach -> EXERCE -> banah; banah -> INCIDE_SOBRE -> mizbeach; banah -> DIRIGE_SE_A -> yhwh
+        Correto (Is 52.12, "ye shall not go out with haste", com chipazon no lugar do lema): chipazon -> MEIO_DE -> yatsa
+
+        Quem qualifica vem primeiro, e o genitivo qualifica o nome que o rege: no "caminho de X", X -> QUALIFICA -> caminho. Em "everlasting kindness" (Is 54.8), olam -> QUALIFICA -> chesed. Só registre a qualidade dita da própria ocorrência, não a de outra palavra da frase.
+        O bem-estar, a integridade ou a paz de alguém: essa pessoa é quem EXERCE, não o objeto. INCIDE_SOBRE parte sempre de um verbo: shalam -> INCIDE_SOBRE -> o que se paga; e, quando a palavra da raiz é o objeto, o verbo vem primeiro (buscar, ver, conhecer, oferecer).
+        Quem paga, restitui ou faz as pazes EXERCE o verbo; quando Deus faz com que outros fiquem em paz, ele CONCEDE e eles EXERCEM.
+
+        FÓRMULAS
+        Saudação, despedida e pergunta pelo bem-estar também têm relações: quem deseja ou pergunta (DESEJA), por quem (DIRIGE_SE_A) e, quando houver, o verbo de ir, vir ou voltar (MEIO_DE).
+
+        NEGAÇÃO
+        A negação não muda a relação; ela fica em `polaridade` e é explicada na evidência.
+    END GUIDELINES
+END FIELD
+
+FIELD nota TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION Observação textual: tradução sem correspondente, ambiguidade de referente, divergência entre inglês e hebraico
+    GUIDELINES
+        Use raramente, só para fatos do texto que as cadeias não registram. Omita quando não houver.
+        Errado: resumo teológico da passagem
+    END GUIDELINES
+END FIELD
+
+# Campos preenchidos por ferramentas/completar.py a partir do recorte; o modelo não os escreve
+
+FIELD forma_he TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Forma hebraica da ocorrência no texto massorético
+    GUIDELINES
+        Omita. A ferramenta do projeto preenche.
+    END GUIDELINES
+END FIELD
+
+FIELD translit TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Transliteração de leitura da forma hebraica
+    GUIDELINES
+        Omita. A ferramenta do projeto preenche.
+    END GUIDELINES
+END FIELD
+
+FIELD trecho_he TYPE QUOTATION
+    SCOPE ITEM
+    DESCRIPTION Trecho hebraico que vai da ocorrência à palavra ligada pela cadeia
+    GUIDELINES
+        Omita. A ferramenta do projeto preenche.
+    END GUIDELINES
+END FIELD
+
+FIELD passage TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Versículo no formato USX (ex.: Isa 1:17), o mesmo do Synesis NT, do Nave, do Thompson e do Treasury
+    GUIDELINES
+        Omita. A ferramenta do projeto preenche.
+    END GUIDELINES
+END FIELD
+
+FIELD contexto TYPE TEXT
+    SCOPE ITEM
+    DESCRIPTION Contextos de uso a que a ocorrência pertence, separados por ponto e vírgula; a lista está em contextos.toml e a atribuição, em cenas.txt
+    GUIDELINES
+        Omita. Os contextos são agrupados depois, a partir das situações descritas.
+    END GUIDELINES
+END FIELD
+
+FIELD estado TYPE ENUMERATED
+    SCOPE ITEM
+    DESCRIPTION Quem já respondeu por esta relação: o estado de revisão do ITEM
+    VALUES
+        proposed:   a relação como o modelo a propôs
+        revised:    alterada depois da proposta; a alteração e o motivo estão em `revisao` e em revisoes.md
+        to_confirm: a decisão é interpretativa e fica para o pesquisador
+        confirmed:  lida e aceita pelo pesquisador, item a item
+    END VALUES
+    GUIDELINES
+        Escreva sempre proposed.
+    END GUIDELINES
+END FIELD
+
+FIELD revisao TYPE MEMO
+    SCOPE ITEM
+    DESCRIPTION O que as revisões registraram sobre esta relação: rodada e motivo
+    GUIDELINES
+        Omita.
+    END GUIDELINES
+END FIELD
+
+# ============================================
+# CAMPOS DE ONTOLOGY
+# ============================================
+
+ONTOLOGY FIELDS
+    REQUIRED lema_he
+    REQUIRED strong
+    REQUIRED glosa_pt
+    REQUIRED definicao
+    OPTIONAL categoria
+    OPTIONAL icone
+END ONTOLOGY FIELDS
+
+FIELD lema_he TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Lema em hebraico, forma de dicionário com vogais
+END FIELD
+
+FIELD strong TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Número de Strong do lema, com o prefixo H
+END FIELD
+
+FIELD glosa_pt TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Sentido do lema em português, de uma a três palavras
+END FIELD
+
+FIELD definicao TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION O que o corpus diz do lema: a soma das relações anotadas, com os versículos; escrita por ferramentas/ontologia.py
+END FIELD
+
+FIELD categoria TYPE ENUMERATED
+    SCOPE ONTOLOGY
+    DESCRIPTION Categoria de leitura do lema, usada só para desenhar o mapa; não é conceito analítico, não muda relações nem definições
+    VALUES
+        familia:   as palavras da raiz שׁלם
+        divino:    Deus, seus nomes, seu Espírito e seus mensageiros
+        pessoas:   pessoas, famílias, reis, povos e nações
+        corpo:     corpo, saúde, vida, morte, descanso
+        interior:  coração, alma, sentimentos, pensamento
+        palavra:   falar, responder, palavra, promessa, aliança, notícia
+        justica:   justiça, verdade, fidelidade, bondade, lei
+        culpa:     mal, pecado, violência, mentira, culpa
+        guerra:    guerra, espada, inimigo, cativeiro, destruição
+        culto:     sacrifício, altar, voto, sacerdote, festa, santuário
+        bens:      dívida, dinheiro, rebanho, colheita, riqueza, pagamento
+        lugar:     casa, cidade, terra, caminho, muro
+        movimento: ir, voltar, sair, entrar, enviar
+        tempo:     dia, geração, eternidade, fim
+        obra:      fazer, construir, trabalhar, acabar, coisas feitas
+    END VALUES
+END FIELD
+
+FIELD icone TYPE TEXT
+    SCOPE ONTOLOGY
+    DESCRIPTION Nome do desenho (web/icones/<nome>.svg) que substitui, para este lema, o desenho da sua categoria
+END FIELD

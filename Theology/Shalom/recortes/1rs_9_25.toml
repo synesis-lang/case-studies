@@ -1,0 +1,63 @@
+# Recorte 1Rs 9.25 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_9_25"
+versos = "1Rs 9.25"
+passage = "1Ki 9:25"
+contexto = "1Rs 9.22-28"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 9.25"
+kjv = "And three times in a year did Solomon offer burnt offerings and peace offerings upon the altar which he built unto the LORD, and he burnt incense upon the altar that was before the LORD. So he finished the house."
+he = "וְהֶעֱלָה שְׁלֹמֹה שָׁלֹשׁ פְּעָמִים בַּשָּׁנָה עֹלוֹת וּשְׁלָמִים עַל־הַמִּזְבֵּחַ אֲשֶׁר בָּנָה לַיהוָה וְהַקְטֵיר אִתּוֹ אֲשֶׁר לִפְנֵי יְהוָה וְשִׁלַּם אֶת־הַבָּיִת׃"
+translit = "veheelah shelomoh shalosh peamim bashanah olot ushlamim al hamizbeach asher banah layhvah vehaqter ito asher lifne YHWH veshilam et habayit"
+contexto_referencia = "1Rs 9.22-28"
+contexto_kjv = "(22) But of the children of Israel did Solomon make no bondmen: but they were men of war, and his servants, and his princes, and his captains, and rulers of his chariots, and his horsemen. (23) These were the chief of the officers that were over Solomon's work, five hundred and fifty, which bare rule over the people that wrought in the work. (24) But Pharaoh's daughter came up out of the city of David unto her house which Solomon had built for her: then did he build Millo. (25) And three times in a year did Solomon offer burnt offerings and peace offerings upon the altar which he built unto the LORD, and he burnt incense upon the altar that was before the LORD. So he finished the house. (26) And king Solomon made a navy of ships in Ezion-geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom. (27) And Hiram sent in the navy his servants, shipmen that had knowledge of the sea, with the servants of Solomon. (28) And they came to Ophir, and fetched from thence gold, four hundred and twenty talents, and brought it to king Solomon."
+
+[palavras]
+lista = [
+    "1 | veheelah | NÓ alah_v | verbo | he offered up | sujeito: olah, shelem",
+    "2 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "4 | peamim | NÓ paam | subst. | times",
+    "5 | bashanah | NÓ shanah | subst. | year",
+    "6 | olot | NÓ olah | subst. | burnt offerings",
+    "7 | ushlamim | NÓ shelem | subst. | peace offerings",
+    "9 | hamizbeach | NÓ mizbeach | subst. | altar",
+    "11 | banah | NÓ banah | verbo | he had built | sujeito: shelomoh; objeto: mizbeach",
+    "12 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "13 | vehaqter | NÓ qatar | verbo | he made smoke | sujeito: shelomoh",
+    "14 | ito | pronome 'it' = mizbeach",
+    "16 | lifne | NÓ paneh | subst. | before",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | veshilam | NÓ shalam | verbo | he completed | sujeito: shelomoh; objeto: bayit",
+    "20 | habayit | NÓ bayit | subst. | house",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chiram_n", "david", "edom", "elat", "etsyon", "milo", "ofir", "paroh", "yisrael"]
+
+[analise]
+formas = ["1 וְהֶעֱלָה", "2 שְׁלֹמֹה", "3 שָׁלֹשׁ", "4 פְּעָמִים", "5 בַּשָּׁנָה", "6 עֹלוֹת", "7 וּשְׁלָמִים", "8 עַל־", "9 הַמִּזְבֵּחַ", "10 אֲשֶׁר", "11 בָּנָה", "12 לַיהוָה", "13 וְהַקְטֵיר", "14 אִתּוֹ", "15 אֲשֶׁר", "16 לִפְנֵי", "17 יְהוָה", "18 וְשִׁלַּם", "19 אֶת־", "20 הַבָּיִת"]
+morfologia = ["1 alah_v Vhp3ms", "2 shelomoh Np", "4 paam Ncfpa", "5 shanah Ncfsa", "6 olah Ncfpa", "7 shelem Ncmpa", "9 mizbeach Ncmsa", "11 banah Vqp3ms", "12 yhwh Np", "13 qatar Vha", "16 paneh Ncbpc", "17 yhwh Np", "18 shalam Vpp3ms", "20 bayit Ncmsa"]
+
+[[ocorrencias]]
+verso = "1Rs 9.25"
+palavra = 7
+forma_he = "וּשְׁלָמִים"
+translit = "ushlamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"
+
+[[ocorrencias]]
+verso = "1Rs 9.25"
+palavra = 18
+forma_he = "וְשִׁלַּם"
+translit = "veshilam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpp3ms"
+termo_kjv = "finished"
+glosa = "he completed"

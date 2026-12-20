@@ -1,0 +1,24 @@
+SOURCE @jr_14_13
+END SOURCE
+
+ITEM @jr_14_13
+    verso: Jr 14.13
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: profetas prometem ao povo que Deus dará segurança
+    trecho_kjv: but I will give you assured peace in this place
+    evidencia: O profeta (yirmeyahu) relata que os falsos profetas (navi) afirmam que Deus dará shalom (shalom) ao povo (am). O verbo "I will give" (eten) tem sujeito oculto — o Deus que os profetas invocam como "Lord GOD" (adonay) — e objeto shalom (shalom). O adjetivo emet qualifica shalom como "assured". O lugar é maqom (place).
+    chain: navi -> ANUNCIA -> shalom
+    chain: adonay -> CONCEDE -> shalom -> DIRIGE_SE_A -> am
+    chain: emet -> QUALIFICA -> shalom -> RESIDE_EM -> maqom
+    nota: O sujeito de "I will give" (eten) não está escrito no hebraico; o profeta relata a fala dos falsos profetas, que atribuem a promessa a Deus (adonay). O hebraico shelom é forma absoluta, traduzida como "peace" na KJV.
+    forma_he: שְׁלוֹם
+    translit: shelom
+    trecho_he: כִּי־שְׁלוֹם אֱמֶת אֶתֵּן לָכֶם בַּמָּקוֹם הַזֶּה
+    passage: Jer 14:13
+    contexto: Jr 14.10-16
+    estado: proposed
+END ITEM

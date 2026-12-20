@@ -1,0 +1,41 @@
+# Recorte 1Rs 22.44 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_22_44"
+versos = "1Rs 22.44"
+passage = "1Ki 22:44"
+contexto = "1Rs 22.42-47"
+verso_hebraico = "22.45"
+observacao = ""
+
+[texto]
+referencia = "1Rs 22.44"
+kjv = "And Jehoshaphat made peace with the king of Israel."
+he = "וַיַּשְׁלֵם יְהוֹשָׁפָט עִם־מֶלֶךְ יִשְׂרָאֵל׃"
+translit = "vayashlem yehoshafat im melekh yisrael"
+contexto_referencia = "1Rs 22.42-47"
+contexto_kjv = "(42) Jehoshaphat was thirty and five years old when he began to reign; and he reigned twenty and five years in Jerusalem. And his mother's name was Azubah the daughter of Shilhi. (43) And he walked in all the ways of Asa his father; he turned not aside from it, doing that which was right in the eyes of the LORD: nevertheless the high places were not taken away; for the people offered and burnt incense yet in the high places. (44) And Jehoshaphat made peace with the king of Israel. (45) Now the rest of the acts of Jehoshaphat, and his might that he shewed, and how he warred, are they not written in the book of the chronicles of the kings of Judah? (46) And the remnant of the sodomites, which remained in the days of his father Asa, he took out of the land. (47) There was then no king in Edom: a deputy was king."
+
+[palavras]
+lista = [
+    "1 | vayashlem | NÓ shalam | verbo | he made peace | sujeito: yehoshafat",
+    "2 | yehoshafat | NÓ yehoshafat | subst. | Jehoshaphat",
+    "4 | melekh | NÓ melekh | subst. | the king",
+    "5 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asa", "azuvah", "edom", "shilchi", "yehudah", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וַיַּשְׁלֵם", "2 יְהוֹשָׁפָט", "3 עִם־", "4 מֶלֶךְ", "5 יִשְׂרָאֵל"]
+morfologia = ["1 shalam Vhw3ms", "2 yehoshafat Np", "4 melekh Ncmsc", "5 yisrael Np"]
+
+[[ocorrencias]]
+verso = "1Rs 22.44"
+palavra = 1
+forma_he = "וַיַּשְׁלֵם"
+translit = "vayashlem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhw3ms"
+termo_kjv = "peace"
+glosa = "he made peace"

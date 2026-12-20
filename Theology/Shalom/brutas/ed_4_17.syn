@@ -1,0 +1,23 @@
+SOURCE @ed_4_17
+END SOURCE
+
+ITEM @ed_4_17
+    verso: Ed 4.17
+    palavra: 18
+    lema: shelam
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei envia resposta com saudação aos governadores
+    trecho_kjv: Then sent the king an answer unto Rehum the chancellor, and to Shimshai the scribe, and to the rest of their companions that dwell in Samaria, and unto the rest beyond the river, Peace, and at such a time.
+    evidencia: malka (melekh_n) é o sujeito do verbo shelach (enviar); a resposta enviada inclui shelam (shelam) como conteúdo da mensagem dirigida aos destinatários nomeados no verso.
+    chain: melekh_n -> CONCEDE -> shelam -> DIRIGE_SE_A -> rechum
+    chain: shelam -> DIRIGE_SE_A -> shimshay
+    nota: shelam é substantivo aramaico (H8001), distinto do verbo shalam hebraico (H7999). A saudação é nominal, sem verbo, no fim da carta.
+    forma_he: שְׁלָם
+    translit: shelam
+    trecho_he: שְׁלָם וּכְעֶת
+    passage: Ezr 4:17
+    contexto: Ed 4.14-20
+    estado: proposed
+END ITEM

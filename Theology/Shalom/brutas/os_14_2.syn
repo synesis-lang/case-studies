@@ -1,0 +1,23 @@
+SOURCE @os_14_2
+END SOURCE
+
+ITEM @os_14_2
+    verso: Os 14.2
+    palavra: 14
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Israel promete pagar com ofrados dos lábios a Deus
+    trecho_kjv: so will we render the calves of our lips
+    evidencia: will we render (unshalemah) é verbo em pi'el, primeira pessoa plural, sujeito [implícito] yisrael; o objeto é bulls (par), o que se paga; calves of our lips (farim sefatenu) é genitivo que qualifica o que se paga
+    chain: yisrael -> EXERCE -> shalam -> INCIDE_SOBRE -> par
+    chain: safah -> QUALIFICA -> par
+    nota: O pi'el de unshalemah indica o pagamento de um valor ou restituição; a KJV traduz 'render'.
+    forma_he: וּנְשַׁלְּמָה
+    translit: unshalemah
+    trecho_he: וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ
+    passage: Hos 14:2
+    contexto: Os 13.15-14.5
+    estado: proposed
+END ITEM

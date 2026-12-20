@@ -1,0 +1,42 @@
+SOURCE @lv_7_14
+END SOURCE
+
+ITEM @lv_7_14
+    verso: Lv 7.14
+    palavra: 12
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: a porção do heave offering pertence ao sacerdote que asperge o sangue
+    trecho_kjv: it shall be the priest's that sprinkleth the blood of the peace offerings
+    evidencia: the blood (dam) é o objeto do verbo sprinkles (zaraq), e shelem (hashelamim) aparece em estado construto com dam como genitivo: o sangue das shelem (ofertas pacíficas). O texto delimita a área: são as ofertas pacíficas especificamente.
+    chain: shelem -> ASSOCIA_SE_A -> dam
+    nota: O termo KJV 'offerings' traduz shelem (hashelamim); a glosa 'the peace offerings' confirma o sentido.
+    forma_he: הַשְּׁלָמִים
+    translit: hašelamim
+    trecho_he: אֶת־דַּם הַשְּׁלָמִים
+    passage: Lev 7:14
+    contexto: Lv 7.11-17
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_14
+    verso: Lv 7.14
+    palavra: 12
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: a porção do heave offering pertence ao sacerdote que asperge o sangue
+    trecho_kjv: it shall be the priest's that sprinkleth the blood of the peace offerings
+    evidencia: the priest (kohen) é o beneficiário designado pela frase 'it shall be the priest's' (lo yihyeh); shelem (hashelamim) identifica o tipo de oferta cujo sangue o kohen asperge. O texto delimita: são as shelem (ofertas pacíficas) que definem qual sacerdote recebe a porção.
+    chain: shelem -> ASSOCIA_SE_A -> kohen
+    nota: O termo KJV 'offerings' traduz shelem (hashelamim); a glosa 'the peace offerings' confirma o sentido.
+    forma_he: הַשְּׁלָמִים
+    translit: hašelamim
+    trecho_he: לַכֹּהֵן הַזֹּרֵק אֶת־דַּם הַשְּׁלָמִים
+    passage: Lev 7:14
+    contexto: Lv 7.11-17
+    estado: proposed
+END ITEM

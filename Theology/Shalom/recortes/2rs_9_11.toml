@@ -1,0 +1,56 @@
+# Recorte 2Rs 9.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2rs_9_11"
+versos = "2Rs 9.11"
+passage = "2Ki 9:11"
+contexto = "2Rs 9.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Rs 9.11"
+kjv = "Then Jehu came forth to the servants of his lord: and one said unto him, Is all well? wherefore came this mad fellow to thee? And he said unto them, Ye know the man, and his communication."
+he = "וְיֵהוּא יָצָא אֶל־עַבְדֵי אֲדֹנָיו וַיֹּאמֶר לוֹ הֲשָׁלוֹם מַדּוּעַ בָּא־הַמְשֻׁגָּע הַזֶּה אֵלֶיךָ וַיֹּאמֶר אֲלֵיהֶם אַתֶּם יְדַעְתֶּם אֶת־הָאִישׁ וְאֶת־שִׂיחוֹ׃"
+translit = "veyehu yatsa el avde adonayv vayomer lo hashalom madua ba hamshuga hazeh elekha vayomer alehem atem yedatem et haish veet sicho"
+contexto_referencia = "2Rs 9.8-14"
+contexto_kjv = "(8) For the whole house of Ahab shall perish: and I will cut off from Ahab him that pisseth against the wall, and him that is shut up and left in Israel: (9) And I will make the house of Ahab like the house of Jeroboam the son of Nebat, and like the house of Baasha the son of Ahijah: (10) And the dogs shall eat Jezebel in the portion of Jezreel, and there shall be none to bury her. And he opened the door, and fled. (11) Then Jehu came forth to the servants of his lord: and one said unto him, Is all well? wherefore came this mad fellow to thee? And he said unto them, Ye know the man, and his communication. (12) And they said, It is false; tell us now. And he said, Thus and thus spake he to me, saying, Thus saith the LORD, I have anointed thee king over Israel. (13) Then they hasted, and took every man his garment, and put it under him on the top of the stairs, and blew with trumpets, saying, Jehu is king. (14) So Jehu the son of Jehoshaphat the son of Nimshi conspired against Joram. (Now Joram had kept Ramoth-gilead, he and all Israel, because of Hazael king of Syria."
+
+[palavras]
+lista = [
+    "1 | veyehu | NÓ yehu | subst. | Jehu",
+    "2 | yatsa | NÓ yatsa | verbo | he went out | sujeito: yehu",
+    "4 | avde | NÓ eved | subst. | the servants",
+    "5 | adonayv | NÓ adon | subst. | his master(s)",
+    "5 | adonayv | pronome 'his' = yehu",
+    "6 | vayomer | NÓ amar | verbo | someone said | sujeito: eved",
+    "7 | lo | pronome 'him' = yehu",
+    "8 | hashalom | NÓ shalom | subst. | peace",
+    "10 | ba | NÓ bo | verbo | did he come | sujeito: shaga",
+    "11 | hamshuga | NÓ shaga | verbo | [man]",
+    "12 | hazeh | pronome 'this' = naar",
+    "13 | elekha | pronome 'you' = yehu",
+    "14 | vayomer | NÓ amar | verbo | he said | sujeito: yehu",
+    "15 | alehem | pronome 'them' = eved",
+    "16 | atem | pronome 'you' = eved",
+    "17 | yedatem | NÓ yada | verbo | you know | objeto: ish, siach",
+    "19 | haish | NÓ ish | subst. | man",
+    "21 | sicho | NÓ siach | subst. | talk",
+    "21 | sicho | pronome 'his' = ish",
+]
+referentes_fora_do_verso = ["naar"]
+nomes_no_contexto = ["achav", "achiyah", "aram", "basha", "chazael", "izevel", "nevat", "nimshi", "ramot", "yaravam", "yehoshafat", "yhwh", "yisrael", "yizreel", "yoram"]
+
+[analise]
+formas = ["1 וְיֵהוּא", "2 יָצָא", "3 אֶל־", "4 עַבְדֵי", "5 אֲדֹנָיו", "6 וַיֹּאמֶר", "7 לוֹ", "8 הֲשָׁלוֹם", "9 מַדּוּעַ", "10 בָּא־", "11 הַמְשֻׁגָּע", "12 הַזֶּה", "13 אֵלֶיךָ", "14 וַיֹּאמֶר", "15 אֲלֵיהֶם", "16 אַתֶּם", "17 יְדַעְתֶּם", "18 אֶת־", "19 הָאִישׁ", "20 וְאֶת־", "21 שִׂיחוֹ"]
+morfologia = ["1 yehu Np", "2 yatsa Vqp3ms", "4 eved Ncmpc", "5 adon Ncmpc sufixo", "6 amar Vqw3ms", "8 shalom Ncmsa", "10 bo Vqp3ms", "11 shaga VPsmsa", "14 amar Vqw3ms", "17 yada Vqp2mp", "19 ish Ncmsa", "21 siach Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "2Rs 9.11"
+palavra = 8
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "well"
+glosa = "peace"

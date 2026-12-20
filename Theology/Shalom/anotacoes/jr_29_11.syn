@@ -1,0 +1,42 @@
+SOURCE @jr_29_11
+END SOURCE
+
+ITEM @jr_29_11
+    verso: Jr 29.11
+    passage: Jer 29:11
+    palavra: 13
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz aos exilados que tem para eles planos de bem, não de mal
+    contexto: promessa
+    trecho_kjv: For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.
+    trecho_he: מַחְשְׁבוֹת שָׁלוֹם
+    evidencia: shalom é genitivo de qualidade que qualifica 'machshevot' (pensamentos de paz), não coordenado a eles
+    chain: shalom -> QUALIFICA -> machashavah
+    estado: revised
+    revisao: Revisão automática: antes, shalom ASSOCIA_SE_A machashavah
+END ITEM
+
+ITEM @jr_29_11
+    verso: Jr 29.11
+    passage: Jer 29:11
+    palavra: 13
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus diz aos exilados que tem para eles planos de bem, não de mal
+    contexto: promessa
+    trecho_kjv: For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end
+    trecho_he: שָׁלוֹם וְלֹא לְרָעָה
+    evidencia: yhwh é o sujeito de choshev (planejar) e de latet (dar); shalom (shalom) qualifica machshevot (machashavah) como o conteúdo dos planos que Deus tem; raah_n (raah_n) aparece em antítese com shalom; tiqvah (tiqvah) é objeto de latet junto com acharit (acharit).
+    chain: shalom -> OPOE_SE_A -> raah_n
+    nota: A KJV traduz shalom como "peace" em "thoughts of peace"; o hebraico é machshevot shalom, planos de bem-estar.
+    estado: proposed
+END ITEM

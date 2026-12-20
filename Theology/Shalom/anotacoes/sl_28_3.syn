@@ -1,0 +1,42 @@
+SOURCE @sl_28_3
+END SOURCE
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    passage: Psa 28:3
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: maus falam amigavelmente com o vizinho e pensam o mal
+    contexto: convivio; engano
+    trecho_kjv: which speak peace to their neighbours
+    trecho_he: דֹּבְרֵי שָׁלוֹם
+    evidencia: davar_v (dobre) é o verbo que fala e tem shalom como objeto direto; os ímpios (rasha_a, paal) são o sujeito do verbo speak.
+    chain: davar_v -> INCIDE_SOBRE -> shalom
+    nota: O sujeito do verbo speak (davar_v) é rasha_a/paal, mencionado na oração anterior como os maus e os operadores da iniquidade.
+    estado: proposed
+END ITEM
+
+ITEM @sl_28_3
+    verso: Sl 28.3
+    passage: Psa 28:3
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: maus falam amigavelmente com o vizinho e pensam o mal
+    contexto: convivio; engano
+    trecho_kjv: which speak peace to their neighbours, but mischief is in their hearts
+    trecho_he: שָׁלוֹם עִם־רֵעֵיהֶם וְרָעָה
+    evidencia: veraah (mal) é o que está em bilvavam (corações) dos ímpios, em contraste explícito com shalom falado; a partícula waw (v) marca a antítese.
+    chain: shalom -> OPOE_SE_A -> raah_n
+    nota: A antítese é entre o que os ímpios falam (shalom) e o que há em seus corações (raah_n).
+    estado: proposed
+END ITEM

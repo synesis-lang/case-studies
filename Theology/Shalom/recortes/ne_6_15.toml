@@ -1,0 +1,41 @@
+# Recorte Ne 6.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ne_6_15"
+versos = "Ne 6.15"
+passage = "Neh 6:15"
+contexto = "Ne 6.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ne 6.15"
+kjv = "So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days."
+he = "וַתִּשְׁלַם הַחוֹמָה בְּעֶשְׂרִים וַחֲמִשָּׁה לֶאֱלוּל לַחֲמִשִּׁים וּשְׁנַיִם יוֹם׃"
+translit = "vatishlam hachomah beesrim vachamishah leelul lachamishim ushnayim yom"
+contexto_referencia = "Ne 6.12-18"
+contexto_kjv = "(12) And, lo, I perceived that God had not sent him; but that he pronounced this prophecy against me: for Tobiah and Sanballat had hired him. (13) Therefore was he hired, that I should be afraid, and do so, and sin, and that they might have matter for an evil report, that they might reproach me. (14) My God, think thou upon Tobiah and Sanballat according to these their works, and on the prophetess Noadiah, and the rest of the prophets, that would have put me in fear. (15) So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days. (16) And it came to pass, that when all our enemies heard thereof, and all the heathen that were about us saw these things, they were much cast down in their own eyes: for they perceived that this work was wrought of our God. (17) Moreover in those days the nobles of Judah sent many letters unto Tobiah, and the letters of Tobiah came unto them. (18) For there were many in Judah sworn unto him, because he was the son in law of Shechaniah the son of Arah; and his son Johanan had taken the daughter of Meshullam the son of Berechiah."
+
+[palavras]
+lista = [
+    "1 | vatishlam | NÓ shalam | verbo | it was complete | sujeito: chomah",
+    "2 | hachomah | NÓ chomah | subst. | wall",
+    "5 | leelul | NÓ elul | subst. | Elul",
+    "8 | yom | NÓ yom | subst. | day[s]",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["arach", "berekhyah", "meshulam", "noadyah", "sanvalat", "shekhanyah", "toviyah", "yehochanan", "yehudah"]
+
+[analise]
+formas = ["1 וַתִּשְׁלַם", "2 הַחוֹמָה", "3 בְּעֶשְׂרִים", "4 וַחֲמִשָּׁה", "5 לֶאֱלוּל", "6 לַחֲמִשִּׁים", "7 וּשְׁנַיִם", "8 יוֹם"]
+morfologia = ["1 shalam Vqw3fs", "2 chomah Ncfsa", "5 elul Np", "8 yom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ne 6.15"
+palavra = 1
+forma_he = "וַתִּשְׁלַם"
+translit = "vatishlam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqw3fs"
+termo_kjv = "finished"
+glosa = "it was complete"

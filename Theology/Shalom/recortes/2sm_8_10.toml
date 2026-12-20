@@ -1,0 +1,67 @@
+# Recorte 2Sm 8.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_8_10"
+versos = "2Sm 8.10"
+passage = "2Sa 8:10"
+contexto = "2Sm 8.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 8.10"
+kjv = "Then Toi sent Joram his son unto king David, to salute him, and to bless him, because he had fought against Hadadezer, and smitten him: for Hadadezer had wars with Toi. And Joram brought with him vessels of silver, and vessels of gold, and vessels of brass:"
+he = "וַיִּשְׁלַח תֹּעִי אֶת־יוֹרָם־בְּנוֹ אֶל־הַמֶּלֶךְ־דָּוִד לִשְׁאָל־לוֹ לְשָׁלוֹם וּלְבָרֲכוֹ עַל אֲשֶׁר נִלְחַם בַּהֲדַדְעֶזֶר וַיַּכֵּהוּ כִּי־אִישׁ מִלְחֲמוֹת תֹּעִי הָיָה הֲדַדְעָזֶר וּבְיָדוֹ הָיוּ כְּלֵי־כֶסֶף וּכְלֵי־זָהָב וּכְלֵי נְחֹשֶׁת׃"
+translit = "vayishlach toi et yoram beno el hamelekh david lishal lo leshalom ulvarakho al asher nilcham bahadadezer vayakehu ki ish milchamot toi hayah hadadazer uvyado hayu kele khesef ukhle zahav ukhle nechoshet"
+contexto_referencia = "2Sm 8.7-13"
+contexto_kjv = "(7) And David took the shields of gold that were on the servants of Hadadezer, and brought them to Jerusalem. (8) And from Betah, and from Berothai, cities of Hadadezer, king David took exceeding much brass. (9) When Toi king of Hamath heard that David had smitten all the host of Hadadezer, (10) Then Toi sent Joram his son unto king David, to salute him, and to bless him, because he had fought against Hadadezer, and smitten him: for Hadadezer had wars with Toi. And Joram brought with him vessels of silver, and vessels of gold, and vessels of brass: (11) Which also king David did dedicate unto the LORD, with the silver and gold that he had dedicated of all nations which he subdued; (12) Of Syria, and of Moab, and of the children of Ammon, and of the Philistines, and of Amalek, and of the spoil of Hadadezer, son of Rehob, king of Zobah. (13) And David gat him a name when he returned from smiting of the Syrians in the valley of salt, being eighteen thousand men."
+
+[palavras]
+lista = [
+    "1 | vayishlach | NÓ shalach | verbo | he sent | sujeito: tou; objeto: yoram",
+    "2 | toi | NÓ tou | subst. | Toi",
+    "4 | yoram | NÓ yoram | subst. | Joram",
+    "5 | beno | NÓ ben_n | subst. | son",
+    "5 | beno | pronome 'his' = tou",
+    "7 | hamelekh | NÓ melekh | subst. | king",
+    "8 | david | NÓ david | subst. | David",
+    "9 | lishal | NÓ shaal | verbo | ask | sujeito: yoram",
+    "10 | lo | pronome 'him' = melekh",
+    "11 | leshalom | NÓ shalom | subst. | welfare",
+    "12 | ulvarakho | NÓ barakh | verbo | bless | sujeito: yoram",
+    "12 | ulvarakho | pronome 'him' = melekh",
+    "15 | nilcham | NÓ lacham | verbo | he had fought | sujeito: melekh",
+    "16 | bahadadezer | NÓ hadadezer | subst. | Hadadezer",
+    "17 | vayakehu | NÓ nakhah | verbo | he | sujeito: melekh",
+    "17 | vayakehu | pronome 'had defeated him' = hadadezer",
+    "19 | ish | NÓ ish | subst. | (the) man",
+    "20 | milchamot | NÓ milchamah | subst. | of (the) wars",
+    "21 | toi | NÓ tou | subst. | of Toi",
+    "22 | hayah | NÓ hayah | verbo | he was | sujeito: hadadezer",
+    "23 | hadadazer | NÓ hadadezer | subst. | Hadadezer",
+    "24 | uvyado | NÓ yad | subst. | hand",
+    "24 | uvyado | pronome 'his' = yoram",
+    "25 | hayu | NÓ hayah | verbo | they were | sujeito: keli",
+    "26 | kele | NÓ keli | subst. | articles",
+    "27 | khesef | NÓ kesef | subst. | of silver",
+    "28 | ukhle | NÓ keli | subst. | articles",
+    "29 | zahav | NÓ zahav | subst. | of gold",
+    "30 | ukhle | NÓ keli | subst. | articles",
+    "31 | nechoshet | NÓ nechoshet | subst. | of bronze",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["amaleq", "amon_n", "aram", "berotay", "betach_n", "chamat", "ge", "moav", "rechov_n", "tsova", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וַיִּשְׁלַח", "2 תֹּעִי", "3 אֶת־", "4 יוֹרָם־", "5 בְּנוֹ", "6 אֶל־", "7 הַמֶּלֶךְ־", "8 דָּוִד", "9 לִשְׁאָל־", "10 לוֹ", "11 לְשָׁלוֹם", "12 וּלְבָרֲכוֹ", "13 עַל", "14 אֲשֶׁר", "15 נִלְחַם", "16 בַּהֲדַדְעֶזֶר", "17 וַיַּכֵּהוּ", "18 כִּי־", "19 אִישׁ", "20 מִלְחֲמוֹת", "21 תֹּעִי", "22 הָיָה", "23 הֲדַדְעָזֶר", "24 וּבְיָדוֹ", "25 הָיוּ", "26 כְּלֵי־", "27 כֶסֶף", "28 וּכְלֵי־", "29 זָהָב", "30 וּכְלֵי", "31 נְחֹשֶׁת"]
+morfologia = ["1 shalach Vqw3ms", "2 tou Np", "4 yoram Np", "5 ben_n Ncmsc sufixo", "7 melekh Ncmsa", "8 david Np", "9 shaal Vqc", "11 shalom Ncmsa", "12 barakh Vpc sufixo", "15 lacham VNp3ms", "16 hadadezer Np", "17 nakhah Vhw3ms sufixo", "19 ish Ncmsc", "20 milchamah Ncfpc", "21 tou Np", "22 hayah Vqp3ms", "23 hadadezer Np", "24 yad Ncbsc sufixo", "25 hayah Vqp3cp", "26 keli Ncmpc", "27 kesef Ncmsa", "28 keli Ncmpc", "29 zahav Ncmsa", "30 keli Ncmpc", "31 nechoshet Ncfsa"]
+
+[[ocorrencias]]
+verso = "2Sm 8.10"
+palavra = 11
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "welfare"

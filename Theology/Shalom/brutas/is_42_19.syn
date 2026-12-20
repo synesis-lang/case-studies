@@ -1,0 +1,22 @@
+SOURCE @is_42_19
+END SOURCE
+
+ITEM @is_42_19
+    verso: Is 42.19
+    palavra: , lema: shalam, termo_kjv: perfect, polaridade: afirmada, alcance: aberto, situacao:
+    lema: shalam
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus pergunta quem é cego como o que está completo
+    trecho_kjv: who is blind as he that is perfect
+    evidencia: O adjetivo blind (iver) é qualificado pela comparação kimshulam (completamente completo), forma verbal do verbo shalam em partício passivo. A pergunta retórica pressupõe que ninguém é tão cego quanto esse. O sujeito implícito da comparação é o que está completo (shalem), referenciado pelo próprio verbo.
+    chain: iver -> ASSOCIA_SE_A -> shalam
+    nota: A forma kimshulam é um partício passivo do verbo shalam, traduzido como 'perfect' na KJV. A preposição ke- liga a cegueira do servo à completude do sujeito da comparação.
+    forma_he: כִּמְשֻׁלָּם
+    translit: kimshulam
+    trecho_he: מִי עִוֵּר כִּמְשֻׁלָּם
+    passage: Isa 42:19
+    contexto: Is 42.16-22
+    estado: proposed
+END ITEM

@@ -1,0 +1,47 @@
+# Recorte Et 9.30 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "et_9_30"
+versos = "Et 9.30"
+passage = "Est 9:30"
+contexto = "Et 9.27-10.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Et 9.30"
+kjv = "And he sent the letters unto all the Jews, to the hundred twenty and seven provinces of the kingdom of Ahasuerus, with words of peace and truth,"
+he = "וַיִּשְׁלַח סְפָרִים אֶל־כָּל־הַיְּהוּדִים אֶל־שֶׁבַע וְעֶשְׂרִים וּמֵאָה מְדִינָה מַלְכוּת אֲחַשְׁוֵרוֹשׁ דִּבְרֵי שָׁלוֹם וֶאֱמֶת׃"
+translit = "vayishlach sefarim el kal hayehudim el sheva veesrim umeah medinah malkhut achashverosh divre shalom veemet"
+contexto_referencia = "Et 9.27-10.1"
+contexto_kjv = "(27) The Jews ordained, and took upon them, and upon their seed, and upon all such as joined themselves unto them, so as it should not fail, that they would keep these two days according to their writing, and according to their appointed time every year; (28) And that these days should be remembered and kept throughout every generation, every family, every province, and every city; and that these days of Purim should not fail from among the Jews, nor the memorial of them perish from their seed. (29) Then Esther the queen, the daughter of Abihail, and Mordecai the Jew, wrote with all authority, to confirm this second letter of Purim. (30) And he sent the letters unto all the Jews, to the hundred twenty and seven provinces of the kingdom of Ahasuerus, with words of peace and truth, (31) To confirm these days of Purim in their times appointed, according as Mordecai the Jew and Esther the queen had enjoined them, and as they had decreed for themselves and for their seed, the matters of the fastings and their cry. (32) And the decree of Esther confirmed these matters of Purim; and it was written in the book. (1) And the king Ahasuerus laid a tribute upon the land, and upon the isles of the sea."
+
+[palavras]
+lista = [
+    "1 | vayishlach | NÓ shalach | verbo | he sent | sujeito: mordokhay; objeto: sefer",
+    "2 | sefarim | NÓ sefer | subst. | letters",
+    "4 | kal | NÓ kol | subst. | all",
+    "5 | hayehudim | NÓ yehudi | subst. | Jews",
+    "10 | medinah | NÓ medinah | subst. | province[s]",
+    "11 | malkhut | NÓ malkhut | subst. | the kingdom",
+    "12 | achashverosh | NÓ achashverosh | subst. | of Ahasuerus",
+    "13 | divre | NÓ davar | subst. | words",
+    "14 | shalom | NÓ shalom | subst. | of peace",
+    "15 | veemet | NÓ emet | subst. | truth",
+]
+referentes_fora_do_verso = ["mordokhay"]
+nomes_no_contexto = ["avichayil", "ester", "pur"]
+
+[analise]
+formas = ["1 וַיִּשְׁלַח", "2 סְפָרִים", "3 אֶל־", "4 כָּל־", "5 הַיְּהוּדִים", "6 אֶל־", "7 שֶׁבַע", "8 וְעֶשְׂרִים", "9 וּמֵאָה", "10 מְדִינָה", "11 מַלְכוּת", "12 אֲחַשְׁוֵרוֹשׁ", "13 דִּבְרֵי", "14 שָׁלוֹם", "15 וֶאֱמֶת"]
+morfologia = ["1 shalach Vqw3ms", "2 sefer Ncmpa", "4 kol Ncmsc", "5 yehudi Ngmpa", "10 medinah Ncfsa", "11 malkhut Ncfsc", "12 achashverosh Np", "13 davar Ncmpc", "14 shalom Ncmsa", "15 emet Ncfsa"]
+
+[[ocorrencias]]
+verso = "Et 9.30"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

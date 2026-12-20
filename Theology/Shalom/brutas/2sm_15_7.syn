@@ -1,0 +1,61 @@
+SOURCE @2sm_15_7
+END SOURCE
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    palavra: 11
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalom pede ao rei permissão para cumprir seu voto
+    trecho_kjv: let me go and pay my vow
+    evidencia: [implícito] I é o sufixo verbal da primeira pessoa que se refere a avshalom, sujeito do verbo shalam (vaashalem); o objeto direto é neder (nidri), o voto que Absalom quer cumprir.
+    chain: avshalom -> EXERCE -> shalam
+    nota: O hifil de shalam aqui significa 'pagar, cumprir' um voto; a KJV traduz 'pay'. A polaridade 'ordenada' reflete a forma de pedido ('let me go and pay'), que é um imperativo combinado com hlkh_v.
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    trecho_he: וַאֲשַׁלֵּם אֶת־נִדְרִי
+    passage: 2Sa 15:7
+    contexto: 2Sm 15.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    palavra: 11
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalom pede ao rei permissão para cumprir seu voto
+    trecho_kjv: pay my vow
+    evidencia: O objeto direto do verbo shalam (vaashalem) é neder (nidri), o voto que Absalom deseja cumprir; a preposição 'et' marca o objeto.
+    chain: shalam -> INCIDE_SOBRE -> neder
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    trecho_he: וַאֲשַׁלֵּם אֶת־נִדְרִי
+    passage: 2Sa 15:7
+    contexto: 2Sm 15.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2sm_15_7
+    verso: 2Sm 15.7
+    palavra: 11
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Absalom pede ao rei permissão para cumprir seu voto
+    trecho_kjv: my vow, which I have vowed unto the LORD
+    evidencia: O voto (neder) foi vow (nadar, nadarti) por avshalom a yhwh (layhvah); a preposição 'lamed' marca yhwh como destinatário do voto que shalam (vaashalem) vai cumprir.
+    chain: neder -> DIRIGE_SE_A -> yhwh
+    nota: A cadeia liga neder a yhwh como destinatário do voto; shalam é o verbo que vai cumprir esse voto dirigido a yhwh.
+    forma_he: וַאֲשַׁלֵּם
+    translit: vaashalem
+    trecho_he: אֶת־נִדְרִי אֲשֶׁר־נָדַרְתִּי לַיהוָה
+    passage: 2Sa 15:7
+    contexto: 2Sm 15.4-10
+    estado: proposed
+END ITEM

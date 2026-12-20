@@ -1,0 +1,454 @@
+# Cena e contextos de cada ocorrência. Revisão assistida (Claude, 2026-12-20) das situações descritas pelo modelo.
+# verso | contextos | cena        verso#k = só a k-ésima ocorrência da raiz no versículo
+# Os contextos estão em contextos.toml. Edite à vontade e rode ferramentas/contextos.py.
+1Cr 12.17|acordo,convivio|Davi pergunta aos homens que chegam se vêm como amigos
+1Cr 12.18|saudacao,convivio|Amasai jura lealdade a Davi e lhe deseja o bem, a ele e aos que o ajudam
+1Cr 18.10|saudacao,noticias|rei de Hamate manda o filho saudar Davi depois da vitória
+1Cr 22.9|acordo,seguranca|Deus promete descanso a Israel no reinado de Salomão
+1Rs 20.18|acordo|rei da Síria manda prender quem sair da cidade, venha para guerrear ou não
+1Rs 22.17|ir_voltar|profeta vê o povo sem rei voltando para casa
+1Rs 22.27|ir_voltar|rei manda prender o profeta até voltar da batalha
+1Rs 22.28|ir_voltar|profeta responde que o rei não voltará vivo da batalha
+1Rs 2.13|noticias,convivio|Bate-Seba pergunta a Adonias se ele vem com boa intenção
+1Rs 2.33|justica,alianca|Salomão pede que a casa de Davi fique livre do sangue derramado
+1Rs 2.5|acordo,convivio|Joabe matou dois comandantes em tempo de paz, como se fosse guerra
+1Rs 2.6|morte|Davi pede que Joabe não chegue à sepultura tranquilo
+1Rs 4.24|acordo,seguranca|Salomão reina sem guerra com os vizinhos de todos os lados
+1Rs 5.12|acordo|Salomão e Hirão firmam aliança
+1Sm 10.4|saudacao|três homens a caminho do santuário cumprimentarão Saul e lhe darão pão
+1Sm 16.4|noticias,convivio|anciãos de Belém, com medo, perguntam a Samuel se ele vem em boa hora
+1Sm 16.5|noticias,convivio|Samuel responde aos anciãos que vem para sacrificar
+1Sm 17.18|noticias|Jessé manda Davi ver como estão os irmãos no acampamento
+1Sm 17.22|noticias,saudacao|Davi corre ao acampamento e pergunta pelos irmãos
+1Sm 1.17|despedida|sacerdote Eli despede Ana depois de ouvir a sua oração
+1Sm 20.13|despedida,ir_voltar|Jônatas promete deixar Davi partir a salvo
+1Sm 20.21|seguranca|Jônatas combina o sinal que dirá a Davi que não há perigo
+1Sm 20.42|despedida|Jônatas e Davi se despedem lembrando o juramento de amizade
+1Sm 20.7|seguranca|resposta do rei dirá a Davi se ele está a salvo
+1Sm 25.35|despedida|Davi aceita o presente de Abigail e a manda de volta para casa
+1Sm 25.5|saudacao|Davi manda dez moços cumprimentarem Nabal
+1Sm 25.6|saudacao|Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+1Sm 29.7|despedida,ir_voltar|rei filisteu pede a Davi que volte sem criar conflito
+1Sm 30.21|saudacao|Davi cumprimenta os homens cansados que ficaram para trás
+1Sm 7.14|acordo|Israel e os amorreus ficam sem guerra
+2Cr 15.5|falta,seguranca|ninguém podia sair ou entrar em segurança
+2Cr 18.16|ir_voltar|profeta vê o povo sem rei voltando para casa
+2Cr 18.26|ir_voltar|rei manda prender o profeta até voltar da batalha
+2Cr 18.27|ir_voltar|profeta responde que o rei não voltará vivo da batalha
+2Cr 19.1|ir_voltar|Josafá volta da batalha para casa, em Jerusalém
+2Cr 34.28|morte|profetisa anuncia que Josias morrerá antes do desastre
+2Rs 10.13|saudacao,noticias|parentes do rei Acazias descem para saber dos filhos do rei
+2Rs 20.19|seguranca,acordo|Ezequias se contenta com que haja sossego em seus dias
+2Rs 22.20|morte|profetisa anuncia que Josias morrerá antes do desastre
+2Rs 4.23|noticias|mãe de um menino morto sai às pressas e diz ao marido que está tudo bem
+2Rs 4.26|noticias,saude|Eliseu manda perguntar a uma mãe por ela, pelo marido e pelo filho
+2Rs 5.19|despedida|Eliseu despede Naamã, o general curado
+2Rs 5.21|noticias|Naamã vê Geazi correndo atrás dele e pergunta se está tudo bem
+2Rs 5.22|noticias|Geazi responde que está tudo bem e mente para ganhar presentes
+2Rs 9.11|noticias|oficiais perguntam a Jeú o que queria o profeta
+2Rs 9.17|noticias,acordo|rei manda um cavaleiro perguntar a Jeú se ele vem em paz
+2Rs 9.18#1|noticias,acordo|cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+2Rs 9.18#2|falta,acordo|Jeú recusa a pergunta do cavaleiro
+2Rs 9.19#1|noticias,acordo|segundo cavaleiro pergunta a Jeú, em nome do rei, se ele vem em paz
+2Rs 9.19#2|falta,acordo|Jeú recusa a pergunta do segundo cavaleiro
+2Rs 9.22#1|noticias,acordo|rei Jorão encontra Jeú e pergunta se ele vem em paz
+2Rs 9.22#2|falta,justica|Jeú responde que não há paz enquanto durarem as idolatrias de Jezabel
+2Rs 9.31|noticias,acordo|Jezabel, da janela, provoca Jeú, que matou o seu senhor
+2Sm 11.7#1|noticias|Davi pergunta a Urias como está Joabe
+2Sm 11.7#2|noticias|Davi pergunta a Urias como está o povo
+2Sm 11.7#3|noticias,acordo|Davi pergunta a Urias como vai a guerra
+2Sm 15.27|ir_voltar|Davi, em fuga, manda o sacerdote Zadoque voltar à cidade
+2Sm 15.9|despedida|Davi deixa Absalão partir, sem saber que ele prepara um golpe
+2Sm 17.3|acordo|conselheiro propõe matar só o rei para o povo ficar em paz
+2Sm 18.28|noticias,saudacao|mensageiro chega ao rei e diz que está tudo bem
+2Sm 18.29|noticias|Davi pergunta se o filho Absalão está bem
+2Sm 18.32|noticias|Davi pergunta de novo pelo filho, que já está morto
+2Sm 19.24|ir_voltar|Mefibosete não cuidou de si até o rei voltar
+2Sm 19.30|ir_voltar|Mefibosete abre mão da terra porque o rei voltou para casa
+2Sm 20.9|noticias,saude,convivio|Joabe pergunta a Amasa se está bem e em seguida o mata
+2Sm 3.21|despedida,acordo|Davi deixa Abner partir depois do acordo
+2Sm 3.22|despedida,acordo|Abner já partiu, liberado por Davi
+2Sm 3.23|despedida,acordo|contam a Joabe que o rei deixou Abner partir
+2Sm 8.10|saudacao,noticias|rei de Hamate manda o filho saudar Davi depois da vitória
+Ag 2.9|promessa,alianca|Deus promete encher de paz o lugar do templo reconstruído
+Ct 8.10|convivio|jovem diz que achou favor aos olhos do amado
+Dn 10.19|saudacao,seguranca|mensageiro celeste fortalece Daniel e diz que não tema
+Dt 20.10|acordo|lei manda oferecer rendição antes de atacar uma cidade
+Dt 20.11|acordo|cidade que aceita a rendição abre as portas
+Dt 23.6|cidade,acordo|lei proíbe buscar o bem de amonitas e moabitas
+Dt 29.19|engano|homem se diz seguro apesar de desobedecer
+Dt 2.26|acordo|Moisés propõe ao rei Seom passar sem guerra
+Ec 3.8|acordo|há tempo de guerra e tempo de paz
+Ed 9.12|cidade|Esdras lembra a proibição de buscar o bem dos povos da terra
+Et 10.3|cidade|Mardoqueu procura o bem do seu povo
+Et 2.11|noticias|Mardoqueu passa todo dia diante do pátio para saber de Ester
+Et 9.30|saudacao|cartas com votos de bem são enviadas aos judeus
+Ex 18.23|ir_voltar,cidade|com juízes para ajudar, o povo irá para casa atendido
+Ex 18.7|noticias,saudacao|Moisés e o sogro perguntam um pelo outro
+Ex 4.18|despedida|Jetro deixa Moisés voltar ao Egito
+Ez 13.10#1|engano|profetas enganam o povo com um anúncio falso
+Ez 13.10#2|falta,engano|o bem anunciado pelos profetas não existe
+Ez 13.16#1|engano,cidade|profetas têm visões de bem para Jerusalém
+Ez 13.16#2|falta,engano|Deus nega o bem que os profetas anunciam
+Ez 34.25|alianca,seguranca|Deus promete aliança e terra sem feras para o povo dormir no bosque
+Ez 37.26|alianca,promessa|Deus promete aliança eterna ao povo reunido
+Ez 7.25|falta|chega a destruição, e quem procura paz não acha
+Gn 15.15|morte|Deus promete a Abraão que morrerá em boa velhice
+Gn 26.29|acordo,despedida|Abimeleque lembra que deixou Isaque partir sem lhe fazer mal
+Gn 26.31|acordo,despedida|Isaque e Abimeleque juram e se despedem
+Gn 28.21|ir_voltar|Jacó promete servir a Deus se voltar são e salvo à casa do pai
+Gn 29.6|noticias|Jacó pergunta aos pastores se Labão está bem, e eles dizem que sim
+Gn 37.14#1|noticias|Jacó manda José ver como estão os irmãos
+Gn 37.14#2|noticias,fartura|Jacó manda José ver como está o rebanho
+Gn 37.4|convivio,falta|irmãos odeiam José e não conseguem falar com ele amigavelmente
+Gn 41.16|noticias,alianca|José diz a Faraó que é Deus quem lhe dará resposta favorável
+Gn 43.23|saudacao,seguranca|administrador acalma os irmãos de José, que temem ser presos
+Gn 43.27#1|noticias,saudacao|José pergunta aos irmãos como eles estão
+Gn 43.27#2|noticias,saude|José pergunta se o velho pai está bem
+Gn 43.28|noticias,saude|irmãos respondem que o pai está bem e ainda vive
+Gn 44.17|despedida,ir_voltar|José manda os irmãos de volta ao pai, menos Benjamim
+Is 26.12|alianca|povo reconhece que é Deus quem lhe dá o bem
+Is 26.3|seguranca,alianca|Deus guarda quem nele confia
+Is 27.5|acordo,alianca|Deus convida o inimigo a fazer as pazes com ele
+Is 32.17|justica|a paz é o fruto da justiça
+Is 32.18|seguranca,justica|povo mora em casas tranquilas e seguras
+Is 33.7|acordo,falta|embaixadores que buscavam a paz choram amargamente
+Is 38.17|saude|rei Ezequias, curado, vê que a amargura foi para o seu bem
+Is 39.8|seguranca,acordo|Ezequias se contenta com que haja sossego em seus dias
+Is 41.3|ir_voltar,acordo|conquistador persegue os inimigos e passa ileso
+Is 45.7|alianca|Deus diz que faz a paz e cria a desgraça
+Is 48.18|justica,falta|paz de Israel seria como um rio, se tivesse obedecido
+Is 48.22|falta,justica|Deus diz que não há paz para os maus
+Is 52.7|promessa,noticias|mensageiro chega pelos montes com boa notícia
+Is 53.5|promessa,saude|servo sofre o castigo que traz paz aos outros
+Is 54.10|alianca|Deus jura que sua aliança de paz não será removida
+Is 54.13|promessa,cidade|filhos da cidade restaurada serão ensinados por Deus
+Is 55.12|promessa,ir_voltar|povo sai com alegria e é conduzido em paz
+Is 57.19|promessa,saude|Deus promete paz e cura a quem está longe e a quem está perto
+Is 57.2|morte|justo morre e descansa
+Is 57.21|falta,justica|Deus diz que não há paz para os maus
+Is 59.8#1|falta,justica|quem derrama sangue não conhece o caminho da paz
+Is 59.8#2|falta,justica|quem anda por caminhos tortos não conhece a paz
+Is 60.17|promessa,justica,cidade|paz e justiça governarão a cidade restaurada
+Is 66.12|promessa,cidade,fartura|Deus estende a paz a Jerusalém como um rio
+Is 9.6|reino|menino que nasce é chamado príncipe da paz
+Is 9.7|reino,justica|reino do filho prometido cresce sem fim, com justiça
+Jó 15.21|fartura,falta|desgraça alcança o opressor quando ele prospera
+Jó 21.9|fartura,seguranca|Jó observa que as casas dos maus vivem sem medo
+Jó 25.2|alianca|Bildade diz que Deus estabelece a ordem nas alturas
+Jó 5.24|seguranca,fartura,inteireza|Jó ouve que sua casa estará bem e nada lhe faltará
+Jr 12.12|falta,acordo|destruidores varrem a terra e ninguém tem sossego
+Jr 12.5|seguranca|quem cai em terra segura não aguentará o perigo
+Jr 13.19|inteireza,acordo|Judá inteiro é levado para o cativeiro
+Jr 14.13|engano|profetas prometem que não haverá espada nem fome
+Jr 14.19|falta,saude|povo esperava paz e cura, e nada veio
+Jr 15.5|noticias,cidade|ninguém se desvia do caminho para perguntar por Jerusalém
+Jr 16.5|falta,alianca|Deus retira deste povo a sua paz
+Jr 20.10|convivio,falta|amigos de Jeremias esperam que ele caia
+Jr 23.17|engano|profetas prometem bem a quem despreza Deus
+Jr 25.37|falta,seguranca|pastagens tranquilas são devastadas
+Jr 28.9|engano|profeta que anuncia o bem só se prova quando ele acontece
+Jr 29.11|promessa|Deus diz aos exilados que tem para eles planos de bem, não de mal
+Jr 29.7|cidade|exilados devem buscar o bem da cidade onde estão, porque dele depende o seu
+Jr 30.5|falta|só se ouve grito de terror
+Jr 33.6|promessa,saude|Deus promete curar a cidade e dar-lhe fartura de paz
+Jr 33.9|promessa,fartura|nações tremerão ao ver o bem que Deus fará à cidade
+Jr 34.5|morte|profeta anuncia que o rei Zedequias não morrerá pela espada
+Jr 38.22|convivio,engano|amigos de confiança enganaram o rei e o abandonaram
+Jr 38.4|cidade|príncipes acusam Jeremias de não querer o bem do povo
+Jr 43.12|ir_voltar,acordo|rei da Babilônia sairá do Egito ileso
+Jr 4.10|engano|Jeremias se queixa de que o povo foi iludido
+Jr 6.14#1|engano,saude|profetas e sacerdotes tratam de leve a ferida do povo
+Jr 6.14#2|engano,saude|profetas e sacerdotes tratam de leve a ferida do povo
+Jr 6.14#3|falta,engano|a ferida do povo continua sem cura
+Jr 8.11#1|engano,saude|profetas e sacerdotes tratam de leve a ferida do povo
+Jr 8.11#2|engano,saude|profetas e sacerdotes tratam de leve a ferida do povo
+Jr 8.11#3|falta,engano|a ferida do povo continua sem cura
+Jr 8.15|falta,saude|povo esperava paz e cura, e veio o terror
+Jr 9.8|convivio,engano|alguém fala amigavelmente ao vizinho e por dentro lhe arma cilada
+Js 10.21|ir_voltar,acordo|povo volta da batalha ao acampamento sem perdas
+Js 9.15|acordo|Josué faz aliança com os gibeonitas e lhes poupa a vida
+Jz 11.13|acordo|rei de Amom exige a terra de volta sem guerra
+Jz 11.31|ir_voltar|Jefté faz voto para voltar vitorioso para casa
+Jz 18.15|saudacao|homens de Dã entram na casa do moço levita e o cumprimentam
+Jz 18.6|despedida,ir_voltar|sacerdote diz aos cinco espiões que a viagem tem a proteção de Deus
+Jz 19.20|saudacao|velho acolhe em casa um viajante sem pouso
+Jz 21.13|acordo|assembleia manda oferecer paz aos benjamitas escondidos na rocha
+Jz 4.17|acordo|Sísera foge para a tenda de uma família aliada do seu rei
+Jz 6.23|saudacao,seguranca|Gideão teme morrer por ter visto o anjo, e Deus o acalma
+Jz 6.24|alianca,oferta|Gideão constrói um altar e lhe dá o nome da paz
+Jz 8.9|ir_voltar|Gideão ameaça derrubar a torre quando voltar vitorioso
+Lm 3.17|falta,fartura|homem em ruína já não se lembra do que é o bem
+Lv 26.6|seguranca,alianca|Deus promete terra sem espada nem feras a quem obedece
+Ml 2.5|alianca|Deus lembra a aliança de vida e paz com Levi
+Ml 2.6|justica,alianca|sacerdote fiel andava com Deus em retidão
+Mq 3.5|engano|profetas anunciam o bem a quem lhes dá comida
+Mq 5.5|reino|governante que virá será a paz quando o inimigo invadir
+Na 1.15#1|promessa,noticias|mensageiro chega pelos montes com boa notícia
+Na 1.15#2|voto|Judá é chamado a celebrar as festas e cumprir os votos
+Nm 25.12|alianca|Deus dá a Fineias uma aliança de paz
+Nm 6.26|alianca|sacerdote abençoa o povo em nome de Deus
+Ob 1.7|convivio,engano|aliados enganam Edom e armam-lhe cilada
+Pv 12.20|convivio|quem aconselha para o bem tem alegria
+Pv 3.17|sabedoria|caminhos da sabedoria são agradáveis e de paz
+Pv 3.2|sabedoria|guardar o ensino do pai traz vida longa e bem-estar
+Sl 119.165|sabedoria|quem ama a lei tem muita paz e não tropeça
+Sl 120.6|convivio,falta|salmista mora há muito entre quem odeia a paz
+Sl 120.7|convivio,acordo|salmista quer paz e os outros querem guerra
+Sl 122.6|cidade|peregrinos são chamados a orar por Jerusalém
+Sl 122.7|cidade,seguranca|voto de bem para os muros e palácios de Jerusalém
+Sl 122.8|cidade,saudacao|salmista deseja o bem à cidade por amor dos irmãos
+Sl 125.5|alianca|bênção sobre Israel
+Sl 128.6|alianca,fartura|bênção: ver os netos e o bem de Israel
+Sl 147.14|seguranca,fartura|Deus põe paz nas fronteiras e farta o povo de trigo
+Sl 28.3|convivio,engano|maus falam amigavelmente com o vizinho e pensam o mal
+Sl 29.11|alianca|Deus abençoa o seu povo
+Sl 34.14|sabedoria,justica|mestre ensina a deixar o mal e buscar a paz
+Sl 35.20|convivio,engano|inimigos tramam contra gente sossegada
+Sl 35.27|fartura,alianca|Deus se alegra com o bem-estar do seu servo
+Sl 37.11|fartura,justica|humildes herdam a terra e têm paz com fartura
+Sl 37.37|sabedoria,justica|homem reto tem futuro
+Sl 38.3|saude,falta|doente não tem descanso nos ossos
+Sl 41.9|convivio,engano|amigo íntimo, que comia à mesa, trai o salmista
+Sl 4.8|seguranca|salmista deita e dorme sem medo
+Sl 55.18|seguranca,acordo|Deus livra o salmista da luta contra ele
+Sl 55.20|convivio,engano|homem ataca quem vivia em paz com ele
+Sl 69.22|falta,convivio|salmista pede que a mesa farta dos inimigos vire armadilha
+Sl 72.3|reino,justica|sob o rei justo, os montes trazem paz ao povo
+Sl 72.7|reino,justica,fartura|nos dias do rei justo a paz será farta enquanto houver lua
+Sl 73.3|fartura|salmista inveja a vida boa dos maus
+Sl 85.10|justica|justiça e paz se beijam
+Sl 85.8|alianca|Deus fala de paz ao seu povo
+Zc 6.13|reino|rei e sacerdote governarão em harmonia
+Zc 8.10|falta,seguranca|não havia salário nem segurança para sair e entrar
+Zc 8.12|fartura,promessa|videira dará fruto e a terra, a sua colheita
+Zc 8.16|justica|juízes devem julgar com verdade nas portas da cidade
+Zc 8.19|justica,promessa|dias de jejum virarão festa; o povo deve amar a verdade e a paz
+Zc 9.10|reino,acordo|rei acaba com as armas e fala de paz às nações
+1Cr 19.19|acordo|vassalos derrotados fazem as pazes com Davi
+1Rs 22.44|acordo|Josafá faz as pazes com o rei de Israel
+1Rs 7.51|obra|termina a obra do templo
+1Rs 9.25|obra,oferta|Salomão oferece sacrifícios e completa o templo
+1Sm 24.19|retribuicao|Saul pede que Deus recompense Davi, que lhe poupou a vida
+2Cr 5.1|obra|termina a obra do templo
+2Rs 4.7|restituicao|viúva vende o azeite e paga a dívida
+2Rs 9.26|retribuicao,justica|Jeú lembra que Deus cobraria o sangue de Nabote
+2Sm 10.19|acordo|reis derrotados fazem as pazes com Israel
+2Sm 12.6|restituicao,justica|Davi sentencia o homem rico a pagar quatro vezes a ovelha
+2Sm 15.7|voto|Absalão pede licença para cumprir um voto
+2Sm 20.19|convivio,cidade|mulher sábia diz que a sua cidade é pacífica e fiel
+2Sm 3.39|retribuicao|Davi pede que Deus retribua a quem matou Abner
+Dt 20.12|acordo|cidade que recusa a rendição é cercada
+Dt 23.21|voto|lei manda não demorar a cumprir um voto
+Dt 32.41|retribuicao|Deus diz que pagará aos que o odeiam
+Dt 7.10|retribuicao|Deus paga a quem o odeia
+Ec 5.4#1|voto|quem fez voto não deve demorar a cumpri-lo
+Ec 5.4#2|voto|o que se votou deve ser pago
+Ec 5.5|voto|melhor não votar que votar e não cumprir
+Ex 21.34|restituicao|dono de poço aberto paga o animal que caiu nele
+Ex 21.36|restituicao|dono de boi bravo, avisado, paga boi por boi
+Ex 22.1|restituicao|ladrão de gado repõe cinco bois por um, quatro ovelhas por uma
+Ex 22.11|restituicao|quem guardava o animal jura inocência e não paga
+Ex 22.12|restituicao|quem guardava o animal paga se ele foi roubado
+Ex 22.13|restituicao|quem guardava o animal não paga se uma fera o despedaçou
+Ex 22.14|restituicao|quem tomou um animal emprestado paga se ele se fere ou morre
+Ex 22.15|restituicao|quem tomou emprestado não paga se o dono estava junto
+Ex 22.3|restituicao|ladrão tem de repor o que furtou
+Ex 22.4|restituicao|ladrão pego com o animal vivo paga em dobro
+Ex 22.5|restituicao|dono de animal que pastou em campo alheio paga com o melhor do seu
+Ex 22.6|restituicao|quem acendeu o fogo paga a colheita queimada
+Ex 22.7|restituicao|ladrão de bens confiados a outro paga em dobro
+Ex 22.9|restituicao,justica|quem os juízes condenarem paga em dobro ao outro
+Ez 33.15|restituicao,justica|mau que devolve o penhor e o que roubou viverá
+Gn 44.4|retribuicao,convivio|José acusa os irmãos de pagarem o bem com o mal
+Is 19.21|voto|egípcios farão votos a Deus e os cumprirão
+Is 38.12|saude,obra|rei doente sente que sua vida chega ao fim
+Is 38.13|saude,obra|rei doente sente que sua vida chega ao fim
+Is 42.19|alianca|servo de Deus é chamado de cego
+Is 44.26|obra,promessa|Deus cumpre o que seus mensageiros anunciaram
+Is 44.28|obra,promessa|Ciro fará tudo o que Deus quer
+Is 57.18|saude,promessa|Deus cura o povo e restitui consolo a quem chora
+Is 59.18|retribuicao|Deus paga aos inimigos conforme o que fizeram
+Is 60.20|promessa,obra|dias de luto da cidade chegam ao fim
+Is 65.6|retribuicao|Deus diz que pagará pelas culpas do povo
+Is 66.6|retribuicao|voz vinda do templo paga aos inimigos
+Jl 2.25|restituicao,promessa,fartura|Deus promete repor os anos que os gafanhotos comeram
+Jl 3.4|retribuicao|Deus pergunta a Tiro e Sidom se querem vingar-se dele
+Jn 2.9|voto|Jonas, no ventre do peixe, promete cumprir o voto
+Jó 21.19|retribuicao|Jó discute se Deus castiga os filhos no lugar do pai
+Jó 21.31|retribuicao|Jó pergunta quem cobra do mau o que ele fez
+Jó 22.21|alianca|Elifaz aconselha Jó a fazer as pazes com Deus
+Jó 22.27|voto|Elifaz diz que Jó orará, será ouvido e cumprirá seus votos
+Jó 23.14|obra|Jó diz que Deus leva a cabo o que decidiu para ele
+Jó 34.11|retribuicao|Eliú diz que Deus paga a cada um conforme a sua obra
+Jó 34.33|retribuicao|Eliú pergunta a Jó se Deus deve retribuir como ele quer
+Jó 41.11|retribuicao|Deus pergunta quem lhe deu algo primeiro, para que tenha de pagar
+Jó 5.23|convivio,seguranca|feras do campo viverão em paz com o homem
+Jó 8.6|restituicao,justica|Bildade diz que Deus restauraria a casa de Jó, se ele fosse reto
+Jó 9.4|convivio,falta|Jó pergunta quem enfrentou Deus e saiu ileso
+Jr 16.18|retribuicao|Deus pagará em dobro a culpa do povo
+Jr 18.20|retribuicao,convivio|profeta pergunta se o bem se paga com o mal
+Jr 25.14|retribuicao|Deus pagará às nações conforme o que fizeram
+Jr 32.18|retribuicao|Deus faz os filhos pagarem a culpa dos pais
+Jr 50.29|retribuicao|arqueiros são chamados a pagar a Babilônia o que ela fez
+Jr 51.24|retribuicao|Deus pagará a Babilônia o mal feito a Sião
+Jr 51.56|retribuicao|Deus paga por inteiro o que a Babilônia fez
+Jr 51.6|retribuicao|povo deve fugir, porque Deus vai pagar à Babilônia
+Js 10.1|acordo|rei de Jerusalém teme o acordo de Gibeão com Israel
+Js 10.4|acordo|reis se unem contra Gibeão porque fez acordo com Israel
+Js 11.19|acordo|só Gibeão fez acordo com Israel
+Jz 1.7|retribuicao|rei mutilado reconhece que recebeu o que fez a outros
+Lv 24.18|restituicao|quem mata um animal alheio paga vida por vida
+Lv 24.21|restituicao|quem mata um animal alheio paga por ele
+Lv 5.16|restituicao,oferta|quem errou nas coisas sagradas repõe o valor mais um quinto
+Lv 6.5|restituicao|quem reteve o que era de outro devolve mais um quinto
+Ne 6.15|obra|muralha de Jerusalém fica pronta em cinquenta e dois dias
+Os 14.2|voto,alianca|povo promete a Deus, no lugar de bois, o louvor dos lábios
+Pv 11.31|retribuicao|justo recebe na terra o que lhe cabe
+Pv 13.13|retribuicao,sabedoria|quem respeita o mandamento é recompensado
+Pv 13.21|retribuicao,sabedoria|o bem recompensa os justos
+Pv 16.7|convivio,alianca|quem agrada a Deus tem paz até com os inimigos
+Pv 19.17|retribuicao,restituicao|Deus paga a quem empresta ao pobre
+Pv 20.22|retribuicao,sabedoria|sábio ensina a não se vingar e esperar por Deus
+Pv 22.27|restituicao|fiador que não tem com que pagar perde a cama
+Pv 25.22|retribuicao,convivio|Deus recompensa quem dá de comer ao inimigo
+Pv 6.31|restituicao|ladrão descoberto paga sete vezes
+Pv 7.14|voto,oferta|mulher diz que hoje cumpriu os seus votos
+Rt 2.12|retribuicao,inteireza|Boaz deseja que Deus recompense Rute por inteiro
+Sl 116.14|voto|salmista cumpre os votos diante do povo
+Sl 116.18|voto|salmista cumpre os votos diante do povo
+Sl 137.8|retribuicao|exilados desejam que a Babilônia receba o que fez
+Sl 22.25|voto|salmista cumpre os votos diante da assembleia
+Sl 31.23|retribuicao|Deus paga com sobra ao soberbo
+Sl 35.12|retribuicao,convivio|inimigos pagam ao salmista o bem com o mal
+Sl 37.21|restituicao|mau toma emprestado e não devolve
+Sl 38.20|retribuicao,convivio|inimigos pagam ao salmista o bem com o mal
+Sl 41.10|retribuicao|salmista pede força para pagar a quem o traiu
+Sl 50.14|voto,oferta|Deus pede gratidão e votos cumpridos, mais que bois
+Sl 56.12|voto,oferta|salmista oferece a Deus o agradecimento prometido
+Sl 61.8|voto|salmista cumpre os votos dia após dia
+Sl 62.12|retribuicao|Deus paga a cada um conforme a sua obra
+Sl 65.1|voto|votos são cumpridos em Sião
+Sl 66.13|voto,oferta|salmista entra no templo para cumprir os votos
+Sl 76.11|voto|povo é chamado a fazer votos e cumpri-los
+Sl 7.4|convivio,retribuicao|salmista jura que não fez mal a quem vivia em paz com ele
+1Cr 12.38|coracao|guerreiros vêm unidos, de coração inteiro, fazer Davi rei
+1Cr 28.9|coracao|Davi pede a Salomão que sirva a Deus de coração inteiro
+1Cr 29.19|coracao|Davi pede a Deus um coração inteiro para Salomão
+1Cr 29.9|coracao|povo se alegra por ter dado de coração inteiro para o templo
+1Rs 11.4|coracao|coração de Salomão, velho, já não é todo de Deus
+1Rs 15.14|coracao|coração do rei Asa foi inteiro toda a vida
+1Rs 15.3|coracao|coração do rei Abias não era inteiro
+1Rs 6.7|inteireza,obra|templo é erguido com pedras já prontas, sem ruído de ferramentas
+1Rs 8.61|coracao|Salomão pede ao povo um coração inteiro com Deus
+2Cr 15.17|coracao|coração do rei Asa foi inteiro toda a vida
+2Cr 16.9|coracao|Deus procura na terra quem tem o coração inteiro
+2Cr 19.9|coracao,justica|rei manda os juízes agirem de coração inteiro
+2Cr 25.2|coracao|rei Amazias faz o que é certo, mas não de coração inteiro
+2Cr 8.16|obra|casa de Deus fica completa
+2Rs 20.3|coracao,saude|rei doente lembra a Deus que andou de coração inteiro
+Am 1.6|inteireza,acordo|Gaza leva cativa uma população inteira
+Am 1.9|inteireza,acordo|Tiro entrega cativa uma população inteira
+Dt 25.15|inteireza,justica|lei exige peso e medida completos e justos no comércio
+Dt 27.6|inteireza,oferta|altar deve ser feito de pedras inteiras
+Gn 15.16|inteireza,justica|culpa dos amorreus ainda não chegou à medida
+Gn 33.18|ir_voltar,inteireza|Jacó chega a Siquém
+Gn 34.21|acordo,convivio|moradores de Siquém dizem que a família de Jacó é pacífica
+Is 38.3|coracao,saude|rei doente lembra a Deus que andou de coração inteiro
+Js 8.31|inteireza,oferta|Josué constrói altar de pedras que nenhum ferro tocou
+Na 1.12|inteireza,acordo|inimigos, ainda que em força total, serão cortados
+Pv 11.1|inteireza,justica|Deus se agrada do peso justo
+Is 34.8|retribuicao|ano em que Deus cobra a causa de Sião
+Mq 7.3|retribuicao,justica|juiz pede suborno para julgar
+Os 9.7|retribuicao|chegam os dias do acerto de contas
+Dn 4.1|saudacao|rei Nabucodonosor abre a carta a todos os povos
+Dn 6.25|saudacao|rei Dario abre a carta a todos os povos
+Ed 4.17|saudacao|rei abre a resposta aos governadores
+Ed 5.7|saudacao|governadores abrem a carta ao rei
+Dn 5.26|obra|Daniel lê na parede que o reino chegou ao fim
+Ed 5.16|obra|templo ainda não está terminado
+Ed 7.19|restituicao,oferta|Esdras deve entregar os utensílios ao templo
+Is 1.23|retribuicao,justica|governantes correm atrás de presentes e não defendem o órfão
+Sl 91.8|retribuicao|justo só olhará e verá o que os maus recebem
+Dt 32.35|retribuicao|Deus diz que é dele a vingança e a paga
+1Cr 16.1|oferta|arca é posta na tenda, com sacrifícios
+1Cr 16.2|oferta,alianca|Davi termina os sacrifícios e abençoa o povo
+1Cr 21.26|oferta|Davi constrói um altar, e a praga cessa
+1Rs 3.15|oferta|Salomão acorda do sonho, sacrifica e dá um banquete
+1Rs 8.63|oferta,obra|templo é dedicado com milhares de animais
+1Rs 8.64|oferta|altar de bronze não comporta as ofertas da dedicação
+1Sm 10.8|oferta|Samuel marca com Saul o lugar dos sacrifícios
+1Sm 11.15|oferta,reino|Saul é feito rei, com sacrifícios e grande festa
+1Sm 13.9|oferta|Saul, impaciente, oferece ele mesmo o sacrifício
+2Cr 29.35|oferta|culto do templo é restabelecido, com fartura de ofertas
+2Cr 30.22|oferta|levitas celebram a festa por sete dias
+2Cr 31.2|oferta|Ezequias organiza os turnos dos sacerdotes
+2Cr 33.16|oferta|Manassés, arrependido, conserta o altar
+2Cr 7.7|oferta|altar de bronze não comporta as ofertas da dedicação
+2Rs 16.13|oferta|rei Acaz oferece no altar que copiou de Damasco
+2Sm 24.25|oferta|Davi constrói um altar, e a praga cessa
+2Sm 6.17|oferta|arca é posta na tenda, com sacrifícios
+2Sm 6.18|oferta,alianca|Davi termina os sacrifícios e abençoa o povo
+Am 5.22|oferta,justica|Deus rejeita as ofertas de quem não pratica a justiça
+Dt 27.7|oferta|povo deve sacrificar, comer e alegrar-se no monte Ebal
+Ex 20.24|oferta|Deus pede um altar de terra para os sacrifícios
+Ex 24.5|oferta,alianca|moços oferecem novilhos quando a aliança é firmada no Sinai
+Ex 29.28|oferta|parte dos sacrifícios do povo cabe aos sacerdotes
+Ex 32.6|oferta|povo festeja diante do bezerro de ouro
+Ez 43.27|oferta|altar do novo templo começa a ser usado
+Ez 45.15|oferta|uma ovelha de cada duzentas é separada para as ofertas
+Ez 45.17|oferta|príncipe deve prover as ofertas das festas
+Ez 46.12|oferta|príncipe traz uma oferta voluntária
+Ez 46.2|oferta|príncipe assiste à oferta junto à porta
+Js 22.23|oferta|tribos do leste negam ter feito altar para sacrificar
+Js 22.27|oferta|altar do leste servirá de testemunho entre as tribos
+Jz 20.26|oferta,falta|povo chora, jejua e sacrifica depois da derrota
+Jz 21.4|oferta|povo constrói um altar e sacrifica
+Lv 10.14|oferta|peito e coxa são comidos pelos sacerdotes e suas famílias
+Lv 17.5|oferta|sacrifícios feitos no campo devem vir ao santuário
+Lv 19.5|oferta|lei do sacrifício oferecido de livre vontade
+Lv 22.21|oferta,voto,inteireza|animal dado por voto deve ser perfeito, sem defeito
+Lv 23.19|oferta|dois cordeiros são oferecidos na festa das semanas
+Lv 3.1|oferta,inteireza|lei da oferta de gado, macho ou fêmea sem defeito
+Lv 3.3|oferta|gordura do animal é queimada para Deus
+Lv 3.6|oferta,inteireza|lei da oferta de ovelha ou cabra sem defeito
+Lv 3.9|oferta|gordura da ovelha é queimada para Deus
+Lv 4.10|oferta|gordura do novilho é retirada como na oferta pacífica
+Lv 4.26|oferta|gordura do bode é queimada como na oferta pacífica
+Lv 4.31|oferta|gordura é retirada como na oferta pacífica
+Lv 4.35|oferta|gordura é retirada como na oferta pacífica
+Lv 6.12|oferta|fogo do altar não pode apagar-se
+Lv 7.11|oferta|começa a lei da oferta pacífica
+Lv 7.13|oferta|pão com fermento acompanha a oferta de gratidão
+Lv 7.14|oferta|um pão de cada oferta cabe ao sacerdote
+Lv 7.15|oferta|carne da oferta de gratidão é comida no mesmo dia
+Lv 7.18|oferta|carne comida no terceiro dia invalida a oferta
+Lv 7.20|oferta|quem está impuro não pode comer da oferta
+Lv 7.21|oferta|quem tocou coisa impura não pode comer da oferta
+Lv 7.29|oferta|quem oferece traz a sua parte a Deus com as próprias mãos
+Lv 7.32|oferta|coxa direita é dada ao sacerdote
+Lv 7.33|oferta|coxa direita cabe a quem oferece o sangue e a gordura
+Lv 7.34|oferta|peito e coxa são dados a Arão e seus filhos
+Lv 7.37|oferta|resumo das leis dos sacrifícios
+Lv 9.18|oferta|Arão oferece o boi e o carneiro pelo povo
+Lv 9.22|oferta,alianca|Arão termina as ofertas e abençoa o povo
+Lv 9.4|oferta|povo prepara ofertas porque Deus vai aparecer
+Nm 10.10|oferta|trombetas tocam sobre os sacrifícios nas festas
+Nm 15.8|oferta,voto|novilho é oferecido para cumprir um voto
+Nm 29.39|oferta|ofertas das festas somam-se às dos votos
+Nm 6.14|oferta,voto,inteireza|nazireu que termina o voto traz um carneiro sem defeito
+Nm 6.17|oferta,voto|carneiro do nazireu é oferecido com os pães
+Nm 6.18|oferta,voto|nazireu corta o cabelo e o põe no fogo da oferta
+Nm 7.17|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.23|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.29|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.35|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.41|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.47|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.53|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.59|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.65|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.71|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.77|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.83|oferta|chefe de tribo traz animais para a dedicação do altar
+Nm 7.88|oferta|soma dos animais trazidos para a dedicação do altar

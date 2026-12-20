@@ -1,0 +1,42 @@
+SOURCE @pv_25_22
+END SOURCE
+
+ITEM @pv_25_22
+    verso: Pv 25.22
+    palavra: 8
+    lema: shalam
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O Senhor recompensa quem faz bem ao inimigo
+    trecho_kjv: the LORD shall reward thee
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalem (shalam); lakh é o sufixo pronominal que se refere a ben_n, o beneficiário da recompensa.
+    chain: yhwh -> CONCEDE -> shalam -> DIRIGE_SE_A -> ben_n
+    nota: A KJV traduz yeshalem como 'reward', sem correspondente direto com a raiz de paz ou recompensa.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: וַיהוָה יְשַׁלֶּם־לָךְ
+    passage: Pro 25:22
+    contexto: Pv 25.19-25
+    estado: proposed
+END ITEM
+
+ITEM @pv_25_22
+    verso: Pv 25.22
+    palavra: 8
+    lema: shalam
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O Senhor recompensa quem faz bem ao inimigo
+    trecho_kjv: thou shalt heap coals of fire upon his head, and the LORD shall reward thee
+    evidencia: [implícito] ben_n é o beneficiário da ação de yhwh; a coordenação ('and') liga a recompensa de yhwh (shalam) ao ato de ben_n em relação com sane (sane), o inimigo.
+    chain: sane -> DIRIGE_SE_A -> ben_n
+    nota: A cadeia liga shalam a sane por meio do sujeito implícito ben_n, que recebe a recompensa de yhwh após agir em relação a sane.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: וַיהוָה יְשַׁלֶּם־לָךְ
+    passage: Pro 25:22
+    contexto: Pv 25.19-25
+    estado: proposed
+END ITEM

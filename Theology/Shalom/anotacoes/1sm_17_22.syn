@@ -1,0 +1,42 @@
+SOURCE @1sm_17_22
+END SOURCE
+
+ITEM @1sm_17_22
+    verso: 1Sm 17.22
+    passage: 1Sa 17:22
+    palavra: 15
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi corre ao acampamento e pergunta pelos irmãos
+    contexto: noticias; saudacao
+    trecho_kjv: and came and saluted his brethren
+    trecho_he: דָּוִד [...] לְשָׁלוֹם
+    evidencia: he asked (vayishal) é o verbo da oração, cujo sujeito é david; a preposição le com leshalom marca o conteúdo da pergunta: welfare (shalom). O KJV traduz a ação como 'saluted', sem correspondente direto para shalom.
+    chain: david -> DESEJA -> shalom
+    nota: O hebraico usa shaal (perguntar) com leshalom ('para o bem-estar'); a KJV traduz a ação como 'saluted', perdendo o substantivo shalom.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_17_22
+    verso: 1Sm 17.22
+    passage: 1Sa 17:22
+    palavra: 15
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Davi corre ao acampamento e pergunta pelos irmãos
+    contexto: noticias; saudacao
+    trecho_kjv: And David left his carriage in the hand of the keeper of the carriage, and ran into the army, and came and saluted his brethren.
+    trecho_he: וַיִּשְׁאַל לְאֶחָיו לְשָׁלוֹם
+    evidencia: shalom é o 'por bem' buscado no verbo vayishal, não quem se dirige aos irmãos; quem se dirige a ach é david, pelo verbo.
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A ach
+END ITEM

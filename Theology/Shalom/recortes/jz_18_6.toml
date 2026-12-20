@@ -1,0 +1,47 @@
+# Recorte Jz 18.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_18_6"
+versos = "Jz 18.6"
+passage = "Jdg 18:6"
+contexto = "Jz 18.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 18.6"
+kjv = "And the priest said unto them, Go in peace: before the LORD is your way wherein ye go."
+he = "וַיֹּאמֶר לָהֶם הַכֹּהֵן לְכוּ לְשָׁלוֹם נֹכַח יְהוָה דַּרְכְּכֶם אֲשֶׁר תֵּלְכוּ־בָהּ׃"
+translit = "vayomer lahem hakohen lekhu leshalom nokhach YHWH darkekhem asher telkhu vah"
+contexto_referencia = "Jz 18.3-9"
+contexto_kjv = "(3) When they were by the house of Micah, they knew the voice of the young man the Levite: and they turned in thither, and said unto him, Who brought thee hither? and what makest thou in this place? and what hast thou here? (4) And he said unto them, Thus and thus dealeth Micah with me, and hath hired me, and I am his priest. (5) And they said unto him, Ask counsel, we pray thee, of God, that we may know whether our way which we go shall be prosperous. (6) And the priest said unto them, Go in peace: before the LORD is your way wherein ye go. (7) Then the five men departed, and came to Laish, and saw the people that were therein, how they dwelt careless, after the manner of the Zidonians, quiet and secure; and there was no magistrate in the land, that might put them to shame in any thing; and they were far from the Zidonians, and had no business with any man. (8) And they came unto their brethren to Zorah and Eshtaol: and their brethren said unto them, What say ye? (9) And they said, Arise, that we may go up against them: for we have seen the land, and, behold, it is very good: and are ye still? be not slothful to go, and to enter to possess the land."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: kohen",
+    "2 | lahem | pronome 'them' = ish",
+    "3 | hakohen | NÓ kohen | subst. | priest",
+    "4 | lekhu | NÓ halakh_v | verbo | go | sujeito: ish",
+    "5 | leshalom | NÓ shalom | subst. | peace",
+    "7 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "8 | darkekhem | NÓ derekh | subst. | way",
+    "8 | darkekhem | pronome 'your' = ish",
+    "10 | telkhu | NÓ halakh_v | verbo | you go | sujeito: ish",
+    "11 | vah | pronome 'it' = derekh",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["eshtaol", "layish", "mikhah", "tsorah"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 לָהֶם", "3 הַכֹּהֵן", "4 לְכוּ", "5 לְשָׁלוֹם", "6 נֹכַח", "7 יְהוָה", "8 דַּרְכְּכֶם", "9 אֲשֶׁר", "10 תֵּלְכוּ־", "11 בָהּ"]
+morfologia = ["1 amar Vqw3ms", "3 kohen Ncmsa", "4 halakh_v Vqv2mp", "5 shalom Ncmsa", "7 yhwh Np", "8 derekh Ncbsc sufixo", "10 halakh_v Vqi2mp"]
+
+[[ocorrencias]]
+verso = "Jz 18.6"
+palavra = 5
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

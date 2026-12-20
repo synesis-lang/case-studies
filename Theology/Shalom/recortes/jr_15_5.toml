@@ -1,0 +1,46 @@
+# Recorte Jr 15.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_15_5"
+versos = "Jr 15.5"
+passage = "Jer 15:5"
+contexto = "Jr 15.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 15.5"
+kjv = "For who shall have pity upon thee, O Jerusalem? or who shall bemoan thee? or who shall go aside to ask how thou doest?"
+he = "כִּי מִי־יַחְמֹל עָלַיִךְ יְרוּשָׁלִַם וּמִי יָנוּד לָךְ וּמִי יָסוּר לִשְׁאֹל לְשָׁלֹם לָךְ׃"
+translit = "ki mi yachmol alayikh yerushalaim umi yanud lakh umi yasur lishol leshalom lakh"
+contexto_referencia = "Jr 15.2-8"
+contexto_kjv = "(2) And it shall come to pass, if they say unto thee, Whither shall we go forth? then thou shalt tell them, Thus saith the LORD; Such as are for death, to death; and such as are for the sword, to the sword; and such as are for the famine, to the famine; and such as are for the captivity, to the captivity. (3) And I will appoint over them four kinds, saith the LORD: the sword to slay, and the dogs to tear, and the fowls of the heaven, and the beasts of the earth, to devour and destroy. (4) And I will cause them to be removed into all kingdoms of the earth, because of Manasseh the son of Hezekiah king of Judah, for that which he did in Jerusalem. (5) For who shall have pity upon thee, O Jerusalem? or who shall bemoan thee? or who shall go aside to ask how thou doest? (6) Thou hast forsaken me, saith the LORD, thou art gone backward: therefore will I stretch out my hand against thee, and destroy thee; I am weary with repenting. (7) And I will fan them with a fan in the gates of the land; I will bereave them of children, I will destroy my people, since they return not from their ways. (8) Their widows are increased to me above the sand of the seas: I have brought upon them against the mother of the young men a spoiler at noonday: I have caused him to fall upon it suddenly, and terrors upon the city."
+
+[palavras]
+lista = [
+    "3 | yachmol | NÓ chamal | verbo | will he have compassion",
+    "4 | alayikh | pronome 'you' = yerushalaim",
+    "5 | yerushalaim | NÓ yerushalaim | subst. | O Jerusalem",
+    "7 | yanud | NÓ nud | verbo | will he show sympathy",
+    "8 | lakh | pronome 'you' = yerushalaim",
+    "10 | yasur | NÓ sur | verbo | will he turn aside",
+    "11 | lishol | NÓ shaal | verbo | ask",
+    "12 | leshalom | NÓ shalom | subst. | welfare",
+    "13 | lakh | pronome 'you' = yerushalaim",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["menasheh", "yechizqiyahu", "yehudah", "yhwh"]
+
+[analise]
+formas = ["1 כִּי", "2 מִי־", "3 יַחְמֹל", "4 עָלַיִךְ", "5 יְרוּשָׁלִַם", "6 וּמִי", "7 יָנוּד", "8 לָךְ", "9 וּמִי", "10 יָסוּר", "11 לִשְׁאֹל", "12 לְשָׁלֹם", "13 לָךְ"]
+morfologia = ["3 chamal Vqi3ms", "5 yerushalaim Np", "7 nud Vqi3ms", "10 sur Vqi3ms", "11 shaal Vqc", "12 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 15.5"
+palavra = 12
+forma_he = "לְשָׁלֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "doest"
+glosa = "welfare"

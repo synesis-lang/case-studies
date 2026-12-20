@@ -1,0 +1,83 @@
+SOURCE @rt_2_12
+END SOURCE
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    palavra: 1
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que o Senhor retribua o trabalho de Rut
+    trecho_kjv: The LORD recompense thy work
+    evidencia: the LORD (yhwh) é o sujeito do verbo yeshalem (shalam), no imperativo de desejo; thy work (poal) é o objeto direto da retribuição.
+    chain: yhwh -> CONCEDE -> shalam -> INCIDE_SOBRE -> poal
+    chain: shalam -> DIRIGE_SE_A -> rut
+    nota: O sujeito yhwh é o Senhor citado por Boaz; o objeto poal é o trabalho de Rut, indicado pelo sufixo 'your' (paolekh). O imperativo expressa desejo, não ordem.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם יְהוָה פָּעֳלֵךְ
+    passage: Rut 2:12
+    contexto: Rt 2.9-15
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    palavra: 1
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: desejada
+    alcance: aberto
+    situacao: Boaz deseja que o Senhor retribua o trabalho de Rut
+    trecho_kjv: The LORD recompense thy work
+    evidencia: [implícito] thy é o sufixo pronominal de paolekh que se refere a rut, a pessoa cujo trabalho será retribuído pelo verbo yeshalem (shalam).
+    chain: shalam -> DIRIGE_SE_A -> rut
+    nota: O referente de paolekh é rut, indicada pelo sufixo 'your'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם יְהוָה פָּעֳלֵךְ
+    passage: Rut 2:12
+    contexto: Rt 2.9-15
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    palavra: 6
+    lema: shalem
+    termo_kjv: full
+    polaridade: desejada
+    alcance: aberto
+    situacao: Rut terá recompensa completa do Senhor, Deus de Israel
+    trecho_kjv: and a full reward be given thee of the LORD God of Israel
+    evidencia: a full (shelem) qualifica a recompensa (maskoret), que é o objeto desejado; a frase completa expressa o desejo de que a recompensa seja completa.
+    chain: shalem -> QUALIFICA -> maskoret
+    nota: O adjetivo shelemah qualifica maskoret (recompensa), indicando integralidade.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה
+    passage: Rut 2:12
+    contexto: Rt 2.9-15
+    estado: proposed
+END ITEM
+
+ITEM @rt_2_12
+    verso: Rt 2.12
+    palavra: 6
+    lema: shalem
+    termo_kjv: full
+    polaridade: desejada
+    alcance: aberto
+    situacao: Rut terá recompensa completa do Senhor, Deus de Israel
+    trecho_kjv: and a full reward be given thee of the LORD God of Israel
+    evidencia: [implícito] thy é o sufixo pronominal de maskurtekh que se refere a rut, a pessoa que receberá a recompensa completa (shelem).
+    chain: shalem -> DIRIGE_SE_A -> rut
+    nota: O referente de maskurtekh é rut, indicada pelo sufixo 'your'.
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    trecho_he: וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה
+    passage: Rut 2:12
+    contexto: Rt 2.9-15
+    estado: proposed
+END ITEM

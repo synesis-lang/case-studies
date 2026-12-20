@@ -1,0 +1,62 @@
+SOURCE @sl_119_165
+END SOURCE
+
+ITEM @sl_119_165
+    verso: Sl 119.165
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Quem ama a lei de Deus tem grande bem-estar
+    trecho_kjv: Great peace have they which love thy law
+    evidencia: [implícito] they é o sujeito da oração que tem shalom (shalom); o verbo hebraico é ausente e o sujeito é o pronome relativo que se liga a leohave (ahev), os que amam torah (torah).
+    chain: ahev -> EXERCE -> shalom
+    nota: O hebraico não tem verbo 'have'; a oração é nominal: shalom rav (grande bem-estar) é o predicado antecipado, e o sujeito é o pronome relativo 'they'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם רָב לְאֹהֲבֵי תוֹרָתֶךָ
+    passage: Psa 119:165
+    contexto: Sl 119.162-168
+    estado: proposed
+END ITEM
+
+ITEM @sl_119_165
+    verso: Sl 119.165
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Grandeza do bem-estar de quem ama a lei
+    trecho_kjv: Great peace have they which love thy law
+    evidencia: rav (rav_a) é o adjetivo que qualifica shalom (shalom), indicando a grandeza do bem-estar.
+    chain: rav_a -> QUALIFICA -> shalom
+    nota: O hebraico antepõe shalom rav ao sujeito; a oração é nominal.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם רָב
+    passage: Psa 119:165
+    contexto: Sl 119.162-168
+    estado: proposed
+END ITEM
+
+ITEM @sl_119_165
+    verso: Sl 119.165
+    palavra: 1
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Bem-estar dirigido aos que amam a lei
+    trecho_kjv: Great peace have they which love thy law
+    evidencia: A preposição le (para, a) liga shalom (shalom) a leohave (ahev), indicando a quem o bem-estar pertence.
+    chain: shalom -> DIRIGE_SE_A -> ahev
+    nota: A preposição le em shalom rav leohave marca o destinatário do bem-estar.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם רָב לְאֹהֲבֵי
+    passage: Psa 119:165
+    contexto: Sl 119.162-168
+    estado: proposed
+END ITEM

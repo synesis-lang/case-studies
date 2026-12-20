@@ -1,0 +1,62 @@
+SOURCE @2cr_33_16
+END SOURCE
+
+ITEM @2cr_33_16
+    verso: 2Cr 33.16
+    passage: 2Ch 33:16
+    palavra: 9
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Manassés, arrependido, conserta o altar
+    contexto: oferta
+    trecho_kjv: And he repaired the altar of the LORD, and sacrificed thereon peace offerings and thank offerings, and commanded Judah to serve the LORD God of Israel
+    trecho_he: שְׁלָמִים
+    evidencia: [implícito] he é o sujeito do verbo sacrificed (zavach), executado por menasheh; peace offerings (shelem) é o tipo de sacrifício oferecido no altar (mizbeach) reconstruído.
+    chain: menasheh -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'peace' em 'peace offerings'; o hebraico é shelamim, plural de shelem, termo técnico do sacrifício.
+    estado: proposed
+END ITEM
+
+ITEM @2cr_33_16
+    verso: 2Cr 33.16
+    passage: 2Ch 33:16
+    palavra: 9
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Manassés, arrependido, conserta o altar
+    contexto: oferta
+    trecho_kjv: And he repaired the altar of the LORD, and sacrificed thereon peace offerings and thank offerings, and commanded Judah to serve the LORD God of Israel.
+    trecho_he: זִבְחֵי שְׁלָמִים
+    evidencia: INCIDE_SOBRE exige verbo em A; shelem é subst., e quem se liga ao altar ('alayv') é zavach, não shelem
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem INCIDE_SOBRE mizbeach
+END ITEM
+
+ITEM @2cr_33_16
+    verso: 2Cr 33.16
+    passage: 2Ch 33:16
+    palavra: 9
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Manassés, arrependido, conserta o altar
+    contexto: oferta
+    trecho_kjv: And he repaired the altar of the LORD, and sacrificed thereon peace offerings and thank offerings, and commanded Judah to serve the LORD God of Israel.
+    trecho_he: שְׁלָמִים וְתוֹדָה
+    evidencia: 'zivche shelamim vetodah' — oferta de paz e de ação de graças coordenadas
+    chain: shelem -> ASSOCIA_SE_A -> todah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

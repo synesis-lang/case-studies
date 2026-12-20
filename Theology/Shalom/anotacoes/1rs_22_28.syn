@@ -1,0 +1,43 @@
+SOURCE @1rs_22_28
+END SOURCE
+
+ITEM @1rs_22_28
+    verso: 1Rs 22.28
+    passage: 1Ki 22:28
+    palavra: 6
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: profeta responde que o rei não voltará vivo da batalha
+    contexto: ir_voltar
+    trecho_kjv: If thou return at all in peace, the LORD hath not spoken by me
+    trecho_he: בְּשָׁלוֹם
+    evidencia: [implícito] thou é o sujeito de tashuv (shuv), referindo-se ao rei (melekh), que voltaria; beshalom (shalom) é a circunstância do retorno, marcada pela preposição b-.
+    chain: melekh -> DESEJA -> shalom
+    nota: A condição 'if thou return at all in peace' pressupõe que o rei não voltaria em paz; a pergunta retórica é classificada como interrogada.
+    estado: to_confirm
+    revisao: Revisão automática: «im shov tashuv beshalom» — o desejo do rei por paz («until I come in peace», v.27) é apenas implícito na condição de Micaiah; pode ser só a circunstância do retorno.
+END ITEM
+
+ITEM @1rs_22_28
+    verso: 1Rs 22.28
+    passage: 1Ki 22:28
+    palavra: 6
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: profeta responde que o rei não voltará vivo da batalha
+    contexto: ir_voltar
+    trecho_kjv: If thou return at all in peace, the LORD hath not spoken by me
+    trecho_he: תָּשׁוּב בְּשָׁלוֹם
+    evidencia: thou é o sujeito de tashuv (shuv), referindo-se ao rei (melekh); beshalom (shalom) qualifica o modo do retorno, introduzido pela preposição b-.
+    chain: shalom -> MEIO_DE -> shuv
+    nota: A condição 'if thou return at all in peace' pressupõe que o rei não voltaria em paz; a pergunta retórica é classificada como interrogada.
+    estado: proposed
+END ITEM

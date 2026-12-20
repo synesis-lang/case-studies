@@ -1,0 +1,63 @@
+SOURCE @sl_72_7
+END SOURCE
+
+ITEM @sl_72_7
+    verso: Sl 72.7
+    passage: Psa 72:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: nos dias do rei justo a paz será farta enquanto houver lua
+    contexto: reino; justica; fartura
+    trecho_kjv: In his days shall the righteous flourish; and abundance of peace so long as the moon endureth
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] O sujeito da oração é o rei (melekh, ben_n), de quem diz 'his days' (beyamayv); shalom é o que existe em abundância (rov) nos dias dele.
+    chain: melekh -> CONCEDE -> shalom
+    nota: A KJV traduz shalom como 'peace', mas a glosa do texto hebraico é 'well-being'.
+    estado: to_confirm
+    revisao: Revisão automática: o texto só diz que a paz vem 'em seus dias' (beyamayv), não que o rei a dá ou estabelece
+END ITEM
+
+ITEM @sl_72_7
+    verso: Sl 72.7
+    passage: Psa 72:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: nos dias do rei justo a paz será farta enquanto houver lua
+    contexto: reino; justica; fartura
+    trecho_kjv: In his days shall the righteous flourish; and abundance of peace so long as the moon endureth.
+    trecho_he: וְרֹב שָׁלוֹם
+    evidencia: 'verov shalom', abundância de paz: o genitivo 'shalom' qualifica 'rov'
+    chain: shalom -> QUALIFICA -> rov
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @sl_72_7
+    verso: Sl 72.7
+    passage: Psa 72:7
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: nos dias do rei justo a paz será farta enquanto houver lua
+    contexto: reino; justica; fartura
+    trecho_kjv: In his days shall the righteous flourish; and abundance of peace so long as the moon endureth.
+    trecho_he: בְּיָמָיו צַדִּיק וְרֹב שָׁלוֹם
+    evidencia: 'yifrach beyamayv' — a paz existe 'em seus dias'
+    chain: shalom -> PROCEDE_DE -> yom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

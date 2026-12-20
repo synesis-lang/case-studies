@@ -1,0 +1,60 @@
+# Recorte Ex 20.24 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_20_24"
+versos = "Ex 20.24"
+passage = "Exo 20:24"
+contexto = "Ex 20.21-21.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 20.24"
+kjv = "An altar of earth thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings, thy sheep, and thine oxen: in all places where I record my name I will come unto thee, and I will bless thee."
+he = "מִזְבַּח אֲדָמָה תַּעֲשֶׂה־לִּי וְזָבַחְתָּ עָלָיו אֶת־עֹלֹתֶיךָ וְאֶת־שְׁלָמֶיךָ אֶת־צֹאנְךָ וְאֶת־בְּקָרֶךָ בְּכָל־הַמָּקוֹם אֲשֶׁר אַזְכִּיר אֶת־שְׁמִי אָבוֹא אֵלֶיךָ וּבֵרַכְתִּיךָ׃"
+translit = "mizbach adamah taaseh li vezavachta alayv et olotekha veet shelamekha et tsonkha veet beqarekha bekhal hamaqom asher azkir et shemi avo elekha uverakhtikha"
+contexto_referencia = "Ex 20.21-21.1"
+contexto_kjv = "(21) And the people stood afar off, and Moses drew near unto the thick darkness where God was. (22) And the LORD said unto Moses, Thus thou shalt say unto the children of Israel, Ye have seen that I have talked with you from heaven. (23) Ye shall not make with me gods of silver, neither shall ye make unto you gods of gold. (24) An altar of earth thou shalt make unto me, and shalt sacrifice thereon thy burnt offerings, and thy peace offerings, thy sheep, and thine oxen: in all places where I record my name I will come unto thee, and I will bless thee. (25) And if thou wilt make me an altar of stone, thou shalt not build it of hewn stone: for if thou lift up thy tool upon it, thou hast polluted it. (26) Neither shalt thou go up by steps unto mine altar, that thy nakedness be not discovered thereon. (1) Now these are the judgments which thou shalt set before them."
+
+[palavras]
+lista = [
+    "1 | mizbach | NÓ mizbeach | subst. | an altar",
+    "2 | adamah | NÓ adamah | subst. | of earth",
+    "3 | taaseh | NÓ asah | verbo | you will make | sujeito: ben_n; objeto: mizbeach",
+    "4 | li | pronome 'me' = yhwh",
+    "5 | vezavachta | NÓ zavach | verbo | you will sacrifice | sujeito: ben_n; objeto: olah, shelem",
+    "6 | alayv | pronome 'it' = mizbeach",
+    "8 | olotekha | NÓ olah | subst. | offerings",
+    "8 | olotekha | pronome 'your burnt' = ben_n",
+    "10 | shelamekha | NÓ shelem | subst. | offerings",
+    "10 | shelamekha | pronome 'your peace' = ben_n",
+    "12 | tsonkha | NÓ tson | subst. | sheep",
+    "12 | tsonkha | pronome 'your' = ben_n",
+    "14 | beqarekha | NÓ baqar | subst. | cattle",
+    "14 | beqarekha | pronome 'your' = ben_n",
+    "15 | bekhal | NÓ kol | subst. | every",
+    "16 | hamaqom | NÓ maqom | subst. | place",
+    "18 | azkir | NÓ zakhar | verbo | I will cause to be remembered | sujeito: yhwh",
+    "20 | shemi | NÓ shem | subst. | name",
+    "20 | shemi | pronome 'my' = yhwh",
+    "21 | avo | NÓ bo | verbo | I will come | sujeito: yhwh",
+    "22 | elekha | pronome 'you' = ben_n",
+    "23 | uverakhtikha | NÓ barakh | verbo | I | sujeito: yhwh",
+    "23 | uverakhtikha | pronome 'will bless you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n", "yhwh"]
+nomes_no_contexto = ["mosheh", "yisrael"]
+
+[analise]
+formas = ["1 מִזְבַּח", "2 אֲדָמָה", "3 תַּעֲשֶׂה־", "4 לִּי", "5 וְזָבַחְתָּ", "6 עָלָיו", "7 אֶת־", "8 עֹלֹתֶיךָ", "9 וְאֶת־", "10 שְׁלָמֶיךָ", "11 אֶת־", "12 צֹאנְךָ", "13 וְאֶת־", "14 בְּקָרֶךָ", "15 בְּכָל־", "16 הַמָּקוֹם", "17 אֲשֶׁר", "18 אַזְכִּיר", "19 אֶת־", "20 שְׁמִי", "21 אָבוֹא", "22 אֵלֶיךָ", "23 וּבֵרַכְתִּיךָ"]
+morfologia = ["1 mizbeach Ncmsc", "2 adamah Ncfsa", "3 asah Vqi2ms", "5 zavach Vqq2ms", "8 olah Ncfpc sufixo", "10 shelem Ncmpc sufixo", "12 tson Ncbsc sufixo", "14 baqar Ncbsc sufixo", "15 kol Ncmsc", "16 maqom Ncmsa", "18 zakhar Vhi1cs", "20 shem Ncmsc sufixo", "21 bo Vqi1cs", "23 barakh Vpq1cs sufixo"]
+
+[[ocorrencias]]
+verso = "Ex 20.24"
+palavra = 10
+forma_he = "שְׁלָמֶיךָ"
+translit = "shelamekha"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "offerings"

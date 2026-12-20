@@ -1,0 +1,51 @@
+# Recorte Jr 25.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_25_14"
+versos = "Jr 25.14"
+passage = "Jer 25:14"
+contexto = "Jr 25.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 25.14"
+kjv = "For many nations and great kings shall serve themselves of them also: and I will recompense them according to their deeds, and according to the works of their own hands."
+he = "כִּי עָבְדוּ־בָם גַּם־הֵמָּה גּוֹיִם רַבִּים וּמְלָכִים גְּדוֹלִים וְשִׁלַּמְתִּי לָהֶם כְּפָעֳלָם וּכְמַעֲשֵׂה יְדֵיהֶם׃"
+translit = "ki avdu vam gam hemah goyim rabim umlakhim gedolim veshilamti lahem kefaolam ukhmaaseh yedehem"
+contexto_referencia = "Jr 25.11-17"
+contexto_kjv = "(11) And this whole land shall be a desolation, and an astonishment; and these nations shall serve the king of Babylon seventy years. (12) And it shall come to pass, when seventy years are accomplished, that I will punish the king of Babylon, and that nation, saith the LORD, for their iniquity, and the land of the Chaldeans, and will make it perpetual desolations. (13) And I will bring upon that land all my words which I have pronounced against it, even all that is written in this book, which Jeremiah hath prophesied against all the nations. (14) For many nations and great kings shall serve themselves of them also: and I will recompense them according to their deeds, and according to the works of their own hands. (15) For thus saith the LORD God of Israel unto me; Take the wine cup of this fury at my hand, and cause all the nations, to whom I send thee, to drink it. (16) And they shall drink, and be moved, and be mad, because of the sword that I will send among them. (17) Then took I the cup at the LORD's hand, and made all the nations to drink, unto whom the LORD had sent me:"
+
+[palavras]
+lista = [
+    "2 | avdu | NÓ avad_h5647 | verbo | they will work | sujeito: goy, melekh",
+    "3 | vam | pronome 'them' = kasdim",
+    "5 | hemah | pronome 'they' = kasdim",
+    "6 | goyim | NÓ goy | subst. | nations",
+    "7 | rabim | NÓ rav_a | adj. | many",
+    "8 | umlakhim | NÓ melekh | subst. | kings",
+    "9 | gedolim | NÓ gadol | adj. | great",
+    "10 | veshilamti | NÓ shalam | verbo | I will repay | sujeito: yhwh",
+    "11 | lahem | pronome 'them' = kasdim",
+    "12 | kefaolam | NÓ poal | subst. | to",
+    "12 | kefaolam | pronome 'their deed[s]' = kasdim",
+    "13 | ukhmaaseh | NÓ maaseh | subst. | to the work",
+    "14 | yedehem | NÓ yad | subst. | their hands",
+    "14 | yedehem | pronome 'their' = kasdim",
+]
+referentes_fora_do_verso = ["kasdim", "yhwh"]
+nomes_no_contexto = ["bavel", "yirmeyahu", "yisrael"]
+
+[analise]
+formas = ["1 כִּי", "2 עָבְדוּ־", "3 בָם", "4 גַּם־", "5 הֵמָּה", "6 גּוֹיִם", "7 רַבִּים", "8 וּמְלָכִים", "9 גְּדוֹלִים", "10 וְשִׁלַּמְתִּי", "11 לָהֶם", "12 כְּפָעֳלָם", "13 וּכְמַעֲשֵׂה", "14 יְדֵיהֶם"]
+morfologia = ["2 avad_h5647 Vqp3cp", "6 goy Ncmpa", "7 rav_a Aampa", "8 melekh Ncmpa", "9 gadol Aampa", "10 shalam Vpq1cs", "12 poal Ncmsc sufixo", "13 maaseh Ncmsc", "14 yad Ncbdc sufixo"]
+
+[[ocorrencias]]
+verso = "Jr 25.14"
+palavra = 10
+forma_he = "וְשִׁלַּמְתִּי"
+translit = "veshilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq1cs"
+termo_kjv = "recompense"
+glosa = "I will repay"

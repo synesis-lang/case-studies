@@ -1,0 +1,45 @@
+# Recorte Sl 34.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_34_14"
+versos = "Sl 34.14"
+passage = "Psa 34:14"
+contexto = "Sl 34.11-17"
+verso_hebraico = "34.15"
+observacao = ""
+
+[texto]
+referencia = "Sl 34.14"
+kjv = "Depart from evil, and do good; seek peace, and pursue it."
+he = "סוּר מֵרָע וַעֲשֵׂה־טוֹב בַּקֵּשׁ שָׁלוֹם וְרָדְפֵהוּ׃"
+translit = "sur mera vaaseh tov baqesh shalom veradfehu"
+contexto_referencia = "Sl 34.11-17"
+contexto_kjv = "(11) Come, ye children, hearken unto me: I will teach you the fear of the LORD. (12) What man is he that desireth life, and loveth many days, that he may see good? (13) Keep thy tongue from evil, and thy lips from speaking guile. (14) Depart from evil, and do good; seek peace, and pursue it. (15) The eyes of the LORD are upon the righteous, and his ears are open unto their cry. (16) The face of the LORD is against them that do evil, to cut off the remembrance of them from the earth. (17) The righteous cry, and the LORD heareth, and delivereth them out of all their troubles."
+
+[palavras]
+lista = [
+    "1 | sur | NÓ sur | verbo | turn away | sujeito: ben_n",
+    "2 | mera | NÓ ra | adj. | evil",
+    "3 | vaaseh | NÓ asah | verbo | do | sujeito: ben_n; objeto: tov_a",
+    "4 | tov | NÓ tov_a | adj. | good",
+    "5 | baqesh | NÓ baqash | verbo | seek | sujeito: ben_n; objeto: shalom",
+    "6 | shalom | NÓ shalom | subst. | peace",
+    "7 | veradfehu | NÓ radaf | verbo | pursue | sujeito: ben_n",
+    "7 | veradfehu | pronome 'it' = shalom",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 סוּר", "2 מֵרָע", "3 וַעֲשֵׂה־", "4 טוֹב", "5 בַּקֵּשׁ", "6 שָׁלוֹם", "7 וְרָדְפֵהוּ"]
+morfologia = ["1 sur Vqv2ms", "2 ra Aamsa", "3 asah Vqv2ms", "4 tov_a Aamsa", "5 baqash Vpv2ms", "6 shalom Ncmsa", "7 radaf Vqv2ms sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 34.14"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

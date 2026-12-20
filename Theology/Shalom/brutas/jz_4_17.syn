@@ -1,0 +1,23 @@
+SOURCE @jz_4_17
+END SOURCE
+
+ITEM @jz_4_17
+    verso: Jz 4.17
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Relato afirma que havia acordo entre Jabin e Heber
+    trecho_kjv: for there was peace between Jabin the king of Hazor and the house of Heber the Kenite
+    evidencia: A preposição ben (entre) delimita shalom (shalom) à relação entre yavin (Jabin) e bayit (Bet, casa); a partícula ki (porque) funciona como marcador de razão para a fuga de sisra (Sisera).
+    chain: shalom -> RESIDE_EM -> yavin
+    chain: shalom -> RESIDE_EM -> bayit
+    nota: A KJV usa 'peace' como substantivo singular; o hebraico shalom é substantivo absoluto (Ncmsa) regido pela preposição ben (entre), indicando uma relação de acordo entre dois parties.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כִּי שָׁלוֹם בֵּין יָבִין מֶלֶךְ־חָצוֹר וּבֵין בֵּית חֶבֶר הַקֵּינִי
+    passage: Jdg 4:17
+    contexto: Jz 4.14-20
+    estado: proposed
+END ITEM

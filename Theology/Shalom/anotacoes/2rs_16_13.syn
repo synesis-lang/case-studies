@@ -1,0 +1,62 @@
+SOURCE @2rs_16_13
+END SOURCE
+
+ITEM @2rs_16_13
+    verso: 2Rs 16.13
+    passage: 2Ki 16:13
+    palavra: 12
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei Acaz oferece no altar que copiou de Damasco
+    contexto: oferta
+    trecho_kjv: And he burnt his burnt offering and his meat offering, and poured his drink offering, and sprinkled the blood of his peace offerings, upon the altar.
+    trecho_he: דַּם־הַשְּׁלָמִים
+    evidencia: 'the blood of his peace offerings': o sangue procede da oferta, não a oferta do sangue; direção trocada.
+    chain: dam -> PROCEDE_DE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shelem PROCEDE_DE dam
+END ITEM
+
+ITEM @2rs_16_13
+    verso: 2Rs 16.13
+    passage: 2Ki 16:13
+    palavra: 12
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei Acaz oferece no altar que copiou de Damasco
+    contexto: oferta
+    trecho_kjv: And he burnt his burnt offering and his meat offering, and poured his drink offering, and sprinkled the blood of his peace offerings, upon the altar.
+    trecho_he: הַשְּׁלָמִים
+    evidencia: [implícito] 'his peace offerings' — o rei é o possuidor das ofertas de paz
+    chain: melekh -> EXERCE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2rs_16_13
+    verso: 2Rs 16.13
+    passage: 2Ki 16:13
+    palavra: 12
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: rei Acaz oferece no altar que copiou de Damasco
+    contexto: oferta
+    trecho_kjv: And he burnt his burnt offering and his meat offering, and poured his drink offering, and sprinkled the blood of his peace offerings, upon the altar.
+    trecho_he: נִסְכּוֹ וַיִּזְרֹק אֶת־דַּם־הַשְּׁלָמִים
+    evidencia: shelem coordenado em série com olah, minchah e nesekh ('burnt offering... meat offering... drink offering')
+    chain: shelem -> ASSOCIA_SE_A -> nesekh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

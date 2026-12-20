@@ -1,0 +1,22 @@
+SOURCE @pv_13_21
+END SOURCE
+
+ITEM @pv_13_21
+    verso: Pv 13.21
+    palavra: 6
+    lema: shalam
+    termo_kjv: repayed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O bem recompensa os justos como a calamidade persegue os pecadores
+    trecho_kjv: to the righteous good shall be repayed
+    evidencia: [implícito] good (tov) é o sujeito do verbo que recompensa (shalam) os justos (tsadiq); a oração afirma o que acontecerá.
+    chain: tov_a -> EXERCE -> shalam -> DIRIGE_SE_A -> tsadiq
+    nota: O hebraico tem yeshalem (3ª pess. sing. fem.) com sujeito tov; a KJV usa a voz passiva 'shall be repayed'.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: וְאֶת־צַדִּיקִים יְשַׁלֶּם־טוֹב
+    passage: Pro 13:21
+    contexto: Pv 13.18-24
+    estado: proposed
+END ITEM

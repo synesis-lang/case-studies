@@ -1,0 +1,22 @@
+SOURCE @jz_8_9
+END SOURCE
+
+ITEM @jz_8_9
+    verso: Jz 8.9
+    palavra: 7
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Gideão anuncia que voltará e derrubará a torre
+    trecho_kjv: When I come again in peace, I will break down this tower.
+    evidencia: Em beshuvi (shuv, preposição + infinitivo constructo 'no meu voltar') + veshalom (shalom, preposição b- + substantivo, elipse de preposição: 'em/na paz'), shalom qualifica a circunstância do retorno de Gideon (gidon, [implícito] pelo sufixo 'I' do infinitivo). O retorno é afirmado como evento futuro.
+    chain: gidon -> EXERCE -> shuv -> MEIO_DE -> shalom
+    nota: A preposição b- em veshalom elide a preposição do hebraico; a KJV traduz 'in peace' sem correspondente direto para a preposição.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: בְשׁוּבִי בְשָׁלוֹם
+    passage: Jdg 8:9
+    contexto: Jz 8.6-12
+    estado: proposed
+END ITEM

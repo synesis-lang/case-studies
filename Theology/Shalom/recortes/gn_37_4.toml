@@ -1,0 +1,53 @@
+# Recorte Gn 37.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_37_4"
+versos = "Gn 37.4"
+passage = "Gen 37:4"
+contexto = "Gn 37.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 37.4"
+kjv = "And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him."
+he = "וַיִּרְאוּ אֶחָיו כִּי־אֹתוֹ אָהַב אֲבִיהֶם מִכָּל־אֶחָיו וַיִּשְׂנְאוּ אֹתוֹ וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלֹם׃"
+translit = "vayiru echayv ki oto ahav avihem mikal echayv vayisneu oto velo yakhlu dabro leshalom"
+contexto_referencia = "Gn 37.1-7"
+contexto_kjv = "(1) And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan. (2) These are the generations of Jacob. Joseph, being seventeen years old, was feeding the flock with his brethren; and the lad was with the sons of Bilhah, and with the sons of Zilpah, his father's wives: and Joseph brought unto his father their evil report. (3) Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colours. (4) And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him. (5) And Joseph dreamed a dream, and he told it his brethren: and they hated him yet the more. (6) And he said unto them, Hear, I pray you, this dream which I have dreamed: (7) For, behold, we were binding sheaves in the field, and, lo, my sheaf arose, and also stood upright; and, behold, your sheaves stood round about, and made obeisance to my sheaf."
+
+[palavras]
+lista = [
+    "1 | vayiru | NÓ raah_v | verbo | they saw | sujeito: ach; objeto: ahev",
+    "2 | echayv | NÓ ach | subst. | brothers",
+    "2 | echayv | pronome 'his' = yosef",
+    "4 | oto | pronome 'him' = yosef",
+    "5 | ahav | NÓ ahev | verbo | he loved | sujeito: av",
+    "6 | avihem | NÓ av | subst. | father",
+    "6 | avihem | pronome 'their' = ach, yosef",
+    "7 | mikal | NÓ kol | subst. | than all",
+    "8 | echayv | NÓ ach | subst. | brothers",
+    "8 | echayv | pronome 'his' = yosef",
+    "9 | vayisneu | NÓ sane | verbo | they hated | sujeito: ach",
+    "10 | oto | pronome 'him' = yosef",
+    "12 | yakhlu | NÓ yakhol | verbo | they were able | sujeito: ach; objeto: davar_v",
+    "13 | dabro | NÓ davar_v | verbo | to | sujeito: ach",
+    "13 | dabro | pronome 'speak to him' = yosef",
+    "14 | leshalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = ["yosef"]
+nomes_no_contexto = ["bilhah", "kenaan", "yaaqov", "yisrael", "zilpah"]
+
+[analise]
+formas = ["1 וַיִּרְאוּ", "2 אֶחָיו", "3 כִּי־", "4 אֹתוֹ", "5 אָהַב", "6 אֲבִיהֶם", "7 מִכָּל־", "8 אֶחָיו", "9 וַיִּשְׂנְאוּ", "10 אֹתוֹ", "11 וְלֹא", "12 יָכְלוּ", "13 דַּבְּרוֹ", "14 לְשָׁלֹם"]
+morfologia = ["1 raah_v Vqw3mp", "2 ach Ncmpc sufixo", "5 ahev Vqp3ms", "6 av Ncmsc sufixo", "7 kol Ncmsc", "8 ach Ncmpc sufixo", "9 sane Vqw3mp", "12 yakhol Vqp3cp", "13 davar_v Vpc sufixo", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Gn 37.4"
+palavra = 14
+forma_he = "לְשָׁלֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceably"
+glosa = "welfare"

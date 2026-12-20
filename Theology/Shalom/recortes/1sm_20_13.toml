@@ -1,0 +1,59 @@
+# Recorte 1Sm 20.13 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1sm_20_13"
+versos = "1Sm 20.13"
+passage = "1Sa 20:13"
+contexto = "1Sm 20.10-16"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Sm 20.13"
+kjv = "The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will shew it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father."
+he = "כֹּה־יַעֲשֶׂה יְהוָה לִיהוֹנָתָן וְכֹה יֹסִיף כִּי־יֵיטִב אֶל־אָבִי אֶת־הָרָעָה עָלֶיךָ וְגָלִיתִי אֶת־אָזְנֶךָ וְשִׁלַּחְתִּיךָ וְהָלַכְתָּ לְשָׁלוֹם וִיהִי יְהוָה עִמָּךְ כַּאֲשֶׁר הָיָה עִם־אָבִי׃"
+translit = "koh yaaseh YHWH lihonatan vekhoh yosif ki yetiv el avi et haraah alekha vegaliti et aznekha veshilachtikha vehalakhta leshalom vihi YHWH imakh kaasher hayah im avi"
+contexto_referencia = "1Sm 20.10-16"
+contexto_kjv = "(10) Then said David to Jonathan, Who shall tell me? or what if thy father answer thee roughly? (11) And Jonathan said unto David, Come, and let us go out into the field. And they went out both of them into the field. (12) And Jonathan said unto David, O LORD God of Israel, when I have sounded my father about to morrow any time, or the third day, and, behold, if there be good toward David, and I then send not unto thee, and shew it thee; (13) The LORD do so and much more to Jonathan: but if it please my father to do thee evil, then I will shew it thee, and send thee away, that thou mayest go in peace: and the LORD be with thee, as he hath been with my father. (14) And thou shalt not only while yet I live shew me the kindness of the LORD, that I die not: (15) But also thou shalt not cut off thy kindness from my house for ever: no, not when the LORD hath cut off the enemies of David every one from the face of the earth. (16) So Jonathan made a covenant with the house of David, saying, Let the LORD even require it at the hand of David's enemies."
+
+[palavras]
+lista = [
+    "2 | yaaseh | NÓ asah | verbo | may he do | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "4 | lihonatan | NÓ yehonatan | subst. | Jonathan",
+    "6 | yosif | NÓ yasaf | verbo | may he add | sujeito: yhwh",
+    "8 | yetiv | NÓ yatav | verbo | it will make good | objeto: raah_n",
+    "10 | avi | NÓ av | subst. | father",
+    "10 | avi | pronome 'my' = yehonatan",
+    "12 | haraah | NÓ raah_n | subst. | harm",
+    "13 | alekha | pronome 'you' = david",
+    "14 | vegaliti | NÓ galah | verbo | I will uncover | sujeito: yehonatan; objeto: ozen",
+    "16 | aznekha | NÓ ozen | subst. | ear",
+    "16 | aznekha | pronome 'your' = david",
+    "17 | veshilachtikha | NÓ shalach | verbo | I | sujeito: yehonatan",
+    "17 | veshilachtikha | pronome 'will send you away' = david",
+    "18 | vehalakhta | NÓ halakh_v | verbo | you will go | sujeito: david",
+    "19 | leshalom | NÓ shalom | subst. | peace",
+    "20 | vihi | NÓ hayah | verbo | may he be | sujeito: yhwh",
+    "21 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "22 | imakh | pronome 'you' = david",
+    "24 | hayah | NÓ hayah | verbo | he has been | sujeito: yhwh",
+    "26 | avi | NÓ av | subst. | father",
+    "26 | avi | pronome 'my' = yehonatan",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 כֹּה־", "2 יַעֲשֶׂה", "3 יְהוָה", "4 לִיהוֹנָתָן", "5 וְכֹה", "6 יֹסִיף", "7 כִּי־", "8 יֵיטִב", "9 אֶל־", "10 אָבִי", "11 אֶת־", "12 הָרָעָה", "13 עָלֶיךָ", "14 וְגָלִיתִי", "15 אֶת־", "16 אָזְנֶךָ", "17 וְשִׁלַּחְתִּיךָ", "18 וְהָלַכְתָּ", "19 לְשָׁלוֹם", "20 וִיהִי", "21 יְהוָה", "22 עִמָּךְ", "23 כַּאֲשֶׁר", "24 הָיָה", "25 עִם־", "26 אָבִי"]
+morfologia = ["2 asah Vqj3ms", "3 yhwh Np", "4 yehonatan Np", "6 yasaf Vhj3ms", "8 yatav Vhi3ms", "10 av Ncmsc sufixo", "12 raah_n Ncfsa", "14 galah Vqq1cs", "16 ozen Ncfsc sufixo", "17 shalach Vpq1cs sufixo", "18 halakh_v Vqq2ms", "19 shalom Ncmsa", "20 hayah Vqj3ms", "21 yhwh Np", "24 hayah Vqp3ms", "26 av Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "1Sm 20.13"
+palavra = 19
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

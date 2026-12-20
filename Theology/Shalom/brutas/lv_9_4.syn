@@ -1,0 +1,79 @@
+SOURCE @lv_9_4
+END SOURCE
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    palavra: 3
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Instrução de oferta de sacrifício diante do Senhor
+    trecho_kjv: Also a bullock and a ram for peace offerings, to sacrifice before the LORD
+    evidencia: A preposição l (lishlamim) liga shelem ao verbo zavach (lizboach), que indica o destino do sacrifício; o sujeito implícito é ben_n (os filhos de Israel), a quem Moisés se dirige.
+    chain: shelem -> MEIO_DE -> zavach
+    nota: O plural (Ncmpa) indica múltiplas ofertas pacíficas; a KJV traduz 'offerings' sem 'peace', que vem da glosa.
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: לִשְׁלָמִים לִזְבֹּחַ
+    passage: Lev 9:4
+    contexto: Lv 9.1-7
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    palavra: 3
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Instrução de oferta de sacrifício diante do Senhor
+    trecho_kjv: Also a bullock and a ram for peace offerings, to sacrifice before the LORD
+    evidencia: A preposição l (l) liga shelem à expressão lifne yhwh (lifne YHWH), indicando diante de quem o sacrifício é oferecido.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: לִשְׁלָמִים לִזְבֹּחַ לִפְנֵי יְהוָה
+    passage: Lev 9:4
+    contexto: Lv 9.1-7
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    palavra: 3
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Instrução de oferta de sacrifício diante do Senhor
+    trecho_kjv: Also a bullock and a ram for peace offerings
+    evidencia: Os substantivos shor (veshor) e ayil (vaayil) são os animais designados para as ofertas; a preposição l (lishlamim) liga shelem aos animais como objeto da oferta.
+    chain: shelem -> INCIDE_SOBRE -> shor
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: וְשׁוֹר וָאַיִל לִשְׁלָמִים
+    passage: Lev 9:4
+    contexto: Lv 9.1-7
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_4
+    verso: Lv 9.4
+    palavra: 3
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Instrução de oferta de sacrifício diante do Senhor
+    trecho_kjv: Also a bullock and a ram for peace offerings
+    evidencia: O substantivo ayil (vaayil) é o segundo animal designado para as ofertas; a preposição l (lishlamim) liga shelem ao animal como objeto da oferta.
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    forma_he: לִשְׁלָמִים
+    translit: lishlamim
+    trecho_he: וְשׁוֹר וָאַיִל לִשְׁלָמִים
+    passage: Lev 9:4
+    contexto: Lv 9.1-7
+    estado: proposed
+END ITEM

@@ -1,0 +1,57 @@
+# Recorte 1Rs 2.33 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_2_33"
+versos = "1Rs 2.33"
+passage = "1Ki 2:33"
+contexto = "1Rs 2.30-36"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 2.33"
+kjv = "Their blood shall therefore return upon the head of Joab, and upon the head of his seed for ever: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD."
+he = "וְשָׁבוּ דְמֵיהֶם בְּרֹאשׁ יוֹאָב וּבְרֹאשׁ זַרְעוֹ לְעֹלָם וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם עַד־עוֹלָם מֵעִם יְהוָה׃"
+translit = "veshavu demehem berosh yoav uvrosh zaro leolam uldavid ulzaro ulveto ulkhiso yihyeh shalom ad olam meim YHWH"
+contexto_referencia = "1Rs 2.30-36"
+contexto_kjv = "(30) And Benaiah came to the tabernacle of the LORD, and said unto him, Thus saith the king, Come forth. And he said, Nay; but I will die here. And Benaiah brought the king word again, saying, Thus said Joab, and thus he answered me. (31) And the king said unto him, Do as he hath said, and fall upon him, and bury him; that thou mayest take away the innocent blood, which Joab shed, from me, and from the house of my father. (32) And the LORD shall return his blood upon his own head, who fell upon two men more righteous and better than he, and slew them with the sword, my father David not knowing thereof, to wit, Abner the son of Ner, captain of the host of Israel, and Amasa the son of Jether, captain of the host of Judah. (33) Their blood shall therefore return upon the head of Joab, and upon the head of his seed for ever: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD. (34) So Benaiah the son of Jehoiada went up, and fell upon him, and slew him: and he was buried in his own house in the wilderness. (35) And the king put Benaiah the son of Jehoiada in his room over the host: and Zadok the priest did the king put in the room of Abiathar. (36) And the king sent and called for Shimei, and said unto him, Build thee an house in Jerusalem, and dwell there, and go not forth thence any whither."
+
+[palavras]
+lista = [
+    "1 | veshavu | NÓ shuv | verbo | they will return | sujeito: dam",
+    "2 | demehem | NÓ dam | subst. | blood(s)",
+    "2 | demehem | pronome 'their' = avner, amasa",
+    "3 | berosh | NÓ rosh | subst. | the head",
+    "4 | yoav | NÓ yoav | subst. | of Joab",
+    "5 | uvrosh | NÓ rosh | subst. | the head",
+    "6 | zaro | NÓ zera | subst. | his offspring",
+    "6 | zaro | pronome 'his' = yoav",
+    "7 | leolam | NÓ olam | subst. | of perpetuity",
+    "8 | uldavid | NÓ david | subst. | David",
+    "9 | ulzaro | NÓ zera | subst. | offspring",
+    "9 | ulzaro | pronome 'his' = david",
+    "10 | ulveto | NÓ bayit | subst. | house",
+    "10 | ulveto | pronome 'his' = david",
+    "11 | ulkhiso | NÓ kise | subst. | throne",
+    "11 | ulkhiso | pronome 'his' = david",
+    "12 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: shalom",
+    "13 | shalom | NÓ shalom | subst. | peace",
+    "15 | olam | NÓ olam | subst. | perpetuity",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+]
+referentes_fora_do_verso = ["amasa", "avner"]
+nomes_no_contexto = ["benayahu", "evyatar", "ner_n", "shimi", "tsadoq", "yehoyada", "yehudah", "yerushalaim", "yeter_n", "yisrael"]
+
+[analise]
+formas = ["1 וְשָׁבוּ", "2 דְמֵיהֶם", "3 בְּרֹאשׁ", "4 יוֹאָב", "5 וּבְרֹאשׁ", "6 זַרְעוֹ", "7 לְעֹלָם", "8 וּלְדָוִד", "9 וּלְזַרְעוֹ", "10 וּלְבֵיתוֹ", "11 וּלְכִסְאוֹ", "12 יִהְיֶה", "13 שָׁלוֹם", "14 עַד־", "15 עוֹלָם", "16 מֵעִם", "17 יְהוָה"]
+morfologia = ["1 shuv Vqq3cp", "2 dam Ncmpc sufixo", "3 rosh Ncmsc", "4 yoav Np", "5 rosh Ncmsc", "6 zera Ncmsc sufixo", "7 olam Ncmsa", "8 david Np", "9 zera Ncmsc sufixo", "10 bayit Ncmsc sufixo", "11 kise Ncmsc sufixo", "12 hayah Vqi3ms", "13 shalom Ncmsa", "15 olam Ncmsa", "17 yhwh Np"]
+
+[[ocorrencias]]
+verso = "1Rs 2.33"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

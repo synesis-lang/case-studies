@@ -1,0 +1,43 @@
+# Recorte Sl 72.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_72_3"
+versos = "Sl 72.3"
+passage = "Psa 72:3"
+contexto = "Sl 71.24-72.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 72.3"
+kjv = "The mountains shall bring peace to the people, and the little hills, by righteousness."
+he = "יִשְׂאוּ הָרִים שָׁלוֹם לָעָם וּגְבָעוֹת בִּצְדָקָה׃"
+translit = "yisu harim shalom laam ugvaot bitsdaqah"
+contexto_referencia = "Sl 71.24-72.6"
+contexto_kjv = "(24) My tongue also shall talk of thy righteousness all the day long: for they are confounded, for they are brought unto shame, that seek my hurt. (1) Give the king thy judgments, O God, and thy righteousness unto the king's son. (2) He shall judge thy people with righteousness, and thy poor with judgment. (3) The mountains shall bring peace to the people, and the little hills, by righteousness. (4) He shall judge the poor of the people, he shall save the children of the needy, and shall break in pieces the oppressor. (5) They shall fear thee as long as the sun and moon endure, throughout all generations. (6) He shall come down like rain upon the mown grass: as showers that water the earth."
+
+[palavras]
+lista = [
+    "1 | yisu | NÓ nasa_v | verbo | they will carry | sujeito: har; objeto: shalom",
+    "2 | harim | NÓ har | subst. | mountains",
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | laam | NÓ am | subst. | people",
+    "5 | ugvaot | NÓ givah | subst. | hills",
+    "6 | bitsdaqah | NÓ tsedaqah | subst. | righteousness",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["shelomoh"]
+
+[analise]
+formas = ["1 יִשְׂאוּ", "2 הָרִים", "3 שָׁלוֹם", "4 לָעָם", "5 וּגְבָעוֹת", "6 בִּצְדָקָה"]
+morfologia = ["1 nasa_v Vqi3mp", "2 har Ncmpa", "3 shalom Ncmsa", "4 am Ncmsa", "5 givah Ncfpa", "6 tsedaqah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Sl 72.3"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

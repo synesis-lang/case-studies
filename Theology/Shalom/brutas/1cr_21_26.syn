@@ -1,0 +1,24 @@
+SOURCE @1cr_21_26
+END SOURCE
+
+ITEM @1cr_21_26
+    verso: 1Cr 21.26
+    palavra: 8
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: David oferece sacrifícios sobre o altar ao Senhor
+    trecho_kjv: David built there an altar unto the LORD, and offered burnt offerings and peace offerings
+    evidencia: david é o sujeito do verbo offered (vayaal) que oferece shelem (ushlamim) junto com olah (olot); a coordenação com olah mostra que shelem é um dos tipos de oferta oferecidos ao altar.
+    chain: david -> EXERCE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> INCIDE_SOBRE -> mizbeach
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural ushlamim.
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    trecho_he: וַיִּבֶן שָׁם דָּוִיד מִזְבֵּחַ לַיהוָה וַיַּעַל עֹלוֹת וּשְׁלָמִים
+    passage: 1Ch 21:26
+    contexto: 1Cr 21.23-29
+    estado: proposed
+END ITEM

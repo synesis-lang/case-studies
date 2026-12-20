@@ -1,0 +1,22 @@
+SOURCE @2sm_3_39
+END SOURCE
+
+ITEM @2sm_3_39
+    verso: 2Sm 3.39
+    palavra: 12
+    lema: shalam
+    termo_kjv: reward
+    polaridade: desejada
+    alcance: delimitado
+    situacao: Davi lamenta-se e pede retribuição ao Senhor
+    trecho_kjv: the LORD shall reward the doer of evil according to his wickedness
+    evidencia: [implícito] o sujeito de yeshalem é yhwh, nomeado como sujeito do verbo no versículo; yhwh deseja que shalam (yeshalem) incida sobre a maldade praticada pelos filhos de Zeruiah, delimitada por haraah (raah_n) como objeto do verbo leoseh (asah).
+    chain: yhwh -> DESEJA -> shalam -> INCIDE_SOBRE -> raah_n
+    nota: O verbo yeshalem é jussivo (VPj3ms); a KJV traduz 'shall reward', mas a forma hebraica expressa desejo ou pedido.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם יְהוָה לְעֹשֵׂה הָרָעָה
+    passage: 2Sa 3:39
+    contexto: 2Sm 3.36-4.3
+    estado: proposed
+END ITEM

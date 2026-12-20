@@ -1,0 +1,42 @@
+SOURCE @zc_9_10
+END SOURCE
+
+ITEM @zc_9_10
+    verso: Zc 9.10
+    passage: Zec 9:10
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei acaba com as armas e fala de paz às nações
+    contexto: reino; acordo
+    trecho_kjv: he shall speak peace unto the heathen
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] he é o sujeito do verbo speak (davar_v, vediber), vindo de melekh no contexto (Zc 9.9); shalom (shalom) é o objeto do verbo speak; as nations (goy, lagoyim) são o destinatário da fala, introduzidas pela preposição le.
+    chain: melekh -> ANUNCIA -> shalom
+    nota: O hebraico vediber (e davar_v) tem shalom como objeto direto: 'ele falará paz às nações'. A KJV traduz 'shall speak peace', mantendo shalom como objeto.
+    estado: proposed
+END ITEM
+
+ITEM @zc_9_10
+    verso: Zc 9.10
+    passage: Zec 9:10
+    palavra: 10
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei acaba com as armas e fala de paz às nações
+    contexto: reino; acordo
+    trecho_kjv: he shall speak peace unto the heathen
+    trecho_he: וְדִבֶּר שָׁלוֹם
+    evidencia: goy é o destinatário da fala ('vediber shalom lagoyim'), não da shalom; quem dirige-se às nações é o verbo davar_v, e shalom é seu objeto.
+    chain: davar_v -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A goy
+END ITEM

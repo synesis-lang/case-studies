@@ -1,0 +1,42 @@
+SOURCE @sl_65_1
+END SOURCE
+
+ITEM @sl_65_1
+    verso: Sl 65.1
+    passage: Psa 65:1
+    palavra: 7
+    forma_he: יְשֻׁלַּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: performed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: votos são cumpridos em Sião
+    contexto: voto
+    trecho_kjv: unto thee shall the vow be performed
+    trecho_he: יְשֻׁלַּם־נֶדֶר
+    evidencia: the vow (neder) é o que se cumpre no verbo performed (shalam), na voz passiva
+    chain: shalam -> INCIDE_SOBRE -> neder
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @sl_65_1
+    verso: Sl 65.1
+    passage: Psa 65:1
+    palavra: 7
+    forma_he: יְשֻׁלַּם
+    translit: yeshulam
+    lema: shalam
+    termo_kjv: performed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: votos são cumpridos em Sião
+    contexto: voto
+    trecho_kjv: unto thee shall the vow be performed
+    trecho_he: אֱלֹהִים בְּצִיּוֹן וּלְךָ יְשֻׁלַּם
+    evidencia: unto thee (lekha) refere-se a God (elohim)
+    chain: shalam -> DIRIGE_SE_A -> elohim
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

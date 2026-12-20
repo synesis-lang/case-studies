@@ -1,0 +1,22 @@
+SOURCE @sl_29_11
+END SOURCE
+
+ITEM @sl_29_11
+    verso: Sl 29.11
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O Senhor abençoa o seu povo com paz
+    trecho_kjv: the LORD will bless his people with peace
+    evidencia: the LORD (yhwh) é o sujeito do verbo bless (barakh), que abençoa his people (am) com peace (shalom); a preposição 'with' (be-) liga shalom ao ato de abençoar.
+    chain: yhwh -> CONCEDE -> shalom -> DIRIGE_SE_A -> am
+    nota: A preposição be- (vashalom) pode ser lida como instrumento ('por meio da paz') ou como esfera ('na paz'); a KJV traduz 'with peace'.
+    forma_he: בַשָּׁלוֹם
+    translit: vashalom
+    trecho_he: יְהוָה יְבָרֵךְ אֶת־עַמּוֹ בַשָּׁלוֹם
+    passage: Psa 29:11
+    contexto: Sl 29.8-30.2
+    estado: proposed
+END ITEM

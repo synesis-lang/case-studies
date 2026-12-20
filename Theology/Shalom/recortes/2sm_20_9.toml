@@ -1,0 +1,52 @@
+# Recorte 2Sm 20.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_20_9"
+versos = "2Sm 20.9"
+passage = "2Sa 20:9"
+contexto = "2Sm 20.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 20.9"
+kjv = "And Joab said to Amasa, Art thou in health, my brother? And Joab took Amasa by the beard with the right hand to kiss him."
+he = "וַיֹּאמֶר יוֹאָב לַעֲמָשָׂא הֲשָׁלוֹם אַתָּה אָחִי וַתֹּחֶז יַד־יְמִין יוֹאָב בִּזְקַן עֲמָשָׂא לִנְשָׁק־לוֹ׃"
+translit = "vayomer yoav laamasa hashalom atah achi vatochez yad yemin yoav bizqan amasa linshaq lo"
+contexto_referencia = "2Sm 20.6-12"
+contexto_kjv = "(6) And David said to Abishai, Now shall Sheba the son of Bichri do us more harm than did Absalom: take thou thy lord's servants, and pursue after him, lest he get him fenced cities, and escape us. (7) And there went out after him Joab's men, and the Cherethites, and the Pelethites, and all the mighty men: and they went out of Jerusalem, to pursue after Sheba the son of Bichri. (8) When they were at the great stone which is in Gibeon, Amasa went before them. And Joab's garment that he had put on was girded unto him, and upon it a girdle with a sword fastened upon his loins in the sheath thereof; and as he went forth it fell out. (9) And Joab said to Amasa, Art thou in health, my brother? And Joab took Amasa by the beard with the right hand to kiss him. (10) But Amasa took no heed to the sword that was in Joab's hand: so he smote him therewith in the fifth rib, and shed out his bowels to the ground, and struck him not again; and he died. So Joab and Abishai his brother pursued after Sheba the son of Bichri. (11) And one of Joab's men stood by him, and said, He that favoureth Joab, and he that is for David, let him go after Joab. (12) And Amasa wallowed in blood in the midst of the highway. And when the man saw that all the people stood still, he removed Amasa out of the highway into the field, and cast a cloth upon him, when he saw that every one that came by him stood still."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: yoav",
+    "2 | yoav | NÓ yoav | subst. | Joab",
+    "3 | laamasa | NÓ amasa | subst. | Amasa",
+    "4 | hashalom | NÓ shalom | subst. | peace",
+    "5 | atah | pronome '[are] you' = ach",
+    "6 | achi | NÓ ach | subst. | my brother",
+    "6 | achi | pronome 'my' = yoav",
+    "7 | vatochez | NÓ achaz_v | verbo | it took hold | sujeito: yad",
+    "8 | yad | NÓ yad | subst. | the hand",
+    "9 | yemin | NÓ yamin | subst. | of the right side",
+    "10 | yoav | NÓ yoav | subst. | of Joab",
+    "11 | bizqan | NÓ zaqan | subst. | the beard",
+    "12 | amasa | NÓ amasa | subst. | of Amasa",
+    "13 | linshaq | NÓ nashaq | verbo | kiss | sujeito: yoav",
+    "14 | lo | pronome 'him' = amasa",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["avishay", "avshalom", "bikhri", "david", "givon", "yerushalaim"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 יוֹאָב", "3 לַעֲמָשָׂא", "4 הֲשָׁלוֹם", "5 אַתָּה", "6 אָחִי", "7 וַתֹּחֶז", "8 יַד־", "9 יְמִין", "10 יוֹאָב", "11 בִּזְקַן", "12 עֲמָשָׂא", "13 לִנְשָׁק־", "14 לוֹ"]
+morfologia = ["1 amar Vqw3ms", "2 yoav Np", "3 amasa Np", "4 shalom Ncmsa", "6 ach Ncmsc sufixo", "7 achaz_v Vqw3fs", "8 yad Ncbsc", "9 yamin Ncfsc", "10 yoav Np", "11 zaqan Ncbsc", "12 amasa Np", "13 nashaq Vqc"]
+
+[[ocorrencias]]
+verso = "2Sm 20.9"
+palavra = 4
+forma_he = "הֲשָׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "health"
+glosa = "peace"

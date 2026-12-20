@@ -1,0 +1,42 @@
+SOURCE @1cr_28_9
+END SOURCE
+
+ITEM @1cr_28_9
+    verso: 1Cr 28.9
+    passage: 1Ch 28:9
+    palavra: 10
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi pede a Salomão que sirva a Deus de coração inteiro
+    contexto: coracao
+    trecho_kjv: serve him with a perfect heart
+    trecho_he: בְּלֵב שָׁלֵם
+    evidencia: thou é o sujeito oculto do imperativo serve (avad_h5647); shalem é o adjetivo que qualifica heart (lev) como modo do serviço; a preposição be (with) liga o serviço ao coração completo.
+    chain: shalem -> QUALIFICA -> lev
+    nota: O hebraico usa o adjetivo shalem (completo, íntegro) enquanto a KJV traduz 'perfect'; a relação é sintática com o serviço exigido a Salomão.
+    estado: proposed
+END ITEM
+
+ITEM @1cr_28_9
+    verso: 1Cr 28.9
+    passage: 1Ch 28:9
+    palavra: 10
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi pede a Salomão que sirva a Deus de coração inteiro
+    contexto: coracao
+    trecho_kjv: serve him with a perfect heart
+    trecho_he: שָׁלֵם וּבְנֶפֶשׁ חֲפֵצָה
+    evidencia: "belev shalem uvnefesh chafetsah" — 'completo' e 'voluntoso' coordenados
+    chain: shalem -> ASSOCIA_SE_A -> chafets_a
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

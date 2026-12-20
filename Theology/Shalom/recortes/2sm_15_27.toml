@@ -1,0 +1,55 @@
+# Recorte 2Sm 15.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_15_27"
+versos = "2Sm 15.27"
+passage = "2Sa 15:27"
+contexto = "2Sm 15.24-30"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 15.27"
+kjv = "The king said also unto Zadok the priest, Art not thou a seer? return into the city in peace, and your two sons with you, Ahimaaz thy son, and Jonathan the son of Abiathar."
+he = "וַיֹּאמֶר הַמֶּלֶךְ אֶל־צָדוֹק הַכֹּהֵן הֲרוֹאֶה אַתָּה שֻׁבָה הָעִיר בְּשָׁלוֹם וַאֲחִימַעַץ בִּנְךָ וִיהוֹנָתָן בֶּן־אֶבְיָתָר שְׁנֵי בְנֵיכֶם אִתְּכֶם׃"
+translit = "vayomer hamelekh el tsadoq hakohen haroeh atah shuvah hair beshalom vaachimaats binkha vihonatan ben evyatar shene venekhem itkhem"
+contexto_referencia = "2Sm 15.24-30"
+contexto_kjv = "(24) And lo Zadok also, and all the Levites were with him, bearing the ark of the covenant of God: and they set down the ark of God; and Abiathar went up, until all the people had done passing out of the city. (25) And the king said unto Zadok, Carry back the ark of God into the city: if I shall find favour in the eyes of the LORD, he will bring me again, and shew me both it, and his habitation: (26) But if he thus say, I have no delight in thee; behold, here am I, let him do to me as seemeth good unto him. (27) The king said also unto Zadok the priest, Art not thou a seer? return into the city in peace, and your two sons with you, Ahimaaz thy son, and Jonathan the son of Abiathar. (28) See, I will tarry in the plain of the wilderness, until there come word from you to certify me. (29) Zadok therefore and Abiathar carried the ark of God again to Jerusalem: and they tarried there. (30) And David went up by the ascent of mount Olivet, and wept as he went up, and had his head covered, and he went barefoot: and all the people that was with him covered every man his head, and they went up, weeping as they went up."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: melekh",
+    "2 | hamelekh | NÓ melekh | subst. | king",
+    "4 | tsadoq | NÓ tsadoq | subst. | Zadok",
+    "5 | hakohen | NÓ kohen | subst. | priest",
+    "6 | haroeh | NÓ raah_v | verbo | seer? | sujeito: tsadoq",
+    "7 | atah | pronome '[are] you' = tsadoq",
+    "8 | shuvah | NÓ shuv | verbo | return | sujeito: tsadoq",
+    "9 | hair | NÓ ir | subst. | city",
+    "10 | beshalom | NÓ shalom | subst. | peace",
+    "11 | vaachimaats | NÓ achimaats | subst. | Ahimaaz",
+    "12 | binkha | NÓ ben_n | subst. | son",
+    "12 | binkha | pronome 'your' = tsadoq",
+    "13 | vihonatan | NÓ yehonatan | subst. | Jonathan",
+    "14 | ben | NÓ ben_n | subst. | the son",
+    "15 | evyatar | NÓ evyatar | subst. | of Abiathar",
+    "17 | venekhem | NÓ ben_n | subst. | sons",
+    "17 | venekhem | pronome 'your' = tsadoq, evyatar",
+    "18 | itkhem | pronome 'you' = tsadoq, evyatar",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["david", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 הַמֶּלֶךְ", "3 אֶל־", "4 צָדוֹק", "5 הַכֹּהֵן", "6 הֲרוֹאֶה", "7 אַתָּה", "8 שֻׁבָה", "9 הָעִיר", "10 בְּשָׁלוֹם", "11 וַאֲחִימַעַץ", "12 בִּנְךָ", "13 וִיהוֹנָתָן", "14 בֶּן־", "15 אֶבְיָתָר", "16 שְׁנֵי", "17 בְנֵיכֶם", "18 אִתְּכֶם"]
+morfologia = ["1 amar Vqw3ms", "2 melekh Ncmsa", "4 tsadoq Np", "5 kohen Ncmsa", "6 raah_v Vqrmsa", "8 shuv Vqv2ms sufixo", "9 ir Ncfsa", "10 shalom Ncmsa", "11 achimaats Np", "12 ben_n Ncmsc sufixo", "13 yehonatan Np", "14 ben_n Ncmsc", "15 evyatar Np", "17 ben_n Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "2Sm 15.27"
+palavra = 10
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

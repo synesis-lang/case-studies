@@ -1,0 +1,62 @@
+SOURCE @2rs_5_19
+END SOURCE
+
+ITEM @2rs_5_19
+    verso: 2Rs 5.19
+    passage: 2Ki 5:19
+    palavra: 4
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eliseu despede Naamã, o general curado
+    contexto: despedida
+    trecho_kjv: Go in peace
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] he é o sujeito oculto do verbo said (amar), que é Elisha (ish); a preposição lekh leshalom liga shalom ao verbo go (hlkh_v), indicando a maneira como Naaman (naaman) deve partir — fórmula de despedida sem restrição de área.
+    chain: ish -> DESEJA -> shalom
+    nota: Fórmula de despedida: 'Go in peace' (lekh leshalom) é saudação de encerramento, sem conteúdo restritivo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_5_19
+    verso: 2Rs 5.19
+    passage: 2Ki 5:19
+    palavra: 4
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eliseu despede Naamã, o general curado
+    contexto: despedida
+    trecho_kjv: Go in peace
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] he é o sujeito oculto do verbo said (amar), que é Elisha (ish); a preposição lekh leshalom liga shalom ao verbo go (hlkh_v), indicando a maneira como Naaman (naaman) deve partir — fórmula de despedida sem restrição de área.
+    chain: shalom -> DIRIGE_SE_A -> naaman
+    nota: Fórmula de despedida: 'Go in peace' (lekh leshalom) é saudação de encerramento, sem conteúdo restritivo.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_5_19
+    verso: 2Rs 5.19
+    passage: 2Ki 5:19
+    palavra: 4
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Eliseu despede Naamã, o general curado
+    contexto: despedida
+    trecho_kjv: Go in peace
+    trecho_he: לֵךְ לְשָׁלוֹם
+    evidencia: he é o sujeito oculto do verbo said (amar), que é Elisha (ish); a preposição lekh leshalom liga shalom ao verbo go (hlkh_v), indicando a maneira como Naaman (naaman) deve partir — fórmula de despedida sem restrição de área.
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida: 'Go in peace' (lekh leshalom) é saudação de encerramento, sem conteúdo restritivo.
+    estado: proposed
+END ITEM

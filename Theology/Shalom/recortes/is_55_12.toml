@@ -1,0 +1,52 @@
+# Recorte Is 55.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_55_12"
+versos = "Is 55.12"
+passage = "Isa 55:12"
+contexto = "Is 55.9-56.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 55.12"
+kjv = "For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands."
+he = "כִּי־בְשִׂמְחָה תֵצֵאוּ וּבְשָׁלוֹם תּוּבָלוּן הֶהָרִים וְהַגְּבָעוֹת יִפְצְחוּ לִפְנֵיכֶם רִנָּה וְכָל־עֲצֵי הַשָּׂדֶה יִמְחֲאוּ־כָף׃"
+translit = "ki vesimchah tetseu uvshalom tuvalun heharim vehagvaot yiftsechu lifnekhem rinah vekhal atse hasadeh yimchau khaf"
+contexto_referencia = "Is 55.9-56.2"
+contexto_kjv = "(9) For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts. (10) For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater: (11) So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper in the thing whereto I sent it. (12) For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap their hands. (13) Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off. (1) Thus saith the LORD, Keep ye judgment, and do justice: for my salvation is near to come, and my righteousness to be revealed. (2) Blessed is the man that doeth this, and the son of man that layeth hold on it; that keepeth the sabbath from polluting it, and keepeth his hand from doing any evil."
+
+[palavras]
+lista = [
+    "2 | vesimchah | NÓ simchah | subst. | joy",
+    "3 | tetseu | NÓ yatsa | verbo | you will go out | sujeito: yisrael",
+    "4 | uvshalom | NÓ shalom | subst. | peace",
+    "5 | tuvalun | NÓ yaval | verbo | you | sujeito: yisrael; objeto: yisrael",
+    "6 | heharim | NÓ har | subst. | mountains",
+    "7 | vehagvaot | NÓ givah | subst. | hills",
+    "8 | yiftsechu | NÓ patsach | verbo | they will break forth | sujeito: har, givah",
+    "9 | lifnekhem | NÓ paneh | subst. | ",
+    "9 | lifnekhem | pronome 'you' = yisrael",
+    "10 | rinah | NÓ rinah | subst. | a shout of joy",
+    "11 | vekhal | NÓ kol | subst. | all",
+    "12 | atse | NÓ ets | subst. | the trees",
+    "13 | hasadeh | NÓ sadeh | subst. | the field",
+    "14 | yimchau | NÓ macha | verbo | they will clap | sujeito: ets; objeto: kaf",
+    "15 | khaf | NÓ kaf | subst. | a palm",
+]
+referentes_fora_do_verso = ["yisrael"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 כִּי־", "2 בְשִׂמְחָה", "3 תֵצֵאוּ", "4 וּבְשָׁלוֹם", "5 תּוּבָלוּן", "6 הֶהָרִים", "7 וְהַגְּבָעוֹת", "8 יִפְצְחוּ", "9 לִפְנֵיכֶם", "10 רִנָּה", "11 וְכָל־", "12 עֲצֵי", "13 הַשָּׂדֶה", "14 יִמְחֲאוּ־", "15 כָף"]
+morfologia = ["2 simchah Ncfsa", "3 yatsa Vqi2mp", "4 shalom Ncmsa", "5 yaval VHi2mp sufixo", "6 har Ncmpa", "7 givah Ncfpa", "8 patsach Vqi3mp", "9 paneh Ncbpc sufixo", "10 rinah Ncfsa", "11 kol Ncmsc", "12 ets Ncmpc", "13 sadeh Ncmsa", "14 macha Vqi3mp", "15 kaf Ncfsa"]
+
+[[ocorrencias]]
+verso = "Is 55.12"
+palavra = 4
+forma_he = "וּבְשָׁלוֹם"
+translit = "uvshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

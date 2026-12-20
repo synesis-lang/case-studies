@@ -1,0 +1,42 @@
+SOURCE @2rs_4_23
+END SOURCE
+
+ITEM @2rs_4_23
+    verso: 2Rs 4.23
+    passage: 2Ki 4:23
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mãe de um menino morto sai às pressas e diz ao marido que está tudo bem
+    contexto: noticias
+    trecho_kjv: And she said, It shall be well
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] she é o sujeito da resposta; em (a mulher) afirma shalom (shalom) como resposta à pergunta do marido (ish) sobre a conveniência de ir
+    chain: em -> ANUNCIA -> shalom
+    nota: A KJV traduz shalom como 'well' ('It shall be well'), perdendo o sentido literal de 'paz'; a forma hebraica é um substantivo absoluto usado como resposta afirmativa.
+    estado: proposed
+END ITEM
+
+ITEM @2rs_4_23
+    verso: 2Rs 4.23
+    passage: 2Ki 4:23
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: well
+    polaridade: afirmada
+    alcance: aberto
+    situacao: mãe de um menino morto sai às pressas e diz ao marido que está tudo bem
+    contexto: noticias
+    trecho_kjv: And he said, Wherefore wilt thou go to him to day? it is neither new moon, nor sabbath. And she said, It shall be well.
+    trecho_he: וַתֹּאמֶר שָׁלוֹם
+    evidencia: "vatomer shalom" — "shalom" é o dito (objeto de "amar"), não o modo ou instrumento do falar
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom MEIO_DE amar
+END ITEM

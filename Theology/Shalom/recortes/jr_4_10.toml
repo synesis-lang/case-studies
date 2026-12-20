@@ -1,0 +1,53 @@
+# Recorte Jr 4.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_4_10"
+versos = "Jr 4.10"
+passage = "Jer 4:10"
+contexto = "Jr 4.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 4.10"
+kjv = "Then said I, Ah, Lord GOD! surely thou hast greatly deceived this people and Jerusalem, saying, Ye shall have peace; whereas the sword reacheth unto the soul."
+he = "וָאֹמַר אֲהָהּ אֲדֹנָי יְהוִה אָכֵן הַשֵּׁא הִשֵּׁאתָ לָעָם הַזֶּה וְלִירוּשָׁלִַם לֵאמֹר שָׁלוֹם יִהְיֶה לָכֶם וְנָגְעָה חֶרֶב עַד־הַנָּפֶשׁ׃"
+translit = "vaomar ahah adonay YHWH akhen hashe hisheta laam hazeh velirushalaim lemor shalom yihyeh lakhem venagah cherev ad hanafesh"
+contexto_referencia = "Jr 4.7-13"
+contexto_kjv = "(7) The lion is come up from his thicket, and the destroyer of the Gentiles is on his way; he is gone forth from his place to make thy land desolate; and thy cities shall be laid waste, without an inhabitant. (8) For this gird you with sackcloth, lament and howl: for the fierce anger of the LORD is not turned back from us. (9) And it shall come to pass at that day, saith the LORD, that the heart of the king shall perish, and the heart of the princes; and the priests shall be astonished, and the prophets shall wonder. (10) Then said I, Ah, Lord GOD! surely thou hast greatly deceived this people and Jerusalem, saying, Ye shall have peace; whereas the sword reacheth unto the soul. (11) At that time shall it be said to this people and to Jerusalem, A dry wind of the high places in the wilderness toward the daughter of my people, not to fan, nor to cleanse, (12) Even a full wind from those places shall come unto me: now also will I give sentence against them. (13) Behold, he shall come up as clouds, and his chariots shall be as a whirlwind: his horses are swifter than eagles. Woe unto us! for we are spoiled."
+
+[palavras]
+lista = [
+    "1 | vaomar | NÓ amar | verbo | I said | sujeito: yirmeyahu",
+    "3 | adonay | NÓ adonay | subst. | Lord",
+    "3 | adonay | pronome 'my' = yirmeyahu",
+    "4 | YHWH | NÓ yehovih | subst. | Yahweh",
+    "6 | hashe | NÓ nasha | verbo | utterly (deceive)",
+    "7 | hisheta | NÓ nasha | verbo | you have deceived | sujeito: adonay",
+    "8 | laam | NÓ am | subst. | people",
+    "9 | hazeh | pronome 'this' = ish",
+    "10 | velirushalaim | NÓ yerushalaim | subst. | Jerusalem",
+    "11 | lemor | NÓ amar | verbo | saying | sujeito: adonay; objeto: hayah",
+    "12 | shalom | NÓ shalom | subst. | peace",
+    "13 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: shalom",
+    "14 | lakhem | pronome 'you' = yerushalaim",
+    "15 | venagah | NÓ naga | verbo | it will reach | sujeito: cherev",
+    "16 | cherev | NÓ cherev | subst. | a sword",
+    "18 | hanafesh | NÓ nefesh | subst. | throat",
+]
+referentes_fora_do_verso = ["ish", "yirmeyahu"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וָאֹמַר", "2 אֲהָהּ", "3 אֲדֹנָי", "4 יְהוִה", "5 אָכֵן", "6 הַשֵּׁא", "7 הִשֵּׁאתָ", "8 לָעָם", "9 הַזֶּה", "10 וְלִירוּשָׁלִַם", "11 לֵאמֹר", "12 שָׁלוֹם", "13 יִהְיֶה", "14 לָכֶם", "15 וְנָגְעָה", "16 חֶרֶב", "17 עַד־", "18 הַנָּפֶשׁ"]
+morfologia = ["1 amar Vqw1cs", "3 adonay Ncmpc sufixo", "4 yehovih Np", "6 nasha Vha", "7 nasha Vhp2ms", "8 am Ncmsa", "10 yerushalaim Np", "11 amar Vqc", "12 shalom Ncmsa", "13 hayah Vqi3ms", "15 naga Vqq3fs", "16 cherev Ncfsa", "18 nefesh Ncbsa"]
+
+[[ocorrencias]]
+verso = "Jr 4.10"
+palavra = 12
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

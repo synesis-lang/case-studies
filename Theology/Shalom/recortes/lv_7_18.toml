@@ -1,0 +1,57 @@
+# Recorte Lv 7.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_18"
+versos = "Lv 7.18"
+passage = "Lev 7:18"
+contexto = "Lv 7.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.18"
+kjv = "And if any of the flesh of the sacrifice of his peace offerings be eaten at all on the third day, it shall not be accepted, neither shall it be imputed unto him that offereth it: it shall be an abomination, and the soul that eateth of it shall bear his iniquity."
+he = "וְאִם הֵאָכֹל יֵאָכֵל מִבְּשַׂר־זֶבַח שְׁלָמָיו בַּיּוֹם הַשְּׁלִישִׁי לֹא יֵרָצֶה הַמַּקְרִיב אֹתוֹ לֹא יֵחָשֵׁב לוֹ פִּגּוּל יִהְיֶה וְהַנֶּפֶשׁ הָאֹכֶלֶת מִמֶּנּוּ עֲוֺנָהּ תִּשָּׂא׃"
+translit = "veim heakhol yeakhel mibsar zevach shelamayv bayom hashelishi lo yeratseh hamaqriv oto lo yechashev lo pigul yihyeh vehanefesh haokhelet mimenu avonah tisa"
+contexto_referencia = "Lv 7.15-21"
+contexto_kjv = "(15) And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning. (16) But if the sacrifice of his offering be a vow, or a voluntary offering, it shall be eaten the same day that he offereth his sacrifice: and on the morrow also the remainder of it shall be eaten: (17) But the remainder of the flesh of the sacrifice on the third day shall be burnt with fire. (18) And if any of the flesh of the sacrifice of his peace offerings be eaten at all on the third day, it shall not be accepted, neither shall it be imputed unto him that offereth it: it shall be an abomination, and the soul that eateth of it shall bear his iniquity. (19) And the flesh that toucheth any unclean thing shall not be eaten; it shall be burnt with fire: and as for the flesh, all that be clean shall eat thereof. (20) But the soul that eateth of the flesh of the sacrifice of peace offerings, that pertain unto the LORD, having his uncleanness upon him, even that soul shall be cut off from his people. (21) Moreover the soul that shall touch any unclean thing, as the uncleanness of man, or any unclean beast, or any abominable unclean thing, and eat of the flesh of the sacrifice of peace offerings, which pertain unto the LORD, even that soul shall be cut off from his people."
+
+[palavras]
+lista = [
+    "2 | heakhol | NÓ akhal | verbo | ever (eaten)",
+    "3 | yeakhel | NÓ akhal | verbo | it will be eaten | objeto: basar",
+    "4 | mibsar | NÓ basar | subst. | of the meat",
+    "5 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "6 | shelamayv | NÓ shelem | subst. | his peace offering(s)",
+    "6 | shelamayv | pronome 'his' = ish",
+    "7 | bayom | NÓ yom | subst. | day",
+    "10 | yeratseh | NÓ ratsah | verbo | he will be accepted | sujeito: zevach; objeto: zevach",
+    "11 | hamaqriv | NÓ qarav | verbo | who] presented",
+    "12 | oto | pronome 'it' = zevach",
+    "14 | yechashev | NÓ chashav | verbo | it will be reckoned | sujeito: zevach; objeto: zevach",
+    "15 | lo | pronome 'him' = qarav",
+    "16 | pigul | NÓ pigul | subst. | unclean meat",
+    "17 | yihyeh | NÓ hayah | verbo | it will be | sujeito: zevach",
+    "18 | vehanefesh | NÓ nefesh | subst. | person",
+    "19 | haokhelet | NÓ akhal | verbo | eats | sujeito: nefesh",
+    "20 | mimenu | pronome 'of it' = zevach",
+    "21 | avonah | NÓ avon | subst. | iniquity",
+    "21 | avonah | pronome 'its' = nefesh",
+    "22 | tisa | NÓ nasa_v | verbo | it will bear | sujeito: nefesh; objeto: avon",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְאִם", "2 הֵאָכֹל", "3 יֵאָכֵל", "4 מִבְּשַׂר־", "5 זֶבַח", "6 שְׁלָמָיו", "7 בַּיּוֹם", "8 הַשְּׁלִישִׁי", "9 לֹא", "10 יֵרָצֶה", "11 הַמַּקְרִיב", "12 אֹתוֹ", "13 לֹא", "14 יֵחָשֵׁב", "15 לוֹ", "16 פִּגּוּל", "17 יִהְיֶה", "18 וְהַנֶּפֶשׁ", "19 הָאֹכֶלֶת", "20 מִמֶּנּוּ", "21 עֲוֺנָהּ", "22 תִּשָּׂא"]
+morfologia = ["2 akhal VNa", "3 akhal VNi3ms", "4 basar Ncmsc", "5 zevach Ncmsc", "6 shelem Ncmpc sufixo", "7 yom Ncmsa", "10 ratsah VNi3ms", "11 qarav Vhrmsa", "14 chashav VNi3ms", "16 pigul Ncmsa", "17 hayah Vqi3ms", "18 nefesh Ncbsa", "19 akhal Vqrfsa", "21 avon Ncbsc sufixo", "22 nasa_v Vqi3fs"]
+
+[[ocorrencias]]
+verso = "Lv 7.18"
+palavra = 6
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "his peace offering(s)"

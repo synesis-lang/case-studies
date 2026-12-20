@@ -1,0 +1,44 @@
+# Recorte Sl 122.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_122_7"
+versos = "Sl 122.7"
+passage = "Psa 122:7"
+contexto = "Sl 122.4-123.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 122.7"
+kjv = "Peace be within thy walls, and prosperity within thy palaces."
+he = "יְהִי־שָׁלוֹם בְּחֵילֵךְ שַׁלְוָה בְּאַרְמְנוֹתָיִךְ׃"
+translit = "yehi shalom bechelekh shalvah bearmenotayikh"
+contexto_referencia = "Sl 122.4-123.1"
+contexto_kjv = "(4) Whither the tribes go up, the tribes of the LORD, unto the testimony of Israel, to give thanks unto the name of the LORD. (5) For there are set thrones of judgment, the thrones of the house of David. (6) Pray for the peace of Jerusalem: they shall prosper that love thee. (7) Peace be within thy walls, and prosperity within thy palaces. (8) For my brethren and companions' sakes, I will now say, Peace be within thee. (9) Because of the house of the LORD our God I will seek thy good. (1) Unto thee lift I up mine eyes, O thou that dwellest in the heavens."
+
+[palavras]
+lista = [
+    "1 | yehi | NÓ hayah | verbo | may it be | sujeito: shalom",
+    "2 | shalom | NÓ shalom | subst. | peace",
+    "3 | bechelekh | NÓ chel | subst. | rampart",
+    "3 | bechelekh | pronome 'your' = yerushalaim",
+    "4 | shalvah | NÓ shalvah | subst. | security",
+    "5 | bearmenotayikh | NÓ armon | subst. | fortresses",
+    "5 | bearmenotayikh | pronome 'your' = yerushalaim",
+]
+referentes_fora_do_verso = ["yerushalaim"]
+nomes_no_contexto = ["david", "yah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 יְהִי־", "2 שָׁלוֹם", "3 בְּחֵילֵךְ", "4 שַׁלְוָה", "5 בְּאַרְמְנוֹתָיִךְ"]
+morfologia = ["1 hayah Vqj3ms", "2 shalom Ncmsa", "3 chel Ncmsc sufixo", "4 shalvah Ncfsa", "5 armon Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 122.7"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

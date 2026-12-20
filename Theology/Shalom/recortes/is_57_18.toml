@@ -1,0 +1,49 @@
+# Recorte Is 57.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_57_18"
+versos = "Is 57.18"
+passage = "Isa 57:18"
+contexto = "Is 57.15-21"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 57.18"
+kjv = "I have seen his ways, and will heal him: I will lead him also, and restore comforts unto him and to his mourners."
+he = "דְּרָכָיו רָאִיתִי וְאֶרְפָּאֵהוּ וְאַנְחֵהוּ וַאֲשַׁלֵּם נִחֻמִים לוֹ וְלַאֲבֵלָיו׃"
+translit = "derakhayv raiti veerpaehu veanchehu vaashalem nichumim lo velaavelayv"
+contexto_referencia = "Is 57.15-21"
+contexto_kjv = "(15) For thus saith the high and lofty One that inhabiteth eternity, whose name is Holy; I dwell in the high and holy place, with him also that is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones. (16) For I will not contend for ever, neither will I be always wroth: for the spirit should fail before me, and the souls which I have made. (17) For the iniquity of his covetousness was I wroth, and smote him: I hid me, and was wroth, and he went on frowardly in the way of his heart. (18) I have seen his ways, and will heal him: I will lead him also, and restore comforts unto him and to his mourners. (19) I create the fruit of the lips; Peace, peace to him that is far off, and to him that is near, saith the LORD; and I will heal him. (20) But the wicked are like the troubled sea, when it cannot rest, whose waters cast up mire and dirt. (21) There is no peace, saith my God, to the wicked."
+
+[palavras]
+lista = [
+    "1 | derakhayv | NÓ derekh | subst. | ways",
+    "1 | derakhayv | pronome 'his' = am",
+    "2 | raiti | NÓ raah_v | verbo | I have seen | sujeito: ramom; objeto: derekh",
+    "3 | veerpaehu | NÓ rafa | verbo | I | sujeito: ramom",
+    "3 | veerpaehu | pronome 'will heal him' = am",
+    "4 | veanchehu | NÓ nachah | verbo | I | sujeito: ramom",
+    "4 | veanchehu | pronome 'will lead him' = am",
+    "5 | vaashalem | NÓ shalam | verbo | I will restore | sujeito: ramom; objeto: nichumim",
+    "6 | nichumim | NÓ nichumim | subst. | comfort(s)",
+    "7 | lo | pronome 'him' = am",
+    "8 | velaavelayv | NÓ avel_a | adj. | his",
+    "8 | velaavelayv | pronome 'mourners' = am",
+]
+referentes_fora_do_verso = ["am", "ramom"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 דְּרָכָיו", "2 רָאִיתִי", "3 וְאֶרְפָּאֵהוּ", "4 וְאַנְחֵהוּ", "5 וַאֲשַׁלֵּם", "6 נִחֻמִים", "7 לוֹ", "8 וְלַאֲבֵלָיו"]
+morfologia = ["1 derekh Ncbpc sufixo", "2 raah_v Vqp1cs", "3 rafa Vqi1cs sufixo", "4 nachah Vhi1cs sufixo", "5 shalam Vpi1cs", "6 nichumim Ncmpa", "8 avel_a Aampc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 57.18"
+palavra = 5
+forma_he = "וַאֲשַׁלֵּם"
+translit = "vaashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "restore"
+glosa = "I will restore"

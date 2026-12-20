@@ -1,0 +1,142 @@
+SOURCE @1rs_2_33
+END SOURCE
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: Their blood shall therefore return upon the head of Joab, and upon the head of his seed for ever: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD.
+    evidencia: [implícito] Salomão é o sujeito oculto da declaração que afirma shalom (shalom) sobre David (david); a preposição 'from' (meim) marca yhwh como origem da paz.
+    chain: david -> EXERCE -> shalom
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם עַד־עוֹלָם מֵעִם יְהוָה
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: shall there be peace for ever from the LORD.
+    evidencia: A preposição 'from' (meim) marca yhwh como origem de shalom (shalom); a frase declara que a paz virá de yhwh.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יִהְיֶה שָׁלוֹם עַד־עוֹלָם מֵעִם יְהוָה
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD.
+    evidencia: A preposição 'upon' (ul-) liga shalom (shalom) a david (david), zera (zera), bayit (bayit) e kise (kise) como destinatários da paz declarada.
+    chain: shalom -> DIRIGE_SE_A -> david
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD.
+    evidencia: A preposição 'upon' (ul-) liga shalom (shalom) a zera (zera) como destinatário da paz declarada.
+    chain: shalom -> DIRIGE_SE_A -> zera
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD.
+    evidencia: A preposição 'upon' (ul-) liga shalom (shalom) a bayit (bayit) como destinatário da paz declarada.
+    chain: shalom -> DIRIGE_SE_A -> bayit
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: but upon David, and upon his seed, and upon his house, and upon his throne, shall there be peace for ever from the LORD.
+    evidencia: A preposição 'upon' (ul-) liga shalom (shalom) a kise (kise) como destinatário da paz declarada.
+    chain: shalom -> DIRIGE_SE_A -> kise
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּלְדָוִד וּלְזַרְעוֹ וּלְבֵיתוֹ וּלְכִסְאוֹ יִהְיֶה שָׁלוֹם
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_33
+    verso: 1Rs 2.33
+    palavra: 13
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Salomão declara que o sangue de Joab volta sobre ele
+    trecho_kjv: shall there be peace for ever from the LORD.
+    evidencia: A expressão 'for ever' (ad olam) qualifica shalom (shalom) como duradouro; olam funciona como qualificador da duração da paz.
+    chain: olam -> QUALIFICA -> shalom
+    nota: A preposição hebraica meim ('de com') indica origem: a paz vem de yhwh.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם עַד־עוֹלָם
+    passage: 1Ki 2:33
+    contexto: 1Rs 2.30-36
+    estado: proposed
+END ITEM

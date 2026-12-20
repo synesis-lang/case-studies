@@ -1,0 +1,63 @@
+# Recorte Ex 21.36 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_21_36"
+versos = "Ex 21.36"
+passage = "Exo 21:36"
+contexto = "Ex 21.33-22.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 21.36"
+kjv = "Or if it be known that the ox hath used to push in time past, and his owner hath not kept him in; he shall surely pay ox for ox; and the dead shall be his own."
+he = "אוֹ נוֹדַע כִּי שׁוֹר נַגָּח הוּא מִתְּמוֹל שִׁלְשֹׁם וְלֹא יִשְׁמְרֶנּוּ בְּעָלָיו שַׁלֵּם יְשַׁלֵּם שׁוֹר תַּחַת הַשּׁוֹר וְהַמֵּת יִהְיֶה־לּוֹ׃"
+translit = "o noda ki shor nagach hu mitmol shilshom velo yishmerenu bealayv shalem yeshalem shor tachat hashor vehamet yihyeh lo"
+contexto_referencia = "Ex 21.33-22.3"
+contexto_kjv = "(33) And if a man shall open a pit, or if a man shall dig a pit, and not cover it, and an ox or an ass fall therein; (34) The owner of the pit shall make it good, and give money unto the owner of them; and the dead beast shall be his. (35) And if one man's ox hurt another's, that he die; then they shall sell the live ox, and divide the money of it; and the dead ox also they shall divide. (36) Or if it be known that the ox hath used to push in time past, and his owner hath not kept him in; he shall surely pay ox for ox; and the dead shall be his own. (1) If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep. (2) If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. (3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft."
+
+[palavras]
+lista = [
+    "2 | noda | NÓ yada | verbo | it is known | objeto: nagach_a, shamar",
+    "4 | shor | NÓ shor | subst. | [is] an ox",
+    "5 | nagach | NÓ nagach_a | adj. | prone to gore",
+    "6 | hu | pronome 'it' = shor",
+    "10 | yishmerenu | NÓ shamar | verbo | he | sujeito: baal",
+    "10 | yishmerenu | pronome 'guarded it' = shor",
+    "11 | bealayv | NÓ baal | subst. | owner(s)",
+    "11 | bealayv | pronome 'its' = shor",
+    "12 | shalem | NÓ shalam | verbo | certainly (make compensation)",
+    "13 | yeshalem | NÓ shalam | verbo | he will make compensation | sujeito: baal; objeto: shor",
+    "14 | shor | NÓ shor | subst. | an ox",
+    "16 | hashor | NÓ shor | subst. | ox",
+    "17 | vehamet | NÓ mut | verbo | [animal] | sujeito: shor",
+    "18 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: mut",
+    "19 | lo | pronome 'him' = baal",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אוֹ", "2 נוֹדַע", "3 כִּי", "4 שׁוֹר", "5 נַגָּח", "6 הוּא", "7 מִתְּמוֹל", "8 שִׁלְשֹׁם", "9 וְלֹא", "10 יִשְׁמְרֶנּוּ", "11 בְּעָלָיו", "12 שַׁלֵּם", "13 יְשַׁלֵּם", "14 שׁוֹר", "15 תַּחַת", "16 הַשּׁוֹר", "17 וְהַמֵּת", "18 יִהְיֶה־", "19 לּוֹ"]
+morfologia = ["2 yada VNp3ms", "4 shor Ncmsa", "5 nagach_a Aamsa", "10 shamar Vqi3ms sufixo", "11 baal Ncmpc sufixo", "12 shalam Vpa", "13 shalam Vpi3ms", "14 shor Ncmsa", "16 shor Ncmsa", "17 mut Vqrmsa", "18 hayah Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 21.36"
+palavra = 12
+forma_he = "שַׁלֵּם"
+translit = "shalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpa"
+termo_kjv = "surely"
+glosa = "certainly (make compensation)"
+
+[[ocorrencias]]
+verso = "Ex 21.36"
+palavra = 13
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "pay"
+glosa = "he will make compensation"

@@ -1,0 +1,62 @@
+SOURCE @is_55_12
+END SOURCE
+
+ITEM @is_55_12
+    verso: Is 55.12
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel sai e é conduzido com alegria e paz
+    trecho_kjv: For ye shall go out with joy, and be led forth with peace
+    evidencia: [implícito] yisrael é o sujeito do verbo yaval (tuvalun, 'you shall be led forth'), que ocorre com a preposição b- seguida de shalom (uvshalom, 'with peace'). O shalom qualifica o modo pelo qual Israel é conduzido.
+    chain: yisrael -> EXERCE -> yaval -> MEIO_DE -> shalom
+    nota: O shalom funciona como circunstancial com preposição b- ('com paz'), paralelo ao b- de simchah ('com alegria') no verso anterior.
+    forma_he: וּבְשָׁלוֹם
+    translit: uvshalom
+    trecho_he: וּבְשָׁלוֹם תּוּבָלוּן
+    passage: Isa 55:12
+    contexto: Is 55.9-56.2
+    estado: proposed
+END ITEM
+
+ITEM @is_55_12
+    verso: Is 55.12
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel sai e é conduzido com alegria e paz
+    trecho_kjv: For ye shall go out with joy, and be led forth with peace
+    evidencia: O shalom (uvshalom) e a simchah (vesimchah, 'with joy') aparecem coordenados na mesma estrutura preposicional b- e paralelos sintáticos: 'ye shall go out with joy' e 'be led forth with peace'.
+    chain: shalom -> ASSOCIA_SE_A -> simchah
+    nota: Paralelismo sintático: b- + shalom e b- + simchah, coordenados pela conjunção vav- (u-).
+    forma_he: וּבְשָׁלוֹם
+    translit: uvshalom
+    trecho_he: כִּי־בְשִׂמְחָה תֵצֵאוּ וּבְשָׁלוֹם תּוּבָלוּן
+    passage: Isa 55:12
+    contexto: Is 55.9-56.2
+    estado: proposed
+END ITEM
+
+ITEM @is_55_12
+    verso: Is 55.12
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Israel sai e é conduzido com alegria e paz
+    trecho_kjv: For ye shall go out with joy, and be led forth with peace
+    evidencia: [implícito] yisrael é o sujeito de yatsa (tetseu, 'ye shall go out') e de yaval (tuvalun, 'be led forth'), os dois verbos que ocorrem com as preposições b- de simchah e shalom respectivamente. O shalom qualifica o modo do segundo verbo da saída.
+    chain: yisrael -> EXERCE -> yatsa -> MEIO_DE -> shalom
+    nota: O shalom qualifica o modo do par de verbos tetseu/tuvalun (sair/ser conduzido), que descrevem a saída de Israel.
+    forma_he: וּבְשָׁלוֹם
+    translit: uvshalom
+    trecho_he: תֵצֵאוּ וּבְשָׁלוֹם תּוּבָלוּן
+    passage: Isa 55:12
+    contexto: Is 55.9-56.2
+    estado: proposed
+END ITEM

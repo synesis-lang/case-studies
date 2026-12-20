@@ -1,0 +1,22 @@
+SOURCE @is_53_5
+END SOURCE
+
+ITEM @is_53_5
+    verso: Is 53.5
+    palavra: 7
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: o castigo que traz a salvação do servo está sobre ele
+    trecho_kjv: the chastisement of our peace was upon him
+    evidencia: musar (musar) é o sujeito de alayv (pronome 'him' = eved); shelomenu (shalom) está em estado construto dependente de musar (musar), indicando a que o castigo se aplica.
+    chain: musar -> INCIDE_SOBRE -> shalom
+    nota: O hebraico diz literally 'o castigo de nossa salvação/justificação está sobre ele'; a KJV traduz 'peace'. O referente de 'our' é yeshayahu, basar_v, yisrael.
+    forma_he: שְׁלוֹמֵנוּ
+    translit: shelomenu
+    trecho_he: מוּסַר שְׁלוֹמֵנוּ עָלָיו
+    passage: Isa 53:5
+    contexto: Is 53.2-8
+    estado: proposed
+END ITEM

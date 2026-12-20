@@ -1,0 +1,54 @@
+# Recorte Jr 14.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_14_19"
+versos = "Jr 14.19"
+passage = "Jer 14:19"
+contexto = "Jr 14.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 14.19"
+kjv = "Hast thou utterly rejected Judah? hath thy soul lothed Zion? why hast thou smitten us, and there is no healing for us? we looked for peace, and there is no good; and for the time of healing, and behold trouble!"
+he = "הֲמָאֹס מָאַסְתָּ אֶת־יְהוּדָה אִם־בְּצִיּוֹן גָּעֲלָה נַפְשֶׁךָ מַדּוּעַ הִכִּיתָנוּ וְאֵין לָנוּ מַרְפֵּא קַוֵּה לְשָׁלוֹם וְאֵין טוֹב וּלְעֵת מַרְפֵּא וְהִנֵּה בְעָתָה׃"
+translit = "hamaos maasta et yehudah im betsiyon gaalah nafshekha madua hikitanu veen lanu marpe qaveh leshalom veen tov ulet marpe vehineh veatah"
+contexto_referencia = "Jr 14.16-22"
+contexto_kjv = "(16) And the people to whom they prophesy shall be cast out in the streets of Jerusalem because of the famine and the sword; and they shall have none to bury them, them, their wives, nor their sons, nor their daughters: for I will pour their wickedness upon them. (17) Therefore thou shalt say this word unto them; Let mine eyes run down with tears night and day, and let them not cease: for the virgin daughter of my people is broken with a great breach, with a very grievous blow. (18) If I go forth into the field, then behold the slain with the sword! and if I enter into the city, then behold them that are sick with famine! yea, both the prophet and the priest go about into a land that they know not. (19) Hast thou utterly rejected Judah? hath thy soul lothed Zion? why hast thou smitten us, and there is no healing for us? we looked for peace, and there is no good; and for the time of healing, and behold trouble! (20) We acknowledge, O LORD, our wickedness, and the iniquity of our fathers: for we have sinned against thee. (21) Do not abhor us, for thy name's sake, do not disgrace the throne of thy glory: remember, break not thy covenant with us. (22) Are there any among the vanities of the Gentiles that can cause rain? or can the heavens give showers? art not thou he, O LORD our God? therefore we will wait upon thee: for thou hast made all these things."
+
+[palavras]
+lista = [
+    "1 | hamaos | NÓ maas | verbo | (reject)?",
+    "2 | maasta | NÓ maas | verbo | have you rejected | sujeito: yhwh; objeto: yehudah",
+    "4 | yehudah | NÓ yehudah | subst. | Judah",
+    "6 | betsiyon | NÓ tsiyon | subst. | Zion",
+    "7 | gaalah | NÓ gaal_v | verbo | does it abhor | sujeito: nefesh",
+    "8 | nafshekha | NÓ nefesh | subst. | self",
+    "8 | nafshekha | pronome 'your' = yhwh",
+    "10 | hikitanu | NÓ nakhah | verbo | have | sujeito: yhwh",
+    "10 | hikitanu | pronome 'you struck us' = yehudah, tsiyon, yirmeyahu",
+    "12 | lanu | pronome 'us' = yehudah, tsiyon, yirmeyahu",
+    "13 | marpe | NÓ marpe | subst. | healing",
+    "14 | qaveh | NÓ qavah | verbo | we waited eagerly | sujeito: yehudah, tsiyon, yirmeyahu",
+    "15 | leshalom | NÓ shalom | subst. | peace",
+    "17 | tov | NÓ tov_a | adj. | good",
+    "18 | ulet | NÓ et_n | subst. | a time",
+    "19 | marpe | NÓ marpe | subst. | of healing",
+    "21 | veatah | NÓ beatah | subst. | terror",
+]
+referentes_fora_do_verso = ["yhwh", "yirmeyahu"]
+nomes_no_contexto = ["yerushalaim"]
+
+[analise]
+formas = ["1 הֲמָאֹס", "2 מָאַסְתָּ", "3 אֶת־", "4 יְהוּדָה", "5 אִם־", "6 בְּצִיּוֹן", "7 גָּעֲלָה", "8 נַפְשֶׁךָ", "9 מַדּוּעַ", "10 הִכִּיתָנוּ", "11 וְאֵין", "12 לָנוּ", "13 מַרְפֵּא", "14 קַוֵּה", "15 לְשָׁלוֹם", "16 וְאֵין", "17 טוֹב", "18 וּלְעֵת", "19 מַרְפֵּא", "20 וְהִנֵּה", "21 בְעָתָה"]
+morfologia = ["1 maas Vqa", "2 maas Vqp2ms", "4 yehudah Np", "6 tsiyon Np", "7 gaal_v Vqp3fs", "8 nefesh Ncbsc sufixo", "10 nakhah Vhp2ms sufixo", "13 marpe Ncmsa", "14 qavah Vpa", "15 shalom Ncmsa", "17 tov_a Aamsa", "18 et_n Ncbsc", "19 marpe Ncmsa", "21 beatah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 14.19"
+palavra = 15
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

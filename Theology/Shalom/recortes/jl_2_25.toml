@@ -1,0 +1,50 @@
+# Recorte Jl 2.25 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jl_2_25"
+versos = "Jl 2.25"
+passage = "Jol 2:25"
+contexto = "Jl 2.22-28"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jl 2.25"
+kjv = "And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you."
+he = "וְשִׁלַּמְתִּי לָכֶם אֶת־הַשָּׁנִים אֲשֶׁר אָכַל הָאַרְבֶּה הַיֶּלֶק וְהֶחָסִיל וְהַגָּזָם חֵילִי הַגָּדוֹל אֲשֶׁר שִׁלַּחְתִּי בָּכֶם׃"
+translit = "veshilamti lakhem et hashanim asher akhal haarbeh hayeleq vehechasil vehagazam cheli hagadol asher shilachti bakhem"
+contexto_referencia = "Jl 2.22-28"
+contexto_kjv = "(22) Be not afraid, ye beasts of the field: for the pastures of the wilderness do spring, for the tree beareth her fruit, the fig tree and the vine do yield their strength. (23) Be glad then, ye children of Zion, and rejoice in the LORD your God: for he hath given you the former rain moderately, and he will cause to come down for you the rain, the former rain, and the latter rain in the first month. (24) And the floors shall be full of wheat, and the fats shall overflow with wine and oil. (25) And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you. (26) And ye shall eat in plenty, and be satisfied, and praise the name of the LORD your God, that hath dealt wondrously with you: and my people shall never be ashamed. (27) And ye shall know that I am in the midst of Israel, and that I am the LORD your God, and none else: and my people shall never be ashamed. (28) And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:"
+
+[palavras]
+lista = [
+    "1 | veshilamti | NÓ shalam | verbo | I will restore | sujeito: yhwh; objeto: shanah",
+    "2 | lakhem | pronome 'you' = ben_n",
+    "4 | hashanim | NÓ shanah | subst. | years",
+    "6 | akhal | NÓ akhal | verbo | it has eaten | sujeito: arbeh, yeleq, chasil, gazam",
+    "7 | haarbeh | NÓ arbeh | subst. | locust[s]",
+    "8 | hayeleq | NÓ yeleq | subst. | locust[s]",
+    "9 | vehechasil | NÓ chasil | subst. | locust[s]",
+    "10 | vehagazam | NÓ gazam | subst. | locust[s]",
+    "11 | cheli | NÓ chayil | subst. | army",
+    "11 | cheli | pronome 'my' = yhwh",
+    "12 | hagadol | NÓ gadol | adj. | great",
+    "14 | shilachti | NÓ shalach | verbo | I sent | sujeito: yhwh; objeto: chayil",
+    "15 | bakhem | pronome 'you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n", "yhwh"]
+nomes_no_contexto = ["tsiyon", "yisrael"]
+
+[analise]
+formas = ["1 וְשִׁלַּמְתִּי", "2 לָכֶם", "3 אֶת־", "4 הַשָּׁנִים", "5 אֲשֶׁר", "6 אָכַל", "7 הָאַרְבֶּה", "8 הַיֶּלֶק", "9 וְהֶחָסִיל", "10 וְהַגָּזָם", "11 חֵילִי", "12 הַגָּדוֹל", "13 אֲשֶׁר", "14 שִׁלַּחְתִּי", "15 בָּכֶם"]
+morfologia = ["1 shalam Vpq1cs", "4 shanah Ncfpa", "6 akhal Vqp3ms", "7 arbeh Ncmsa", "8 yeleq Ncmsa", "9 chasil Ncmsa", "10 gazam Ncmsa", "11 chayil Ncmsc sufixo", "12 gadol Aamsa", "14 shalach Vpp1cs"]
+
+[[ocorrencias]]
+verso = "Jl 2.25"
+palavra = 1
+forma_he = "וְשִׁלַּמְתִּי"
+translit = "veshilamti"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpq1cs"
+termo_kjv = "restore"
+glosa = "I will restore"

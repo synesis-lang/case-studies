@@ -1,0 +1,55 @@
+# Recorte 1Rs 4.24 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_4_24"
+versos = "1Rs 4.24"
+passage = "1Ki 4:24"
+contexto = "1Rs 4.21-27"
+verso_hebraico = "5.4"
+observacao = ""
+
+[texto]
+referencia = "1Rs 4.24"
+kjv = "For he had dominion over all the region on this side the river, from Tiphsah even to Azzah, over all the kings on this side the river: and he had peace on all sides round about him."
+he = "כִּי־הוּא רֹדֶה בְּכָל־עֵבֶר הַנָּהָר מִתִּפְסַח וְעַד־עַזָּה בְּכָל־מַלְכֵי עֵבֶר הַנָּהָר וְשָׁלוֹם הָיָה לוֹ מִכָּל־עֲבָרָיו מִסָּבִיב׃"
+translit = "ki hu rodeh bekhal ever hanahar mitifsach vead azah bekhal malkhe ever hanahar veshalom hayah lo mikal avarayv misaviv"
+contexto_referencia = "1Rs 4.21-27"
+contexto_kjv = "(21) And Solomon reigned over all kingdoms from the river unto the land of the Philistines, and unto the border of Egypt: they brought presents, and served Solomon all the days of his life. (22) And Solomon's provision for one day was thirty measures of fine flour, and threescore measures of meal, (23) Ten fat oxen, and twenty oxen out of the pastures, and an hundred sheep, beside harts, and roebucks, and fallowdeer, and fatted fowl. (24) For he had dominion over all the region on this side the river, from Tiphsah even to Azzah, over all the kings on this side the river: and he had peace on all sides round about him. (25) And Judah and Israel dwelt safely, every man under his vine and under his fig tree, from Dan even to Beer-sheba, all the days of Solomon. (26) And Solomon had forty thousand stalls of horses for his chariots, and twelve thousand horsemen. (27) And those officers provided victual for king Solomon, and for all that came unto king Solomon's table, every man in his month: they lacked nothing."
+
+[palavras]
+lista = [
+    "2 | hu | pronome 'he' = shelomoh",
+    "3 | rodeh | NÓ radah | verbo | [was] ruling",
+    "4 | bekhal | NÓ kol | subst. | all",
+    "5 | ever | NÓ ever_n | subst. | the other side",
+    "6 | hanahar | NÓ nahar | subst. | the River",
+    "7 | mitifsach | NÓ tifsach | subst. | Tiphsah",
+    "9 | azah | NÓ azah | subst. | Gaza",
+    "10 | bekhal | NÓ kol | subst. | all",
+    "11 | malkhe | NÓ melekh | subst. | the kings",
+    "12 | ever | NÓ ever_n | subst. | of the other side",
+    "13 | hanahar | NÓ nahar | subst. | the River",
+    "14 | veshalom | NÓ shalom | subst. | peace",
+    "15 | hayah | NÓ hayah | verbo | it belonged | sujeito: shalom",
+    "16 | lo | pronome 'him' = shelomoh",
+    "17 | mikal | NÓ kol | subst. | all",
+    "18 | avarayv | NÓ ever_n | subst. | sides",
+    "18 | avarayv | pronome 'his' = shelomoh",
+    "19 | misaviv | NÓ saviv | subst. | round about",
+]
+referentes_fora_do_verso = ["shelomoh"]
+nomes_no_contexto = ["beer_n", "dan", "mitsrayim", "yehudah", "yisrael"]
+
+[analise]
+formas = ["1 כִּי־", "2 הוּא", "3 רֹדֶה", "4 בְּכָל־", "5 עֵבֶר", "6 הַנָּהָר", "7 מִתִּפְסַח", "8 וְעַד־", "9 עַזָּה", "10 בְּכָל־", "11 מַלְכֵי", "12 עֵבֶר", "13 הַנָּהָר", "14 וְשָׁלוֹם", "15 הָיָה", "16 לוֹ", "17 מִכָּל־", "18 עֲבָרָיו", "19 מִסָּבִיב"]
+morfologia = ["3 radah Vqrmsa", "4 kol Ncmsc", "5 ever_n Ncmsc", "6 nahar Ncmsa", "7 tifsach Np", "9 azah Np", "10 kol Ncmsc", "11 melekh Ncmpc", "12 ever_n Ncmsc", "13 nahar Ncmsa", "14 shalom Ncmsa", "15 hayah Vqp3ms", "17 kol Ncmsc", "18 ever_n Ncmpc sufixo", "19 saviv Ncbsa"]
+
+[[ocorrencias]]
+verso = "1Rs 4.24"
+palavra = 14
+forma_he = "וְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

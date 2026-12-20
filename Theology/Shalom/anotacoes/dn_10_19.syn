@@ -1,0 +1,62 @@
+SOURCE @dn_10_19
+END SOURCE
+
+ITEM @dn_10_19
+    verso: Dn 10.19
+    passage: Dan 10:19
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: mensageiro celeste fortalece Daniel e diz que não tema
+    contexto: saudacao; seguranca
+    trecho_kjv: peace be unto thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] O sujeito da fórmula é o mareh, que fala (vayomer) e dirige shalom (shalom) a ish (homem), indicado pelo sufixo lakh ('to thee'). Fórmula de saudação sem restrição de área.
+    chain: mareh -> DESEJA -> shalom
+    nota: Fórmula de saudação: shalom com preposição lakh, sem verbo de cópula.
+    estado: proposed
+END ITEM
+
+ITEM @dn_10_19
+    verso: Dn 10.19
+    passage: Dan 10:19
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: mensageiro celeste fortalece Daniel e diz que não tema
+    contexto: saudacao; seguranca
+    trecho_kjv: peace be unto thee
+    trecho_he: אִישׁ־חֲמֻדוֹת שָׁלוֹם
+    evidencia: O sujeito da fórmula é o mareh, que fala (vayomer) e dirige shalom (shalom) a ish (homem), indicado pelo sufixo lakh ('to thee'). Fórmula de saudação sem restrição de área.
+    chain: shalom -> DIRIGE_SE_A -> ish
+    nota: Fórmula de saudação: shalom com preposição lakh, sem verbo de cópula.
+    estado: proposed
+END ITEM
+
+ITEM @dn_10_19
+    verso: Dn 10.19
+    passage: Dan 10:19
+    palavra: 6
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: mensageiro celeste fortalece Daniel e diz que não tema
+    contexto: saudacao; seguranca
+    trecho_kjv: peace be unto thee
+    trecho_he: שָׁלוֹם לָךְ חֲזַק
+    evidencia: "shalom lakh chazaq vachazaq" — a paz e o "sê forte" são a bênção coordenada ao homem
+    chain: shalom -> ASSOCIA_SE_A -> chazaq
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

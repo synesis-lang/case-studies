@@ -1,0 +1,62 @@
+SOURCE @is_48_22
+END SOURCE
+
+ITEM @is_48_22
+    verso: Is 48.22
+    passage: Isa 48:22
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Deus diz que não há paz para os maus
+    contexto: falta; justica
+    trecho_kjv: There is no peace, saith the LORD, unto the wicked
+    trecho_he: שָׁלוֹם אָמַר יְהוָה
+    evidencia: A oração nega a existência de shalom (shalom) com a negação en; yhwh é o sujeito do verbo que declara (amar), e rasha_a é o destinatário da declaração indicada pela preposição lamed.
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: A negação en (אֵין) torna a oração negativa: o texto afirma a ausência de shalom, não a sua presença.
+    estado: proposed
+END ITEM
+
+ITEM @is_48_22
+    verso: Is 48.22
+    passage: Isa 48:22
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Deus diz que não há paz para os maus
+    contexto: falta; justica
+    trecho_kjv: There is no peace, saith the LORD, unto the wicked
+    trecho_he: שָׁלוֹם אָמַר יְהוָה לָרְשָׁעִים
+    evidencia: A oração nega a existência de shalom (shalom) com a negação en; yhwh é o sujeito do verbo que declara (amar), e rasha_a é o destinatário da declaração indicada pela preposição lamed.
+    chain: shalom -> DIRIGE_SE_A -> rasha_a
+    nota: A negação en (אֵין) torna a oração negativa: o texto afirma a ausência de shalom, não a sua presença.
+    estado: proposed
+END ITEM
+
+ITEM @is_48_22
+    verso: Is 48.22
+    passage: Isa 48:22
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: Deus diz que não há paz para os maus
+    contexto: falta; justica
+    trecho_kjv: There is no peace, saith the LORD, unto the wicked.
+    trecho_he: שָׁלוֹם אָמַר
+    evidencia: o verbo "amar" (ele diz) tem como conteúdo dito "en shalom" (não há paz)
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

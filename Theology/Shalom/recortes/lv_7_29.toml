@@ -1,0 +1,64 @@
+# Recorte Lv 7.29 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_29"
+versos = "Lv 7.29"
+passage = "Lev 7:29"
+contexto = "Lv 7.26-32"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.29"
+kjv = "Speak unto the children of Israel, saying, He that offereth the sacrifice of his peace offerings unto the LORD shall bring his oblation unto the LORD of the sacrifice of his peace offerings."
+he = "דַּבֵּר אֶל־בְּנֵי יִשְׂרָאֵל לֵאמֹר הַמַּקְרִיב אֶת־זֶבַח שְׁלָמָיו לַיהוָה יָבִיא אֶת־קָרְבָּנוֹ לַיהוָה מִזֶּבַח שְׁלָמָיו׃"
+translit = "daber el bene yisrael lemor hamaqriv et zevach shelamayv layhvah yavi et qarbano layhvah mizevach shelamayv"
+contexto_referencia = "Lv 7.26-32"
+contexto_kjv = "(26) Moreover ye shall eat no manner of blood, whether it be of fowl or of beast, in any of your dwellings. (27) Whatsoever soul it be that eateth any manner of blood, even that soul shall be cut off from his people. (28) And the LORD spake unto Moses, saying, (29) Speak unto the children of Israel, saying, He that offereth the sacrifice of his peace offerings unto the LORD shall bring his oblation unto the LORD of the sacrifice of his peace offerings. (30) His own hands shall bring the offerings of the LORD made by fire, the fat with the breast, it shall he bring, that the breast may be waved for a wave offering before the LORD. (31) And the priest shall burn the fat upon the altar: but the breast shall be Aaron's and his sons'. (32) And the right shoulder shall ye give unto the priest for an heave offering of the sacrifices of your peace offerings."
+
+[palavras]
+lista = [
+    "1 | daber | NÓ davar_v | verbo | speak | sujeito: mosheh",
+    "3 | bene | NÓ ben_n | subst. | the people",
+    "4 | yisrael | NÓ yisrael | subst. | of Israel",
+    "5 | lemor | NÓ amar | verbo | saying | sujeito: mosheh",
+    "6 | hamaqriv | NÓ qarav | verbo | who] presents | objeto: zevach",
+    "8 | zevach | NÓ zevach | subst. | the sacrifice",
+    "9 | shelamayv | NÓ shelem | subst. | his peace offering(s)",
+    "9 | shelamayv | pronome 'his' = qarav",
+    "10 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "11 | yavi | NÓ bo | verbo | he will bring | sujeito: qorban",
+    "13 | qarbano | NÓ qorban | subst. | present",
+    "13 | qarbano | pronome 'his' = qarav",
+    "14 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "15 | mizevach | NÓ zevach | subst. | the sacrifice",
+    "16 | shelamayv | NÓ shelem | subst. | his peace offering(s)",
+    "16 | shelamayv | pronome 'his' = qarav",
+]
+referentes_fora_do_verso = ["mosheh"]
+nomes_no_contexto = ["aharon"]
+
+[analise]
+formas = ["1 דַּבֵּר", "2 אֶל־", "3 בְּנֵי", "4 יִשְׂרָאֵל", "5 לֵאמֹר", "6 הַמַּקְרִיב", "7 אֶת־", "8 זֶבַח", "9 שְׁלָמָיו", "10 לַיהוָה", "11 יָבִיא", "12 אֶת־", "13 קָרְבָּנוֹ", "14 לַיהוָה", "15 מִזֶּבַח", "16 שְׁלָמָיו"]
+morfologia = ["1 davar_v Vpv2ms", "3 ben_n Ncmpc", "4 yisrael Np", "5 amar Vqc", "6 qarav Vhrmsa", "8 zevach Ncmsc", "9 shelem Ncmpc sufixo", "10 yhwh Np", "11 bo Vhi3ms", "13 qorban Ncmsc sufixo", "14 yhwh Np", "15 zevach Ncmsc", "16 shelem Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 7.29"
+palavra = 9
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "his peace offering(s)"
+
+[[ocorrencias]]
+verso = "Lv 7.29"
+palavra = 16
+forma_he = "שְׁלָמָיו"
+translit = "shelamayv"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "his peace offering(s)"

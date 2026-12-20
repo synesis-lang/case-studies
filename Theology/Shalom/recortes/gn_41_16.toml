@@ -1,0 +1,46 @@
+# Recorte Gn 41.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_41_16"
+versos = "Gn 41.16"
+passage = "Gen 41:16"
+contexto = "Gn 41.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 41.16"
+kjv = "And Joseph answered Pharaoh, saying, It is not in me: God shall give Pharaoh an answer of peace."
+he = "וַיַּעַן יוֹסֵף אֶת־פַּרְעֹה לֵאמֹר בִּלְעָדָי אֱלֹהִים יַעֲנֶה אֶת־שְׁלוֹם פַּרְעֹה׃"
+translit = "vayaan yosef et paroh lemor biladay elohim yaaneh et shelom paroh"
+contexto_referencia = "Gn 41.13-19"
+contexto_kjv = "(13) And it came to pass, as he interpreted to us, so it was; me he restored unto mine office, and him he hanged. (14) Then Pharaoh sent and called Joseph, and they brought him hastily out of the dungeon: and he shaved himself, and changed his raiment, and came in unto Pharaoh. (15) And Pharaoh said unto Joseph, I have dreamed a dream, and there is none that can interpret it: and I have heard say of thee, that thou canst understand a dream to interpret it. (16) And Joseph answered Pharaoh, saying, It is not in me: God shall give Pharaoh an answer of peace. (17) And Pharaoh said unto Joseph, In my dream, behold, I stood upon the bank of the river: (18) And, behold, there came up out of the river seven kine, fatfleshed and well favoured; and they fed in a meadow: (19) And, behold, seven other kine came up after them, poor and very ill favoured and leanfleshed, such as I never saw in all the land of Egypt for badness:"
+
+[palavras]
+lista = [
+    "1 | vayaan | NÓ anah_v | verbo | he answered | sujeito: yosef; objeto: paroh",
+    "2 | yosef | NÓ yosef | subst. | Joseph",
+    "4 | paroh | NÓ paroh | subst. | Pharaoh",
+    "5 | lemor | NÓ amar | verbo | saying | sujeito: yosef",
+    "6 | biladay | pronome 'from me' = yosef",
+    "7 | elohim | NÓ elohim | subst. | God",
+    "8 | yaaneh | NÓ anah_v | verbo | he will answer | sujeito: elohim; objeto: shalom",
+    "10 | shelom | NÓ shalom | subst. | the welfare",
+    "11 | paroh | NÓ paroh | subst. | of Pharaoh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["mitsrayim", "yeor"]
+
+[analise]
+formas = ["1 וַיַּעַן", "2 יוֹסֵף", "3 אֶת־", "4 פַּרְעֹה", "5 לֵאמֹר", "6 בִּלְעָדָי", "7 אֱלֹהִים", "8 יַעֲנֶה", "9 אֶת־", "10 שְׁלוֹם", "11 פַּרְעֹה"]
+morfologia = ["1 anah_v Vqw3ms", "2 yosef Np", "4 paroh Np", "5 amar Vqc", "7 elohim Ncmpa", "8 anah_v Vqi3ms", "10 shalom Ncmsc", "11 paroh Np"]
+
+[[ocorrencias]]
+verso = "Gn 41.16"
+palavra = 10
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "the welfare"

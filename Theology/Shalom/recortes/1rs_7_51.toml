@@ -1,0 +1,58 @@
+# Recorte 1Rs 7.51 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_7_51"
+versos = "1Rs 7.51"
+passage = "1Ki 7:51"
+contexto = "1Rs 7.48-8.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 7.51"
+kjv = "So was ended all the work that king Solomon made for the house of the LORD. And Solomon brought in the things which David his father had dedicated; even the silver, and the gold, and the vessels, did he put among the treasures of the house of the LORD."
+he = "וַתִּשְׁלַם כָּל־הַמְּלָאכָה אֲשֶׁר עָשָׂה הַמֶּלֶךְ שְׁלֹמֹה בֵּית יְהוָה וַיָּבֵא שְׁלֹמֹה אֶת־קָדְשֵׁי דָּוִד אָבִיו אֶת־הַכֶּסֶף וְאֶת־הַזָּהָב וְאֶת־הַכֵּלִים נָתַן בְּאֹצְרוֹת בֵּית יְהוָה׃"
+translit = "vatishlam kal hamelakhah asher asah hamelekh shelomoh bet YHWH vayave shelomoh et qadshe david aviv et hakesef veet hazahav veet hakelim natan beotsrot bet YHWH"
+contexto_referencia = "1Rs 7.48-8.3"
+contexto_kjv = "(48) And Solomon made all the vessels that pertained unto the house of the LORD: the altar of gold, and the table of gold, whereupon the shewbread was, (49) And the candlesticks of pure gold, five on the right side, and five on the left, before the oracle, with the flowers, and the lamps, and the tongs of gold, (50) And the bowls, and the snuffers, and the basons, and the spoons, and the censers of pure gold; and the hinges of gold, both for the doors of the inner house, the most holy place, and for the doors of the house, to wit, of the temple. (51) So was ended all the work that king Solomon made for the house of the LORD. And Solomon brought in the things which David his father had dedicated; even the silver, and the gold, and the vessels, did he put among the treasures of the house of the LORD. (1) Then Solomon assembled the elders of Israel, and all the heads of the tribes, the chief of the fathers of the children of Israel, unto king Solomon in Jerusalem, that they might bring up the ark of the covenant of the LORD out of the city of David, which is Zion. (2) And all the men of Israel assembled themselves unto king Solomon at the feast in the month Ethanim, which is the seventh month. (3) And all the elders of Israel came, and the priests took up the ark."
+
+[palavras]
+lista = [
+    "1 | vatishlam | NÓ shalam | verbo | it was complete | sujeito: melekhet",
+    "2 | kal | NÓ kol | subst. | all",
+    "3 | hamelakhah | NÓ melekhet | subst. | work",
+    "5 | asah | NÓ asah | verbo | he did | sujeito: melekh; objeto: melekhet",
+    "6 | hamelekh | NÓ melekh | subst. | king",
+    "7 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "8 | bet | NÓ bayit | subst. | the house",
+    "9 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "10 | vayave | NÓ bo | verbo | he brought | sujeito: qodesh",
+    "11 | shelomoh | NÓ shelomoh | subst. | Solomon",
+    "13 | qadshe | NÓ qodesh | subst. | the holy things",
+    "14 | david | NÓ david | subst. | of David",
+    "15 | aviv | NÓ av | subst. | father",
+    "15 | aviv | pronome 'his' = shelomoh",
+    "17 | hakesef | NÓ kesef | subst. | silver",
+    "19 | hazahav | NÓ zahav | subst. | gold",
+    "21 | hakelim | NÓ keli | subst. | articles",
+    "22 | natan | NÓ natan_v | verbo | he put | sujeito: shelomoh; objeto: qodesh",
+    "23 | beotsrot | NÓ otsar | subst. | the treasuries",
+    "24 | bet | NÓ bayit | subst. | of the house",
+    "25 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["tsiyon", "yerushalaim", "yisrael"]
+
+[analise]
+formas = ["1 וַתִּשְׁלַם", "2 כָּל־", "3 הַמְּלָאכָה", "4 אֲשֶׁר", "5 עָשָׂה", "6 הַמֶּלֶךְ", "7 שְׁלֹמֹה", "8 בֵּית", "9 יְהוָה", "10 וַיָּבֵא", "11 שְׁלֹמֹה", "12 אֶת־", "13 קָדְשֵׁי", "14 דָּוִד", "15 אָבִיו", "16 אֶת־", "17 הַכֶּסֶף", "18 וְאֶת־", "19 הַזָּהָב", "20 וְאֶת־", "21 הַכֵּלִים", "22 נָתַן", "23 בְּאֹצְרוֹת", "24 בֵּית", "25 יְהוָה"]
+morfologia = ["1 shalam Vqw3fs", "2 kol Ncmsc", "3 melekhet Ncfsa", "5 asah Vqp3ms", "6 melekh Ncmsa", "7 shelomoh Np", "8 bayit Ncmsc", "9 yhwh Np", "10 bo Vhw3ms", "11 shelomoh Np", "13 qodesh Ncmpc", "14 david Np", "15 av Ncmsc sufixo", "17 kesef Ncmsa", "19 zahav Ncmsa", "21 keli Ncmpa", "22 natan_v Vqp3ms", "23 otsar Ncmpc", "24 bayit Ncmsc", "25 yhwh Np"]
+
+[[ocorrencias]]
+verso = "1Rs 7.51"
+palavra = 1
+forma_he = "וַתִּשְׁלַם"
+translit = "vatishlam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vqw3fs"
+termo_kjv = "ended"
+glosa = "it was complete"

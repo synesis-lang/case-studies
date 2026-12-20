@@ -1,0 +1,62 @@
+SOURCE @is_44_26
+END SOURCE
+
+ITEM @is_44_26
+    verso: Is 44.26
+    passage: Isa 44:26
+    palavra: 6
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cumpre o que seus mensageiros anunciaram
+    contexto: obra; promessa
+    trecho_kjv: That confirmeth the word of his servant, and performeth the counsel of his messengers
+    trecho_he: יַשְׁלִים
+    evidencia: [implícito] O sujeito de yashlim (shalam) é [implícito] yhwh, o mesmo sujeito de meqim (qum) no início do verso. O objeto de yashlim é etsah (vaatsat), o conselho, regido pela preposição [implícito] de. A coordenação com meqim (qum) mostra que o mesmo agente confirma e cumpre.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O objeto de yashlim é regido por [implícito] de (a preposição não está escrita no hebraico; o conselho funciona como objeto direto sem preposição explícita).
+    estado: proposed
+END ITEM
+
+ITEM @is_44_26
+    verso: Is 44.26
+    passage: Isa 44:26
+    palavra: 6
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cumpre o que seus mensageiros anunciaram
+    contexto: obra; promessa
+    trecho_kjv: That confirmeth the word of his servant, and performeth the counsel of his messengers
+    trecho_he: וַעֲצַת מַלְאָכָיו יַשְׁלִים
+    evidencia: O sujeito de yashlim (shalam) é [implícito] yhwh, o mesmo sujeito de meqim (qum) no início do verso. O objeto de yashlim é etsah (vaatsat), o conselho, regido pela preposição [implícito] de. A coordenação com meqim (qum) mostra que o mesmo agente confirma e cumpre.
+    chain: shalam -> INCIDE_SOBRE -> etsah
+    nota: O objeto de yashlim é regido por [implícito] de (a preposição não está escrita no hebraico; o conselho funciona como objeto direto sem preposição explícita).
+    estado: proposed
+END ITEM
+
+ITEM @is_44_26
+    verso: Is 44.26
+    passage: Isa 44:26
+    palavra: 6
+    forma_he: יַשְׁלִים
+    translit: yashlim
+    lema: shalam
+    termo_kjv: performeth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus cumpre o que seus mensageiros anunciaram
+    contexto: obra; promessa
+    trecho_kjv: That confirmeth the word of his servant, and performeth the counsel of his messengers
+    trecho_he: מֵקִים דְּבַר עַבְדּוֹ וַעֲצַת מַלְאָכָיו יַשְׁלִים
+    evidencia: O sujeito de yashlim (shalam) é [implícito] yhwh, o mesmo sujeito de meqim (qum) no início do verso. O objeto de yashlim é etsah (vaatsat), o conselho, regido pela preposição [implícito] de. A coordenação com meqim (qum) mostra que o mesmo agente confirma e cumpre.
+    chain: shalam -> ASSOCIA_SE_A -> qum
+    nota: O objeto de yashlim é regido por [implícito] de (a preposição não está escrita no hebraico; o conselho funciona como objeto direto sem preposição explícita).
+    estado: proposed
+END ITEM

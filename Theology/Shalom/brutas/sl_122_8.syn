@@ -1,0 +1,42 @@
+SOURCE @sl_122_8
+END SOURCE
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    palavra: 6
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: orador deseja o bem-estar de Jerusalém
+    trecho_kjv: I will now say, Peace be within thee
+    evidencia: [implícito] I é o sujeito oculto do verbo adabrah (davar_v), cuja oração final contém shalom (shalom) como conteúdo desejado; o orador é david, indicado pelo pronome 'my' em achay (ach).
+    chain: david -> DESEJA -> shalom
+    nota: Fórmula de voto em oração final: 'Peace be within thee' é um optativo hebraico sem verbo expresso.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֲדַבְּרָה־נָּא שָׁלוֹם בָּךְ
+    passage: Psa 122:8
+    contexto: Sl 122.5-123.2
+    estado: proposed
+END ITEM
+
+ITEM @sl_122_8
+    verso: Sl 122.8
+    palavra: 6
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: orador deseja o bem-estar de Jerusalém
+    trecho_kjv: I will now say, Peace be within thee
+    evidencia: [implícito] thee é o sufixo pronominal em bakh (pronome 'you' = yerushalaim), beneficiário do shalom (shalom) desejado na oração final.
+    chain: shalom -> DIRIGE_SE_A -> yerushalaim
+    nota: Fórmula de voto em oração final: 'Peace be within thee' é um optativo hebraico sem verbo expresso.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: אֲדַבְּרָה־נָּא שָׁלוֹם בָּךְ
+    passage: Psa 122:8
+    contexto: Sl 122.5-123.2
+    estado: proposed
+END ITEM

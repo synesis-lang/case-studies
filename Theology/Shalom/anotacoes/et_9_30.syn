@@ -1,0 +1,42 @@
+SOURCE @et_9_30
+END SOURCE
+
+ITEM @et_9_30
+    verso: Et 9.30
+    passage: Est 9:30
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: cartas com votos de bem são enviadas aos judeus
+    contexto: saudacao
+    trecho_kjv: with words of peace and truth
+    trecho_he: שָׁלוֹם וֶאֱמֶת
+    evidencia: divre (davar), forma construta de 'palavras', é o sujeito do qual shalom é genitivo: as palavras consistem de shalom e emet, coordenados por vav.
+    chain: shalom -> ASSOCIA_SE_A -> emet
+    nota: O genitivo divre shalom veemet qualifica o conteúdo das cartas enviadas; shalom e emet aparecem em paralelismo como os dois termos que descrevem essas palavras.
+    estado: proposed
+END ITEM
+
+ITEM @et_9_30
+    verso: Et 9.30
+    passage: Est 9:30
+    palavra: 14
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: cartas com votos de bem são enviadas aos judeus
+    contexto: saudacao
+    trecho_kjv: And he sent the letters unto all the Jews, to the hundred twenty and seven provinces of the kingdom of Ahasuerus, with words of peace and truth,
+    trecho_he: דִּבְרֵי שָׁלוֹם
+    evidencia: "divre shalom veemet" — as "palavras" são qualificadas como de paz e de verdade
+    chain: shalom -> QUALIFICA -> davar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,57 @@
+# Recorte Et 10.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "et_10_3"
+versos = "Et 10.3"
+passage = "Est 10:3"
+contexto = "Et 9.32-10.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Et 10.3"
+kjv = "For Mordecai the Jew was next unto king Ahasuerus, and great among the Jews, and accepted of the multitude of his brethren, seeking the wealth of his people, and speaking peace to all his seed."
+he = "כִּי מָרְדֳּכַי הַיְּהוּדִי מִשְׁנֶה לַמֶּלֶךְ אֲחַשְׁוֵרוֹשׁ וְגָדוֹל לַיְּהוּדִים וְרָצוּי לְרֹב אֶחָיו דֹּרֵשׁ טוֹב לְעַמּוֹ וְדֹבֵר שָׁלוֹם לְכָל־זַרְעוֹ׃"
+translit = "ki mardokhay hayehudi mishneh lamelekh achashverosh vegadol layehudim veratsuy lerov echayv doresh tov leamo vedover shalom lekhal zaro"
+contexto_referencia = "Et 9.32-10.3"
+contexto_kjv = "(32) And the decree of Esther confirmed these matters of Purim; and it was written in the book. (1) And the king Ahasuerus laid a tribute upon the land, and upon the isles of the sea. (2) And all the acts of his power and of his might, and the declaration of the greatness of Mordecai, whereunto the king advanced him, are they not written in the book of the chronicles of the kings of Media and Persia? (3) For Mordecai the Jew was next unto king Ahasuerus, and great among the Jews, and accepted of the multitude of his brethren, seeking the wealth of his people, and speaking peace to all his seed."
+
+[palavras]
+lista = [
+    "2 | mardokhay | NÓ mordokhay | subst. | Mordecai",
+    "3 | hayehudi | NÓ yehudi | subst. | Jew",
+    "4 | mishneh | NÓ mishneh | subst. | [was] second",
+    "5 | lamelekh | NÓ melekh | subst. | king",
+    "6 | achashverosh | NÓ achashverosh | subst. | Ahasuerus",
+    "7 | vegadol | NÓ gadol | adj. | [he was] great",
+    "8 | layehudim | NÓ yehudi | subst. | Jews",
+    "9 | veratsuy | NÓ ratsah | verbo | [he was] acceptable | sujeito: mordokhay; objeto: mordokhay",
+    "10 | lerov | NÓ rov | subst. | the multitude",
+    "11 | echayv | NÓ ach | subst. | his brothers",
+    "11 | echayv | pronome 'his' = mordokhay",
+    "12 | doresh | NÓ darash | verbo | [he was] seeking | sujeito: mordokhay; objeto: tov_a",
+    "13 | tov | NÓ tov_a | adj. | good",
+    "14 | leamo | NÓ am | subst. | people",
+    "14 | leamo | pronome 'his' = mordokhay",
+    "15 | vedover | NÓ davar_v | verbo | [he was] speaking | sujeito: mordokhay; objeto: shalom",
+    "16 | shalom | NÓ shalom | subst. | peace",
+    "17 | lekhal | NÓ kol | subst. | all",
+    "18 | zaro | NÓ zera | subst. | offspring",
+    "18 | zaro | pronome 'his' = mordokhay",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["ester", "maday", "paras", "pur"]
+
+[analise]
+formas = ["1 כִּי", "2 מָרְדֳּכַי", "3 הַיְּהוּדִי", "4 מִשְׁנֶה", "5 לַמֶּלֶךְ", "6 אֲחַשְׁוֵרוֹשׁ", "7 וְגָדוֹל", "8 לַיְּהוּדִים", "9 וְרָצוּי", "10 לְרֹב", "11 אֶחָיו", "12 דֹּרֵשׁ", "13 טוֹב", "14 לְעַמּוֹ", "15 וְדֹבֵר", "16 שָׁלוֹם", "17 לְכָל־", "18 זַרְעוֹ"]
+morfologia = ["2 mordokhay Np", "3 yehudi Ngmsa", "4 mishneh Ncmsa", "5 melekh Ncmsa", "6 achashverosh Np", "7 gadol Aamsa", "8 yehudi Ngmpa", "9 ratsah Vqsmsa", "10 rov Ncbsc", "11 ach Ncmpc sufixo", "12 darash Vqrmsa", "13 tov_a Aamsa", "14 am Ncmsc sufixo", "15 davar_v Vqrmsa", "16 shalom Ncmsa", "17 kol Ncmsc", "18 zera Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Et 10.3"
+palavra = 16
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

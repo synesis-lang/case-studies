@@ -1,0 +1,59 @@
+# Recorte Jr 20.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_20_10"
+versos = "Jr 20.10"
+passage = "Jer 20:10"
+contexto = "Jr 20.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 20.10"
+kjv = "For I heard the defaming of many, fear on every side. Report, say they, and we will report it. All my familiars watched for my halting, saying, Peradventure he will be enticed, and we shall prevail against him, and we shall take our revenge on him."
+he = "כִּי שָׁמַעְתִּי דִּבַּת רַבִּים מָגוֹר מִסָּבִיב הַגִּידוּ וְנַגִּידֶנּוּ כֹּל אֱנוֹשׁ שְׁלוֹמִי שֹׁמְרֵי צַלְעִי אוּלַי יְפֻתֶּה וְנוּכְלָה לוֹ וְנִקְחָה נִקְמָתֵנוּ מִמֶּנּוּ׃"
+translit = "ki shamati dibat rabim magor misaviv hagidu venagidenu kol enosh shelomi shomre tsali ulay yefuteh venukhlah lo veniqchah niqmatenu mimenu"
+contexto_referencia = "Jr 20.7-13"
+contexto_kjv = "(7) O LORD, thou hast deceived me, and I was deceived: thou art stronger than I, and hast prevailed: I am in derision daily, every one mocketh me. (8) For since I spake, I cried out, I cried violence and spoil; because the word of the LORD was made a reproach unto me, and a derision, daily. (9) Then I said, I will not make mention of him, nor speak any more in his name. But his word was in mine heart as a burning fire shut up in my bones, and I was weary with forbearing, and I could not stay. (10) For I heard the defaming of many, fear on every side. Report, say they, and we will report it. All my familiars watched for my halting, saying, Peradventure he will be enticed, and we shall prevail against him, and we shall take our revenge on him. (11) But the LORD is with me as a mighty terrible one: therefore my persecutors shall stumble, and they shall not prevail: they shall be greatly ashamed; for they shall not prosper: their everlasting confusion shall never be forgotten. (12) But, O LORD of hosts, that triest the righteous, and seest the reins and the heart, let me see thy vengeance on them: for unto thee have I opened my cause. (13) Sing unto the LORD, praise ye the LORD: for he hath delivered the soul of the poor from the hand of evildoers."
+
+[palavras]
+lista = [
+    "2 | shamati | NÓ shama | verbo | I have heard | sujeito: yirmeyahu; objeto: dibah",
+    "3 | dibat | NÓ dibah | subst. | [the] whispering",
+    "4 | rabim | NÓ rav_a | adj. | of many [people]",
+    "5 | magor | NÓ magor | subst. | terror",
+    "6 | misaviv | NÓ saviv | subst. | round about",
+    "7 | hagidu | NÓ nagad | verbo | tell | sujeito: rav_a",
+    "8 | venagidenu | NÓ nagad | verbo | let | sujeito: rav_a",
+    "8 | venagidenu | pronome 'us tell about him' = yirmeyahu",
+    "9 | kol | NÓ kol | subst. | every",
+    "10 | enosh | NÓ enosh | subst. | (the) person",
+    "11 | shelomi | NÓ shalom | subst. | my peace",
+    "11 | shelomi | pronome 'my' = yirmeyahu",
+    "12 | shomre | NÓ shamar | verbo | [are] watching | sujeito: enosh; objeto: tsela",
+    "13 | tsali | NÓ tsela | subst. | stumbling",
+    "13 | tsali | pronome '(of) my' = yirmeyahu",
+    "15 | yefuteh | NÓ patah | verbo | he will be deceived | sujeito: yirmeyahu; objeto: yirmeyahu",
+    "16 | venukhlah | NÓ yakhol | verbo | we will prevail | sujeito: enosh",
+    "17 | lo | pronome 'him' = yirmeyahu",
+    "18 | veniqchah | NÓ laqach | verbo | we will take | sujeito: enosh; objeto: neqamah",
+    "19 | niqmatenu | NÓ neqamah | subst. | vengeance",
+    "19 | niqmatenu | pronome 'our' = enosh",
+    "20 | mimenu | pronome 'him' = yirmeyahu",
+]
+referentes_fora_do_verso = ["yirmeyahu"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 כִּי", "2 שָׁמַעְתִּי", "3 דִּבַּת", "4 רַבִּים", "5 מָגוֹר", "6 מִסָּבִיב", "7 הַגִּידוּ", "8 וְנַגִּידֶנּוּ", "9 כֹּל", "10 אֱנוֹשׁ", "11 שְׁלוֹמִי", "12 שֹׁמְרֵי", "13 צַלְעִי", "14 אוּלַי", "15 יְפֻתֶּה", "16 וְנוּכְלָה", "17 לוֹ", "18 וְנִקְחָה", "19 נִקְמָתֵנוּ", "20 מִמֶּנּוּ"]
+morfologia = ["2 shama Vqp1cs", "3 dibah Ncfsc", "4 rav_a Aampa", "5 magor Ncmsa", "6 saviv Ncbsa", "7 nagad Vhv2mp", "8 nagad Vhi1cp sufixo", "9 kol Ncmsc", "10 enosh Ncmsc", "11 shalom Ncmsc sufixo", "12 shamar Vqrmpc", "13 tsela Ncmsc sufixo", "15 patah VPi3ms", "16 yakhol Vqh1cp", "18 laqach Vqh1cp", "19 neqamah Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jr 20.10"
+palavra = 11
+forma_he = "שְׁלוֹמִי"
+translit = "shelomi"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = ""
+glosa = "my peace"

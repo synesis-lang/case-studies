@@ -1,0 +1,49 @@
+# Recorte Js 10.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_10_21"
+versos = "Js 10.21"
+passage = "Jos 10:21"
+contexto = "Js 10.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 10.21"
+kjv = "And all the people returned to the camp to Joshua at Makkedah in peace: none moved his tongue against any of the children of Israel."
+he = "וַיָּשֻׁבוּ כָל־הָעָם אֶל־הַמַּחֲנֶה אֶל־יְהוֹשֻׁעַ מַקֵּדָה בְּשָׁלוֹם לֹא־חָרַץ לִבְנֵי יִשְׂרָאֵל לְאִישׁ אֶת־לְשֹׁנוֹ׃"
+translit = "vayashuvu khal haam el hamachaneh el yehoshua maqedah beshalom lo charats livne yisrael leish et leshono"
+contexto_referencia = "Js 10.18-24"
+contexto_kjv = "(18) And Joshua said, Roll great stones upon the mouth of the cave, and set men by it for to keep them: (19) And stay ye not, but pursue after your enemies, and smite the hindmost of them; suffer them not to enter into their cities: for the LORD your God hath delivered them into your hand. (20) And it came to pass, when Joshua and the children of Israel had made an end of slaying them with a very great slaughter, till they were consumed, that the rest which remained of them entered into fenced cities. (21) And all the people returned to the camp to Joshua at Makkedah in peace: none moved his tongue against any of the children of Israel. (22) Then said Joshua, Open the mouth of the cave, and bring out those five kings unto me out of the cave. (23) And they did so, and brought forth those five kings unto him out of the cave, the king of Jerusalem, the king of Hebron, the king of Jarmuth, the king of Lachish, and the king of Eglon. (24) And it came to pass, when they brought out those kings unto Joshua, that Joshua called for all the men of Israel, and said unto the captains of the men of war which went with him, Come near, put your feet upon the necks of these kings. And they came near, and put their feet upon the necks of them."
+
+[palavras]
+lista = [
+    "1 | vayashuvu | NÓ shuv | verbo | they returned | sujeito: am",
+    "2 | khal | NÓ kol | subst. | all",
+    "3 | haam | NÓ am | subst. | people",
+    "5 | hamachaneh | NÓ machaneh | subst. | camp",
+    "7 | yehoshua | NÓ yehoshua | subst. | Joshua",
+    "8 | maqedah | NÓ maqedah | subst. | Makkedah",
+    "9 | beshalom | NÓ shalom | subst. | peace",
+    "11 | charats | NÓ charats | verbo | he sharpened | objeto: lashon",
+    "12 | livne | NÓ ben_n | subst. | the people",
+    "13 | yisrael | NÓ yisrael | subst. | of Israel",
+    "14 | leish | NÓ ish | subst. | anyone",
+    "16 | leshono | NÓ lashon | subst. | tongue",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chevron", "eglon", "lakhish", "yarmut", "yerushalaim", "yhwh"]
+
+[analise]
+formas = ["1 וַיָּשֻׁבוּ", "2 כָל־", "3 הָעָם", "4 אֶל־", "5 הַמַּחֲנֶה", "6 אֶל־", "7 יְהוֹשֻׁעַ", "8 מַקֵּדָה", "9 בְּשָׁלוֹם", "10 לֹא־", "11 חָרַץ", "12 לִבְנֵי", "13 יִשְׂרָאֵל", "14 לְאִישׁ", "15 אֶת־", "16 לְשֹׁנוֹ"]
+morfologia = ["1 shuv Vqw3mp", "2 kol Ncmsc", "3 am Ncmsa", "5 machaneh Ncbsa", "7 yehoshua Np", "8 maqedah Np", "9 shalom Ncmsa", "11 charats Vqp3ms", "12 ben_n Ncmpc", "13 yisrael Np", "14 ish Ncmsa", "16 lashon Ncbsc sufixo"]
+
+[[ocorrencias]]
+verso = "Js 10.21"
+palavra = 9
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

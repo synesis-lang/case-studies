@@ -1,0 +1,22 @@
+SOURCE @gn_26_31
+END SOURCE
+
+ITEM @gn_26_31
+    verso: Gn 26.31
+    passage: Gen 26:31
+    palavra: 10
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Isaque e Abimeleque juram e se despedem
+    contexto: acordo; despedida
+    trecho_kjv: And they rose up betimes in the morning, and sware one to another: and Isaac sent them away, and they departed from him in peace.
+    trecho_he: וַיֵּלְכוּ מֵאִתּוֹ בְּשָׁלוֹם
+    evidencia: "beshalom" é a circunstância/modo do verbo "vayelkhu" (eles partiram em paz), não o contrário: shalom é o meio de halakh_v, e não halakh_v de shalom.
+    chain: shalom -> MEIO_DE -> halakh_v
+    estado: revised
+    revisao: Revisão automática: antes, halakh_v MEIO_DE shalom
+END ITEM

@@ -1,0 +1,54 @@
+# Recorte Ex 22.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_5"
+versos = "Ex 22.5"
+passage = "Exo 22:5"
+contexto = "Ex 22.2-8"
+verso_hebraico = "22.4"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.5"
+kjv = "If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution."
+he = "כִּי יַבְעֶר־אִישׁ שָׂדֶה אוֹ־כֶרֶם וְשִׁלַּח אֶת־בְּעִירוֹ וּבִעֵר בִּשְׂדֵה אַחֵר מֵיטַב שָׂדֵהוּ וּמֵיטַב כַּרְמוֹ יְשַׁלֵּם׃"
+translit = "ki yaver ish sadeh o kherem veshilach et beiro uvier bisdeh acher metav sadehu umetav karmo yeshalem"
+contexto_referencia = "Ex 22.2-8"
+contexto_kjv = "(2) If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. (3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft. (4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double. (5) If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution. (6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution. (7) If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double. (8) If the thief be not found, then the master of the house shall be brought unto the judges, to see whether he have put his hand unto his neighbour's goods."
+
+[palavras]
+lista = [
+    "2 | yaver | NÓ baar_v | verbo | he will cause to be grazed over | sujeito: sadeh, kerem",
+    "3 | ish | NÓ ish | subst. | anyone",
+    "4 | sadeh | NÓ sadeh | subst. | a field",
+    "6 | kherem | NÓ kerem | subst. | a vineyard",
+    "7 | veshilach | NÓ shalach | verbo | he will let go | sujeito: ish; objeto: beir",
+    "10 | beiro | NÓ beir | subst. | cattle",
+    "10 | beiro | pronome 'his' = ish",
+    "11 | uvier | NÓ baar_v | verbo | it will graze | sujeito: beir",
+    "12 | bisdeh | NÓ sadeh | subst. | field",
+    "13 | acher | NÓ acher | adj. | of another [person]",
+    "14 | metav | NÓ metav | subst. | the best",
+    "15 | sadehu | NÓ sadeh | subst. | his field",
+    "15 | sadehu | pronome 'his' = ish",
+    "16 | umetav | NÓ metav | subst. | the best",
+    "17 | karmo | NÓ kerem | subst. | his vineyard",
+    "17 | karmo | pronome 'his' = ish",
+    "18 | yeshalem | NÓ shalam | verbo | he will make compensation | sujeito: ish; objeto: metav",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 יַבְעֶר־", "3 אִישׁ", "4 שָׂדֶה", "5 אוֹ־", "6 כֶרֶם", "7 וְשִׁלַּח", "8 אֶת־", "10 בְּעִירוֹ", "11 וּבִעֵר", "12 בִּשְׂדֵה", "13 אַחֵר", "14 מֵיטַב", "15 שָׂדֵהוּ", "16 וּמֵיטַב", "17 כַּרְמוֹ", "18 יְשַׁלֵּם"]
+morfologia = ["2 baar_v Vhi3ms", "3 ish Ncmsa", "4 sadeh Ncmsa", "6 kerem Ncbsa", "7 shalach Vpp3ms", "10 beir Ncmsc sufixo", "11 baar_v Vpq3ms", "12 sadeh Ncmsc", "13 acher Aamsa", "14 metav Ncmsc", "15 sadeh Ncmsc sufixo", "16 metav Ncmsc", "17 kerem Ncbsc sufixo", "18 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.5"
+palavra = 18
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restitution"
+glosa = "he will make compensation"

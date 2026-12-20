@@ -1,0 +1,56 @@
+# Recorte 1Rs 15.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_15_3"
+versos = "1Rs 15.3"
+passage = "1Ki 15:3"
+contexto = "1Rs 14.31-15.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 15.3"
+kjv = "And he walked in all the sins of his father, which he had done before him: and his heart was not perfect with the LORD his God, as the heart of David his father."
+he = "וַיֵּלֶךְ בְּכָל־חַטֹּאות אָבִיו אֲשֶׁר־עָשָׂה לְפָנָיו וְלֹא־הָיָה לְבָבוֹ שָׁלֵם עִם־יְהוָה אֱלֹהָיו כִּלְבַב דָּוִד אָבִיו׃"
+translit = "vayelekh bekhal chatot aviv asher asah lefanayv velo hayah levavo shalem im YHWH elohayv kilvav david aviv"
+contexto_referencia = "1Rs 14.31-15.6"
+contexto_kjv = "(31) And Rehoboam slept with his fathers, and was buried with his fathers in the city of David. And his mother's name was Naamah an Ammonitess. And Abijam his son reigned in his stead. (1) Now in the eighteenth year of king Jeroboam the son of Nebat reigned Abijam over Judah. (2) Three years reigned he in Jerusalem. And his mother's name was Maachah, the daughter of Abishalom. (3) And he walked in all the sins of his father, which he had done before him: and his heart was not perfect with the LORD his God, as the heart of David his father. (4) Nevertheless for David's sake did the LORD his God give him a lamp in Jerusalem, to set up his son after him, and to establish Jerusalem: (5) Because David did that which was right in the eyes of the LORD, and turned not aside from any thing that he commanded him all the days of his life, save only in the matter of Uriah the Hittite. (6) And there was war between Rehoboam and Jeroboam all the days of his life."
+
+[palavras]
+lista = [
+    "1 | vayelekh | NÓ halakh_v | verbo | he walked | sujeito: aviyam",
+    "2 | bekhal | NÓ kol | subst. | all",
+    "3 | chatot | NÓ chatat | subst. | the sins",
+    "4 | aviv | NÓ av | subst. | his father",
+    "4 | aviv | pronome 'his' = aviyam",
+    "6 | asah | NÓ asah | verbo | he had done | sujeito: av; objeto: chatat",
+    "7 | lefanayv | NÓ paneh | subst. | ",
+    "7 | lefanayv | pronome 'him' = aviyam",
+    "9 | hayah | NÓ hayah | verbo | it was | sujeito: levav",
+    "10 | levavo | NÓ levav | subst. | heart",
+    "10 | levavo | pronome 'his' = aviyam",
+    "11 | shalem | NÓ shalem | adj. | complete",
+    "13 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "14 | elohayv | NÓ elohim | subst. | God",
+    "14 | elohayv | pronome 'his' = aviyam",
+    "15 | kilvav | NÓ levav | subst. | the heart",
+    "16 | david | NÓ david | subst. | of David",
+    "17 | aviv | NÓ av | subst. | ancestor",
+    "17 | aviv | pronome 'his' = aviyam",
+]
+referentes_fora_do_verso = ["aviyam"]
+nomes_no_contexto = ["avshalom", "maakhah", "naamah", "nevat", "rechavam", "uriyah", "yaravam", "yehudah", "yerushalaim"]
+
+[analise]
+formas = ["1 וַיֵּלֶךְ", "2 בְּכָל־", "3 חַטֹּאות", "4 אָבִיו", "5 אֲשֶׁר־", "6 עָשָׂה", "7 לְפָנָיו", "8 וְלֹא־", "9 הָיָה", "10 לְבָבוֹ", "11 שָׁלֵם", "12 עִם־", "13 יְהוָה", "14 אֱלֹהָיו", "15 כִּלְבַב", "16 דָּוִד", "17 אָבִיו"]
+morfologia = ["1 halakh_v Vqw3ms", "2 kol Ncmsc", "3 chatat Ncfpc", "4 av Ncmsc sufixo", "6 asah Vqp3ms", "7 paneh Ncbpc sufixo", "9 hayah Vqp3ms", "10 levav Ncmsc sufixo", "11 shalem Aamsa", "13 yhwh Np", "14 elohim Ncmpc sufixo", "15 levav Ncmsc", "16 david Np", "17 av Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 15.3"
+palavra = 11
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

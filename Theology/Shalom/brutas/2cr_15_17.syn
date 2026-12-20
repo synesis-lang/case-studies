@@ -1,0 +1,23 @@
+SOURCE @2cr_15_17
+END SOURCE
+
+ITEM @2cr_15_17
+    verso: 2Cr 15.17
+    palavra: 9
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O coração de Asa é descrito como completo todos os dias
+    trecho_kjv: the heart of Asa was perfect all his days
+    evidencia: [implícito] o coração (levav) de Asa (asa) é o sujeito da oração com hayah (verbo 'ser') + shalem (adjetivo 'completo'); shalem qualifica levav como o estado do coração de Asa ao longo de todos os seus dias (kol yamayv).
+    chain: shalem -> QUALIFICA -> levav
+    chain: shalem -> EXERCE -> asa
+    nota: O adjetivo shalem é usado predicativamente com o verbo hayah ('foi'), descrevendo o estado do coração de Asa.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְהַבָּמוֹת לֹא־סָרוּ מִיִּשְׂרָאֵל רַק לְבַב־אָסָא הָיָה שָׁלֵם כָּל־יָמָיו׃
+    passage: 2Ch 15:17
+    contexto: 2Cr 15.14-16.1
+    estado: proposed
+END ITEM

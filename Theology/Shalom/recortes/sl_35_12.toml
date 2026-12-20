@@ -1,0 +1,44 @@
+# Recorte Sl 35.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_35_12"
+versos = "Sl 35.12"
+passage = "Psa 35:12"
+contexto = "Sl 35.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 35.12"
+kjv = "They rewarded me evil for good to the spoiling of my soul."
+he = "יְשַׁלְּמוּנִי רָעָה תַּחַת טוֹבָה שְׁכוֹל לְנַפְשִׁי׃"
+translit = "yeshalemuni raah tachat tovah shekhol lenafshi"
+contexto_referencia = "Sl 35.9-15"
+contexto_kjv = "(9) And my soul shall be joyful in the LORD: it shall rejoice in his salvation. (10) All my bones shall say, LORD, who is like unto thee, which deliverest the poor from him that is too strong for him, yea, the poor and the needy from him that spoileth him? (11) False witnesses did rise up; they laid to my charge things that I knew not. (12) They rewarded me evil for good to the spoiling of my soul. (13) But as for me, when they were sick, my clothing was sackcloth: I humbled my soul with fasting; and my prayer returned into mine own bosom. (14) I behaved myself as though he had been my friend or brother: I bowed down heavily, as one that mourneth for his mother. (15) But in mine adversity they rejoiced, and gathered themselves together: yea, the abjects gathered themselves together against me, and I knew it not; they did tear me, and ceased not:"
+
+[palavras]
+lista = [
+    "1 | yeshalemuni | NÓ shalam | verbo | they | sujeito: ed_n; objeto: raah_n",
+    "1 | yeshalemuni | pronome 'repay me' = david",
+    "2 | raah | NÓ raah_n | subst. | harm",
+    "4 | tovah | NÓ tov_a | adj. | good",
+    "5 | shekhol | NÓ shekhol | subst. | bereavement",
+    "6 | lenafshi | NÓ nefesh | subst. | self",
+    "6 | lenafshi | pronome 'my' = david",
+]
+referentes_fora_do_verso = ["david", "ed_n"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 יְשַׁלְּמוּנִי", "2 רָעָה", "3 תַּחַת", "4 טוֹבָה", "5 שְׁכוֹל", "6 לְנַפְשִׁי"]
+morfologia = ["1 shalam Vpi3mp sufixo", "2 raah_n Ncfsa", "4 tov_a Aafsa", "5 shekhol Ncmsa", "6 nefesh Ncbsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 35.12"
+palavra = 1
+forma_he = "יְשַׁלְּמוּנִי"
+translit = "yeshalemuni"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3mp"
+termo_kjv = "rewarded"
+glosa = "they"

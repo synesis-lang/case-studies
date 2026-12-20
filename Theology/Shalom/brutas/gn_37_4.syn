@@ -1,0 +1,23 @@
+SOURCE @gn_37_4
+END SOURCE
+
+ITEM @gn_37_4
+    verso: Gn 37.4
+    palavra: 14
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: negada
+    alcance: aberto
+    situacao: irmãos não podem falar bem com José
+    trecho_kjv: they hated him, and could not speak peaceably unto him
+    evidencia: [implícito] ach (ach) é o sujeito do verbo yakhol (yakhlu, 'puderam') seguido de davar_v (dabro, 'falar') e da preposição le com shalom (leshalom); a negação velo ('não') impede o ato de falar shalom aos irmãos.
+    chain: ach -> EXERCE -> yakhol -> MEIO_DE -> davar_v -> DIRIGE_SE_A -> yosef
+    chain: davar_v -> MEIO_DE -> shalom
+    nota: A preposição le com shalom funciona como modo do falar: 'falar com bem-estar', traduzido 'speak peaceably'. O texto não restringe a área do bem-estar desejado.
+    forma_he: לְשָׁלֹם
+    translit: leshalom
+    trecho_he: וְלֹא יָכְלוּ דַּבְּרוֹ לְשָׁלֹם
+    passage: Gen 37:4
+    contexto: Gn 37.1-7
+    estado: proposed
+END ITEM

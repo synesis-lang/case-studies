@@ -1,0 +1,60 @@
+SOURCE @1cr_29_19
+END SOURCE
+
+ITEM @1cr_29_19
+    verso: 1Cr 29.19
+    palavra: 5
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: David pede a Deus um coração íntegro para Salomão
+    trecho_kjv: give unto Solomon my son a perfect heart
+    evidencia: [implícito] yhwh é o sujeito do verbo give (natan_v), que pede para Salomão (shelomoh) ter um coração (levav) completo (shalem); a oração é pedido dirigido a Deus.
+    chain: yhwh -> CONCEDE -> shalem
+    nota: O adjetivo shalem qualifica levav (coração), mas o texto não restringe a área da integridade.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלִשְׁלֹמֹה בְנִי תֵּן לֵבָב שָׁלֵם
+    passage: 1Ch 29:19
+    contexto: 1Cr 29.16-22
+    estado: proposed
+END ITEM
+
+ITEM @1cr_29_19
+    verso: 1Cr 29.19
+    palavra: 5
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: David pede a Deus um coração íntegro para Salomão
+    trecho_kjv: give unto Solomon my son a perfect heart
+    evidencia: shalem (adjetivo) qualifica levav (coração), descrevendo-o como completo ou íntegro.
+    chain: shalem -> QUALIFICA -> levav
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: לֵבָב שָׁלֵם
+    passage: 1Ch 29:19
+    contexto: 1Cr 29.16-22
+    estado: proposed
+END ITEM
+
+ITEM @1cr_29_19
+    verso: 1Cr 29.19
+    palavra: 5
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: desejada
+    alcance: aberto
+    situacao: David pede a Deus um coração íntegro para Salomão
+    trecho_kjv: give unto Solomon my son a perfect heart
+    evidencia: [implícito] shelomoh é o beneficiário do pedido: o coração (levav) com shalem deve ser dado a ele, como diz a preposição velishlomoh (l- + shelomoh).
+    chain: shalem -> DIRIGE_SE_A -> shelomoh
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וְלִשְׁלֹמֹה בְנִי תֵּן לֵבָב שָׁלֵם
+    passage: 1Ch 29:19
+    contexto: 1Cr 29.16-22
+    estado: proposed
+END ITEM

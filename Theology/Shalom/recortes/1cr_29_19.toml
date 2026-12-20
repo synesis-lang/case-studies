@@ -1,0 +1,55 @@
+# Recorte 1Cr 29.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_29_19"
+versos = "1Cr 29.19"
+passage = "1Ch 29:19"
+contexto = "1Cr 29.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 29.19"
+kjv = "And give unto Solomon my son a perfect heart, to keep thy commandments, thy testimonies, and thy statutes, and to do all these things, and to build the palace, for the which I have made provision."
+he = "וְלִשְׁלֹמֹה בְנִי תֵּן לֵבָב שָׁלֵם לִשְׁמוֹר מִצְוֺתֶיךָ עֵדְוֺתֶיךָ וְחֻקֶּיךָ וְלַעֲשׂוֹת הַכֹּל וְלִבְנוֹת הַבִּירָה אֲשֶׁר־הֲכִינוֹתִי׃"
+translit = "velishlomoh veni ten levav shalem lishmor mitsvotekha edvotekha vechuqekha velaasot hakol velivnot habirah asher hakhinoti"
+contexto_referencia = "1Cr 29.16-22"
+contexto_kjv = "(16) O LORD our God, all this store that we have prepared to build thee an house for thine holy name cometh of thine hand, and is all thine own. (17) I know also, my God, that thou triest the heart, and hast pleasure in uprightness. As for me, in the uprightness of mine heart I have willingly offered all these things: and now have I seen with joy thy people, which are present here, to offer willingly unto thee. (18) O LORD God of Abraham, Isaac, and of Israel, our fathers, keep this for ever in the imagination of the thoughts of the heart of thy people, and prepare their heart unto thee: (19) And give unto Solomon my son a perfect heart, to keep thy commandments, thy testimonies, and thy statutes, and to do all these things, and to build the palace, for the which I have made provision. (20) And David said to all the congregation, Now bless the LORD your God. And all the congregation blessed the LORD God of their fathers, and bowed down their heads, and worshipped the LORD, and the king. (21) And they sacrificed sacrifices unto the LORD, and offered burnt offerings unto the LORD, on the morrow after that day, even a thousand bullocks, a thousand rams, and a thousand lambs, with their drink offerings, and sacrifices in abundance for all Israel: (22) And did eat and drink before the LORD on that day with great gladness. And they made Solomon the son of David king the second time, and anointed him unto the LORD to be the chief governor, and Zadok to be priest."
+
+[palavras]
+lista = [
+    "1 | velishlomoh | NÓ shelomoh | subst. | Solomon",
+    "2 | veni | NÓ ben_n | subst. | son",
+    "2 | veni | pronome 'my' = david",
+    "3 | ten | NÓ natan_v | verbo | give | sujeito: yhwh; objeto: levav",
+    "4 | levav | NÓ levav | subst. | a heart",
+    "5 | shalem | NÓ shalem | adj. | complete",
+    "6 | lishmor | NÓ shamar | verbo | keep | sujeito: shelomoh; objeto: mitsvah, edut, choq",
+    "7 | mitsvotekha | NÓ mitsvah | subst. | commandments",
+    "7 | mitsvotekha | pronome 'your' = yhwh",
+    "8 | edvotekha | NÓ edut | subst. | testimonies",
+    "8 | edvotekha | pronome 'your' = yhwh",
+    "9 | vechuqekha | NÓ choq | subst. | decrees",
+    "9 | vechuqekha | pronome 'your' = yhwh",
+    "10 | velaasot | NÓ asah | verbo | do | sujeito: shelomoh; objeto: kol",
+    "11 | hakol | NÓ kol | subst. | everything",
+    "12 | velivnot | NÓ banah | verbo | build | sujeito: shelomoh; objeto: birah_n",
+    "13 | habirah | NÓ birah_n | subst. | temple",
+    "15 | hakhinoti | NÓ kun_v | verbo | I have prepared | sujeito: david",
+]
+referentes_fora_do_verso = ["david", "yhwh"]
+nomes_no_contexto = ["avraham", "tsadoq", "yisrael", "yitschaq"]
+
+[analise]
+formas = ["1 וְלִשְׁלֹמֹה", "2 בְנִי", "3 תֵּן", "4 לֵבָב", "5 שָׁלֵם", "6 לִשְׁמוֹר", "7 מִצְוֺתֶיךָ", "8 עֵדְוֺתֶיךָ", "9 וְחֻקֶּיךָ", "10 וְלַעֲשׂוֹת", "11 הַכֹּל", "12 וְלִבְנוֹת", "13 הַבִּירָה", "14 אֲשֶׁר־", "15 הֲכִינוֹתִי"]
+morfologia = ["1 shelomoh Np", "2 ben_n Ncmsc sufixo", "3 natan_v Vqv2ms", "4 levav Ncmsa", "5 shalem Aamsa", "6 shamar Vqc", "7 mitsvah Ncfpc sufixo", "8 edut Ncfpc sufixo", "9 choq Ncbpc sufixo", "10 asah Vqc", "11 kol Ncmsa", "12 banah Vqc", "13 birah_n Ncfsa", "15 kun_v Vhp1cs"]
+
+[[ocorrencias]]
+verso = "1Cr 29.19"
+palavra = 5
+forma_he = "שָׁלֵם"
+translit = "shalem"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aamsa"
+termo_kjv = "perfect"
+glosa = "complete"

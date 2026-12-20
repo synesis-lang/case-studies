@@ -1,0 +1,62 @@
+SOURCE @1sm_25_5
+END SOURCE
+
+ITEM @1sm_25_5
+    verso: 1Sm 25.5
+    passage: 1Sa 25:5
+    palavra: 16
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi manda dez moços cumprimentarem Nabal
+    contexto: saudacao
+    trecho_kjv: go to Nabal, and greet him in my name
+    trecho_he: דָּוִד [...] לְשָׁלוֹם
+    evidencia: o sujeito dos jovens (nearim) é quem deve cumprimentar Nabal (naval) com shalom (leshalom), preposição le- marca o alvo do saudação; a saudação é sem restrição de área.
+    chain: david -> DESEJA -> shalom
+    nota: A KJV traduz 'greet him' sem correspondente direto para leshalom; a preposição hebraica le- ('para welfare') não tem equivalente na KJV.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_5
+    verso: 1Sm 25.5
+    passage: 1Sa 25:5
+    palavra: 16
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi manda dez moços cumprimentarem Nabal
+    contexto: saudacao
+    trecho_kjv: go to Nabal, and greet him in my name
+    trecho_he: נָבָל וּשְׁאֶלְתֶּם־לוֹ בִשְׁמִי לְשָׁלוֹם
+    evidencia: o sujeito dos jovens (nearim) é quem deve cumprimentar Nabal (naval) com shalom (leshalom), preposição le- marca o alvo do saudação; a saudação é sem restrição de área.
+    chain: shalom -> DIRIGE_SE_A -> naval
+    nota: A KJV traduz 'greet him' sem correspondente direto para leshalom; a preposição hebraica le- ('para welfare') não tem equivalente na KJV.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_5
+    verso: 1Sm 25.5
+    passage: 1Sa 25:5
+    palavra: 16
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi manda dez moços cumprimentarem Nabal
+    contexto: saudacao
+    trecho_kjv: And David sent out ten young men, and David said unto the young men, Get you up to Carmel, and go to Nabal, and greet him in my name:
+    trecho_he: וּשְׁאֶלְתֶּם־לוֹ בִשְׁמִי לְשָׁלוֹם
+    evidencia: a preposição 'le-' liga 'shalom' ao verbo 'usheltem' (perguntar/saudar): a saudação se dá por/para a paz
+    chain: shalom -> MEIO_DE -> shaal
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

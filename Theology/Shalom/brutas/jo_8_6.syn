@@ -1,0 +1,22 @@
+SOURCE @jo_8_6
+END SOURCE
+
+ITEM @jo_8_6
+    verso: Jó 8.6
+    palavra: 9
+    lema: shalam
+    termo_kjv: prosperous
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Shaday restauraria a habitação da justiça de Ió
+    trecho_kjv: surely now he would awake for thee, and make the habitation of thy righteousness prosperous
+    evidencia: [implícito] he é o sujeito de veshilam, identificado como shaday pelo contexto; shadam (shaday) é o agente que faz a habitação (naveh) tornar a ser restaurada (veshilam). O objeto da restauração é a habitação (naveh), que está em relação construto com a justiça de Ió (tsedeq).
+    chain: shaday -> CONCEDE -> shalam -> INCIDE_SOBRE -> navah -> ASSOCIA_SE_A -> tsedeq
+    nota: A KJV traduz veshilam como 'make...prosperous', não como 'restaurar' ou 'completar'; o hebraico é hifil de shalam, indicando 'fará tornar a ser/restaurará'.
+    forma_he: וְשִׁלַּם
+    translit: veshilam
+    trecho_he: וְשִׁלַּם נְוַת צִדְקֶךָ
+    passage: Job 8:6
+    contexto: Jó 8.3-9
+    estado: proposed
+END ITEM

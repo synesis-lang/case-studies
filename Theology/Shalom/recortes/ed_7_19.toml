@@ -1,0 +1,47 @@
+# Recorte Ed 7.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ed_7_19"
+versos = "Ed 7.19"
+passage = "Ezr 7:19"
+contexto = "Ed 7.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ed 7.19"
+kjv = "The vessels also that are given thee for the service of the house of thy God, those deliver thou before the God of Jerusalem."
+he = "וּמָאנַיָּא דִּי־מִתְיַהֲבִין לָךְ לְפָלְחָן בֵּית אֱלָהָךְ הַשְׁלֵם קֳדָם אֱלָהּ יְרוּשְׁלֶם׃"
+translit = "umanaya di mityahavin lakh lefalchan bet elahakh hashlem qodam elah yerushlem"
+contexto_referencia = "Ed 7.16-22"
+contexto_kjv = "(16) And all the silver and gold that thou canst find in all the province of Babylon, with the freewill offering of the people, and of the priests, offering willingly for the house of their God which is in Jerusalem: (17) That thou mayest buy speedily with this money bullocks, rams, lambs, with their meat offerings and their drink offerings, and offer them upon the altar of the house of your God which is in Jerusalem. (18) And whatsoever shall seem good to thee, and to thy brethren, to do with the rest of the silver and the gold, that do after the will of your God. (19) The vessels also that are given thee for the service of the house of thy God, those deliver thou before the God of Jerusalem. (20) And whatsoever more shall be needful for the house of thy God, which thou shalt have occasion to bestow, bestow it out of the king's treasure house. (21) And I, even I Artaxerxes the king, do make a decree to all the treasurers which are beyond the river, that whatsoever Ezra the priest, the scribe of the law of the God of heaven, shall require of you, it be done speedily, (22) Unto an hundred talents of silver, and to an hundred measures of wheat, and to an hundred baths of wine, and to an hundred baths of oil, and salt without prescribing how much."
+
+[palavras]
+lista = [
+    "1 | umanaya | NÓ man | subst. | the",
+    "3 | mityahavin | NÓ yehav_v | verbo | [have been] given | sujeito: man; objeto: man",
+    "4 | lakh | pronome 'you' = ezra",
+    "5 | lefalchan | NÓ polchan | subst. | the worship",
+    "6 | bet | NÓ bayit_n | subst. | of the house",
+    "7 | elahakh | NÓ elah | subst. | of",
+    "7 | elahakh | pronome 'your God' = ezra",
+    "8 | hashlem | NÓ shelem_ar | verbo | make complete | sujeito: ezra; objeto: man",
+    "10 | elah | NÓ elah | subst. | the God",
+    "11 | yerushlem | NÓ yerushlem | subst. | of Jerusalem",
+]
+referentes_fora_do_verso = ["ezra"]
+nomes_no_contexto = ["artachshaste", "avar", "bavel_n", "nehar"]
+
+[analise]
+formas = ["1 וּמָאנַיָּא", "2 דִּי־", "3 מִתְיַהֲבִין", "4 לָךְ", "5 לְפָלְחָן", "6 בֵּית", "7 אֱלָהָךְ", "8 הַשְׁלֵם", "9 קֳדָם", "10 אֱלָהּ", "11 יְרוּשְׁלֶם"]
+morfologia = ["1 man Ncmpd", "3 yehav_v Vusmpa", "5 polchan Ncmsc", "6 bayit_n Ncmsc", "7 elah Ncmsc sufixo", "8 shelem_ar Vhv2ms", "10 elah Ncmsc", "11 yerushlem Np"]
+
+[[ocorrencias]]
+verso = "Ed 7.19"
+palavra = 8
+forma_he = "הַשְׁלֵם"
+translit = "hashlem"
+lema = "shelem_ar"
+strong = "H8000"
+morfologia = "Vhv2ms"
+termo_kjv = "deliver"
+glosa = "make complete"

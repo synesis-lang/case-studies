@@ -1,0 +1,63 @@
+SOURCE @2rs_9_19
+END SOURCE
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: mensageiro do rei pergunta se há paz
+    trecho_kjv: Thus saith the king, Is it peace?
+    evidencia: the king (melekh) é o sujeito de "thus saith" (amar), que proclama shalom (shalom) como pergunta; o mensageiro (rakhav) transmite a mensagem do rei.
+    chain: melekh -> ANUNCIA -> shalom
+    nota: A pergunta "Is it peace?" pressupõe que a resposta esperada é não; classificada como interrogada.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כֹּה־אָמַר הַמֶּלֶךְ שָׁלוֹם
+    passage: 2Ki 9:19
+    contexto: 2Rs 9.16-22
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: mensageiro do rei pergunta se há paz
+    trecho_kjv: Thus saith the king, Is it peace?
+    evidencia: [implícito] o mensageiro (rakhav) é quem transmite a pergunta do rei; ele dirige-se a yehu (Jehu) ao perguntar por shalom (shalom).
+    chain: rakhav -> DESEJA -> shalom
+    chain: rakhav -> DIRIGE_SE_A -> yehu
+    nota: A pergunta "Is it peace?" pressupõe que a resposta esperada é não; classificada como interrogada.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: כֹּה־אָמַר הַמֶּלֶךְ שָׁלוֹם
+    passage: 2Ki 9:19
+    contexto: 2Rs 9.16-22
+    estado: proposed
+END ITEM
+
+ITEM @2rs_9_19
+    verso: 2Rs 9.19
+    palavra: 16
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Jehu responde ao mensageiro rejeitando pergunta
+    trecho_kjv: What hast thou to do with peace?
+    evidencia: yehu (Jehu) é o sujeito do verbo "answered" (amar); a preposição le (l- + shalom) liga shalom (shalom) ao mensageiro (rakhav), a quem Jehu se dirige ao rejeitar a pergunta.
+    chain: yehu -> DIRIGE_SE_A -> rakhav
+    nota: A resposta de Jehu é retórica: "What hast thou to do with peace?" rejeita a pergunta do mensageiro.
+    forma_he: וּלְשָׁלוֹם
+    translit: ulshalom
+    trecho_he: מַה־לְּךָ וּלְשָׁלוֹם
+    passage: 2Ki 9:19
+    contexto: 2Rs 9.16-22
+    estado: proposed
+END ITEM

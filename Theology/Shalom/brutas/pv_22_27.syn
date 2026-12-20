@@ -1,0 +1,62 @@
+SOURCE @pv_22_27
+END SOURCE
+
+ITEM @pv_22_27
+    verso: Pv 22.27
+    palavra: 4
+    lema: shalam
+    termo_kjv: pay
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Interrogação sobre quem não tem nada para pagar
+    trecho_kjv: If thou hast nothing to pay, why should he take away thy bed from under thee?
+    evidencia: [implícito] he é o sujeito não nomeado do verbo yiqach (tomar), que toma mishkav (cama); a pergunta pressupõe que o credor tomaria a cama do devedor que não pode shalem (pagar).
+    chain: shalam -> IMPEDIDO_POR -> laqach
+    nota: O sujeito de yiqach não está nomeado no versículo; é o credor implícito da cena de dívida.
+    forma_he: לְשַׁלֵּם
+    translit: leshalem
+    trecho_he: אִם־אֵין־לְךָ לְשַׁלֵּם לָמָּה יִקַּח מִשְׁכָּבְךָ מִתַּחְתֶּיךָ׃
+    passage: Pro 22:27
+    contexto: Pv 22.24-23.1
+    estado: proposed
+END ITEM
+
+ITEM @pv_22_27
+    verso: Pv 22.27
+    palavra: 4
+    lema: shalam
+    termo_kjv: pay
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Interrogação sobre quem não tem nada para pagar
+    trecho_kjv: If thou hast nothing to pay, why should he take away thy bed from under thee?
+    evidencia: [implícito] he é o sujeito não nomeado do verbo yiqach (tomar), cujo objeto é mishkav (cama); a pergunta associa a impossibilidade de shalem (pagar) ao ato de tomar a cama.
+    chain: shalam -> ASSOCIA_SE_A -> laqach
+    nota: O sujeito de yiqach não está nomeado no versículo; é o credor implícito da cena de dívida.
+    forma_he: לְשַׁלֵּם
+    translit: leshalem
+    trecho_he: אִם־אֵין־לְךָ לְשַׁלֵּם לָמָּה יִקַּח מִשְׁכָּבְךָ מִתַּחְתֶּיךָ׃
+    passage: Pro 22:27
+    contexto: Pv 22.24-23.1
+    estado: proposed
+END ITEM
+
+ITEM @pv_22_27
+    verso: Pv 22.27
+    palavra: 4
+    lema: shalam
+    termo_kjv: pay
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Interrogação sobre quem não tem nada para pagar
+    trecho_kjv: If thou hast nothing to pay, why should he take away thy bed from under thee?
+    evidencia: [implícito] he é o sujeito não nomeado do verbo yiqach (tomar), que toma mishkav (cama) do devedor que não pode shalem (pagar); a pergunta pressupõe que o credor tomaria a cama do devedor insolvente.
+    chain: shalam -> IMPEDIDO_POR -> laqach
+    nota: O sujeito de yiqach não está nomeado no versículo; é o credor implícito da cena de dívida.
+    forma_he: לְשַׁלֵּם
+    translit: leshalem
+    trecho_he: אִם־אֵין־לְךָ לְשַׁלֵּם לָמָּה יִקַּח מִשְׁכָּבְךָ מִתַּחְתֶּיךָ׃
+    passage: Pro 22:27
+    contexto: Pv 22.24-23.1
+    estado: proposed
+END ITEM

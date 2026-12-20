@@ -1,0 +1,62 @@
+SOURCE @dt_29_19
+END SOURCE
+
+ITEM @dt_29_19
+    verso: Dt 29.19
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem fala consigo mesmo ao ouvir a maldição
+    trecho_kjv: saying, I shall have peace
+    evidencia: [implícito] o sujeito da fala é o que bless himself (barakh) no coração; saying (amar) introduz a fala dele, e shalom é o que ele afirma para si mesmo como resultado da teimosia do coração.
+    chain: ish -> ANUNCIA -> shalom
+    nota: A fala é interna (bilvavo), não pronunciada em voz alta; shalom é o que o homem afirma para si, sem restrição de área.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְהִתְבָּרֵךְ בִּלְבָבוֹ לֵאמֹר שָׁלוֹם יִהְיֶה־לִּי
+    passage: Deu 29:19
+    contexto: Dt 29.16-22
+    estado: proposed
+END ITEM
+
+ITEM @dt_29_19
+    verso: Dt 29.19
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homel afirma ter bem-estar para si mesmo
+    trecho_kjv: I shall have peace
+    evidencia: yihyeh é o verbo que liga shalom ao sufixo pronominal li (para mim); [implícito] o beneficiário é o mesmo que bless himself (barakh) e que diz a frase.
+    chain: shalom -> DIRIGE_SE_A -> ish
+    nota: O sufixo li marca o beneficiário da afirmação; shalom é o que o homem deseja para si.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם יִהְיֶה־לִּי
+    passage: Deu 29:19
+    contexto: Dt 29.16-22
+    estado: proposed
+END ITEM
+
+ITEM @dt_29_19
+    verso: Dt 29.19
+    palavra: 10
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: homem atribui bem-estar à teimosia do coração
+    trecho_kjv: I shall have peace, though I walk in the imagination of mine heart
+    evidencia: ki introduz a justificativa da fala: bishrirut (teimosia) é a causa que o homem dá para shalom; [implícito] o sujeito da causa é o mesmo que fala.
+    chain: shalom -> PROCEDE_DE -> sherirut
+    nota: A conjunção ki marca a relação de causa declarada pelo próprio homem.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם יִהְיֶה־לִּי כִּי בִּשְׁרִרוּת לִבִּי אֵלֵךְ
+    passage: Deu 29:19
+    contexto: Dt 29.16-22
+    estado: proposed
+END ITEM

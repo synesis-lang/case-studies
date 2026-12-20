@@ -1,0 +1,53 @@
+# Recorte Os 14.2 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "os_14_2"
+versos = "Os 14.2"
+passage = "Hos 14:2"
+contexto = "Os 13.15-14.5"
+verso_hebraico = "14.3"
+observacao = ""
+
+[texto]
+referencia = "Os 14.2"
+kjv = "Take with you words, and turn to the LORD: say unto him, Take away all iniquity, and receive us graciously: so will we render the calves of our lips."
+he = "קְחוּ עִמָּכֶם דְּבָרִים וְשׁוּבוּ אֶל־יְהוָה אִמְרוּ אֵלָיו כָּל־תִּשָּׂא עָוֺן וְקַח־טוֹב וּנְשַׁלְּמָה פָרִים שְׂפָתֵינוּ׃"
+translit = "qechu imakhem devarim veshuvu el YHWH imru elayv kal tisa avon veqach tov unshalemah farim sefatenu"
+contexto_referencia = "Os 13.15-14.5"
+contexto_kjv = "(15) Though he be fruitful among his brethren, an east wind shall come, the wind of the LORD shall come up from the wilderness, and his spring shall become dry, and his fountain shall be dried up: he shall spoil the treasure of all pleasant vessels. (16) Samaria shall become desolate; for she hath rebelled against her God: they shall fall by the sword: their infants shall be dashed in pieces, and their women with child shall be ripped up. (1) O Israel, return unto the LORD thy God; for thou hast fallen by thine iniquity. (2) Take with you words, and turn to the LORD: say unto him, Take away all iniquity, and receive us graciously: so will we render the calves of our lips. (3) Asshur shall not save us; we will not ride upon horses: neither will we say any more to the work of our hands, Ye are our gods: for in thee the fatherless findeth mercy. (4) I will heal their backsliding, I will love them freely: for mine anger is turned away from him. (5) I will be as the dew unto Israel: he shall grow as the lily, and cast forth his roots as Lebanon."
+
+[palavras]
+lista = [
+    "1 | qechu | NÓ laqach | verbo | take | sujeito: yisrael; objeto: davar",
+    "2 | imakhem | pronome 'you' = yisrael",
+    "3 | devarim | NÓ davar | subst. | words",
+    "4 | veshuvu | NÓ shuv | verbo | return | sujeito: yisrael",
+    "6 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "7 | imru | NÓ amar | verbo | say | sujeito: yisrael",
+    "8 | elayv | pronome 'him' = yhwh",
+    "9 | kal | NÓ kol | subst. | every",
+    "10 | tisa | NÓ nasa_v | verbo | you will forgive | sujeito: yhwh; objeto: avon",
+    "11 | avon | NÓ avon | subst. | iniquity",
+    "12 | veqach | NÓ laqach | verbo | take | sujeito: yhwh; objeto: tov_a",
+    "13 | tov | NÓ tov_a | adj. | good thing[s]",
+    "14 | unshalemah | NÓ shalam | verbo | that we may pay | sujeito: yisrael; objeto: par",
+    "15 | farim | NÓ par | subst. | bulls",
+    "16 | sefatenu | NÓ safah | subst. | lips",
+    "16 | sefatenu | pronome 'our' = yisrael",
+]
+referentes_fora_do_verso = ["yisrael"]
+nomes_no_contexto = ["ashur", "levanon", "shomron"]
+
+[analise]
+formas = ["1 קְחוּ", "2 עִמָּכֶם", "3 דְּבָרִים", "4 וְשׁוּבוּ", "5 אֶל־", "6 יְהוָה", "7 אִמְרוּ", "8 אֵלָיו", "9 כָּל־", "10 תִּשָּׂא", "11 עָוֺן", "12 וְקַח־", "13 טוֹב", "14 וּנְשַׁלְּמָה", "15 פָרִים", "16 שְׂפָתֵינוּ"]
+morfologia = ["1 laqach Vqv2mp", "3 davar Ncmpa", "4 shuv Vqv2mp", "6 yhwh Np", "7 amar Vqv2mp", "9 kol Ncmsc", "10 nasa_v Vqi2ms", "11 avon Ncbsa", "12 laqach Vqv2ms", "13 tov_a Aamsa", "14 shalam Vph1cp", "15 par Ncmpa", "16 safah Ncfdc sufixo"]
+
+[[ocorrencias]]
+verso = "Os 14.2"
+palavra = 14
+forma_he = "וּנְשַׁלְּמָה"
+translit = "unshalemah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vph1cp"
+termo_kjv = "render"
+glosa = "that we may pay"

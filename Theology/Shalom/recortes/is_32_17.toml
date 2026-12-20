@@ -1,0 +1,46 @@
+# Recorte Is 32.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_32_17"
+versos = "Is 32.17"
+passage = "Isa 32:17"
+contexto = "Is 32.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 32.17"
+kjv = "And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever."
+he = "וְהָיָה מַעֲשֵׂה הַצְּדָקָה שָׁלוֹם וַעֲבֹדַת הַצְּדָקָה הַשְׁקֵט וָבֶטַח עַד־עוֹלָם׃"
+translit = "vehayah maaseh hatsedaqah shalom vaavodat hatsedaqah hashqet vavetach ad olam"
+contexto_referencia = "Is 32.14-20"
+contexto_kjv = "(14) Because the palaces shall be forsaken; the multitude of the city shall be left; the forts and towers shall be for dens for ever, a joy of wild asses, a pasture of flocks; (15) Until the spirit be poured upon us from on high, and the wilderness be a fruitful field, and the fruitful field be counted for a forest. (16) Then judgment shall dwell in the wilderness, and righteousness remain in the fruitful field. (17) And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever. (18) And my people shall dwell in a peaceable habitation, and in sure dwellings, and in quiet resting places; (19) When it shall hail, coming down on the forest; and the city shall be low in a low place. (20) Blessed are ye that sow beside all waters, that send forth thither the feet of the ox and the ass."
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | it will be | sujeito: maaseh",
+    "2 | maaseh | NÓ maaseh | subst. | the work",
+    "3 | hatsedaqah | NÓ tsedaqah | subst. | righteousness",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "5 | vaavodat | NÓ avodah | subst. | the labor",
+    "6 | hatsedaqah | NÓ tsedaqah | subst. | righteousness",
+    "7 | hashqet | NÓ shaqat | verbo | [will be] quietness",
+    "8 | vavetach | NÓ betach | subst. | security",
+    "10 | olam | NÓ olam | subst. | perpetuity",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְהָיָה", "2 מַעֲשֵׂה", "3 הַצְּדָקָה", "4 שָׁלוֹם", "5 וַעֲבֹדַת", "6 הַצְּדָקָה", "7 הַשְׁקֵט", "8 וָבֶטַח", "9 עַד־", "10 עוֹלָם"]
+morfologia = ["1 hayah Vqq3ms", "2 maaseh Ncmsc", "3 tsedaqah Ncfsa", "4 shalom Ncmsa", "5 avodah Ncfsc", "6 tsedaqah Ncfsa", "7 shaqat Vha", "8 betach Ncmsa", "10 olam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Is 32.17"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

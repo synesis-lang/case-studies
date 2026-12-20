@@ -1,0 +1,42 @@
+SOURCE @ob_1_7
+END SOURCE
+
+ITEM @ob_1_7
+    verso: Ob 1.7
+    passage: Oba 1:7
+    palavra: 11
+    forma_he: שְׁלֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: aliados enganam Edom e armam-lhe cilada
+    contexto: convivio; engano
+    trecho_kjv: the men that were at peace with thee have deceived thee
+    trecho_he: אַנְשֵׁי שְׁלֹמֶךָ
+    evidencia: anshe (ish) é o sujeito de shelomekha (shalom), o acordo que existia entre Edom (esav) e o alvo do versículo; a preposição 'with' liga os homens ao shalom que tinham.
+    chain: ish -> EXERCE -> shalom
+    nota: O hebraico diz literalmente 'os homens do shalom de ti' (anshe shelomekha); a KJV traduz 'the men that were at peace with thee'. O shalom designa a relação de aliança mantida entre Edom e o alvo.
+    estado: proposed
+END ITEM
+
+ITEM @ob_1_7
+    verso: Ob 1.7
+    passage: Oba 1:7
+    palavra: 11
+    forma_he: שְׁלֹמֶךָ
+    translit: shelomekha
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: aliados enganam Edom e armam-lhe cilada
+    contexto: convivio; engano
+    trecho_kjv: the men that were at peace with thee have deceived thee
+    trecho_he: שְׁלֹמֶךָ
+    evidencia: [implícito] thee' é o sufixo -kha em shelomekha (shalom), referindo-se a Edom (esav), aquele que mantinha o shalom com os aliados.
+    chain: shalom -> DIRIGE_SE_A -> esav
+    nota: O sufixo possessivo -kha em shelomekha marca Edom como o portador do shalom (acordo) mantido com os aliados.
+    estado: proposed
+END ITEM

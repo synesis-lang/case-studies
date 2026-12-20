@@ -1,0 +1,69 @@
+# Recorte Jr 8.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_8_11"
+versos = "Jr 8.11"
+passage = "Jer 8:11"
+contexto = "Jr 8.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 8.11"
+kjv = "For they have healed the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace."
+he = "וַיְרַפּוּ אֶת־שֶׁבֶר בַּת־עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם׃"
+translit = "vayrapu et shever bat ami al neqalah lemor shalom shalom veen shalom"
+contexto_referencia = "Jr 8.8-14"
+contexto_kjv = "(8) How do ye say, We are wise, and the law of the LORD is with us? Lo, certainly in vain made he it; the pen of the scribes is in vain. (9) The wise men are ashamed, they are dismayed and taken: lo, they have rejected the word of the LORD; and what wisdom is in them? (10) Therefore will I give their wives unto others, and their fields to them that shall inherit them: for every one from the least even unto the greatest is given to covetousness, from the prophet even unto the priest every one dealeth falsely. (11) For they have healed the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace. (12) Were they ashamed when they had committed abomination? nay, they were not at all ashamed, neither could they blush: therefore shall they fall among them that fall: in the time of their visitation they shall be cast down, saith the LORD. (13) I will surely consume them, saith the LORD: there shall be no grapes on the vine, nor figs on the fig tree, and the leaf shall fade; and the things that I have given them shall pass away from them. (14) Why do we sit still? assemble yourselves, and let us enter into the defenced cities, and let us be silent there: for the LORD our God hath put us to silence, and given us water of gall to drink, because we have sinned against the LORD."
+
+[palavras]
+lista = [
+    "1 | vayrapu | NÓ rafa | verbo | they have healed | sujeito: navi, kohen; objeto: shever",
+    "3 | shever | NÓ shever | subst. | the fracture",
+    "4 | bat | NÓ bat | subst. | of the daughter",
+    "5 | ami | NÓ am | subst. | my people",
+    "5 | ami | pronome 'my' = yhwh",
+    "7 | neqalah | NÓ qalal | verbo | a trifling [thing]",
+    "8 | lemor | NÓ amar | verbo | saying | sujeito: navi, kohen; objeto: shalom",
+    "9 | shalom | NÓ shalom | subst. | peace",
+    "10 | shalom | NÓ shalom | subst. | peace",
+    "12 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["kohen", "navi", "yhwh"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וַיְרַפּוּ", "2 אֶת־", "3 שֶׁבֶר", "4 בַּת־", "5 עַמִּי", "6 עַל־", "7 נְקַלָּה", "8 לֵאמֹר", "9 שָׁלוֹם", "10 שָׁלוֹם", "11 וְאֵין", "12 שָׁלוֹם"]
+morfologia = ["1 rafa Vpw3mp", "3 shever Ncmsc", "4 bat Ncfsc", "5 am Ncmsc sufixo", "7 qalal VNsfsa", "8 amar Vqc", "9 shalom Ncmsa", "10 shalom Ncmsa", "12 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jr 8.11"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Jr 8.11"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Jr 8.11"
+palavra = 12
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

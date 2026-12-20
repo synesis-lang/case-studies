@@ -1,4 +1,4 @@
-"""Gera web/index.html a partir dos dados dos quatro painéis. Nenhum número é digitado à mão.
+"""Gera web/index.html a partir dos dados dos cinco painéis. Nenhum número é digitado à mão.
 
     python build.py
 """
@@ -8,9 +8,9 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-NT, CT, NV, TK = (HERE.parent / d / "web" for d in ("Synesis", "Thompson_Chain_Reference", "Nave_Topical_Concordance", "TSK_Treasury"))
+NT, CT, NV, TK, SH = (HERE.parent / d / "web" for d in ("Synesis", "Thompson_Chain_Reference", "Nave_Topical_Concordance", "TSK_Treasury", "Shalom"))
 HOST = "https://synesis-{}.srv1940185.hstgr.cloud/"
-NT_URL, CT_URL, NV_URL, TK_URL = HOST.format("nt"), HOST.format("thompson"), HOST.format("nave"), HOST.format("tsk")
+NT_URL, CT_URL, NV_URL, TK_URL, SH_URL = (HOST.format(x) for x in ("nt", "thompson", "nave", "tsk", "shalom"))
 OFICIAL = "https://synesis-lang.org/landing/pt/"
 esc = html.escape
 
@@ -23,6 +23,7 @@ def num(n):
     return f"{n:,}".replace(",", ".")
 
 
+sh = read(SH / "dados.json")
 nt, ct, nv, tk = read(NT / "dados.json"), read(CT / "data" / "core.json"), read(NV / "data" / "core.json"), read(TK / "data" / "meta.json")
 LIVRO = {"Eph": "Efésios", "Jhn": "João", "Jas": "Tiago", "Col": "Colossenses"}
 
@@ -248,6 +249,7 @@ tk_ref, tk_v = tk["references"], tk["verses"]
 
 # ---------------------------------------------------------------- números e página
 versiculo = next(r["leitura"] for r in nt["recortes"] if r["id"] == "cl1_9")       # Almeida Original, como no painel
+sc = sh["contagens"]
 c, k, v = nt["contagens"], ct["counts"], nv["counts"]
 compara = read(NV / "data" / "compare.json")
 comum = round(100 * sum(x["both"] for x in compara) / sum(x["th"] for x in compara))
@@ -266,7 +268,7 @@ def leitura(id_, cor, titulo, texto, fig, code, url, rotulo):
         <div class="escrita"><h3>{titulo}</h3><p>{texto}</p><pre tabindex="0" aria-label="Anotação em Synesis"><code>{code}</code></pre><a class="link" href="{url}">{rotulo}{seta}</a></div></div>'''
 
 
-colecao_pt = (HERE / "colecao.html").read_text(encoding="utf-8")  # a mesma barra dos quatro painéis
+colecao_pt = (HERE / "colecao.html").read_text(encoding="utf-8")  # a mesma barra dos painéis
 page = f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -274,7 +276,7 @@ page = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Synesis para a pesquisa cristã</title>
-<meta name="description" content="Quatro projetos mostram como a linguagem Synesis estrutura textos: três obras clássicas de referência bíblica em nova forma e uma pesquisa nova a partir do grego.">
+<meta name="description" content="Cinco projetos mostram como a linguagem Synesis estrutura textos: três obras clássicas de referência bíblica em nova forma e duas pesquisas novas, a partir do grego e do hebraico.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo-wdth-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
@@ -289,7 +291,7 @@ page = f'''<!DOCTYPE html>
   <div class="tese">
     <h1>A igreja sempre criou ferramentas para ler melhor.</h1>
     <div><p>Colunas, tabelas, índices, cadeias: cada época deu uma forma nova ao texto. A Synesis continua essa história. É uma linguagem para estruturar textos, do grego do Novo Testamento à entrevista gravada ontem, com o caminho de volta à fonte sempre aberto.</p>
-      <a class="botao" href="#projetos">Ver os quatro projetos{seta}</a></div>
+      <a class="botao" href="#projetos">Ver os cinco projetos{seta}</a></div>
   </div>
   <ol class="linha">{linha}
     <li class="hoje" style="--i:{len(LINHA)}">{marca("#0b0b0b", "#f6f5f1")}<p class="ano">hoje</p><h2>Synesis</h2><p class="o">O projeto declara a forma que a sua pergunta pede.</p><p class="forma">A sua forma</p></li></ol>
@@ -311,7 +313,7 @@ page = f'''<!DOCTYPE html>
   </section>
 
   <section class="projetos" id="projetos">
-    <h2>Três clássicos em nova forma e uma pesquisa nova</h2>
+    <h2>Três clássicos em nova forma e duas pesquisas novas</h2>
     <div class="dupla">
       <article class="projeto nv"><a class="tela" href="{NV_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/n-entry.webp" width="1440" height="990" alt=""></a>
         <h3>Nave’s Outline</h3><p class="sub">A Bíblia Temática de Orville J. Nave, 1896</p>
@@ -333,6 +335,11 @@ page = f'''<!DOCTYPE html>
         <div><dt>A IA</dt><dd>Propôs as anotações sob as regras escritas no projeto. O que o texto deixa implícito vem marcado.</dd></div>
         <div><dt>O pesquisador</dt><dd>Definiu as regras e responde pela interpretação. São {c["revisoes"]} correções registradas, com o motivo de cada uma.</dd></div></dl>
       <p class="limite">A ferramenta confere se as regras foram cumpridas. Pela fidelidade da interpretação respondem pessoas.</p></div>
+    <article class="projeto grande sh">
+      <div><h3>Shalom</h3><p class="sub">A paz no Antigo Testamento, a partir do hebraico</p>
+        <p>Alguém se despede, um exército se rende, um boi perdido é pago, um pai pergunta pelo filho: em hebraico, tudo isso se diz com <span lang="he" dir="rtl" class="hebraico">שָׁלוֹם</span> e as palavras da mesma raiz. O projeto percorreu as {sc["ocorrencias"]} ocorrências e as reuniu em {len(sh["contextos"])} contextos, cada um com os seus versículos.</p>
+        <a class="botao" href="{SH_URL}">Abrir Shalom{seta}</a><p class="lingua">Em português, com a King James, o hebraico e a transliteração. Anotação feita com IA, ainda em revisão.</p>{synline("Shalom", "anotacoes", "shalom_at.synt", sc["itens"], "itens compilados")}</div>
+      <a class="tela" href="{SH_URL}" tabindex="-1" aria-hidden="true"><img loading="lazy" src="img/sh-contextos.webp" width="1440" height="990" alt=""></a></article>
     <article class="projeto grande tk">
       <div><h3>The Treasury of Scripture Knowledge</h3><p class="sub">A obra de Samuel Bagster (c. 1830), inteira, com as referências desenhadas sobre o cânon</p>
         <p>São {num(tk_v)} versículos da Bíblia King James e as {num(tk_ref)} referências que os compiladores de Bagster puseram ao lado deles. Cada referência é uma linha. No gráfico do cânon veem-se os feixes que ligam os livros; em cada versículo, uma rosa-dos-ventos traça uma linha até cada lugar a que a sua entrada remete, com o texto desse lugar ao lado.</p>

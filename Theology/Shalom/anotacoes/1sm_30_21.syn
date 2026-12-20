@@ -1,0 +1,22 @@
+SOURCE @1sm_30_21
+END SOURCE
+
+ITEM @1sm_30_21
+    verso: 1Sm 30.21
+    passage: 1Sa 30:21
+    palavra: 27
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi cumprimenta os homens cansados que ficaram para trás
+    contexto: saudacao
+    trecho_kjv: he saluted them
+    trecho_he: דָּוִד אֶת־הָעָם וַיִּשְׁאַל לָהֶם לְשָׁלוֹם
+    evidencia: david é o sujeito do verbo shaal (vayishal, 'he asked') e o objeto direto é o pronome lahem ('them' = am); leshalom é o complemento do que se pergunta, sem verbo da raiz no versículo.
+    chain: david -> DESEJA -> shalom
+    nota: A KJV traduz 'saluted' sem correspondente direto com shalom; o hebraico usa o verbo shaal com o complemento leshalom.
+    estado: proposed
+END ITEM

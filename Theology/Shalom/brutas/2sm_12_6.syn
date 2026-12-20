@@ -1,0 +1,62 @@
+SOURCE @2sm_12_6
+END SOURCE
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    palavra: 3
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Nathan sentencia: o homem pagará quatro ovelhas
+    trecho_kjv: he shall restore the lamb fourfold
+    evidencia: [implícito] he é o sujeito do verbo restore (shalam), objeto kivsah (a ovelha); a frase declara que o homem pagará a ovelha quatro vezes.
+    chain: ish -> EXERCE -> shalam -> INCIDE_SOBRE -> kivsah
+    nota: O sujeito não está escrito no versículo; Nathan acaba de dizer "the man that hath done this thing shall surely die" (v.5), e o futuro hebraico retoma esse homem.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: וְאֶת־הַכִּבְשָׂה יְשַׁלֵּם
+    passage: 2Sa 12:6
+    contexto: 2Sm 12.3-9
+    estado: proposed
+END ITEM
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    palavra: 3
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Nathan sentencia: o homem pagará quatro ovelhas
+    trecho_kjv: he shall restore the lamb fourfold
+    evidencia: arbatayim (quatro vezes) é o acusativo de quantidade que qualifica o verbo restore (shalam), determinando a medida da restituição.
+    chain: shillum -> QUALIFICA -> arbatayim
+    nota: O texto não traz um substantivo shillum; arbatayim qualifica diretamente o verbo. O nó shillum é o substantivo da mesma raiz.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם אַרְבַּעְתָּיִם
+    passage: 2Sa 12:6
+    contexto: 2Sm 12.3-9
+    estado: proposed
+END ITEM
+
+ITEM @2sm_12_6
+    verso: 2Sm 12.6
+    palavra: 3
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Nathan sentencia: o homem pagará quatro ovelhas
+    trecho_kjv: he shall restore the lamb fourfold, because he did this thing
+    evidencia: eqev (por causa de) é a preposição que liga a restituição (shalam) ao ato praticado: asah (ele fez) o davar (a coisa).
+    chain: shalam -> PROCEDE_DE -> asah
+    nota: eqev não é marcado como NÓ na lista; a cadeia registra a relação entre shalam e asah.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם ... עֵקֶב אֲשֶׁר עָשָׂה
+    passage: 2Sa 12:6
+    contexto: 2Sm 12.3-9
+    estado: proposed
+END ITEM

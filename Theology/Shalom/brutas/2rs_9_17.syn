@@ -1,0 +1,22 @@
+SOURCE @2rs_9_17
+END SOURCE
+
+ITEM @2rs_9_17
+    verso: 2Rs 9.17
+    palavra: 22
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Joram ordena mensageiro perguntar a Jehu
+    trecho_kjv: and let him say, Is it peace?
+    evidencia: [implícito] o mensageiro enviado por Joram é o sujeito da pergunta "Is it peace?" (hashalom); a pergunta é interrogativa, sem resposta pressuposta, pois Joram não sabe se o grupo que se aproxima é hostil.
+    chain: yehoram -> DESEJA -> shalom
+    nota: A partícula interrogativa הֲ prefixada marca a pergunta; a forma é o substantivo shalom em estado absoluto.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: וְיֹאמַר הֲשָׁלוֹם
+    passage: 2Ki 9:17
+    contexto: 2Rs 9.14-20
+    estado: proposed
+END ITEM

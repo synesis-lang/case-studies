@@ -1,0 +1,42 @@
+SOURCE @jr_51_56
+END SOURCE
+
+ITEM @jr_51_56
+    verso: Jr 51.56
+    passage: Jer 51:56
+    palavra: 15
+    forma_he: שַׁלֵּם
+    translit: shalem
+    lema: shalam
+    termo_kjv: surely
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga por inteiro o que a Babilônia fez
+    contexto: retribuicao
+    trecho_kjv: the LORD God of recompences shall surely requite
+    trecho_he: יְהוָה שַׁלֵּם
+    evidencia: o infinitivo absoluto surely (shalam) repete e reforça o verbo finito que o segue; o sujeito é the LORD (yhwh)
+    chain: yhwh -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @jr_51_56
+    verso: Jr 51.56
+    passage: Jer 51:56
+    palavra: 16
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: requite
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus paga por inteiro o que a Babilônia fez
+    contexto: retribuicao
+    trecho_kjv: for the LORD God of recompences shall surely requite
+    trecho_he: יְהוָה שַׁלֵּם יְשַׁלֵּם
+    evidencia: yeshalem (יְשַׁלֵּם) é o verbo finito, 3ª pessoa singular; o sujeito é el (אֵל) identificado como YHWH (יהוה) na mesma frase; a preposição gemulot (גְּמֻלוֹת) descreve o que YHWH é — Deus de recompensas — e qualifica o sujeito.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O sujeito do verbo é el (אֵל), que é identificado como YHWH pelo appositor 'YHWH el gemulot'; gemulot (גְּמֻלוֹת) está em estado construto associado a el.
+    estado: proposed
+END ITEM

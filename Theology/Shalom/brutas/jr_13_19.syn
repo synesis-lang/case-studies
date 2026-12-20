@@ -1,0 +1,22 @@
+SOURCE @jr_13_19
+END SOURCE
+
+ITEM @jr_13_19
+    verso: Jr 13.19
+    palavra: 10
+    lema: shalom
+    termo_kjv: wholly
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Judá inteira será levada para o cativeiro
+    trecho_kjv: Judah shall be carried away captive all of it, it shall be wholly carried away captive.
+    evidencia: [implícito] Judah (yehudah) é o objeto de haglat (galah), que se repete com shelomim (shalom) como acusativo plural, qualificando a extensão do exílio; kulah (kol) já indica a totalidade.
+    chain: galah -> INCIDE_SOBRE -> shalom
+    nota: O plural hebraico shelomim funciona como acusativo de extensão ('plenitude'), traduzido pela KJV como 'wholly'.
+    forma_he: שְׁלוֹמִים
+    translit: shelomim
+    trecho_he: הָגְלָת שְׁלוֹמִים
+    passage: Jer 13:19
+    contexto: Jr 13.16-22
+    estado: proposed
+END ITEM

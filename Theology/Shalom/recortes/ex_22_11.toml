@@ -1,0 +1,51 @@
+# Recorte Ex 22.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_11"
+versos = "Ex 22.11"
+passage = "Exo 22:11"
+contexto = "Ex 22.8-14"
+verso_hebraico = "22.10"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.11"
+kjv = "Then shall an oath of the LORD be between them both, that he hath not put his hand unto his neighbour's goods; and the owner of it shall accept thereof, and he shall not make it good."
+he = "שְׁבֻעַת יְהוָה תִּהְיֶה בֵּין שְׁנֵיהֶם אִם־לֹא שָׁלַח יָדוֹ בִּמְלֶאכֶת רֵעֵהוּ וְלָקַח בְּעָלָיו וְלֹא יְשַׁלֵּם׃"
+translit = "shevuat YHWH tihyeh ben shenehem im lo shalach yado bimlekhet reehu velaqach bealayv velo yeshalem"
+contexto_referencia = "Ex 22.8-14"
+contexto_kjv = "(8) If the thief be not found, then the master of the house shall be brought unto the judges, to see whether he have put his hand unto his neighbour's goods. (9) For all manner of trespass, whether it be for ox, for ass, for sheep, for raiment, or for any manner of lost thing, which another challengeth to be his, the cause of both parties shall come before the judges; and whom the judges shall condemn, he shall pay double unto his neighbour. (10) If a man deliver unto his neighbour an ass, or an ox, or a sheep, or any beast, to keep; and it die, or be hurt, or driven away, no man seeing it: (11) Then shall an oath of the LORD be between them both, that he hath not put his hand unto his neighbour's goods; and the owner of it shall accept thereof, and he shall not make it good. (12) And if it be stolen from him, he shall make restitution unto the owner thereof. (13) If it be torn in pieces, then let him bring it for witness, and he shall not make good that which was torn. (14) And if a man borrow ought of his neighbour, and it be hurt, or die, the owner thereof being not with it, he shall surely make it good."
+
+[palavras]
+lista = [
+    "1 | shevuat | NÓ shevuah | subst. | the oath",
+    "2 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "3 | tihyeh | NÓ hayah | verbo | it will be | sujeito: shevuah",
+    "5 | shenehem | pronome 'of them' = ish, rea",
+    "8 | shalach | NÓ shalach | verbo | he had stretched out | sujeito: rea; objeto: yad",
+    "9 | yado | NÓ yad | subst. | hand",
+    "9 | yado | pronome 'his' = rea",
+    "10 | bimlekhet | NÓ melekhet | subst. | the property",
+    "11 | reehu | NÓ rea | subst. | his neighbor",
+    "11 | reehu | pronome 'his' = rea",
+    "12 | velaqach | NÓ laqach | verbo | he will accept [it] | sujeito: baal; objeto: shevuah",
+    "13 | bealayv | NÓ baal | subst. | owner(s)",
+    "13 | bealayv | pronome 'its' = melekhet",
+    "15 | yeshalem | NÓ shalam | verbo | he will make compensation | sujeito: rea",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 שְׁבֻעַת", "2 יְהוָה", "3 תִּהְיֶה", "4 בֵּין", "5 שְׁנֵיהֶם", "6 אִם־", "7 לֹא", "8 שָׁלַח", "9 יָדוֹ", "10 בִּמְלֶאכֶת", "11 רֵעֵהוּ", "12 וְלָקַח", "13 בְּעָלָיו", "14 וְלֹא", "15 יְשַׁלֵּם"]
+morfologia = ["1 shevuah Ncfsc", "2 yhwh Np", "3 hayah Vqi3fs", "8 shalach Vqp3ms", "9 yad Ncbsc sufixo", "10 melekhet Ncfsc", "11 rea Ncmsc sufixo", "12 laqach Vqq3ms", "13 baal Ncmpc sufixo", "15 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.11"
+palavra = 15
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "good"
+glosa = "he will make compensation"

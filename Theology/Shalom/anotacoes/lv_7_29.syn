@@ -1,0 +1,125 @@
+SOURCE @lv_7_29
+END SOURCE
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 9
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: He that offereth the sacrifice of his peace offerings unto the LORD
+    trecho_he: זֶבַח שְׁלָמָיו
+    evidencia: shelem (shelem) é o genitivo que especifica o tipo de zevach (zevach) que qarav (qarav) oferece; o sufixo 'his' refere-se a quem apresenta a oferta
+    chain: shelem -> QUALIFICA -> zevach
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a primeira, no genitivo 'sacrifice of his peace offerings'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 9
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: He that offereth the sacrifice of his peace offerings unto the LORD
+    trecho_he: שְׁלָמָיו לַיהוָה
+    evidencia: o sujeito de qarav (qarav) é o homem que oferece; shelem (shelem) é o objeto oferecido a yhwh (yhwh) como destinatário do sacrifício
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a primeira, no genitivo 'sacrifice of his peace offerings'.
+    estado: to_confirm
+    revisao: Revisão automática: a preposição 'layhvah' liga-se ao verbo 'hamaqriv'; só indiretamente a 'zevach shelamayv' é oferecida a yhwh
+END ITEM
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 9
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: He that offereth the sacrifice of his peace offerings unto the LORD
+    trecho_he: הַמַּקְרִיב אֶת־זֶבַח שְׁלָמָיו
+    evidencia: qarav (qarav) é o sujeito que oferece shelem (shelem) como objeto do verbo; o sufixo 'his' refere-se ao próprio oferente
+    chain: qarav -> EXERCE -> shelem
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a primeira, no genitivo 'sacrifice of his peace offerings'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: shall bring his oblation unto the LORD of the sacrifice of his peace offerings
+    trecho_he: מִזֶּבַח שְׁלָמָיו
+    evidencia: shelem (shelem) é o genitivo que especifica o tipo de zevach (zevach) do qual qorban (qorban) é trazido como oblação
+    chain: shelem -> QUALIFICA -> zevach
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a segunda, no genitivo 'sacrifice of his peace offerings' na segunda metade do versículo.
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: shall bring his oblation unto the LORD of the sacrifice of his peace offerings
+    trecho_he: לַיהוָה מִזֶּבַח שְׁלָמָיו
+    evidencia: o sujeito de bo (bo) é o mesmo oferente de qarav; shelem (shelem) é o sacrifício do qual qorban (qorban) é trazido a yhwh (yhwh) como oblação
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a segunda, no genitivo 'sacrifice of his peace offerings' na segunda metade do versículo.
+    estado: to_confirm
+    revisao: Revisão automática: 'layhvah' depende de 'yavi' (qorban); shelem aparece apenas como origem ('mizevach shelamayv')
+END ITEM
+
+ITEM @lv_7_29
+    verso: Lv 7.29
+    passage: Lev 7:29
+    palavra: 16
+    forma_he: שְׁלָמָיו
+    translit: shelamayv
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem oferece traz a sua parte a Deus com as próprias mãos
+    contexto: oferta
+    trecho_kjv: shall bring his oblation unto the LORD of the sacrifice of his peace offerings
+    trecho_he: קָרְבָּנוֹ לַיהוָה מִזֶּבַח שְׁלָמָיו
+    evidencia: o sujeito de bo (bo) é o mesmo oferente de qarav; shelem (shelem) é o sacrifício do qual qorban (qorban) é trazido como oblação ao Senhor
+    chain: qorban -> PROCEDE_DE -> shelem
+    nota: Duas ocorrências de shelem no mesmo versículo (palavras 9 e 16); esta é a segunda, no genitivo 'sacrifice of his peace offerings' na segunda metade do versículo.
+    estado: to_confirm
+    revisao: Revisão automática: 'mizevach' é a origem direta do qorban; shelem só qualifica zevach
+END ITEM

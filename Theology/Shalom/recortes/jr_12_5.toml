@@ -1,0 +1,50 @@
+# Recorte Jr 12.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_12_5"
+versos = "Jr 12.5"
+passage = "Jer 12:5"
+contexto = "Jr 12.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 12.5"
+kjv = "If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? and if in the land of peace, wherein thou trustedst, they wearied thee, then how wilt thou do in the swelling of Jordan?"
+he = "כִּי אֶת־רַגְלִים רַצְתָּה וַיַּלְאוּךָ וְאֵיךְ תְּתַחֲרֶה אֶת־הַסּוּסִים וּבְאֶרֶץ שָׁלוֹם אַתָּה בוֹטֵחַ וְאֵיךְ תַּעֲשֶׂה בִּגְאוֹן הַיַּרְדֵּן׃"
+translit = "ki et raglim ratstah vayalukha veekh tetachareh et hasusim uverets shalom atah voteach veekh taaseh bigon hayarden"
+contexto_referencia = "Jr 12.2-8"
+contexto_kjv = "(2) Thou hast planted them, yea, they have taken root: they grow, yea, they bring forth fruit: thou art near in their mouth, and far from their reins. (3) But thou, O LORD, knowest me: thou hast seen me, and tried mine heart toward thee: pull them out like sheep for the slaughter, and prepare them for the day of slaughter. (4) How long shall the land mourn, and the herbs of every field wither, for the wickedness of them that dwell therein? the beasts are consumed, and the birds; because they said, He shall not see our last end. (5) If thou hast run with the footmen, and they have wearied thee, then how canst thou contend with horses? and if in the land of peace, wherein thou trustedst, they wearied thee, then how wilt thou do in the swelling of Jordan? (6) For even thy brethren, and the house of thy father, even they have dealt treacherously with thee; yea, they have called a multitude after thee: believe them not, though they speak fair words unto thee. (7) I have forsaken mine house, I have left mine heritage; I have given the dearly beloved of my soul into the hand of her enemies. (8) Mine heritage is unto me as a lion in the forest; it crieth out against me: therefore have I hated it."
+
+[palavras]
+lista = [
+    "3 | raglim | NÓ ragli | adj. | foot soldiers",
+    "4 | ratstah | NÓ ruts | verbo | you have run | sujeito: yirmeyahu",
+    "5 | vayalukha | NÓ laah | verbo | they | sujeito: ragli",
+    "5 | vayalukha | pronome 'have made you weary' = yirmeyahu",
+    "7 | tetachareh | NÓ charah | verbo | will you compete | sujeito: yirmeyahu",
+    "9 | hasusim | NÓ sus | subst. | horses",
+    "10 | uverets | NÓ erets | subst. | a land",
+    "11 | shalom | NÓ shalom | subst. | of safety",
+    "12 | atah | pronome 'you' = yirmeyahu",
+    "13 | voteach | NÓ batach | verbo | [are] falling to the ground",
+    "15 | taaseh | NÓ asah | verbo | will you do | sujeito: yirmeyahu",
+    "16 | bigon | NÓ gaon | subst. | the thicket",
+    "17 | hayarden | NÓ yarden | subst. | the Jordan",
+]
+referentes_fora_do_verso = ["yirmeyahu"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 כִּי", "2 אֶת־", "3 רַגְלִים", "4 רַצְתָּה", "5 וַיַּלְאוּךָ", "6 וְאֵיךְ", "7 תְּתַחֲרֶה", "8 אֶת־", "9 הַסּוּסִים", "10 וּבְאֶרֶץ", "11 שָׁלוֹם", "12 אַתָּה", "13 בוֹטֵחַ", "14 וְאֵיךְ", "15 תַּעֲשֶׂה", "16 בִּגְאוֹן", "17 הַיַּרְדֵּן"]
+morfologia = ["3 ragli Aampa", "4 ruts Vqp2ms", "5 laah Vhw3mp sufixo", "7 charah Vci2ms", "9 sus Ncmpa", "10 erets Ncbsc", "11 shalom Ncmsa", "13 batach Vqrmsa", "15 asah Vqi2ms", "16 gaon Ncmsc", "17 yarden Np"]
+
+[[ocorrencias]]
+verso = "Jr 12.5"
+palavra = 11
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of safety"

@@ -1,0 +1,47 @@
+# Recorte Ed 5.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ed_5_16"
+versos = "Ed 5.16"
+passage = "Ezr 5:16"
+contexto = "Ed 5.13-6.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ed 5.16"
+kjv = "Then came the same Sheshbazzar, and laid the foundation of the house of God which is in Jerusalem: and since that time even until now hath it been in building, and yet it is not finished."
+he = "אֱדַיִן שֵׁשְׁבַּצַּר דֵּךְ אֲתָא יְהַב אֻשַּׁיָּא דִּי־בֵית אֱלָהָא דִּי בִירוּשְׁלֶם וּמִן־אֱדַיִן וְעַד־כְּעַן מִתְבְּנֵא וְלָא שְׁלִם׃"
+translit = "edayin sheshbatsar dekh ata yehav ushaya di vet elaha di virushlem umin edayin vead kean mitbene vela shelim"
+contexto_referencia = "Ed 5.13-6.2"
+contexto_kjv = "(13) But in the first year of Cyrus the king of Babylon the same king Cyrus made a decree to build this house of God. (14) And the vessels also of gold and silver of the house of God, which Nebuchadnezzar took out of the temple that was in Jerusalem, and brought them into the temple of Babylon, those did Cyrus the king take out of the temple of Babylon, and they were delivered unto one, whose name was Sheshbazzar, whom he had made governor; (15) And said unto him, Take these vessels, go, carry them into the temple that is in Jerusalem, and let the house of God be builded in his place. (16) Then came the same Sheshbazzar, and laid the foundation of the house of God which is in Jerusalem: and since that time even until now hath it been in building, and yet it is not finished. (17) Now therefore, if it seem good to the king, let there be search made in the king's treasure house, which is there at Babylon, whether it be so, that a decree was made of Cyrus the king to build this house of God at Jerusalem, and let the king send his pleasure to us concerning this matter. (1) Then Darius the king made a decree, and search was made in the house of the rolls, where the treasures were laid up in Babylon. (2) And there was found at Achmetha, in the palace that is in the province of the Medes, a roll, and therein was a record thus written:"
+
+[palavras]
+lista = [
+    "2 | sheshbatsar | NÓ sheshbatsar | subst. | Sheshbazzar",
+    "3 | dekh | pronome 'this' = sheshbatsar",
+    "4 | ata | NÓ atah_v | verbo | he came | sujeito: sheshbatsar",
+    "5 | yehav | NÓ yehav_v | verbo | he laid | sujeito: sheshbatsar; objeto: osh",
+    "6 | ushaya | NÓ osh | subst. | the",
+    "8 | vet | NÓ bayit_n | subst. | the house",
+    "9 | elaha | NÓ elah | subst. | of (the)",
+    "11 | virushlem | NÓ yerushlem | subst. | Jerusalem",
+    "16 | mitbene | NÓ benah | verbo | [it is] being built | sujeito: bayit_n; objeto: bayit_n",
+    "18 | shelim | NÓ shelem_ar | verbo | [it is] finished | sujeito: bayit_n; objeto: bayit_n",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["achmeta", "bavel_n", "daryavesh_n", "koresh_n", "maday_n", "nevukhadnetsar_n"]
+
+[analise]
+formas = ["1 אֱדַיִן", "2 שֵׁשְׁבַּצַּר", "3 דֵּךְ", "4 אֲתָא", "5 יְהַב", "6 אֻשַּׁיָּא", "7 דִּי־", "8 בֵית", "9 אֱלָהָא", "10 דִּי", "11 בִירוּשְׁלֶם", "12 וּמִן־", "13 אֱדַיִן", "14 וְעַד־", "15 כְּעַן", "16 מִתְבְּנֵא", "17 וְלָא", "18 שְׁלִם"]
+morfologia = ["2 sheshbatsar Np", "4 atah_v Vqp3ms", "5 yehav_v Vqp3ms", "6 osh Ncmpd", "8 bayit_n Ncmsc", "9 elah Ncmsd", "11 yerushlem Np", "16 benah Vurmsa", "18 shelem_ar VQsmsa"]
+
+[[ocorrencias]]
+verso = "Ed 5.16"
+palavra = 18
+forma_he = "שְׁלִם"
+translit = "shelim"
+lema = "shelem_ar"
+strong = "H8000"
+morfologia = "VQsmsa"
+termo_kjv = "finished"
+glosa = "[it is] finished"

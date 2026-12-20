@@ -1,0 +1,23 @@
+SOURCE @sl_116_14
+END SOURCE
+
+ITEM @sl_116_14
+    verso: Sl 116.14
+    palavra: 3
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: salmista declara que pagará seus votos ao Senhor
+    trecho_kjv: I will pay my vows unto the LORD now in the presence of all his people.
+    evidencia: I (implícito, o salmista) é o sujeito do verbo ashalem (shalam) na primeira pessoa; o objeto direto é nedaray (neder), o que se paga; o destinatário é layhvah (yhwh), introduzido pela preposição lamed.
+    chain: neder -> INCIDE_SOBRE -> shalam
+    chain: yhwh -> DIRIGE_SE_A -> shalam
+    nota: O objeto direto (nedaray) aparece antes do verbo em hebraico; a preposição lamed marca yhwh como destinatário do pagamento.
+    forma_he: אֲשַׁלֵּם
+    translit: ashalem
+    trecho_he: נְדָרַי לַיהוָה אֲשַׁלֵּם
+    passage: Psa 116:14
+    contexto: Sl 116.11-17
+    estado: proposed
+END ITEM

@@ -1,0 +1,27 @@
+SOURCE @nm_7_59
+END SOURCE
+
+ITEM @nm_7_59
+    verso: Nm 7.59
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Lista das ofertas do príncipe de Manassés
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Gamaliel the son of Pedahzur.
+    evidencia: O preposto a (le-) liga shelem (hashelamim) a zevach (ulzevach), indicando a categoria do sacrifício; os animais (baqar, ayil, atud, keves) são o conteúdo da oferta shelem; gamliel (gamliel) é o dono da oferta, ligado por zeh qarban (este foi a oferta de).
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    chain: gamliel -> EXERCE -> shelem
+    nota: A KJV traduz shelem apenas como 'offerings' dentro da expressão 'peace offerings'; o hebraico é הַשְּׁלָמִים (hashelamim), plural definido.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:59
+    contexto: Nm 7.56-62
+    estado: proposed
+END ITEM

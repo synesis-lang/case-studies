@@ -1,0 +1,43 @@
+# Recorte Sl 37.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_37_21"
+versos = "Sl 37.21"
+passage = "Psa 37:21"
+contexto = "Sl 37.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 37.21"
+kjv = "The wicked borroweth, and payeth not again: but the righteous sheweth mercy, and giveth."
+he = "לֹוֶה רָשָׁע וְלֹא יְשַׁלֵּם וְצַדִּיק חוֹנֵן וְנוֹתֵן׃"
+translit = "loveh rasha velo yeshalem vetsadiq chonen venoten"
+contexto_referencia = "Sl 37.18-24"
+contexto_kjv = "(18) The LORD knoweth the days of the upright: and their inheritance shall be for ever. (19) They shall not be ashamed in the evil time: and in the days of famine they shall be satisfied. (20) But the wicked shall perish, and the enemies of the LORD shall be as the fat of lambs: they shall consume; into smoke shall they consume away. (21) The wicked borroweth, and payeth not again: but the righteous sheweth mercy, and giveth. (22) For such as be blessed of him shall inherit the earth; and they that be cursed of him shall be cut off. (23) The steps of a good man are ordered by the LORD: and he delighteth in his way. (24) Though he fall, he shall not be utterly cast down: for the LORD upholdeth him with his hand."
+
+[palavras]
+lista = [
+    "1 | loveh | NÓ lavah | verbo | [is] borrowing | sujeito: rasha_a",
+    "2 | rasha | NÓ rasha_a | adj. | [the] wicked",
+    "4 | yeshalem | NÓ shalam | verbo | he repays | sujeito: rasha_a",
+    "5 | vetsadiq | NÓ tsadiq | adj. | righteous",
+    "6 | chonen | NÓ chanan | verbo | [is] showing favor | sujeito: tsadiq",
+    "7 | venoten | NÓ natan_v | verbo | [he is] giving | sujeito: tsadiq",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 לֹוֶה", "2 רָשָׁע", "3 וְלֹא", "4 יְשַׁלֵּם", "5 וְצַדִּיק", "6 חוֹנֵן", "7 וְנוֹתֵן"]
+morfologia = ["1 lavah Vqrmsa", "2 rasha_a Aamsa", "4 shalam Vpi3ms", "5 tsadiq Aamsa", "6 chanan Vqrmsa", "7 natan_v Vqrmsa"]
+
+[[ocorrencias]]
+verso = "Sl 37.21"
+palavra = 4
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "again"
+glosa = "he repays"

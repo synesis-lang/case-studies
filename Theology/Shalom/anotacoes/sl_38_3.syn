@@ -1,0 +1,42 @@
+SOURCE @sl_38_3
+END SOURCE
+
+ITEM @sl_38_3
+    verso: Sl 38.3
+    passage: Psa 38:3
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: rest
+    polaridade: negada
+    alcance: delimitado
+    situacao: doente não tem descanso nos ossos
+    contexto: saude; falta
+    trecho_kjv: neither is there any rest in my bones because of my sin
+    trecho_he: שָׁלוֹם בַּעֲצָמַי
+    evidencia: A oração nega a existência de shalom (rest) com a partícula en (אֵין) 'não há'; baatsamay (bones, ossos) é o lugar onde shalom deveria estar, ligado pela preposição be- (em); chatati (my sin) é a causa indicada por mipne (because of).
+    chain: shalom -> RESIDE_EM -> etsem
+    nota: O paralelismo com metom (soundness) na primeira metade do verso é estrutural, mas metom pertence a outra raiz; a segunda metade (shalom) é a ocorrência deste estudo.
+    estado: proposed
+END ITEM
+
+ITEM @sl_38_3
+    verso: Sl 38.3
+    passage: Psa 38:3
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: rest
+    polaridade: negada
+    alcance: delimitado
+    situacao: doente não tem descanso nos ossos
+    contexto: saude; falta
+    trecho_kjv: neither is there any rest in my bones because of my sin
+    trecho_he: שָׁלוֹם בַּעֲצָמַי מִפְּנֵי חַטָּאתִי
+    evidencia: A oração nega a existência de shalom (rest) com a partícula en (אֵין) 'não há'; baatsamay (bones, ossos) é o lugar onde shalom deveria estar, ligado pela preposição be- (em); chatati (my sin) é a causa indicada por mipne (because of).
+    chain: shalom -> IMPEDIDO_POR -> chatat
+    nota: O paralelismo com metom (soundness) na primeira metade do verso é estrutural, mas metom pertence a outra raiz; a segunda metade (shalom) é a ocorrência deste estudo.
+    estado: proposed
+END ITEM

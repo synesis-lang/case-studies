@@ -1,0 +1,23 @@
+SOURCE @lv_3_9
+END SOURCE
+
+ITEM @lv_3_9
+    verso: Lv 3.9
+    palavra: 3
+    lema: shelem
+    termo_kjv: offering
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferenda apresenta a gordura do sacrifício como oferta a fogo
+    trecho_kjv: And he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD
+    evidencia: [implícito] he é o sujeito oculto do verbo he shall offer (qarav), que se refere a nefesh do contexto; a oferta a fogo (isheh) é apresentada como porção do shelem (sacrifício da oferta pacífica), e a expressão an offering made by fire delimita a área do shelem neste versículo.
+    chain: nefesh -> EXERCE -> qarav -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> isheh
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem (הַשְּׁלָמִים) como 'peace offering' dentro da expressão 'the sacrifice of the peace offering'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְהִקְרִיב מִזֶּבַח הַשְּׁלָמִים אִשֶּׁה לַיהוָה
+    passage: Lev 3:9
+    contexto: Lv 3.6-12
+    estado: proposed
+END ITEM

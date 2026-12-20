@@ -1,0 +1,47 @@
+# Recorte Na 1.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "na_1_12"
+versos = "Na 1.12"
+passage = "Nam 1:12"
+contexto = "Na 1.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Na 1.12"
+kjv = "Thus saith the LORD; Though they be quiet, and likewise many, yet thus shall they be cut down, when he shall pass through. Though I have afflicted thee, I will afflict thee no more."
+he = "כֹּה אָמַר יְהוָה אִם־שְׁלֵמִים וְכֵן רַבִּים וְכֵן נָגֹזּוּ וְעָבָר וְעִנִּתִךְ לֹא אֲעַנֵּךְ עוֹד׃"
+translit = "koh amar YHWH im shelemim vekhen rabim vekhen nagozu veavar veinitikh lo aanekh od"
+contexto_referencia = "Na 1.9-15"
+contexto_kjv = "(9) What do ye imagine against the LORD? he will make an utter end: affliction shall not rise up the second time. (10) For while they be folden together as thorns, and while they are drunken as drunkards, they shall be devoured as stubble fully dry. (11) There is one come out of thee, that imagineth evil against the LORD, a wicked counsellor. (12) Thus saith the LORD; Though they be quiet, and likewise many, yet thus shall they be cut down, when he shall pass through. Though I have afflicted thee, I will afflict thee no more. (13) For now will I break his yoke from off thee, and will burst thy bonds in sunder. (14) And the LORD hath given a commandment concerning thee, that no more of thy name be sown: out of the house of thy gods will I cut off the graven image and the molten image: I will make thy grave; for thou art vile. (15) Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace! O Judah, keep thy solemn feasts, perform thy vows: for the wicked shall no more pass through thee; he is utterly cut off."
+
+[palavras]
+lista = [
+    "2 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "5 | shelemim | NÓ shalem | adj. | complete",
+    "7 | rabim | NÓ rav_a | adj. | numerous",
+    "9 | nagozu | NÓ gazaz | verbo | they will be cut off | sujeito: ninveh; objeto: ninveh",
+    "10 | veavar | NÓ avar_v | verbo | he will pass away | sujeito: ninveh",
+    "11 | veinitikh | NÓ anah_h6031 | verbo | I | sujeito: yhwh",
+    "11 | veinitikh | pronome 'have afflicted you' = yehudah",
+    "13 | aanekh | NÓ anah_h6031 | verbo | I | sujeito: yhwh",
+    "13 | aanekh | pronome 'will afflict you' = yehudah",
+]
+referentes_fora_do_verso = ["ninveh", "yehudah"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כֹּה", "2 אָמַר", "3 יְהוָה", "4 אִם־", "5 שְׁלֵמִים", "6 וְכֵן", "7 רַבִּים", "8 וְכֵן", "9 נָגֹזּוּ", "10 וְעָבָר", "11 וְעִנִּתִךְ", "12 לֹא", "13 אֲעַנֵּךְ", "14 עוֹד"]
+morfologia = ["2 amar Vqp3ms", "3 yhwh Np", "5 shalem Aampa", "7 rav_a Aampa", "9 gazaz VNp3cp", "10 avar_v Vqp3ms", "11 anah_h6031 Vpp1cs sufixo", "13 anah_h6031 Vpi1cs sufixo"]
+
+[[ocorrencias]]
+verso = "Na 1.12"
+palavra = 5
+forma_he = "שְׁלֵמִים"
+translit = "shelemim"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aampa"
+termo_kjv = "quiet"
+glosa = "complete"

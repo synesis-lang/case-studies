@@ -1,0 +1,42 @@
+# Recorte Sl 55.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_55_20"
+versos = "Sl 55.20"
+passage = "Psa 55:20"
+contexto = "Sl 55.17-23"
+verso_hebraico = "55.21"
+observacao = ""
+
+[texto]
+referencia = "Sl 55.20"
+kjv = "He hath put forth his hands against such as be at peace with him: he hath broken his covenant."
+he = "שָׁלַח יָדָיו בִּשְׁלֹמָיו חִלֵּל בְּרִיתוֹ׃"
+translit = "shalach yadayv bishlomayv chilel berito"
+contexto_referencia = "Sl 55.17-23"
+contexto_kjv = "(17) Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice. (18) He hath delivered my soul in peace from the battle that was against me: for there were many with me. (19) God shall hear, and afflict them, even he that abideth of old. Selah. Because they have no changes, therefore they fear not God. (20) He hath put forth his hands against such as be at peace with him: he hath broken his covenant. (21) The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords. (22) Cast thy burden upon the LORD, and he shall sustain thee: he shall never suffer the righteous to be moved. (23) But thou, O God, shalt bring them down into the pit of destruction: bloody and deceitful men shall not live out half their days; but I will trust in thee."
+
+[palavras]
+lista = [
+    "1 | shalach | NÓ shalach | verbo | he stretched out | objeto: yad",
+    "2 | yadayv | NÓ yad | subst. | hands",
+    "3 | bishlomayv | NÓ shalom | subst. | allies",
+    "4 | chilel | NÓ chalal | verbo | he violated | objeto: berit",
+    "5 | berito | NÓ berit | subst. | covenant",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 שָׁלַח", "2 יָדָיו", "3 בִּשְׁלֹמָיו", "4 חִלֵּל", "5 בְּרִיתוֹ"]
+morfologia = ["1 shalach Vqp3ms", "2 yad Ncbdc sufixo", "3 shalom Ncmpc sufixo", "4 chalal Vpp3ms", "5 berit Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 55.20"
+palavra = 3
+forma_he = "בִּשְׁלֹמָיו"
+translit = "bishlomayv"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmpc"
+termo_kjv = "peace"
+glosa = "allies"

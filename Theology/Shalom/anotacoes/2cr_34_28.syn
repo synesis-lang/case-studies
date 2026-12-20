@@ -1,0 +1,22 @@
+SOURCE @2cr_34_28
+END SOURCE
+
+ITEM @2cr_34_28
+    verso: 2Cr 34.28
+    passage: 2Ch 34:28
+    palavra: 8
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetisa anuncia que Josias morrerá antes do desastre
+    contexto: morte
+    trecho_kjv: thou shalt be gathered to thy grave in peace
+    trecho_he: וְנֶאֱסַפְתָּ אֶל־קִבְרֹתֶיךָ בְּשָׁלוֹם
+    evidencia: "veneesafta ... beshalom": o "shalom" é a circunstância do verbo "asaf", não o meio do verbo.
+    chain: shalom -> MEIO_DE -> asaf_v
+    estado: revised
+    revisao: Revisão automática: antes, asaf_v MEIO_DE shalom
+END ITEM

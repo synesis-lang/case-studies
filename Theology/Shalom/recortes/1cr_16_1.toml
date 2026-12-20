@@ -1,0 +1,52 @@
+# Recorte 1Cr 16.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1cr_16_1"
+versos = "1Cr 16.1"
+passage = "1Ch 16:1"
+contexto = "1Cr 15.27-16.4"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Cr 16.1"
+kjv = "So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God."
+he = "וַיָּבִיאוּ אֶת־אֲרוֹן הָאֱלֹהִים וַיַּצִּיגוּ אֹתוֹ בְּתוֹךְ הָאֹהֶל אֲשֶׁר נָטָה־לוֹ דָּוִיד וַיַּקְרִיבוּ עֹלוֹת וּשְׁלָמִים לִפְנֵי הָאֱלֹהִים׃"
+translit = "vayaviu et aron haelohim vayatsigu oto betokh haohel asher natah lo david vayaqrivu olot ushlamim lifne haelohim"
+contexto_referencia = "1Cr 15.27-16.4"
+contexto_kjv = "(27) And David was clothed with a robe of fine linen, and all the Levites that bare the ark, and the singers, and Chenaniah the master of the song with the singers: David also had upon him an ephod of linen. (28) Thus all Israel brought up the ark of the covenant of the LORD with shouting, and with sound of the cornet, and with trumpets, and with cymbals, making a noise with psalteries and harps. (29) And it came to pass, as the ark of the covenant of the LORD came to the city of David, that Michal the daughter of Saul looking out at a window saw king David dancing and playing: and she despised him in her heart. (1) So they brought the ark of God, and set it in the midst of the tent that David had pitched for it: and they offered burnt sacrifices and peace offerings before God. (2) And when David had made an end of offering the burnt offerings and the peace offerings, he blessed the people in the name of the LORD. (3) And he dealt to every one of Israel, both man and woman, to every one a loaf of bread, and a good piece of flesh, and a flagon of wine. (4) And he appointed certain of the Levites to minister before the ark of the LORD, and to record, and to thank and praise the LORD God of Israel:"
+
+[palavras]
+lista = [
+    "1 | vayaviu | NÓ bo | verbo | they brought | sujeito: levi_n, shir_v, kenanyah, yisrael",
+    "3 | aron | NÓ aron | subst. | the ark",
+    "4 | haelohim | NÓ elohim | subst. | God",
+    "5 | vayatsigu | NÓ yatsag | verbo | they set | sujeito: levi_n, shir_v, kenanyah, yisrael",
+    "6 | oto | pronome 'it' = aron",
+    "7 | betokh | NÓ tavekh | subst. | the midst",
+    "8 | haohel | NÓ ohel | subst. | the tent",
+    "10 | natah | NÓ natah | verbo | he had pitched | sujeito: david; objeto: ohel",
+    "11 | lo | pronome 'it' = aron",
+    "12 | david | NÓ david | subst. | David",
+    "13 | vayaqrivu | NÓ qarav | verbo | they brought near | sujeito: levi_n, shir_v, kenanyah, yisrael",
+    "14 | olot | NÓ olah | subst. | burnt offerings",
+    "15 | ushlamim | NÓ shelem | subst. | peace offerings",
+    "16 | lifne | NÓ paneh | subst. | presence",
+    "17 | haelohim | NÓ elohim | subst. | God",
+]
+referentes_fora_do_verso = ["kenanyah", "levi_n", "shir_v", "yisrael"]
+nomes_no_contexto = ["mikhal", "shaul", "yhwh"]
+
+[analise]
+formas = ["1 וַיָּבִיאוּ", "2 אֶת־", "3 אֲרוֹן", "4 הָאֱלֹהִים", "5 וַיַּצִּיגוּ", "6 אֹתוֹ", "7 בְּתוֹךְ", "8 הָאֹהֶל", "9 אֲשֶׁר", "10 נָטָה־", "11 לוֹ", "12 דָּוִיד", "13 וַיַּקְרִיבוּ", "14 עֹלוֹת", "15 וּשְׁלָמִים", "16 לִפְנֵי", "17 הָאֱלֹהִים"]
+morfologia = ["1 bo Vhw3mp", "3 aron Ncbsc", "4 elohim Ncmpa", "5 yatsag Vhw3mp", "7 tavekh Ncmsc", "8 ohel Ncmsa", "10 natah Vqp3ms", "12 david Np", "13 qarav Vhw3mp", "14 olah Ncfpa", "15 shelem Ncmpa", "16 paneh Ncbpc", "17 elohim Ncmpa"]
+
+[[ocorrencias]]
+verso = "1Cr 16.1"
+palavra = 15
+forma_he = "וּשְׁלָמִים"
+translit = "ushlamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

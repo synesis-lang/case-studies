@@ -1,0 +1,42 @@
+SOURCE @1rs_11_4
+END SOURCE
+
+ITEM @1rs_11_4
+    verso: 1Rs 11.4
+    passage: 1Ki 11:4
+    palavra: 15
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: aberto
+    situacao: coração de Salomão, velho, já não é todo de Deus
+    contexto: coracao
+    trecho_kjv: and his heart was not perfect with the LORD his God
+    trecho_he: לְבָבוֹ שָׁלֵם
+    evidencia: O adjetivo shalem (shalem) é predicativo do verbo hayah (hayah) negativo, com o coração (levav) como sujeito da frase; a preposição im qualifica a quem o coração se dirige.
+    chain: shalem -> QUALIFICA -> levav
+    nota: A negação (velo) torna a frase negativa: o coração de Salomão não era inteiro com o Senhor, ao contrário do coração de Davi.
+    estado: proposed
+END ITEM
+
+ITEM @1rs_11_4
+    verso: 1Rs 11.4
+    passage: 1Ki 11:4
+    palavra: 15
+    forma_he: שָׁלֵם
+    translit: shalem
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: negada
+    alcance: aberto
+    situacao: coração de Salomão, velho, já não é todo de Deus
+    contexto: coracao
+    trecho_kjv: his heart was not perfect with the LORD his God
+    trecho_he: שָׁלֵם עִם־יְהוָה
+    evidencia: A preposição im (im) liga o predicado shalem (shalem) ao destinatário yhwh (yhwh): o coração não era inteiro com o Senhor.
+    chain: shalem -> DIRIGE_SE_A -> yhwh
+    nota: A negação (velo) torna a frase negativa: o coração de Salomão não era inteiro com o Senhor, ao contrário do coração de Davi.
+    estado: proposed
+END ITEM

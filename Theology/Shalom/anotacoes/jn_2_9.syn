@@ -1,0 +1,62 @@
+SOURCE @jn_2_9
+END SOURCE
+
+ITEM @jn_2_9
+    verso: Jn 2.9
+    passage: Jon 2:9
+    palavra: 8
+    forma_he: אֲשַׁלֵּמָה
+    translit: ashalemah
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonas, no ventre do peixe, promete cumprir o voto
+    contexto: voto
+    trecho_kjv: I will pay that that I have vowed
+    trecho_he: אֲשַׁלֵּמָה
+    evidencia: [implícito] I (ashalemah, 1ª pessoa singular) é o sujeito do verbo shalam; o objeto direto é indicado pelo sufixo pronominal -h (ashalemah), que se refere ao voto (nadar) mencionado no segmento anterior "that that I have vowed" (nadarti). A área é delimitada pelo objeto: o cumprimento de um voto específico.
+    chain: yonah_n -> EXERCE -> shalam
+    nota: O sufixo -h em ashalemah funciona como objeto direto referindo-se ao voto (nadar), não como objeto recorrente de pessoa.
+    estado: proposed
+END ITEM
+
+ITEM @jn_2_9
+    verso: Jn 2.9
+    passage: Jon 2:9
+    palavra: 8
+    forma_he: אֲשַׁלֵּמָה
+    translit: ashalemah
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonas, no ventre do peixe, promete cumprir o voto
+    contexto: voto
+    trecho_kjv: I will pay that that I have vowed
+    trecho_he: נָדַרְתִּי אֲשַׁלֵּמָה
+    evidencia: I (ashalemah, 1ª pessoa singular) é o sujeito do verbo shalam; o objeto direto é indicado pelo sufixo pronominal -h (ashalemah), que se refere ao voto (nadar) mencionado no segmento anterior "that that I have vowed" (nadarti). A área é delimitada pelo objeto: o cumprimento de um voto específico.
+    chain: shalam -> INCIDE_SOBRE -> nadar
+    nota: O sufixo -h em ashalemah funciona como objeto direto referindo-se ao voto (nadar), não como objeto recorrente de pessoa.
+    estado: proposed
+END ITEM
+
+ITEM @jn_2_9
+    verso: Jn 2.9
+    passage: Jon 2:9
+    palavra: 8
+    forma_he: אֲשַׁלֵּמָה
+    translit: ashalemah
+    lema: shalam
+    termo_kjv: pay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Jonas, no ventre do peixe, promete cumprir o voto
+    contexto: voto
+    trecho_kjv: But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.
+    trecho_he: אֲשַׁלֵּמָה יְשׁוּעָתָה לַיהוָה
+    evidencia: «ezbechah lakh ... ashalemah» — o sacrifício e o cumprimento do voto são para «thee», Yahweh
+    chain: shalam -> DIRIGE_SE_A -> yhwh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

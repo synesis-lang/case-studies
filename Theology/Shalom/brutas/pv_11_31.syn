@@ -1,0 +1,82 @@
+SOURCE @pv_11_31
+END SOURCE
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    palavra: 4
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Afirmção de que o justo será recompensado na terra
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth
+    evidencia: [implícito] Behold introduz a afirmação; the righteous (tsadiq) é o sujeito do verbo passivo he is rewarded (yeshulam), que declara o que acontecerá ao justo.
+    chain: tsadiq -> EXERCE -> shalam
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    trecho_he: הֵן צַדִּיק בָּאָרֶץ יְשֻׁלָּם
+    passage: Pro 11:31
+    contexto: Pv 11.28-12.3
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    palavra: 4
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Afirmção de que o justo será recompensado na terra
+    trecho_kjv: the righteous shall be recompensed in the earth
+    evidencia: baarets (em erets) é a preposição de lugar que delimita onde o justo (tsadiq) é recompensado (yeshulam).
+    chain: shalam -> RESIDE_EM -> erets
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    trecho_he: צַדִּיק בָּאָרֶץ יְשֻׁלָּם
+    passage: Pro 11:31
+    contexto: Pv 11.28-12.3
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    palavra: 4
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Afirmção de que o justo será recompensado na terra
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner.
+    evidencia: [implícito] much more (af ki) é a partícula comparativa que estende a recompensa (yeshulam) do justo (tsadiq) ao ímpio (rasha_a) e ao pecador (vechote), que também serão recompensados.
+    chain: shalam -> DIRIGE_SE_A -> rasha_a
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    trecho_he: יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא
+    passage: Pro 11:31
+    contexto: Pv 11.28-12.3
+    estado: proposed
+END ITEM
+
+ITEM @pv_11_31
+    verso: Pv 11.31
+    palavra: 4
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Afirmção de que o justo será recompensado na terra
+    trecho_kjv: Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner.
+    evidencia: [implícito] much more (af ki) é a partícula comparativa que estende a recompensa (yeshulam) do justo (tsadiq) ao ímpio (rasha_a) e ao pecador (vechote), que também serão recompensados.
+    chain: shalam -> DIRIGE_SE_A -> chata
+    nota: O hebraico diz apenas que o justo é recompensado, sem especificar o que se recebe; a KJV acrescenta 'in the earth', traduzendo baarets (na terra), onde o justo é recompensado.
+    forma_he: יְשֻׁלָּם
+    translit: yeshulam
+    trecho_he: יְשֻׁלָּם אַף כִּי־רָשָׁע וְחוֹטֵא
+    passage: Pro 11:31
+    contexto: Pv 11.28-12.3
+    estado: proposed
+END ITEM

@@ -1,0 +1,61 @@
+# Recorte Ed 9.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ed_9_12"
+versos = "Ed 9.12"
+passage = "Ezr 9:12"
+contexto = "Ed 9.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ed 9.12"
+kjv = "Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever."
+he = "וְעַתָּה בְּנוֹתֵיכֶם אַל־תִּתְּנוּ לִבְנֵיהֶם וּבְנֹתֵיהֶם אַל־תִּשְׂאוּ לִבְנֵיכֶם וְלֹא־תִדְרְשׁוּ שְׁלֹמָם וְטוֹבָתָם עַד־עוֹלָם לְמַעַן תֶּחֶזְקוּ וַאֲכַלְתֶּם אֶת־טוּב הָאָרֶץ וְהוֹרַשְׁתֶּם לִבְנֵיכֶם עַד־עוֹלָם׃"
+translit = "veatah benotekhem al titnu livnehem uvnotehem al tisu livnekhem velo tidreshu shelomam vetovatam ad olam lemaan techezqu vaakhaltem et tuv haarets vehorashtem livnekhem ad olam"
+contexto_referencia = "Ed 9.9-15"
+contexto_kjv = "(9) For we were bondmen; yet our God hath not forsaken us in our bondage, but hath extended mercy unto us in the sight of the kings of Persia, to give us a reviving, to set up the house of our God, and to repair the desolations thereof, and to give us a wall in Judah and in Jerusalem. (10) And now, O our God, what shall we say after this? for we have forsaken thy commandments, (11) Which thou hast commanded by thy servants the prophets, saying, The land, unto which ye go to possess it, is an unclean land with the filthiness of the people of the lands, with their abominations, which have filled it from one end to another with their uncleanness. (12) Now therefore give not your daughters unto their sons, neither take their daughters unto your sons, nor seek their peace or their wealth for ever: that ye may be strong, and eat the good of the land, and leave it for an inheritance to your children for ever. (13) And after all that is come upon us for our evil deeds, and for our great trespass, seeing that thou our God hast punished us less than our iniquities deserve, and hast given us such deliverance as this; (14) Should we again break thy commandments, and join in affinity with the people of these abominations? wouldest not thou be angry with us till thou hadst consumed us, so that there should be no remnant nor escaping? (15) O LORD God of Israel, thou art righteous: for we remain yet escaped, as it is this day: behold, we are before thee in our trespasses: for we cannot stand before thee because of this."
+
+[palavras]
+lista = [
+    "2 | benotekhem | NÓ bat | subst. | daughters",
+    "2 | benotekhem | pronome 'your' = rosh, yachas, ezra, kohen, levi_n, melekh",
+    "4 | titnu | NÓ natan_v | verbo | give | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh; objeto: bat",
+    "5 | livnehem | NÓ ben_n | subst. | sons",
+    "5 | livnehem | pronome 'their' = am",
+    "6 | uvnotehem | NÓ bat | subst. | daughters",
+    "6 | uvnotehem | pronome 'their' = am",
+    "8 | tisu | NÓ nasa_v | verbo | take | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh; objeto: bat",
+    "9 | livnekhem | NÓ ben_n | subst. | sons",
+    "9 | livnekhem | pronome 'your' = rosh, yachas, ezra, kohen, levi_n, melekh",
+    "11 | tidreshu | NÓ darash | verbo | you must seek | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh; objeto: shalom, tov_a",
+    "12 | shelomam | NÓ shalom | subst. | peace",
+    "12 | shelomam | pronome 'their' = am",
+    "13 | vetovatam | NÓ tov_a | adj. | good",
+    "13 | vetovatam | pronome 'their' = am",
+    "15 | olam | NÓ olam | subst. | perpetuity",
+    "17 | techezqu | NÓ chazaq | verbo | you may be strong | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh",
+    "18 | vaakhaltem | NÓ akhal | verbo | you will eat | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh; objeto: tuv",
+    "20 | tuv | NÓ tuv | subst. | the good thing[s]",
+    "21 | haarets | NÓ erets | subst. | the land",
+    "22 | vehorashtem | NÓ yarash | verbo | you will cause to inherit [it] | sujeito: rosh, yachas, ezra, kohen, levi_n, melekh",
+    "23 | livnekhem | NÓ ben_n | subst. | sons",
+    "23 | livnekhem | pronome 'your' = rosh, yachas, ezra, kohen, levi_n, melekh",
+    "25 | olam | NÓ olam | subst. | perpetuity",
+]
+referentes_fora_do_verso = ["am", "ezra", "kohen", "levi_n", "melekh", "rosh", "yachas"]
+nomes_no_contexto = ["paras", "yehudah", "yerushalaim", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וְעַתָּה", "2 בְּנוֹתֵיכֶם", "3 אַל־", "4 תִּתְּנוּ", "5 לִבְנֵיהֶם", "6 וּבְנֹתֵיהֶם", "7 אַל־", "8 תִּשְׂאוּ", "9 לִבְנֵיכֶם", "10 וְלֹא־", "11 תִדְרְשׁוּ", "12 שְׁלֹמָם", "13 וְטוֹבָתָם", "14 עַד־", "15 עוֹלָם", "16 לְמַעַן", "17 תֶּחֶזְקוּ", "18 וַאֲכַלְתֶּם", "19 אֶת־", "20 טוּב", "21 הָאָרֶץ", "22 וְהוֹרַשְׁתֶּם", "23 לִבְנֵיכֶם", "24 עַד־", "25 עוֹלָם"]
+morfologia = ["2 bat Ncfpc sufixo", "4 natan_v Vqj2mp", "5 ben_n Ncmpc sufixo", "6 bat Ncfpc sufixo", "8 nasa_v Vqj2mp", "9 ben_n Ncmpc sufixo", "11 darash Vqi2mp", "12 shalom Ncmsc sufixo", "13 tov_a Aafsc sufixo", "15 olam Ncmsa", "17 chazaq Vqi2mp", "18 akhal Vqq2mp", "20 tuv Ncmsc", "21 erets Ncbsa", "22 yarash Vhq2mp", "23 ben_n Ncmpc sufixo", "25 olam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ed 9.12"
+palavra = 12
+forma_he = "שְׁלֹמָם"
+translit = "shelomam"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "peace"

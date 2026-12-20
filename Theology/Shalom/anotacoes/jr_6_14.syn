@@ -1,0 +1,122 @@
+SOURCE @jr_6_14
+END SOURCE
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: saying, Peace, peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] o sujeito de lemor (amar) são os profetas (navi) do v.13; shalom (palavra 8) é o objeto direto da declaração repetida.
+    chain: navi -> ANUNCIA -> shalom
+    nota: As palavras 8 e 9 formam a repetição hebraica 'shalom, shalom'; a primeira e a segunda recebem o mesmo tipo de relação.
+    estado: proposed
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: saying, Peace, peace; when there is no peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] o sujeito de saying (lemor) inclui os sacerdotes (kohen), que dizem Peace (shalom)
+    chain: kohen -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 8
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace; when there is no peace.
+    trecho_he: לֵאמֹר שָׁלוֹם
+    evidencia: 'lemor shalom shalom' — dizer tem shalom como objeto
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas e sacerdotes tratam de leve a ferida do povo
+    contexto: engano; saude
+    trecho_kjv: saying, Peace, peace
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] o sujeito de lemor (amar) são os profetas (navi) do v.13; shalom (palavra 9) é o objeto direto da declaração repetida.
+    chain: navi -> ANUNCIA -> shalom
+    nota: Segunda ocorrência da repetição 'shalom, shalom'; mesma relação da palavra 8.
+    estado: proposed
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: a ferida do povo continua sem cura
+    contexto: falta; engano
+    trecho_kjv: when there is no peace
+    trecho_he: שֶׁבֶר עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם
+    evidencia: there is no (en) peace (shalom) contrasta com a hurt (shever) dada por curada
+    chain: shalom -> OPOE_SE_A -> shever
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    passage: Jer 6:14
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: a ferida do povo continua sem cura
+    contexto: falta; engano
+    trecho_kjv: when there is no peace
+    trecho_he: עַמִּי עַל־נְקַלָּה לֵאמֹר שָׁלוֹם שָׁלוֹם וְאֵין שָׁלוֹם
+    evidencia: there is no (en) nega peace (shalom) ao povo (am) ferido
+    chain: am -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

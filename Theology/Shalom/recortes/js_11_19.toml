@@ -1,0 +1,48 @@
+# Recorte Js 11.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_11_19"
+versos = "Js 11.19"
+passage = "Jos 11:19"
+contexto = "Js 11.16-22"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 11.19"
+kjv = "There was not a city that made peace with the children of Israel, save the Hivites the inhabitants of Gibeon: all other they took in battle."
+he = "לֹא־הָיְתָה עִיר אֲשֶׁר הִשְׁלִימָה אֶל־בְּנֵי יִשְׂרָאֵל בִּלְתִּי הַחִוִּי יֹשְׁבֵי גִבְעוֹן אֶת־הַכֹּל לָקְחוּ בַמִּלְחָמָה׃"
+translit = "lo haytah ir asher hishlimah el bene yisrael bilti hachivi yoshve givon et hakol laqchu vamilchamah"
+contexto_referencia = "Js 11.16-22"
+contexto_kjv = "(16) So Joshua took all that land, the hills, and all the south country, and all the land of Goshen, and the valley, and the plain, and the mountain of Israel, and the valley of the same; (17) Even from the mount Halak, that goeth up to Seir, even unto Baal-gad in the valley of Lebanon under mount Hermon: and all their kings he took, and smote them, and slew them. (18) Joshua made war a long time with all those kings. (19) There was not a city that made peace with the children of Israel, save the Hivites the inhabitants of Gibeon: all other they took in battle. (20) For it was of the LORD to harden their hearts, that they should come against Israel in battle, that he might destroy them utterly, and that they might have no favour, but that he might destroy them, as the LORD commanded Moses. (21) And at that time came Joshua, and cut off the Anakims from the mountains, from Hebron, from Debir, from Anab, and from all the mountains of Judah, and from all the mountains of Israel: Joshua destroyed them utterly with their cities. (22) There was none of the Anakims left in the land of the children of Israel: only in Gaza, in Gath, and in Ashdod, there remained."
+
+[palavras]
+lista = [
+    "2 | haytah | NÓ hayah | verbo | it was | sujeito: ir",
+    "3 | ir | NÓ ir | subst. | a city",
+    "5 | hishlimah | NÓ shalam | verbo | it made peace | sujeito: ir",
+    "7 | bene | NÓ ben_n | subst. | the people",
+    "8 | yisrael | NÓ yisrael | subst. | of Israel",
+    "10 | hachivi | NÓ chivi | subst. | Hivite[s]",
+    "11 | yoshve | NÓ yashav | verbo | the inhabitants | sujeito: chivi",
+    "12 | givon | NÓ givon | subst. | of Gibeon",
+    "14 | hakol | NÓ kol | subst. | everything",
+    "15 | laqchu | NÓ laqach | verbo | they took | sujeito: ben_n; objeto: kol",
+    "16 | vamilchamah | NÓ milchamah | subst. | battle",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["anav", "ashdod", "azah", "baal_h1171", "chalaq_n", "chermon", "chevron", "devir_n", "gat", "goshen", "levanon", "mosheh", "seir", "yehoshua", "yehudah", "yhwh"]
+
+[analise]
+formas = ["1 לֹא־", "2 הָיְתָה", "3 עִיר", "4 אֲשֶׁר", "5 הִשְׁלִימָה", "6 אֶל־", "7 בְּנֵי", "8 יִשְׂרָאֵל", "9 בִּלְתִּי", "10 הַחִוִּי", "11 יֹשְׁבֵי", "12 גִבְעוֹן", "13 אֶת־", "14 הַכֹּל", "15 לָקְחוּ", "16 בַמִּלְחָמָה"]
+morfologia = ["2 hayah Vqp3fs", "3 ir Ncfsa", "5 shalam Vhp3fs", "7 ben_n Ncmpc", "8 yisrael Np", "10 chivi Ngmsa", "11 yashav Vqrmpc", "12 givon Np", "14 kol Ncmsa", "15 laqach Vqp3cp", "16 milchamah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Js 11.19"
+palavra = 5
+forma_he = "הִשְׁלִימָה"
+translit = "hishlimah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhp3fs"
+termo_kjv = "peace"
+glosa = "it made peace"

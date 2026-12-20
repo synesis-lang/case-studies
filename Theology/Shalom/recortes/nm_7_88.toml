@@ -1,0 +1,51 @@
+# Recorte Nm 7.88 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_7_88"
+versos = "Nm 7.88"
+passage = "Num 7:88"
+contexto = "Nm 7.85-8.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 7.88"
+kjv = "And all the oxen for the sacrifice of the peace offerings were twenty and four bullocks, the rams sixty, the he goats sixty, the lambs of the first year sixty. This was the dedication of the altar, after that it was anointed."
+he = "וְכֹל בְּקַר זֶבַח הַשְּׁלָמִים עֶשְׂרִים וְאַרְבָּעָה פָּרִים אֵילִם שִׁשִּׁים עַתֻּדִים שִׁשִּׁים כְּבָשִׂים בְּנֵי־שָׁנָה שִׁשִּׁים זֹאת חֲנֻכַּת הַמִּזְבֵּחַ אַחֲרֵי הִמָּשַׁח אֹתוֹ׃"
+translit = "vekhol beqar zevach hashelamim esrim vearbaah parim elim shishim atudim shishim kevasim bene shanah shishim zot chanukat hamizbeach achare himashach oto"
+contexto_referencia = "Nm 7.85-8.2"
+contexto_kjv = "(85) Each charger of silver weighing an hundred and thirty shekels, each bowl seventy: all the silver vessels weighed two thousand and four hundred shekels, after the shekel of the sanctuary: (86) The golden spoons were twelve, full of incense, weighing ten shekels apiece, after the shekel of the sanctuary: all the gold of the spoons was an hundred and twenty shekels. (87) All the oxen for the burnt offering were twelve bullocks, the rams twelve, the lambs of the first year twelve, with their meat offering: and the kids of the goats for sin offering twelve. (88) And all the oxen for the sacrifice of the peace offerings were twenty and four bullocks, the rams sixty, the he goats sixty, the lambs of the first year sixty. This was the dedication of the altar, after that it was anointed. (89) And when Moses was gone into the tabernacle of the congregation to speak with him, then he heard the voice of one speaking unto him from off the mercy seat that was upon the ark of testimony, from between the two cherubims: and he spake unto him. (1) And the LORD spake unto Moses, saying, (2) Speak unto Aaron, and say unto him, When thou lightest the lamps, the seven lamps shall give light over against the candlestick."
+
+[palavras]
+lista = [
+    "1 | vekhol | NÓ kol | subst. | all",
+    "2 | beqar | NÓ baqar | subst. | the cattle",
+    "3 | zevach | NÓ zevach | subst. | of the sacrifice",
+    "4 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "7 | parim | NÓ par | subst. | young bulls",
+    "8 | elim | NÓ ayil | subst. | rams",
+    "10 | atudim | NÓ atud | subst. | goats",
+    "12 | kevasim | NÓ keves | subst. | lambs",
+    "13 | bene | NÓ ben_n | subst. | sons",
+    "14 | shanah | NÓ shanah | subst. | of a year",
+    "17 | chanukat | NÓ chanukah | subst. | [was] the dedication",
+    "18 | hamizbeach | NÓ mizbeach | subst. | the altar",
+    "20 | himashach | NÓ mashach | verbo | was anointed",
+    "21 | oto | pronome 'it' = mizbeach",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aharon", "mosheh", "yhwh"]
+
+[analise]
+formas = ["1 וְכֹל", "2 בְּקַר", "3 זֶבַח", "4 הַשְּׁלָמִים", "5 עֶשְׂרִים", "6 וְאַרְבָּעָה", "7 פָּרִים", "8 אֵילִם", "9 שִׁשִּׁים", "10 עַתֻּדִים", "11 שִׁשִּׁים", "12 כְּבָשִׂים", "13 בְּנֵי־", "14 שָׁנָה", "15 שִׁשִּׁים", "16 זֹאת", "17 חֲנֻכַּת", "18 הַמִּזְבֵּחַ", "19 אַחֲרֵי", "20 הִמָּשַׁח", "21 אֹתוֹ"]
+morfologia = ["1 kol Ncmsc", "2 baqar Ncbsc", "3 zevach Ncmsc", "4 shelem Ncmpa", "7 par Ncmpa", "8 ayil Ncmpa", "10 atud Ncmpa", "12 keves Ncmpa", "13 ben_n Ncmpc", "14 shanah Ncfsa", "17 chanukah Ncfsc", "18 mizbeach Ncmsa", "20 mashach VNc"]
+
+[[ocorrencias]]
+verso = "Nm 7.88"
+palavra = 4
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

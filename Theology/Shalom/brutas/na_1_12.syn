@@ -1,0 +1,22 @@
+SOURCE @na_1_12
+END SOURCE
+
+ITEM @na_1_12
+    verso: Na 1.12
+    palavra: 5
+    lema: shalem
+    termo_kjv: quiet
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus anuncia destruição de Ninive aos assírios
+    trecho_kjv: Though they be quiet, and likewise many, yet thus shall they be cut down, when he shall pass through.
+    evidencia: Though (im) introduz a condição; they é o sujeito do adjetivo shelemim (שְׁלֵמִים), traduzido como 'quiet' na KJV, referindo-se aos habitantes de Ninive [implícito, de referentes_fora_do_verso]. O adjetivo qualifica o sujeito da oração condicional.
+    chain: shalem -> ASSOCIA_SE_A -> rav_a
+    nota: A KJV traduz shelemim como 'quiet', enquanto a glosa do texto hebraico é 'complete'. A forma hebraica é shelemim (plural masculino), adjetivo em posição predicativa após a partícula condicional im.
+    forma_he: שְׁלֵמִים
+    translit: shelemim
+    trecho_he: אִם־שְׁלֵמִים וְכֵן רַבִּים
+    passage: Na 1:12
+    contexto: Na 1.9-15
+    estado: proposed
+END ITEM

@@ -1,0 +1,46 @@
+# Recorte Dt 23.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_23_6"
+versos = "Dt 23.6"
+passage = "Deu 23:6"
+contexto = "Dt 23.3-9"
+verso_hebraico = "23.7"
+observacao = ""
+
+[texto]
+referencia = "Dt 23.6"
+kjv = "Thou shalt not seek their peace nor their prosperity all thy days for ever."
+he = "לֹא־תִדְרֹשׁ שְׁלֹמָם וְטֹבָתָם כָּל־יָמֶיךָ לְעוֹלָם׃"
+translit = "lo tidrosh shelomam vetovatam kal yamekha leolam"
+contexto_referencia = "Dt 23.3-9"
+contexto_kjv = "(3) An Ammonite or Moabite shall not enter into the congregation of the LORD; even to their tenth generation shall they not enter into the congregation of the LORD for ever: (4) Because they met you not with bread and with water in the way, when ye came forth out of Egypt; and because they hired against thee Balaam the son of Beor of Pethor of Mesopotamia, to curse thee. (5) Nevertheless the LORD thy God would not hearken unto Balaam; but the LORD thy God turned the curse into a blessing unto thee, because the LORD thy God loved thee. (6) Thou shalt not seek their peace nor their prosperity all thy days for ever. (7) Thou shalt not abhor an Edomite; for he is thy brother: thou shalt not abhor an Egyptian; because thou wast a stranger in his land. (8) The children that are begotten of them shall enter into the congregation of the LORD in their third generation. (9) When the host goeth forth against thine enemies, then keep thee from every wicked thing."
+
+[palavras]
+lista = [
+    "2 | tidrosh | NÓ darash | verbo | you will seek | sujeito: yisrael; objeto: shalom, tov_a",
+    "3 | shelomam | NÓ shalom | subst. | peace",
+    "3 | shelomam | pronome 'their' = amoni, moavi",
+    "4 | vetovatam | NÓ tov_a | adj. | good",
+    "4 | vetovatam | pronome 'their' = amoni, moavi",
+    "5 | kal | NÓ kol | subst. | all",
+    "6 | yamekha | NÓ yom | subst. | days",
+    "6 | yamekha | pronome 'your' = yisrael",
+    "7 | leolam | NÓ olam | subst. | of perpetuity",
+]
+referentes_fora_do_verso = ["amoni", "moavi", "yisrael"]
+nomes_no_contexto = ["aram_n", "beor", "bilam", "mitsrayim", "petor", "yhwh"]
+
+[analise]
+formas = ["1 לֹא־", "2 תִדְרֹשׁ", "3 שְׁלֹמָם", "4 וְטֹבָתָם", "5 כָּל־", "6 יָמֶיךָ", "7 לְעוֹלָם"]
+morfologia = ["2 darash Vqi2ms", "3 shalom Ncmsc sufixo", "4 tov_a Aafsc sufixo", "5 kol Ncmsc", "6 yom Ncmpc sufixo", "7 olam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Dt 23.6"
+palavra = 3
+forma_he = "שְׁלֹמָם"
+translit = "shelomam"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "peace"

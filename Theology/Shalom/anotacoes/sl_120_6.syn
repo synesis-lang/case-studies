@@ -1,0 +1,22 @@
+SOURCE @sl_120_6
+END SOURCE
+
+ITEM @sl_120_6
+    verso: Sl 120.6
+    passage: Psa 120:6
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: salmista mora há muito entre quem odeia a paz
+    contexto: convivio; falta
+    trecho_kjv: My soul hath long dwelt with him that hateth peace.
+    trecho_he: שׂוֹנֵא שָׁלוֹם
+    evidencia: Em 'im sone shalom', o verbo 'sone' tem 'shalom' como objeto ('quem odeia paz'); não há antítese explícita neste verso — a oposição paz/guerra aparece no verso seguinte.
+    chain: sane -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom OPOE_SE_A sane
+END ITEM

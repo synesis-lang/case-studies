@@ -1,0 +1,22 @@
+SOURCE @nm_7_88
+END SOURCE
+
+ITEM @nm_7_88
+    verso: Nm 7.88
+    palavra: 4
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: contagem dos bois e animais das ofertas no altar
+    trecho_kjv: all the oxen for the sacrifice of the peace offerings were twenty and four bullocks
+    evidencia: the oxen (baqar) são o objeto concreto da oferta shelem (shelem): a frase diz "all the oxen for the sacrifice of the peace offerings" — a preposição hebraica de finalidade liga os bois à oferta. O número "twenty and four" quantifica os animais.
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    nota: O hebraico usa o plural shelemim (ofertas pacíficas); a KJV traduz "the peace offerings".
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְכֹל בְּקַר זֶבַח הַשְּׁלָמִים עֶשְׂרִים וְאַרְבָּעָה פָּרִים
+    passage: Num 7:88
+    contexto: Nm 7.85-8.2
+    estado: proposed
+END ITEM

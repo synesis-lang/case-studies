@@ -1,0 +1,23 @@
+SOURCE @2rs_5_19
+END SOURCE
+
+ITEM @2rs_5_19
+    verso: 2Rs 5.19
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: profeta despede-se de Naaman após recusar a oferta
+    trecho_kjv: Go in peace
+    evidencia: [implícito] he é o sujeito oculto do verbo said (amar), que é Elisha (ish); a preposição lekh leshalom liga shalom ao verbo go (hlkh_v), indicando a maneira como Naaman (naaman) deve partir — fórmula de despedida sem restrição de área.
+    chain: ish -> DESEJA -> shalom -> DIRIGE_SE_A -> naaman
+    chain: shalom -> MEIO_DE -> halakh_v
+    nota: Fórmula de despedida: 'Go in peace' (lekh leshalom) é saudação de encerramento, sem conteúdo restritivo.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וַיֹּאמֶר לוֹ לֵךְ לְשָׁלוֹם
+    passage: 2Ki 5:19
+    contexto: 2Rs 5.16-22
+    estado: proposed
+END ITEM

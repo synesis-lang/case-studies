@@ -1,0 +1,23 @@
+SOURCE @js_10_4
+END SOURCE
+
+ITEM @js_10_4
+    verso: Js 10.4
+    palavra: 8
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei explica que Gibeon já firmou acordo com Israel
+    trecho_kjv: for it hath made peace with Joshua and with the children of Israel
+    evidencia: it é o sujeito do verbo hishlimah (shalam), referindo-se a Gibeon (givon); Joshua (yehoshua) e bene yisrael (ben_n, yisrael) são os com quem o acordo foi firmado, introduzidos pela preposição et.
+    chain: givon -> EXERCE -> shalam -> DIRIGE_SE_A -> yehoshua
+    chain: shalam -> DIRIGE_SE_A -> yisrael
+    nota: O hifil hishlimah é traduzido como "made peace" na KJV; o sentido é de ter firmado acordo ou tratado.
+    forma_he: הִשְׁלִימָה
+    translit: hishlimah
+    trecho_he: כִּי־הִשְׁלִימָה אֶת־יְהוֹשֻׁעַ וְאֶת־בְּנֵי יִשְׂרָאֵל
+    passage: Jos 10:4
+    contexto: Js 10.1-7
+    estado: proposed
+END ITEM

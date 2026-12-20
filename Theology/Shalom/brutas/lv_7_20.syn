@@ -1,0 +1,41 @@
+SOURCE @lv_7_20
+END SOURCE
+
+ITEM @lv_7_20
+    verso: Lv 7.20
+    palavra: 6
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pessoa impura come carne da oferta ao Senhor
+    trecho_kjv: the flesh of the sacrifice of peace offerings, that pertain unto the LORD
+    evidencia: A preposição 'of' liga basar (carne) a shelem (shelem): a carne é a carne da oferta shelem. O genitivo 'of the sacrifice' (mizevach) especifica o tipo da oferta como shelem.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A forma hebraica é plural (shelemim); a KJV traduz 'peace offerings'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: בָּשָׂר מִזֶּבַח הַשְּׁלָמִים
+    passage: Lev 7:20
+    contexto: Lv 7.17-23
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_20
+    verso: Lv 7.20
+    palavra: 6
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Pessoa impura come carne da oferta ao Senhor
+    trecho_kjv: the sacrifice of peace offerings, that pertain unto the LORD
+    evidencia: A preposição 'that pertain unto' (asher + lamed) liga shelem (shelem) a yhwh: a oferta shelem pertence ao Senhor.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר לַיהוָה
+    passage: Lev 7:20
+    contexto: Lv 7.17-23
+    estado: proposed
+END ITEM

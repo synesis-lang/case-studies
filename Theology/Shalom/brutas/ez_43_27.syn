@@ -1,0 +1,23 @@
+SOURCE @ez_43_27
+END SOURCE
+
+ITEM @ez_43_27
+    verso: Ez 43.27
+    palavra: 15
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: sacerdotes oferecem holocaustos e ofertas sobre o altar
+    trecho_kjv: the priests shall make your burnt offerings upon the altar, and your peace offerings
+    evidencia: O texto lista shelem (shalmekhem) ao lado de olah (olotekhem) como objeto coordenado do verbo asah (yaasu), ambos oferecidos sobre o altar (mizbeach).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> INCIDE_SOBRE -> mizbeach
+    nota: A KJV traduz shelem como 'offerings' sem distinguir o tipo; o hebraico שַׁלְמֵי (shalmey) é o plural de shelem, termo técnico de sacrifício.
+    forma_he: שַׁלְמֵיכֶם
+    translit: shalmekhem
+    trecho_he: עַל־הַמִּזְבֵּחַ אֶת־עוֹלוֹתֵיכֶם וְאֶת־שַׁלְמֵיכֶם
+    passage: Ezk 43:27
+    contexto: Ez 43.24-44.3
+    estado: proposed
+END ITEM

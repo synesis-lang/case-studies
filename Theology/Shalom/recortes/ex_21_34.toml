@@ -1,0 +1,47 @@
+# Recorte Ex 21.34 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_21_34"
+versos = "Ex 21.34"
+passage = "Exo 21:34"
+contexto = "Ex 21.31-22.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 21.34"
+kjv = "The owner of the pit shall make it good, and give money unto the owner of them; and the dead beast shall be his."
+he = "בַּעַל הַבּוֹר יְשַׁלֵּם כֶּסֶף יָשִׁיב לִבְעָלָיו וְהַמֵּת יִהְיֶה־לּוֹ׃"
+translit = "baal habor yeshalem kesef yashiv livalayv vehamet yihyeh lo"
+contexto_referencia = "Ex 21.31-22.1"
+contexto_kjv = "(31) Whether he have gored a son, or have gored a daughter, according to this judgment shall it be done unto him. (32) If the ox shall push a manservant or a maidservant; he shall give unto their master thirty shekels of silver, and the ox shall be stoned. (33) And if a man shall open a pit, or if a man shall dig a pit, and not cover it, and an ox or an ass fall therein; (34) The owner of the pit shall make it good, and give money unto the owner of them; and the dead beast shall be his. (35) And if one man's ox hurt another's, that he die; then they shall sell the live ox, and divide the money of it; and the dead ox also they shall divide. (36) Or if it be known that the ox hath used to push in time past, and his owner hath not kept him in; he shall surely pay ox for ox; and the dead shall be his own. (1) If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep."
+
+[palavras]
+lista = [
+    "1 | baal | NÓ baal | subst. | the owner",
+    "2 | habor | NÓ bor | subst. | the pit",
+    "3 | yeshalem | NÓ shalam | verbo | he will make compensation | sujeito: baal",
+    "4 | kesef | NÓ kesef | subst. | silver",
+    "5 | yashiv | NÓ shuv | verbo | he will repay | sujeito: baal",
+    "6 | livalayv | NÓ baal | subst. | owner(s)",
+    "6 | livalayv | pronome 'its' = shor, chamor",
+    "7 | vehamet | NÓ mut | verbo | [animal] | sujeito: shor, chamor",
+    "8 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: mut",
+    "9 | lo | pronome 'him' = baal",
+]
+referentes_fora_do_verso = ["chamor", "shor"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 בַּעַל", "2 הַבּוֹר", "3 יְשַׁלֵּם", "4 כֶּסֶף", "5 יָשִׁיב", "6 לִבְעָלָיו", "7 וְהַמֵּת", "8 יִהְיֶה־", "9 לּוֹ"]
+morfologia = ["1 baal Ncmsc", "2 bor Ncmsa", "3 shalam Vpi3ms", "4 kesef Ncmsa", "5 shuv Vhi3ms", "6 baal Ncmpc sufixo", "7 mut Vqrmsa", "8 hayah Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 21.34"
+palavra = 3
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "good"
+glosa = "he will make compensation"

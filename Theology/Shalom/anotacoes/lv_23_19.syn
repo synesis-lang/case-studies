@@ -1,0 +1,42 @@
+SOURCE @lv_23_19
+END SOURCE
+
+ITEM @lv_23_19
+    verso: Lv 23.19
+    passage: Lev 23:19
+    palavra: 11
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dois cordeiros são oferecidos na festa das semanas
+    contexto: oferta
+    trecho_kjv: Then ye shall sacrifice one kid of the goats for a sin offering, and two lambs of the first year for a sacrifice of peace offerings.
+    trecho_he: לְזֶבַח שְׁלָמִים
+    evidencia: "bene shanah" é "filhos de um ano", idade das duas machas (khevasim), sem qualquer vínculo com "shelem" (oferta de paz).
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, ben_n EXERCE shelem
+END ITEM
+
+ITEM @lv_23_19
+    verso: Lv 23.19
+    passage: Lev 23:19
+    palavra: 11
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: dois cordeiros são oferecidos na festa das semanas
+    contexto: oferta
+    trecho_kjv: Then ye shall sacrifice one kid of the goats for a sin offering, and two lambs of the first year for a sacrifice of peace offerings.
+    trecho_he: לְחַטָּאת וּשְׁנֵי כְבָשִׂים בְּנֵי שָׁנָה לְזֶבַח שְׁלָמִים
+    evidencia: "lechatat ushne khevasim lezevach shelamim" — a oferta pelo pecado e a oferta de paz em paralelismo
+    chain: shelem -> ASSOCIA_SE_A -> chatat
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

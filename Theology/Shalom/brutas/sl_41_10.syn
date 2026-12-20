@@ -1,0 +1,22 @@
+SOURCE @sl_41_10
+END SOURCE
+
+ITEM @sl_41_10
+    verso: Sl 41.10
+    palavra: 5
+    lema: shalam
+    termo_kjv: requite
+    polaridade: desejada
+    alcance: delimitado
+    situacao: David pede para retribuir aos que o prejudicaram
+    trecho_kjv: that I may requite them
+    evidencia: [implícito] I é o sujeito da forma verbal vaashalemah (shalam), primeira pessoa singular; them (lahem) é o pronome que indica o objeto da retribuição, os que levantaram o calcanhar contra David.
+    chain: david -> EXERCE -> shalam -> INCIDE_SOBRE -> ish
+    nota: A forma vaashalemah é uma consecutiva ('para que eu retribua'), dependente do pedido anterior de que YHWH levante David.
+    forma_he: וַאֲשַׁלְּמָה
+    translit: vaashalemah
+    trecho_he: וַאֲשַׁלְּמָה לָהֶם
+    passage: Psa 41:10
+    contexto: Sl 41.7-13
+    estado: proposed
+END ITEM

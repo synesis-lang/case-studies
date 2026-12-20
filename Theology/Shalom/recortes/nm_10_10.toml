@@ -1,0 +1,62 @@
+# Recorte Nm 10.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_10_10"
+versos = "Nm 10.10"
+passage = "Num 10:10"
+contexto = "Nm 10.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 10.10"
+kjv = "Also in the day of your gladness, and in your solemn days, and in the beginnings of your months, ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; that they may be to you for a memorial before your God: I am the LORD your God."
+he = "וּבְיוֹם שִׂמְחַתְכֶם וּבְמוֹעֲדֵיכֶם וּבְרָאשֵׁי חָדְשֵׁיכֶם וּתְקַעְתֶּם בַּחֲצֹצְרֹת עַל עֹלֹתֵיכֶם וְעַל זִבְחֵי שַׁלְמֵיכֶם וְהָיוּ לָכֶם לְזִכָּרוֹן לִפְנֵי אֱלֹהֵיכֶם אֲנִי יְהוָה אֱלֹהֵיכֶם׃"
+translit = "uvyom simchatkhem uvmoadekhem uvrashe chadshekhem utqatem bachatsotsrot al olotekhem veal zivche shalmekhem vehayu lakhem lezikaron lifne elohekhem ani YHWH elohekhem"
+contexto_referencia = "Nm 10.7-13"
+contexto_kjv = "(7) But when the congregation is to be gathered together, ye shall blow, but ye shall not sound an alarm. (8) And the sons of Aaron, the priests, shall blow with the trumpets; and they shall be to you for an ordinance for ever throughout your generations. (9) And if ye go to war in your land against the enemy that oppresseth you, then ye shall blow an alarm with the trumpets; and ye shall be remembered before the LORD your God, and ye shall be saved from your enemies. (10) Also in the day of your gladness, and in your solemn days, and in the beginnings of your months, ye shall blow with the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; that they may be to you for a memorial before your God: I am the LORD your God. (11) And it came to pass on the twentieth day of the second month, in the second year, that the cloud was taken up from off the tabernacle of the testimony. (12) And the children of Israel took their journeys out of the wilderness of Sinai; and the cloud rested in the wilderness of Paran. (13) And they first took their journey according to the commandment of the LORD by the hand of Moses."
+
+[palavras]
+lista = [
+    "1 | uvyom | NÓ yom | subst. | the day",
+    "2 | simchatkhem | NÓ simchah | subst. | your rejoicing",
+    "2 | simchatkhem | pronome 'your' = mosheh, qahal",
+    "3 | uvmoadekhem | NÓ moed | subst. | your appointed",
+    "3 | uvmoadekhem | pronome 'feasts' = mosheh, qahal",
+    "4 | uvrashe | NÓ rosh | subst. | the beginnings",
+    "5 | chadshekhem | NÓ chodesh | subst. | your months",
+    "5 | chadshekhem | pronome 'your' = mosheh, qahal",
+    "6 | utqatem | NÓ taqa | verbo | you will give a blast | sujeito: mosheh, qahal",
+    "7 | bachatsotsrot | NÓ chatsotsrah | subst. | trumpets",
+    "9 | olotekhem | NÓ olah | subst. | offerings",
+    "9 | olotekhem | pronome 'your burnt' = mosheh, qahal",
+    "11 | zivche | NÓ zevach | subst. | the sacrifices",
+    "12 | shalmekhem | NÓ shelem | subst. | your peace offerings",
+    "12 | shalmekhem | pronome 'your' = mosheh, qahal",
+    "13 | vehayu | NÓ hayah | verbo | they will become",
+    "14 | lakhem | pronome 'you' = mosheh, qahal",
+    "15 | lezikaron | NÓ zikaron | subst. | memorial",
+    "16 | lifne | NÓ paneh | subst. | ",
+    "17 | elohekhem | NÓ elohim | subst. | God",
+    "17 | elohekhem | pronome 'your' = mosheh, qahal",
+    "18 | ani | pronome 'I' = yhwh",
+    "19 | YHWH | NÓ yhwh | subst. | [am] Yahweh",
+    "20 | elohekhem | NÓ elohim | subst. | God",
+    "20 | elohekhem | pronome 'your' = mosheh, qahal",
+]
+referentes_fora_do_verso = ["mosheh", "qahal"]
+nomes_no_contexto = ["aharon", "paran", "sinay", "yisrael"]
+
+[analise]
+formas = ["1 וּבְיוֹם", "2 שִׂמְחַתְכֶם", "3 וּבְמוֹעֲדֵיכֶם", "4 וּבְרָאשֵׁי", "5 חָדְשֵׁיכֶם", "6 וּתְקַעְתֶּם", "7 בַּחֲצֹצְרֹת", "8 עַל", "9 עֹלֹתֵיכֶם", "10 וְעַל", "11 זִבְחֵי", "12 שַׁלְמֵיכֶם", "13 וְהָיוּ", "14 לָכֶם", "15 לְזִכָּרוֹן", "16 לִפְנֵי", "17 אֱלֹהֵיכֶם", "18 אֲנִי", "19 יְהוָה", "20 אֱלֹהֵיכֶם"]
+morfologia = ["1 yom Ncmsc", "2 simchah Ncfsc sufixo", "3 moed Ncmpc sufixo", "4 rosh Ncmpc", "5 chodesh Ncmpc sufixo", "6 taqa Vqq2mp", "7 chatsotsrah Ncfpa", "9 olah Ncfpc sufixo", "11 zevach Ncmpc", "12 shelem Ncmpc sufixo", "13 hayah Vqq3cp", "15 zikaron Ncmsa", "16 paneh Ncbpc", "17 elohim Ncmpc sufixo", "19 yhwh Np", "20 elohim Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Nm 10.10"
+palavra = 12
+forma_he = "שַׁלְמֵיכֶם"
+translit = "shalmekhem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpc"
+termo_kjv = "offerings"
+glosa = "your peace offerings"

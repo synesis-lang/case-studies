@@ -1,0 +1,42 @@
+# Recorte Sl 73.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_73_3"
+versos = "Sl 73.3"
+passage = "Psa 73:3"
+contexto = "Sl 72.20-73.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 73.3"
+kjv = "For I was envious at the foolish, when I saw the prosperity of the wicked."
+he = "כִּי־קִנֵּאתִי בַּהוֹלְלִים שְׁלוֹם רְשָׁעִים אֶרְאֶה׃"
+translit = "ki qineti bahollim shelom reshaim ereh"
+contexto_referencia = "Sl 72.20-73.6"
+contexto_kjv = "(20) The prayers of David the son of Jesse are ended. (1) Truly God is good to Israel, even to such as are of a clean heart. (2) But as for me, my feet were almost gone; my steps had well nigh slipped. (3) For I was envious at the foolish, when I saw the prosperity of the wicked. (4) For there are no bands in their death: but their strength is firm. (5) They are not in trouble as other men; neither are they plagued like other men. (6) Therefore pride compasseth them about as a chain; violence covereth them as a garment."
+
+[palavras]
+lista = [
+    "2 | qineti | NÓ qana | verbo | I was jealous | sujeito: asaf",
+    "3 | bahollim | NÓ halal | verbo | who] boast",
+    "4 | shelom | NÓ shalom | subst. | [the] well-being",
+    "5 | reshaim | NÓ rasha_a | adj. | of wicked [people]",
+    "6 | ereh | NÓ raah_v | verbo | I saw | sujeito: asaf; objeto: shalom",
+]
+referentes_fora_do_verso = ["asaf"]
+nomes_no_contexto = ["david", "yishay", "yisrael"]
+
+[analise]
+formas = ["1 כִּי־", "2 קִנֵּאתִי", "3 בַּהוֹלְלִים", "4 שְׁלוֹם", "5 רְשָׁעִים", "6 אֶרְאֶה"]
+morfologia = ["2 qana Vpp1cs", "3 halal Vqrmpa", "4 shalom Ncmsc", "5 rasha_a Aampa", "6 raah_v Vqi1cs"]
+
+[[ocorrencias]]
+verso = "Sl 73.3"
+palavra = 4
+forma_he = "שְׁלוֹם"
+translit = "shelom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "prosperity"
+glosa = "[the] well-being"

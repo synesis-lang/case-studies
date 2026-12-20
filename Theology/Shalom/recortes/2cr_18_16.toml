@@ -1,0 +1,54 @@
+# Recorte 2Cr 18.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_18_16"
+versos = "2Cr 18.16"
+passage = "2Ch 18:16"
+contexto = "2Cr 18.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 18.16"
+kjv = "Then he said, I did see all Israel scattered upon the mountains, as sheep that have no shepherd: and the LORD said, These have no master; let them return therefore every man to his house in peace."
+he = "וַיֹּאמֶר רָאִיתִי אֶת־כָּל־יִשְׂרָאֵל נְפוֹצִים עַל־הֶהָרִים כַּצֹּאן אֲשֶׁר אֵין־לָהֶן רֹעֶה וַיֹּאמֶר יְהוָה לֹא־אֲדֹנִים לָאֵלֶּה יָשׁוּבוּ אִישׁ־לְבֵיתוֹ בְּשָׁלוֹם׃"
+translit = "vayomer raiti et kal yisrael nefotsim al heharim katson asher en lahen roeh vayomer YHWH lo adonim laeleh yashuvu ish leveto beshalom"
+contexto_referencia = "2Cr 18.13-19"
+contexto_kjv = "(13) And Micaiah said, As the LORD liveth, even what my God saith, that will I speak. (14) And when he was come to the king, the king said unto him, Micaiah, shall we go to Ramoth-gilead to battle, or shall I forbear? And he said, Go ye up, and prosper, and they shall be delivered into your hand. (15) And the king said to him, How many times shall I adjure thee that thou say nothing but the truth to me in the name of the LORD? (16) Then he said, I did see all Israel scattered upon the mountains, as sheep that have no shepherd: and the LORD said, These have no master; let them return therefore every man to his house in peace. (17) And the king of Israel said to Jehoshaphat, Did I not tell thee that he would not prophesy good unto me, but evil? (18) Again he said, Therefore hear the word of the LORD; I saw the LORD sitting upon his throne, and all the host of heaven standing on his right hand and on his left. (19) And the LORD said, Who shall entice Ahab king of Israel, that he may go up and fall at Ramoth-gilead? And one spake saying after this manner, and another saying after that manner."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: mikhayhu",
+    "2 | raiti | NÓ raah_v | verbo | I saw | sujeito: mikhayhu; objeto: puts",
+    "4 | kal | NÓ kol | subst. | all",
+    "5 | yisrael | NÓ yisrael | subst. | Israel",
+    "6 | nefotsim | NÓ puts | verbo | scattered | objeto: yisrael",
+    "8 | heharim | NÓ har | subst. | mountains",
+    "9 | katson | NÓ tson | subst. | flock",
+    "13 | roeh | NÓ raah_h7473 | verbo | a shepherd",
+    "14 | vayomer | NÓ amar | verbo | he said | sujeito: yhwh",
+    "15 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "17 | adonim | NÓ adon | subst. | masters",
+    "18 | laeleh | pronome 'these' = yisrael",
+    "19 | yashuvu | NÓ shuv | verbo | let them return | sujeito: yisrael",
+    "20 | ish | NÓ ish | subst. | each",
+    "21 | leveto | NÓ bayit | subst. | his own",
+    "21 | leveto | pronome 'house' = ish",
+    "22 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["mikhayhu"]
+nomes_no_contexto = ["achav", "mikhah", "ramot", "yehoshafat"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 רָאִיתִי", "3 אֶת־", "4 כָּל־", "5 יִשְׂרָאֵל", "6 נְפוֹצִים", "7 עַל־", "8 הֶהָרִים", "9 כַּצֹּאן", "10 אֲשֶׁר", "11 אֵין־", "12 לָהֶן", "13 רֹעֶה", "14 וַיֹּאמֶר", "15 יְהוָה", "16 לֹא־", "17 אֲדֹנִים", "18 לָאֵלֶּה", "19 יָשׁוּבוּ", "20 אִישׁ־", "21 לְבֵיתוֹ", "22 בְּשָׁלוֹם"]
+morfologia = ["1 amar Vqw3ms", "2 raah_v Vqp1cs", "4 kol Ncmsc", "5 yisrael Np", "6 puts VNsmpa", "8 har Ncmpa", "9 tson Ncbsa", "13 raah_h7473 Vqrmsa", "14 amar Vqw3ms", "15 yhwh Np", "17 adon Ncmpa", "19 shuv Vqi3mp", "20 ish Ncmsa", "21 bayit Ncmsc sufixo", "22 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Cr 18.16"
+palavra = 22
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

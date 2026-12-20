@@ -1,0 +1,42 @@
+SOURCE @lv_24_21
+END SOURCE
+
+ITEM @lv_24_21
+    verso: Lv 24.21
+    passage: Lev 24:21
+    palavra: 3
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem mata um animal alheio paga por ele
+    contexto: restituicao
+    trecho_kjv: And he that killeth a beast, he shall restore it
+    trecho_he: יְשַׁלְּמֶנָּה וּמַכֵּה
+    evidencia: O sujeito de yeshalemenah (shalam) é nakhah ("he that killeth"), indicado pelo sufixo do verbo anterior; o objeto é behemah, pelo sufixo pronominal -ah em yeshalemenah (shallam-ennah).
+    chain: nakhah -> EXERCE -> shalam
+    nota: O verbo yeshalemenah é impfativo em forma de sucessão (yiqtol), com valor de lei; a KJV traduz "shall restore".
+    estado: proposed
+END ITEM
+
+ITEM @lv_24_21
+    verso: Lv 24.21
+    passage: Lev 24:21
+    palavra: 3
+    forma_he: יְשַׁלְּמֶנָּה
+    translit: yeshalemenah
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem mata um animal alheio paga por ele
+    contexto: restituicao
+    trecho_kjv: And he that killeth a beast, he shall restore it
+    trecho_he: בְהֵמָה יְשַׁלְּמֶנָּה
+    evidencia: O sujeito de yeshalemenah (shalam) é nakhah ("he that killeth"), indicado pelo sufixo do verbo anterior; o objeto é behemah, pelo sufixo pronominal -ah em yeshalemenah (shallam-ennah).
+    chain: shalam -> INCIDE_SOBRE -> behemah
+    nota: O verbo yeshalemenah é impfativo em forma de sucessão (yiqtol), com valor de lei; a KJV traduz "shall restore".
+    estado: proposed
+END ITEM

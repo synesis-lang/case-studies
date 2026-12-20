@@ -1,0 +1,51 @@
+# Recorte 2Cr 33.16 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2cr_33_16"
+versos = "2Cr 33.16"
+passage = "2Ch 33:16"
+contexto = "2Cr 33.13-19"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Cr 33.16"
+kjv = "And he repaired the altar of the LORD, and sacrificed thereon peace offerings and thank offerings, and commanded Judah to serve the LORD God of Israel."
+he = "וַיִּבֶן אֶת־מִזְבַּח יְהוָה וַיִּזְבַּח עָלָיו זִבְחֵי שְׁלָמִים וְתוֹדָה וַיֹּאמֶר לִיהוּדָה לַעֲבוֹד אֶת־יְהוָה אֱלֹהֵי יִשְׂרָאֵל׃"
+translit = "vayiven et mizbach YHWH vayizbach alayv zivche shelamim vetodah vayomer lihudah laavod et YHWH elohe yisrael"
+contexto_referencia = "2Cr 33.13-19"
+contexto_kjv = "(13) And prayed unto him: and he was intreated of him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that the LORD he was God. (14) Now after this he built a wall without the city of David, on the west side of Gihon, in the valley, even to the entering in at the fish gate, and compassed about Ophel, and raised it up a very great height, and put captains of war in all the fenced cities of Judah. (15) And he took away the strange gods, and the idol out of the house of the LORD, and all the altars that he had built in the mount of the house of the LORD, and in Jerusalem, and cast them out of the city. (16) And he repaired the altar of the LORD, and sacrificed thereon peace offerings and thank offerings, and commanded Judah to serve the LORD God of Israel. (17) Nevertheless the people did sacrifice still in the high places, yet unto the LORD their God only. (18) Now the rest of the acts of Manasseh, and his prayer unto his God, and the words of the seers that spake to him in the name of the LORD God of Israel, behold, they are written in the book of the kings of Israel. (19) His prayer also, and how God was intreated of him, and all his sin, and his trespass, and the places wherein he built high places, and set up groves and graven images, before he was humbled: behold, they are written among the sayings of the seers."
+
+[palavras]
+lista = [
+    "2 | vayiven | NÓ banah | verbo | he rebuilt | sujeito: menasheh; objeto: mizbeach",
+    "4 | mizbach | NÓ mizbeach | subst. | the altar",
+    "5 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "6 | vayizbach | NÓ zavach | verbo | he sacrificed | sujeito: menasheh; objeto: zevach",
+    "7 | alayv | pronome 'it' = mizbeach",
+    "8 | zivche | NÓ zevach | subst. | sacrifices",
+    "9 | shelamim | NÓ shelem | subst. | of peace offering(s)",
+    "10 | vetodah | NÓ todah | subst. | thanksgiving",
+    "11 | vayomer | NÓ amar | verbo | he said | sujeito: menasheh",
+    "12 | lihudah | NÓ yehudah | subst. | Judah",
+    "13 | laavod | NÓ avad_h5647 | verbo | serve | sujeito: yehudah; objeto: yhwh",
+    "15 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "16 | elohe | NÓ elohim | subst. | the God",
+    "17 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = ["menasheh"]
+nomes_no_contexto = ["asherah", "chozeh", "david", "gichon", "ofel_h6077", "yerushalaim"]
+
+[analise]
+formas = ["2 וַיִּבֶן", "3 אֶת־", "4 מִזְבַּח", "5 יְהוָה", "6 וַיִּזְבַּח", "7 עָלָיו", "8 זִבְחֵי", "9 שְׁלָמִים", "10 וְתוֹדָה", "11 וַיֹּאמֶר", "12 לִיהוּדָה", "13 לַעֲבוֹד", "14 אֶת־", "15 יְהוָה", "16 אֱלֹהֵי", "17 יִשְׂרָאֵל"]
+morfologia = ["2 banah Vqw3ms", "4 mizbeach Ncmsc", "5 yhwh Np", "6 zavach Vqw3ms", "8 zevach Ncmpc", "9 shelem Ncmpa", "10 todah Ncfsa", "11 amar Vqw3ms", "12 yehudah Np", "13 avad_h5647 Vqc", "15 yhwh Np", "16 elohim Ncmpc", "17 yisrael Np"]
+
+[[ocorrencias]]
+verso = "2Cr 33.16"
+palavra = 9
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "peace"
+glosa = "of peace offering(s)"

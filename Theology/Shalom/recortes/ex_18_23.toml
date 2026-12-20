@@ -1,0 +1,51 @@
+# Recorte Ex 18.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_18_23"
+versos = "Ex 18.23"
+passage = "Exo 18:23"
+contexto = "Ex 18.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 18.23"
+kjv = "If thou shalt do this thing, and God command thee so, then thou shalt be able to endure, and all this people shall also go to their place in peace."
+he = "אִם אֶת־הַדָּבָר הַזֶּה תַּעֲשֶׂה וְצִוְּךָ אֱלֹהִים וְיָכָלְתָּ עֲמֹד וְגַם כָּל־הָעָם הַזֶּה עַל־מְקֹמוֹ יָבֹא בְשָׁלוֹם׃"
+translit = "im et hadavar hazeh taaseh vetsivekha elohim veyakhalta amod vegam kal haam hazeh al meqomo yavo veshalom"
+contexto_referencia = "Ex 18.20-26"
+contexto_kjv = "(20) And thou shalt teach them ordinances and laws, and shalt shew them the way wherein they must walk, and the work that they must do. (21) Moreover thou shalt provide out of all the people able men, such as fear God, men of truth, hating covetousness; and place such over them, to be rulers of thousands, and rulers of hundreds, rulers of fifties, and rulers of tens: (22) And let them judge the people at all seasons: and it shall be, that every great matter they shall bring unto thee, but every small matter they shall judge: so shall it be easier for thyself, and they shall bear the burden with thee. (23) If thou shalt do this thing, and God command thee so, then thou shalt be able to endure, and all this people shall also go to their place in peace. (24) So Moses hearkened to the voice of his father in law, and did all that he had said. (25) And Moses chose able men out of all Israel, and made them heads over the people, rulers of thousands, rulers of hundreds, rulers of fifties, and rulers of tens. (26) And they judged the people at all seasons: the hard causes they brought unto Moses, but every small matter they judged themselves."
+
+[palavras]
+lista = [
+    "3 | hadavar | NÓ davar | subst. | thing",
+    "5 | taaseh | NÓ asah | verbo | you will do | sujeito: mosheh; objeto: davar",
+    "6 | vetsivekha | NÓ tsavah | verbo | he | sujeito: elohim",
+    "6 | vetsivekha | pronome 'will command you' = mosheh",
+    "7 | elohim | NÓ elohim | subst. | God",
+    "8 | veyakhalta | NÓ yakhol | verbo | you will be able | sujeito: mosheh; objeto: amad_v",
+    "9 | amod | NÓ amad_v | verbo | to endure | sujeito: mosheh",
+    "11 | kal | NÓ kol | subst. | all",
+    "12 | haam | NÓ am | subst. | people",
+    "13 | hazeh | pronome 'this' = am",
+    "15 | meqomo | NÓ maqom | subst. | place",
+    "15 | meqomo | pronome 'its' = am",
+    "16 | yavo | NÓ bo | verbo | it will go | sujeito: am",
+    "17 | veshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["mosheh"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 אִם", "2 אֶת־", "3 הַדָּבָר", "4 הַזֶּה", "5 תַּעֲשֶׂה", "6 וְצִוְּךָ", "7 אֱלֹהִים", "8 וְיָכָלְתָּ", "9 עֲמֹד", "10 וְגַם", "11 כָּל־", "12 הָעָם", "13 הַזֶּה", "14 עַל־", "15 מְקֹמוֹ", "16 יָבֹא", "17 בְשָׁלוֹם"]
+morfologia = ["3 davar Ncmsa", "5 asah Vqi2ms", "6 tsavah Vpq3ms sufixo", "7 elohim Ncmpa", "8 yakhol Vqq2ms", "9 amad_v Vqc", "11 kol Ncmsc", "12 am Ncmsa", "15 maqom Ncmsc sufixo", "16 bo Vqi3ms", "17 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ex 18.23"
+palavra = 17
+forma_he = "בְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

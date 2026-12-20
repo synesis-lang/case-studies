@@ -1,0 +1,42 @@
+SOURCE @lv_17_5
+END SOURCE
+
+ITEM @lv_17_5
+    verso: Lv 17.5
+    passage: Lev 17:5
+    palavra: 24
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: sacrifícios feitos no campo devem vir ao santuário
+    contexto: oferta
+    trecho_kjv: To the end that the children of Israel may bring their sacrifices, which they offer in the open field, even that they may bring them unto the LORD, unto the door of the tabernacle of the congregation, unto the priest, and offer them for peace offerings unto the LORD
+    trecho_he: זִבְחֵי שְׁלָמִים
+    evidencia: O objeto marcado do verbo 'zavchu' é 'zivche' (sacrificios); 'shelamim' entra apenas como genitivo de qualidade desse objeto, não como objeto direto do verbo.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, zavach INCIDE_SOBRE shelem
+END ITEM
+
+ITEM @lv_17_5
+    verso: Lv 17.5
+    passage: Lev 17:5
+    palavra: 24
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: sacrifícios feitos no campo devem vir ao santuário
+    contexto: oferta
+    trecho_kjv: To the end that the children of Israel may bring their sacrifices, which they offer in the open field, even that they may bring them unto the LORD, unto the door of the tabernacle of the congregation, unto the priest, and offer them for peace offerings unto the LORD
+    trecho_he: שְׁלָמִים לַיהוָה
+    evidencia: unto the LORD (layhvah) é a preposição que indica o destinatário do sacrifício de shelem: a oferta é dirigida ao SENHOR (yhwh).
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem apenas como 'peace' em 'peace offerings'; a forma hebraica é o plural shelamim.
+    estado: proposed
+END ITEM

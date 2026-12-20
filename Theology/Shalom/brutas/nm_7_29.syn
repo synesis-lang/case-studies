@@ -1,0 +1,65 @@
+SOURCE @nm_7_29
+END SOURCE
+
+ITEM @nm_7_29
+    verso: Nm 7.29
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Eliab the son of Helon.
+    evidencia: O texto lista os animais que compõem o shelem (oferta pacífica): baqar (bois), ayil (carneiros), atud (cabras) e keves (cordeiros) são o conteúdo do sacrifício designado por shelem.
+    chain: shelem -> INCIDE_SOBRE -> baqar
+    chain: shelem -> INCIDE_SOBRE -> ayil
+    chain: shelem -> INCIDE_SOBRE -> atud
+    chain: shelem -> INCIDE_SOBRE -> keves
+    nota: O shelem é o tipo de sacrifício; os animais listados são seu conteúdo concreto.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים בָּקָר שְׁנַיִם אֵילִם חֲמִשָּׁה עַתֻּדִים חֲמִשָּׁה כְּבָשִׂים בְּנֵי־שָׁנָה חֲמִשָּׁה
+    passage: Num 7:29
+    contexto: Nm 7.26-32
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_29
+    verso: Nm 7.29
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Eliab the son of Helon.
+    evidencia: A preposição 'le' (lamed) em 'ulzevach hashelamim' liga shelem (oferta pacífica) a zevach (sacrifício): shelem é o tipo específico do sacrifício.
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    nota: O shelem qualifica o zevach como tipo de sacrifício.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וּלְזֶבַח הַשְּׁלָמִים
+    passage: Num 7:29
+    contexto: Nm 7.26-32
+    estado: proposed
+END ITEM
+
+ITEM @nm_7_29
+    verso: Nm 7.29
+    palavra: 2
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Oferta de bois, carneiros, cabras e cordeiros como sacrifício
+    trecho_kjv: And for a sacrifice of peace offerings, two oxen, five rams, five he goats, five lambs of the first year: this was the offering of Eliab the son of Helon.
+    evidencia: A frase 'zeh qarban eliav' (isto é a oferta de Eliab) encerra a enumeração dos animais do shelem; [implícito] Eliab é quem oferece o shelem, conforme o padrão da seção (cada príncipe oferece).
+    chain: eliav -> EXERCE -> shelem
+    nota: O verbo oferecer não aparece no versículo; a oferta é atribuída a Eliab pela fórmula 'zeh qarban'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הַשְּׁלָמִים [...] זֶה קָרְבַּן אֱלִיאָב
+    passage: Num 7:29
+    contexto: Nm 7.26-32
+    estado: proposed
+END ITEM

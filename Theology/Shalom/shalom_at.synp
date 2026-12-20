@@ -1,0 +1,25 @@
+PROJECT shalom_at
+
+TEMPLATE "shalom_at.synt"
+INCLUDE DATASET "recortes/*.toml"
+INCLUDE ANNOTATIONS "anotacoes/*.syn"
+INCLUDE ONTOLOGY "shalom_at.syno"
+
+METADATA
+    version: 0.1
+    author: Christian De Britto
+    dataset: Raiz שׁלם no Antigo Testamento — texto massorético (MACULA Hebrew) e King James Version
+END METADATA
+
+DESCRIPTION
+Estudo exegético exaustivo da raiz שׁלם no Antigo Testamento: shalom, o verbo
+shalam, o adjetivo shalem, shelem (a oferta pacífica) e as formas raras e
+aramaicas, 481 ocorrências em 435 versículos, contadas no texto hebraico. A King
+James Version é a versão de leitura e o hebraico, a âncora. Cada ITEM é uma
+relação de uma ocorrência: liga a palavra a outra do recorte segundo a gramática
+do texto, com o trecho que a fundamenta. Os nós são lemas hebraicos do próprio
+texto. O objetivo é mostrar em que contextos a palavra aparece, a partir do que
+o texto diz, sem uma grade de categorias aplicada de antemão.
+END DESCRIPTION
+
+END PROJECT

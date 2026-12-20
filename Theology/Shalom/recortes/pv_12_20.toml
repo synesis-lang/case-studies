@@ -1,0 +1,44 @@
+# Recorte Pv 12.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_12_20"
+versos = "Pv 12.20"
+passage = "Pro 12:20"
+contexto = "Pv 12.17-23"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 12.20"
+kjv = "Deceit is in the heart of them that imagine evil: but to the counsellors of peace is joy."
+he = "מִרְמָה בְּלֶב־חֹרְשֵׁי רָע וּלְיֹעֲצֵי שָׁלוֹם שִׂמְחָה׃"
+translit = "mirmah belev chorshe ra ulyoatse shalom simchah"
+contexto_referencia = "Pv 12.17-23"
+contexto_kjv = "(17) He that speaketh truth sheweth forth righteousness: but a false witness deceit. (18) There is that speaketh like the piercings of a sword: but the tongue of the wise is health. (19) The lip of truth shall be established for ever: but a lying tongue is but for a moment. (20) Deceit is in the heart of them that imagine evil: but to the counsellors of peace is joy. (21) There shall no evil happen to the just: but the wicked shall be filled with mischief. (22) Lying lips are abomination to the LORD: but they that deal truly are his delight. (23) A prudent man concealeth knowledge: but the heart of fools proclaimeth foolishness."
+
+[palavras]
+lista = [
+    "1 | mirmah | NÓ mirmah | subst. | deceit",
+    "2 | belev | NÓ lev | subst. | heart",
+    "3 | chorshe | NÓ charesh | verbo | of [those who] devise | objeto: ra",
+    "4 | ra | NÓ ra | adj. | (of) evil",
+    "5 | ulyoatse | NÓ yaats | verbo | counselors",
+    "6 | shalom | NÓ shalom | subst. | of peace",
+    "7 | simchah | NÓ simchah | subst. | joy",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 מִרְמָה", "2 בְּלֶב־", "3 חֹרְשֵׁי", "4 רָע", "5 וּלְיֹעֲצֵי", "6 שָׁלוֹם", "7 שִׂמְחָה"]
+morfologia = ["1 mirmah Ncfsa", "2 lev Ncmsc", "3 charesh Vqrmpc", "4 ra Aamsa", "5 yaats Vqrmpc", "6 shalom Ncmsa", "7 simchah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Pv 12.20"
+palavra = 6
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of peace"

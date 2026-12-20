@@ -1,0 +1,63 @@
+SOURCE @lv_7_21
+END SOURCE
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    passage: Lev 7:21
+    palavra: 18
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tocou coisa impura não pode comer da oferta
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of peace offerings, which pertain unto the LORD
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר לַיהוָה
+    evidencia: A preposição 'unto' em kjv traduz a preposição hebraica 'la' (lamed) em 'asher layhvah' (que é para yhwh), que designa a quem pertence shelem (sacrifício). O relativo 'asher' liga shelem a yhwh como proprietário.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: O termo kjv 'offerings' traduz shelem (sacrifício pacífico); a expressão completa 'peace offerings' inclui a tradução de sheqets (palavra 13) como 'abominable'.
+    estado: proposed
+END ITEM
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    passage: Lev 7:21
+    palavra: 18
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tocou coisa impura não pode comer da oferta
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of peace offerings
+    trecho_he: מִבְּשַׂר־זֶבַח הַשְּׁלָמִים
+    evidencia: O substantivo 'flesh' em kjv traduz 'basar' (mibsar, palavra 16), no estado construto ligado a shelem (sacrifício) pela sequência de genitivo: 'mibsar zevach hashelamim' (carne do sacrifício das ofertas pacíficas).
+    chain: shelem -> ASSOCIA_SE_A -> basar
+    nota: O ITEM registra a relação entre shelem e basar (carne), que aparece no estado construto imediatamente anterior designando a parte comestível do sacrifício.
+    estado: to_confirm
+    revisao: Revisão automática: 'mibsar zevach hashelamim' é cadeia de genitivos ('carne do sacrifício das paz'), não coordenação explícita; só vale como série se a anotação tratar a cadeia como série.
+END ITEM
+
+ITEM @lv_7_21
+    verso: Lv 7.21
+    passage: Lev 7:21
+    palavra: 18
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: quem tocou coisa impura não pode comer da oferta
+    contexto: oferta
+    trecho_kjv: the flesh of the sacrifice of peace offerings, which pertain unto the LORD
+    trecho_he: זֶבַח הַשְּׁלָמִים
+    evidencia: 'zevach hashelamim' liga diretamente 'sacrifício' e 'paz'
+    chain: shelem -> ASSOCIA_SE_A -> zevach
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

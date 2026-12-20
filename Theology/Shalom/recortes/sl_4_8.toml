@@ -1,0 +1,46 @@
+# Recorte Sl 4.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_4_8"
+versos = "Sl 4.8"
+passage = "Psa 4:8"
+contexto = "Sl 4.5-5.2"
+verso_hebraico = "4.9"
+observacao = ""
+
+[texto]
+referencia = "Sl 4.8"
+kjv = "I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety."
+he = "בְּשָׁלוֹם יַחְדָּו אֶשְׁכְּבָה וְאִישָׁן כִּי־אַתָּה יְהוָה לְבָדָד לָבֶטַח תּוֹשִׁיבֵנִי׃"
+translit = "beshalom yachdav eshkevah veishan ki atah YHWH levadad lavetach toshiveni"
+contexto_referencia = "Sl 4.5-5.2"
+contexto_kjv = "(5) Offer the sacrifices of righteousness, and put your trust in the LORD. (6) There be many that say, Who will shew us any good? LORD, lift thou up the light of thy countenance upon us. (7) Thou hast put gladness in my heart, more than in the time that their corn and their wine increased. (8) I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety. (1) Give ear to my words, O LORD, consider my meditation. (2) Hearken unto the voice of my cry, my King, and my God: for unto thee will I pray."
+
+[palavras]
+lista = [
+    "1 | beshalom | NÓ shalom | subst. | peace",
+    "3 | eshkevah | NÓ shakhav | verbo | I will lie down | sujeito: david",
+    "4 | veishan | NÓ yashen | verbo | I will sleep | sujeito: david",
+    "6 | atah | pronome 'you' = yhwh",
+    "7 | YHWH | NÓ yhwh | subst. | O Yahweh",
+    "8 | levadad | NÓ badad | subst. | alone",
+    "9 | lavetach | NÓ betach | subst. | security",
+    "10 | toshiveni | NÓ yashav | verbo | you",
+    "10 | toshiveni | pronome 'caused me to dwell' = david",
+]
+referentes_fora_do_verso = ["david"]
+nomes_no_contexto = ["nechilot"]
+
+[analise]
+formas = ["1 בְּשָׁלוֹם", "2 יַחְדָּו", "3 אֶשְׁכְּבָה", "4 וְאִישָׁן", "5 כִּי־", "6 אַתָּה", "7 יְהוָה", "8 לְבָדָד", "9 לָבֶטַח", "10 תּוֹשִׁיבֵנִי"]
+morfologia = ["1 shalom Ncmsa", "3 shakhav Vqh1cs", "4 yashen Vqi1cs", "7 yhwh Np", "8 badad Ncmsa", "9 betach Ncmsa", "10 yashav Vhi2ms sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 4.8"
+palavra = 1
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

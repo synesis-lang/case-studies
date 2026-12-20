@@ -1,0 +1,22 @@
+SOURCE @ct_8_10
+END SOURCE
+
+ITEM @ct_8_10
+    verso: Ct 8.10
+    passage: Sng 8:10
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: favour
+    polaridade: afirmada
+    alcance: aberto
+    situacao: jovem diz que achou favor aos olhos do amado
+    contexto: convivio
+    trecho_kjv: then was I in his eyes as one that found favour
+    trecho_he: כְּמוֹצְאֵת שָׁלוֹם
+    evidencia: kemotset (yts) é particípio que qualifica o sujeito da oração (achot) e tem shalom como objeto direto: 'como uma que encontra shalom'. O verbo encontrar (yts) liga o objeto shalom ao sujeito que o encontra.
+    chain: matsa -> INCIDE_SOBRE -> shalom
+    nota: A KJV traduz shalom como 'favour' (favor), não 'peace'; o hebraico tem shalom como objeto do verbo encontrar (yts).
+    estado: proposed
+END ITEM

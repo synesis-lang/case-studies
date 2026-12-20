@@ -1,0 +1,48 @@
+# Recorte Lv 7.14 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_7_14"
+versos = "Lv 7.14"
+passage = "Lev 7:14"
+contexto = "Lv 7.11-17"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 7.14"
+kjv = "And of it he shall offer one out of the whole oblation for an heave offering unto the LORD, and it shall be the priest's that sprinkleth the blood of the peace offerings."
+he = "וְהִקְרִיב מִמֶּנּוּ אֶחָד מִכָּל־קָרְבָּן תְּרוּמָה לַיהוָה לַכֹּהֵן הַזֹּרֵק אֶת־דַּם הַשְּׁלָמִים לוֹ יִהְיֶה׃"
+translit = "vehiqriv mimenu echad mikal qarban terumah layhvah lakohen hazoreq et dam hashelamim lo yihyeh"
+contexto_referencia = "Lv 7.11-17"
+contexto_kjv = "(11) And this is the law of the sacrifice of peace offerings, which he shall offer unto the LORD. (12) If he offer it for a thanksgiving, then he shall offer with the sacrifice of thanksgiving unleavened cakes mingled with oil, and unleavened wafers anointed with oil, and cakes mingled with oil, of fine flour, fried. (13) Besides the cakes, he shall offer for his offering leavened bread with the sacrifice of thanksgiving of his peace offerings. (14) And of it he shall offer one out of the whole oblation for an heave offering unto the LORD, and it shall be the priest's that sprinkleth the blood of the peace offerings. (15) And the flesh of the sacrifice of his peace offerings for thanksgiving shall be eaten the same day that it is offered; he shall not leave any of it until the morning. (16) But if the sacrifice of his offering be a vow, or a voluntary offering, it shall be eaten the same day that he offereth his sacrifice: and on the morrow also the remainder of it shall be eaten: (17) But the remainder of the flesh of the sacrifice on the third day shall be burnt with fire."
+
+[palavras]
+lista = [
+    "1 | vehiqriv | NÓ qarav | verbo | he will present | sujeito: ish",
+    "2 | mimenu | pronome 'it' = qorban",
+    "4 | mikal | NÓ kol | subst. | every",
+    "5 | qarban | NÓ qorban | subst. | present",
+    "6 | terumah | NÓ terumah | subst. | a contribution",
+    "7 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "8 | lakohen | NÓ kohen | subst. | priest",
+    "9 | hazoreq | NÓ zaraq | verbo | sprinkles | objeto: dam",
+    "11 | dam | NÓ dam | subst. | the blood",
+    "12 | hashelamim | NÓ shelem | subst. | the peace offerings",
+    "14 | yihyeh | NÓ hayah | verbo | it will belong",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְהִקְרִיב", "2 מִמֶּנּוּ", "3 אֶחָד", "4 מִכָּל־", "5 קָרְבָּן", "6 תְּרוּמָה", "7 לַיהוָה", "8 לַכֹּהֵן", "9 הַזֹּרֵק", "10 אֶת־", "11 דַּם", "12 הַשְּׁלָמִים", "13 לוֹ", "14 יִהְיֶה"]
+morfologia = ["1 qarav Vhq3ms", "4 kol Ncmsc", "5 qorban Ncmsa", "6 terumah Ncfsa", "7 yhwh Np", "8 kohen Ncmsa", "9 zaraq Vqrmsa", "11 dam Ncmsc", "12 shelem Ncmpa", "14 hayah Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Lv 7.14"
+palavra = 12
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

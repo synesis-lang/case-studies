@@ -1,0 +1,42 @@
+SOURCE @is_55_12
+END SOURCE
+
+ITEM @is_55_12
+    verso: Is 55.12
+    passage: Isa 55:12
+    palavra: 4
+    forma_he: וּבְשָׁלוֹם
+    translit: uvshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo sai com alegria e é conduzido em paz
+    contexto: promessa; ir_voltar
+    trecho_kjv: For ye shall go out with joy, and be led forth with peace
+    trecho_he: וּבְשָׁלוֹם תּוּבָלוּן
+    evidencia: Em 'uvshalom tuvalun' a paz é a circunstância com que Israel é conduzido; shalom é o meio, e yaval é o verbo — a direção está trocada.
+    chain: shalom -> MEIO_DE -> yaval
+    estado: revised
+    revisao: Revisão automática: antes, yaval MEIO_DE shalom
+END ITEM
+
+ITEM @is_55_12
+    verso: Is 55.12
+    passage: Isa 55:12
+    palavra: 4
+    forma_he: וּבְשָׁלוֹם
+    translit: uvshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo sai com alegria e é conduzido em paz
+    contexto: promessa; ir_voltar
+    trecho_kjv: For ye shall go out with joy, and be led forth with peace
+    trecho_he: בְשִׂמְחָה תֵצֵאוּ וּבְשָׁלוֹם
+    evidencia: O shalom (uvshalom) e a simchah (vesimchah, 'with joy') aparecem coordenados na mesma estrutura preposicional b- e paralelos sintáticos: 'ye shall go out with joy' e 'be led forth with peace'.
+    chain: shalom -> ASSOCIA_SE_A -> simchah
+    nota: Paralelismo sintático: b- + shalom e b- + simchah, coordenados pela conjunção vav- (u-).
+    estado: proposed
+END ITEM

@@ -1,0 +1,42 @@
+SOURCE @is_42_19
+END SOURCE
+
+ITEM @is_42_19
+    verso: Is 42.19
+    passage: Isa 42:19
+    palavra: 11
+    forma_he: כִּמְשֻׁלָּם
+    translit: kimshulam
+    lema: shalam
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: servo de Deus é chamado de cego
+    contexto: alianca
+    trecho_kjv: who is blind as he that is perfect
+    trecho_he: עִוֵּר כִּמְשֻׁלָּם
+    evidencia: O adjetivo blind (iver) é qualificado pela comparação kimshulam (completamente completo), forma verbal do verbo shalam em partício passivo. A pergunta retórica pressupõe que ninguém é tão cego quanto esse. O sujeito implícito da comparação é o que está completo (shalem), referenciado pelo próprio verbo.
+    chain: shalam -> ASSOCIA_SE_A -> iver
+    nota: A forma kimshulam é um partício passivo do verbo shalam, traduzido como 'perfect' na KJV. A preposição ke- liga a cegueira do servo à completude do sujeito da comparação.
+    estado: proposed
+END ITEM
+
+ITEM @is_42_19
+    verso: Is 42.19
+    passage: Isa 42:19
+    palavra: 11
+    forma_he: כִּמְשֻׁלָּם
+    translit: kimshulam
+    lema: shalam
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: servo de Deus é chamado de cego
+    contexto: alianca
+    trecho_kjv: Who is blind, but my servant? or deaf, as my messenger that I sent? who is blind as he that is perfect, and blind as the LORD's servant?
+    trecho_he: כִּמְשֻׁלָּם וְעִוֵּר כְּעֶבֶד
+    evidencia: 'iver kimshulam veiver keeved YHWH' — os dois comparadores da série ('as he that is perfect' / 'as the LORD's servant') aparecem em paralelismo
+    chain: shalam -> ASSOCIA_SE_A -> eved
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

@@ -1,0 +1,23 @@
+SOURCE @pv_19_17
+END SOURCE
+
+ITEM @pv_19_17
+    verso: Pv 19.17
+    palavra: 6
+    lema: shalam
+    termo_kjv: again
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete retribuir ao que emprestou ao pobre
+    trecho_kjv: He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.
+    evidencia: yhwh é o sujeito do verbo yeshalem (shalam), que paga o gemul (recompensa) do que o homem deu ao pobre; lo é o sufixo pronominal que se refere a chanan (o que mostra favor), o beneficiário do pagamento.
+    chain: yhwh -> CONCEDE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> DIRIGE_SE_A -> chanan
+    nota: A KJV traduz yeshalem como 'pay him again', sem correspondente direto para o verbo shalam.
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    trecho_he: וּגְמֻלוֹ יְשַׁלֶּם־לוֹ
+    passage: Pro 19:17
+    contexto: Pv 19.14-20
+    estado: proposed
+END ITEM

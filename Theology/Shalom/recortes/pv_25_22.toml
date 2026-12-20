@@ -1,0 +1,45 @@
+# Recorte Pv 25.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_25_22"
+versos = "Pv 25.22"
+passage = "Pro 25:22"
+contexto = "Pv 25.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 25.22"
+kjv = "For thou shalt heap coals of fire upon his head, and the LORD shall reward thee."
+he = "כִּי גֶחָלִים אַתָּה חֹתֶה עַל־רֹאשׁוֹ וַיהוָה יְשַׁלֶּם־לָךְ׃"
+translit = "ki gechalim atah choteh al rosho vayhvah yeshalem lakh"
+contexto_referencia = "Pv 25.19-25"
+contexto_kjv = "(19) Confidence in an unfaithful man in time of trouble is like a broken tooth, and a foot out of joint. (20) As he that taketh away a garment in cold weather, and as vinegar upon nitre, so is he that singeth songs to an heavy heart. (21) If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink: (22) For thou shalt heap coals of fire upon his head, and the LORD shall reward thee. (23) The north wind driveth away rain: so doth an angry countenance a backbiting tongue. (24) It is better to dwell in the corner of the housetop, than with a brawling woman and in a wide house. (25) As cold waters to a thirsty soul, so is good news from a far country."
+
+[palavras]
+lista = [
+    "2 | gechalim | NÓ gachal | subst. | burning coals",
+    "3 | atah | pronome 'you' = ben_n",
+    "4 | choteh | NÓ chatah | verbo | [will be] snatching up | objeto: gachal",
+    "6 | rosho | NÓ rosh | subst. | head",
+    "6 | rosho | pronome 'his' = sane",
+    "7 | vayhvah | NÓ yhwh | subst. | Yahweh",
+    "8 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: yhwh",
+    "9 | lakh | pronome 'you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n", "sane"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 גֶחָלִים", "3 אַתָּה", "4 חֹתֶה", "5 עַל־", "6 רֹאשׁוֹ", "7 וַיהוָה", "8 יְשַׁלֶּם־", "9 לָךְ"]
+morfologia = ["2 gachal Ncbpa", "4 chatah Vqrmsa", "6 rosh Ncmsc sufixo", "7 yhwh Np", "8 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Pv 25.22"
+palavra = 8
+forma_he = "יְשַׁלֶּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "reward"
+glosa = "he will repay"

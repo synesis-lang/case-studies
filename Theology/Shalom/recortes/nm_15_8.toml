@@ -1,0 +1,46 @@
+# Recorte Nm 15.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "nm_15_8"
+versos = "Nm 15.8"
+passage = "Num 15:8"
+contexto = "Nm 15.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Nm 15.8"
+kjv = "And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD:"
+he = "וְכִי־תַעֲשֶׂה בֶן־בָּקָר עֹלָה אוֹ־זָבַח לְפַלֵּא־נֶדֶר אוֹ־שְׁלָמִים לַיהוָה׃"
+translit = "vekhi taaseh ven baqar olah o zavach lefale neder o shelamim layhvah"
+contexto_referencia = "Nm 15.5-11"
+contexto_kjv = "(5) And the fourth part of an hin of wine for a drink offering shalt thou prepare with the burnt offering or sacrifice, for one lamb. (6) Or for a ram, thou shalt prepare for a meat offering two tenth deals of flour mingled with the third part of an hin of oil. (7) And for a drink offering thou shalt offer the third part of an hin of wine, for a sweet savour unto the LORD. (8) And when thou preparest a bullock for a burnt offering, or for a sacrifice in performing a vow, or peace offerings unto the LORD: (9) Then shall he bring with a bullock a meat offering of three tenth deals of flour mingled with half an hin of oil. (10) And thou shalt bring for a drink offering half an hin of wine, for an offering made by fire, of a sweet savour unto the LORD. (11) Thus shall it be done for one bullock, or for one ram, or for a lamb, or a kid."
+
+[palavras]
+lista = [
+    "2 | taaseh | NÓ asah | verbo | you will offer | sujeito: ben_n; objeto: ben_n",
+    "3 | ven | NÓ ben_n | subst. | a young one",
+    "4 | baqar | NÓ baqar | subst. | of [the] herd",
+    "5 | olah | NÓ olah | subst. | a burnt offering",
+    "7 | zavach | NÓ zevach | subst. | a sacrifice",
+    "8 | lefale | NÓ pala | verbo | fulfill | sujeito: ben_n; objeto: neder, shelem",
+    "9 | neder | NÓ neder | subst. | a vow",
+    "11 | shelamim | NÓ shelem | subst. | peace offerings",
+    "12 | layhvah | NÓ yhwh | subst. | Yahweh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְכִי־", "2 תַעֲשֶׂה", "3 בֶן־", "4 בָּקָר", "5 עֹלָה", "6 אוֹ־", "7 זָבַח", "8 לְפַלֵּא־", "9 נֶדֶר", "10 אוֹ־", "11 שְׁלָמִים", "12 לַיהוָה"]
+morfologia = ["2 asah Vqi2ms", "3 ben_n Ncmsc", "4 baqar Ncbsa", "5 olah Ncfsa", "7 zevach Ncmsa", "8 pala Vpc", "9 neder Ncmsa", "11 shelem Ncmpa", "12 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Nm 15.8"
+palavra = 11
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

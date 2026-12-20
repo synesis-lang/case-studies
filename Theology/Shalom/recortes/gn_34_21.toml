@@ -1,0 +1,59 @@
+# Recorte Gn 34.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_34_21"
+versos = "Gn 34.21"
+passage = "Gen 34:21"
+contexto = "Gn 34.18-24"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 34.21"
+kjv = "These men are peaceable with us; therefore let them dwell in the land, and trade therein; for the land, behold, it is large enough for them; let us take their daughters to us for wives, and let us give them our daughters."
+he = "הָאֲנָשִׁים הָאֵלֶּה שְׁלֵמִים הֵם אִתָּנוּ וְיֵשְׁבוּ בָאָרֶץ וְיִסְחֲרוּ אֹתָהּ וְהָאָרֶץ הִנֵּה רַחֲבַת־יָדַיִם לִפְנֵיהֶם אֶת־בְּנֹתָם נִקַּח־לָנוּ לְנָשִׁים וְאֶת־בְּנֹתֵינוּ נִתֵּן לָהֶם׃"
+translit = "haanashim haeleh shelemim hem itanu veyeshvu vaarets veyischaru otah vehaarets hineh rachavat yadayim lifnehem et benotam niqach lanu lenashim veet benotenu niten lahem"
+contexto_referencia = "Gn 34.18-24"
+contexto_kjv = "(18) And their words pleased Hamor, and Shechem Hamor's son. (19) And the young man deferred not to do the thing, because he had delight in Jacob's daughter: and he was more honourable than all the house of his father. (20) And Hamor and Shechem his son came unto the gate of their city, and communed with the men of their city, saying, (21) These men are peaceable with us; therefore let them dwell in the land, and trade therein; for the land, behold, it is large enough for them; let us take their daughters to us for wives, and let us give them our daughters. (22) Only herein will the men consent unto us for to dwell with us, to be one people, if every male among us be circumcised, as they are circumcised. (23) Shall not their cattle and their substance and every beast of theirs be ours? only let us consent unto them, and they will dwell with us. (24) And unto Hamor and unto Shechem his son hearkened all that went out of the gate of his city; and every male was circumcised, all that went out of the gate of his city."
+
+[palavras]
+lista = [
+    "1 | haanashim | NÓ ish | subst. | men",
+    "2 | haeleh | pronome 'these' = yaaqov, ben_n",
+    "3 | shelemim | NÓ shalem | adj. | [are] at peace",
+    "4 | hem | pronome 'they' = ish",
+    "5 | itanu | pronome 'us' = chamor_n, shekhem_n, ish",
+    "6 | veyeshvu | NÓ yashav | verbo | let them dwell | sujeito: ish",
+    "7 | vaarets | NÓ erets | subst. | land",
+    "8 | veyischaru | NÓ sachar_v | verbo | let them go about in | sujeito: ish",
+    "10 | vehaarets | NÓ erets | subst. | land",
+    "12 | rachavat | NÓ rachav_a | adj. | [is] broad",
+    "13 | yadayim | NÓ yad | subst. | of both sides",
+    "14 | lifnehem | NÓ paneh | subst. | ",
+    "14 | lifnehem | pronome 'them' = ish",
+    "16 | benotam | NÓ bat | subst. | daughters",
+    "16 | benotam | pronome 'their' = ish",
+    "17 | niqach | NÓ laqach | verbo | we will take | sujeito: chamor_n, shekhem_n, ish; objeto: bat",
+    "18 | lanu | pronome 'ourselves' = chamor_n, shekhem_n, ish",
+    "19 | lenashim | NÓ ishah | subst. | wives",
+    "21 | benotenu | NÓ bat | subst. | daughters",
+    "21 | benotenu | pronome 'our' = chamor_n, shekhem_n, ish",
+    "22 | niten | NÓ natan_v | verbo | we will give | sujeito: chamor_n, shekhem_n, ish; objeto: bat",
+    "23 | lahem | pronome 'them' = ish",
+]
+referentes_fora_do_verso = ["ben_n", "chamor_n", "shekhem_n", "yaaqov"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 הָאֲנָשִׁים", "2 הָאֵלֶּה", "3 שְׁלֵמִים", "4 הֵם", "5 אִתָּנוּ", "6 וְיֵשְׁבוּ", "7 בָאָרֶץ", "8 וְיִסְחֲרוּ", "9 אֹתָהּ", "10 וְהָאָרֶץ", "11 הִנֵּה", "12 רַחֲבַת־", "13 יָדַיִם", "14 לִפְנֵיהֶם", "15 אֶת־", "16 בְּנֹתָם", "17 נִקַּח־", "18 לָנוּ", "19 לְנָשִׁים", "20 וְאֶת־", "21 בְּנֹתֵינוּ", "22 נִתֵּן", "23 לָהֶם"]
+morfologia = ["1 ish Ncmpa", "3 shalem Aampa", "6 yashav Vqi3mp", "7 erets Ncbsa", "8 sachar_v Vqi3mp", "10 erets Ncbsa", "12 rachav_a Aafsc", "13 yad Ncbda", "14 paneh Ncbpc sufixo", "16 bat Ncfpc sufixo", "17 laqach Vqi1cp", "19 ishah Ncfpa", "21 bat Ncfpc sufixo", "22 natan_v Vqi1cp"]
+
+[[ocorrencias]]
+verso = "Gn 34.21"
+palavra = 3
+forma_he = "שְׁלֵמִים"
+translit = "shelemim"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aampa"
+termo_kjv = "peaceable"
+glosa = "[are] at peace"

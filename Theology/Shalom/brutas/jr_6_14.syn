@@ -1,0 +1,62 @@
+SOURCE @jr_6_14
+END SOURCE
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    palavra: 8
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas proclamaam 'paz, paz' ao povo
+    trecho_kjv: saying, Peace, peace
+    evidencia: [implícito] o sujeito de lemor (amar) são os profetas (navi) do v.13; shalom (palavra 8) é o objeto direto da declaração repetida.
+    chain: navi -> ANUNCIA -> shalom
+    nota: As palavras 8 e 9 formam a repetição hebraica 'shalom, shalom'; a primeira e a segunda recebem o mesmo tipo de relação.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לֵאמֹר שָׁלוֹם
+    passage: Jer 6:14
+    contexto: Jr 6.11-17
+    estado: proposed
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas proclamaam 'paz, paz' ao povo
+    trecho_kjv: saying, Peace, peace
+    evidencia: [implícito] o sujeito de lemor (amar) são os profetas (navi) do v.13; shalom (palavra 9) é o objeto direto da declaração repetida.
+    chain: navi -> ANUNCIA -> shalom
+    nota: Segunda ocorrência da repetição 'shalom, shalom'; mesma relação da palavra 8.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם שָׁלוֹם
+    passage: Jer 6:14
+    contexto: Jr 6.11-17
+    estado: proposed
+END ITEM
+
+ITEM @jr_6_14
+    verso: Jr 6.14
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: texto afirma que não há paz
+    trecho_kjv: when there is no peace
+    evidencia: ve'een (w-+ein, 'e não há') é a negação existencial; shalom (palavra 11) é o objeto da ausência declarada.
+    chain: shalom -> REMOVE -> shalom
+    nota: A negação ein declara a ausência de shalom; a cadeia REMOVE registra o que o texto afirma sobre a paz.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאֵין שָׁלוֹם
+    passage: Jer 6:14
+    contexto: Jr 6.11-17
+    estado: proposed
+END ITEM

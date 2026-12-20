@@ -1,0 +1,45 @@
+# Recorte Jó 34.33 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_34_33"
+versos = "Jó 34.33"
+passage = "Job 34:33"
+contexto = "Jó 34.30-36"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 34.33"
+kjv = "Should it be according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I: therefore speak what thou knowest."
+he = "הַמֵעִמְּךָ יְשַׁלְמֶנָּה כִּי־מָאַסְתָּ כִּי־אַתָּה תִבְחַר וְלֹא־אָנִי וּמַה־יָדַעְתָּ דַבֵּר׃"
+translit = "hameimekha yeshalmenah ki maasta ki atah tivchar velo ani umah yadata daber"
+contexto_referencia = "Jó 34.30-36"
+contexto_kjv = "(30) That the hypocrite reign not, lest the people be ensnared. (31) Surely it is meet to be said unto God, I have borne chastisement, I will not offend any more: (32) That which I see not teach thou me: if I have done iniquity, I will do no more. (33) Should it be according to thy mind? he will recompense it, whether thou refuse, or whether thou choose; and not I: therefore speak what thou knowest. (34) Let men of understanding tell me, and let a wise man hearken unto me. (35) Job hath spoken without knowledge, and his words were without wisdom. (36) My desire is that Job may be tried unto the end because of his answers for wicked men."
+
+[palavras]
+lista = [
+    "1 | hameimekha | pronome 'you' = iyov",
+    "2 | yeshalmenah | NÓ shalam | verbo | will | sujeito: el",
+    "4 | maasta | NÓ maas | verbo | you have rejected | sujeito: iyov",
+    "6 | atah | pronome 'you' = iyov",
+    "7 | tivchar | NÓ bachar | verbo | you will choose",
+    "9 | ani | pronome 'I' = elihu",
+    "11 | yadata | NÓ yada | verbo | do you know | sujeito: iyov",
+    "12 | daber | NÓ davar_v | verbo | speak | sujeito: iyov; objeto: yada",
+]
+referentes_fora_do_verso = ["el", "elihu", "iyov"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 הַמֵעִמְּךָ", "2 יְשַׁלְמֶנָּה", "3 כִּי־", "4 מָאַסְתָּ", "5 כִּי־", "6 אַתָּה", "7 תִבְחַר", "8 וְלֹא־", "9 אָנִי", "10 וּמַה־", "11 יָדַעְתָּ", "12 דַבֵּר"]
+morfologia = ["2 shalam Vpi3ms sufixo", "4 maas Vqp2ms", "7 bachar Vqi2ms", "11 yada Vqp2ms", "12 davar_v Vpv2ms"]
+
+[[ocorrencias]]
+verso = "Jó 34.33"
+palavra = 2
+forma_he = "יְשַׁלְמֶנָּה"
+translit = "yeshalmenah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "recompense"
+glosa = "will"

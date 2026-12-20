@@ -1,0 +1,22 @@
+SOURCE @dt_27_6
+END SOURCE
+
+ITEM @dt_27_6
+    verso: Dt 27.6
+    palavra: 2
+    lema: shalem
+    termo_kjv: whole
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: instrução para construir altar com pedras inteiras
+    trecho_kjv: Thou shalt build the altar of the LORD thy God of whole stones
+    evidencia: shelemot (shalem) é adjetivo que qualifica avanim (stones), descrevendo a qualidade das pedras do altar (mizbeach); a construção (tivneh, banah) é o verbo da oração, e as pedras são o material dela.
+    chain: shalem -> QUALIFICA -> avanim
+    nota: A KJV traduz shelemot como "whole", não como "complete"; o hebraico diz literally "pedras completas/inteiras", referindo-se a pedras não cortadas por ferramenta de ferro (cf. Dt 27.5).
+    forma_he: שְׁלֵמוֹת
+    translit: shelemot
+    trecho_he: אֲבָנִים שְׁלֵמוֹת תִּבְנֶה אֶת־מִזְבַּח
+    passage: Deu 27:6
+    contexto: Dt 27.3-9
+    estado: proposed
+END ITEM

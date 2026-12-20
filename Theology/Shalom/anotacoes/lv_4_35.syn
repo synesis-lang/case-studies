@@ -1,0 +1,22 @@
+SOURCE @lv_4_35
+END SOURCE
+
+ITEM @lv_4_35
+    verso: Lv 4.35
+    passage: Lev 4:35
+    palavra: 10
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: gordura é retirada como na oferta pacífica
+    contexto: oferta
+    trecho_kjv: as the fat of the lamb is taken away from the sacrifice of the peace offerings
+    trecho_he: מִזֶּבַח הַשְּׁלָמִים
+    evidencia: O shelem é genitivo de zevach ('mizevach hashelamim', 'a oferta de paz'), qualificado tipo da oferta, não o meio do verbo sur.
+    chain: shelem -> QUALIFICA -> zevach
+    estado: revised
+    revisao: Revisão automática: antes, shelem MEIO_DE sur
+END ITEM

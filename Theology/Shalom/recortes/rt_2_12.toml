@@ -1,0 +1,63 @@
+# Recorte Rt 2.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "rt_2_12"
+versos = "Rt 2.12"
+passage = "Rut 2:12"
+contexto = "Rt 2.9-15"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Rt 2.12"
+kjv = "The LORD recompense thy work, and a full reward be given thee of the LORD God of Israel, under whose wings thou art come to trust."
+he = "יְשַׁלֵּם יְהוָה פָּעֳלֵךְ וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה מֵעִם יְהוָה אֱלֹהֵי יִשְׂרָאֵל אֲשֶׁר־בָּאת לַחֲסוֹת תַּחַת־כְּנָפָיו׃"
+translit = "yeshalem YHWH paolekh uthi maskurtekh shelemah meim YHWH elohe yisrael asher bat lachasot tachat kenafayv"
+contexto_referencia = "Rt 2.9-15"
+contexto_kjv = "(9) Let thine eyes be on the field that they do reap, and go thou after them: have I not charged the young men that they shall not touch thee? and when thou art athirst, go unto the vessels, and drink of that which the young men have drawn. (10) Then she fell on her face, and bowed herself to the ground, and said unto him, Why have I found grace in thine eyes, that thou shouldest take knowledge of me, seeing I am a stranger? (11) And Boaz answered and said unto her, It hath fully been shewed me, all that thou hast done unto thy mother in law since the death of thine husband: and how thou hast left thy father and thy mother, and the land of thy nativity, and art come unto a people which thou knewest not heretofore. (12) The LORD recompense thy work, and a full reward be given thee of the LORD God of Israel, under whose wings thou art come to trust. (13) Then she said, Let me find favour in thy sight, my lord; for that thou hast comforted me, and for that thou hast spoken friendly unto thine handmaid, though I be not like unto one of thine handmaidens. (14) And Boaz said unto her, At mealtime come thou hither, and eat of the bread, and dip thy morsel in the vinegar. And she sat beside the reapers: and he reached her parched corn, and she did eat, and was sufficed, and left. (15) And when she was risen up to glean, Boaz commanded his young men, saying, Let her glean even among the sheaves, and reproach her not:"
+
+[palavras]
+lista = [
+    "1 | yeshalem | NÓ shalam | verbo | may he reward | sujeito: yhwh; objeto: poal",
+    "2 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "3 | paolekh | NÓ poal | subst. | deed[s]",
+    "3 | paolekh | pronome 'your' = rut",
+    "4 | uthi | NÓ hayah | verbo | may it be | sujeito: maskoret",
+    "5 | maskurtekh | NÓ maskoret | subst. | wage[s]",
+    "5 | maskurtekh | pronome 'your' = rut",
+    "6 | shelemah | NÓ shalem | adj. | complete",
+    "8 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "9 | elohe | NÓ elohim | subst. | the God",
+    "10 | yisrael | NÓ yisrael | subst. | of Israel",
+    "12 | bat | NÓ bo | verbo | you have come | sujeito: rut",
+    "13 | lachasot | NÓ chasah | verbo | take refuge | sujeito: rut",
+    "15 | kenafayv | NÓ kanaf | subst. | wings",
+    "15 | kenafayv | pronome 'his' = yhwh",
+]
+referentes_fora_do_verso = ["rut"]
+nomes_no_contexto = ["boaz"]
+
+[analise]
+formas = ["1 יְשַׁלֵּם", "2 יְהוָה", "3 פָּעֳלֵךְ", "4 וּתְהִי", "5 מַשְׂכֻּרְתֵּךְ", "6 שְׁלֵמָה", "7 מֵעִם", "8 יְהוָה", "9 אֱלֹהֵי", "10 יִשְׂרָאֵל", "11 אֲשֶׁר־", "12 בָּאת", "13 לַחֲסוֹת", "14 תַּחַת־", "15 כְּנָפָיו"]
+morfologia = ["1 shalam Vpi3ms", "2 yhwh Np", "3 poal Ncmsc sufixo", "4 hayah Vqj3fs", "5 maskoret Ncfsc sufixo", "6 shalem Aafsa", "8 yhwh Np", "9 elohim Ncmpc", "10 yisrael Np", "12 bo Vqp2fs", "13 chasah Vqc", "15 kanaf Ncfpc sufixo"]
+
+[[ocorrencias]]
+verso = "Rt 2.12"
+palavra = 1
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "recompense"
+glosa = "may he reward"
+
+[[ocorrencias]]
+verso = "Rt 2.12"
+palavra = 6
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "full"
+glosa = "complete"

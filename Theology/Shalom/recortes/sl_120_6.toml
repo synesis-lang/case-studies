@@ -1,0 +1,43 @@
+# Recorte Sl 120.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_120_6"
+versos = "Sl 120.6"
+passage = "Psa 120:6"
+contexto = "Sl 120.3-121.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Sl 120.6"
+kjv = "My soul hath long dwelt with him that hateth peace."
+he = "רַבַּת שָׁכְנָה־לָּהּ נַפְשִׁי עִם שׂוֹנֵא שָׁלוֹם׃"
+translit = "rabat shakhnah lah nafshi im sone shalom"
+contexto_referencia = "Sl 120.3-121.2"
+contexto_kjv = "(3) What shall be given unto thee? or what shall be done unto thee, thou false tongue? (4) Sharp arrows of the mighty, with coals of juniper. (5) Woe is me, that I sojourn in Mesech, that I dwell in the tents of Kedar! (6) My soul hath long dwelt with him that hateth peace. (7) I am for peace: but when I speak, they are for war. (1) I will lift up mine eyes unto the hills, from whence cometh my help. (2) My help cometh from the LORD, which made heaven and earth."
+
+[palavras]
+lista = [
+    "1 | rabat | NÓ rav_a | adj. | much",
+    "2 | shakhnah | NÓ shakhan | verbo | it has dwelt | sujeito: nefesh",
+    "3 | lah | pronome 'itself' = nefesh",
+    "4 | nafshi | NÓ nefesh | subst. | self",
+    "6 | sone | NÓ sane | verbo | [one who] hates | objeto: shalom",
+    "7 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["meshekh", "qedar", "yhwh"]
+
+[analise]
+formas = ["1 רַבַּת", "2 שָׁכְנָה־", "3 לָּהּ", "4 נַפְשִׁי", "5 עִם", "6 שׂוֹנֵא", "7 שָׁלוֹם"]
+morfologia = ["1 rav_a Aafsc", "2 shakhan Vqp3fs", "4 nefesh Ncbsc sufixo", "6 sane Vqrmsc", "7 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 120.6"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

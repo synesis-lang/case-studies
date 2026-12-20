@@ -1,0 +1,102 @@
+SOURCE @1sm_25_6
+END SOURCE
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    palavra: 5
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David saúda Nabal por meio de mensageiros
+    trecho_kjv: Peace be both to thee
+    evidencia: [implícito] david é o remetente da saudação (v.5: "greet him in my name"); shalom é desejado para veatah (naval), o destinatário da fórmula de saudação.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> naval
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאַתָּה שָׁלוֹם
+    passage: 1Sa 25:6
+    contexto: saudação; bênção
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    palavra: 5
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David saúda Nabal por meio de mensageiros
+    trecho_kjv: Peace be both to thee
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para uvetkha (bayit), a casa de naval.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> bayit
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאַתָּה שָׁלוֹם
+    passage: 1Sa 25:6
+    contexto: saudação; bênção
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    palavra: 5
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David saúda Nabal por meio de mensageiros
+    trecho_kjv: Peace be both to thee
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para vekhol asher lekha (kol), a totalidade dos bens de naval.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> kol
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאַתָּה שָׁלוֹם
+    passage: 1Sa 25:6
+    contexto: saudação; bênção
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    palavra: 7
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David saúda Nabal por meio de mensageiros
+    trecho_kjv: and peace be to thine house
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para uvetkha (bayit), a casa de naval.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> bayit
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וּבֵיתְךָ שָׁלוֹם
+    passage: 1Sa 25:6
+    contexto: saudação; bênção
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    palavra: 11
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: David saúda Nabal por meio de mensageiros
+    trecho_kjv: and peace be unto all that thou hast
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para vekhol asher lekha (kol), a totalidade dos bens de naval.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> kol
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְכֹל אֲשֶׁר־לְךָ שָׁלוֹם
+    passage: 1Sa 25:6
+    contexto: saudação; bênção
+    estado: proposed
+END ITEM

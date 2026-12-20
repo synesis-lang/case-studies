@@ -1,0 +1,43 @@
+# Recorte Pv 22.27 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_22_27"
+versos = "Pv 22.27"
+passage = "Pro 22:27"
+contexto = "Pv 22.24-23.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 22.27"
+kjv = "If thou hast nothing to pay, why should he take away thy bed from under thee?"
+he = "אִם־אֵין־לְךָ לְשַׁלֵּם לָמָּה יִקַּח מִשְׁכָּבְךָ מִתַּחְתֶּיךָ׃"
+translit = "im en lekha leshalem lamah yiqach mishkavkha mitachtekha"
+contexto_referencia = "Pv 22.24-23.1"
+contexto_kjv = "(24) Make no friendship with an angry man; and with a furious man thou shalt not go: (25) Lest thou learn his ways, and get a snare to thy soul. (26) Be not thou one of them that strike hands, or of them that are sureties for debts. (27) If thou hast nothing to pay, why should he take away thy bed from under thee? (28) Remove not the ancient landmark, which thy fathers have set. (29) Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean men. (1) When thou sittest to eat with a ruler, consider diligently what is before thee:"
+
+[palavras]
+lista = [
+    "3 | lekha | pronome 'you' = ben_n",
+    "4 | leshalem | NÓ shalam | verbo | pay | sujeito: ben_n",
+    "6 | yiqach | NÓ laqach | verbo | will anyone take | objeto: mishkav",
+    "7 | mishkavkha | NÓ mishkav | subst. | bed",
+    "7 | mishkavkha | pronome 'your' = ben_n",
+    "8 | mitachtekha | pronome 'you' = ben_n",
+]
+referentes_fora_do_verso = ["ben_n"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אִם־", "2 אֵין־", "3 לְךָ", "4 לְשַׁלֵּם", "5 לָמָּה", "6 יִקַּח", "7 מִשְׁכָּבְךָ", "8 מִתַּחְתֶּיךָ"]
+morfologia = ["4 shalam Vpc", "6 laqach Vqi3ms", "7 mishkav Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Pv 22.27"
+palavra = 4
+forma_he = "לְשַׁלֵּם"
+translit = "leshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpc"
+termo_kjv = "pay"
+glosa = "pay"

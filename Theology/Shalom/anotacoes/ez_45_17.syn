@@ -1,0 +1,122 @@
+SOURCE @ez_45_17
+END SOURCE
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: יַעֲשֶׂה אֶת־הַחַטָּאת וְאֶת־הַמִּנְחָה וְאֶת־הָעוֹלָה וְאֶת־הַשְּׁלָמִים
+    evidencia: he (hu, = nasi) é o sujeito do verbo yaaseh, que prepara os quatro tipos de oferta; hashelamim é o quarto objeto direto coordenado com hachatat, haminchah e haolah.
+    chain: asah -> INCIDE_SOBRE -> shelem
+    nota: KJV traduz shelem como "peace offerings" (plural); o hebraico hashelamim é também plural.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: הַחַטָּאת וְאֶת־הַמִּנְחָה וְאֶת־הָעוֹלָה וְאֶת־הַשְּׁלָמִים
+    evidencia: he (hu, = nasi) é o sujeito do verbo yaaseh, que prepara os quatro tipos de oferta; hashelamim é o quarto objeto direto coordenado com hachatat, haminchah e haolah.
+    chain: shelem -> ASSOCIA_SE_A -> chatat
+    nota: KJV traduz shelem como "peace offerings" (plural); o hebraico hashelamim é também plural.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: הַמִּנְחָה וְאֶת־הָעוֹלָה וְאֶת־הַשְּׁלָמִים
+    evidencia: he (hu, = nasi) é o sujeito do verbo yaaseh, que prepara os quatro tipos de oferta; hashelamim é o quarto objeto direto coordenado com hachatat, haminchah e haolah.
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    nota: KJV traduz shelem como "peace offerings" (plural); o hebraico hashelamim é também plural.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: הָעוֹלָה וְאֶת־הַשְּׁלָמִים
+    evidencia: he (hu, = nasi) é o sujeito do verbo yaaseh, que prepara os quatro tipos de oferta; hashelamim é o quarto objeto direto coordenado com hachatat, haminchah e haolah.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: KJV traduz shelem como "peace offerings" (plural); o hebraico hashelamim é também plural.
+    estado: proposed
+END ITEM
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: הַשְּׁלָמִים לְכַפֵּר
+    evidencia: "veet hashelamim lekhaper" — as ofertas são o meio pelo qual se faz a expiação
+    chain: shelem -> MEIO_DE -> kiper
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    passage: Ezk 45:17
+    palavra: 23
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe deve prover as ofertas das festas
+    contexto: oferta
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    trecho_he: הַשְּׁלָמִים לְכַפֵּר בְּעַד בֵּית
+    evidencia: "lekhaper bead bet yisrael" — as ofertas são oferecidas em favor da casa de Israel
+    chain: shelem -> DIRIGE_SE_A -> bayit
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

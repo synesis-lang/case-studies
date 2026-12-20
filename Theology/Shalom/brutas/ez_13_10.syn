@@ -1,0 +1,82 @@
+SOURCE @ez_13_10
+END SOURCE
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    palavra: 7
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas seduzem o povo dizendo que há paz
+    trecho_kjv: they have seduced my people, saying, Peace
+    evidencia: [implícito] os profetas (navi) são o sujeito do verbo amar (lemor), que introduz a declaração "Peace" (shalom) como conteúdo dito ao povo (am).
+    chain: navi -> ANUNCIA -> shalom
+    nota: O profeta declara que há paz (shalom) como parte da sedução do povo.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: הִטְעוּ אֶת־עַמִּי לֵאמֹר שָׁלוֹם
+    passage: Ezk 13:10
+    contexto: Ez 13.7-13
+    estado: proposed
+END ITEM
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    palavra: 7
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: profetas seduzem o povo dizendo que há paz
+    trecho_kjv: they have seduced my people, saying, Peace
+    evidencia: my people (am) é o objeto do verbo hitu (lideraram a sedução) e destinatário da declaração "Peace" (shalom) dita por meio de amar (lemor).
+    chain: navi -> DIRIGE_SE_A -> am
+    nota: O povo é o destinatário da falsa declaração de paz.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: הִטְעוּ אֶת־עַמִּי לֵאמֹר שָׁלוֹם
+    passage: Ezk 13:10
+    contexto: Ez 13.7-13
+    estado: proposed
+END ITEM
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: texto afirma que não houve paz real
+    trecho_kjv: and there was no peace
+    evidencia: veen (waw negativa + ain) nega a existência de shalom; o sujeito é [implícito] a situação descrita, e shalom é o objeto da negação.
+    chain: shalom -> REMOVE -> shalom
+    nota: A negação de shalom por veen (waw + ain) indica ausência; a relação REMOVE registra que a paz não existe na situação.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאֵין שָׁלוֹם
+    passage: Ezk 13:10
+    contexto: Ez 13.7-13
+    estado: proposed
+END ITEM
+
+ITEM @ez_13_10
+    verso: Ez 13.10
+    palavra: 9
+    lema: shalom
+    termo_kjv: peace
+    polaridade: negada
+    alcance: aberto
+    situacao: texto afirma que não houve paz real
+    trecho_kjv: and there was no peace
+    evidencia: [implícito] a situação descrita (a realidade dos profetas e do povo) é o sujeito implícito da negação veen (waw + ain) que declara ausência de shalom.
+    chain: shalom -> OPOE_SE_A -> shalom
+    nota: A negação veen (waw + ain) cria antítese entre a paz anunciada e a paz real ausente.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְאֵין שָׁלוֹם
+    passage: Ezk 13:10
+    contexto: Ez 13.7-13
+    estado: proposed
+END ITEM

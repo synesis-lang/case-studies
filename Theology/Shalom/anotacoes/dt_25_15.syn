@@ -1,0 +1,124 @@
+SOURCE @dt_25_15
+END SOURCE
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 2
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: But thou shalt have a perfect and just weight
+    trecho_he: אֶבֶן שְׁלֵמָה
+    evidencia: shelemah é o adjetivo que qualifica even (peso), descrevendo a qualidade exigida do peso comercial.
+    chain: shalem -> QUALIFICA -> even
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: proposed
+END ITEM
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 2
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: a perfect and just weight
+    trecho_he: שְׁלֵמָה וָצֶדֶק
+    evidencia: shelemah aparece coordenada com tsedeq pela conjunção vav (vatsedeq), formando par sinônimo com o peso.
+    chain: shalem -> ASSOCIA_SE_A -> tsedeq
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: proposed
+END ITEM
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 2
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: But thou shalt have a perfect and just weight
+    trecho_he: שְׁלֵמָה
+    evidencia: [implícito] thou é o sujeito do verbo yihyeh (haverá/pertencerá); even com a qualificação shelemah deve pertencer a yisrael.
+    chain: yisrael -> EXERCE -> shalem
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: to_confirm
+    revisao: Revisão automática: "yihyeh lakh" — o peso "shelemah" pertence a você, mas shalem qualifica "even", não é dito de yisrael diretamente.
+END ITEM
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 7
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: a perfect and just measure shalt thou have
+    trecho_he: אֵיפָה שְׁלֵמָה
+    evidencia: shelemah é o adjetivo que qualifica efah (medida), descrevendo a qualidade exigida da medida comercial.
+    chain: shalem -> QUALIFICA -> efah
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: proposed
+END ITEM
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 7
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: a perfect and just measure
+    trecho_he: שְׁלֵמָה וָצֶדֶק
+    evidencia: shelemah aparece coordenada com tsedeq pela conjunção vav (vatsedeq), formando par sinônimo com a medida.
+    chain: shalem -> ASSOCIA_SE_A -> tsedeq
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: proposed
+END ITEM
+
+ITEM @dt_25_15
+    verso: Dt 25.15
+    passage: Deu 25:15
+    palavra: 7
+    forma_he: שְׁלֵמָה
+    translit: shelemah
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei exige peso e medida completos e justos no comércio
+    contexto: inteireza; justica
+    trecho_kjv: a perfect and just measure shalt thou have
+    trecho_he: שְׁלֵמָה
+    evidencia: [implícito] thou é o sujeito do verbo yihyeh (haverá/pertencerá); efah com a qualificação shelemah deve pertencer a yisrael.
+    chain: yisrael -> EXERCE -> shalem
+    nota: O adjetivo shelemah qualifica tanto o peso (even) quanto a medida (efah) no mesmo versículo; os dois QUALIFICA são registrados como ITEMs separados (palavra 2 e palavra 7).
+    estado: to_confirm
+    revisao: Revisão automática: "yihyeh lakh" — a medida "shelemah" pertence a você, mas o adjetivo qualifica "efah", não é dito de yisrael.
+END ITEM

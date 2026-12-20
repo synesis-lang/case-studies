@@ -1,0 +1,47 @@
+# Recorte Jz 18.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_18_15"
+versos = "Jz 18.15"
+passage = "Jdg 18:15"
+contexto = "Jz 18.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 18.15"
+kjv = "And they turned thitherward, and came to the house of the young man the Levite, even unto the house of Micah, and saluted him."
+he = "וַיָּסוּרוּ שָׁמָּה וַיָּבֹאוּ אֶל־בֵּית־הַנַּעַר הַלֵּוִי בֵּית מִיכָה וַיִּשְׁאֲלוּ־לוֹ לְשָׁלוֹם׃"
+translit = "vayasuru shamah vayavou el bet hanaar halevi bet mikhah vayishalu lo leshalom"
+contexto_referencia = "Jz 18.12-18"
+contexto_kjv = "(12) And they went up, and pitched in Kirjath-jearim, in Judah: wherefore they called that place Mahaneh-dan unto this day: behold, it is behind Kirjath-jearim. (13) And they passed thence unto mount Ephraim, and came unto the house of Micah. (14) Then answered the five men that went to spy out the country of Laish, and said unto their brethren, Do ye know that there is in these houses an ephod, and teraphim, and a graven image, and a molten image? now therefore consider what ye have to do. (15) And they turned thitherward, and came to the house of the young man the Levite, even unto the house of Micah, and saluted him. (16) And the six hundred men appointed with their weapons of war, which were of the children of Dan, stood by the entering of the gate. (17) And the five men that went to spy out the land went up, and came in thither, and took the graven image, and the ephod, and the teraphim, and the molten image: and the priest stood in the entering of the gate with the six hundred men that were appointed with weapons of war. (18) And these went into Micah's house, and fetched the carved image, the ephod, and the teraphim, and the molten image. Then said the priest unto them, What do ye?"
+
+[palavras]
+lista = [
+    "1 | vayasuru | NÓ sur | verbo | they turned aside | sujeito: ish",
+    "3 | vayavou | NÓ bo | verbo | they came | sujeito: ish",
+    "5 | bet | NÓ bayit | subst. | the house",
+    "6 | hanaar | NÓ naar | subst. | the young man",
+    "7 | halevi | NÓ levi_n | subst. | Levite",
+    "8 | bet | NÓ bayit | subst. | the house",
+    "9 | mikhah | NÓ mikhah | subst. | of Micah",
+    "10 | vayishalu | NÓ shaal | verbo | they asked | sujeito: ish",
+    "11 | lo | pronome 'him' = naar",
+    "12 | leshalom | NÓ shalom | subst. | welfare",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["dan", "efrayim", "layish", "machaneh_n", "qiryat_n", "yehudah"]
+
+[analise]
+formas = ["1 וַיָּסוּרוּ", "2 שָׁמָּה", "3 וַיָּבֹאוּ", "4 אֶל־", "5 בֵּית־", "6 הַנַּעַר", "7 הַלֵּוִי", "8 בֵּית", "9 מִיכָה", "10 וַיִּשְׁאֲלוּ־", "11 לוֹ", "12 לְשָׁלוֹם"]
+morfologia = ["1 sur Vqw3mp", "3 bo Vqw3mp", "5 bayit Ncmsc", "6 naar Ncmsa", "7 levi_n Ngmsa", "8 bayit Ncmsc", "9 mikhah Np", "10 shaal Vqw3mp", "12 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jz 18.15"
+palavra = 12
+forma_he = "לְשָׁלוֹם"
+translit = "leshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "welfare"

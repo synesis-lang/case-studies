@@ -1,0 +1,43 @@
+# Recorte 2Sm 12.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_12_6"
+versos = "2Sm 12.6"
+passage = "2Sa 12:6"
+contexto = "2Sm 12.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 12.6"
+kjv = "And he shall restore the lamb fourfold, because he did this thing, and because he had no pity."
+he = "וְאֶת־הַכִּבְשָׂה יְשַׁלֵּם אַרְבַּעְתָּיִם עֵקֶב אֲשֶׁר עָשָׂה אֶת־הַדָּבָר הַזֶּה וְעַל אֲשֶׁר לֹא־חָמָל׃"
+translit = "veet hakivsah yeshalem arbatayim eqev asher asah et hadavar hazeh veal asher lo chamal"
+contexto_referencia = "2Sm 12.3-9"
+contexto_kjv = "(3) But the poor man had nothing, save one little ewe lamb, which he had bought and nourished up: and it grew up together with him, and with his children; it did eat of his own meat, and drank of his own cup, and lay in his bosom, and was unto him as a daughter. (4) And there came a traveller unto the rich man, and he spared to take of his own flock and of his own herd, to dress for the wayfaring man that was come unto him; but took the poor man's lamb, and dressed it for the man that was come to him. (5) And David's anger was greatly kindled against the man; and he said to Nathan, As the LORD liveth, the man that hath done this thing shall surely die: (6) And he shall restore the lamb fourfold, because he did this thing, and because he had no pity. (7) And Nathan said to David, Thou art the man. Thus saith the LORD God of Israel, I anointed thee king over Israel, and I delivered thee out of the hand of Saul; (8) And I gave thee thy master's house, and thy master's wives into thy bosom, and gave thee the house of Israel and of Judah; and if that had been too little, I would moreover have given unto thee such and such things. (9) Wherefore hast thou despised the commandment of the LORD, to do evil in his sight? thou hast killed Uriah the Hittite with the sword, and hast taken his wife to be thy wife, and hast slain him with the sword of the children of Ammon."
+
+[palavras]
+lista = [
+    "2 | hakivsah | NÓ kivsah | subst. | ewe-lamb",
+    "3 | yeshalem | NÓ shalam | verbo | he will restore | sujeito: ish; objeto: kivsah",
+    "5 | eqev | NÓ eqev | subst. | consequence",
+    "7 | asah | NÓ asah | verbo | he did | sujeito: ish; objeto: davar",
+    "9 | hadavar | NÓ davar | subst. | thing",
+    "14 | chamal | NÓ chamal | verbo | he showed pity | sujeito: ish",
+]
+referentes_fora_do_verso = ["ish"]
+nomes_no_contexto = ["amon_n", "david", "natan", "shaul", "uriyah", "yehudah", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וְאֶת־", "2 הַכִּבְשָׂה", "3 יְשַׁלֵּם", "4 אַרְבַּעְתָּיִם", "5 עֵקֶב", "6 אֲשֶׁר", "7 עָשָׂה", "8 אֶת־", "9 הַדָּבָר", "10 הַזֶּה", "11 וְעַל", "12 אֲשֶׁר", "13 לֹא־", "14 חָמָל"]
+morfologia = ["2 kivsah Ncfsa", "3 shalam Vpi3ms", "5 eqev Ncmsc", "7 asah Vqp3ms", "9 davar Ncmsa", "14 chamal Vqp3ms"]
+
+[[ocorrencias]]
+verso = "2Sm 12.6"
+palavra = 3
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restore"
+glosa = "he will restore"

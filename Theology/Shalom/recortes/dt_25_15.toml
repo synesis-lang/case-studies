@@ -1,0 +1,67 @@
+# Recorte Dt 25.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_25_15"
+versos = "Dt 25.15"
+passage = "Deu 25:15"
+contexto = "Dt 25.12-18"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 25.15"
+kjv = "But thou shalt have a perfect and just weight, a perfect and just measure shalt thou have: that thy days may be lengthened in the land which the LORD thy God giveth thee."
+he = "אֶבֶן שְׁלֵמָה וָצֶדֶק יִהְיֶה־לָּךְ אֵיפָה שְׁלֵמָה וָצֶדֶק יִהְיֶה־לָּךְ לְמַעַן יַאֲרִיכוּ יָמֶיךָ עַל הָאֲדָמָה אֲשֶׁר־יְהוָה אֱלֹהֶיךָ נֹתֵן לָךְ׃"
+translit = "even shelemah vatsedeq yihyeh lakh efah shelemah vatsedeq yihyeh lakh lemaan yaarikhu yamekha al haadamah asher YHWH elohekha noten lakh"
+contexto_referencia = "Dt 25.12-18"
+contexto_kjv = "(12) Then thou shalt cut off her hand, thine eye shall not pity her. (13) Thou shalt not have in thy bag divers weights, a great and a small. (14) Thou shalt not have in thine house divers measures, a great and a small. (15) But thou shalt have a perfect and just weight, a perfect and just measure shalt thou have: that thy days may be lengthened in the land which the LORD thy God giveth thee. (16) For all that do such things, and all that do unrighteously, are an abomination unto the LORD thy God. (17) Remember what Amalek did unto thee by the way, when ye were come forth out of Egypt; (18) How he met thee by the way, and smote the hindmost of thee, even all that were feeble behind thee, when thou wast faint and weary; and he feared not God."
+
+[palavras]
+lista = [
+    "1 | even | NÓ even | subst. | a weight",
+    "2 | shelemah | NÓ shalem | adj. | full",
+    "3 | vatsedeq | NÓ tsedeq | subst. | righteousness",
+    "4 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: even",
+    "5 | lakh | pronome 'you' = yisrael",
+    "6 | efah | NÓ efah | subst. | a measure",
+    "7 | shelemah | NÓ shalem | adj. | full",
+    "8 | vatsedeq | NÓ tsedeq | subst. | righteousness",
+    "9 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: efah",
+    "10 | lakh | pronome 'you' = yisrael",
+    "12 | yaarikhu | NÓ arakh | verbo | they may be long | sujeito: yom",
+    "13 | yamekha | NÓ yom | subst. | days",
+    "13 | yamekha | pronome 'your' = yisrael",
+    "15 | haadamah | NÓ adamah | subst. | land",
+    "17 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "18 | elohekha | NÓ elohim | subst. | God",
+    "18 | elohekha | pronome 'your' = yisrael",
+    "19 | noten | NÓ natan_v | verbo | [is] about to give | sujeito: yhwh; objeto: adamah",
+    "20 | lakh | pronome 'you' = yisrael",
+]
+referentes_fora_do_verso = ["yisrael"]
+nomes_no_contexto = ["amaleq", "mitsrayim"]
+
+[analise]
+formas = ["1 אֶבֶן", "2 שְׁלֵמָה", "3 וָצֶדֶק", "4 יִהְיֶה־", "5 לָּךְ", "6 אֵיפָה", "7 שְׁלֵמָה", "8 וָצֶדֶק", "9 יִהְיֶה־", "10 לָּךְ", "11 לְמַעַן", "12 יַאֲרִיכוּ", "13 יָמֶיךָ", "14 עַל", "15 הָאֲדָמָה", "16 אֲשֶׁר־", "17 יְהוָה", "18 אֱלֹהֶיךָ", "19 נֹתֵן", "20 לָךְ"]
+morfologia = ["1 even Ncfsa", "2 shalem Aafsa", "3 tsedeq Ncmsa", "4 hayah Vqi3ms", "6 efah Ncfsa", "7 shalem Aafsa", "8 tsedeq Ncmsa", "9 hayah Vqi3ms", "12 arakh Vhi3mp", "13 yom Ncmpc sufixo", "15 adamah Ncfsa", "17 yhwh Np", "18 elohim Ncmpc sufixo", "19 natan_v Vqrmsa"]
+
+[[ocorrencias]]
+verso = "Dt 25.15"
+palavra = 2
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "perfect"
+glosa = "full"
+
+[[ocorrencias]]
+verso = "Dt 25.15"
+palavra = 7
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "perfect"
+glosa = "full"

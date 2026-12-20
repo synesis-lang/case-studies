@@ -1,0 +1,42 @@
+SOURCE @sl_34_14
+END SOURCE
+
+ITEM @sl_34_14
+    verso: Sl 34.14
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi instrui o filho a buscar e perseguir
+    trecho_kjv: seek peace, and pursue it
+    evidencia: [implícito] o sujeito de seek (baqash) é ben_n, o filho instruído; shalom é o objeto direto do verbo buscar.
+    chain: ben_n -> DESEJA -> shalom
+    nota: O imperativo baqash marca instrução; o mesmo filho é o sujeito dos verbos anteriores no verso.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: בַּקֵּשׁ שָׁלוֹם
+    passage: Psa 34:14
+    contexto: Sl 34.11-17
+    estado: proposed
+END ITEM
+
+ITEM @sl_34_14
+    verso: Sl 34.14
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Davi instrui o filho a buscar e perseguir
+    trecho_kjv: seek peace, and pursue it
+    evidencia: [implícito] o sujeito de pursue (radaf) é ben_n; o sufixo pronominal em veradfehu (-hu) refere-se a shalom, objeto da perseguição.
+    chain: ben_n -> EXERCE -> radaf -> INCIDE_SOBRE -> shalom
+    nota: O imperativo veradfehu mantém a instrução ao mesmo filho.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְרָדְפֵהוּ
+    passage: Psa 34:14
+    contexto: Sl 34.11-17
+    estado: proposed
+END ITEM

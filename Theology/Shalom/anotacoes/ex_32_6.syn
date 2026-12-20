@@ -1,0 +1,61 @@
+SOURCE @ex_32_6
+END SOURCE
+
+ITEM @ex_32_6
+    verso: Ex 32.6
+    passage: Exo 32:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo festeja diante do bezerro de ouro
+    contexto: oferta
+    trecho_kjv: and brought peace offerings
+    trecho_he: שְׁלָמִים וַיֵּשֶׁב הָעָם
+    evidencia: o sujeito do verbo brought (vayagishu, nagash) é o povo (am), que traz shelem (shelamim) como objeto do verbo de oferecer.
+    chain: am -> CONCEDE -> shelem
+    nota: A KJV traduz shelem apenas como 'offerings'; o hebraico traz shelamim, qualificado pelo contexto de sacrifício.
+    estado: proposed
+END ITEM
+
+ITEM @ex_32_6
+    verso: Ex 32.6
+    passage: Exo 32:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo festeja diante do bezerro de ouro
+    contexto: oferta
+    trecho_kjv: and brought peace offerings
+    trecho_he: עֹלֹת וַיַּגִּשׁוּ שְׁלָמִים
+    evidencia: shelem (shelamim) aparece em série com olah (olot), ambos objetos dos verbos de oferecer (vayagishu e vayaalu), em paralelismo sintático.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    estado: proposed
+END ITEM
+
+ITEM @ex_32_6
+    verso: Ex 32.6
+    passage: Exo 32:6
+    palavra: 6
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo festeja diante do bezerro de ouro
+    contexto: oferta
+    trecho_kjv: and brought peace offerings
+    trecho_he: וַיַּגִּשׁוּ שְׁלָמִים
+    evidencia: "vayagishu shelamim" — trouxeram as ofertas de paz como objeto do verbo
+    chain: nagash -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

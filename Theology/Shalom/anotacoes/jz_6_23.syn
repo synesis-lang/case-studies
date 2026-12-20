@@ -1,0 +1,42 @@
+SOURCE @jz_6_23
+END SOURCE
+
+ITEM @jz_6_23
+    verso: Jz 6.23
+    passage: Jdg 6:23
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Gideão teme morrer por ter visto o anjo, e Deus o acalma
+    contexto: saudacao; seguranca
+    trecho_kjv: And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die
+    trecho_he: יְהוָה שָׁלוֹם
+    evidencia: the LORD (yhwh) é o sujeito do verbo said (amar) e proclama shalom (shalom) como fórmula de saudação; a preposição le (a) indica que shalom é dirigida a Gideon (gidon), o destinatário da fala.
+    chain: yhwh -> ANUNCIA -> shalom
+    nota: Fórmula de saudação hebraica completa: שָׁלוֹם לְךָ (shalom lekha), 'paz para ti'. A KJV traduz 'Peace be unto thee'.
+    estado: proposed
+END ITEM
+
+ITEM @jz_6_23
+    verso: Jz 6.23
+    passage: Jdg 6:23
+    palavra: 4
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Gideão teme morrer por ter visto o anjo, e Deus o acalma
+    contexto: saudacao; seguranca
+    trecho_kjv: And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] him é o sufixo pronominal que se refere a Gideon (gidon), destinatário da saudação shalom (shalom); a preposição le (a) marca gidon como beneficiário.
+    chain: shalom -> DIRIGE_SE_A -> gidon
+    nota: gidon é um nome do contexto (Jz 6.20-26); o sufixo לְךָ (lekha) no hebraico indica explicitamente o destinatário.
+    estado: proposed
+END ITEM

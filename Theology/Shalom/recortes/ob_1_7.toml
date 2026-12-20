@@ -1,0 +1,58 @@
+# Recorte Ob 1.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ob_1_7"
+versos = "Ob 1.7"
+passage = "Oba 1:7"
+contexto = "Ob 1.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ob 1.7"
+kjv = "All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him."
+he = "עַד־הַגְּבוּל שִׁלְּחוּךָ כֹּל אַנְשֵׁי בְרִיתֶךָ הִשִּׁיאוּךָ יָכְלוּ לְךָ אַנְשֵׁי שְׁלֹמֶךָ לַחְמְךָ יָשִׂימוּ מָזוֹר תַּחְתֶּיךָ אֵין תְּבוּנָה בּוֹ׃"
+translit = "ad hagvul shilechukha kol anshe veritekha hishiukha yakhlu lekha anshe shelomekha lachmekha yasimu mazor tachtekha en tevunah bo"
+contexto_referencia = "Ob 1.4-10"
+contexto_kjv = "(4) Though thou exalt thyself as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the LORD. (5) If thieves came to thee, if robbers by night, (how art thou cut off!) would they not have stolen till they had enough? if the grapegatherers came to thee, would they not leave some grapes? (6) How are the things of Esau searched out! how are his hidden things sought up! (7) All the men of thy confederacy have brought thee even to the border: the men that were at peace with thee have deceived thee, and prevailed against thee; they that eat thy bread have laid a wound under thee: there is none understanding in him. (8) Shall I not in that day, saith the LORD, even destroy the wise men out of Edom, and understanding out of the mount of Esau? (9) And thy mighty men, O Teman, shall be dismayed, to the end that every one of the mount of Esau may be cut off by slaughter. (10) For thy violence against thy brother Jacob shame shall cover thee, and thou shalt be cut off for ever."
+
+[palavras]
+lista = [
+    "2 | hagvul | NÓ gevul | subst. | border",
+    "3 | shilechukha | NÓ shalach | verbo | they | sujeito: ish",
+    "3 | shilechukha | pronome 'will send you away' = esav",
+    "4 | kol | NÓ kol | subst. | all",
+    "5 | anshe | NÓ ish | subst. | the men",
+    "6 | veritekha | NÓ berit | subst. | your covenant",
+    "6 | veritekha | pronome 'your' = esav",
+    "7 | hishiukha | NÓ nasha | verbo | they | sujeito: ish",
+    "7 | hishiukha | pronome 'will deceive you' = esav",
+    "8 | yakhlu | NÓ yakhol | verbo | they will prevail | sujeito: ish",
+    "9 | lekha | pronome 'you' = esav",
+    "10 | anshe | NÓ ish | subst. | the men",
+    "11 | shelomekha | NÓ shalom | subst. | your peace",
+    "11 | shelomekha | pronome 'your' = esav",
+    "12 | lachmekha | NÓ lechem | subst. | food",
+    "12 | lachmekha | pronome 'your' = esav",
+    "13 | yasimu | NÓ sym | verbo | they will set | sujeito: lechem; objeto: mazor",
+    "14 | mazor | NÓ mazor | subst. | a trap",
+    "15 | tachtekha | pronome 'you' = esav",
+    "17 | tevunah | NÓ tevunah | subst. | understanding",
+    "18 | bo | pronome 'him' = mazor",
+]
+referentes_fora_do_verso = ["esav"]
+nomes_no_contexto = ["edom", "teman", "yaaqov", "yhwh"]
+
+[analise]
+formas = ["1 עַד־", "2 הַגְּבוּל", "3 שִׁלְּחוּךָ", "4 כֹּל", "5 אַנְשֵׁי", "6 בְרִיתֶךָ", "7 הִשִּׁיאוּךָ", "8 יָכְלוּ", "9 לְךָ", "10 אַנְשֵׁי", "11 שְׁלֹמֶךָ", "12 לַחְמְךָ", "13 יָשִׂימוּ", "14 מָזוֹר", "15 תַּחְתֶּיךָ", "16 אֵין", "17 תְּבוּנָה", "18 בּוֹ"]
+morfologia = ["2 gevul Ncmsa", "3 shalach Vpp3cp sufixo", "4 kol Ncmsc", "5 ish Ncmpc", "6 berit Ncfsc sufixo", "7 nasha Vhp3cp sufixo", "8 yakhol Vqp3cp", "10 ish Ncmpc", "11 shalom Ncmsc sufixo", "12 lechem Ncbsc sufixo", "13 sym Vqi3mp", "14 mazor Ncmsa", "17 tevunah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Ob 1.7"
+palavra = 11
+forma_he = "שְׁלֹמֶךָ"
+translit = "shelomekha"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "your peace"

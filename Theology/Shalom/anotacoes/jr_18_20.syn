@@ -1,0 +1,42 @@
+SOURCE @jr_18_20
+END SOURCE
+
+ITEM @jr_18_20
+    verso: Jr 18.20
+    passage: Jer 18:20
+    palavra: 1
+    forma_he: הַיְשֻׁלַּם
+    translit: hayshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: negada
+    alcance: delimitado
+    situacao: profeta pergunta se o bem se paga com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: Shall evil be recompensed for good?
+    trecho_he: הַיְשֻׁלַּם תַּחַת־טוֹבָה רָעָה
+    evidencia: evil (raah) é o que se paga no verbo recompensed (shalam), na voz passiva
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM
+
+ITEM @jr_18_20
+    verso: Jr 18.20
+    passage: Jer 18:20
+    palavra: 1
+    forma_he: הַיְשֻׁלַּם
+    translit: hayshulam
+    lema: shalam
+    termo_kjv: recompensed
+    polaridade: negada
+    alcance: delimitado
+    situacao: profeta pergunta se o bem se paga com o mal
+    contexto: retribuicao; convivio
+    trecho_kjv: Shall evil be recompensed for good?
+    trecho_he: הַיְשֻׁלַּם תַּחַת־טוֹבָה
+    evidencia: a preposição for (tachat) marca good (tovah) como aquilo em troca de que se paga
+    chain: shalam -> PROCEDE_DE -> tov_a
+    estado: revised
+    revisao: Revisão assistida (Claude, 2026-12-20): relação acrescentada; o modelo deixou a ocorrência sem nenhuma
+END ITEM

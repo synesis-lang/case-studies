@@ -1,0 +1,44 @@
+# Recorte Jó 21.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_21_9"
+versos = "Jó 21.9"
+passage = "Job 21:9"
+contexto = "Jó 21.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 21.9"
+kjv = "Their houses are safe from fear, neither is the rod of God upon them."
+he = "בָּתֵּיהֶם שָׁלוֹם מִפָּחַד וְלֹא שֵׁבֶט אֱלוֹהַּ עֲלֵיהֶם׃"
+translit = "batehem shalom mipachad velo shevet eloha alehem"
+contexto_referencia = "Jó 21.6-12"
+contexto_kjv = "(6) Even when I remember I am afraid, and trembling taketh hold on my flesh. (7) Wherefore do the wicked live, become old, yea, are mighty in power? (8) Their seed is established in their sight with them, and their offspring before their eyes. (9) Their houses are safe from fear, neither is the rod of God upon them. (10) Their bull gendereth, and faileth not; their cow calveth, and casteth not her calf. (11) They send forth their little ones like a flock, and their children dance. (12) They take the timbrel and harp, and rejoice at the sound of the organ."
+
+[palavras]
+lista = [
+    "1 | batehem | NÓ bayit | subst. | houses",
+    "1 | batehem | pronome 'their' = rasha_a",
+    "2 | shalom | NÓ shalom | subst. | [are] safety",
+    "3 | mipachad | NÓ pachad | subst. | fear",
+    "5 | shevet | NÓ shevet | subst. | the rod",
+    "6 | eloha | NÓ eloha | subst. | of God",
+    "7 | alehem | pronome 'them' = rasha_a",
+]
+referentes_fora_do_verso = ["rasha_a"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 בָּתֵּיהֶם", "2 שָׁלוֹם", "3 מִפָּחַד", "4 וְלֹא", "5 שֵׁבֶט", "6 אֱלוֹהַּ", "7 עֲלֵיהֶם"]
+morfologia = ["1 bayit Ncmpc sufixo", "2 shalom Ncmsa", "3 pachad Ncmsa", "5 shevet Ncmsc", "6 eloha Ncmsa"]
+
+[[ocorrencias]]
+verso = "Jó 21.9"
+palavra = 2
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "safe"
+glosa = "[are] safety"

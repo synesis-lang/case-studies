@@ -1,0 +1,22 @@
+SOURCE @2sm_19_30
+END SOURCE
+
+ITEM @2sm_19_30
+    verso: 2Sm 19.30
+    palavra: 14
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Mefibosete declara que o rei voltou em segurança
+    trecho_kjv: my lord the king is come again in peace unto his own house
+    evidencia: ba (bo) é o verbo "veio" cujo sujeito é adoni hamelekh (Melekh); beshalom (shalom) é a circunstância que qualifica o modo como o rei voltou, ligada ao verbo por preposição b-.
+    chain: melekh -> EXERCE -> shalom
+    nota: shalom funciona como circunstância modal do verbo ba (vir); a KJV traduz "in peace".
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: אֲשֶׁר־בָּא אֲדֹנִי הַמֶּלֶךְ בְּשָׁלוֹם
+    passage: 2Sa 19:30
+    contexto: 2Sm 19.27-33
+    estado: proposed
+END ITEM

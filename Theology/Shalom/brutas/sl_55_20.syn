@@ -1,0 +1,22 @@
+SOURCE @sl_55_20
+END SOURCE
+
+ITEM @sl_55_20
+    verso: Sl 55.20
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: homem estende as mãos contra seus aliados
+    trecho_kjv: He hath put forth his hands against such as be at peace with him
+    evidencia: as hands (yad) são estendidas (shalach) contra os shalom (shalom) do sujeito, que designa os aliados contra quem ele age; a preposição b (bi-) liga o verbo shalach ao shalom (shalom) como alvo da ação
+    chain: shalom -> OPOE_SE_A -> shalach
+    nota: O substantivo shalom (shalom) nesta forma tem o sentido de 'aliados' ou 'homens de paz'; a KJV traduz 'such as be at peace with him'.
+    forma_he: בִּשְׁלֹמָיו
+    translit: bishlomayv
+    trecho_he: שָׁלַח יָדָיו בִּשְׁלֹמָיו
+    passage: Psa 55:20
+    contexto: Sl 55.17-23
+    estado: proposed
+END ITEM

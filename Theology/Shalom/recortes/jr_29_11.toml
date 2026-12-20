@@ -1,0 +1,52 @@
+# Recorte Jr 29.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_29_11"
+versos = "Jr 29.11"
+passage = "Jer 29:11"
+contexto = "Jr 29.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 29.11"
+kjv = "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end."
+he = "כִּי אָנֹכִי יָדַעְתִּי אֶת־הַמַּחֲשָׁבֹת אֲשֶׁר אָנֹכִי חֹשֵׁב עֲלֵיכֶם נְאֻם־יְהוָה מַחְשְׁבוֹת שָׁלוֹם וְלֹא לְרָעָה לָתֵת לָכֶם אַחֲרִית וְתִקְוָה׃"
+translit = "ki anokhi yadati et hamachashavot asher anokhi choshev alekhem neum YHWH machshevot shalom velo leraah latet lakhem acharit vetiqvah"
+contexto_referencia = "Jr 29.8-14"
+contexto_kjv = "(8) For thus saith the LORD of hosts, the God of Israel; Let not your prophets and your diviners, that be in the midst of you, deceive you, neither hearken to your dreams which ye cause to be dreamed. (9) For they prophesy falsely unto you in my name: I have not sent them, saith the LORD. (10) For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place. (11) For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end. (12) Then shall ye call upon me, and ye shall go and pray unto me, and I will hearken unto you. (13) And ye shall seek me, and find me, when ye shall search for me with all your heart. (14) And I will be found of you, saith the LORD: and I will turn away your captivity, and I will gather you from all the nations, and from all the places whither I have driven you, saith the LORD; and I will bring you again into the place whence I caused you to be carried away captive."
+
+[palavras]
+lista = [
+    "2 | anokhi | pronome 'I' = yhwh",
+    "3 | yadati | NÓ yada | verbo | I know | objeto: machashavah",
+    "5 | hamachashavot | NÓ machashavah | subst. | plans",
+    "7 | anokhi | pronome 'I' = yhwh",
+    "8 | choshev | NÓ chashav | verbo | [am] planning | objeto: machashavah",
+    "9 | alekhem | pronome 'you' = golah",
+    "10 | neum | NÓ neum | subst. | the utterance",
+    "11 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "12 | machshevot | NÓ machashavah | subst. | plans",
+    "13 | shalom | NÓ shalom | subst. | of well-being",
+    "15 | leraah | NÓ raah_n | subst. | harm",
+    "16 | latet | NÓ natan_v | verbo | give | sujeito: yhwh; objeto: acharit, tiqvah",
+    "17 | lakhem | pronome 'you' = golah",
+    "18 | acharit | NÓ acharit | subst. | a future",
+    "19 | vetiqvah | NÓ tiqvah | subst. | a hope",
+]
+referentes_fora_do_verso = ["golah"]
+nomes_no_contexto = ["bavel", "yisrael"]
+
+[analise]
+formas = ["1 כִּי", "2 אָנֹכִי", "3 יָדַעְתִּי", "4 אֶת־", "5 הַמַּחֲשָׁבֹת", "6 אֲשֶׁר", "7 אָנֹכִי", "8 חֹשֵׁב", "9 עֲלֵיכֶם", "10 נְאֻם־", "11 יְהוָה", "12 מַחְשְׁבוֹת", "13 שָׁלוֹם", "14 וְלֹא", "15 לְרָעָה", "16 לָתֵת", "17 לָכֶם", "18 אַחֲרִית", "19 וְתִקְוָה"]
+morfologia = ["3 yada Vqp1cs", "5 machashavah Ncfpa", "8 chashav Vqrmsa", "10 neum Ncmsc", "11 yhwh Np", "12 machashavah Ncfpc", "13 shalom Ncmsa", "15 raah_n Ncfsa", "16 natan_v Vqc", "18 acharit Ncfsa", "19 tiqvah Ncfsa"]
+
+[[ocorrencias]]
+verso = "Jr 29.11"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "of well-being"

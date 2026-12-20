@@ -1,0 +1,54 @@
+# Recorte Ed 4.17 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ed_4_17"
+versos = "Ed 4.17"
+passage = "Ezr 4:17"
+contexto = "Ed 4.14-20"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ed 4.17"
+kjv = "Then sent the king an answer unto Rehum the chancellor, and to Shimshai the scribe, and to the rest of their companions that dwell in Samaria, and unto the rest beyond the river, Peace, and at such a time."
+he = "פִּתְגָמָא שְׁלַח מַלְכָּא עַל־רְחוּם בְּעֵל־טְעֵם וְשִׁמְשַׁי סָפְרָא וּשְׁאָר כְּנָוָתְהוֹן דִּי יָתְבִין בְּשָׁמְרָיִן וּשְׁאָר עֲבַר־נַהֲרָה שְׁלָם וּכְעֶת׃"
+translit = "pitgama shelach malka al rechum beel teem veshimshay safra ushar kenavathon di yatvin beshamrayin ushar avar naharah shelam ukhet"
+contexto_referencia = "Ed 4.14-20"
+contexto_kjv = "(14) Now because we have maintenance from the king's palace, and it was not meet for us to see the king's dishonour, therefore have we sent and certified the king; (15) That search may be made in the book of the records of thy fathers: so shalt thou find in the book of the records, and know that this city is a rebellious city, and hurtful unto kings and provinces, and that they have moved sedition within the same of old time: for which cause was this city destroyed. (16) We certify the king that, if this city be builded again, and the walls thereof set up, by this means thou shalt have no portion on this side the river. (17) Then sent the king an answer unto Rehum the chancellor, and to Shimshai the scribe, and to the rest of their companions that dwell in Samaria, and unto the rest beyond the river, Peace, and at such a time. (18) The letter which ye sent unto us hath been plainly read before me. (19) And I commanded, and search hath been made, and it is found that this city of old time hath made insurrection against kings, and that rebellion and sedition have been made therein. (20) There have been mighty kings also over Jerusalem, which have ruled over all countries beyond the river; and toll, tribute, and custom, was paid unto them."
+
+[palavras]
+lista = [
+    "1 | pitgama | NÓ pitgam | subst. | the",
+    "2 | shelach | NÓ shelach | verbo | he sent | sujeito: melekh_n; objeto: pitgam",
+    "3 | malka | NÓ melekh_n | subst. | the",
+    "5 | rechum | NÓ rechum | subst. | Rehum",
+    "6 | beel | NÓ beel | subst. | lord",
+    "7 | teem | NÓ teem | subst. | of command",
+    "8 | veshimshay | NÓ shimshay | subst. | Shimshai",
+    "9 | safra | NÓ safir | subst. | the",
+    "10 | ushar | NÓ shear | subst. | the rest",
+    "11 | kenavathon | NÓ kenat | subst. | of",
+    "11 | kenavathon | pronome 'their associates' = rechum, shimshay",
+    "13 | yatvin | NÓ yetiv | verbo | [were] dwelling | sujeito: kenat",
+    "14 | beshamrayin | NÓ shomrayin | subst. | Samaria",
+    "15 | ushar | NÓ shear | subst. | the rest",
+    "16 | avar | NÓ avar | subst. | of the region beyond",
+    "17 | naharah | NÓ nehar | subst. | the",
+    "18 | shelam | NÓ shelam | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yerushlem"]
+
+[analise]
+formas = ["1 פִּתְגָמָא", "2 שְׁלַח", "3 מַלְכָּא", "4 עַל־", "5 רְחוּם", "6 בְּעֵל־", "7 טְעֵם", "8 וְשִׁמְשַׁי", "9 סָפְרָא", "10 וּשְׁאָר", "11 כְּנָוָתְהוֹן", "12 דִּי", "13 יָתְבִין", "14 בְּשָׁמְרָיִן", "15 וּשְׁאָר", "16 עֲבַר־", "17 נַהֲרָה", "18 שְׁלָם", "19 וּכְעֶת"]
+morfologia = ["1 pitgam Ncmsd", "2 shelach Vqp3ms", "3 melekh_n Ncmsd", "5 rechum Np", "6 beel Ncmsc", "7 teem Ncmsa", "8 shimshay Np", "9 safir Ncmsd", "10 shear Ncmsc", "11 kenat Ncmpc sufixo", "13 yetiv Vqrmpa", "14 shomrayin Np", "15 shear Ncmsc", "16 avar Np", "17 nehar Np", "18 shelam Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ed 4.17"
+palavra = 18
+forma_he = "שְׁלָם"
+translit = "shelam"
+lema = "shelam"
+strong = "H8001"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

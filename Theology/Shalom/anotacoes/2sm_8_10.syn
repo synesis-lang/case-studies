@@ -1,0 +1,83 @@
+SOURCE @2sm_8_10
+END SOURCE
+
+ITEM @2sm_8_10
+    verso: 2Sm 8.10
+    passage: 2Sa 8:10
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Hamate manda o filho saudar Davi depois da vitória
+    contexto: saudacao; noticias
+    trecho_kjv: Then Toi sent Joram his son unto king David, to salute him, and to bless him
+    trecho_he: תֹּעִי [...] לְשָׁלוֹם
+    evidencia: Toi (toi) é o sujeito do envio (shalach) de Joram (yoram) a David (david) com a finalidade de shalom (leshalom) e bênção (barakh); a preposição l- marca a finalidade do envio, e o shalom é o conteúdo da saudação.
+    chain: tou -> DESEJA -> shalom
+    nota: A KJV traduz 'to salute him' sem correspondente direto com shalom; o hebraico usa a preposição l- com o substantivo shalom para indicar a finalidade do envio.
+    estado: to_confirm
+    revisao: Revisão automática: em 'lishal lo leshalom' o sujeito do verbo shaal é yoram, enviado por toi; o agente do desejo pode ser o pai que envia ou o filho que saúda
+END ITEM
+
+ITEM @2sm_8_10
+    verso: 2Sm 8.10
+    passage: 2Sa 8:10
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Hamate manda o filho saudar Davi depois da vitória
+    contexto: saudacao; noticias
+    trecho_kjv: Then Toi sent Joram his son unto king David, to salute him, and to bless him
+    trecho_he: לִשְׁאָל־לוֹ לְשָׁלוֹם
+    evidencia: 'lishal lo leshalom' faz david o destinatário da saudação, não shalom; shalom é o que o verbo shaal busca
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A david
+END ITEM
+
+ITEM @2sm_8_10
+    verso: 2Sm 8.10
+    passage: 2Sa 8:10
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Hamate manda o filho saudar Davi depois da vitória
+    contexto: saudacao; noticias
+    trecho_kjv: Then Toi sent Joram his son unto king David, to salute him, and to bless him
+    trecho_he: לְשָׁלוֹם וּלְבָרֲכוֹ
+    evidencia: 'lishal lo leshalom ulvarakho' coordena os infinitivos 'para pedir o bem' e 'para abençoar'
+    chain: shalom -> ASSOCIA_SE_A -> barakh
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @2sm_8_10
+    verso: 2Sm 8.10
+    passage: 2Sa 8:10
+    palavra: 11
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: [sem correspondente]
+    polaridade: ordenada
+    alcance: aberto
+    situacao: rei de Hamate manda o filho saudar Davi depois da vitória
+    contexto: saudacao; noticias
+    trecho_kjv: Then Toi sent Joram his son unto king David, to salute him, and to bless him
+    trecho_he: וַיִּשְׁלַח [...] לְשָׁלוֹם
+    evidencia: 'vayishlach ... lishal lo leshalom' — o bem buscado é a finalidade do envio de Joram
+    chain: shalom -> MEIO_DE -> shalach
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

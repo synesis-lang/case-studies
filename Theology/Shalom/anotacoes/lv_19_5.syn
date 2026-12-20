@@ -1,0 +1,43 @@
+SOURCE @lv_19_5
+END SOURCE
+
+ITEM @lv_19_5
+    verso: Lv 19.5
+    passage: Lev 19:5
+    palavra: 4
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei do sacrifício oferecido de livre vontade
+    contexto: oferta
+    trecho_kjv: And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will
+    trecho_he: זֶבַח שְׁלָמִים
+    evidencia: zevach (zevach) é o substantivo genérico do qual shelem (shelem) qualifica o tipo: shelem determina que o sacrifício é do tipo shelemim. A construção é nominal: zevach + shelemim.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico usa a forma plural shelamim como qualificador de zevach.
+    estado: proposed
+END ITEM
+
+ITEM @lv_19_5
+    verso: Lv 19.5
+    passage: Lev 19:5
+    palavra: 4
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: lei do sacrifício oferecido de livre vontade
+    contexto: oferta
+    trecho_kjv: And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will
+    trecho_he: שְׁלָמִים לַיהוָה
+    evidencia: shelem (shelem) qualifica zevach (zevach) como tipo de sacrifício; a oferta é dirigida a yhwh (yhwh), indicado pela preposição le (layhvah). O texto liga shelemim a yhwh como destinatário do sacrifício.
+    chain: shelem -> DIRIGE_SE_A -> yhwh
+    nota: A preposição le em layhvah marca yhwh como destinatário do zevach shelemim.
+    estado: to_confirm
+    revisao: Revisão automática: "layhvah" é o destinatário do ato de ofertar ("tizbechu zevach shelamim layhvah"), não necessariamente da qualidade "shelamim".
+END ITEM

@@ -1,0 +1,50 @@
+# Recorte Jz 6.24 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_6_24"
+versos = "Jz 6.24"
+passage = "Jdg 6:24"
+contexto = "Jz 6.21-27"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 6.24"
+kjv = "Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom: unto this day it is yet in Ophrah of the Abi-ezrites."
+he = "וַיִּבֶן שָׁם גִּדְעוֹן מִזְבֵּחַ לַיהוָה וַיִּקְרָא־לוֹ יְהוָה שָׁלוֹם עַד הַיּוֹם הַזֶּה עוֹדֶנּוּ בְּעָפְרָת אֲבִי הָעֶזְרִי׃"
+translit = "vayiven sham gidon mizbeach layhvah vayiqra lo YHWH shalom ad hayom hazeh odenu beafrat avi haezri"
+contexto_referencia = "Jz 6.21-27"
+contexto_kjv = "(21) Then the angel of the LORD put forth the end of the staff that was in his hand, and touched the flesh and the unleavened cakes; and there rose up fire out of the rock, and consumed the flesh and the unleavened cakes. Then the angel of the LORD departed out of his sight. (22) And when Gideon perceived that he was an angel of the LORD, Gideon said, Alas, O Lord GOD! for because I have seen an angel of the LORD face to face. (23) And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die. (24) Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom: unto this day it is yet in Ophrah of the Abi-ezrites. (25) And it came to pass the same night, that the LORD said unto him, Take thy father's young bullock, even the second bullock of seven years old, and throw down the altar of Baal that thy father hath, and cut down the grove that is by it: (26) And build an altar unto the LORD thy God upon the top of this rock, in the ordered place, and take the second bullock, and offer a burnt sacrifice with the wood of the grove which thou shalt cut down. (27) Then Gideon took ten men of his servants, and did as the LORD had said unto him: and so it was, because he feared his father's household, and the men of the city, that he could not do it by day, that he did it by night."
+
+[palavras]
+lista = [
+    "1 | vayiven | NÓ banah | verbo | he built | sujeito: gidon; objeto: mizbeach",
+    "3 | gidon | NÓ gidon | subst. | Gideon",
+    "4 | mizbeach | NÓ mizbeach | subst. | an altar",
+    "5 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "6 | vayiqra | NÓ qara | verbo | he called | sujeito: gidon; objeto: shalom",
+    "7 | lo | pronome 'it' = mizbeach",
+    "8 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "9 | shalom | NÓ shalom | subst. | [is] peace",
+    "11 | hayom | NÓ yom | subst. | day",
+    "13 | odenu | pronome 'it' = mizbeach",
+    "14 | beafrat | NÓ ofrah | subst. | Ophrah",
+    "15 | avi | NÓ av_h33 | subst. | of",
+    "16 | haezri | NÓ av_h33 | subst. | the Abiezrite[s]",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asherah", "baal_n", "yehovih"]
+
+[analise]
+formas = ["1 וַיִּבֶן", "2 שָׁם", "3 גִּדְעוֹן", "4 מִזְבֵּחַ", "5 לַיהוָה", "6 וַיִּקְרָא־", "7 לוֹ", "8 יְהוָה", "9 שָׁלוֹם", "10 עַד", "11 הַיּוֹם", "12 הַזֶּה", "13 עוֹדֶנּוּ", "14 בְּעָפְרָת", "15 אֲבִי", "16 הָעֶזְרִי"]
+morfologia = ["1 banah Vqw3ms", "3 gidon Np", "4 mizbeach Ncmsa", "5 yhwh Np", "6 qara Vqw3ms", "8 yhwh Np", "9 shalom Ncmsa", "11 yom Ncmsa", "14 ofrah Np", "15 av_h33 Ngmsa", "16 av_h33 Ngmsa"]
+
+[[ocorrencias]]
+verso = "Jz 6.24"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = ""
+glosa = "[is] peace"

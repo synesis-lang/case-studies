@@ -1,0 +1,22 @@
+SOURCE @ex_18_23
+END SOURCE
+
+ITEM @ex_18_23
+    verso: Ex 18.23
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Moisés instrui que o povo voltará ao seu lugar
+    trecho_kjv: all this people shall also go to their place in peace
+    evidencia: [implícito] o povo (am) é o sujeito do verbo yavo ('it will go'), e veshalom é a circunstância desse ato de voltar ao seu lugar (maqom).
+    chain: am -> MEIO_DE -> shalom
+    nota: A preposição b- (veshalom) indica a maneira como o povo entrará no seu lugar.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: וְגַם כָּל־הָעָם הַזֶּה עַל־מְקֹמוֹ יָבֹא בְשָׁלוֹם׃
+    passage: Exo 18:23
+    contexto: Ex 18.20-26
+    estado: proposed
+END ITEM

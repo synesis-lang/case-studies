@@ -1,0 +1,49 @@
+# Recorte Ex 32.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_32_6"
+versos = "Ex 32.6"
+passage = "Exo 32:6"
+contexto = "Ex 32.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ex 32.6"
+kjv = "And they rose up early on the morrow, and offered burnt offerings, and brought peace offerings; and the people sat down to eat and to drink, and rose up to play."
+he = "וַיַּשְׁכִּימוּ מִמָּחֳרָת וַיַּעֲלוּ עֹלֹת וַיַּגִּשׁוּ שְׁלָמִים וַיֵּשֶׁב הָעָם לֶאֱכֹל וְשָׁתוֹ וַיָּקֻמוּ לְצַחֵק׃"
+translit = "vayashkimu mimachorat vayaalu olot vayagishu shelamim vayeshev haam leekhol veshato vayaqumu letsacheq"
+contexto_referencia = "Ex 32.3-9"
+contexto_kjv = "(3) And all the people brake off the golden earrings which were in their ears, and brought them unto Aaron. (4) And he received them at their hand, and fashioned it with a graving tool, after he had made it a molten calf: and they said, These be thy gods, O Israel, which brought thee up out of the land of Egypt. (5) And when Aaron saw it, he built an altar before it; and Aaron made proclamation, and said, To morrow is a feast to the LORD. (6) And they rose up early on the morrow, and offered burnt offerings, and brought peace offerings; and the people sat down to eat and to drink, and rose up to play. (7) And the LORD said unto Moses, Go, get thee down; for thy people, which thou broughtest out of the land of Egypt, have corrupted themselves: (8) They have turned aside quickly out of the way which I commanded them: they have made them a molten calf, and have worshipped it, and have sacrificed thereunto, and said, These be thy gods, O Israel, which have brought thee up out of the land of Egypt. (9) And the LORD said unto Moses, I have seen this people, and, behold, it is a stiffnecked people:"
+
+[palavras]
+lista = [
+    "1 | vayashkimu | NÓ shakham | verbo | they rose early | sujeito: am",
+    "2 | mimachorat | NÓ mochorat | subst. | next day",
+    "3 | vayaalu | NÓ alah_v | verbo | they offered up | sujeito: am",
+    "4 | olot | NÓ olah | subst. | burnt offerings",
+    "5 | vayagishu | NÓ nagash | verbo | they brought near | sujeito: am",
+    "6 | shelamim | NÓ shelem | subst. | peace offerings",
+    "7 | vayeshev | NÓ yashav | verbo | it sat down | sujeito: am",
+    "8 | haam | NÓ am | subst. | people",
+    "9 | leekhol | NÓ akhal | verbo | eat | sujeito: am",
+    "10 | veshato | NÓ shatah | verbo | to drink | sujeito: am",
+    "11 | vayaqumu | NÓ qum | verbo | they arose | sujeito: am",
+    "12 | letsacheq | NÓ tsachaq | verbo | play | sujeito: am",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aharon", "mitsrayim", "mosheh", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וַיַּשְׁכִּימוּ", "2 מִמָּחֳרָת", "3 וַיַּעֲלוּ", "4 עֹלֹת", "5 וַיַּגִּשׁוּ", "6 שְׁלָמִים", "7 וַיֵּשֶׁב", "8 הָעָם", "9 לֶאֱכֹל", "10 וְשָׁתוֹ", "11 וַיָּקֻמוּ", "12 לְצַחֵק"]
+morfologia = ["1 shakham Vhw3mp", "2 mochorat Ncfsa", "3 alah_v Vhw3mp", "4 olah Ncfpa", "5 nagash Vhw3mp", "6 shelem Ncmpa", "7 yashav Vqw3ms", "8 am Ncmsa", "9 akhal Vqc", "10 shatah Vqa", "11 qum Vqw3mp", "12 tsachaq Vpc"]
+
+[[ocorrencias]]
+verso = "Ex 32.6"
+palavra = 6
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "peace offerings"

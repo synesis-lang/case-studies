@@ -1,0 +1,42 @@
+SOURCE @sl_35_27
+END SOURCE
+
+ITEM @sl_35_27
+    verso: Sl 35.27
+    passage: Psa 35:27
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus se alegra com o bem-estar do seu servo
+    contexto: fartura; alianca
+    trecho_kjv: Let the LORD be magnified, which hath pleasure in the prosperity of his servant
+    trecho_he: יְהוָה הֶחָפֵץ שְׁלוֹם
+    evidencia: yhwh é o sujeito do adjetivo hechafets (chafets_a), que deseja shelom (shalom); shelom está em estado construto com avdo (eved), o servo a quem se dirige o bem desejado.
+    chain: yhwh -> DESEJA -> shalom
+    nota: A forma hebraica é shelom (transliteração da leitura), enquanto o lema do estudo é shalom; a KJV traduz como 'prosperity'.
+    estado: proposed
+END ITEM
+
+ITEM @sl_35_27
+    verso: Sl 35.27
+    passage: Psa 35:27
+    palavra: 10
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: prosperity
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus se alegra com o bem-estar do seu servo
+    contexto: fartura; alianca
+    trecho_kjv: Let the LORD be magnified, which hath pleasure in the prosperity of his servant
+    trecho_he: שְׁלוֹם עַבְדּוֹ
+    evidencia: «shelom avdo» é o genitivo «a prosperidade do seu servo»; pela convenção «A paz de X», X é quem tem/exerce o shalom, não destinatário do shalom.
+    chain: eved -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A eved
+END ITEM

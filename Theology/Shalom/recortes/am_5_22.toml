@@ -1,0 +1,47 @@
+# Recorte Am 5.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "am_5_22"
+versos = "Am 5.22"
+passage = "Amo 5:22"
+contexto = "Am 5.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Am 5.22"
+kjv = "Though ye offer me burnt offerings and your meat offerings, I will not accept them: neither will I regard the peace offerings of your fat beasts."
+he = "כִּי אִם־תַּעֲלוּ־לִי עֹלוֹת וּמִנְחֹתֵיכֶם לֹא אֶרְצֶה וְשֶׁלֶם מְרִיאֵיכֶם לֹא אַבִּיט׃"
+translit = "ki im taalu li olot uminchotekhem lo ertseh veshelem meriekhem lo abit"
+contexto_referencia = "Am 5.19-25"
+contexto_kjv = "(19) As if a man did flee from a lion, and a bear met him; or went into the house, and leaned his hand on the wall, and a serpent bit him. (20) Shall not the day of the LORD be darkness, and not light? even very dark, and no brightness in it? (21) I hate, I despise your feast days, and I will not smell in your solemn assemblies. (22) Though ye offer me burnt offerings and your meat offerings, I will not accept them: neither will I regard the peace offerings of your fat beasts. (23) Take thou away from me the noise of thy songs; for I will not hear the melody of thy viols. (24) But let judgment run down as waters, and righteousness as a mighty stream. (25) Have ye offered unto me sacrifices and offerings in the wilderness forty years, O house of Israel?"
+
+[palavras]
+lista = [
+    "3 | taalu | NÓ alah_v | verbo | you will offer up | sujeito: sheerit",
+    "4 | li | pronome 'me' = yhwh",
+    "5 | olot | NÓ olah | subst. | burnt offerings",
+    "6 | uminchotekhem | NÓ minchah | subst. | your grain",
+    "6 | uminchotekhem | pronome 'offerings' = sheerit",
+    "8 | ertseh | NÓ ratsah | verbo | I will accept [them] | sujeito: yhwh; objeto: olah, minchah",
+    "9 | veshelem | NÓ shelem | subst. | the peace offering",
+    "10 | meriekhem | NÓ meri | subst. | your fatlings",
+    "10 | meriekhem | pronome 'your' = sheerit",
+    "12 | abit | NÓ navat | verbo | I will pay attention to | sujeito: yhwh",
+]
+referentes_fora_do_verso = ["sheerit", "yhwh"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 כִּי", "2 אִם־", "3 תַּעֲלוּ־", "4 לִי", "5 עֹלוֹת", "6 וּמִנְחֹתֵיכֶם", "7 לֹא", "8 אֶרְצֶה", "9 וְשֶׁלֶם", "10 מְרִיאֵיכֶם", "11 לֹא", "12 אַבִּיט"]
+morfologia = ["3 alah_v Vhi2mp", "5 olah Ncfpa", "6 minchah Ncfpc sufixo", "8 ratsah Vqi1cs", "9 shelem Ncmsc", "10 meri Ncmpc sufixo", "12 navat Vhi1cs"]
+
+[[ocorrencias]]
+verso = "Am 5.22"
+palavra = 9
+forma_he = "וְשֶׁלֶם"
+translit = "veshelem"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmsc"
+termo_kjv = "offerings"
+glosa = "the peace offering"

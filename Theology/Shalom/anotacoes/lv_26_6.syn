@@ -1,0 +1,83 @@
+SOURCE @lv_26_6
+END SOURCE
+
+ITEM @lv_26_6
+    verso: Lv 26.6
+    passage: Lev 26:6
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete terra sem espada nem feras a quem obedece
+    contexto: seguranca; alianca
+    trecho_kjv: And I will give peace in the land
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] I will (implícito, sujeito elohim do contexto) é o sujeito do verbo give (natan_v), que concede shalom como objeto direto; in (ba) + erets marca a terra como esfera onde shalom é dado.
+    chain: elohim -> CONCEDE -> shalom
+    nota: O sujeito do verbo natan_v não está escrito no versículo; é elohim, que fala no contexto (Lv 26.3-9). O destinatário (ben_n) é o Israel a quem Deus fala.
+    estado: proposed
+END ITEM
+
+ITEM @lv_26_6
+    verso: Lv 26.6
+    passage: Lev 26:6
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete terra sem espada nem feras a quem obedece
+    contexto: seguranca; alianca
+    trecho_kjv: And I will give peace in the land
+    trecho_he: שָׁלוֹם בָּאָרֶץ
+    evidencia: I will (implícito, sujeito elohim do contexto) é o sujeito do verbo give (natan_v), que concede shalom como objeto direto; in (ba) + erets marca a terra como esfera onde shalom é dado.
+    chain: shalom -> RESIDE_EM -> erets
+    nota: O sujeito do verbo natan_v não está escrito no versículo; é elohim, que fala no contexto (Lv 26.3-9). O destinatário (ben_n) é o Israel a quem Deus fala.
+    estado: proposed
+END ITEM
+
+ITEM @lv_26_6
+    verso: Lv 26.6
+    passage: Lev 26:6
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete terra sem espada nem feras a quem obedece
+    contexto: seguranca; alianca
+    trecho_kjv: And I will give peace in the land
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] I will (implícito, sujeito elohim do contexto) é o sujeito do verbo give (natan_v), que concede shalom como objeto direto; in (ba) + erets marca a terra como esfera onde shalom é dado.
+    chain: shalom -> DIRIGE_SE_A -> ben_n
+    nota: O sujeito do verbo natan_v não está escrito no versículo; é elohim, que fala no contexto (Lv 26.3-9). O destinatário (ben_n) é o Israel a quem Deus fala.
+    estado: to_confirm
+    revisao: Revisão automática: a paz é dada 'in the land' e 'ye shall lie down'; o 'vós' como beneficiário da paz é implícito, não marcado como destinatário
+END ITEM
+
+ITEM @lv_26_6
+    verso: Lv 26.6
+    passage: Lev 26:6
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus promete terra sem espada nem feras a quem obedece
+    contexto: seguranca; alianca
+    trecho_kjv: And I will give peace in the land
+    trecho_he: שָׁלוֹם בָּאָרֶץ וּשְׁכַבְתֶּם
+    evidencia: 'I will give peace in the land, and ye shall lie down' — promessas coordenadas por vav
+    chain: shalom -> ASSOCIA_SE_A -> shakhav
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

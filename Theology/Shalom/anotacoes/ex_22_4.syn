@@ -1,0 +1,22 @@
+SOURCE @ex_22_4
+END SOURCE
+
+ITEM @ex_22_4
+    verso: Ex 22.4
+    passage: Exo 22:4
+    palavra: 13
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ladrão pego com o animal vivo paga em dobro
+    contexto: restituicao
+    trecho_kjv: he shall restore double
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] ganav é o sujeito do verbo yeshalem (shalam), que determina a restituição; shenayim (double) é o quantificador da restituição; chayim (alive) qualifica a condição do animal roubado encontrado na mão do ladrão
+    chain: ganav -> EXERCE -> shalam
+    nota: shenayim (double) não é nó do recorte; a KJV traduz yeshalem como 'restore' sem indicar o valor duplo.
+    estado: proposed
+END ITEM

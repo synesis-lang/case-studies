@@ -1,0 +1,22 @@
+SOURCE @pv_12_20
+END SOURCE
+
+ITEM @pv_12_20
+    verso: Pv 12.20
+    palavra: 6
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Provérbio contrasta conselheiros de bem-estar com arquitetos do mal
+    trecho_kjv: but to the counsellors of peace is joy
+    evidencia: O genitivo shalom (shalom) qualifica o verbo yaats (ulyoatse), que aqui funciona como substantivo "conselheiros"; a frase afirma que simchah pertence a esses conselheiros.
+    chain: yaats -> QUALIFICA -> shalom
+    nota: O verbo yaats (H3289) funciona como substantivo "conselheiros"; shalom é o genitivo que o qualifica.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: לְיֹעֲצֵי שָׁלוֹם
+    passage: Pro 12:20
+    contexto: Pv 12.17-23
+    estado: proposed
+END ITEM

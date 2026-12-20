@@ -1,0 +1,48 @@
+# Recorte Lv 3.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_3_6"
+versos = "Lv 3.6"
+passage = "Lev 3:6"
+contexto = "Lv 3.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 3.6"
+kjv = "And if his offering for a sacrifice of peace offering unto the LORD be of the flock; male or female, he shall offer it without blemish."
+he = "וְאִם־מִן־הַצֹּאן קָרְבָּנוֹ לְזֶבַח שְׁלָמִים לַיהוָה זָכָר אוֹ נְקֵבָה תָּמִים יַקְרִיבֶנּוּ׃"
+translit = "veim min hatson qarbano lezevach shelamim layhvah zakhar o neqevah tamim yaqrivenu"
+contexto_referencia = "Lv 3.3-9"
+contexto_kjv = "(3) And he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD; the fat that covereth the inwards, and all the fat that is upon the inwards, (4) And the two kidneys, and the fat that is on them, which is by the flanks, and the caul above the liver, with the kidneys, it shall he take away. (5) And Aaron's sons shall burn it on the altar upon the burnt sacrifice, which is upon the wood that is on the fire: it is an offering made by fire, of a sweet savour unto the LORD. (6) And if his offering for a sacrifice of peace offering unto the LORD be of the flock; male or female, he shall offer it without blemish. (7) If he offer a lamb for his offering, then shall he offer it before the LORD. (8) And he shall lay his hand upon the head of his offering, and kill it before the tabernacle of the congregation: and Aaron's sons shall sprinkle the blood thereof round about upon the altar. (9) And he shall offer of the sacrifice of the peace offering an offering made by fire unto the LORD; the fat thereof, and the whole rump, it shall he take off hard by the backbone; and the fat that covereth the inwards, and all the fat that is upon the inwards,"
+
+[palavras]
+lista = [
+    "3 | hatson | NÓ tson | subst. | flock",
+    "4 | qarbano | NÓ qorban | subst. | present",
+    "4 | qarbano | pronome 'his' = nefesh",
+    "5 | lezevach | NÓ zevach | subst. | a sacrifice",
+    "6 | shelamim | NÓ shelem | subst. | of peace offering(s)",
+    "7 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "8 | zakhar | NÓ zakhar_a | adj. | a male",
+    "10 | neqevah | NÓ neqevah | subst. | a female",
+    "11 | tamim | NÓ tamim | adj. | unblemished",
+    "12 | yaqrivenu | NÓ qarav | verbo | he | sujeito: nefesh",
+    "12 | yaqrivenu | pronome 'will present it' = zakhar_a, neqevah",
+]
+referentes_fora_do_verso = ["nefesh"]
+nomes_no_contexto = ["aharon"]
+
+[analise]
+formas = ["1 וְאִם־", "2 מִן־", "3 הַצֹּאן", "4 קָרְבָּנוֹ", "5 לְזֶבַח", "6 שְׁלָמִים", "7 לַיהוָה", "8 זָכָר", "9 אוֹ", "10 נְקֵבָה", "11 תָּמִים", "12 יַקְרִיבֶנּוּ"]
+morfologia = ["3 tson Ncbsa", "4 qorban Ncmsc sufixo", "5 zevach Ncmsc", "6 shelem Ncmpa", "7 yhwh Np", "8 zakhar_a Aamsa", "10 neqevah Ncfsa", "11 tamim Aamsa", "12 qarav Vhi3ms sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 3.6"
+palavra = 6
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offering"
+glosa = "of peace offering(s)"

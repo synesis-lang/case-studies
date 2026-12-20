@@ -1,0 +1,55 @@
+# Recorte Dt 23.21 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_23_21"
+versos = "Dt 23.21"
+passage = "Deu 23:21"
+contexto = "Dt 23.18-24"
+verso_hebraico = "23.22"
+observacao = ""
+
+[texto]
+referencia = "Dt 23.21"
+kjv = "When thou shalt vow a vow unto the LORD thy God, thou shalt not slack to pay it: for the LORD thy God will surely require it of thee; and it would be sin in thee."
+he = "כִּי־תִדֹּר נֶדֶר לַיהוָה אֱלֹהֶיךָ לֹא תְאַחֵר לְשַׁלְּמוֹ כִּי־דָּרֹשׁ יִדְרְשֶׁנּוּ יְהוָה אֱלֹהֶיךָ מֵעִמָּךְ וְהָיָה בְךָ חֵטְא׃"
+translit = "ki tidor neder layhvah elohekha lo teacher leshalemo ki darosh yidreshenu YHWH elohekha meimakh vehayah vekha chet"
+contexto_referencia = "Dt 23.18-24"
+contexto_kjv = "(18) Thou shalt not bring the hire of a whore, or the price of a dog, into the house of the LORD thy God for any vow: for even both these are abomination unto the LORD thy God. (19) Thou shalt not lend upon usury to thy brother; usury of money, usury of victuals, usury of any thing that is lent upon usury: (20) Unto a stranger thou mayest lend upon usury; but unto thy brother thou shalt not lend upon usury: that the LORD thy God may bless thee in all that thou settest thine hand to in the land whither thou goest to possess it. (21) When thou shalt vow a vow unto the LORD thy God, thou shalt not slack to pay it: for the LORD thy God will surely require it of thee; and it would be sin in thee. (22) But if thou shalt forbear to vow, it shall be no sin in thee. (23) That which is gone out of thy lips thou shalt keep and perform; even a freewill offering, according as thou hast vowed unto the LORD thy God, which thou hast promised with thy mouth. (24) When thou comest into thy neighbour's vineyard, then thou mayest eat grapes thy fill at thine own pleasure; but thou shalt not put any in thy vessel."
+
+[palavras]
+lista = [
+    "2 | tidor | NÓ nadar | verbo | you will vow | sujeito: yisrael; objeto: neder",
+    "3 | neder | NÓ neder | subst. | a vow",
+    "4 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "5 | elohekha | NÓ elohim | subst. | God",
+    "5 | elohekha | pronome 'your' = yisrael",
+    "7 | teacher | NÓ achar | verbo | you will delay | sujeito: yisrael",
+    "8 | leshalemo | NÓ shalam | verbo | pay | sujeito: yisrael",
+    "8 | leshalemo | pronome 'it' = neder",
+    "10 | darosh | NÓ darash | verbo | certainly (require)",
+    "11 | yidreshenu | NÓ darash | verbo | he | sujeito: yhwh",
+    "11 | yidreshenu | pronome 'will require it' = neder",
+    "12 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "13 | elohekha | NÓ elohim | subst. | God",
+    "13 | elohekha | pronome 'your' = yisrael",
+    "14 | meimakh | pronome 'you' = yisrael",
+    "15 | vehayah | NÓ hayah | verbo | it will be | sujeito: chet",
+    "16 | vekha | pronome 'you' = yisrael",
+    "17 | chet | NÓ chet | subst. | sin",
+]
+referentes_fora_do_verso = ["yisrael"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי־", "2 תִדֹּר", "3 נֶדֶר", "4 לַיהוָה", "5 אֱלֹהֶיךָ", "6 לֹא", "7 תְאַחֵר", "8 לְשַׁלְּמוֹ", "9 כִּי־", "10 דָּרֹשׁ", "11 יִדְרְשֶׁנּוּ", "12 יְהוָה", "13 אֱלֹהֶיךָ", "14 מֵעִמָּךְ", "15 וְהָיָה", "16 בְךָ", "17 חֵטְא"]
+morfologia = ["2 nadar Vqi2ms", "3 neder Ncmsa", "4 yhwh Np", "5 elohim Ncmpc sufixo", "7 achar Vpi2ms", "8 shalam Vpc sufixo", "10 darash Vqa", "11 darash Vqi3ms sufixo", "12 yhwh Np", "13 elohim Ncmpc sufixo", "15 hayah Vqq3ms", "17 chet Ncmsa"]
+
+[[ocorrencias]]
+verso = "Dt 23.21"
+palavra = 8
+forma_he = "לְשַׁלְּמוֹ"
+translit = "leshalemo"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpc"
+termo_kjv = "pay"
+glosa = "pay"

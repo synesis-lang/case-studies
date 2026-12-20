@@ -1,0 +1,54 @@
+# Recorte Is 1.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_1_23"
+versos = "Is 1.23"
+passage = "Isa 1:23"
+contexto = "Is 1.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 1.23"
+kjv = "Thy princes are rebellious, and companions of thieves: every one loveth gifts, and followeth after rewards: they judge not the fatherless, neither doth the cause of the widow come unto them."
+he = "שָׂרַיִךְ סוֹרְרִים וְחַבְרֵי גַּנָּבִים כֻּלּוֹ אֹהֵב שֹׁחַד וְרֹדֵף שַׁלְמֹנִים יָתוֹם לֹא יִשְׁפֹּטוּ וְרִיב אַלְמָנָה לֹא־יָבוֹא אֲלֵיהֶם׃"
+translit = "sarayikh sorrim vechavre ganavim kulo ohev shochad verodef shalmonim yatom lo yishpotu veriv almanah lo yavo alehem"
+contexto_referencia = "Is 1.20-26"
+contexto_kjv = "(20) But if ye refuse and rebel, ye shall be devoured with the sword: for the mouth of the LORD hath spoken it. (21) How is the faithful city become an harlot! it was full of judgment; righteousness lodged in it; but now murderers. (22) Thy silver is become dross, thy wine mixed with water: (23) Thy princes are rebellious, and companions of thieves: every one loveth gifts, and followeth after rewards: they judge not the fatherless, neither doth the cause of the widow come unto them. (24) Therefore saith the Lord, the LORD of hosts, the mighty One of Israel, Ah, I will ease me of mine adversaries, and avenge me of mine enemies: (25) And I will turn my hand upon thee, and purely purge away thy dross, and take away all thy tin: (26) And I will restore thy judges as at the first, and thy counsellors as at the beginning: afterward thou shalt be called, The city of righteousness, the faithful city."
+
+[palavras]
+lista = [
+    "1 | sarayikh | NÓ sar | subst. | leaders",
+    "1 | sarayikh | pronome 'your' = qiryah_n",
+    "2 | sorrim | NÓ sarar | verbo | [are] rebels",
+    "3 | vechavre | NÓ chaver | subst. | companions",
+    "4 | ganavim | NÓ ganav | subst. | of thieves",
+    "5 | kulo | NÓ kol | subst. | of it",
+    "5 | kulo | pronome 'all' = sar",
+    "6 | ohev | NÓ ahev | verbo | [is] loving | objeto: shochad",
+    "7 | shochad | NÓ shochad | subst. | a bribe",
+    "8 | verodef | NÓ radaf | verbo | [it is] pursuing | sujeito: kol; objeto: shalmonim",
+    "9 | shalmonim | NÓ shalmonim | subst. | rewards",
+    "10 | yatom | NÓ yatom | subst. | [the] fatherless",
+    "12 | yishpotu | NÓ shafat | verbo | they vindicate | sujeito: sar; objeto: yatom",
+    "13 | veriv | NÓ riv | subst. | lawsuit",
+    "14 | almanah | NÓ almanah | subst. | of a widow",
+    "16 | yavo | NÓ bo | verbo | it comes | sujeito: riv",
+    "17 | alehem | pronome 'them' = sar",
+]
+referentes_fora_do_verso = ["qiryah_n"]
+nomes_no_contexto = ["yehovih", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 שָׂרַיִךְ", "2 סוֹרְרִים", "3 וְחַבְרֵי", "4 גַּנָּבִים", "5 כֻּלּוֹ", "6 אֹהֵב", "7 שֹׁחַד", "8 וְרֹדֵף", "9 שַׁלְמֹנִים", "10 יָתוֹם", "11 לֹא", "12 יִשְׁפֹּטוּ", "13 וְרִיב", "14 אַלְמָנָה", "15 לֹא־", "16 יָבוֹא", "17 אֲלֵיהֶם"]
+morfologia = ["1 sar Ncmpc sufixo", "2 sarar Vqrmpa", "3 chaver Ncmpc", "4 ganav Ncmpa", "5 kol Ncmsc sufixo", "6 ahev Vqrmsa", "7 shochad Ncmsa", "8 radaf Vqrmsa", "9 shalmonim Ncmpa", "10 yatom Ncmsa", "12 shafat Vqi3mp", "13 riv Ncbsc", "14 almanah Ncfsa", "16 bo Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Is 1.23"
+palavra = 9
+forma_he = "שַׁלְמֹנִים"
+translit = "shalmonim"
+lema = "shalmonim"
+strong = "H8021"
+morfologia = "Ncmpa"
+termo_kjv = "rewards"
+glosa = "rewards"

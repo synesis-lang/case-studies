@@ -1,0 +1,23 @@
+SOURCE @1rs_22_17
+END SOURCE
+
+ITEM @1rs_22_17
+    verso: 1Rs 22.17
+    palavra: 22
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Deus ordena que Israel volte à casa em paz
+    trecho_kjv: let them return every man to his house in peace
+    evidencia: [implícito] yhwh é o sujeito do imperativo que ordena o retorno de yisrael (yashuvu) em shalom; a preposição be marca shalom como modo do retorno.
+    chain: yhwh -> ANUNCIA -> shalom -> MEIO_DE -> shuv -> DIRIGE_SE_A -> yisrael
+    chain: shuv -> DIRIGE_SE_A -> bayit
+    nota: O imperativo hebraico yashuvu (3ª pessoa) funciona como ordem; a KJV traduz 'let them return'.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וַיֹּאמֶר יְהוָה לֹא־אֲדֹנִים לָאֵלֶּה יָשׁוּבוּ אִישׁ־לְבֵיתוֹ בְּשָׁלוֹם׃
+    passage: 1Ki 22:17
+    contexto: 1Rs 22.14-20
+    estado: proposed
+END ITEM

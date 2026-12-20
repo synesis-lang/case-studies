@@ -1,0 +1,61 @@
+# Recorte Ez 13.10 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ez_13_10"
+versos = "Ez 13.10"
+passage = "Ezk 13:10"
+contexto = "Ez 13.7-13"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Ez 13.10"
+kjv = "Because, even because they have seduced my people, saying, Peace; and there was no peace; and one built up a wall, and, lo, others daubed it with untempered morter:"
+he = "יַעַן וּבְיַעַן הִטְעוּ אֶת־עַמִּי לֵאמֹר שָׁלוֹם וְאֵין שָׁלוֹם וְהוּא בֹּנֶה חַיִץ וְהִנָּם טָחִים אֹתוֹ תָּפֵל׃"
+translit = "yaan uvyaan hitu et ami lemor shalom veen shalom vehu boneh chayits vehinam tachim oto tafel"
+contexto_referencia = "Ez 13.7-13"
+contexto_kjv = "(7) Have ye not seen a vain vision, and have ye not spoken a lying divination, whereas ye say, The LORD saith it; albeit I have not spoken? (8) Therefore thus saith the Lord GOD; Because ye have spoken vanity, and seen lies, therefore, behold, I am against you, saith the Lord GOD. (9) And mine hand shall be upon the prophets that see vanity, and that divine lies: they shall not be in the assembly of my people, neither shall they be written in the writing of the house of Israel, neither shall they enter into the land of Israel; and ye shall know that I am the Lord GOD. (10) Because, even because they have seduced my people, saying, Peace; and there was no peace; and one built up a wall, and, lo, others daubed it with untempered morter: (11) Say unto them which daub it with untempered morter, that it shall fall: there shall be an overflowing shower; and ye, O great hailstones, shall fall; and a stormy wind shall rend it. (12) Lo, when the wall is fallen, shall it not be said unto you, Where is the daubing wherewith ye have daubed it? (13) Therefore thus saith the Lord GOD; I will even rend it with a stormy wind in my fury; and there shall be an overflowing shower in mine anger, and great hailstones in my fury to consume it."
+
+[palavras]
+lista = [
+    "3 | hitu | NÓ taah | verbo | they have led astray | sujeito: navi",
+    "5 | ami | NÓ am | subst. | people",
+    "5 | ami | pronome 'my' = adonay",
+    "6 | lemor | NÓ amar | verbo | saying | sujeito: navi; objeto: shalom",
+    "7 | shalom | NÓ shalom | subst. | peace",
+    "9 | shalom | NÓ shalom | subst. | peace",
+    "10 | vehu | pronome 'he' = am",
+    "11 | boneh | NÓ banah | verbo | [is] building | objeto: chayits",
+    "12 | chayits | NÓ chayits | subst. | a wall",
+    "13 | vehinam | pronome 'they' = navi",
+    "14 | tachim | NÓ tuach | verbo | [are] plastering",
+    "15 | oto | pronome 'it' = chayits",
+    "16 | tafel | NÓ tafel | subst. | whitewash",
+]
+referentes_fora_do_verso = ["adonay", "navi"]
+nomes_no_contexto = ["yehovih", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 יַעַן", "2 וּבְיַעַן", "3 הִטְעוּ", "4 אֶת־", "5 עַמִּי", "6 לֵאמֹר", "7 שָׁלוֹם", "8 וְאֵין", "9 שָׁלוֹם", "10 וְהוּא", "11 בֹּנֶה", "12 חַיִץ", "13 וְהִנָּם", "14 טָחִים", "15 אֹתוֹ", "16 תָּפֵל"]
+morfologia = ["3 taah Vhp3cp", "5 am Ncmsc sufixo", "6 amar Vqc", "7 shalom Ncmsa", "9 shalom Ncmsa", "11 banah Vqrmsa", "12 chayits Ncmsa", "14 tuach Vqrmpa", "16 tafel Ncmsa"]
+
+[[ocorrencias]]
+verso = "Ez 13.10"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Ez 13.10"
+palavra = 9
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

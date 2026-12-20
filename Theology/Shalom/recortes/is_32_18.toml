@@ -1,0 +1,46 @@
+# Recorte Is 32.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_32_18"
+versos = "Is 32.18"
+passage = "Isa 32:18"
+contexto = "Is 32.15-33.1"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 32.18"
+kjv = "And my people shall dwell in a peaceable habitation, and in sure dwellings, and in quiet resting places;"
+he = "וְיָשַׁב עַמִּי בִּנְוֵה שָׁלוֹם וּבְמִשְׁכְּנוֹת מִבְטַחִים וּבִמְנוּחֹת שַׁאֲנַנּוֹת׃"
+translit = "veyashav ami binveh shalom uvmishkenot mivtachim uvimnuchot shaananot"
+contexto_referencia = "Is 32.15-33.1"
+contexto_kjv = "(15) Until the spirit be poured upon us from on high, and the wilderness be a fruitful field, and the fruitful field be counted for a forest. (16) Then judgment shall dwell in the wilderness, and righteousness remain in the fruitful field. (17) And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever. (18) And my people shall dwell in a peaceable habitation, and in sure dwellings, and in quiet resting places; (19) When it shall hail, coming down on the forest; and the city shall be low in a low place. (20) Blessed are ye that sow beside all waters, that send forth thither the feet of the ox and the ass. (1) Woe to thee that spoilest, and thou wast not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled; and when thou shalt make an end to deal treacherously, they shall deal treacherously with thee."
+
+[palavras]
+lista = [
+    "1 | veyashav | NÓ yashav | verbo | it will dwell | sujeito: am",
+    "2 | ami | NÓ am | subst. | people",
+    "2 | ami | pronome 'my' = yeshayahu",
+    "3 | binveh | NÓ naveh | subst. | a habitation",
+    "4 | shalom | NÓ shalom | subst. | of peace",
+    "5 | uvmishkenot | NÓ mishkan | subst. | dwelling places",
+    "6 | mivtachim | NÓ mivtach | subst. | of securiti(es)",
+    "7 | uvimnuchot | NÓ menuchah | subst. | resting places",
+    "8 | shaananot | NÓ shaanan | adj. | undisturbed",
+]
+referentes_fora_do_verso = ["yeshayahu"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וְיָשַׁב", "2 עַמִּי", "3 בִּנְוֵה", "4 שָׁלוֹם", "5 וּבְמִשְׁכְּנוֹת", "6 מִבְטַחִים", "7 וּבִמְנוּחֹת", "8 שַׁאֲנַנּוֹת"]
+morfologia = ["1 yashav Vqq3ms", "2 am Ncmsc sufixo", "3 naveh Ncbsc", "4 shalom Ncmsa", "5 mishkan Ncmpc", "6 mivtach Ncmpa", "7 menuchah Ncbpc", "8 shaanan Aafpa"]
+
+[[ocorrencias]]
+verso = "Is 32.18"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceable"
+glosa = "of peace"

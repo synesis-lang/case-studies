@@ -1,0 +1,24 @@
+SOURCE @nm_6_17
+END SOURCE
+
+ITEM @nm_6_17
+    verso: Nm 6.17
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: oferta do carneiro como sacrifício diante do Senhor
+    trecho_kjv: And he shall offer the ram for a sacrifice of peace offerings unto the LORD, with the basket of unleavened bread
+    evidencia: he shall offer (asah) é o verbo que apresenta shelem (shelamim) como objeto do sacrifício do carneiro (ayil); a preposição unto indica yhwh como destinatário do sacrifício.
+    chain: asah -> INCIDE_SOBRE -> shelem -> DIRIGE_SE_A -> yhwh
+    chain: shelem -> ASSOCIA_SE_A -> ayil
+    chain: shelem -> ASSOCIA_SE_A -> sal
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'peace offerings'; o hebraico shelamim é o plural do substantivo shelem.
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    trecho_he: וְאֶת־הָאַיִל יַעֲשֶׂה זֶבַח שְׁלָמִים לַיהוָה עַל סַל הַמַּצּוֹת
+    passage: Num 6:17
+    contexto: Nm 6.14-20
+    estado: proposed
+END ITEM

@@ -1,0 +1,46 @@
+# Recorte Jó 21.31 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_21_31"
+versos = "Jó 21.31"
+passage = "Job 21:31"
+contexto = "Jó 21.28-34"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 21.31"
+kjv = "Who shall declare his way to his face? and who shall repay him what he hath done?"
+he = "מִי־יַגִּיד עַל־פָּנָיו דַּרְכּוֹ וְהוּא־עָשָׂה מִי יְשַׁלֶּם־לוֹ׃"
+translit = "mi yagid al panayv darko vehu asah mi yeshalem lo"
+contexto_referencia = "Jó 21.28-34"
+contexto_kjv = "(28) For ye say, Where is the house of the prince? and where are the dwelling places of the wicked? (29) Have ye not asked them that go by the way? and do ye not know their tokens, (30) That the wicked is reserved to the day of destruction? they shall be brought forth to the day of wrath. (31) Who shall declare his way to his face? and who shall repay him what he hath done? (32) Yet shall he be brought to the grave, and shall remain in the tomb. (33) The clods of the valley shall be sweet unto him, and every man shall draw after him, as there are innumerable before him. (34) How then comfort ye me in vain, seeing in your answers there remaineth falsehood?"
+
+[palavras]
+lista = [
+    "2 | yagid | NÓ nagad | verbo | will he tell | sujeito: derekh",
+    "4 | panayv | NÓ paneh | subst. | face",
+    "4 | panayv | pronome 'his' = ra",
+    "5 | darko | NÓ derekh | subst. | way",
+    "5 | darko | pronome 'his' = ra",
+    "6 | vehu | pronome '[that which] he' = ra",
+    "7 | asah | NÓ asah | verbo | he has done",
+    "9 | yeshalem | NÓ shalam | verbo | will he repay | objeto: asah",
+    "10 | lo | pronome 'him' = ra",
+]
+referentes_fora_do_verso = ["ra"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 מִי־", "2 יַגִּיד", "3 עַל־", "4 פָּנָיו", "5 דַּרְכּוֹ", "6 וְהוּא־", "7 עָשָׂה", "8 מִי", "9 יְשַׁלֶּם־", "10 לוֹ"]
+morfologia = ["2 nagad Vhi3ms", "4 paneh Ncbpc sufixo", "5 derekh Ncbsc sufixo", "7 asah Vqp3ms", "9 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Jó 21.31"
+palavra = 9
+forma_he = "יְשַׁלֶּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "repay"
+glosa = "will he repay"

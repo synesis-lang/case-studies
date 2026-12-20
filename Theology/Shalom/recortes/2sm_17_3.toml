@@ -1,0 +1,50 @@
+# Recorte 2Sm 17.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_17_3"
+versos = "2Sm 17.3"
+passage = "2Sa 17:3"
+contexto = "2Sm 16.23-17.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 17.3"
+kjv = "And I will bring back all the people unto thee: the man whom thou seekest is as if all returned: so all the people shall be in peace."
+he = "וְאָשִׁיבָה כָל־הָעָם אֵלֶיךָ כְּשׁוּב הַכֹּל הָאִישׁ אֲשֶׁר אַתָּה מְבַקֵּשׁ כָּל־הָעָם יִהְיֶה שָׁלוֹם׃"
+translit = "veashivah khal haam elekha keshuv hakol haish asher atah mevaqesh kal haam yihyeh shalom"
+contexto_referencia = "2Sm 16.23-17.6"
+contexto_kjv = "(23) And the counsel of Ahithophel, which he counselled in those days, was as if a man had enquired at the oracle of God: so was all the counsel of Ahithophel both with David and with Absalom. (1) Moreover Ahithophel said unto Absalom, Let me now choose out twelve thousand men, and I will arise and pursue after David this night: (2) And I will come upon him while he is weary and weak handed, and will make him afraid: and all the people that are with him shall flee; and I will smite the king only: (3) And I will bring back all the people unto thee: the man whom thou seekest is as if all returned: so all the people shall be in peace. (4) And the saying pleased Absalom well, and all the elders of Israel. (5) Then said Absalom, Call now Hushai the Archite also, and let us hear likewise what he saith. (6) And when Hushai was come to Absalom, Absalom spake unto him, saying, Ahithophel hath spoken after this manner: shall we do after his saying? if not; speak thou."
+
+[palavras]
+lista = [
+    "1 | veashivah | NÓ shuv | verbo | I will bring back | sujeito: achitofel",
+    "2 | khal | NÓ kol | subst. | all",
+    "3 | haam | NÓ am | subst. | people",
+    "4 | elekha | pronome 'you' = avshalom",
+    "5 | keshuv | NÓ shuv | verbo | returns | sujeito: kol",
+    "6 | hakol | NÓ kol | subst. | everything",
+    "7 | haish | NÓ ish | subst. | man",
+    "9 | atah | pronome 'you' = avshalom",
+    "10 | mevaqesh | NÓ baqash | verbo | [are] seeking | objeto: ish",
+    "11 | kal | NÓ kol | subst. | all",
+    "12 | haam | NÓ am | subst. | people",
+    "13 | yihyeh | NÓ hayah | verbo | it will be | sujeito: am",
+    "14 | shalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = ["achitofel", "avshalom"]
+nomes_no_contexto = ["chushay", "david", "yisrael"]
+
+[analise]
+formas = ["1 וְאָשִׁיבָה", "2 כָל־", "3 הָעָם", "4 אֵלֶיךָ", "5 כְּשׁוּב", "6 הַכֹּל", "7 הָאִישׁ", "8 אֲשֶׁר", "9 אַתָּה", "10 מְבַקֵּשׁ", "11 כָּל־", "12 הָעָם", "13 יִהְיֶה", "14 שָׁלוֹם"]
+morfologia = ["1 shuv Vhh1cs", "2 kol Ncmsc", "3 am Ncmsa", "5 shuv Vqc", "6 kol Ncmsa", "7 ish Ncmsa", "10 baqash Vprmsa", "11 kol Ncmsc", "12 am Ncmsa", "13 hayah Vqi3ms", "14 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 17.3"
+palavra = 14
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

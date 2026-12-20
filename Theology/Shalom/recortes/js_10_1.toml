@@ -1,0 +1,59 @@
+# Recorte Js 10.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "js_10_1"
+versos = "Js 10.1"
+passage = "Jos 10:1"
+contexto = "Js 9.25-10.4"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Js 10.1"
+kjv = "Now it came to pass, when Adoni-zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them;"
+he = "וַיְהִי כִשְׁמֹעַ אֲדֹנִי־צֶדֶק מֶלֶךְ יְרוּשָׁלִַם כִּי־לָכַד יְהוֹשֻׁעַ אֶת־הָעַי וַיַּחֲרִימָהּ כַּאֲשֶׁר עָשָׂה לִירִיחוֹ וּלְמַלְכָּהּ כֵּן־עָשָׂה לָעַי וּלְמַלְכָּהּ וְכִי הִשְׁלִימוּ יֹשְׁבֵי גִבְעוֹן אֶת־יִשְׂרָאֵל וַיִּהְיוּ בְּקִרְבָּם׃"
+translit = "vayhi khishmoa adoni tsedeq melekh yerushalaim ki lakhad yehoshua et haay vayacharimah kaasher asah liricho ulmalkah ken asah laay ulmalkah vekhi hishlimu yoshve givon et yisrael vayihyu beqirbam"
+contexto_referencia = "Js 9.25-10.4"
+contexto_kjv = "(25) And now, behold, we are in thine hand: as it seemeth good and right unto thee to do unto us, do. (26) And so did he unto them, and delivered them out of the hand of the children of Israel, that they slew them not. (27) And Joshua made them that day hewers of wood and drawers of water for the congregation, and for the altar of the LORD, even unto this day, in the place which he should choose. (1) Now it came to pass, when Adoni-zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them; (2) That they feared greatly, because Gibeon was a great city, as one of the royal cities, and because it was greater than Ai, and all the men thereof were mighty. (3) Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying, (4) Come up unto me, and help me, that we may smite Gibeon: for it hath made peace with Joshua and with the children of Israel."
+
+[palavras]
+lista = [
+    "1 | vayhi | NÓ hayah | verbo | it was",
+    "2 | khishmoa | NÓ shama | verbo | as heard | sujeito: adoni_n; objeto: ay",
+    "3 | adoni | NÓ adoni_n | subst. | Adoni-Zedek",
+    "4 | tsedeq | NÓ adoni_n | subst. | Adoni-Zedek",
+    "5 | melekh | NÓ melekh | subst. | the king",
+    "6 | yerushalaim | NÓ yerushalaim | subst. | of Jerusalem",
+    "8 | lakhad | NÓ lakhad | verbo | he had captured | sujeito: lakhad",
+    "9 | yehoshua | NÓ yehoshua | subst. | Joshua",
+    "11 | haay | NÓ ay | subst. | Ai",
+    "12 | vayacharimah | NÓ charam | verbo | he | sujeito: lakhad",
+    "14 | asah | NÓ asah | verbo | he had done | sujeito: lakhad",
+    "15 | liricho | NÓ yericho | subst. | Jericho",
+    "16 | ulmalkah | NÓ melekh | subst. | king",
+    "18 | asah | NÓ asah | verbo | he had done | sujeito: lakhad",
+    "19 | laay | NÓ ay | subst. | Ai",
+    "20 | ulmalkah | NÓ melekh | subst. | king",
+    "22 | hishlimu | NÓ shalam | verbo | they had made peace | sujeito: shalam",
+    "23 | yoshve | NÓ yashav | verbo | the inhabitants",
+    "24 | givon | NÓ givon | subst. | of Gibeon",
+    "26 | yisrael | NÓ yisrael | subst. | Israel",
+    "27 | vayihyu | NÓ hayah | verbo | they were | sujeito: shalam",
+    "28 | beqirbam | NÓ qerev | subst. | midst",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["chevron", "devir_n", "eglon", "hoham", "lakhish", "piram", "yafia", "yarmut", "yhwh"]
+
+[analise]
+formas = ["1 וַיְהִי", "2 כִשְׁמֹעַ", "3 אֲדֹנִי־", "4 צֶדֶק", "5 מֶלֶךְ", "6 יְרוּשָׁלִַם", "7 כִּי־", "8 לָכַד", "9 יְהוֹשֻׁעַ", "10 אֶת־", "11 הָעַי", "12 וַיַּחֲרִימָהּ", "13 כַּאֲשֶׁר", "14 עָשָׂה", "15 לִירִיחוֹ", "16 וּלְמַלְכָּהּ", "17 כֵּן־", "18 עָשָׂה", "19 לָעַי", "20 וּלְמַלְכָּהּ", "21 וְכִי", "22 הִשְׁלִימוּ", "23 יֹשְׁבֵי", "24 גִבְעוֹן", "25 אֶת־", "26 יִשְׂרָאֵל", "27 וַיִּהְיוּ", "28 בְּקִרְבָּם"]
+morfologia = ["1 hayah Vqw3ms", "2 shama Vqc", "3 adoni_n Np", "4 adoni_n Np", "5 melekh Ncmsc", "6 yerushalaim Np", "8 lakhad Vqp3ms", "9 yehoshua Np", "11 ay Np", "12 charam Vhw3ms sufixo", "14 asah Vqp3ms", "15 yericho Np", "16 melekh Ncmsc sufixo", "18 asah Vqp3ms", "19 ay Np", "20 melekh Ncmsc sufixo", "22 shalam Vhp3cp", "23 yashav Vqrmpc", "24 givon Np", "26 yisrael Np", "27 hayah Vqw3mp", "28 qerev Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Js 10.1"
+palavra = 22
+forma_he = "הִשְׁלִימוּ"
+translit = "hishlimu"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vhp3cp"
+termo_kjv = "peace"
+glosa = "they had made peace"

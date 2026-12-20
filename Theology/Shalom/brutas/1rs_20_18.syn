@@ -1,0 +1,23 @@
+SOURCE @1rs_20_18
+END SOURCE
+
+ITEM @1rs_20_18
+    verso: 1Rs 20.18
+    palavra: 3
+    lema: shalom
+    termo_kjv: peace
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: Ben-Hadad ordena captura dos soldados de Israel
+    trecho_kjv: Whether they be come out for peace, take them alive
+    evidencia: A preposição le (leshalom) marca a finalidade do ato de sair (yatsau): os soldados saem com intenção de shalom (pacificamente). A antítese explícita com lemilchamah (para guerra) delimita shalom como modo de saída. O sujeito oculto é os soldados que saem da cidade de Shomron.
+    chain: shalom -> OPOE_SE_A -> milchamah
+    chain: shalom -> MEIO_DE -> yatsa
+    nota: A preposição le com shalom indica a intenção ou modo da saída dos soldados; a KJV traduz 'for peace'.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: אִם־לְשָׁלוֹם יָצָאוּ
+    passage: 1Ki 20:18
+    contexto: 1Rs 20.15-21
+    estado: proposed
+END ITEM

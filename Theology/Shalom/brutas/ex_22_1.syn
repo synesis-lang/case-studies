@@ -1,0 +1,22 @@
+SOURCE @ex_22_1
+END SOURCE
+
+ITEM @ex_22_1
+    verso: Ex 22.1
+    palavra: 12
+    lema: shalam
+    termo_kjv: restore
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: Ley exige que ladrão repõe animal morto ou vendido
+    trecho_kjv: he shall restore five oxen for an ox
+    evidencia: [implícito] ish é o sujeito do verbo yeshalem (shalam), que repõe (yeshalem) o baqar (vaqar) como objeto direto; a lei ordena a reposição de cinco bois por um bo (baqar).
+    chain: ish -> EXERCE -> shalam -> INCIDE_SOBRE -> baqar
+    nota: O verbo yeshalem (shalam) aqui significa 'repor/restituir' o valor do animal subtraído, não desejar bem-estar.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם תַּחַת הַשּׁוֹר
+    passage: Exo 22:1
+    contexto: Ex 21.34-22.4
+    estado: proposed
+END ITEM

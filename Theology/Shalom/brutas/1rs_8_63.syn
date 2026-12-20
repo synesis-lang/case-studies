@@ -1,0 +1,22 @@
+SOURCE @1rs_8_63
+END SOURCE
+
+ITEM @1rs_8_63
+    verso: 1Rs 8.63
+    palavra: 5
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão sacrifica animais como oferta ao Senhor
+    trecho_kjv: And Solomon offered a sacrifice of peace offerings, which he offered unto the LORD
+    evidencia: hashelamim é o complemento do verbo zavach (v.7), que tem shelomoh como sujeito e yhwh como destinatário (layhvah); a oferta é delimitada como shelem pelo próprio substantivo.
+    chain: shelomoh -> EXERCE -> zavach -> INCIDE_SOBRE -> shelem -> DIRIGE_SE_A -> yhwh
+    nota: A KJV traduz shelem como 'offerings' dentro da expressão 'sacrifice of peace offerings'; o hebraico usa o plural hashelamim como objeto do verbo sacrificar.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וַיִּזְבַּח שְׁלֹמֹה אֵת זֶבַח הַשְּׁלָמִים אֲשֶׁר זָבַח לַיהוָה
+    passage: 1Ki 8:63
+    contexto: 1Rs 8.60-66
+    estado: proposed
+END ITEM

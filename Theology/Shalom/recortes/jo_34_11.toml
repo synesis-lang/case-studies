@@ -1,0 +1,45 @@
+# Recorte Jó 34.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_34_11"
+versos = "Jó 34.11"
+passage = "Job 34:11"
+contexto = "Jó 34.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 34.11"
+kjv = "For the work of a man shall he render unto him, and cause every man to find according to his ways."
+he = "כִּי פֹעַל אָדָם יְשַׁלֶּם־לוֹ וּכְאֹרַח אִישׁ יַמְצִאֶנּוּ׃"
+translit = "ki foal adam yeshalem lo ukhorach ish yamtsienu"
+contexto_referencia = "Jó 34.8-14"
+contexto_kjv = "(8) Which goeth in company with the workers of iniquity, and walketh with wicked men. (9) For he hath said, It profiteth a man nothing that he should delight himself with God. (10) Therefore hearken unto me, ye men of understanding: far be it from God, that he should do wickedness; and from the Almighty, that he should commit iniquity. (11) For the work of a man shall he render unto him, and cause every man to find according to his ways. (12) Yea, surely God will not do wickedly, neither will the Almighty pervert judgment. (13) Who hath given him a charge over the earth? or who hath disposed the whole world? (14) If he set his heart upon man, if he gather unto himself his spirit and his breath;"
+
+[palavras]
+lista = [
+    "2 | foal | NÓ poal | subst. | [the] work",
+    "3 | adam | NÓ adam | subst. | of a person",
+    "4 | yeshalem | NÓ shalam | verbo | he will repay | sujeito: shaday; objeto: poal",
+    "5 | lo | pronome 'him' = adam",
+    "6 | ukhorach | NÓ orach | subst. | to [the] way",
+    "7 | ish | NÓ ish | subst. | of a person",
+    "8 | yamtsienu | NÓ matsa | verbo | he | sujeito: shaday",
+    "8 | yamtsienu | pronome 'will make him find' = ish",
+]
+referentes_fora_do_verso = ["shaday"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 פֹעַל", "3 אָדָם", "4 יְשַׁלֶּם־", "5 לוֹ", "6 וּכְאֹרַח", "7 אִישׁ", "8 יַמְצִאֶנּוּ"]
+morfologia = ["2 poal Ncmsc", "3 adam Ncmsa", "4 shalam Vpi3ms", "6 orach Ncbsc", "7 ish Ncmsa", "8 matsa Vhi3ms sufixo"]
+
+[[ocorrencias]]
+verso = "Jó 34.11"
+palavra = 4
+forma_he = "יְשַׁלֶּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "render"
+glosa = "he will repay"

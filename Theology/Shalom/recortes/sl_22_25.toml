@@ -1,0 +1,47 @@
+# Recorte Sl 22.25 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_22_25"
+versos = "Sl 22.25"
+passage = "Psa 22:25"
+contexto = "Sl 22.22-28"
+verso_hebraico = "22.26"
+observacao = ""
+
+[texto]
+referencia = "Sl 22.25"
+kjv = "My praise shall be of thee in the great congregation: I will pay my vows before them that fear him."
+he = "מֵאִתְּךָ תְהִלָּתִי בְּקָהָל רָב נְדָרַי אֲשַׁלֵּם נֶגֶד יְרֵאָיו׃"
+translit = "meitkha tehilati beqahal rav nedaray ashalem neged yereayv"
+contexto_referencia = "Sl 22.22-28"
+contexto_kjv = "(22) I will declare thy name unto my brethren: in the midst of the congregation will I praise thee. (23) Ye that fear the LORD, praise him; all ye the seed of Jacob, glorify him; and fear him, all ye the seed of Israel. (24) For he hath not despised nor abhorred the affliction of the afflicted; neither hath he hid his face from him; but when he cried unto him, he heard. (25) My praise shall be of thee in the great congregation: I will pay my vows before them that fear him. (26) The meek shall eat and be satisfied: they shall praise the LORD that seek him: your heart shall live for ever. (27) All the ends of the world shall remember and turn unto the LORD: and all the kindreds of the nations shall worship before thee. (28) For the kingdom is the LORD's: and he is the governor among the nations."
+
+[palavras]
+lista = [
+    "1 | meitkha | pronome 'you' = yhwh",
+    "2 | tehilati | NÓ tehilah | subst. | praise",
+    "2 | tehilati | pronome 'my' = david",
+    "3 | beqahal | NÓ qahal | subst. | assembly",
+    "4 | rav | NÓ rav_a | adj. | great",
+    "5 | nedaray | NÓ neder | subst. | vows",
+    "5 | nedaray | pronome 'my' = david",
+    "6 | ashalem | NÓ shalam | verbo | I will pay | sujeito: david; objeto: neder",
+    "8 | yereayv | NÓ yare_a | adj. | [those] fearing",
+    "8 | yereayv | pronome 'him' = yhwh",
+]
+referentes_fora_do_verso = ["david", "yhwh"]
+nomes_no_contexto = ["yaaqov", "yisrael"]
+
+[analise]
+formas = ["1 מֵאִתְּךָ", "2 תְהִלָּתִי", "3 בְּקָהָל", "4 רָב", "5 נְדָרַי", "6 אֲשַׁלֵּם", "7 נֶגֶד", "8 יְרֵאָיו"]
+morfologia = ["2 tehilah Ncfsc sufixo", "3 qahal Ncmsa", "4 rav_a Aamsa", "5 neder Ncmpc sufixo", "6 shalam Vpi1cs", "8 yare_a Aampc sufixo"]
+
+[[ocorrencias]]
+verso = "Sl 22.25"
+palavra = 6
+forma_he = "אֲשַׁלֵּם"
+translit = "ashalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi1cs"
+termo_kjv = "pay"
+glosa = "I will pay"

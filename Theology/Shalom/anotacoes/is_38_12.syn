@@ -1,0 +1,43 @@
+SOURCE @is_38_12
+END SOURCE
+
+ITEM @is_38_12
+    verso: Is 38.12
+    passage: Isa 38:12
+    palavra: 15
+    forma_he: תַּשְׁלִימֵנִי
+    translit: tashlimeni
+    lema: shalam
+    termo_kjv: end
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente sente que sua vida chega ao fim
+    contexto: saude; obra
+    trecho_kjv: from day even to night wilt thou make an end of me
+    trecho_he: תַּשְׁלִימֵנִי
+    evidencia: [implícito] thou é o sujeito do verbo shalam (tashlimeni), segunda pessoa, referindo-se a yah (Deus), que declara acabar com a vida de chizqiyahu; o sufixo -ni é o objeto, chizqiyahu.
+    chain: yah -> EXERCE -> shalam
+    nota: A KJV traduz shalam como 'make an end', sem correspondente direto com a raiz.
+    estado: proposed
+END ITEM
+
+ITEM @is_38_12
+    verso: Is 38.12
+    passage: Isa 38:12
+    palavra: 15
+    forma_he: תַּשְׁלִימֵנִי
+    translit: tashlimeni
+    lema: shalam
+    termo_kjv: end
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei doente sente que sua vida chega ao fim
+    contexto: saude; obra
+    trecho_kjv: from day even to night wilt thou make an end of me
+    trecho_he: תַּשְׁלִימֵנִי
+    evidencia: [implícito] thou é o sujeito do verbo shalam (tashlimeni), segunda pessoa, referindo-se a yah (Deus), que declara acabar com a vida de chizqiyahu; o sufixo -ni é o objeto, chizqiyahu.
+    chain: shalam -> DIRIGE_SE_A -> chizqiyahu
+    nota: A KJV traduz shalam como 'make an end', sem correspondente direto com a raiz.
+    estado: to_confirm
+    revisao: Revisão automática: "wilt thou make an end of me": o pronome 'me' funciona como objeto direto do verbo (INCIDE_SOBRE, 'o que se completa'), mas também pode ser lido como aquele a quem a ação se dirige (DIRIGE_SE_A).
+END ITEM

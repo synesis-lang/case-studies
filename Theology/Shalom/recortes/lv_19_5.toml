@@ -1,0 +1,45 @@
+# Recorte Lv 19.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_19_5"
+versos = "Lv 19.5"
+passage = "Lev 19:5"
+contexto = "Lv 19.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Lv 19.5"
+kjv = "And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will."
+he = "וְכִי תִזְבְּחוּ זֶבַח שְׁלָמִים לַיהוָה לִרְצֹנְכֶם תִּזְבָּחֻהוּ׃"
+translit = "vekhi tizbechu zevach shelamim layhvah lirtsonkhem tizbachuhu"
+contexto_referencia = "Lv 19.2-8"
+contexto_kjv = "(2) Speak unto all the congregation of the children of Israel, and say unto them, Ye shall be holy: for I the LORD your God am holy. (3) Ye shall fear every man his mother, and his father, and keep my sabbaths: I am the LORD your God. (4) Turn ye not unto idols, nor make to yourselves molten gods: I am the LORD your God. (5) And if ye offer a sacrifice of peace offerings unto the LORD, ye shall offer it at your own will. (6) It shall be eaten the same day ye offer it, and on the morrow: and if ought remain until the third day, it shall be burnt in the fire. (7) And if it be eaten at all on the third day, it is abominable; it shall not be accepted. (8) Therefore every one that eateth it shall bear his iniquity, because he hath profaned the hallowed thing of the LORD: and that soul shall be cut off from among his people."
+
+[palavras]
+lista = [
+    "2 | tizbechu | NÓ zavach | verbo | you will sacrifice | sujeito: edah; objeto: zevach",
+    "3 | zevach | NÓ zevach | subst. | a sacrifice",
+    "4 | shelamim | NÓ shelem | subst. | of peace offering(s)",
+    "5 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "6 | lirtsonkhem | NÓ ratson | subst. | acceptance",
+    "6 | lirtsonkhem | pronome 'your' = edah",
+    "7 | tizbachuhu | NÓ zavach | verbo | you | sujeito: edah",
+    "7 | tizbachuhu | pronome 'will sacrifice it' = zevach",
+]
+referentes_fora_do_verso = ["edah"]
+nomes_no_contexto = ["yisrael"]
+
+[analise]
+formas = ["1 וְכִי", "2 תִזְבְּחוּ", "3 זֶבַח", "4 שְׁלָמִים", "5 לַיהוָה", "6 לִרְצֹנְכֶם", "7 תִּזְבָּחֻהוּ"]
+morfologia = ["2 zavach Vqi2mp", "3 zevach Ncmsc", "4 shelem Ncmpa", "5 yhwh Np", "6 ratson Ncmsc sufixo", "7 zavach Vqi2mp sufixo"]
+
+[[ocorrencias]]
+verso = "Lv 19.5"
+palavra = 4
+forma_he = "שְׁלָמִים"
+translit = "shelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "of peace offering(s)"

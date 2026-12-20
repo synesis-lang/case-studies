@@ -1,0 +1,9 @@
+# Quem anota. Qualquer servidor compatível com a API da OpenAI serve; a chave vem do ambiente (variável `chave_em`),
+# nunca deste arquivo. Para um servidor local sem chave, deixe `chave_em` vazio.
+[anotacao]
+url = "http://192.168.1.48:18080"
+modelo = "Qwen4-35B-A3B-Ora"
+raciocinio = "none"
+temperatura = "0"
+paralelo = 3
+chave_em = ""

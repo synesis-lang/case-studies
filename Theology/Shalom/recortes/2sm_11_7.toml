@@ -1,0 +1,70 @@
+# Recorte 2Sm 11.7 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_11_7"
+versos = "2Sm 11.7"
+passage = "2Sa 11:7"
+contexto = "2Sm 11.4-10"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 11.7"
+kjv = "And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered."
+he = "וַיָּבֹא אוּרִיָּה אֵלָיו וַיִּשְׁאַל דָּוִד לִשְׁלוֹם יוֹאָב וְלִשְׁלוֹם הָעָם וְלִשְׁלוֹם הַמִּלְחָמָה׃"
+translit = "vayavo uriyah elayv vayishal david lishlom yoav velishlom haam velishlom hamilchamah"
+contexto_referencia = "2Sm 11.4-10"
+contexto_kjv = "(4) And David sent messengers, and took her; and she came in unto him, and he lay with her; for she was purified from her uncleanness: and she returned unto her house. (5) And the woman conceived, and sent and told David, and said, I am with child. (6) And David sent to Joab, saying, Send me Uriah the Hittite. And Joab sent Uriah to David. (7) And when Uriah was come unto him, David demanded of him how Joab did, and how the people did, and how the war prospered. (8) And David said to Uriah, Go down to thy house, and wash thy feet. And Uriah departed out of the king's house, and there followed him a mess of meat from the king. (9) But Uriah slept at the door of the king's house with all the servants of his lord, and went not down to his house. (10) And when they had told David, saying, Uriah went not down unto his house, David said unto Uriah, Camest thou not from thy journey? why then didst thou not go down unto thine house?"
+
+[palavras]
+lista = [
+    "1 | vayavo | NÓ bo | verbo | he came | sujeito: uriyah",
+    "2 | uriyah | NÓ uriyah | subst. | Uriah",
+    "3 | elayv | pronome 'him' = david",
+    "4 | vayishal | NÓ shaal | verbo | he asked | sujeito: david",
+    "5 | david | NÓ david | subst. | David",
+    "6 | lishlom | NÓ shalom | subst. | the welfare",
+    "7 | yoav | NÓ yoav | subst. | of Joab",
+    "8 | velishlom | NÓ shalom | subst. | the welfare",
+    "9 | haam | NÓ am | subst. | the people",
+    "10 | velishlom | NÓ shalom | subst. | the welfare",
+    "11 | hamilchamah | NÓ milchamah | subst. | the battle",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 וַיָּבֹא", "2 אוּרִיָּה", "3 אֵלָיו", "4 וַיִּשְׁאַל", "5 דָּוִד", "6 לִשְׁלוֹם", "7 יוֹאָב", "8 וְלִשְׁלוֹם", "9 הָעָם", "10 וְלִשְׁלוֹם", "11 הַמִּלְחָמָה"]
+morfologia = ["1 bo Vqw3ms", "2 uriyah Np", "4 shaal Vqw3ms", "5 david Np", "6 shalom Ncmsc", "7 yoav Np", "8 shalom Ncmsc", "9 am Ncmsa", "10 shalom Ncmsc", "11 milchamah Ncfsa"]
+
+[[ocorrencias]]
+verso = "2Sm 11.7"
+palavra = 6
+forma_he = "לִשְׁלוֹם"
+translit = "lishlom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "did"
+glosa = "the welfare"
+
+[[ocorrencias]]
+verso = "2Sm 11.7"
+palavra = 8
+forma_he = "וְלִשְׁלוֹם"
+translit = "velishlom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "did"
+glosa = "the welfare"
+
+[[ocorrencias]]
+verso = "2Sm 11.7"
+palavra = 10
+forma_he = "וְלִשְׁלוֹם"
+translit = "velishlom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "prospered"
+glosa = "the welfare"

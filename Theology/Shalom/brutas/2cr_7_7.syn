@@ -1,0 +1,62 @@
+SOURCE @2cr_7_7
+END SOURCE
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    palavra: 16
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão oferece gordura das ofertas pacíficas no pátio
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    evidencia: the fat (chelev) é o objeto específico das peace offerings (shelem): a preposição hebraica 'et' liga chelev a shelem como o que se oferece dessas ofertas. O verbo asah tem shelomoh como sujeito implícito.
+    chain: shelem -> ASSOCIA_SE_A -> chelev
+    nota: A KJV traduz shelem como 'peace offerings' e chelev como 'fat'; o hebraico liga os dois como objeto e especificação.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    passage: 2Ch 7:7
+    contexto: 2Cr 7.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    palavra: 16
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão oferece gordura das ofertas pacíficas no pátio
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    evidencia: [implícito] he é o sujeito do verbo asah ('he offered'), que tem shelem como parte do objeto oferecido junto com olah (burnt offerings). O texto afirma que Salomão ofereceu as ofertas pacíficas.
+    chain: shelomoh -> EXERCE -> shelem
+    nota: O verbo asah (palavra 11) tem shelomoh como sujeito implícito; a KJV traduz como 'he offered'.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: כִּי־עָשָׂה שָׁם הָעֹלוֹת וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    passage: 2Ch 7:7
+    contexto: 2Cr 7.4-10
+    estado: proposed
+END ITEM
+
+ITEM @2cr_7_7
+    verso: 2Cr 7.7
+    palavra: 16
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Salomão oferece gordura das ofertas pacíficas no pátio
+    trecho_kjv: for there he offered burnt offerings, and the fat of the peace offerings
+    evidencia: [implícito] there (sham) é o advérbio que indica o lugar onde as ofertas pacíficas (shelem) foram oferecidas: o pátio (chatser) diante da casa de YHWH.
+    chain: shelem -> RESIDE_EM -> chatser
+    nota: O advérbio sham ('there') retoma o tavekh hechatser ('middle of the court') da primeira parte do versículo.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: וַיְקַדֵּשׁ שְׁלֹמֹה אֶת־תּוֹךְ הֶחָצֵר... כִּי־עָשָׂה שָׁם... וְאֵת חֶלְבֵי הַשְּׁלָמִים
+    passage: 2Ch 7:7
+    contexto: 2Cr 7.4-10
+    estado: proposed
+END ITEM

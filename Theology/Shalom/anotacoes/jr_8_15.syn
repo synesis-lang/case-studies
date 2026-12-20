@@ -1,0 +1,62 @@
+SOURCE @jr_8_15
+END SOURCE
+
+ITEM @jr_8_15
+    verso: Jr 8.15
+    passage: Jer 8:15
+    palavra: 2
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e veio o terror
+    contexto: falta; saude
+    trecho_kjv: We looked for peace, but no good came
+    trecho_he: לְשָׁלוֹם
+    evidencia: [implícito] the subject (bat) é o sujeito do verbo qavah (esperar ansiosamente) regido pela preposição le, que liga shalom (paz) como objeto da espera do povo.
+    chain: bat -> DESEJA -> shalom
+    nota: O povo espera paz mas nada bom chega; a expectativa é frustrada.
+    estado: proposed
+END ITEM
+
+ITEM @jr_8_15
+    verso: Jr 8.15
+    passage: Jer 8:15
+    palavra: 2
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e veio o terror
+    contexto: falta; saude
+    trecho_kjv: We looked for peace, but no good came; and for a time of health, and behold trouble!
+    trecho_he: לְשָׁלוֹם וְאֵין טוֹב לְעֵת מַרְפֵּה
+    evidencia: "qaveh leshalom ... leet marpeh" — paz e cura são o que se espera, em série
+    chain: shalom -> ASSOCIA_SE_A -> marpe
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @jr_8_15
+    verso: Jr 8.15
+    passage: Jer 8:15
+    palavra: 2
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: povo esperava paz e cura, e veio o terror
+    contexto: falta; saude
+    trecho_kjv: We looked for peace, but no good came; and for a time of health, and behold trouble!
+    trecho_he: לְשָׁלוֹם וְאֵין טוֹב לְעֵת מַרְפֵּה וְהִנֵּה בְעָתָה
+    evidencia: espera-se "shalom" mas "heineh veatah" — paz e terror em antítese
+    chain: shalom -> OPOE_SE_A -> beatah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

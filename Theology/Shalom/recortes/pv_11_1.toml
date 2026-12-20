@@ -1,0 +1,45 @@
+# Recorte Pv 11.1 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "pv_11_1"
+versos = "Pv 11.1"
+passage = "Pro 11:1"
+contexto = "Pv 10.30-11.4"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Pv 11.1"
+kjv = "A false balance is abomination to the LORD: but a just weight is his delight."
+he = "מֹאזְנֵי מִרְמָה תּוֹעֲבַת יְהוָה וְאֶבֶן שְׁלֵמָה רְצוֹנוֹ׃"
+translit = "mozne mirmah toavat YHWH veeven shelemah retsono"
+contexto_referencia = "Pv 10.30-11.4"
+contexto_kjv = "(30) The righteous shall never be removed: but the wicked shall not inhabit the earth. (31) The mouth of the just bringeth forth wisdom: but the froward tongue shall be cut out. (32) The lips of the righteous know what is acceptable: but the mouth of the wicked speaketh frowardness. (1) A false balance is abomination to the LORD: but a just weight is his delight. (2) When pride cometh, then cometh shame: but with the lowly is wisdom. (3) The integrity of the upright shall guide them: but the perverseness of transgressors shall destroy them. (4) Riches profit not in the day of wrath: but righteousness delivereth from death."
+
+[palavras]
+lista = [
+    "1 | mozne | NÓ moznayim | subst. | balances",
+    "2 | mirmah | NÓ mirmah | subst. | of deceit",
+    "3 | toavat | NÓ toevah | subst. | [are] (the) abomination",
+    "4 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "5 | veeven | NÓ even | subst. | a weight",
+    "6 | shelemah | NÓ shalem | adj. | perfect",
+    "7 | retsono | NÓ ratson | subst. | pleasure",
+    "7 | retsono | pronome '[is] his' = yhwh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 מֹאזְנֵי", "2 מִרְמָה", "3 תּוֹעֲבַת", "4 יְהוָה", "5 וְאֶבֶן", "6 שְׁלֵמָה", "7 רְצוֹנוֹ"]
+morfologia = ["1 moznayim Ncmdc", "2 mirmah Ncfsa", "3 toevah Ncfsc", "4 yhwh Np", "5 even Ncfsa", "6 shalem Aafsa", "7 ratson Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "Pv 11.1"
+palavra = 6
+forma_he = "שְׁלֵמָה"
+translit = "shelemah"
+lema = "shalem"
+strong = "H8003"
+morfologia = "Aafsa"
+termo_kjv = "just"
+glosa = "perfect"

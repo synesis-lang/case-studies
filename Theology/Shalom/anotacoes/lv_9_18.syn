@@ -1,0 +1,62 @@
+SOURCE @lv_9_18
+END SOURCE
+
+ITEM @lv_9_18
+    verso: Lv 9.18
+    passage: Lev 9:18
+    palavra: 7
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão oferece o boi e o carneiro pelo povo
+    contexto: oferta
+    trecho_kjv: He slew also the bullock and the ram for a sacrifice of peace offerings, which was for the people
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר לָעָם וַיַּמְצִאוּ בְּנֵי אַהֲרֹן
+    evidencia: He é o sujeito do verbo que mata os animais como oferta; o contexto (Lv 9.15-21) indica que Arão (aharon) é quem oferece. shelem é qualificado por zevach (sacrifício) e destinado ao povo (am) por laam.
+    chain: aharon -> EXERCE -> shelem
+    nota: A KJV traduz shelem como 'peace offerings' e zevach como 'sacrifice'; a forma hebraica é a plural hashelamim com artigo, em aposto de zevach.
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_18
+    verso: Lv 9.18
+    passage: Lev 9:18
+    palavra: 7
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão oferece o boi e o carneiro pelo povo
+    contexto: oferta
+    trecho_kjv: He slew also the bullock and the ram for a sacrifice of peace offerings, which was for the people
+    trecho_he: זֶבַח הַשְּׁלָמִים
+    evidencia: He é o sujeito do verbo que mata os animais como oferta; o contexto (Lv 9.15-21) indica que Arão (aharon) é quem oferece. shelem é qualificado por zevach (sacrifício) e destinado ao povo (am) por laam.
+    chain: shelem -> QUALIFICA -> zevach
+    nota: A KJV traduz shelem como 'peace offerings' e zevach como 'sacrifice'; a forma hebraica é a plural hashelamim com artigo, em aposto de zevach.
+    estado: proposed
+END ITEM
+
+ITEM @lv_9_18
+    verso: Lv 9.18
+    passage: Lev 9:18
+    palavra: 7
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Arão oferece o boi e o carneiro pelo povo
+    contexto: oferta
+    trecho_kjv: He slew also the bullock and the ram for a sacrifice of peace offerings, which was for the people
+    trecho_he: הַשְּׁלָמִים אֲשֶׁר לָעָם
+    evidencia: He é o sujeito do verbo que mata os animais como oferta; o contexto (Lv 9.15-21) indica que Arão (aharon) é quem oferece. shelem é qualificado por zevach (sacrifício) e destinado ao povo (am) por laam.
+    chain: shelem -> DIRIGE_SE_A -> am
+    nota: A KJV traduz shelem como 'peace offerings' e zevach como 'sacrifice'; a forma hebraica é a plural hashelamim com artigo, em aposto de zevach.
+    estado: proposed
+END ITEM

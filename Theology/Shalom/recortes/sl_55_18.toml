@@ -1,0 +1,46 @@
+# Recorte Sl 55.18 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_55_18"
+versos = "Sl 55.18"
+passage = "Psa 55:18"
+contexto = "Sl 55.15-21"
+verso_hebraico = "55.19"
+observacao = ""
+
+[texto]
+referencia = "Sl 55.18"
+kjv = "He hath delivered my soul in peace from the battle that was against me: for there were many with me."
+he = "פָּדָה בְשָׁלוֹם נַפְשִׁי מִקֲּרָב־לִי כִּי־בְרַבִּים הָיוּ עִמָּדִי׃"
+translit = "padah veshalom nafshi miqarav li ki verabim hayu imadi"
+contexto_referencia = "Sl 55.15-21"
+contexto_kjv = "(15) Let death seize upon them, and let them go down quick into hell: for wickedness is in their dwellings, and among them. (16) As for me, I will call upon God; and the LORD shall save me. (17) Evening, and morning, and at noon, will I pray, and cry aloud: and he shall hear my voice. (18) He hath delivered my soul in peace from the battle that was against me: for there were many with me. (19) God shall hear, and afflict them, even he that abideth of old. Selah. Because they have no changes, therefore they fear not God. (20) He hath put forth his hands against such as be at peace with him: he hath broken his covenant. (21) The words of his mouth were smoother than butter, but war was in his heart: his words were softer than oil, yet were they drawn swords."
+
+[palavras]
+lista = [
+    "1 | padah | NÓ padah | verbo | he will ransom | sujeito: yhwh; objeto: nefesh",
+    "2 | veshalom | NÓ shalom | subst. | peace",
+    "3 | nafshi | NÓ nefesh | subst. | life",
+    "3 | nafshi | pronome 'my' = david",
+    "4 | miqarav | NÓ qerav | subst. | battle",
+    "5 | li | pronome 'me' = david",
+    "7 | verabim | NÓ rav_a | adj. | [people]",
+    "8 | hayu | NÓ hayah | verbo | they are | sujeito: ayav, sane",
+    "9 | imadi | pronome 'me' = david",
+]
+referentes_fora_do_verso = ["ayav", "david", "sane", "yhwh"]
+nomes_no_contexto = ["sheol"]
+
+[analise]
+formas = ["1 פָּדָה", "2 בְשָׁלוֹם", "3 נַפְשִׁי", "4 מִקֲּרָב־", "5 לִי", "6 כִּי־", "7 בְרַבִּים", "8 הָיוּ", "9 עִמָּדִי"]
+morfologia = ["1 padah Vqp3ms", "2 shalom Ncmsa", "3 nefesh Ncbsc sufixo", "4 qerav Ncmsa", "7 rav_a Aampa", "8 hayah Vqp3cp"]
+
+[[ocorrencias]]
+verso = "Sl 55.18"
+palavra = 2
+forma_he = "בְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

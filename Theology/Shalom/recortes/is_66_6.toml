@@ -1,0 +1,48 @@
+# Recorte Is 66.6 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_66_6"
+versos = "Is 66.6"
+passage = "Isa 66:6"
+contexto = "Is 66.3-9"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 66.6"
+kjv = "A voice of noise from the city, a voice from the temple, a voice of the LORD that rendereth recompence to his enemies."
+he = "קוֹל שָׁאוֹן מֵעִיר קוֹל מֵהֵיכָל קוֹל יְהוָה מְשַׁלֵּם גְּמוּל לְאֹיְבָיו׃"
+translit = "qol shaon meir qol mehekhal qol YHWH meshalem gemul leoyvayv"
+contexto_referencia = "Is 66.3-9"
+contexto_kjv = "(3) He that killeth an ox is as if he slew a man; he that sacrificeth a lamb, as if he cut off a dog's neck; he that offereth an oblation, as if he offered swine's blood; he that burneth incense, as if he blessed an idol. Yea, they have chosen their own ways, and their soul delighteth in their abominations. (4) I also will choose their delusions, and will bring their fears upon them; because when I called, none did answer; when I spake, they did not hear: but they did evil before mine eyes, and chose that in which I delighted not. (5) Hear the word of the LORD, ye that tremble at his word; Your brethren that hated you, that cast you out for my name's sake, said, Let the LORD be glorified: but he shall appear to your joy, and they shall be ashamed. (6) A voice of noise from the city, a voice from the temple, a voice of the LORD that rendereth recompence to his enemies. (7) Before she travailed, she brought forth; before her pain came, she was delivered of a man child. (8) Who hath heard such a thing? who hath seen such things? Shall the earth be made to bring forth in one day? or shall a nation be born at once? for as soon as Zion travailed, she brought forth her children. (9) Shall I bring to the birth, and not cause to bring forth? saith the LORD: shall I cause to bring forth, and shut the womb? saith thy God."
+
+[palavras]
+lista = [
+    "1 | qol | NÓ qol | subst. | [the] sound",
+    "2 | shaon | NÓ shaon | subst. | of an uproar",
+    "3 | meir | NÓ ir | subst. | city",
+    "4 | qol | NÓ qol | subst. | a sound",
+    "5 | mehekhal | NÓ hekhal | subst. | temple",
+    "6 | qol | NÓ qol | subst. | the sound",
+    "7 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "8 | meshalem | NÓ shalam | verbo | repaying | sujeito: yhwh; objeto: gemul",
+    "9 | gemul | NÓ gemul | subst. | recompense",
+    "10 | leoyvayv | NÓ ayav | verbo | enemies",
+    "10 | leoyvayv | pronome 'his' = yhwh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["tsiyon"]
+
+[analise]
+formas = ["1 קוֹל", "2 שָׁאוֹן", "3 מֵעִיר", "4 קוֹל", "5 מֵהֵיכָל", "6 קוֹל", "7 יְהוָה", "8 מְשַׁלֵּם", "9 גְּמוּל", "10 לְאֹיְבָיו"]
+morfologia = ["1 qol Ncmsc", "2 shaon Ncmsa", "3 ir Ncfsa", "4 qol Ncmsa", "5 hekhal Ncmsa", "6 qol Ncmsc", "7 yhwh Np", "8 shalam Vprmsa", "9 gemul Ncmsa", "10 ayav Vqrmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 66.6"
+palavra = 8
+forma_he = "מְשַׁלֵּם"
+translit = "meshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vprmsa"
+termo_kjv = "rendereth"
+glosa = "repaying"

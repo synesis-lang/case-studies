@@ -1,0 +1,67 @@
+# Recorte Na 1.15 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "na_1_15"
+versos = "Na 1.15"
+passage = "Nam 1:15"
+contexto = "Na 1.12-2.3"
+verso_hebraico = "2.1"
+observacao = ""
+
+[texto]
+referencia = "Na 1.15"
+kjv = "Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace! O Judah, keep thy solemn feasts, perform thy vows: for the wicked shall no more pass through thee; he is utterly cut off."
+he = "הִנֵּה עַל־הֶהָרִים רַגְלֵי מְבַשֵּׂר מַשְׁמִיעַ שָׁלוֹם חָגִּי יְהוּדָה חַגַּיִךְ שַׁלְּמִי נְדָרָיִךְ כִּי לֹא יוֹסִיף עוֹד לַעֲבָר־בָּךְ בְּלִיַּעַל כֻּלֹּה נִכְרָת׃"
+translit = "hineh al heharim ragle mevaser mashmia shalom chagi yehudah chagayikh shalemi nedarayikh ki lo yosif od laavar bakh beliyaal kuloh nikhrat"
+contexto_referencia = "Na 1.12-2.3"
+contexto_kjv = "(12) Thus saith the LORD; Though they be quiet, and likewise many, yet thus shall they be cut down, when he shall pass through. Though I have afflicted thee, I will afflict thee no more. (13) For now will I break his yoke from off thee, and will burst thy bonds in sunder. (14) And the LORD hath given a commandment concerning thee, that no more of thy name be sown: out of the house of thy gods will I cut off the graven image and the molten image: I will make thy grave; for thou art vile. (15) Behold upon the mountains the feet of him that bringeth good tidings, that publisheth peace! O Judah, keep thy solemn feasts, perform thy vows: for the wicked shall no more pass through thee; he is utterly cut off. (1) He that dasheth in pieces is come up before thy face: keep the munition, watch the way, make thy loins strong, fortify thy power mightily. (2) For the LORD hath turned away the excellency of Jacob, as the excellency of Israel: for the emptiers have emptied them out, and marred their vine branches. (3) The shield of his mighty men is made red, the valiant men are in scarlet: the chariots shall be with flaming torches in the day of his preparation, and the fir trees shall be terribly shaken."
+
+[palavras]
+lista = [
+    "3 | heharim | NÓ har | subst. | mountains",
+    "4 | ragle | NÓ regel | subst. | [the] feet",
+    "5 | mevaser | NÓ basar_v | verbo | of [one who] bears news",
+    "6 | mashmia | NÓ shama | verbo | [one who] proclaims | objeto: shalom",
+    "7 | shalom | NÓ shalom | subst. | peace",
+    "8 | chagi | NÓ chagag | verbo | celebrate a festival | sujeito: yehudah; objeto: chag",
+    "9 | yehudah | NÓ yehudah | subst. | O Judah",
+    "10 | chagayikh | NÓ chag | subst. | festivals",
+    "10 | chagayikh | pronome 'your' = yehudah",
+    "11 | shalemi | NÓ shalam | verbo | pay | sujeito: yehudah; objeto: neder",
+    "12 | nedarayikh | NÓ neder | subst. | vows",
+    "12 | nedarayikh | pronome 'your' = yehudah",
+    "15 | yosif | NÓ yasaf | verbo | he will repeat | sujeito: beliyaal",
+    "18 | laavar | NÓ avar_v | verbo | pass | sujeito: beliyaal",
+    "19 | bakh | pronome 'you' = yehudah",
+    "20 | beliyaal | NÓ beliyaal | subst. | a worthless person",
+    "21 | kuloh | NÓ kol | subst. | of him",
+    "21 | kuloh | pronome 'all' = beliyaal",
+    "22 | nikhrat | NÓ karat | verbo | it will be cut off",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yaaqov", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 הִנֵּה", "2 עַל־", "3 הֶהָרִים", "4 רַגְלֵי", "5 מְבַשֵּׂר", "6 מַשְׁמִיעַ", "7 שָׁלוֹם", "8 חָגִּי", "9 יְהוּדָה", "10 חַגַּיִךְ", "11 שַׁלְּמִי", "12 נְדָרָיִךְ", "13 כִּי", "14 לֹא", "15 יוֹסִיף", "16 עוֹד", "18 לַעֲבָר־", "19 בָּךְ", "20 בְּלִיַּעַל", "21 כֻּלֹּה", "22 נִכְרָת"]
+morfologia = ["3 har Ncmpa", "4 regel Ncfdc", "5 basar_v Vprmsa", "6 shama Vhrmsa", "7 shalom Ncmsa", "8 chagag Vqv2fs", "9 yehudah Np", "10 chag Ncmpc sufixo", "11 shalam Vpv2fs", "12 neder Ncmpc sufixo", "15 yasaf Vhi3ms", "18 avar_v Vqc", "20 beliyaal Ncmsa", "21 kol Ncmsc sufixo", "22 karat VNp3ms"]
+
+[[ocorrencias]]
+verso = "Na 1.15"
+palavra = 7
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"
+
+[[ocorrencias]]
+verso = "Na 1.15"
+palavra = 11
+forma_he = "שַׁלְּמִי"
+translit = "shalemi"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpv2fs"
+termo_kjv = "perform"
+glosa = "pay"

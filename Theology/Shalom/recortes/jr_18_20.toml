@@ -1,0 +1,56 @@
+# Recorte Jr 18.20 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_18_20"
+versos = "Jr 18.20"
+passage = "Jer 18:20"
+contexto = "Jr 18.17-23"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 18.20"
+kjv = "Shall evil be recompensed for good? for they have digged a pit for my soul. Remember that I stood before thee to speak good for them, and to turn away thy wrath from them."
+he = "הַיְשֻׁלַּם תַּחַת־טוֹבָה רָעָה כִּי־כָרוּ שׁוּחָה לְנַפְשִׁי זְכֹר עָמְדִי לְפָנֶיךָ לְדַבֵּר עֲלֵיהֶם טוֹבָה לְהָשִׁיב אֶת־חֲמָתְךָ מֵהֶם׃"
+translit = "hayshulam tachat tovah raah ki kharu shuchah lenafshi zekhor amdi lefanekha ledaber alehem tovah lehashiv et chamatkha mehem"
+contexto_referencia = "Jr 18.17-23"
+contexto_kjv = "(17) I will scatter them as with an east wind before the enemy; I will shew them the back, and not the face, in the day of their calamity. (18) Then said they, Come, and let us devise devices against Jeremiah; for the law shall not perish from the priest, nor counsel from the wise, nor the word from the prophet. Come, and let us smite him with the tongue, and let us not give heed to any of his words. (19) Give heed to me, O LORD, and hearken to the voice of them that contend with me. (20) Shall evil be recompensed for good? for they have digged a pit for my soul. Remember that I stood before thee to speak good for them, and to turn away thy wrath from them. (21) Therefore deliver up their children to the famine, and pour out their blood by the force of the sword; and let their wives be bereaved of their children, and be widows; and let their men be put to death; let their young men be slain by the sword in battle. (22) Let a cry be heard from their houses, when thou shalt bring a troop suddenly upon them: for they have digged a pit to take me, and hid snares for my feet. (23) Yet, LORD, thou knowest all their counsel against me to slay me: forgive not their iniquity, neither blot out their sin from thy sight, but let them be overthrown before thee; deal thus with them in the time of thine anger."
+
+[palavras]
+lista = [
+    "1 | hayshulam | NÓ shalam | verbo | it be repaid? | objeto: raah_n",
+    "3 | tovah | NÓ tov_a | adj. | good",
+    "4 | raah | NÓ raah_n | subst. | evil",
+    "6 | kharu | NÓ karah | verbo | they have dug | sujeito: am; objeto: shuchah",
+    "7 | shuchah | NÓ shuchah | subst. | a pit",
+    "8 | lenafshi | NÓ nefesh | subst. | self",
+    "8 | lenafshi | pronome 'my' = yirmeyahu",
+    "9 | zekhor | NÓ zakhar | verbo | remember | sujeito: yhwh; objeto: amad_v",
+    "10 | amdi | NÓ amad_v | verbo | standing",
+    "10 | amdi | pronome 'my' = yirmeyahu",
+    "11 | lefanekha | NÓ paneh | subst. | ",
+    "11 | lefanekha | pronome 'you' = yhwh",
+    "12 | ledaber | NÓ davar_v | verbo | speak | sujeito: yirmeyahu; objeto: tov_a",
+    "13 | alehem | pronome 'them' = am",
+    "14 | tovah | NÓ tov_a | adj. | good",
+    "15 | lehashiv | NÓ shuv | verbo | turn back | sujeito: yirmeyahu",
+    "17 | chamatkha | NÓ chemah | subst. | rage",
+    "17 | chamatkha | pronome 'your' = yhwh",
+    "18 | mehem | pronome 'them' = am",
+]
+referentes_fora_do_verso = ["am", "yhwh", "yirmeyahu"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 הַיְשֻׁלַּם", "2 תַּחַת־", "3 טוֹבָה", "4 רָעָה", "5 כִּי־", "6 כָרוּ", "7 שׁוּחָה", "8 לְנַפְשִׁי", "9 זְכֹר", "10 עָמְדִי", "11 לְפָנֶיךָ", "12 לְדַבֵּר", "13 עֲלֵיהֶם", "14 טוֹבָה", "15 לְהָשִׁיב", "16 אֶת־", "17 חֲמָתְךָ", "18 מֵהֶם"]
+morfologia = ["1 shalam VPi3ms", "3 tov_a Aafsa", "4 raah_n Ncfsa", "6 karah Vqp3cp", "7 shuchah Ncfsa", "8 nefesh Ncbsc sufixo", "9 zakhar Vqv2ms", "10 amad_v Vqc sufixo", "11 paneh Ncbpc sufixo", "12 davar_v Vpc", "14 tov_a Aafsa", "15 shuv Vhc", "17 chemah Ncfsc sufixo"]
+
+[[ocorrencias]]
+verso = "Jr 18.20"
+palavra = 1
+forma_he = "הַיְשֻׁלַּם"
+translit = "hayshulam"
+lema = "shalam"
+strong = "H7999"
+morfologia = "VPi3ms"
+termo_kjv = "recompensed"
+glosa = "it be repaid?"

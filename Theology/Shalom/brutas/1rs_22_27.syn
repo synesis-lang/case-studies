@@ -1,0 +1,22 @@
+SOURCE @1rs_22_27
+END SOURCE
+
+ITEM @1rs_22_27
+    verso: 1Rs 22.27
+    palavra: 17
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: rei ordena que Micaá seja alimentado até seu retorno
+    trecho_kjv: until I come in peace
+    evidencia: [implícito] I é o sufixo pronominal que se refere ao king (melekh), o sujeito do verbo bo (boi); shalom (veshalom) é o complemento da preposição b- que indica a circunstância do retorno.
+    chain: melekh -> EXERCE -> bo -> MEIO_DE -> shalom
+    nota: O rei promete retorno em paz como condição para a libertação de Micaá; a preposição b- marca shalom como circunstância do verbo bo.
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    trecho_he: עַד בֹּאִי בְשָׁלוֹם
+    passage: 1Ki 22:27
+    contexto: 1Rs 22.24-30
+    estado: proposed
+END ITEM

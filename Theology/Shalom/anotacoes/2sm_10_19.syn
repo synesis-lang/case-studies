@@ -1,0 +1,62 @@
+SOURCE @2sm_10_19
+END SOURCE
+
+ITEM @2sm_10_19
+    verso: 2Sm 10.19
+    passage: 2Sa 10:19
+    palavra: 10
+    forma_he: וַיַּשְׁלִמוּ
+    translit: vayashlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: reis derrotados fazem as pazes com Israel
+    contexto: acordo
+    trecho_kjv: they made peace with Israel, and served them
+    trecho_he: הַמְּלָכִים עַבְדֵי הֲדַדְעֶזֶר כִּי נִגְּפוּ לִפְנֵי יִשְׂרָאֵל וַיַּשְׁלִמוּ
+    evidencia: the kings (melekh) são o sujeito do verbo shalam (vayashlimu); they made peace with Israel (yisrael), que é o destinatário do acordo; e depois served them (yisrael), indicando a natureza da relação de vassalagem.
+    chain: melekh -> EXERCE -> shalam
+    nota: O objeto direto do verbo shalam é yisrael (palavra 12), não uma forma abstrata de 'paz'; a KJV traduz 'made peace with Israel'.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_10_19
+    verso: 2Sm 10.19
+    passage: 2Sa 10:19
+    palavra: 10
+    forma_he: וַיַּשְׁלִמוּ
+    translit: vayashlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: reis derrotados fazem as pazes com Israel
+    contexto: acordo
+    trecho_kjv: they made peace with Israel, and served them
+    trecho_he: יִשְׂרָאֵל וַיַּשְׁלִמוּ
+    evidencia: the kings (melekh) são o sujeito do verbo shalam (vayashlimu); they made peace with Israel (yisrael), que é o destinatário do acordo; e depois served them (yisrael), indicando a natureza da relação de vassalagem.
+    chain: shalam -> DIRIGE_SE_A -> yisrael
+    nota: O objeto direto do verbo shalam é yisrael (palavra 12), não uma forma abstrata de 'paz'; a KJV traduz 'made peace with Israel'.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_10_19
+    verso: 2Sm 10.19
+    passage: 2Sa 10:19
+    palavra: 10
+    forma_he: וַיַּשְׁלִמוּ
+    translit: vayashlimu
+    lema: shalam
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: reis derrotados fazem as pazes com Israel
+    contexto: acordo
+    trecho_kjv: they made peace with Israel, and served them
+    trecho_he: וַיַּשְׁלִמוּ אֶת־יִשְׂרָאֵל וַיַּעַבְדוּם
+    evidencia: "e fizeram paz com Israel e o serviram" — verbos coordenados
+    chain: shalam -> ASSOCIA_SE_A -> avad_h5647
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

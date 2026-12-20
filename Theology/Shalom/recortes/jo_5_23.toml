@@ -1,0 +1,45 @@
+# Recorte Jó 5.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jo_5_23"
+versos = "Jó 5.23"
+passage = "Job 5:23"
+contexto = "Jó 5.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jó 5.23"
+kjv = "For thou shalt be in league with the stones of the field: and the beasts of the field shall be at peace with thee."
+he = "כִּי עִם־אַבְנֵי הַשָּׂדֶה בְרִיתֶךָ וְחַיַּת הַשָּׂדֶה הָשְׁלְמָה־לָךְ׃"
+translit = "ki im avne hasadeh veritekha vechayat hasadeh hashlemah lakh"
+contexto_referencia = "Jó 5.20-26"
+contexto_kjv = "(20) In famine he shall redeem thee from death: and in war from the power of the sword. (21) Thou shalt be hid from the scourge of the tongue: neither shalt thou be afraid of destruction when it cometh. (22) At destruction and famine thou shalt laugh: neither shalt thou be afraid of the beasts of the earth. (23) For thou shalt be in league with the stones of the field: and the beasts of the field shall be at peace with thee. (24) And thou shalt know that thy tabernacle shall be in peace; and thou shalt visit thy habitation, and shalt not sin. (25) Thou shalt know also that thy seed shall be great, and thine offspring as the grass of the earth. (26) Thou shalt come to thy grave in a full age, like as a shock of corn cometh in in his season."
+
+[palavras]
+lista = [
+    "3 | avne | NÓ even | subst. | the stones",
+    "4 | hasadeh | NÓ sadeh | subst. | the field",
+    "5 | veritekha | NÓ berit | subst. | covenant",
+    "5 | veritekha | pronome 'your' = iyov",
+    "6 | vechayat | NÓ chayim | subst. | the animal[s]",
+    "7 | hasadeh | NÓ sadeh | subst. | the field",
+    "8 | hashlemah | NÓ shalam | verbo | it will be at peace | sujeito: chayim",
+    "9 | lakh | pronome 'you' = iyov",
+]
+referentes_fora_do_verso = ["iyov"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי", "2 עִם־", "3 אַבְנֵי", "4 הַשָּׂדֶה", "5 בְרִיתֶךָ", "6 וְחַיַּת", "7 הַשָּׂדֶה", "8 הָשְׁלְמָה־", "9 לָךְ"]
+morfologia = ["3 even Ncfpc", "4 sadeh Ncmsa", "5 berit Ncfsc sufixo", "6 chayim Ncfsc", "7 sadeh Ncmsa", "8 shalam VHp3fs"]
+
+[[ocorrencias]]
+verso = "Jó 5.23"
+palavra = 8
+forma_he = "הָשְׁלְמָה"
+translit = "hashlemah"
+lema = "shalam"
+strong = "H7999"
+morfologia = "VHp3fs"
+termo_kjv = "peace"
+glosa = "it will be at peace"

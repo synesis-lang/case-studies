@@ -1,0 +1,61 @@
+SOURCE @jr_43_12
+END SOURCE
+
+ITEM @jr_43_12
+    verso: Jr 43.12
+    palavra: 19
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Nabucodonosor sai do Egito após conquista
+    trecho_kjv: he shall go forth from thence in peace
+    evidencia: [implícito] he é o sujeito de veyatsa (yatsa), que sai de lá; beshalom (shalom) é a circunstância do verbo sair, indicando a manner de como ele sai. O sujeito é nevukhadretsar, mencionado nos verbos anteriores do versículo.
+    chain: yatsa -> MEIO_DE -> shalom
+    nota: A forma beshalom é uma preposição + shalom funcionando como circunstância modal do verbo sair.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וְיָצָא מִשָּׁם בְּשָׁלוֹם
+    passage: Jer 43:12
+    contexto: Jr 43.9-44.2
+    estado: proposed
+END ITEM
+
+ITEM @jr_43_12
+    verso: Jr 43.12
+    palavra: 19
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Nabucodonosor sai do Egito após conquista
+    trecho_kjv: he shall go forth from thence in peace
+    evidencia: [implícito] he é o sujeito de veyatsa (yatsa), cujo agente é nevukhadretsar; shalom qualifica a manner do sair, descrevendo como ele sai.
+    chain: shalom -> QUALIFICA -> yatsa
+    nota: Shalom como circunstância modal qualifica o modo do verbo sair.
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וְיָצָא מִשָּׁם בְּשָׁלוֹם
+    passage: Jer 43:12
+    contexto: Jr 43.9-44.2
+    estado: proposed
+END ITEM
+
+ITEM @jr_43_12
+    verso: Jr 43.12
+    palavra: 19
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Nabucodonosor sai do Egito após conquista
+    trecho_kjv: he shall go forth from thence in peace
+    evidencia: [implícito] he é o sujeito de veyatsa (yatsa); o sujeito da saída é nevukhadretsar, aquele que sai em shalom.
+    chain: nevukhadnetsar -> EXERCE -> yatsa
+    forma_he: בְּשָׁלוֹם
+    translit: beshalom
+    trecho_he: וְיָצָא מִשָּׁם בְּשָׁלוֹם
+    passage: Jer 43:12
+    contexto: Jr 43.9-44.2
+    estado: proposed
+END ITEM

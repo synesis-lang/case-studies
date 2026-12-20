@@ -1,0 +1,82 @@
+SOURCE @jr_25_14
+END SOURCE
+
+ITEM @jr_25_14
+    verso: Jr 25.14
+    passage: Jer 25:14
+    palavra: 10
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará às nações conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: I will recompense them according to their deeds, and according to the works of their own hands
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] I é o sujeito da primeira pessoa do verbo shalam (veshilamti); [implícito] them é o sufixo em lahem, referente a kasdim, alvo do pagamento; kefaolam (poal) e ukhmaaseh (maaseh) delimitam a medida da restituição.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O verbo shalam em hifil significa 'recompensar, pagar', não 'dar paz'; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_25_14
+    verso: Jr 25.14
+    passage: Jer 25:14
+    palavra: 10
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará às nações conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: I will recompense them according to their deeds, and according to the works of their own hands
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] I é o sujeito da primeira pessoa do verbo shalam (veshilamti); [implícito] them é o sufixo em lahem, referente a kasdim, alvo do pagamento; kefaolam (poal) e ukhmaaseh (maaseh) delimitam a medida da restituição.
+    chain: shalam -> DIRIGE_SE_A -> kasdim
+    nota: O verbo shalam em hifil significa 'recompensar, pagar', não 'dar paz'; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_25_14
+    verso: Jr 25.14
+    passage: Jer 25:14
+    palavra: 10
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará às nações conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: I will recompense them according to their deeds, and according to the works of their own hands
+    trecho_he: וְשִׁלַּמְתִּי לָהֶם כְּפָעֳלָם
+    evidencia: I é o sujeito da primeira pessoa do verbo shalam (veshilamti); [implícito] them é o sufixo em lahem, referente a kasdim, alvo do pagamento; kefaolam (poal) e ukhmaaseh (maaseh) delimitam a medida da restituição.
+    chain: shalam -> PROCEDE_DE -> poal
+    nota: O verbo shalam em hifil significa 'recompensar, pagar', não 'dar paz'; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_25_14
+    verso: Jr 25.14
+    passage: Jer 25:14
+    palavra: 10
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará às nações conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: I will recompense them according to their deeds, and according to the works of their own hands
+    trecho_he: וְשִׁלַּמְתִּי לָהֶם כְּפָעֳלָם וּכְמַעֲשֵׂה
+    evidencia: I é o sujeito da primeira pessoa do verbo shalam (veshilamti); [implícito] them é o sufixo em lahem, referente a kasdim, alvo do pagamento; kefaolam (poal) e ukhmaaseh (maaseh) delimitam a medida da restituição.
+    chain: shalam -> PROCEDE_DE -> maaseh
+    nota: O verbo shalam em hifil significa 'recompensar, pagar', não 'dar paz'; a KJV traduz 'recompense'.
+    estado: proposed
+END ITEM

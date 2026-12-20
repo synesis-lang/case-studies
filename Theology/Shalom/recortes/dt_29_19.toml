@@ -1,0 +1,57 @@
+# Recorte Dt 29.19 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_29_19"
+versos = "Dt 29.19"
+passage = "Deu 29:19"
+contexto = "Dt 29.16-22"
+verso_hebraico = "29.18"
+observacao = ""
+
+[texto]
+referencia = "Dt 29.19"
+kjv = "And it come to pass, when he heareth the words of this curse, that he bless himself in his heart, saying, I shall have peace, though I walk in the imagination of mine heart, to add drunkenness to thirst:"
+he = "וְהָיָה בְּשָׁמְעוֹ אֶת־דִּבְרֵי הָאָלָה הַזֹּאת וְהִתְבָּרֵךְ בִּלְבָבוֹ לֵאמֹר שָׁלוֹם יִהְיֶה־לִּי כִּי בִּשְׁרִרוּת לִבִּי אֵלֵךְ לְמַעַן סְפוֹת הָרָוָה אֶת־הַצְּמֵאָה׃"
+translit = "vehayah beshamo et divre haalah hazot vehitbarekh bilvavo lemor shalom yihyeh li ki bishrirut libi elekh lemaan sefot haravah et hatsemeah"
+contexto_referencia = "Dt 29.16-22"
+contexto_kjv = "(16) (For ye know how we have dwelt in the land of Egypt; and how we came through the nations which ye passed by; (17) And ye have seen their abominations, and their idols, wood and stone, silver and gold, which were among them:) (18) Lest there should be among you man, or woman, or family, or tribe, whose heart turneth away this day from the LORD our God, to go and serve the gods of these nations; lest there should be among you a root that beareth gall and wormwood; (19) And it come to pass, when he heareth the words of this curse, that he bless himself in his heart, saying, I shall have peace, though I walk in the imagination of mine heart, to add drunkenness to thirst: (20) The LORD will not spare him, but then the anger of the LORD and his jealousy shall smoke against that man, and all the curses that are written in this book shall lie upon him, and the LORD shall blot out his name from under heaven. (21) And the LORD shall separate him unto evil out of all the tribes of Israel, according to all the curses of the covenant that are written in this book of the law: (22) So that the generation to come of your children that shall rise up after you, and the stranger that shall come from a far land, shall say, when they see the plagues of that land, and the sicknesses which the LORD hath laid upon it;"
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | it will be",
+    "2 | beshamo | NÓ shama | verbo | hears | objeto: davar",
+    "2 | beshamo | pronome 'he' = ish, ishah, mishpachah, shevet",
+    "4 | divre | NÓ davar | subst. | the words",
+    "5 | haalah | NÓ alah | subst. | the oath",
+    "6 | hazot | pronome 'this' = alah",
+    "7 | vehitbarekh | NÓ barakh | verbo | he will bless himself | sujeito: ish, ishah, mishpachah, shevet",
+    "8 | bilvavo | NÓ levav | subst. | heart",
+    "8 | bilvavo | pronome 'his' = ish, ishah, mishpachah, shevet",
+    "9 | lemor | NÓ amar | verbo | saying | sujeito: ish, ishah, mishpachah, shevet",
+    "10 | shalom | NÓ shalom | subst. | peace",
+    "11 | yihyeh | NÓ hayah | verbo | it will belong | sujeito: shalom",
+    "12 | li | pronome 'me' = ish, ishah, mishpachah, shevet",
+    "14 | bishrirut | NÓ sherirut | subst. | the stubbornness",
+    "15 | libi | NÓ lev | subst. | my own heart",
+    "15 | libi | pronome 'my' = ish, ishah, mishpachah, shevet",
+    "16 | elekh | NÓ halakh_v | verbo | I walk | sujeito: ish, ishah, mishpachah, shevet",
+    "18 | sefot | NÓ safah_v | verbo | to sweep away | sujeito: ish, ishah, mishpachah, shevet; objeto: raveh",
+    "19 | haravah | NÓ raveh | adj. | [ground]",
+    "21 | hatsemeah | NÓ tsame_a | adj. | [ground]",
+]
+referentes_fora_do_verso = ["ish", "ishah", "mishpachah", "shevet"]
+nomes_no_contexto = ["mitsrayim", "yhwh", "yisrael"]
+
+[analise]
+formas = ["1 וְהָיָה", "2 בְּשָׁמְעוֹ", "3 אֶת־", "4 דִּבְרֵי", "5 הָאָלָה", "6 הַזֹּאת", "7 וְהִתְבָּרֵךְ", "8 בִּלְבָבוֹ", "9 לֵאמֹר", "10 שָׁלוֹם", "11 יִהְיֶה־", "12 לִּי", "13 כִּי", "14 בִּשְׁרִרוּת", "15 לִבִּי", "16 אֵלֵךְ", "17 לְמַעַן", "18 סְפוֹת", "19 הָרָוָה", "20 אֶת־", "21 הַצְּמֵאָה"]
+morfologia = ["1 hayah Vqq3ms", "2 shama Vqc sufixo", "4 davar Ncmpc", "5 alah Ncfsa", "7 barakh Vtq3ms", "8 levav Ncmsc sufixo", "9 amar Vqc", "10 shalom Ncmsa", "11 hayah Vqi3ms", "14 sherirut Ncfsc", "15 lev Ncmsc sufixo", "16 halakh_v Vqi1cs", "18 safah_v Vqc", "19 raveh Aafsa", "21 tsame_a Aafsa"]
+
+[[ocorrencias]]
+verso = "Dt 29.19"
+palavra = 10
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

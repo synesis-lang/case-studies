@@ -1,0 +1,103 @@
+SOURCE @js_8_31
+END SOURCE
+
+ITEM @js_8_31
+    verso: Js 8.31
+    passage: Jos 8:31
+    palavra: 15
+    forma_he: שְׁלֵמוֹת
+    translit: shelemot
+    lema: shalem
+    termo_kjv: whole
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué constrói altar de pedras que nenhum ferro tocou
+    contexto: inteireza; oferta
+    trecho_kjv: an altar of whole stones, over which no man hath lift up any iron
+    trecho_he: אֲבָנִים שְׁלֵמוֹת
+    evidencia: whole (shalem) é adjetivo qualificando stones (even), descrevendo a qualidade exigida das pedras do altar (mizbeach); a negação com henif e barzel reforça a integridade das pedras.
+    chain: shalem -> QUALIFICA -> even
+    nota: O adjetivo shelemot descreve pedras inteiras (não cortadas), no contexto do mandamento de Moisés sobre o altar.
+    estado: proposed
+END ITEM
+
+ITEM @js_8_31
+    verso: Js 8.31
+    passage: Jos 8:31
+    palavra: 26
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué constrói altar de pedras que nenhum ferro tocou
+    contexto: inteireza; oferta
+    trecho_kjv: they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings
+    trecho_he: בְּנֵי [...] שְׁלָמִים
+    evidencia: O verbo sacrificed (zavach) tem shelem como objeto direto; o sujeito é [implícito] ben_n, o povo de Israel, que sacrifica shelem sobre o altar (mizbeach).
+    chain: ben_n -> EXERCE -> shelem
+    nota: O termo KJV 'offerings' traduz shelem; a KJV usa 'peace offerings' como tradução completa.
+    estado: proposed
+END ITEM
+
+ITEM @js_8_31
+    verso: Js 8.31
+    passage: Jos 8:31
+    palavra: 26
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué constrói altar de pedras que nenhum ferro tocou
+    contexto: inteireza; oferta
+    trecho_kjv: they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings
+    trecho_he: עֹלוֹת לַיהוָה וַיִּזְבְּחוּ שְׁלָמִים
+    evidencia: O verbo sacrificed (zavach) tem shelem como objeto direto; o sujeito é [implícito] ben_n, o povo de Israel, que sacrifica shelem sobre o altar (mizbeach).
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    nota: O termo KJV 'offerings' traduz shelem; a KJV usa 'peace offerings' como tradução completa.
+    estado: proposed
+END ITEM
+
+ITEM @js_8_31
+    verso: Js 8.31
+    passage: Jos 8:31
+    palavra: 26
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué constrói altar de pedras que nenhum ferro tocou
+    contexto: inteireza; oferta
+    trecho_kjv: they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings
+    trecho_he: מִזְבַּח [...] שְׁלָמִים
+    evidencia: O verbo sacrificed (zavach) tem shelem como objeto direto; o sujeito é [implícito] ben_n, o povo de Israel, que sacrifica shelem sobre o altar (mizbeach).
+    chain: shelem -> DIRIGE_SE_A -> mizbeach
+    nota: O termo KJV 'offerings' traduz shelem; a KJV usa 'peace offerings' como tradução completa.
+    estado: to_confirm
+    revisao: Revisão automática: "vayizbechu" com "alayv" (= mizbeach): o altar é o lugar onde se sacrifica, não claramente o destinatário da oferta.
+END ITEM
+
+ITEM @js_8_31
+    verso: Js 8.31
+    passage: Jos 8:31
+    palavra: 26
+    forma_he: שְׁלָמִים
+    translit: shelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Josué constrói altar de pedras que nenhum ferro tocou
+    contexto: inteireza; oferta
+    trecho_kjv: they offered thereon burnt offerings unto the LORD, and sacrificed peace offerings
+    trecho_he: וַיִּזְבְּחוּ שְׁלָמִים
+    evidencia: "vayizbechu shelamim" — o verbo sacrificar tem as ofertas de paz como objeto.
+    chain: zavach -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

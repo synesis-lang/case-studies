@@ -1,0 +1,44 @@
+SOURCE @jr_16_18
+END SOURCE
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    palavra: 1
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara retribuir em dose dupla a culpa do povo
+    trecho_kjv: And first I will recompense their iniquity and their sin double
+    evidencia: yhwh é o sujeito oculto da primeira pessoa do verbo shillem (veshilamti), que declara retribuir avon (iniquity) e chatat (sin) em mishneh (double); mishneh é o objeto direto da retribuição.
+    chain: yhwh -> CONCEDE -> shalam -> INCIDE_SOBRE -> avon
+    chain: shalam -> INCIDE_SOBRE -> chatat
+    chain: shalam -> INCIDE_SOBRE -> mishneh
+    nota: shillem no Pielim com sentido de retribuir ou pagar, não de restaurar relações; a KJV traduz 'recompense'.
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    trecho_he: וְשִׁלַּמְתִּי רִאשׁוֹנָה מִשְׁנֵה עֲוֺנָם וְחַטָּאתָם
+    passage: Jer 16:18
+    contexto: Jr 16.15-21
+    estado: proposed
+END ITEM
+
+ITEM @jr_16_18
+    verso: Jr 16.18
+    palavra: 1
+    lema: shalam
+    termo_kjv: recompense
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus declara retribuir em dose dupla a culpa do povo
+    trecho_kjv: And first I will recompense their iniquity and their sin double; because they have defiled my land
+    evidencia: [implícito] yhwh é o sujeito do verbo shillem (veshilamti); a preposição al liga a retribuição ao ato de chalal (defiled) sobre erets (land), indicando a causa da retribuição.
+    chain: shalam -> PROCEDE_DE -> chalal
+    nota: A preposição 'al' em hebraico marca a causa: a retribuição ocorre sobre ou por causa da profanação da terra.
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    trecho_he: וְשִׁלַּמְתִּי ... עַל חַלְּלָם
+    passage: Jer 16:18
+    contexto: Jr 16.15-21
+    estado: proposed
+END ITEM

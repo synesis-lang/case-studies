@@ -1,0 +1,60 @@
+SOURCE @jr_38_4
+END SOURCE
+
+ITEM @jr_38_4
+    verso: Jr 38.4
+    palavra: 35
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: negada
+    alcance: delimitado
+    situacao: príncipes acusam o homem de não buscar o bem do povo
+    trecho_kjv: for this man seeketh not the welfare of this people, but the hurt
+    evidencia: [implícito] this man (haish) é o sujeito do verbo seeking (darash); welfare (shalom) é o objeto buscado, negado pela partícula enenu ('not'). O referente de haish é yirmeyahu, o profeta.
+    chain: ish -> DESEJA -> shalom
+    nota: A negação (enenu) indica que o homem não busca o welfare (shalom) do povo; a polaridade é negada.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: כִּי הָאִישׁ הַזֶּה אֵינֶנּוּ דֹרֵשׁ לְשָׁלוֹם לָעָם הַזֶּה
+    passage: Jer 38:4
+    contexto: Jr 38.1-7
+    estado: proposed
+END ITEM
+
+ITEM @jr_38_4
+    verso: Jr 38.4
+    palavra: 35
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: negada
+    alcance: delimitado
+    situacao: príncipes acusam o homem de não buscar o bem do povo
+    trecho_kjv: for this man seeketh not the welfare of this people, but the hurt
+    evidencia: welfare (shalom) tem am (povo) como destinatário da busca, ligado pela preposição le ('to'/'for'). O povo é o beneficiário do welfare.
+    chain: shalom -> DIRIGE_SE_A -> am
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: דֹרֵשׁ לְשָׁלוֹם לָעָם הַזֶּה
+    passage: Jer 38:4
+    contexto: Jr 38.1-7
+    estado: proposed
+END ITEM
+
+ITEM @jr_38_4
+    verso: Jr 38.4
+    palavra: 35
+    lema: shalom
+    termo_kjv: welfare
+    polaridade: negada
+    alcance: delimitado
+    situacao: príncipes acusam o homem de não buscar o bem do povo
+    trecho_kjv: for this man seeketh not the welfare of this people, but the hurt
+    evidencia: welfare (shalom) e harm (leraah) estão em antítese explícita pela estrutura ki im ('but rather'), que opõe as duas palavras.
+    chain: shalom -> OPOE_SE_A -> raah_n
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: אֵינֶנּוּ דֹרֵשׁ לְשָׁלוֹם לָעָם הַזֶּה כִּי אִם־לְרָעָה
+    passage: Jer 38:4
+    contexto: Jr 38.1-7
+    estado: proposed
+END ITEM

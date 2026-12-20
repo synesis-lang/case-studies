@@ -1,0 +1,44 @@
+# Recorte Is 34.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_34_8"
+versos = "Is 34.8"
+passage = "Isa 34:8"
+contexto = "Is 34.5-11"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 34.8"
+kjv = "For it is the day of the LORD's vengeance, and the year of recompences for the controversy of Zion."
+he = "כִּי יוֹם נָקָם לַיהוָה שְׁנַת שִׁלּוּמִים לְרִיב צִיּוֹן׃"
+translit = "ki yom naqam layhvah shenat shilumim leriv tsiyon"
+contexto_referencia = "Is 34.5-11"
+contexto_kjv = "(5) For my sword shall be bathed in heaven: behold, it shall come down upon Idumea, and upon the people of my curse, to judgment. (6) The sword of the LORD is filled with blood, it is made fat with fatness, and with the blood of lambs and goats, with the fat of the kidneys of rams: for the LORD hath a sacrifice in Bozrah, and a great slaughter in the land of Idumea. (7) And the unicorns shall come down with them, and the bullocks with the bulls; and their land shall be soaked with blood, and their dust made fat with fatness. (8) For it is the day of the LORD's vengeance, and the year of recompences for the controversy of Zion. (9) And the streams thereof shall be turned into pitch, and the dust thereof into brimstone, and the land thereof shall become burning pitch. (10) It shall not be quenched night nor day; the smoke thereof shall go up for ever: from generation to generation it shall lie waste; none shall pass through it for ever and ever. (11) But the cormorant and the bittern shall possess it; the owl also and the raven shall dwell in it: and he shall stretch out upon it the line of confusion, and the stones of emptiness."
+
+[palavras]
+lista = [
+    "2 | yom | NÓ yom | subst. | a day",
+    "3 | naqam | NÓ naqam | subst. | of vengeance",
+    "4 | layhvah | NÓ yhwh | subst. | Yahweh",
+    "5 | shenat | NÓ shanah | subst. | a year",
+    "6 | shilumim | NÓ shillum | subst. | of retribution(s)",
+    "7 | leriv | NÓ riv | subst. | the cause",
+    "8 | tsiyon | NÓ tsiyon | subst. | of Zion",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["botsrah", "edom"]
+
+[analise]
+formas = ["1 כִּי", "2 יוֹם", "3 נָקָם", "4 לַיהוָה", "5 שְׁנַת", "6 שִׁלּוּמִים", "7 לְרִיב", "8 צִיּוֹן"]
+morfologia = ["2 yom Ncmsc", "3 naqam Ncmsa", "4 yhwh Np", "5 shanah Ncfsc", "6 shillum Ncmpa", "7 riv Ncbsc", "8 tsiyon Np"]
+
+[[ocorrencias]]
+verso = "Is 34.8"
+palavra = 6
+forma_he = "שִׁלּוּמִים"
+translit = "shilumim"
+lema = "shillum"
+strong = "H7966"
+morfologia = "Ncmpa"
+termo_kjv = "recompences"
+glosa = "of retribution(s)"

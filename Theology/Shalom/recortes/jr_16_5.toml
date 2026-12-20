@@ -1,0 +1,55 @@
+# Recorte Jr 16.5 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_16_5"
+versos = "Jr 16.5"
+passage = "Jer 16:5"
+contexto = "Jr 16.2-8"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 16.5"
+kjv = "For thus saith the LORD, Enter not into the house of mourning, neither go to lament nor bemoan them: for I have taken away my peace from this people, saith the LORD, even lovingkindness and mercies."
+he = "כִּי־כֹה אָמַר יְהוָה אַל־תָּבוֹא בֵּית מַרְזֵחַ וְאַל־תֵּלֵךְ לִסְפּוֹד וְאַל־תָּנֹד לָהֶם כִּי־אָסַפְתִּי אֶת־שְׁלוֹמִי מֵאֵת הָעָם־הַזֶּה נְאֻם־יְהוָה אֶת־הַחֶסֶד וְאֶת־הָרַחֲמִים׃"
+translit = "ki khoh amar YHWH al tavo bet marzeach veal telekh lispod veal tanod lahem ki asafti et shelomi meet haam hazeh neum YHWH et hachesed veet harachamim"
+contexto_referencia = "Jr 16.2-8"
+contexto_kjv = "(2) Thou shalt not take thee a wife, neither shalt thou have sons or daughters in this place. (3) For thus saith the LORD concerning the sons and concerning the daughters that are born in this place, and concerning their mothers that bare them, and concerning their fathers that begat them in this land; (4) They shall die of grievous deaths; they shall not be lamented; neither shall they be buried; but they shall be as dung upon the face of the earth: and they shall be consumed by the sword, and by famine; and their carcases shall be meat for the fowls of heaven, and for the beasts of the earth. (5) For thus saith the LORD, Enter not into the house of mourning, neither go to lament nor bemoan them: for I have taken away my peace from this people, saith the LORD, even lovingkindness and mercies. (6) Both the great and the small shall die in this land: they shall not be buried, neither shall men lament for them, nor cut themselves, nor make themselves bald for them: (7) Neither shall men tear themselves for them in mourning, to comfort them for the dead; neither shall men give them the cup of consolation to drink for their father or for their mother. (8) Thou shalt not also go into the house of feasting, to sit with them to eat and to drink."
+
+[palavras]
+lista = [
+    "3 | amar | NÓ amar | verbo | he says | sujeito: yhwh",
+    "4 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "6 | tavo | NÓ bo | verbo | enter | sujeito: yirmeyahu",
+    "7 | bet | NÓ bayit | subst. | a house",
+    "8 | marzeach | NÓ marzeach | subst. | of mourning",
+    "10 | telekh | NÓ halakh_v | verbo | go | sujeito: yirmeyahu",
+    "11 | lispod | NÓ safad | verbo | lament | sujeito: yirmeyahu",
+    "13 | tanod | NÓ nud | verbo | show sympathy | sujeito: yirmeyahu",
+    "14 | lahem | pronome 'them' = ben_n, bat, em, av",
+    "16 | asafti | NÓ asaf_v | verbo | I have withdrawn | sujeito: yhwh; objeto: shalom, chesed, rachamim",
+    "18 | shelomi | NÓ shalom | subst. | peace",
+    "18 | shelomi | pronome 'my' = yhwh",
+    "20 | haam | NÓ am | subst. | people",
+    "21 | hazeh | pronome 'this' = ben_n, bat, em, av",
+    "22 | neum | NÓ neum | subst. | the utterance",
+    "23 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "25 | hachesed | NÓ chesed | subst. | loyalty",
+    "27 | harachamim | NÓ rachamim | subst. | compassion(s)",
+]
+referentes_fora_do_verso = ["av", "bat", "ben_n", "em", "yirmeyahu"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 כִּי־", "2 כֹה", "3 אָמַר", "4 יְהוָה", "5 אַל־", "6 תָּבוֹא", "7 בֵּית", "8 מַרְזֵחַ", "9 וְאַל־", "10 תֵּלֵךְ", "11 לִסְפּוֹד", "12 וְאַל־", "13 תָּנֹד", "14 לָהֶם", "15 כִּי־", "16 אָסַפְתִּי", "17 אֶת־", "18 שְׁלוֹמִי", "19 מֵאֵת", "20 הָעָם־", "21 הַזֶּה", "22 נְאֻם־", "23 יְהוָה", "24 אֶת־", "25 הַחֶסֶד", "26 וְאֶת־", "27 הָרַחֲמִים"]
+morfologia = ["3 amar Vqp3ms", "4 yhwh Np", "6 bo Vqj2ms", "7 bayit Ncmsc", "8 marzeach Ncmsa", "10 halakh_v Vqj2ms", "11 safad Vqc", "13 nud Vqj2ms", "16 asaf_v Vqp1cs", "18 shalom Ncmsc sufixo", "20 am Ncmsa", "22 neum Ncmsc", "23 yhwh Np", "25 chesed Ncmsa", "27 rachamim Ncmpa"]
+
+[[ocorrencias]]
+verso = "Jr 16.5"
+palavra = 18
+forma_he = "שְׁלוֹמִי"
+translit = "shelomi"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsc"
+termo_kjv = "peace"
+glosa = "peace"

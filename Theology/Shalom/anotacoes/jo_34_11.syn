@@ -1,0 +1,62 @@
+SOURCE @jo_34_11
+END SOURCE
+
+ITEM @jo_34_11
+    verso: Jó 34.11
+    passage: Job 34:11
+    palavra: 4
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Eliú diz que Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: For the work of a man shall he render unto him, and cause every man to find according to his ways.
+    trecho_he: יְשַׁלֶּם
+    evidencia: [implícito] shaday é o 'sujeito: shaday' de yeshalem ('he will repay'), logo pratica a ação, não a concede como coisa
+    chain: shaday -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shaday CONCEDE shalam
+END ITEM
+
+ITEM @jo_34_11
+    verso: Jó 34.11
+    passage: Job 34:11
+    palavra: 4
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Eliú diz que Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: For the work of a man shall he render unto him
+    trecho_he: פֹעַל אָדָם יְשַׁלֶּם
+    evidencia: he (shaday) é o sujeito do verbo yeshalem (shalam), que repara; poal (work) é o objeto direto da reparação; lo é o sufixo pronominal que se refere a adam, o destinatário da reparação.
+    chain: shalam -> INCIDE_SOBRE -> poal
+    nota: O verbo yeshalem é pi'el (intensivo), traduzido 'render' na KJV.
+    estado: proposed
+END ITEM
+
+ITEM @jo_34_11
+    verso: Jó 34.11
+    passage: Job 34:11
+    palavra: 4
+    forma_he: יְשַׁלֶּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Eliú diz que Deus paga a cada um conforme a sua obra
+    contexto: retribuicao
+    trecho_kjv: For the work of a man shall he render unto him
+    trecho_he: אָדָם יְשַׁלֶּם
+    evidencia: he (shaday) é o sujeito do verbo yeshalem (shalam), que repara; poal (work) é o objeto direto da reparação; lo é o sufixo pronominal que se refere a adam, o destinatário da reparação.
+    chain: shalam -> DIRIGE_SE_A -> adam
+    nota: O verbo yeshalem é pi'el (intensivo), traduzido 'render' na KJV.
+    estado: proposed
+END ITEM

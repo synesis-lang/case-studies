@@ -1,0 +1,50 @@
+# Recorte Is 39.8 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_39_8"
+versos = "Is 39.8"
+passage = "Isa 39:8"
+contexto = "Is 39.5-40.3"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 39.8"
+kjv = "Then said Hezekiah to Isaiah, Good is the word of the LORD which thou hast spoken. He said moreover, For there shall be peace and truth in my days."
+he = "וַיֹּאמֶר חִזְקִיָּהוּ אֶל־יְשַׁעְיָהוּ טוֹב דְּבַר־יְהוָה אֲשֶׁר דִּבַּרְתָּ וַיֹּאמֶר כִּי יִהְיֶה שָׁלוֹם וֶאֱמֶת בְּיָמָי׃"
+translit = "vayomer chizqiyahu el yeshayahu tov devar YHWH asher dibarta vayomer ki yihyeh shalom veemet beyamay"
+contexto_referencia = "Is 39.5-40.3"
+contexto_kjv = "(5) Then said Isaiah to Hezekiah, Hear the word of the LORD of hosts: (6) Behold, the days come, that all that is in thine house, and that which thy fathers have laid up in store until this day, shall be carried to Babylon: nothing shall be left, saith the LORD. (7) And of thy sons that shall issue from thee, which thou shalt beget, shall they take away; and they shall be eunuchs in the palace of the king of Babylon. (8) Then said Hezekiah to Isaiah, Good is the word of the LORD which thou hast spoken. He said moreover, For there shall be peace and truth in my days. (1) Comfort ye, comfort ye my people, saith your God. (2) Speak ye comfortably to Jerusalem, and cry unto her, that her warfare is accomplished, that her iniquity is pardoned: for she hath received of the LORD's hand double for all her sins. (3) The voice of him that crieth in the wilderness, Prepare ye the way of the LORD, make straight in the desert a highway for our God."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: chizqiyahu",
+    "2 | chizqiyahu | NÓ chizqiyahu | subst. | Hezekiah",
+    "4 | yeshayahu | NÓ yeshayahu | subst. | Isaiah",
+    "5 | tov | NÓ tov_a | adj. | [is] good",
+    "6 | devar | NÓ davar | subst. | the word",
+    "7 | YHWH | NÓ yhwh | subst. | of Yahweh",
+    "9 | dibarta | NÓ davar_v | verbo | you have spoken | sujeito: yeshayahu; objeto: davar",
+    "10 | vayomer | NÓ amar | verbo | he said | sujeito: chizqiyahu",
+    "12 | yihyeh | NÓ hayah | verbo | it will be | sujeito: shalom, emet",
+    "13 | shalom | NÓ shalom | subst. | peace",
+    "14 | veemet | NÓ emet | subst. | stability",
+    "15 | beyamay | NÓ yom | subst. | days",
+    "15 | beyamay | pronome 'my' = chizqiyahu",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["bavel", "yerushalaim"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 חִזְקִיָּהוּ", "3 אֶל־", "4 יְשַׁעְיָהוּ", "5 טוֹב", "6 דְּבַר־", "7 יְהוָה", "8 אֲשֶׁר", "9 דִּבַּרְתָּ", "10 וַיֹּאמֶר", "11 כִּי", "12 יִהְיֶה", "13 שָׁלוֹם", "14 וֶאֱמֶת", "15 בְּיָמָי"]
+morfologia = ["1 amar Vqw3ms", "2 chizqiyahu Np", "4 yeshayahu Np", "5 tov_a Aamsa", "6 davar Ncmsc", "7 yhwh Np", "9 davar_v Vpp2ms", "10 amar Vqw3ms", "12 hayah Vqi3ms", "13 shalom Ncmsa", "14 emet Ncfsa", "15 yom Ncmpc sufixo"]
+
+[[ocorrencias]]
+verso = "Is 39.8"
+palavra = 13
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

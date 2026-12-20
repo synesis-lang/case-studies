@@ -1,0 +1,23 @@
+SOURCE @2rs_20_3
+END SOURCE
+
+ITEM @2rs_20_3
+    verso: 2Rs 20.3
+    palavra: 11
+    lema: shalem
+    termo_kjv: perfect
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Ezequias recorda a Deus sua caminhada inteira diante dele
+    trecho_kjv: how I have walked before thee in truth and with a perfect heart
+    evidencia: shalem é adjetivo que qualifica o coração (levav) de Ezequias, descrevendo a integridade com que ele caminhou diante de yhwh; a preposição 'uv' coordena shalem com emet na mesma oração de caminhada.
+    chain: shalem -> QUALIFICA -> levav
+    chain: shalem -> ASSOCIA_SE_A -> emet
+    nota: A KJV traduz shalem como 'perfect'; o hebraico significa 'completo', 'íntegro'.
+    forma_he: שָׁלֵם
+    translit: shalem
+    trecho_he: וּבְלֵבָב שָׁלֵם
+    passage: 2Ki 20:3
+    contexto: 2Rs 19.37-20.6
+    estado: proposed
+END ITEM

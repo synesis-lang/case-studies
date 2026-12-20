@@ -1,0 +1,62 @@
+SOURCE @ex_22_11
+END SOURCE
+
+ITEM @ex_22_11
+    verso: Ex 22.11
+    palavra: 15
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Guardião isento de compensação pelo animal perdido
+    trecho_kjv: and he shall not make it good
+    evidencia: [implícito] he é o sujeito oculto do verbo yeshalem (shalam), que se refere ao ish (guardião) da oração condicional; a negação velo (lo) indica que a compensação não será feita.
+    chain: ish -> EXERCE -> shalam
+    nota: A negação velo (וְלֹא) com o verbo no futuro indica que o guardião não fará a compensação; a KJV traduz yeshalem como 'make it good'.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: וְלֹא יְשַׁלֵּם
+    passage: Exo 22:11
+    contexto: Ex 22.8-14
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_11
+    verso: Ex 22.11
+    palavra: 15
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Guardião isento de compensação pelo animal perdido
+    trecho_kjv: and he shall not make it good
+    evidencia: [implícito] he é o sujeito do verbo yeshalem (shalam); o objeto da compensação é a shevuah (oath), que o baal (owner) aceita e que isenta o guardião de compensação.
+    chain: shalam -> PROCEDE_DE -> shevuah
+    nota: A isenção da compensação (yeshalem) depende da juramento (shevuah) pelo qual o guardião não tocou os bens do vizinho.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: שְׁבֻעַת [...] וְלֹא יְשַׁלֵּם
+    passage: Exo 22:11
+    contexto: Ex 22.8-14
+    estado: proposed
+END ITEM
+
+ITEM @ex_22_11
+    verso: Ex 22.11
+    palavra: 15
+    lema: shalam
+    termo_kjv: good
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Guardião isento de compensação pelo animal perdido
+    trecho_kjv: and he shall not make it good
+    evidencia: [implícito] he é o sujeito do verbo yeshalem (shalam); o beneficiário da isenção de compensação é o baal (owner), que aceita a juramento e dispensa o guardião.
+    chain: shalam -> DIRIGE_SE_A -> baal
+    nota: O baal (owner) é quem aceita a juramento (velaqach bealayv) e quem é beneficiado pela dispensação da compensação.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: וְלָקַח בְּעָלָיו וְלֹא יְשַׁלֵּם
+    passage: Exo 22:11
+    contexto: Ex 22.8-14
+    estado: proposed
+END ITEM

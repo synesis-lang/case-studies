@@ -1,0 +1,62 @@
+SOURCE @is_66_6
+END SOURCE
+
+ITEM @is_66_6
+    verso: Is 66.6
+    passage: Isa 66:6
+    palavra: 8
+    forma_he: מְשַׁלֵּם
+    translit: meshalem
+    lema: shalam
+    termo_kjv: rendereth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: voz vinda do templo paga aos inimigos
+    contexto: retribuicao
+    trecho_kjv: a voice of the LORD that rendereth recompence to his enemies
+    trecho_he: יְהוָה מְשַׁלֵּם
+    evidencia: the LORD (yhwh) é o sujeito do particípio meshalem (shalam); gemul é o objeto direto, o que se paga; leoyvayv (ayav) é o destinatário do pagamento, os inimigos de yhwh.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O particípio hebraico meshalem funciona como qualificação de qol (voz do Senhor); a KJV traduz com oração relativa 'that rendereth'.
+    estado: proposed
+END ITEM
+
+ITEM @is_66_6
+    verso: Is 66.6
+    passage: Isa 66:6
+    palavra: 8
+    forma_he: מְשַׁלֵּם
+    translit: meshalem
+    lema: shalam
+    termo_kjv: rendereth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: voz vinda do templo paga aos inimigos
+    contexto: retribuicao
+    trecho_kjv: a voice of the LORD that rendereth recompence to his enemies
+    trecho_he: מְשַׁלֵּם גְּמוּל
+    evidencia: the LORD (yhwh) é o sujeito do particípio meshalem (shalam); gemul é o objeto direto, o que se paga; leoyvayv (ayav) é o destinatário do pagamento, os inimigos de yhwh.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: O particípio hebraico meshalem funciona como qualificação de qol (voz do Senhor); a KJV traduz com oração relativa 'that rendereth'.
+    estado: proposed
+END ITEM
+
+ITEM @is_66_6
+    verso: Is 66.6
+    passage: Isa 66:6
+    palavra: 8
+    forma_he: מְשַׁלֵּם
+    translit: meshalem
+    lema: shalam
+    termo_kjv: rendereth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: voz vinda do templo paga aos inimigos
+    contexto: retribuicao
+    trecho_kjv: a voice of the LORD that rendereth recompence to his enemies
+    trecho_he: מְשַׁלֵּם גְּמוּל לְאֹיְבָיו
+    evidencia: the LORD (yhwh) é o sujeito do particípio meshalem (shalam); gemul é o objeto direto, o que se paga; leoyvayv (ayav) é o destinatário do pagamento, os inimigos de yhwh.
+    chain: shalam -> DIRIGE_SE_A -> ayav
+    nota: O particípio hebraico meshalem funciona como qualificação de qol (voz do Senhor); a KJV traduz com oração relativa 'that rendereth'.
+    estado: proposed
+END ITEM

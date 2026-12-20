@@ -1,0 +1,82 @@
+SOURCE @jr_51_24
+END SOURCE
+
+ITEM @jr_51_24
+    verso: Jr 51.24
+    passage: Jer 51:24
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará a Babilônia o mal feito a Sião
+    contexto: retribuicao
+    trecho_kjv: I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי
+    evidencia: [implícito] O sujeito do verbo shalam (veshilamti) é [implícito] cheleq, referente fora do verso; o objeto direto é evil (raah_n), o que se paga. Babylon (bavel) e os habitantes (yashav) são os destinatários da retribuição.
+    chain: cheleq -> EXERCE -> shalam
+    nota: O verbo shalam aqui significa 'retribuir/pagar' o mal, não conceder bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_51_24
+    verso: Jr 51.24
+    passage: Jer 51:24
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará a Babilônia o mal feito a Sião
+    contexto: retribuicao
+    trecho_kjv: I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי לְבָבֶל וּלְכֹל יוֹשְׁבֵי כַשְׂדִּים אֵת כָּל־רָעָתָם
+    evidencia: O sujeito do verbo shalam (veshilamti) é [implícito] cheleq, referente fora do verso; o objeto direto é evil (raah_n), o que se paga. Babylon (bavel) e os habitantes (yashav) são os destinatários da retribuição.
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    nota: O verbo shalam aqui significa 'retribuir/pagar' o mal, não conceder bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_51_24
+    verso: Jr 51.24
+    passage: Jer 51:24
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará a Babilônia o mal feito a Sião
+    contexto: retribuicao
+    trecho_kjv: I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי לְבָבֶל
+    evidencia: O sujeito do verbo shalam (veshilamti) é [implícito] cheleq, referente fora do verso; o objeto direto é evil (raah_n), o que se paga. Babylon (bavel) e os habitantes (yashav) são os destinatários da retribuição.
+    chain: shalam -> DIRIGE_SE_A -> bavel
+    nota: O verbo shalam aqui significa 'retribuir/pagar' o mal, não conceder bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM
+
+ITEM @jr_51_24
+    verso: Jr 51.24
+    passage: Jer 51:24
+    palavra: 1
+    forma_he: וְשִׁלַּמְתִּי
+    translit: veshilamti
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus pagará a Babilônia o mal feito a Sião
+    contexto: retribuicao
+    trecho_kjv: I will render unto Babylon and to all the inhabitants of Chaldea all their evil that they have done in Zion in your sight, saith the LORD
+    trecho_he: וְשִׁלַּמְתִּי לְבָבֶל וּלְכֹל יוֹשְׁבֵי
+    evidencia: O sujeito do verbo shalam (veshilamti) é [implícito] cheleq, referente fora do verso; o objeto direto é evil (raah_n), o que se paga. Babylon (bavel) e os habitantes (yashav) são os destinatários da retribuição.
+    chain: shalam -> DIRIGE_SE_A -> yashav
+    nota: O verbo shalam aqui significa 'retribuir/pagar' o mal, não conceder bem-estar; a KJV traduz 'render'.
+    estado: proposed
+END ITEM

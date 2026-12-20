@@ -1,0 +1,61 @@
+# Recorte Jr 50.29 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_50_29"
+versos = "Jr 50.29"
+passage = "Jer 50:29"
+contexto = "Jr 50.26-32"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 50.29"
+kjv = "Call together the archers against Babylon: all ye that bend the bow, camp against it round about; let none thereof escape: recompense her according to her work; according to all that she hath done, do unto her: for she hath been proud against the LORD, against the Holy One of Israel."
+he = "הַשְׁמִיעוּ אֶל־בָּבֶל רַבִּים כָּל־דֹּרְכֵי קֶשֶׁת חֲנוּ עָלֶיהָ סָבִיב אַל־יְהִי־לָהּ פְּלֵטָה שַׁלְּמוּ־לָהּ כְּפָעֳלָהּ כְּכֹל אֲשֶׁר עָשְׂתָה עֲשׂוּ־לָהּ כִּי אֶל־יְהוָה זָדָה אֶל־קְדוֹשׁ יִשְׂרָאֵל׃"
+translit = "hashmiu el bavel rabim kal dorkhe qeshet chanu aleha saviv al yehi lah peletah shalemu lah kefaolah kekhol asher astah asu lah ki el YHWH zadah el qedosh yisrael"
+contexto_referencia = "Jr 50.26-32"
+contexto_kjv = "(26) Come against her from the utmost border, open her storehouses: cast her up as heaps, and destroy her utterly: let nothing of her be left. (27) Slay all her bullocks; let them go down to the slaughter: woe unto them! for their day is come, the time of their visitation. (28) The voice of them that flee and escape out of the land of Babylon, to declare in Zion the vengeance of the LORD our God, the vengeance of his temple. (29) Call together the archers against Babylon: all ye that bend the bow, camp against it round about; let none thereof escape: recompense her according to her work; according to all that she hath done, do unto her: for she hath been proud against the LORD, against the Holy One of Israel. (30) Therefore shall her young men fall in the streets, and all her men of war shall be cut off in that day, saith the LORD. (31) Behold, I am against thee, O thou most proud, saith the Lord GOD of hosts: for thy day is come, the time that I will visit thee. (32) And the most proud shall stumble and fall, and none shall raise him up: and I will kindle a fire in his cities, and it shall devour all round about him."
+
+[palavras]
+lista = [
+    "1 | hashmiu | NÓ shama | verbo | summon | objeto: rav",
+    "3 | bavel | NÓ bavel | subst. | Babylon",
+    "4 | rabim | NÓ rav | subst. | archers",
+    "5 | kal | NÓ kol | subst. | all",
+    "6 | dorkhe | NÓ darakh | verbo | [those who] bend | sujeito: rav; objeto: qeshet",
+    "7 | qeshet | NÓ qeshet | subst. | (of) a bow",
+    "8 | chanu | NÓ chanah_v | verbo | encamp",
+    "9 | aleha | pronome 'it' = bavel",
+    "10 | saviv | NÓ saviv | subst. | all around",
+    "12 | yehi | NÓ hayah | verbo | let it belong | sujeito: shalam",
+    "13 | lah | pronome 'it' = bavel",
+    "14 | peletah | NÓ peletah | subst. | escape",
+    "15 | shalemu | NÓ shalam | verbo | repay",
+    "16 | lah | pronome 'it' = bavel",
+    "17 | kefaolah | NÓ poal | subst. | to",
+    "17 | kefaolah | pronome 'its deed[s]' = bavel",
+    "18 | kekhol | NÓ kol | subst. | to all",
+    "20 | astah | NÓ asah | verbo | it has done | sujeito: bavel",
+    "21 | asu | NÓ asah | verbo | do",
+    "22 | lah | pronome 'it' = bavel",
+    "25 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "26 | zadah | NÓ zid | verbo | it has acted presumptuously | sujeito: bavel",
+    "28 | qedosh | NÓ qadosh | adj. | the holy [one]",
+    "29 | yisrael | NÓ yisrael | subst. | of Israel",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["tsiyon", "yehovih"]
+
+[analise]
+formas = ["1 הַשְׁמִיעוּ", "2 אֶל־", "3 בָּבֶל", "4 רַבִּים", "5 כָּל־", "6 דֹּרְכֵי", "7 קֶשֶׁת", "8 חֲנוּ", "9 עָלֶיהָ", "10 סָבִיב", "11 אַל־", "12 יְהִי־", "13 לָהּ", "14 פְּלֵטָה", "15 שַׁלְּמוּ־", "16 לָהּ", "17 כְּפָעֳלָהּ", "18 כְּכֹל", "19 אֲשֶׁר", "20 עָשְׂתָה", "21 עֲשׂוּ־", "22 לָהּ", "23 כִּי", "24 אֶל־", "25 יְהוָה", "26 זָדָה", "27 אֶל־", "28 קְדוֹשׁ", "29 יִשְׂרָאֵל"]
+morfologia = ["1 shama Vhv2mp", "3 bavel Np", "4 rav Ncmpa", "5 kol Ncmsc", "6 darakh Vqrmpc", "7 qeshet Ncfsa", "8 chanah_v Vqv2mp", "10 saviv Ncbsa", "12 hayah Vqj3ms", "14 peletah Ncfsa", "15 shalam Vpv2mp", "17 poal Ncmsc sufixo", "18 kol Ncmsa", "20 asah Vqp3fs", "21 asah Vqv2mp", "25 yhwh Np", "26 zid Vqp3fs", "28 qadosh Aamsc", "29 yisrael Np"]
+
+[[ocorrencias]]
+verso = "Jr 50.29"
+palavra = 15
+forma_he = "שַׁלְּמוּ"
+translit = "shalemu"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpv2mp"
+termo_kjv = "recompense"
+glosa = "repay"

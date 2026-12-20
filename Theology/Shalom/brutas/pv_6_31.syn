@@ -1,0 +1,102 @@
+SOURCE @pv_6_31
+END SOURCE
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    palavra: 2
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto restitui sete vezes mais
+    trecho_kjv: But if he be found, he shall restore sevenfold
+    evidencia: [implícito] he é o sujeito oculto do verbo yeshalem (shalam), retomando o ladrão da oração anterior; shivatayim (sete vezes) qualifica a restituição como medida.
+    chain: shalam -> INCIDE_SOBRE -> shivatayim
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: וְנִמְצָא יְשַׁלֵּם שִׁבְעָתָיִם
+    passage: Pro 6:31
+    contexto: Pv 6.28-34
+    estado: proposed
+END ITEM
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    palavra: 2
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto restitui sete vezes mais
+    trecho_kjv: But if he be found, he shall restore sevenfold
+    evidencia: [implícito] he é o sujeito do verbo yeshalem (shalam); matsa (venimtsa) é a condição que o ativa: quando é descoberto, restituirá.
+    chain: matsa -> PROCEDE_DE -> shalam
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: וְנִמְצָא יְשַׁלֵּם שִׁבְעָתָיִם
+    passage: Pro 6:31
+    contexto: Pv 6.28-34
+    estado: proposed
+END ITEM
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    palavra: 2
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto paga toda a riqueza da casa
+    trecho_kjv: he shall restore sevenfold; he shall give all the substance of his house
+    evidencia: [implícito] he é o sujeito de yeshalem (shalam) e de yiten (natan_v); hon (wealth) é o objeto de yiten, e kol (all) o quantifica integralmente.
+    chain: shalam -> ASSOCIA_SE_A -> natan_v
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן
+    passage: Pro 6:31
+    contexto: Pv 6.28-34
+    estado: proposed
+END ITEM
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    palavra: 2
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto paga toda a riqueza da casa
+    trecho_kjv: he shall give all the substance of his house
+    evidencia: [implícito] he é o sujeito de yeshalem (shalam); hon (wealth) é o objeto de yiten, e kol (all) o quantifica integralmente; beto (house) o situa em estado construto com hon.
+    chain: shalam -> INCIDE_SOBRE -> hon
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן
+    passage: Pro 6:31
+    contexto: Pv 6.28-34
+    estado: proposed
+END ITEM
+
+ITEM @pv_6_31
+    verso: Pv 6.31
+    palavra: 2
+    lema: shalam
+    termo_kjv: restore
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: ladrão descoberto paga toda a riqueza da casa
+    trecho_kjv: he shall give all the substance of his house
+    evidencia: [implícito] he é o sujeito de yeshalem (shalam); hon (wealth) está em estado construto com beto (house), delimitando a origem da riqueza.
+    chain: hon -> ASSOCIA_SE_A -> bayit
+    nota: shivatayim (sete vezes) não é nó do recorte; registrado na cadeia como objeto da restituição.
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    trecho_he: יְשַׁלֵּם שִׁבְעָתָיִם אֶת־כָּל־הוֹן בֵּיתוֹ יִתֵּן
+    passage: Pro 6:31
+    contexto: Pv 6.28-34
+    estado: proposed
+END ITEM

@@ -1,0 +1,60 @@
+SOURCE @sl_128_6
+END SOURCE
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O homem verá os descendentes e o bem-estar sobre Israel
+    trecho_kjv: thou shalt see thy children's children, and peace upon Israel
+    evidencia: [implícito] thou é o sujeito do verbo ver (raah) dirigido ao homem (gever); shalom (shalom) é coordenado por waw a raah como segundo objeto de visão — o que ele verá junto com os filhos e netos.
+    chain: shalom -> ASSOCIA_SE_A -> raah
+    nota: O hebraico não tem verbo para 'peace upon Israel'; a preposição 'al' liga shalom a yisrael como esfera sobre a qual o bem-estar existe.
+    forma_he: שָׁלוֹם
+    translit: šālōm
+    trecho_he: וּרְאֵה־בָנִים לְבָנֶיךָ שָׁלוֹם עַל־יִשְׂרָאֵל
+    passage: Psa 128:6
+    contexto: Sl 128.3-129.3
+    estado: proposed
+END ITEM
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O homem verá os descendentes e o bem-estar sobre Israel
+    trecho_kjv: peace upon Israel
+    evidencia: A preposição 'al' (al) liga shalom (shalom) a yisrael (yisrael), indicando a esfera sobre a qual o bem-estar existe.
+    chain: shalom -> RESIDE_EM -> yisrael
+    forma_he: שָׁלוֹם
+    translit: šālōm
+    trecho_he: שָׁלוֹם עַל־יִשְׂרָאֵל
+    passage: Psa 128:6
+    contexto: Sl 128.3-129.3
+    estado: proposed
+END ITEM
+
+ITEM @sl_128_6
+    verso: Sl 128.6
+    palavra: 4
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O homem verá os descendentes e o bem-estar sobre Israel
+    trecho_kjv: thou shalt see thy children's children, and peace upon Israel
+    evidencia: [implícito] thou é o sujeito do verbo ver (raah) dirigido ao homem (gever); shalom (shalom) é o segundo objeto visto junto com os filhos (ben), o que ele verá.
+    chain: gever -> EXERCE -> raah -> INCIDE_SOBRE -> shalom
+    forma_he: שָׁלוֹם
+    translit: šālōm
+    trecho_he: וּרְאֵה־בָנִים לְבָנֶיךָ שָׁלוֹם עַל־יִשְׂרָאֵל
+    passage: Psa 128:6
+    contexto: Sl 128.3-129.3
+    estado: proposed
+END ITEM

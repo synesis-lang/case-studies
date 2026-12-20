@@ -1,0 +1,42 @@
+SOURCE @ec_5_4
+END SOURCE
+
+ITEM @ec_5_4
+    verso: Ec 5.4
+    palavra: 7
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ordem para não retardar o pagamento do voto
+    trecho_kjv: defer not to pay it
+    evidencia: [implícito] ben_n é o sujeito do verbo shalam (pay); o infinitivo construto com a preposição le (leshalemo) ordena o pagamento; o sufixo pronominal 'it' refere-se a neder, o objeto pago.
+    chain: ben_n -> EXERCE -> shalam -> INCIDE_SOBRE -> neder
+    nota: A negação al (al-tacher) torna a ordem negativa: 'não retardes'. A polaridade ordenada segue da forma imperativa.
+    forma_he: לְשַׁלְּמוֹ
+    translit: leshalemo
+    trecho_he: אַל־תְּאַחֵר לְשַׁלְּמוֹ
+    passage: Ecc 5:4
+    contexto: Ec 5.1-7
+    estado: proposed
+END ITEM
+
+ITEM @ec_5_4
+    verso: Ec 5.4
+    palavra: 15
+    lema: shalam
+    termo_kjv: pay
+    polaridade: ordenada
+    alcance: delimitado
+    situacao: ordem para pagar o que foi votado
+    trecho_kjv: pay that which thou hast vowed
+    evidencia: [implícito] ben_n é o sujeito do verbo shalam (pay); nadar é o objeto do verbo shalam, o que se paga; o verbo nadar (tidor) qualifica o objeto como o voto já feito.
+    chain: ben_n -> EXERCE -> shalam -> INCIDE_SOBRE -> nadar
+    nota: A ordem afirmativa 'pay that which thou hast vowed' contrasta com a primeira ordem negativa do versículo.
+    forma_he: שַׁלֵּם
+    translit: shalem
+    trecho_he: אֵת אֲשֶׁר־תִּדֹּר שַׁלֵּם
+    passage: Ecc 5:4
+    contexto: Ec 5.1-7
+    estado: proposed
+END ITEM

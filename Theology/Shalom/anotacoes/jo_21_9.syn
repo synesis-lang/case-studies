@@ -1,0 +1,43 @@
+SOURCE @jo_21_9
+END SOURCE
+
+ITEM @jo_21_9
+    verso: Jó 21.9
+    passage: Job 21:9
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: safe
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jó observa que as casas dos maus vivem sem medo
+    contexto: fartura; seguranca
+    trecho_kjv: Their houses are safe from fear
+    trecho_he: בָּתֵּיהֶם שָׁלוֹם
+    evidencia: houses (bayit) é o sujeito que tem shalom como predicativo; rasha_a é o possessivo implícito das casas (their = pronome sufixo em batehem).
+    chain: bayit -> EXERCE -> shalom
+    nota: O verbo ser é elíptico no hebraico; shalom funciona como predicativo de batehem.
+    estado: proposed
+END ITEM
+
+ITEM @jo_21_9
+    verso: Jó 21.9
+    passage: Job 21:9
+    palavra: 2
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: safe
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jó observa que as casas dos maus vivem sem medo
+    contexto: fartura; seguranca
+    trecho_kjv: Their houses are safe from fear
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] rasha_a é o possessivo do pronome sufixo em batehem (their); as casas seguras pertencem aos ímpios.
+    chain: rasha_a -> EXERCE -> shalom
+    nota: O referente rasha_a vem do possessivo implícito 'their' em batehem.
+    estado: to_confirm
+    revisao: Revisão automática: 'batehem' — o possessivo é das casas; a segurança dos ímpios é indireta.
+END ITEM

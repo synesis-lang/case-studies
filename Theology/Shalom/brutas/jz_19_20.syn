@@ -1,0 +1,22 @@
+SOURCE @jz_19_20
+END SOURCE
+
+ITEM @jz_19_20
+    verso: Jz 19.20
+    palavra: 4
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: hospedeiro velho deseja bem ao viajante que chegou
+    trecho_kjv: And the old man said, Peace be with thee
+    evidencia: Fórmula de saudação: shalom (shalom) é desejado pelo sujeito do verbo vayomer (vayomer), o ish (ish) velho. O destinatário é lakh (pronome 'you' = ish), o viajante que chegou à casa.
+    chain: zaqen_a -> DESEJA -> shalom -> DIRIGE_SE_A -> ish
+    nota: Fórmula de saudação sem restrição: shalom vale para o todo da pessoa, sem área delimitada no texto.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: שָׁלוֹם לָךְ
+    passage: Jdg 19:20
+    contexto: Jz 19.17-23
+    estado: proposed
+END ITEM

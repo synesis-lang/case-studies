@@ -1,0 +1,42 @@
+SOURCE @2sm_20_9
+END SOURCE
+
+ITEM @2sm_20_9
+    verso: 2Sm 20.9
+    passage: 2Sa 20:9
+    palavra: 4
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: health
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Joabe pergunta a Amasa se está bem e em seguida o mata
+    contexto: noticias; saude; convivio
+    trecho_kjv: Art thou in health, my brother
+    trecho_he: יוֹאָב לַעֲמָשָׂא הֲשָׁלוֹם
+    evidencia: atah é o pronome que se refere a amasa, o destinatário da pergunta; achi é o vocativo usado por yoav, que é o sujeito do verbo amar (vayomer, "said"). A partícula interrogativa ha precede shalom (hashalom), formando pergunta pelo bem-estar.
+    chain: yoav -> DESEJA -> shalom
+    nota: A partícula interrogativa ha- transforma shalom em pergunta; a KJV traduz "health" em vez de "peace", refletindo o uso saudação.
+    estado: proposed
+END ITEM
+
+ITEM @2sm_20_9
+    verso: 2Sm 20.9
+    passage: 2Sa 20:9
+    palavra: 4
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    lema: shalom
+    termo_kjv: health
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Joabe pergunta a Amasa se está bem e em seguida o mata
+    contexto: noticias; saude; convivio
+    trecho_kjv: And Joab said to Amasa, Art thou in health, my brother? And Joab took Amasa by the beard with the right hand to kiss him.
+    trecho_he: לַעֲמָשָׂא הֲשָׁלוֹם
+    evidencia: Em 'hashalom atah' quem sauda e dirige-se é yoav, tendo amasa como destinatário; shalom não é agente que se dirige a alguém, mas o que se diz de Amasa.
+    chain: amasa -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom DIRIGE_SE_A amasa
+END ITEM

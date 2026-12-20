@@ -1,0 +1,46 @@
+# Recorte Jz 8.9 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_8_9"
+versos = "Jz 8.9"
+passage = "Jdg 8:9"
+contexto = "Jz 8.6-12"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 8.9"
+kjv = "And he spake also unto the men of Penuel, saying, When I come again in peace, I will break down this tower."
+he = "וַיֹּאמֶר גַּם־לְאַנְשֵׁי פְנוּאֵל לֵאמֹר בְּשׁוּבִי בְשָׁלוֹם אֶתֹּץ אֶת־הַמִּגְדָּל הַזֶּה׃"
+translit = "vayomer gam leanshe fenuel lemor beshuvi veshalom etots et hamigdal hazeh"
+contexto_referencia = "Jz 8.6-12"
+contexto_kjv = "(6) And the princes of Succoth said, Are the hands of Zebah and Zalmunna now in thine hand, that we should give bread unto thine army? (7) And Gideon said, Therefore when the LORD hath delivered Zebah and Zalmunna into mine hand, then I will tear your flesh with the thorns of the wilderness and with briers. (8) And he went up thence to Penuel, and spake unto them likewise: and the men of Penuel answered him as the men of Succoth had answered him. (9) And he spake also unto the men of Penuel, saying, When I come again in peace, I will break down this tower. (10) Now Zebah and Zalmunna were in Karkor, and their hosts with them, about fifteen thousand men, all that were left of all the hosts of the children of the east: for there fell an hundred and twenty thousand men that drew sword. (11) And Gideon went up by the way of them that dwelt in tents on the east of Nobah and Jogbehah, and smote the host: for the host was secure. (12) And when Zebah and Zalmunna fled, he pursued after them, and took the two kings of Midian, Zebah and Zalmunna, and discomfited all the host."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: gidon",
+    "3 | leanshe | NÓ ish | subst. | the men",
+    "4 | fenuel | NÓ penuel | subst. | of Penuel",
+    "5 | lemor | NÓ amar | verbo | saying | sujeito: gidon",
+    "6 | beshuvi | NÓ shuv | verbo | return",
+    "6 | beshuvi | pronome 'I' = gidon",
+    "7 | veshalom | NÓ shalom | subst. | peace",
+    "8 | etots | NÓ natats | verbo | I will tear down | sujeito: gidon; objeto: migdal",
+    "10 | hamigdal | NÓ migdal | subst. | tower",
+]
+referentes_fora_do_verso = ["gidon"]
+nomes_no_contexto = ["midyan_n", "novach", "qarqor", "sukot", "tsalmuna", "yhwh", "yogbehah", "zevach_n"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 גַּם־", "3 לְאַנְשֵׁי", "4 פְנוּאֵל", "5 לֵאמֹר", "6 בְּשׁוּבִי", "7 בְשָׁלוֹם", "8 אֶתֹּץ", "9 אֶת־", "10 הַמִּגְדָּל", "11 הַזֶּה"]
+morfologia = ["1 amar Vqw3ms", "3 ish Ncmpc", "4 penuel Np", "5 amar Vqc", "6 shuv Vqc sufixo", "7 shalom Ncmsa", "8 natats Vqi1cs", "10 migdal Ncbsa"]
+
+[[ocorrencias]]
+verso = "Jz 8.9"
+palavra = 7
+forma_he = "בְשָׁלוֹם"
+translit = "veshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

@@ -1,0 +1,22 @@
+SOURCE @jz_11_31
+END SOURCE
+
+ITEM @jz_11_31
+    verso: Jz 11.31
+    passage: Jdg 11:31
+    palavra: 9
+    forma_he: בְשָׁלוֹם
+    translit: veshalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jefté faz voto para voltar vitorioso para casa
+    contexto: ir_voltar
+    trecho_kjv: when I return in peace from the children of Ammon
+    trecho_he: בְּשׁוּבִי בְשָׁלוֹם
+    evidencia: "beshuvi veshalom" — o shalom é a circunstância do retorno, não o meio; a direção do MEIO_DE está invertida.
+    chain: shalom -> MEIO_DE -> shuv
+    estado: revised
+    revisao: Revisão automática: antes, shuv MEIO_DE shalom
+END ITEM

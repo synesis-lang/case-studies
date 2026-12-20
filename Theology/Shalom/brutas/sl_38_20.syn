@@ -1,0 +1,62 @@
+SOURCE @sl_38_20
+END SOURCE
+
+ITEM @sl_38_20
+    verso: Sl 38.20
+    palavra: 1
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos reagem ao bem com o mal
+    trecho_kjv: They also that render evil for good are mine adversaries
+    evidencia: O participio de shalam (umshaleme) tem raah como objeto direto e tachat tovah como a posição em que se paga; a ação é atribuída a um sujeito implícito ('they'), que é o mesmo de yistenuni (they accuse me).
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    nota: O particípio não tem sujeito explícito; o referente é o mesmo de yistenuni ('they').
+    forma_he: וּמְשַׁלְּמֵי
+    translit: umshaleme
+    trecho_he: וּמְשַׁלְּמֵי רָעָה תַּחַת טוֹבָה
+    passage: Psa 38:20
+    contexto: Sl 38.17-39.1
+    estado: proposed
+END ITEM
+
+ITEM @sl_38_20
+    verso: Sl 38.20
+    palavra: 1
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos reagem ao bem com o mal
+    trecho_kjv: They also that render evil for good are mine adversaries
+    evidencia: A preposição tachat liga o ato de shalam (umshaleme) à posição de tovah (tovah): o bem é o que recebe má resposta em lugar dele.
+    chain: shalam -> MEIO_DE -> tov_a
+    nota: O particídio não tem sujeito explícito; o referente é o mesmo de yistenuni ('they').
+    forma_he: וּמְשַׁלְּמֵי
+    translit: umshaleme
+    trecho_he: מְשַׁלְּמֵי רָעָה תַּחַת טוֹבָה
+    passage: Psa 38:20
+    contexto: Sl 38.17-39.1
+    estado: proposed
+END ITEM
+
+ITEM @sl_38_20
+    verso: Sl 38.20
+    palavra: 1
+    lema: shalam
+    termo_kjv: render
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: inimigos reagem ao bem com o mal
+    trecho_kjv: They also that render evil for good are mine adversaries
+    evidencia: [implícito] O sujeito do particípio de shalam (umshaleme) é o mesmo de yistenuni ('they'), que age como adversário de david.
+    chain: david -> OPOE_SE_A -> shalam
+    nota: O particípio não tem sujeito explícito; o referente é o mesmo de yistenuni ('they').
+    forma_he: וּמְשַׁלְּמֵי
+    translit: umshaleme
+    trecho_he: וּמְשַׁלְּמֵי רָעָה תַּחַת טוֹבָה יִשְׂטְנוּנִי
+    passage: Psa 38:20
+    contexto: Sl 38.17-39.1
+    estado: proposed
+END ITEM

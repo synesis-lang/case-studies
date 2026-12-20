@@ -1,0 +1,54 @@
+# Recorte 2Sm 3.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "2sm_3_22"
+versos = "2Sm 3.22"
+passage = "2Sa 3:22"
+contexto = "2Sm 3.19-25"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "2Sm 3.22"
+kjv = "And, behold, the servants of David and Joab came from pursuing a troop, and brought in a great spoil with them: but Abner was not with David in Hebron; for he had sent him away, and he was gone in peace."
+he = "וְהִנֵּה עַבְדֵי דָוִד וְיוֹאָב בָּא מֵהַגְּדוּד וְשָׁלָל רָב עִמָּם הֵבִיאוּ וְאַבְנֵר אֵינֶנּוּ עִם־דָּוִד בְּחֶבְרוֹן כִּי שִׁלְּחוֹ וַיֵּלֶךְ בְּשָׁלוֹם׃"
+translit = "vehineh avde david veoav ba mehagdud veshalal rav imam heviu veavner enenu im david bechevron ki shilecho vayelekh beshalom"
+contexto_referencia = "2Sm 3.19-25"
+contexto_kjv = "(19) And Abner also spake in the ears of Benjamin: and Abner went also to speak in the ears of David in Hebron all that seemed good to Israel, and that seemed good to the whole house of Benjamin. (20) So Abner came to David to Hebron, and twenty men with him. And David made Abner and the men that were with him a feast. (21) And Abner said unto David, I will arise and go, and will gather all Israel unto my lord the king, that they may make a league with thee, and that thou mayest reign over all that thine heart desireth. And David sent Abner away; and he went in peace. (22) And, behold, the servants of David and Joab came from pursuing a troop, and brought in a great spoil with them: but Abner was not with David in Hebron; for he had sent him away, and he was gone in peace. (23) When Joab and all the host that was with him were come, they told Joab, saying, Abner the son of Ner came to the king, and he hath sent him away, and he is gone in peace. (24) Then Joab came to the king, and said, What hast thou done? behold, Abner came unto thee; why is it that thou hast sent him away, and he is quite gone? (25) Thou knowest Abner the son of Ner, that he came to deceive thee, and to know thy going out and thy coming in, and to know all that thou doest."
+
+[palavras]
+lista = [
+    "2 | avde | NÓ eved | subst. | the servants",
+    "3 | david | NÓ david | subst. | of David",
+    "4 | veoav | NÓ yoav | subst. | Joab",
+    "5 | ba | NÓ bo | verbo | [was] coming | sujeito: eved, yoav",
+    "6 | mehagdud | NÓ gedud | subst. | raid",
+    "7 | veshalal | NÓ shalal | subst. | plunder",
+    "8 | rav | NÓ rav_a | adj. | much",
+    "9 | imam | pronome 'them' = eved, yoav",
+    "10 | heviu | NÓ bo | verbo | they had brought | sujeito: eved, yoav",
+    "11 | veavner | NÓ avner | subst. | Abner",
+    "12 | enenu | pronome 'he' = avner",
+    "14 | david | NÓ david | subst. | David",
+    "15 | bechevron | NÓ chevron | subst. | Hebron",
+    "17 | shilecho | NÓ shalach | verbo | he | sujeito: david",
+    "17 | shilecho | pronome 'had sent him away' = avner",
+    "18 | vayelekh | NÓ halakh_v | verbo | he had gone | sujeito: avner",
+    "19 | beshalom | NÓ shalom | subst. | peace",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["binyamin", "ner_n", "yisrael"]
+
+[analise]
+formas = ["1 וְהִנֵּה", "2 עַבְדֵי", "3 דָוִד", "4 וְיוֹאָב", "5 בָּא", "6 מֵהַגְּדוּד", "7 וְשָׁלָל", "8 רָב", "9 עִמָּם", "10 הֵבִיאוּ", "11 וְאַבְנֵר", "12 אֵינֶנּוּ", "13 עִם־", "14 דָּוִד", "15 בְּחֶבְרוֹן", "16 כִּי", "17 שִׁלְּחוֹ", "18 וַיֵּלֶךְ", "19 בְּשָׁלוֹם"]
+morfologia = ["2 eved Ncmpc", "3 david Np", "4 yoav Np", "5 bo Vqp3ms", "6 gedud Ncmsa", "7 shalal Ncmsa", "8 rav_a Aamsa", "10 bo Vhp3cp", "11 avner Np", "14 david Np", "15 chevron Np", "17 shalach Vpp3ms sufixo", "18 halakh_v Vqw3ms", "19 shalom Ncmsa"]
+
+[[ocorrencias]]
+verso = "2Sm 3.22"
+palavra = 19
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

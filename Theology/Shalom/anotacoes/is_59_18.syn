@@ -1,0 +1,162 @@
+SOURCE @is_59_18
+END SOURCE
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: According to their deeds, accordingly he will repay
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) segundo as obras (gemulah) dos ímpios.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O objeto gemul não está explícito nesta primeira ocorrência do verbo; a KJV traduz 'repay' sem objeto direto no trecho.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: According to their deeds, accordingly he will repay
+    trecho_he: יְשַׁלֵּם חֵמָה לְצָרָיו גְּמוּל
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) segundo as obras (gemulah) dos ímpios.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: O objeto gemul não está explícito nesta primeira ocorrência do verbo; a KJV traduz 'repay' sem objeto direto no trecho.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: According to their deeds, accordingly he will repay
+    trecho_he: גְּמֻלוֹת כְּעַל יְשַׁלֵּם
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) segundo as obras (gemulah) dos ímpios.
+    chain: shalam -> PROCEDE_DE -> gemulah
+    nota: O objeto gemul não está explícito nesta primeira ocorrência do verbo; a KJV traduz 'repay' sem objeto direto no trecho.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: According to their deeds, accordingly he will repay, fury to his adversaries, recompence to his enemies; to the islands he will repay recompence.
+    trecho_he: יְשַׁלֵּם חֵמָה
+    evidencia: 'yeshalem chemah letsarayv' — a 'fury' é o que se paga.
+    chain: shalam -> INCIDE_SOBRE -> chemah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 4
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: According to their deeds, accordingly he will repay, fury to his adversaries, recompence to his enemies; to the islands he will repay recompence.
+    trecho_he: יְשַׁלֵּם חֵמָה לְצָרָיו
+    evidencia: 'chemah letsarayv' — a 'fury' se dirige aos 'foes'.
+    chain: shalam -> DIRIGE_SE_A -> tsar
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 11
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: to the islands he will repay recompence
+    trecho_he: יְשַׁלֵּם
+    evidencia: [implícito] the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) às ilhas (i); o objeto gemul é explícito.
+    chain: yhwh -> EXERCE -> shalam
+    nota: O objeto gemul (recompense) aparece explícito neste trecho, diferentemente da primeira ocorrência do verbo.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 11
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: to the islands he will repay recompence
+    trecho_he: גְּמוּל יְשַׁלֵּם
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) às ilhas (i); o objeto gemul é explícito.
+    chain: shalam -> INCIDE_SOBRE -> gemul
+    nota: O objeto gemul (recompense) aparece explícito neste trecho, diferentemente da primeira ocorrência do verbo.
+    estado: proposed
+END ITEM
+
+ITEM @is_59_18
+    verso: Is 59.18
+    passage: Isa 59:18
+    palavra: 11
+    forma_he: יְשַׁלֵּם
+    translit: yeshalem
+    lema: shalam
+    termo_kjv: repay
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Deus paga aos inimigos conforme o que fizeram
+    contexto: retribuicao
+    trecho_kjv: to the islands he will repay recompence
+    trecho_he: לָאִיִּים גְּמוּל יְשַׁלֵּם
+    evidencia: the LORD (yhwh) é o sujeito do verbo shalam (yeshalem), que paga recompensa (gemul) às ilhas (i); o objeto gemul é explícito.
+    chain: shalam -> DIRIGE_SE_A -> i
+    nota: O objeto gemul (recompense) aparece explícito neste trecho, diferentemente da primeira ocorrência do verbo.
+    estado: proposed
+END ITEM

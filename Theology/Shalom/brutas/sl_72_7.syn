@@ -1,0 +1,22 @@
+SOURCE @sl_72_7
+END SOURCE
+
+ITEM @sl_72_7
+    verso: Sl 72.7
+    palavra: 5
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: O justo floresce nos dias do rei e há abundância de bem-estar
+    trecho_kjv: In his days shall the righteous flourish; and abundance of peace so long as the moon endureth.
+    evidencia: [implícito] O sujeito da oração é o rei (melekh, ben_n), de quem diz 'his days' (beyamayv); shalom é o que existe em abundância (rov) nos dias dele.
+    chain: melekh -> CONCEDE -> shalom
+    nota: A KJV traduz shalom como 'peace', mas a glosa do texto hebraico é 'well-being'.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וְרֹב שָׁלוֹם
+    passage: Psa 72:7
+    contexto: Sl 72.4-10
+    estado: proposed
+END ITEM

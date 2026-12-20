@@ -1,0 +1,22 @@
+SOURCE @1sm_17_18
+END SOURCE
+
+ITEM @1sm_17_18
+    verso: 1Sm 17.18
+    palavra: 12
+    lema: shalom
+    termo_kjv: fare
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Jesse instrina David a verificar a situação dos irmãos
+    trecho_kjv: and look how thy brethren fare
+    evidencia: tifqod (paqad) é o verbo no imperativo cuja finalidade é expressa pela preposição le com shalom (leshalom); [implícito] david é o sujeito do verbo paqad, incumbido de verificar a situação dos irmãos.
+    chain: david -> DESEJA -> shalom -> DIRIGE_SE_A -> ach
+    nota: A preposição le (leshalom) marca finalidade ou resultado da ação de paqad; a KJV traduz leshalom como parte do verbo 'fare', perdendo a relação de propósito.
+    forma_he: לְשָׁלוֹם
+    translit: leshalom
+    trecho_he: וְאֶת־אַחֶיךָ תִּפְקֹד לְשָׁלוֹם
+    passage: 1Sa 17:18
+    contexto: 1Sm 17.15-21
+    estado: proposed
+END ITEM

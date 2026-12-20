@@ -1,0 +1,22 @@
+SOURCE @is_60_20
+END SOURCE
+
+ITEM @is_60_20
+    verso: Is 60.20
+    passage: Isa 60:20
+    palavra: 14
+    forma_he: וְשָׁלְמוּ
+    translit: veshalmu
+    lema: shalam
+    termo_kjv: ended
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: dias de luto da cidade chegam ao fim
+    contexto: promessa; obra
+    trecho_kjv: the days of thy mourning shall be ended
+    trecho_he: וְשָׁלְמוּ יְמֵי
+    evidencia: yom aparece marcado como 'sujeito: yom' de shalam ('the days ... shall be ended'), não como objeto.
+    chain: yom -> EXERCE -> shalam
+    estado: revised
+    revisao: Revisão automática: antes, shalam INCIDE_SOBRE yom
+END ITEM

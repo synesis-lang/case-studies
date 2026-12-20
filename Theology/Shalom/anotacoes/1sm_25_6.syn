@@ -1,0 +1,122 @@
+SOURCE @1sm_25_6
+END SOURCE
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: Peace be both to thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] david é o remetente da saudação (v.5: "greet him in my name"); shalom é desejado para veatah (naval), o destinatário da fórmula de saudação.
+    chain: david -> DESEJA -> shalom
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 5
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: Peace be both to thee
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] david é o remetente da saudação (v.5: "greet him in my name"); shalom é desejado para veatah (naval), o destinatário da fórmula de saudação.
+    chain: shalom -> DIRIGE_SE_A -> naval
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: and peace be to thine house
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para uvetkha (bayit), a casa de naval.
+    chain: david -> DESEJA -> shalom
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 7
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: and peace be to thine house
+    trecho_he: וּבֵיתְךָ שָׁלוֹם
+    evidencia: david é o remetente da saudação; shalom é desejado para uvetkha (bayit), a casa de naval.
+    chain: shalom -> DIRIGE_SE_A -> bayit
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: and peace be unto all that thou hast
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] david é o remetente da saudação; shalom é desejado para vekhol asher lekha (kol), a totalidade dos bens de naval.
+    chain: david -> DESEJA -> shalom
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM
+
+ITEM @1sm_25_6
+    verso: 1Sm 25.6
+    passage: 1Sa 25:6
+    palavra: 11
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: Davi manda desejar o bem a Nabal, à sua casa e a tudo o que é dele
+    contexto: saudacao
+    trecho_kjv: and peace be unto all that thou hast
+    trecho_he: וְכֹל אֲשֶׁר־לְךָ שָׁלוֹם
+    evidencia: david é o remetente da saudação; shalom é desejado para vekhol asher lekha (kol), a totalidade dos bens de naval.
+    chain: shalom -> DIRIGE_SE_A -> kol
+    nota: Fórmula de saudação tripla: shalom para a pessoa, a casa e os bens.
+    estado: proposed
+END ITEM

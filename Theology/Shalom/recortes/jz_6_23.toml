@@ -1,0 +1,42 @@
+# Recorte Jz 6.23 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jz_6_23"
+versos = "Jz 6.23"
+passage = "Jdg 6:23"
+contexto = "Jz 6.20-26"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jz 6.23"
+kjv = "And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die."
+he = "וַיֹּאמֶר לוֹ יְהוָה שָׁלוֹם לְךָ אַל־תִּירָא לֹא תָּמוּת׃"
+translit = "vayomer lo YHWH shalom lekha al tira lo tamut"
+contexto_referencia = "Jz 6.20-26"
+contexto_kjv = "(20) And the angel of God said unto him, Take the flesh and the unleavened cakes, and lay them upon this rock, and pour out the broth. And he did so. (21) Then the angel of the LORD put forth the end of the staff that was in his hand, and touched the flesh and the unleavened cakes; and there rose up fire out of the rock, and consumed the flesh and the unleavened cakes. Then the angel of the LORD departed out of his sight. (22) And when Gideon perceived that he was an angel of the LORD, Gideon said, Alas, O Lord GOD! for because I have seen an angel of the LORD face to face. (23) And the LORD said unto him, Peace be unto thee; fear not: thou shalt not die. (24) Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom: unto this day it is yet in Ophrah of the Abi-ezrites. (25) And it came to pass the same night, that the LORD said unto him, Take thy father's young bullock, even the second bullock of seven years old, and throw down the altar of Baal that thy father hath, and cut down the grove that is by it: (26) And build an altar unto the LORD thy God upon the top of this rock, in the ordered place, and take the second bullock, and offer a burnt sacrifice with the wood of the grove which thou shalt cut down."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: yhwh",
+    "3 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "4 | shalom | NÓ shalom | subst. | peace",
+    "7 | tira | NÓ yare | verbo | be afraid",
+    "9 | tamut | NÓ mut | verbo | you will die",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["asherah", "baal_n", "gidon", "ofrah", "yehovih"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 לוֹ", "3 יְהוָה", "4 שָׁלוֹם", "5 לְךָ", "6 אַל־", "7 תִּירָא", "8 לֹא", "9 תָּמוּת"]
+morfologia = ["1 amar Vqw3ms", "3 yhwh Np", "4 shalom Ncmsa", "7 yare Vqj2ms", "9 mut Vqi2ms"]
+
+[[ocorrencias]]
+verso = "Jz 6.23"
+palavra = 4
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "Peace"
+glosa = "peace"

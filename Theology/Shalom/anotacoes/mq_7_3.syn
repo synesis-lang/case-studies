@@ -1,0 +1,22 @@
+SOURCE @mq_7_3
+END SOURCE
+
+ITEM @mq_7_3
+    verso: Mq 7.3
+    passage: Mic 7:3
+    palavra: 8
+    forma_he: בַּשִׁלּוּם
+    translit: bashilum
+    lema: shillum
+    termo_kjv: reward
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: juiz pede suborno para julgar
+    contexto: retribuicao; justica
+    trecho_kjv: the judge asketh for a reward
+    trecho_he: וְהַשֹּׁפֵט בַּשִׁלּוּם
+    evidencia: O 'shillum' (suborno/recompensa) é o que o 'shafat' pede — objeto do verbo shaal, não modo ou instrumento do juízo.
+    chain: shafat -> INCIDE_SOBRE -> shillum
+    estado: revised
+    revisao: Revisão automática: antes, shillum MEIO_DE shafat
+END ITEM

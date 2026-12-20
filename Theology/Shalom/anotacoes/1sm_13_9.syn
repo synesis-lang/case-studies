@@ -1,0 +1,42 @@
+SOURCE @1sm_13_9
+END SOURCE
+
+ITEM @1sm_13_9
+    verso: 1Sm 13.9
+    passage: 1Sa 13:9
+    palavra: 6
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Saul, impaciente, oferece ele mesmo o sacrifício
+    contexto: oferta
+    trecho_kjv: And Saul said, Bring hither a burnt offering to me, and peace offerings. And he offered the burnt offering.
+    trecho_he: הַגִּשׁוּ אֵלַי הָעֹלָה וְהַשְּׁלָמִים
+    evidencia: Saul manda trazer ('hagishu') as ofertas; ele não as dá — quem as traz é 'am', e 'vehashelamim' é objeto de 'hagishu'.
+    chain: nagash -> INCIDE_SOBRE -> shelem
+    estado: revised
+    revisao: Revisão automática: antes, shaul CONCEDE shelem
+END ITEM
+
+ITEM @1sm_13_9
+    verso: 1Sm 13.9
+    passage: 1Sa 13:9
+    palavra: 6
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Saul, impaciente, oferece ele mesmo o sacrifício
+    contexto: oferta
+    trecho_kjv: And Saul said, Bring hither a burnt offering to me, and peace offerings. And he offered the burnt offering.
+    trecho_he: הָעֹלָה וְהַשְּׁלָמִים
+    evidencia: 'haolah vehashelamim' — holocausto e ofertas de paz coordenados.
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

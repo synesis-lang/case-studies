@@ -1,0 +1,23 @@
+SOURCE @gn_44_4
+END SOURCE
+
+ITEM @gn_44_4
+    verso: Gn 44.4
+    palavra: 20
+    lema: shalam
+    termo_kjv: rewarded
+    polaridade: interrogada
+    alcance: delimitado
+    situacao: José pergunta aos irmãos por que retribuíram mal pelo bem
+    trecho_kjv: Wherefore have ye rewarded evil for good?
+    evidencia: the men (ish) é o sujeito do verbo shilamtem (shalam); raah é o objeto direto do verbo, e tovah é o objeto da preposição tachat (sob), formando a antítese raah/tovah.
+    chain: shalam -> INCIDE_SOBRE -> raah_n
+    chain: shalam -> OPOE_SE_A -> raah_n
+    nota: A pergunta pressupõe que os irmãos agiram mal ao receber bem; a polaridade interrogada reflete a acusação embutida.
+    forma_he: שִׁלַּמְתֶּם
+    translit: shilamtem
+    trecho_he: לָמָּה שִׁלַּמְתֶּם רָעָה תַּחַת טוֹבָה
+    passage: Gen 44:4
+    contexto: Gn 44.1-7
+    estado: proposed
+END ITEM

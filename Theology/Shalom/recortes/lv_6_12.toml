@@ -1,0 +1,55 @@
+# Recorte Lv 6.12 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "lv_6_12"
+versos = "Lv 6.12"
+passage = "Lev 6:12"
+contexto = "Lv 6.9-15"
+verso_hebraico = "6.5"
+observacao = ""
+
+[texto]
+referencia = "Lv 6.12"
+kjv = "And the fire upon the altar shall be burning in it; it shall not be put out: and the priest shall burn wood on it every morning, and lay the burnt offering in order upon it; and he shall burn thereon the fat of the peace offerings."
+he = "וְהָאֵשׁ עַל־הַמִּזְבֵּחַ תּוּקַד־בּוֹ לֹא תִכְבֶּה וּבִעֵר עָלֶיהָ הַכֹּהֵן עֵצִים בַּבֹּקֶר בַּבֹּקֶר וְעָרַךְ עָלֶיהָ הָעֹלָה וְהִקְטִיר עָלֶיהָ חֶלְבֵי הַשְּׁלָמִים׃"
+translit = "vehaesh al hamizbeach tuqad bo lo tikhbeh uvier aleha hakohen etsim baboqer baboqer vearakh aleha haolah vehiqtir aleha chelve hashelamim"
+contexto_referencia = "Lv 6.9-15"
+contexto_kjv = "(9) Command Aaron and his sons, saying, This is the law of the burnt offering: It is the burnt offering, because of the burning upon the altar all night unto the morning, and the fire of the altar shall be burning in it. (10) And the priest shall put on his linen garment, and his linen breeches shall he put upon his flesh, and take up the ashes which the fire hath consumed with the burnt offering on the altar, and he shall put them beside the altar. (11) And he shall put off his garments, and put on other garments, and carry forth the ashes without the camp unto a clean place. (12) And the fire upon the altar shall be burning in it; it shall not be put out: and the priest shall burn wood on it every morning, and lay the burnt offering in order upon it; and he shall burn thereon the fat of the peace offerings. (13) The fire shall ever be burning upon the altar; it shall never go out. (14) And this is the law of the meat offering: the sons of Aaron shall offer it before the LORD, before the altar. (15) And he shall take of it his handful, of the flour of the meat offering, and of the oil thereof, and all the frankincense which is upon the meat offering, and shall burn it upon the altar for a sweet savour, even the memorial of it, unto the LORD."
+
+[palavras]
+lista = [
+    "1 | vehaesh | NÓ esh | subst. | fire",
+    "3 | hamizbeach | NÓ mizbeach | subst. | altar",
+    "4 | tuqad | NÓ yaqad | verbo | it will burn | objeto: esh",
+    "5 | bo | pronome 'it' = mizbeach",
+    "7 | tikhbeh | NÓ kavah | verbo | it will be extinguished | sujeito: esh",
+    "8 | uvier | NÓ baar_v | verbo | he will kindle | sujeito: kohen; objeto: ets",
+    "9 | aleha | pronome 'it' = esh",
+    "10 | hakohen | NÓ kohen | subst. | priest",
+    "11 | etsim | NÓ ets | subst. | wood(s)",
+    "12 | baboqer | NÓ boqer | subst. | morning",
+    "13 | baboqer | NÓ boqer | subst. | morning",
+    "14 | vearakh | NÓ arakh_v | verbo | he will arrange | sujeito: kohen; objeto: olah",
+    "15 | aleha | pronome 'it' = esh",
+    "16 | haolah | NÓ olah | subst. | offering",
+    "17 | vehiqtir | NÓ qatar | verbo | he will make smoke | sujeito: kohen",
+    "18 | aleha | pronome 'it' = esh",
+    "19 | chelve | NÓ chelev | subst. | the fat(s)",
+    "20 | hashelamim | NÓ shelem | subst. | the peace offerings",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["aharon", "yhwh"]
+
+[analise]
+formas = ["1 וְהָאֵשׁ", "2 עַל־", "3 הַמִּזְבֵּחַ", "4 תּוּקַד־", "5 בּוֹ", "6 לֹא", "7 תִכְבֶּה", "8 וּבִעֵר", "9 עָלֶיהָ", "10 הַכֹּהֵן", "11 עֵצִים", "12 בַּבֹּקֶר", "13 בַּבֹּקֶר", "14 וְעָרַךְ", "15 עָלֶיהָ", "16 הָעֹלָה", "17 וְהִקְטִיר", "18 עָלֶיהָ", "19 חֶלְבֵי", "20 הַשְּׁלָמִים"]
+morfologia = ["1 esh Ncbsa", "3 mizbeach Ncmsa", "4 yaqad VHi3fs", "7 kavah Vqi3fs", "8 baar_v Vpq3ms", "10 kohen Ncmsa", "11 ets Ncmpa", "12 boqer Ncmsa", "13 boqer Ncmsa", "14 arakh_v Vqq3ms", "16 olah Ncfsa", "17 qatar Vhq3ms", "19 chelev Ncmpc", "20 shelem Ncmpa"]
+
+[[ocorrencias]]
+verso = "Lv 6.12"
+palavra = 20
+forma_he = "הַשְּׁלָמִים"
+translit = "hashelamim"
+lema = "shelem"
+strong = "H8002"
+morfologia = "Ncmpa"
+termo_kjv = "offerings"
+glosa = "the peace offerings"

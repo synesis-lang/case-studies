@@ -1,0 +1,22 @@
+SOURCE @1sm_13_9
+END SOURCE
+
+ITEM @1sm_13_9
+    verso: 1Sm 13.9
+    palavra: 6
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: ordenada
+    alcance: aberto
+    situacao: Saul ordena que trazam ofertas a ele em Gilgal
+    trecho_kjv: Bring hither a burnt offering to me, and peace offerings
+    evidencia: [implícito] Saul é o sujeito do imperativo hagishu (nagash) que ordena trazer as peace offerings (shelem) junto com a burnt offering (olah); o sufixo 'me' (elay) refere-se a shaul, o destinatário da ordem.
+    chain: shaul -> CONCEDE -> shelem
+    nota: A KJV traduz shelem como 'offerings' sem a palavra 'peace'; o hebraico tem o artigo definido (ha-) coordenado ao de olah.
+    forma_he: וְהַשְּׁלָמִים
+    translit: vehashelamim
+    trecho_he: הַגִּשׁוּ אֵלַי הָעֹלָה וְהַשְּׁלָמִים
+    passage: 1Sa 13:9
+    contexto: 1Sm 13.6-12
+    estado: proposed
+END ITEM

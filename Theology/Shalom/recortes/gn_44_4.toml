@@ -1,0 +1,55 @@
+# Recorte Gn 44.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "gn_44_4"
+versos = "Gn 44.4"
+passage = "Gen 44:4"
+contexto = "Gn 44.1-7"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Gn 44.4"
+kjv = "And when they were gone out of the city, and not yet far off, Joseph said unto his steward, Up, follow after the men; and when thou dost overtake them, say unto them, Wherefore have ye rewarded evil for good?"
+he = "הֵם יָצְאוּ אֶת־הָעִיר לֹא הִרְחִיקוּ וְיוֹסֵף אָמַר לַאֲשֶׁר עַל־בֵּיתוֹ קוּם רְדֹף אַחֲרֵי הָאֲנָשִׁים וְהִשַּׂגְתָּם וְאָמַרְתָּ אֲלֵהֶם לָמָּה שִׁלַּמְתֶּם רָעָה תַּחַת טוֹבָה׃"
+translit = "hem yatsu et hair lo hirchiqu veosef amar laasher al beto qum redof achare haanashim vehisagtam veamarta alehem lamah shilamtem raah tachat tovah"
+contexto_referencia = "Gn 44.1-7"
+contexto_kjv = "(1) And he commanded the steward of his house, saying, Fill the men's sacks with food, as much as they can carry, and put every man's money in his sack's mouth. (2) And put my cup, the silver cup, in the sack's mouth of the youngest, and his corn money. And he did according to the word that Joseph had spoken. (3) As soon as the morning was light, the men were sent away, they and their asses. (4) And when they were gone out of the city, and not yet far off, Joseph said unto his steward, Up, follow after the men; and when thou dost overtake them, say unto them, Wherefore have ye rewarded evil for good? (5) Is not this it in which my lord drinketh, and whereby indeed he divineth? ye have done evil in so doing. (6) And he overtook them, and he spake unto them these same words. (7) And they said unto him, Wherefore saith my lord these words? God forbid that thy servants should do according to this thing:"
+
+[palavras]
+lista = [
+    "1 | hem | pronome 'they' = ish",
+    "2 | yatsu | NÓ yatsa | verbo | they went out",
+    "4 | hair | NÓ ir | subst. | city",
+    "6 | hirchiqu | NÓ rachaq | verbo | they had gone far | sujeito: ish",
+    "7 | veosef | NÓ yosef | subst. | Joseph",
+    "8 | amar | NÓ amar | verbo | he said | sujeito: yosef",
+    "11 | beto | NÓ bayit | subst. | household",
+    "11 | beto | pronome 'his' = yosef",
+    "12 | qum | NÓ qum | verbo | arise | sujeito: bayit",
+    "13 | redof | NÓ radaf | verbo | pursue | sujeito: bayit",
+    "15 | haanashim | NÓ ish | subst. | men",
+    "16 | vehisagtam | NÓ nasag | verbo | you | sujeito: bayit",
+    "16 | vehisagtam | pronome 'will overtake them' = ish",
+    "17 | veamarta | NÓ amar | verbo | you will say | sujeito: bayit",
+    "18 | alehem | pronome 'them' = ish",
+    "20 | shilamtem | NÓ shalam | verbo | have you repaid | sujeito: ish; objeto: raah_n",
+    "21 | raah | NÓ raah_n | subst. | evil",
+    "23 | tovah | NÓ tov_a | adj. | good",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 הֵם", "2 יָצְאוּ", "3 אֶת־", "4 הָעִיר", "5 לֹא", "6 הִרְחִיקוּ", "7 וְיוֹסֵף", "8 אָמַר", "9 לַאֲשֶׁר", "10 עַל־", "11 בֵּיתוֹ", "12 קוּם", "13 רְדֹף", "14 אַחֲרֵי", "15 הָאֲנָשִׁים", "16 וְהִשַּׂגְתָּם", "17 וְאָמַרְתָּ", "18 אֲלֵהֶם", "19 לָמָּה", "20 שִׁלַּמְתֶּם", "21 רָעָה", "22 תַּחַת", "23 טוֹבָה"]
+morfologia = ["2 yatsa Vqp3cp", "4 ir Ncfsa", "6 rachaq Vhp3cp", "7 yosef Np", "8 amar Vqp3ms", "11 bayit Ncmsc sufixo", "12 qum Vqv2ms", "13 radaf Vqv2ms", "15 ish Ncmpa", "16 nasag Vhq2ms sufixo", "17 amar Vqq2ms", "20 shalam Vpp2mp", "21 raah_n Ncfsa", "23 tov_a Aafsa"]
+
+[[ocorrencias]]
+verso = "Gn 44.4"
+palavra = 20
+forma_he = "שִׁלַּמְתֶּם"
+translit = "shilamtem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpp2mp"
+termo_kjv = "rewarded"
+glosa = "have you repaid"

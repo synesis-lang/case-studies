@@ -1,0 +1,50 @@
+# Recorte 1Rs 22.28 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "1rs_22_28"
+versos = "1Rs 22.28"
+passage = "1Ki 22:28"
+contexto = "1Rs 22.25-31"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "1Rs 22.28"
+kjv = "And Micaiah said, If thou return at all in peace, the LORD hath not spoken by me. And he said, Hearken, O people, every one of you."
+he = "וַיֹּאמֶר מִיכָיְהוּ אִם־שׁוֹב תָּשׁוּב בְּשָׁלוֹם לֹא־דִבֶּר יְהוָה בִּי וַיֹּאמֶר שִׁמְעוּ עַמִּים כֻּלָּם׃"
+translit = "vayomer mikhayhu im shov tashuv beshalom lo diber YHWH bi vayomer shimu amim kulam"
+contexto_referencia = "1Rs 22.25-31"
+contexto_kjv = "(25) And Micaiah said, Behold, thou shalt see in that day, when thou shalt go into an inner chamber to hide thyself. (26) And the king of Israel said, Take Micaiah, and carry him back unto Amon the governor of the city, and to Joash the king's son; (27) And say, Thus saith the king, Put this fellow in the prison, and feed him with bread of affliction and with water of affliction, until I come in peace. (28) And Micaiah said, If thou return at all in peace, the LORD hath not spoken by me. And he said, Hearken, O people, every one of you. (29) So the king of Israel and Jehoshaphat the king of Judah went up to Ramoth-gilead. (30) And the king of Israel said unto Jehoshaphat, I will disguise myself, and enter into the battle; but put thou on thy robes. And the king of Israel disguised himself, and went into the battle. (31) But the king of Syria commanded his thirty and two captains that had rule over his chariots, saying, Fight neither with small nor great, save only with the king of Israel."
+
+[palavras]
+lista = [
+    "1 | vayomer | NÓ amar | verbo | he said | sujeito: mikhayhu",
+    "2 | mikhayhu | NÓ mikhayhu | subst. | Micaiah",
+    "4 | shov | NÓ shuv | verbo | ever (return)",
+    "5 | tashuv | NÓ shuv | verbo | you will return | sujeito: melekh",
+    "6 | beshalom | NÓ shalom | subst. | peace",
+    "8 | diber | NÓ davar_v | verbo | he has spoken | sujeito: yhwh",
+    "9 | YHWH | NÓ yhwh | subst. | Yahweh",
+    "10 | bi | pronome 'me' = mikhayhu",
+    "11 | vayomer | NÓ amar | verbo | he said | sujeito: mikhayhu",
+    "12 | shimu | NÓ shama | verbo | listen | sujeito: am",
+    "13 | amim | NÓ am | subst. | O peoples",
+    "14 | kulam | NÓ kol | subst. | of them",
+    "14 | kulam | pronome 'all' = am",
+]
+referentes_fora_do_verso = ["melekh"]
+nomes_no_contexto = ["amon", "aram", "ramot", "yehoshafat", "yehudah", "yisrael", "yoash"]
+
+[analise]
+formas = ["1 וַיֹּאמֶר", "2 מִיכָיְהוּ", "3 אִם־", "4 שׁוֹב", "5 תָּשׁוּב", "6 בְּשָׁלוֹם", "7 לֹא־", "8 דִבֶּר", "9 יְהוָה", "10 בִּי", "11 וַיֹּאמֶר", "12 שִׁמְעוּ", "13 עַמִּים", "14 כֻּלָּם"]
+morfologia = ["1 amar Vqw3ms", "2 mikhayhu Np", "4 shuv Vqa", "5 shuv Vqi2ms", "6 shalom Ncmsa", "8 davar_v Vpp3ms", "9 yhwh Np", "11 amar Vqw3ms", "12 shama Vqv2mp", "13 am Ncmpa", "14 kol Ncmsc sufixo"]
+
+[[ocorrencias]]
+verso = "1Rs 22.28"
+palavra = 6
+forma_he = "בְּשָׁלוֹם"
+translit = "beshalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

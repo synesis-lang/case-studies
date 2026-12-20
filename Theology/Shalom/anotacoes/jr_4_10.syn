@@ -1,0 +1,62 @@
+SOURCE @jr_4_10
+END SOURCE
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    passage: Jer 4:10
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias se queixa de que o povo foi iludido
+    contexto: engano
+    trecho_kjv: saying, Ye shall have peace
+    trecho_he: אֲדֹנָי [...] שָׁלוֹם
+    evidencia: saying é o particípio de amar (lemor), cujo sujeito é adonay; shalom é o sujeito de yihyeh (haverá), e a declaração completa é 'shalom yihyeh lakhem' — paz haverá para vós. A polaridade é afirmada porque a frase relata o que os profetas afirmaram erroneamente.
+    chain: adonay -> ANUNCIA -> shalom
+    nota: A KJV traduz 'Ye shall have peace' como futuro, mas o hebraico shalom yihyeh lakhem é a promessa falsa que os profetas fizeram; Jeremias cita essa declaração como o que foi dito (lemor), não como realização.
+    estado: proposed
+END ITEM
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    passage: Jer 4:10
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias se queixa de que o povo foi iludido
+    contexto: engano
+    trecho_kjv: Ye shall have peace; whereas the sword reacheth unto the soul
+    trecho_he: שָׁלוֹם יִהְיֶה לָכֶם וְנָגְעָה חֶרֶב
+    evidencia: A conjunção vav em venagah (e a espada alcançará) introduz a realidade que contrasta com a promessa de shalom. O paralelismo antitético entre 'shalom yihyeh lakhem' e 'venagah cherev ad hanafesh' estabelece oposição explícita entre a paz anunciada e a espada que alcança até a garganta.
+    chain: shalom -> OPOE_SE_A -> cherev
+    nota: O vav em venagah funciona como adversativo pelo contexto: a promessa de shalom é seguida pela realidade da espada, criando antítese explícita.
+    estado: proposed
+END ITEM
+
+ITEM @jr_4_10
+    verso: Jr 4.10
+    passage: Jer 4:10
+    palavra: 12
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Jeremias se queixa de que o povo foi iludido
+    contexto: engano
+    trecho_kjv: Then said I, Ah, Lord GOD! surely thou hast greatly deceived this people and Jerusalem, saying, Ye shall have peace; whereas the sword reacheth unto the soul.
+    trecho_he: לֵאמֹר שָׁלוֹם
+    evidencia: 'lemor shalom yihyeh lakhem' — o dizer tem a paz como conteúdo
+    chain: amar -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

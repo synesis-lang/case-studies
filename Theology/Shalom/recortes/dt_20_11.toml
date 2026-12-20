@@ -1,0 +1,53 @@
+# Recorte Dt 20.11 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "dt_20_11"
+versos = "Dt 20.11"
+passage = "Deu 20:11"
+contexto = "Dt 20.8-14"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Dt 20.11"
+kjv = "And it shall be, if it make thee answer of peace, and open unto thee, then it shall be, that all the people that is found therein shall be tributaries unto thee, and they shall serve thee."
+he = "וְהָיָה אִם־שָׁלוֹם תַּעַנְךָ וּפָתְחָה לָךְ וְהָיָה כָּל־הָעָם הַנִּמְצָא־בָהּ יִהְיוּ לְךָ לָמַס וַעֲבָדוּךָ׃"
+translit = "vehayah im shalom taankha ufatchah lakh vehayah kal haam hanimtsa vah yihyu lekha lamas vaavadukha"
+contexto_referencia = "Dt 20.8-14"
+contexto_kjv = "(8) And the officers shall speak further unto the people, and they shall say, What man is there that is fearful and fainthearted? let him go and return unto his house, lest his brethren's heart faint as well as his heart. (9) And it shall be, when the officers have made an end of speaking unto the people, that they shall make captains of the armies to lead the people. (10) When thou comest nigh unto a city to fight against it, then proclaim peace unto it. (11) And it shall be, if it make thee answer of peace, and open unto thee, then it shall be, that all the people that is found therein shall be tributaries unto thee, and they shall serve thee. (12) And if it will make no peace with thee, but will make war against thee, then thou shalt besiege it: (13) And when the LORD thy God hath delivered it into thine hands, thou shalt smite every male thereof with the edge of the sword: (14) But the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shalt thou take unto thyself; and thou shalt eat the spoil of thine enemies, which the LORD thy God hath given thee."
+
+[palavras]
+lista = [
+    "1 | vehayah | NÓ hayah | verbo | it will be",
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | taankha | NÓ anah_v | verbo | it | sujeito: ir; objeto: shalom",
+    "4 | taankha | pronome 'will answer you' = am",
+    "5 | ufatchah | NÓ patach | verbo | it will open | sujeito: ir",
+    "6 | lakh | pronome 'you' = am",
+    "7 | vehayah | NÓ hayah | verbo | it will be",
+    "8 | kal | NÓ kol | subst. | all",
+    "9 | haam | NÓ am | subst. | people",
+    "10 | hanimtsa | NÓ matsa | verbo | is] found | sujeito: am; objeto: am",
+    "11 | vah | pronome 'it' = ir",
+    "12 | yihyu | NÓ hayah | verbo | they will become | sujeito: am",
+    "13 | lekha | pronome 'you' = am",
+    "14 | lamas | NÓ mas | subst. | labor",
+    "15 | vaavadukha | NÓ avad_h5647 | verbo | they | sujeito: am",
+    "15 | vaavadukha | pronome 'will serve you' = am",
+]
+referentes_fora_do_verso = ["ir"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 וְהָיָה", "2 אִם־", "3 שָׁלוֹם", "4 תַּעַנְךָ", "5 וּפָתְחָה", "6 לָךְ", "7 וְהָיָה", "8 כָּל־", "9 הָעָם", "10 הַנִּמְצָא־", "11 בָהּ", "12 יִהְיוּ", "13 לְךָ", "14 לָמַס", "15 וַעֲבָדוּךָ"]
+morfologia = ["1 hayah Vqq3ms", "3 shalom Ncmsa", "4 anah_v Vqi3fs sufixo", "5 patach Vqq3fs", "7 hayah Vqq3ms", "8 kol Ncmsc", "9 am Ncmsa", "10 matsa VNrmsa", "12 hayah Vqi3mp", "14 mas Ncmsa", "15 avad_h5647 Vqq3cp sufixo"]
+
+[[ocorrencias]]
+verso = "Dt 20.11"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peace"
+glosa = "peace"

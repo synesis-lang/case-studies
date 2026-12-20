@@ -1,0 +1,22 @@
+SOURCE @jo_9_4
+END SOURCE
+
+ITEM @jo_9_4
+    verso: Jó 9.4
+    palavra: 8
+    lema: shalam
+    termo_kjv: prospered
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Pergunta retórica sobre quem resistiu a Deus e saiu ileso
+    trecho_kjv: who hath hardened himself against him, and hath prospered?
+    evidencia: A pergunta retórica pressupõe resposta negativa: ninguém que se endureceu contra ele (el) saiu ileso (vayishlam). O sujeito do verbo é o 'who' da pergunta, implícito; el é o objeto da preposição elayv ('against him'), referindo-se a Deus.
+    chain: el -> REMOVE -> shalam
+    nota: A pergunta retórica pressupõe que ninguém prospera (sai ileso) contra Deus; a polaridade interrogada reflete a resposta negativa esperada.
+    forma_he: וַיִּשְׁלָם
+    translit: vayishlam
+    trecho_he: מִי־הִקְשָׁה אֵלָיו וַיִּשְׁלָם
+    passage: Job 9:4
+    contexto: Jó 9.1-7
+    estado: proposed
+END ITEM

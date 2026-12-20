@@ -1,0 +1,43 @@
+SOURCE @1rs_2_13
+END SOURCE
+
+ITEM @1rs_2_13
+    verso: 1Rs 2.13
+    palavra: 11
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: interrogada
+    alcance: aberto
+    situacao: Bathsheba pergunta a Adonijah se ele chegou bem
+    trecho_kjv: Comest thou peaceably?
+    evidencia: A pergunta é marcada pelo prefixo interrogativo heh (h-) sobre shalom (hashalom); o verbo bo (boekha) indica a chegada de Adonijah (adoniyahu), que é o sujeito da ação interrogada.
+    chain: adoniyahu -> DESEJA -> shalom
+    chain: adoniyahu -> MEIO_DE -> bo
+    nota: A partícula interrogativa heh (הֲ) transforma o substantivo shalom em pergunta pelo bem-estar de Adonijah.
+    forma_he: הֲשָׁלוֹם
+    translit: hashalom
+    trecho_he: הֲשָׁלוֹם בֹּאֶךָ
+    passage: 1Ki 2:13
+    contexto: 1Rs 2.10-16
+    estado: proposed
+END ITEM
+
+ITEM @1rs_2_13
+    verso: 1Rs 2.13
+    palavra: 14
+    lema: shalom
+    termo_kjv: Peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Adonijah responde à pergunta de Bathsheba
+    trecho_kjv: And he said, Peaceably.
+    evidencia: Adonijah (adoniyahu) é o sujeito do verbo amar (vayomer) que declara shalom (shalom) como resposta à pergunta anterior; a resposta afirma o estado de quem chegou.
+    chain: adoniyahu -> ANUNCIA -> shalom
+    nota: A resposta é um substantivo absoluto sem verbo, funcionando como afirmação do estado de Adonijah.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיֹּאמֶר שָׁלוֹם
+    passage: 1Ki 2:13
+    contexto: 1Rs 2.10-16
+    estado: proposed
+END ITEM

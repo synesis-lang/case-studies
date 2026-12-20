@@ -1,0 +1,47 @@
+# Recorte Ex 22.4 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "ex_22_4"
+versos = "Ex 22.4"
+passage = "Exo 22:4"
+contexto = "Ex 22.1-7"
+verso_hebraico = "22.3"
+observacao = ""
+
+[texto]
+referencia = "Ex 22.4"
+kjv = "If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double."
+he = "אִם־הִמָּצֵא תִמָּצֵא בְיָדוֹ הַגְּנֵבָה מִשּׁוֹר עַד־חֲמוֹר עַד־שֶׂה חַיִּים שְׁנַיִם יְשַׁלֵּם׃"
+translit = "im himatse timatse veyado hagnevah mishor ad chamor ad seh chayim shenayim yeshalem"
+contexto_referencia = "Ex 22.1-7"
+contexto_kjv = "(1) If a man shall steal an ox, or a sheep, and kill it, or sell it; he shall restore five oxen for an ox, and four sheep for a sheep. (2) If a thief be found breaking up, and be smitten that he die, there shall no blood be shed for him. (3) If the sun be risen upon him, there shall be blood shed for him; for he should make full restitution; if he have nothing, then he shall be sold for his theft. (4) If the theft be certainly found in his hand alive, whether it be ox, or ass, or sheep; he shall restore double. (5) If a man shall cause a field or vineyard to be eaten, and shall put in his beast, and shall feed in another man's field; of the best of his own field, and of the best of his own vineyard, shall he make restitution. (6) If fire break out, and catch in thorns, so that the stacks of corn, or the standing corn, or the field, be consumed therewith; he that kindled the fire shall surely make restitution. (7) If a man shall deliver unto his neighbour money or stuff to keep, and it be stolen out of the man's house; if the thief be found, let him pay double."
+
+[palavras]
+lista = [
+    "2 | himatse | NÓ matsa | verbo | actually (be found)",
+    "3 | timatse | NÓ matsa | verbo | it will be found | objeto: genevah",
+    "4 | veyado | NÓ yad | subst. | hand",
+    "4 | veyado | pronome 'his' = ganav",
+    "5 | hagnevah | NÓ genevah | subst. | stolen",
+    "6 | mishor | NÓ shor | subst. | an ox",
+    "8 | chamor | NÓ chamor | subst. | a donkey",
+    "10 | seh | NÓ seh | subst. | a sheep",
+    "11 | chayim | NÓ chay | adj. | alive",
+    "13 | yeshalem | NÓ shalam | verbo | he will make restitution | sujeito: ganav",
+]
+referentes_fora_do_verso = ["ganav"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 אִם־", "2 הִמָּצֵא", "3 תִמָּצֵא", "4 בְיָדוֹ", "5 הַגְּנֵבָה", "6 מִשּׁוֹר", "7 עַד־", "8 חֲמוֹר", "9 עַד־", "10 שֶׂה", "11 חַיִּים", "12 שְׁנַיִם", "13 יְשַׁלֵּם"]
+morfologia = ["2 matsa VNa", "3 matsa VNi3fs", "4 yad Ncbsc sufixo", "5 genevah Ncfsa", "6 shor Ncmsa", "8 chamor Ncbsa", "10 seh Ncbsa", "11 chay Aampa", "13 shalam Vpi3ms"]
+
+[[ocorrencias]]
+verso = "Ex 22.4"
+palavra = 13
+forma_he = "יְשַׁלֵּם"
+translit = "yeshalem"
+lema = "shalam"
+strong = "H7999"
+morfologia = "Vpi3ms"
+termo_kjv = "restore"
+glosa = "he will make restitution"

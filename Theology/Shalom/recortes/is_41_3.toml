@@ -1,0 +1,45 @@
+# Recorte Is 41.3 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "is_41_3"
+versos = "Is 41.3"
+passage = "Isa 41:3"
+contexto = "Is 40.31-41.6"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Is 41.3"
+kjv = "He pursued them, and passed safely; even by the way that he had not gone with his feet."
+he = "יִרְדְּפֵם יַעֲבוֹר שָׁלוֹם אֹרַח בְּרַגְלָיו לֹא יָבוֹא׃"
+translit = "yirdefem yaavor shalom orach beraglayv lo yavo"
+contexto_referencia = "Is 40.31-41.6"
+contexto_kjv = "(31) But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint. (1) Keep silence before me, O islands; and let the people renew their strength: let them come near; then let them speak: let us come near together to judgment. (2) Who raised up the righteous man from the east, called him to his foot, gave the nations before him, and made him rule over kings? he gave them as the dust to his sword, and as driven stubble to his bow. (3) He pursued them, and passed safely; even by the way that he had not gone with his feet. (4) Who hath wrought and done it, calling the generations from the beginning? I the LORD, the first, and with the last; I am he. (5) The isles saw it, and feared; the ends of the earth were afraid, drew near, and came. (6) They helped every one his neighbour; and every one said to his brother, Be of good courage."
+
+[palavras]
+lista = [
+    "1 | yirdefem | NÓ radaf | verbo | he | sujeito: tsedeq",
+    "1 | yirdefem | pronome 'pursues them' = goy, melekh",
+    "2 | yaavor | NÓ avar_v | verbo | he passes on | sujeito: tsedeq",
+    "3 | shalom | NÓ shalom | subst. | peace",
+    "4 | orach | NÓ orach | subst. | a path",
+    "5 | beraglayv | NÓ regel | subst. | feet",
+    "5 | beraglayv | pronome 'his' = tsedeq",
+    "7 | yavo | NÓ bo | verbo | he comes | sujeito: tsedeq",
+]
+referentes_fora_do_verso = ["goy", "melekh", "tsedeq"]
+nomes_no_contexto = ["yhwh"]
+
+[analise]
+formas = ["1 יִרְדְּפֵם", "2 יַעֲבוֹר", "3 שָׁלוֹם", "4 אֹרַח", "5 בְּרַגְלָיו", "6 לֹא", "7 יָבוֹא"]
+morfologia = ["1 radaf Vqi3ms sufixo", "2 avar_v Vqi3ms", "3 shalom Ncmsa", "4 orach Ncbsa", "5 regel Ncfdc sufixo", "7 bo Vqi3ms"]
+
+[[ocorrencias]]
+verso = "Is 41.3"
+palavra = 3
+forma_he = "שָׁלוֹם"
+translit = "shalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "safely"
+glosa = "peace"

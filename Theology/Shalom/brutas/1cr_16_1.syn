@@ -1,0 +1,23 @@
+SOURCE @1cr_16_1
+END SOURCE
+
+ITEM @1cr_16_1
+    verso: 1Cr 16.1
+    palavra: 15
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: levitas oferecem holocaustos e ofertas pacíficas diante de Deus
+    trecho_kjv: they offered burnt sacrifices and peace offerings before God
+    evidencia: o verbo qarav (vayaqrivu), cujo sujeito é [implícito] os levitas (levi_n), tem shelem (ushlamim) como objeto do que oferecem; a preposição lifne marca elohim (haelohim) como o diante de quem se oferece
+    chain: levi_n -> EXERCE -> qarav -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> olah
+    chain: shelem -> DIRIGE_SE_A -> elohim
+    nota: A KJV traduz shelem apenas como 'offerings' em 'peace offerings'; o hebraico usa a forma plural שְׁלָמִים.
+    forma_he: וּשְׁלָמִים
+    translit: ushlamim
+    trecho_he: וַיַּקְרִיבוּ עֹלוֹת וּשְׁלָמִים לִפְנֵי הָאֱלֹהִים
+    passage: 1Ch 16:1
+    contexto: 1Cr 15.27-16.4
+    estado: proposed
+END ITEM

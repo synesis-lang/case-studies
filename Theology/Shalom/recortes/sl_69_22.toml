@@ -1,0 +1,45 @@
+# Recorte Sl 69.22 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "sl_69_22"
+versos = "Sl 69.22"
+passage = "Psa 69:22"
+contexto = "Sl 69.19-25"
+verso_hebraico = "69.23"
+observacao = ""
+
+[texto]
+referencia = "Sl 69.22"
+kjv = "Let their table become a snare before them: and that which should have been for their welfare, let it become a trap."
+he = "יְהִי־שֻׁלְחָנָם לִפְנֵיהֶם לְפָח וְלִשְׁלוֹמִים לְמוֹקֵשׁ׃"
+translit = "yehi shulchanam lifnehem lefach velishlomim lemoqesh"
+contexto_referencia = "Sl 69.19-25"
+contexto_kjv = "(19) Thou hast known my reproach, and my shame, and my dishonour: mine adversaries are all before thee. (20) Reproach hath broken my heart; and I am full of heaviness: and I looked for some to take pity, but there was none; and for comforters, but I found none. (21) They gave me also gall for my meat; and in my thirst they gave me vinegar to drink. (22) Let their table become a snare before them: and that which should have been for their welfare, let it become a trap. (23) Let their eyes be darkened, that they see not; and make their loins continually to shake. (24) Pour out thine indignation upon them, and let thy wrathful anger take hold of them. (25) Let their habitation be desolate; and let none dwell in their tents."
+
+[palavras]
+lista = [
+    "1 | yehi | NÓ hayah | verbo | may it become | sujeito: shulchan",
+    "2 | shulchanam | NÓ shulchan | subst. | table",
+    "2 | shulchanam | pronome 'their' = tsarar",
+    "3 | lifnehem | NÓ paneh | subst. | ",
+    "3 | lifnehem | pronome 'them' = tsarar",
+    "4 | lefach | NÓ pach | subst. | trap",
+    "5 | velishlomim | NÓ shalom | subst. | allies",
+    "6 | lemoqesh | NÓ moqesh | subst. | snare",
+]
+referentes_fora_do_verso = ["tsarar"]
+nomes_no_contexto = []
+
+[analise]
+formas = ["1 יְהִי־", "2 שֻׁלְחָנָם", "3 לִפְנֵיהֶם", "4 לְפָח", "5 וְלִשְׁלוֹמִים", "6 לְמוֹקֵשׁ"]
+morfologia = ["1 hayah Vqj3ms", "2 shulchan Ncmsc sufixo", "3 paneh Ncbpc sufixo", "4 pach Ncmsa", "5 shalom Ncmpa", "6 moqesh Ncmsa"]
+
+[[ocorrencias]]
+verso = "Sl 69.22"
+palavra = 5
+forma_he = "וְלִשְׁלוֹמִים"
+translit = "velishlomim"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmpa"
+termo_kjv = "welfare"
+glosa = "allies"

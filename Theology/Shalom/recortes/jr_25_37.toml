@@ -1,0 +1,43 @@
+# Recorte Jr 25.37 — gerado por ferramentas/recortes.py; não edite os textos à mão.
+[recorte]
+id = "jr_25_37"
+versos = "Jr 25.37"
+passage = "Jer 25:37"
+contexto = "Jr 25.34-26.2"
+verso_hebraico = ""
+observacao = ""
+
+[texto]
+referencia = "Jr 25.37"
+kjv = "And the peaceable habitations are cut down because of the fierce anger of the LORD."
+he = "וְנָדַמּוּ נְאוֹת הַשָּׁלוֹם מִפְּנֵי חֲרוֹן אַף־יְהוָה׃"
+translit = "venadamu neot hashalom mipne charon af YHWH"
+contexto_referencia = "Jr 25.34-26.2"
+contexto_kjv = "(34) Howl, ye shepherds, and cry; and wallow yourselves in the ashes, ye principal of the flock: for the days of your slaughter and of your dispersions are accomplished; and ye shall fall like a pleasant vessel. (35) And the shepherds shall have no way to flee, nor the principal of the flock to escape. (36) A voice of the cry of the shepherds, and an howling of the principal of the flock, shall be heard: for the LORD hath spoiled their pasture. (37) And the peaceable habitations are cut down because of the fierce anger of the LORD. (38) He hath forsaken his covert, as the lion: for their land is desolate because of the fierceness of the oppressor, and because of his fierce anger. (1) In the beginning of the reign of Jehoiakim the son of Josiah king of Judah came this word from the LORD, saying, (2) Thus saith the LORD; Stand in the court of the LORD's house, and speak unto all the cities of Judah, which come to worship in the LORD's house, all the words that I command thee to speak unto them; diminish not a word:"
+
+[palavras]
+lista = [
+    "1 | venadamu | NÓ damam | verbo | they will be devastated | objeto: navah",
+    "2 | neot | NÓ navah | subst. | the pastures",
+    "3 | hashalom | NÓ shalom | subst. | peace",
+    "4 | mipne | NÓ paneh | subst. | of",
+    "5 | charon | NÓ charon | subst. | the burning",
+    "7 | YHWH | NÓ yhwh | subst. | of Yahweh",
+]
+referentes_fora_do_verso = []
+nomes_no_contexto = ["yehoyaqim", "yehudah", "yoshiyahu"]
+
+[analise]
+formas = ["1 וְנָדַמּוּ", "2 נְאוֹת", "3 הַשָּׁלוֹם", "4 מִפְּנֵי", "5 חֲרוֹן", "6 אַף־", "7 יְהוָה"]
+morfologia = ["1 damam VNq3cp", "2 navah Ncfpc", "3 shalom Ncmsa", "4 paneh Ncbpc", "5 charon Ncmsc", "7 yhwh Np"]
+
+[[ocorrencias]]
+verso = "Jr 25.37"
+palavra = 3
+forma_he = "הַשָּׁלוֹם"
+translit = "hashalom"
+lema = "shalom"
+strong = "H7965"
+morfologia = "Ncmsa"
+termo_kjv = "peaceable"
+glosa = "peace"

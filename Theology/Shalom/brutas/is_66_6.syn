@@ -1,0 +1,23 @@
+SOURCE @is_66_6
+END SOURCE
+
+ITEM @is_66_6
+    verso: Is 66.6
+    palavra: 8
+    lema: shalam
+    termo_kjv: rendereth
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: Voz do Senhor que paga recompensa aos inimigos
+    trecho_kjv: a voice of the LORD that rendereth recompence to his enemies
+    evidencia: the LORD (yhwh) é o sujeito do particípio meshalem (shalam); gemul é o objeto direto, o que se paga; leoyvayv (ayav) é o destinatário do pagamento, os inimigos de yhwh.
+    chain: yhwh -> EXERCE -> shalam -> INCIDE_SOBRE -> gemul
+    chain: shalam -> DIRIGE_SE_A -> ayav
+    nota: O particípio hebraico meshalem funciona como qualificação de qol (voz do Senhor); a KJV traduz com oração relativa 'that rendereth'.
+    forma_he: מְשַׁלֵּם
+    translit: meshalem
+    trecho_he: קוֹל יְהוָה מְשַׁלֵּם גְּמוּל לְאֹיְבָיו
+    passage: Isa 66:6
+    contexto: Is 66.3-9
+    estado: proposed
+END ITEM

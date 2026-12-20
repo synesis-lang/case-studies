@@ -1,0 +1,22 @@
+SOURCE @jz_21_13
+END SOURCE
+
+ITEM @jz_21_13
+    verso: Jz 21.13
+    palavra: 13
+    lema: shalom
+    termo_kjv: peaceably
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Congregação envia mensageiros para falar com filhos de Benjamin
+    trecho_kjv: And the whole congregation sent some to speak to the children of Benjamin that were in the rock Rimmon, and to call peaceably unto them.
+    evidencia: the congregation (edah) é o sujeito do verbo qara (vayiqreu), que proclama shalom como objeto direto; lahem (pronom 'them' = ben_n) indica o destinatário da proclamação.
+    chain: edah -> ANUNCIA -> shalom -> DIRIGE_SE_A -> ben_n
+    nota: A KJV traduz shalom como advérbio 'peaceably', enquanto o hebraico é o substantivo shalom, objeto do verbo qara ('proclamaram-lhes shalom').
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: וַיִּקְרְאוּ לָהֶם שָׁלוֹם
+    passage: Jdg 21:13
+    contexto: Jz 21.10-16
+    estado: proposed
+END ITEM

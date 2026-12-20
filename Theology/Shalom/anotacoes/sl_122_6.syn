@@ -1,0 +1,42 @@
+SOURCE @sl_122_6
+END SOURCE
+
+ITEM @sl_122_6
+    verso: Sl 122.6
+    passage: Psa 122:6
+    palavra: 2
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: peregrinos são chamados a orar por Jerusalém
+    contexto: cidade
+    trecho_kjv: Pray for the peace of Jerusalem: they shall prosper that love thee.
+    trecho_he: שַׁאֲלוּ שְׁלוֹם
+    evidencia: INCIDE_SOBRE exige verbo em A; 'shalom' é o objeto do verbo 'shaal' ('ask for'), não de 'yerushalaim'.
+    chain: shaal -> INCIDE_SOBRE -> shalom
+    estado: revised
+    revisao: Revisão automática: antes, shalom INCIDE_SOBRE yerushalaim
+END ITEM
+
+ITEM @sl_122_6
+    verso: Sl 122.6
+    passage: Psa 122:6
+    palavra: 2
+    forma_he: שְׁלוֹם
+    translit: shelom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: ordenada
+    alcance: aberto
+    situacao: peregrinos são chamados a orar por Jerusalém
+    contexto: cidade
+    trecho_kjv: Pray for the peace of Jerusalem: they shall prosper that love thee.
+    trecho_he: שְׁלוֹם יְרוּשָׁלִָם
+    evidencia: 'the peace of Jerusalem' — a paz é dita da cidade
+    chain: yerushalaim -> EXERCE -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM

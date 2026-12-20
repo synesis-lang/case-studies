@@ -1,0 +1,25 @@
+SOURCE @ez_45_17
+END SOURCE
+
+ITEM @ez_45_17
+    verso: Ez 45.17
+    palavra: 23
+    lema: shelem
+    termo_kjv: offerings
+    polaridade: afirmada
+    alcance: delimitado
+    situacao: príncipe prepara os sacrifícios para expiar por Israel
+    trecho_kjv: he shall prepare the sin offering, and the meat offering, and the burnt offering, and the peace offerings, to make reconciliation for the house of Israel
+    evidencia: [implícito] he (hu, = nasi) é o sujeito do verbo yaaseh, que prepara os quatro tipos de oferta; hashelamim é o quarto objeto direto coordenado com hachatat, haminchah e haolah.
+    chain: nasi -> EXERCE -> asah -> INCIDE_SOBRE -> shelem -> ASSOCIA_SE_A -> chatat
+    chain: shelem -> ASSOCIA_SE_A -> minchah
+    chain: shelem -> ASSOCIA_SE_A -> olah
+    chain: asah -> PROCEDE_DE -> kiper
+    nota: KJV traduz shelem como "peace offerings" (plural); o hebraico hashelamim é também plural.
+    forma_he: הַשְּׁלָמִים
+    translit: hashelamim
+    trecho_he: הוּא־יַעֲשֶׂה אֶת־הַחַטָּאת וְאֶת־הַמִּנְחָה וְאֶת־הָעוֹלָה וְאֶת־הַשְּׁלָמִים לְכַפֵּר
+    passage: Ezk 45:17
+    contexto: Ez 45.14-20
+    estado: proposed
+END ITEM

@@ -1,0 +1,22 @@
+SOURCE @sl_122_7
+END SOURCE
+
+ITEM @sl_122_7
+    verso: Sl 122.7
+    palavra: 2
+    lema: shalom
+    termo_kjv: Peace
+    polaridade: desejada
+    alcance: aberto
+    situacao: desejo de bem-estar para os muros da cidade
+    trecho_kjv: Peace be within thy walls
+    evidencia: [implícito] o sujeito da oração é o que deseja shalom (shalom) para yerushalaim; o verbo may it be (hayah) marca a oração como desejo; within thy walls (bechelekh) indica o lugar onde o bem-estar é desejado.
+    chain: yerushalaim -> DESEJA -> shalom -> RESIDE_EM -> chel
+    nota: O sujeito da oração não está escrito no hebraico; o contexto (v.6, 'Pray for the peace of Jerusalem') indica um orador que deseja o bem-estar da cidade.
+    forma_he: שָׁלוֹם
+    translit: shalom
+    trecho_he: יְהִי־שָׁלוֹם בְּחֵילֵךְ
+    passage: Psa 122:7
+    contexto: Sl 122.4-123.1
+    estado: proposed
+END ITEM

@@ -1,0 +1,102 @@
+SOURCE @is_66_12
+END SOURCE
+
+ITEM @is_66_12
+    verso: Is 66.12
+    passage: Isa 66:12
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus estende a paz a Jerusalém como um rio
+    contexto: promessa; cidade; fartura
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    trecho_he: יְהוָה הִנְנִי נֹטֶה־אֵלֶיהָ כְּנָהָר שָׁלוֹם
+    evidencia: the LORD (yhwh) é o sujeito do verbo noteh (natah), que tem shalom como objeto direto; [implícito] eleha é o sufixo pronominal que se refere a yerushalaim, destinatário da extensão.
+    chain: yhwh -> CONCEDE -> shalom
+    nota: A comparação com nahar (rio) é o modo da extensão, não o objeto da paz.
+    estado: proposed
+END ITEM
+
+ITEM @is_66_12
+    verso: Is 66.12
+    passage: Isa 66:12
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus estende a paz a Jerusalém como um rio
+    contexto: promessa; cidade; fartura
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    trecho_he: שָׁלוֹם
+    evidencia: [implícito] the LORD (yhwh) é o sujeito do verbo noteh (natah), que tem shalom como objeto direto; [implícito] eleha é o sufixo pronominal que se refere a yerushalaim, destinatário da extensão.
+    chain: shalom -> DIRIGE_SE_A -> yerushalaim
+    nota: A comparação com nahar (rio) é o modo da extensão, não o objeto da paz.
+    estado: proposed
+END ITEM
+
+ITEM @is_66_12
+    verso: Is 66.12
+    passage: Isa 66:12
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus estende a paz a Jerusalém como um rio
+    contexto: promessa; cidade; fartura
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    trecho_he: כְּנָהָר שָׁלוֹם
+    evidencia: "kenahar" é substantivo comparativo ("like a river"), não verbo; MEIO_DE exige um verbo como segundo nó
+    chain: shalom -> ASSOCIA_SE_A -> nahar
+    estado: revised
+    revisao: Revisão automática: antes, shalom MEIO_DE nahar
+END ITEM
+
+ITEM @is_66_12
+    verso: Is 66.12
+    passage: Isa 66:12
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus estende a paz a Jerusalém como um rio
+    contexto: promessa; cidade; fartura
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    trecho_he: יְהוָה הִנְנִי נֹטֶה־אֵלֶיהָ כְּנָהָר שָׁלוֹם
+    evidencia: "thus saith the LORD ... I will extend peace" — o anúncio é de YHWH
+    chain: yhwh -> ANUNCIA -> shalom
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
+
+ITEM @is_66_12
+    verso: Is 66.12
+    passage: Isa 66:12
+    palavra: 9
+    forma_he: שָׁלוֹם
+    translit: shalom
+    lema: shalom
+    termo_kjv: peace
+    polaridade: afirmada
+    alcance: aberto
+    situacao: Deus estende a paz a Jerusalém como um rio
+    contexto: promessa; cidade; fartura
+    trecho_kjv: For thus saith the LORD, Behold, I will extend peace to her like a river
+    trecho_he: שָׁלוֹם וּכְנַחַל שׁוֹטֵף כְּבוֹד
+    evidencia: paralelismo "shalom kenahar" / "kavod goyim"
+    chain: shalom -> ASSOCIA_SE_A -> kavod
+    estado: revised
+    revisao: Revisão automática: relação acrescentada
+END ITEM
